@@ -8666,3 +8666,2259 @@ clips:
     crop: [0.05, 0.07, 0.95, 0.97]
     note: city-ai story, 1.7 s, scan cut (work/s4/scan.py), logos cropped, by Rocky 2026-11-24
     credit: Dubai Media Office (official YouTube channel)
+  di-aw-12:
+    match: 'chocolate|whole|calls|world'
+    yt: N9jLVkh1qTM
+    parts:
+    - [32.88, 36.12]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-aw-14:
+    match: 'pregnant|craving|answer|woman'
+    yt: N9jLVkh1qTM
+    parts:
+    - [39.65, 42.89]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-aw-15:
+    match: 'company|winner|award|named'
+    yt: N9jLVkh1qTM
+    parts:
+    - [43.05, 45.35]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 2.3 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-aw-16:
+    match: 'pregnant|craving|answer|woman'
+    yt: N9jLVkh1qTM
+    parts:
+    - [45.51, 48.92]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 3.4 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mj-4:
+    match: 'turning|reality|taught|father'
+    yt: DZjXEUh1YNE
+    parts:
+    - [9.28, 11.65]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.4 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-aw-17:
+    match: 'pregnant|craving|answer|woman'
+    yt: N9jLVkh1qTM
+    parts:
+    - [49.08, 52.35]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 3.3 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-gp-6:
+    match: 'company|winner|award|named'
+    yt: H2JDvCmwkHM
+    parts:
+    - [16.98, 19.35]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.4 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mj-7:
+    match: 'herself|home|made'
+    yt: DZjXEUh1YNE
+    parts:
+    - [17.98, 21.22]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mj-6:
+    match: 'thirteen|winners|called'
+    yt: DZjXEUh1YNE
+    parts:
+    - [15.21, 17.82]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-gp-10:
+    match: 'honoured|winners|bright|white'
+    yt: H2JDvCmwkHM
+    parts:
+    - [29.05, 31.62]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mj-11:
+    match: 'anywhere|wanted|taste|sweet'
+    yt: DZjXEUh1YNE
+    parts:
+    - [31.15, 34.55]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.4 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-gp-14:
+    match: 'worked|simple|before|failed'
+    yt: H2JDvCmwkHM
+    parts:
+    - [41.71, 44.29]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mj-14:
+    match: 'anywhere|wanted|taste|sweet'
+    yt: DZjXEUh1YNE
+    parts:
+    - [41.65, 44.95]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.3 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-aw-2:
+    match: 'thirteen|winners|called'
+    yt: N9jLVkh1qTM
+    parts:
+    - [2.58, 5.42]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 2.8 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mj-17:
+    match: 'herself|home|made'
+    yt: DZjXEUh1YNE
+    parts:
+    - [52.88, 56.45]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mj-15:
+    match: 'chocolate|whole|calls|world'
+    yt: DZjXEUh1YNE
+    parts:
+    - [45.11, 48.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-aw-13:
+    match: 'company|winner|award|named'
+    yt: N9jLVkh1qTM
+    parts:
+    - [36.28, 39.49]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-gp-4:
+    match: 'worked|simple|before|failed'
+    yt: H2JDvCmwkHM
+    parts:
+    - [10.58, 13.62]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.0 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-aw-1:
+    match: 'turning|reality|taught|father'
+    yt: N9jLVkh1qTM
+    parts:
+    - [0.08, 2.42]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 2.3 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-aw-3:
+    match: 'everyone|built|never|tower'
+    yt: N9jLVkh1qTM
+    parts:
+    - [5.58, 8.62]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 3.0 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mj-3:
+    match: 'really|story|here|true'
+    yt: DZjXEUh1YNE
+    parts:
+    - [6.38, 9.12]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.7 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-aw-4:
+    match: 'honoured|winners|bright|white'
+    yt: N9jLVkh1qTM
+    parts:
+    - [8.78, 11.49]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 2.7 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-aw-5:
+    match: 'handed|winner|award|each'
+    yt: N9jLVkh1qTM
+    parts:
+    - [11.65, 14.25]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 2.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mj-10:
+    match: 'turning|reality|taught|father'
+    yt: DZjXEUh1YNE
+    parts:
+    - [28.55, 30.99]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.4 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-aw-6:
+    match: 'everyone|built|never|tower'
+    yt: N9jLVkh1qTM
+    parts:
+    - [14.41, 17.62]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-gp-7:
+    match: 'really|story|here|true'
+    yt: H2JDvCmwkHM
+    parts:
+    - [19.51, 21.85]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.3 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mj-8:
+    match: 'company|winner|named|brand'
+    yt: DZjXEUh1YNE
+    parts:
+    - [21.38, 24.62]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mj-9:
+    match: 'honoured|winners|bright|white'
+    yt: DZjXEUh1YNE
+    parts:
+    - [24.78, 28.39]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-aw-7:
+    match: 'passport|airport|builder|luxury'
+    yt: N9jLVkh1qTM
+    parts:
+    - [17.78, 20.79]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 3.0 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-aw-8:
+    match: 'turning|reality|taught|father'
+    yt: N9jLVkh1qTM
+    parts:
+    - [20.95, 23.45]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 2.5 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-aw-9:
+    match: 'passport|airport|builder|luxury'
+    yt: N9jLVkh1qTM
+    parts:
+    - [23.61, 26.42]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 2.8 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-gp-3:
+    match: 'biggest|because|things|award'
+    yt: H2JDvCmwkHM
+    parts:
+    - [7.31, 10.42]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.1 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-gp-11:
+    match: 'officially|winners|quality|judged'
+    yt: H2JDvCmwkHM
+    parts:
+    - [31.78, 34.75]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.0 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-aw-10:
+    match: 'story|last|part'
+    yt: N9jLVkh1qTM
+    parts:
+    - [26.58, 29.32]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 2.7 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-aw-11:
+    match: 'passport|airport|builder|luxury'
+    yt: N9jLVkh1qTM
+    parts:
+    - [29.48, 32.72]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mj-2:
+    match: 'biggest|because|things|award'
+    yt: DZjXEUh1YNE
+    parts:
+    - [3.51, 6.22]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.7 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mj-1:
+    match: 'story|last|part'
+    yt: DZjXEUh1YNE
+    parts:
+    - [0.08, 3.35]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.3 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mj-5:
+    match: 'really|story|here|true'
+    yt: DZjXEUh1YNE
+    parts:
+    - [11.81, 15.05]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-gp-8:
+    match: 'biggest|because|things|award'
+    yt: H2JDvCmwkHM
+    parts:
+    - [22.01, 24.99]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.0 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-aw-18:
+    match: 'handed|winner|award|each'
+    yt: N9jLVkh1qTM
+    parts:
+    - [52.51, 55.12]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 2.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-aw-19:
+    match: 'handed|winner|award|each'
+    yt: N9jLVkh1qTM
+    parts:
+    - [55.28, 57.72]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 2.4 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-gp-15:
+    match: 'almost|london|money|chef'
+    yt: H2JDvCmwkHM
+    parts:
+    - [44.45, 47.69]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mj-12:
+    match: 'companies|nominated|thousand|more'
+    yt: DZjXEUh1YNE
+    parts:
+    - [34.71, 38.12]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.4 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mj-13:
+    match: 'companies|nominated|thousand|more'
+    yt: DZjXEUh1YNE
+    parts:
+    - [38.28, 41.49]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-jp-21:
+    match: 'company|called|small'
+    yt: LId3EzrvJYg
+    parts:
+    - [58.08, 61.02]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.9 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mu-4:
+    match: 'account|selling|kitchen|barely'
+    yt: oVmIQRKILKQ
+    parts:
+    - [10.36, 12.6]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: dubai-it story, 2.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mu-10:
+    match: 'deliveroo|ordered|became|whole'
+    yt: oVmIQRKILKQ
+    parts:
+    - [26.44, 29.08]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: dubai-it story, 2.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mu-5:
+    match: 'million|report|social|video'
+    yt: oVmIQRKILKQ
+    parts:
+    - [12.76, 15.88]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: dubai-it story, 3.1 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-jp-1:
+    match: 'pregnant|hamouda|craving|knafeh'
+    yt: LId3EzrvJYg
+    parts:
+    - [0.08, 3.59]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.5 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mu-16:
+    match: 'account|selling|kitchen|barely'
+    yt: oVmIQRKILKQ
+    parts:
+    - [43.2, 45.48]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: dubai-it story, 2.3 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-jp-2:
+    match: 'celebrate|exactly|wanted|story'
+    yt: LId3EzrvJYg
+    parts:
+    - [3.75, 6.05]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.3 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mu-9:
+    match: 'deliveroo|ordered|became|whole'
+    yt: oVmIQRKILKQ
+    parts:
+    - [23.88, 26.28]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: dubai-it story, 2.4 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-jp-3:
+    match: 'company|called|small'
+    yt: LId3EzrvJYg
+    parts:
+    - [6.21, 8.62]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.4 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-jp-22:
+    match: 'bought|nobody|almost|first'
+    yt: LId3EzrvJYg
+    parts:
+    - [61.18, 64.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.1 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mu-2:
+    match: 'account|selling|kitchen|barely'
+    yt: oVmIQRKILKQ
+    parts:
+    - [3.48, 6.44]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: dubai-it story, 3.0 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mu-3:
+    match: 'herself|tasting|creator|filmed'
+    yt: oVmIQRKILKQ
+    parts:
+    - [6.6, 10.2]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: dubai-it story, 3.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-jp-4:
+    match: 'threads|cheese|crispy|pastry'
+    yt: LId3EzrvJYg
+    parts:
+    - [8.78, 11.35]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mu-8:
+    match: 'chocolate|suddenly|wanted|world'
+    yt: oVmIQRKILKQ
+    parts:
+    - [21.2, 23.72]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: dubai-it story, 2.5 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-jp-13:
+    match: 'chocolate|created|after|whole'
+    yt: LId3EzrvJYg
+    parts:
+    - [34.71, 37.05]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.3 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-jp-8:
+    match: 'chocolate|start'
+    yt: LId3EzrvJYg
+    parts:
+    - [19.21, 22.95]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.7 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-jp-6:
+    match: 'million|report|close|seven'
+    yt: LId3EzrvJYg
+    parts:
+    - [14.11, 16.45]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.3 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-jp-19:
+    match: 'celebrate|exactly|wanted|story'
+    yt: LId3EzrvJYg
+    parts:
+    - [52.85, 55.19]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.3 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-jp-9:
+    match: 'chocolate|created|after|whole'
+    yt: LId3EzrvJYg
+    parts:
+    - [23.11, 25.45]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.3 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mu-1:
+    match: 'bought|nobody|almost|first'
+    yt: oVmIQRKILKQ
+    parts:
+    - [0.08, 3.32]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-jp-12:
+    match: 'chocolate|wanted|taste|same'
+    yt: LId3EzrvJYg
+    parts:
+    - [32.05, 34.55]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.5 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-jp-10:
+    match: 'husband|kitchen|right|yezen'
+    yt: LId3EzrvJYg
+    parts:
+    - [25.61, 28.09]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.5 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-jp-11:
+    match: 'threads|crispy|pastry|cheese'
+    yt: LId3EzrvJYg
+    parts:
+    - [28.25, 31.89]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mu-7:
+    match: 'chocolate|suddenly|wanted|world'
+    yt: oVmIQRKILKQ
+    parts:
+    - [18.68, 21.04]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: dubai-it story, 2.4 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-jp-14:
+    match: 'husband|kitchen|right|yezen'
+    yt: LId3EzrvJYg
+    parts:
+    - [37.21, 39.65]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.4 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-jp-16:
+    match: 'chocolate|pistachio|crunchy|kataifi'
+    yt: LId3EzrvJYg
+    parts:
+    - [43.08, 46.75]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.7 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-jp-18:
+    match: 'husband|knafeh|came|name'
+    yt: LId3EzrvJYg
+    parts:
+    - [50.21, 52.69]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.5 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mu-14:
+    match: 'officially|business|turned|global'
+    yt: oVmIQRKILKQ
+    parts:
+    - [37.68, 40.16]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: dubai-it story, 2.5 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-jp-17:
+    match: 'husband|knafeh|came|name'
+    yt: LId3EzrvJYg
+    parts:
+    - [46.91, 50.05]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.1 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mu-6:
+    match: 'batches|minutes|within|daily'
+    yt: oVmIQRKILKQ
+    parts:
+    - [16.04, 18.52]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: dubai-it story, 2.5 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-jp-5:
+    match: 'celebrate|exactly|wanted|story'
+    yt: LId3EzrvJYg
+    parts:
+    - [11.51, 13.95]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.4 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mu-11:
+    match: 'chocolate|shelves|version|giant'
+    yt: oVmIQRKILKQ
+    parts:
+    - [29.24, 31.88]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: dubai-it story, 2.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mu-12:
+    match: 'chocolate|shelves|version|lindt'
+    yt: oVmIQRKILKQ
+    parts:
+    - [32.04, 34.68]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: dubai-it story, 2.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-wc-1:
+    match: 'siblings|winners|toukan|faisal'
+    yt: egJ-2TN1h8A
+    parts:
+    - [0.08, 3.16]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.1 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-wc-8:
+    match: 'businesses|straight|small|today'
+    yt: egJ-2TN1h8A
+    parts:
+    - [22.44, 24.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.5 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-wc-2:
+    match: 'officially|platform|payments|record'
+    yt: egJ-2TN1h8A
+    parts:
+    - [3.32, 6.04]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.7 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-wc-3:
+    match: 'siblings|winners|toukan|faisal'
+    yt: egJ-2TN1h8A
+    parts:
+    - [6.2, 9.54]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.3 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-wc-4:
+    match: 'started|friends|simple|phone'
+    yt: egJ-2TN1h8A
+    parts:
+    - [9.7, 12.64]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.9 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-wc-9:
+    match: 'worked|time'
+    yt: egJ-2TN1h8A
+    parts:
+    - [25.08, 27.84]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.8 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-wc-6:
+    match: 'siblings|winners|toukan|faisal'
+    yt: egJ-2TN1h8A
+    parts:
+    - [16.16, 19.34]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-wc-17:
+    match: 'officially|platform|payments|record'
+    yt: egJ-2TN1h8A
+    parts:
+    - [50.98, 53.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.5 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-wc-11:
+    match: 'transfers|sending|waiting|friend'
+    yt: egJ-2TN1h8A
+    parts:
+    - [30.98, 34.44]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.5 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-wc-7:
+    match: 'startups|already|before|sarah'
+    yt: egJ-2TN1h8A
+    parts:
+    - [19.5, 22.28]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.8 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-wc-10:
+    match: 'first|phone|kind'
+    yt: egJ-2TN1h8A
+    parts:
+    - [28.0, 30.82]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.8 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-wc-18:
+    match: 'startups|already|before|sarah'
+    yt: egJ-2TN1h8A
+    parts:
+    - [53.68, 56.98]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.3 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-wc-12:
+    match: 'transfers|sending|waiting|friend'
+    yt: egJ-2TN1h8A
+    parts:
+    - [34.6, 38.14]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.5 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-wc-5:
+    match: 'building|office|speed|bank'
+    yt: egJ-2TN1h8A
+    parts:
+    - [12.8, 16.0]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-wc-13:
+    match: 'building|office|speed|idea'
+    yt: egJ-2TN1h8A
+    parts:
+    - [38.3, 40.9]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-cr-1:
+    match: 'englishman|thirteen|charlie|wright'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [0.08, 3.25]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-cr-2:
+    match: 'worldwide|thousand|emirates|shops'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [3.41, 6.05]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-cr-23:
+    match: 'announcement|customers|million|fifteen'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [66.98, 69.49]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.5 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-cr-4:
+    match: 'plainly|failed|times|says'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [9.01, 11.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.5 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-cr-9:
+    match: 'attention|started|health'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [22.88, 25.39]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.5 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-cr-6:
+    match: 'something|going|gets|keep'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [14.45, 17.05]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-cr-22:
+    match: 'worldwide|thousand|emirates|shops'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [64.25, 66.82]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-cr-10:
+    match: 'reaction|winning|again|feel'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [25.55, 28.19]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-cr-19:
+    match: 'something|going|says|keep'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [54.35, 56.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-cr-24:
+    match: 'something|going|gets|keep'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [69.65, 72.19]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.5 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-cr-3:
+    match: 'reaction|winning|again|feel'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [6.21, 8.85]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-cr-12:
+    match: 'announcement|customers|million|fifteen'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [31.05, 33.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.7 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-cr-8:
+    match: 'announcement|customers|million|fifteen'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [20.01, 22.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.7 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-cr-14:
+    match: 'englishman|thirteen|charlie|wright'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [37.15, 40.79]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-cr-16:
+    match: 'businesses|reports|before|failed'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [44.35, 47.39]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.0 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-cr-15:
+    match: 'plainly|failed|times|says'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [40.95, 44.19]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-cr-17:
+    match: 'electrolyte|humantra|sugar|water'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [47.55, 50.79]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-cr-18:
+    match: 'business|factory|turned|health'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [50.95, 54.19]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-cr-11:
+    match: 'something|going|keep|gets'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [28.35, 30.89]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.5 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-cr-21:
+    match: 'announcement|customers|reached|fifteen'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [60.48, 64.09]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-cr-13:
+    match: 'businesses|reports|before|failed'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [33.88, 36.99]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.1 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-cr-25:
+    match: 'electrolyte|humantra|sugar|water'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [72.35, 75.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.0 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-id-1:
+    match: 'chocolate|remember|thought|coming'
+    yt: Ak_fJfFOGwU
+    parts:
+    - [0.08, 3.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-id-15:
+    match: 'memory|stays|says'
+    yt: Ak_fJfFOGwU
+    parts:
+    - [43.84, 46.12]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.3 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-id-5:
+    match: 'brothers|mother|single|raised'
+    yt: Ak_fJfFOGwU
+    parts:
+    - [11.52, 15.28]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.8 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-hm-7:
+    match: 'brothers|mother|raised|single'
+    yt: LOchfe1o2NE
+    parts:
+    - [19.41, 21.69]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.3 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-hm-16:
+    match: 'restaurants|fifteen|arabia|monaco'
+    yt: LOchfe1o2NE
+    parts:
+    - [48.25, 51.19]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.9 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-hm-17:
+    match: 'remembers|brothers|fifteen|grocery'
+    yt: LOchfe1o2NE
+    parts:
+    - [51.35, 54.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.4 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-id-2:
+    match: 'chocolate|remember|thought|coming'
+    yt: Ak_fJfFOGwU
+    parts:
+    - [3.48, 5.88]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.4 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-id-16:
+    match: 'restaurants|counted|america|europe'
+    yt: Ak_fJfFOGwU
+    parts:
+    - [46.28, 49.08]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.8 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-hm-18:
+    match: 'memory|stays|says'
+    yt: LOchfe1o2NE
+    parts:
+    - [54.88, 58.12]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-id-4:
+    match: 'chocolate|remember|thought|coming'
+    yt: Ak_fJfFOGwU
+    parts:
+    - [9.0, 11.36]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.4 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-id-3:
+    match: 'tottenham|london|north|chef'
+    yt: Ak_fJfFOGwU
+    parts:
+    - [6.04, 8.84]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.8 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-id-6:
+    match: 'chocolate|remember|thought|coming'
+    yt: Ak_fJfFOGwU
+    parts:
+    - [15.44, 18.8]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.4 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-id-9:
+    match: 'memory|stays|says'
+    yt: Ak_fJfFOGwU
+    parts:
+    - [24.68, 27.04]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.4 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-hm-8:
+    match: 'anybody|break|need|down'
+    yt: LOchfe1o2NE
+    parts:
+    - [21.85, 25.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.7 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-id-7:
+    match: 'remembers|brothers|fifteen|grocery'
+    yt: Ak_fJfFOGwU
+    parts:
+    - [18.96, 21.68]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.7 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-hm-6:
+    match: 'anybody|break|need|down'
+    yt: LOchfe1o2NE
+    parts:
+    - [16.78, 19.25]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.5 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-id-8:
+    match: 'remembers|brothers|fifteen|grocery'
+    yt: Ak_fJfFOGwU
+    parts:
+    - [21.84, 24.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.7 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-id-10:
+    match: 'brothers|mother|single|raised'
+    yt: Ak_fJfFOGwU
+    parts:
+    - [27.2, 30.6]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.4 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-hm-15:
+    match: 'restaurants|reported|spotted|himself'
+    yt: LOchfe1o2NE
+    parts:
+    - [45.58, 48.09]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.5 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-id-11:
+    match: 'remembers|brothers|grocery|fifteen'
+    yt: Ak_fJfFOGwU
+    parts:
+    - [30.76, 34.6]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.8 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-id-19:
+    match: 'anybody|break|need|says'
+    yt: Ak_fJfFOGwU
+    parts:
+    - [55.88, 58.44]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-id-12:
+    match: 'carine|after|named|wife'
+    yt: Ak_fJfFOGwU
+    parts:
+    - [34.76, 37.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-id-17:
+    match: 'restaurants|fifteen|arabia|monaco'
+    yt: Ak_fJfFOGwU
+    parts:
+    - [49.24, 52.28]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.0 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ns2-6:
+    match: 'bigger|faster|serves|person'
+    yt: mjaI6CitBiI
+    parts:
+    - [14.41, 16.65]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ns2-7:
+    match: 'remembers|everyone|elephant|white'
+    yt: mjaI6CitBiI
+    parts:
+    - [16.81, 20.02]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ns2-19:
+    match: 'mohammed|credits|biggest|lesson'
+    yt: mjaI6CitBiI
+    parts:
+    - [55.98, 58.79]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.8 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ns2-1:
+    match: 'through|towers|joined|middle'
+    yt: mjaI6CitBiI
+    parts:
+    - [0.08, 3.35]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.3 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ns2-2:
+    match: 'remembers|everyone|elephant|white'
+    yt: mjaI6CitBiI
+    parts:
+    - [3.51, 6.49]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.0 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ns2-5:
+    match: 'bigger|serves|person|faster'
+    yt: mjaI6CitBiI
+    parts:
+    - [11.98, 14.25]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.3 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ns2-8:
+    match: 'mohammed|credits|biggest|lesson'
+    yt: mjaI6CitBiI
+    parts:
+    - [20.18, 23.22]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.0 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ns2-3:
+    match: 'bigger|serves|person|faster'
+    yt: mjaI6CitBiI
+    parts:
+    - [6.65, 9.19]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.5 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ns2-4:
+    match: 'bigger|serves|person|faster'
+    yt: mjaI6CitBiI
+    parts:
+    - [9.35, 11.82]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.5 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ns2-9:
+    match: 'bigger|faster|serves|person'
+    yt: mjaI6CitBiI
+    parts:
+    - [23.38, 26.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.9 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ns2-10:
+    match: 'mohammed|credits|biggest|lesson'
+    yt: mjaI6CitBiI
+    parts:
+    - [26.48, 29.15]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.7 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ns2-16:
+    match: 'finished|hadid|zaha|live'
+    yt: mjaI6CitBiI
+    parts:
+    - [45.78, 48.82]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.0 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ns2-11:
+    match: 'construction|twenty|ground|metres'
+    yt: mjaI6CitBiI
+    parts:
+    - [29.31, 32.59]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.3 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ns2-15:
+    match: 'finished|hadid|zaha|live'
+    yt: mjaI6CitBiI
+    parts:
+    - [42.38, 45.62]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ns2-12:
+    match: 'construction|twenty|ground|metres'
+    yt: mjaI6CitBiI
+    parts:
+    - [32.75, 35.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ns2-14:
+    match: 'built'
+    yt: mjaI6CitBiI
+    parts:
+    - [38.98, 42.22]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ns2-13:
+    match: 'mohammed|credits|biggest|lesson'
+    yt: mjaI6CitBiI
+    parts:
+    - [36.08, 38.82]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.7 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ns2-17:
+    match: 'architect|building|designed|hardest'
+    yt: mjaI6CitBiI
+    parts:
+    - [48.98, 52.62]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ns2-18:
+    match: 'bigger|faster|serves|person'
+    yt: mjaI6CitBiI
+    parts:
+    - [52.78, 55.82]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.0 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mk-1:
+    match: 'snowboards|company|almost|making'
+    yt: kN2ef32cYz4
+    parts:
+    - [0.08, 3.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mk-4:
+    match: 'quality|khalifa|company|behind'
+    yt: kN2ef32cYz4
+    parts:
+    - [10.41, 13.15]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.7 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ec-4:
+    match: 'company|quality|khalifa|behind'
+    yt: Wkdw0nvoW4M
+    parts:
+    - [10.25, 13.85]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 3.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mk-2:
+    match: 'biggest|reinier|sports|makers'
+    yt: kN2ef32cYz4
+    parts:
+    - [3.88, 6.85]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.0 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mk-11:
+    match: 'ships|world'
+    yt: kN2ef32cYz4
+    parts:
+    - [30.18, 32.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.3 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mk-5:
+    match: 'biggest|reinier|sports|makers'
+    yt: kN2ef32cYz4
+    parts:
+    - [13.31, 16.35]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.0 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ec-13:
+    match: 'already|strange|indoor|slope'
+    yt: Wkdw0nvoW4M
+    parts:
+    - [40.95, 44.25]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 3.3 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ec-3:
+    match: 'names|came'
+    yt: Wkdw0nvoW4M
+    parts:
+    - [7.45, 10.09]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 2.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mk-7:
+    match: 'stage|award|each|same'
+    yt: kN2ef32cYz4
+    parts:
+    - [18.98, 21.39]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.4 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mk-9:
+    match: 'already|strange|indoor|slope'
+    yt: kN2ef32cYz4
+    parts:
+    - [24.18, 26.99]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.8 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mk-8:
+    match: 'khalifa|company|quality|behind'
+    yt: kN2ef32cYz4
+    parts:
+    - [21.55, 24.02]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.5 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mk-10:
+    match: 'already|strange|indoor|slope'
+    yt: kN2ef32cYz4
+    parts:
+    - [27.15, 30.02]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.9 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mk-14:
+    match: 'delivers|online|ounass|luxury'
+    yt: kN2ef32cYz4
+    parts:
+    - [37.85, 40.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.5 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ec-10:
+    match: 'aviation|mohammed|building|sheikh'
+    yt: Wkdw0nvoW4M
+    parts:
+    - [30.91, 33.79]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 2.9 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ec-1:
+    match: 'award|stage|same|each'
+    yt: Wkdw0nvoW4M
+    parts:
+    - [0.08, 3.89]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 3.8 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mk-16:
+    match: 'names|came'
+    yt: kN2ef32cYz4
+    parts:
+    - [43.11, 46.35]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ec-5:
+    match: 'delivers|luxury|ounass|online'
+    yt: Wkdw0nvoW4M
+    parts:
+    - [14.01, 17.02]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 3.0 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ec-2:
+    match: 'award|stage|same|each'
+    yt: Wkdw0nvoW4M
+    parts:
+    - [4.05, 7.29]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ec-9:
+    match: 'aviation|mohammed|building|sheikh'
+    yt: Wkdw0nvoW4M
+    parts:
+    - [27.61, 30.75]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 3.1 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-bl-1:
+    match: 'business|surprise|winner|here'
+    yt: qkNR6ArESfc
+    parts:
+    - [0.08, 2.85]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 2.8 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-bl-11:
+    match: 'business|surprise|winner|here'
+    yt: qkNR6ArESfc
+    parts:
+    - [58.08, 60.95]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 2.9 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-tx-11:
+    match: 'drives|behind|wheel'
+    yt: a8OPtVeR3C0
+    parts:
+    - [33.38, 36.84]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.5 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-bl-3:
+    match: 'officially|average|builds|global'
+    yt: qkNR6ArESfc
+    parts:
+    - [5.88, 8.85]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 3.0 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-tx-6:
+    match: 'officially|average|builds|global'
+    yt: a8OPtVeR3C0
+    parts:
+    - [16.88, 19.94]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.1 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-bl-5:
+    match: 'checking|himself|metro|speed'
+    yt: qkNR6ArESfc
+    parts:
+    - [28.65, 32.15]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 3.5 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-bl-4:
+    match: 'surprise|getting|answer|closer'
+    yt: qkNR6ArESfc
+    parts:
+    - [9.01, 12.25]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-tx-7:
+    match: 'checking|himself|speed|metro'
+    yt: a8OPtVeR3C0
+    parts:
+    - [20.1, 23.02]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.9 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-bl-7:
+    match: 'stepped|inside|walked|train'
+    yt: qkNR6ArESfc
+    parts:
+    - [35.71, 38.52]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 2.8 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-bl-9:
+    match: 'drives|behind|wheel'
+    yt: qkNR6ArESfc
+    parts:
+    - [42.08, 45.22]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 3.1 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-bl-8:
+    match: 'stepped|inside|walked|model'
+    yt: qkNR6ArESfc
+    parts:
+    - [38.68, 41.92]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-tx-18:
+    match: 'driverless|launched|taxis|roads'
+    yt: a8OPtVeR3C0
+    parts:
+    - [57.4, 60.5]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.1 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-bl-6:
+    match: 'surprise|getting|answer|closer'
+    yt: qkNR6ArESfc
+    parts:
+    - [32.31, 35.55]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-bl-10:
+    match: 'driverless|launched|taxis|roads'
+    yt: qkNR6ArESfc
+    parts:
+    - [45.38, 48.55]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-bl-12:
+    match: 'business|winner'
+    yt: qkNR6ArESfc
+    parts:
+    - [61.11, 64.72]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 3.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-tx-1:
+    match: 'authority|transport|roads'
+    yt: a8OPtVeR3C0
+    parts:
+    - [0.08, 3.84]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.8 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-tx-15:
+    match: 'passport|simplest|project|airport'
+    yt: a8OPtVeR3C0
+    parts:
+    - [47.2, 50.44]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-bg-2:
+    match: 'speed|does|much|care'
+    yt: sSLT_iAexHQ
+    parts:
+    - [2.95, 5.79]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 2.8 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-e2-1:
+    match: 'speed|does|much|care'
+    yt: xXmvmJDL44E
+    parts:
+    - [0.08, 2.62]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.5 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-bg-1:
+    match: 'winner|thing|same|wait'
+    yt: sSLT_iAexHQ
+    parts:
+    - [0.08, 2.79]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 2.7 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-bg-4:
+    match: 'mohammed|sheikh|simple|father'
+    yt: sSLT_iAexHQ
+    parts:
+    - [8.55, 11.25]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 2.7 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-bg-6:
+    match: 'winner|thing|wait|list'
+    yt: sSLT_iAexHQ
+    parts:
+    - [14.21, 16.82]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 2.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-bg-3:
+    match: 'mohammed|sheikh|simple|father'
+    yt: sSLT_iAexHQ
+    parts:
+    - [5.95, 8.39]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 2.4 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-bg-5:
+    match: 'winner|thing|wait|list'
+    yt: sSLT_iAexHQ
+    parts:
+    - [11.41, 14.05]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 2.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-bg-8:
+    match: 'mohammed|sheikh|simple|father'
+    yt: sSLT_iAexHQ
+    parts:
+    - [19.88, 22.49]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 2.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-bg-13:
+    match: 'speed|much|does|care'
+    yt: sSLT_iAexHQ
+    parts:
+    - [35.31, 38.55]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-e2-9:
+    match: 'mohammed|sheikh|simple|father'
+    yt: xXmvmJDL44E
+    parts:
+    - [24.15, 27.25]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.1 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-e2-2:
+    match: 'executive|approved|projects|council'
+    yt: xXmvmJDL44E
+    parts:
+    - [2.78, 5.42]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-bg-7:
+    match: 'winner|thing|same|list'
+    yt: sSLT_iAexHQ
+    parts:
+    - [16.98, 19.72]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 2.7 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-bg-10:
+    match: 'executive|approved|projects|council'
+    yt: sSLT_iAexHQ
+    parts:
+    - [26.45, 29.12]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 2.7 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-bg-9:
+    match: 'speed|much|does|care'
+    yt: sSLT_iAexHQ
+    parts:
+    - [22.65, 26.29]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 3.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-e2-8:
+    match: 'officials|signing|around|plans'
+    yt: xXmvmJDL44E
+    parts:
+    - [21.21, 23.99]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.8 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ns-1:
+    match: 'surprised|comments|thirteen|stories'
+    yt: DUoUzhegTTg
+    parts:
+    - [5.14, 7.4]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.3 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ns-2:
+    match: 'surprised|comments|thirteen|stories'
+    yt: DUoUzhegTTg
+    parts:
+    - [7.56, 9.8]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ns-3:
+    match: 'companies|founders|visited|brand'
+    yt: DUoUzhegTTg
+    parts:
+    - [9.96, 13.18]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ns-13:
+    match: 'startups|thousand|members|hundred'
+    yt: DUoUzhegTTg
+    parts:
+    - [38.54, 41.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ns-4:
+    match: 'part'
+    yt: DUoUzhegTTg
+    parts:
+    - [13.34, 16.8]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.5 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ns-7:
+    match: 'thirteen|failing|started|kitchen'
+    yt: DUoUzhegTTg
+    parts:
+    - [22.48, 24.8]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.3 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ns-8:
+    match: 'surprised|comments|thirteen|stories'
+    yt: DUoUzhegTTg
+    parts:
+    - [24.96, 27.24]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.3 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ns-9:
+    match: 'companies|founders|visited|brand'
+    yt: DUoUzhegTTg
+    parts:
+    - [27.4, 29.82]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.4 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ns-10:
+    match: 'companies|founders|visited|brand'
+    yt: DUoUzhegTTg
+    parts:
+    - [29.98, 33.2]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ns-12:
+    match: 'november|coming|award|back'
+    yt: DUoUzhegTTg
+    parts:
+    - [35.98, 38.38]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.4 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-m2-12:
+    match: 'something|going|keep|gets'
+    yt: nIwdzh-vMoU
+    parts:
+    - [32.28, 34.56]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.3 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-st-4:
+    match: 'organisers|beginnings|winners|started'
+    yt: knUPzSPdz_0
+    parts:
+    - [10.08, 12.79]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.7 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-m2-4:
+    match: 'worldwide|emirates|thousand|shops'
+    yt: nIwdzh-vMoU
+    parts:
+    - [9.52, 12.28]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.8 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-st-1:
+    match: 'startups|thousand|members|hundred'
+    yt: knUPzSPdz_0
+    parts:
+    - [0.08, 3.12]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.0 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-st-6:
+    match: 'thirteen|failing|started|kitchen'
+    yt: knUPzSPdz_0
+    parts:
+    - [15.58, 17.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.3 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-st-2:
+    match: 'startups|thousand|members|hundred'
+    yt: knUPzSPdz_0
+    parts:
+    - [3.28, 6.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-st-10:
+    match: 'thirteen|failing|started|kitchen'
+    yt: knUPzSPdz_0
+    parts:
+    - [27.98, 30.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.7 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ns-5:
+    match: 'subscribe|because|moving|keeps'
+    yt: DUoUzhegTTg
+    parts:
+    - [16.96, 19.22]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.3 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ns-14:
+    match: 'subscribe|because|moving|keeps'
+    yt: DUoUzhegTTg
+    parts:
+    - [41.88, 44.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.4 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-bg-11:
+    match: 'winner|thing|same|list'
+    yt: sSLT_iAexHQ
+    parts:
+    - [29.28, 32.12]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 2.8 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-gp-5:
+    match: 'almost|london|money|chef'
+    yt: H2JDvCmwkHM
+    parts:
+    - [13.78, 16.82]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.0 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-gp-12:
+    match: 'worked|simple|before|failed'
+    yt: H2JDvCmwkHM
+    parts:
+    - [34.91, 38.15]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mj-16:
+    match: 'organisers|together|ceremony|whole'
+    yt: DZjXEUh1YNE
+    parts:
+    - [48.88, 52.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.8 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mj-18:
+    match: 'organisers|together|ceremony|whole'
+    yt: DZjXEUh1YNE
+    parts:
+    - [56.61, 59.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.3 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-gp-1:
+    match: 'itself|award|fast|like'
+    yt: H2JDvCmwkHM
+    parts:
+    - [0.08, 3.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-gp-2:
+    match: 'itself|award|fast|like'
+    yt: H2JDvCmwkHM
+    parts:
+    - [3.48, 7.15]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.7 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-gp-9:
+    match: 'officially|winners|quality|judged'
+    yt: H2JDvCmwkHM
+    parts:
+    - [25.15, 28.89]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.7 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-gp-13:
+    match: 'officially|winners|quality|judged'
+    yt: H2JDvCmwkHM
+    parts:
+    - [38.31, 41.55]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mu-13:
+    match: 'chocolate|shelves|version|lindt'
+    yt: oVmIQRKILKQ
+    parts:
+    - [34.84, 37.52]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: dubai-it story, 2.7 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-mu-15:
+    match: 'officially|business|turned|global'
+    yt: oVmIQRKILKQ
+    parts:
+    - [40.32, 43.04]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: dubai-it story, 2.7 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-jp-23:
+    match: 'celebrate|exactly|wanted|story'
+    yt: LId3EzrvJYg
+    parts:
+    - [64.48, 67.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-jp-15:
+    match: 'chocolate|created|after|whole'
+    yt: LId3EzrvJYg
+    parts:
+    - [39.81, 42.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.1 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-jp-20:
+    match: 'chocolate|start'
+    yt: LId3EzrvJYg
+    parts:
+    - [55.35, 57.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-jp-7:
+    match: 'celebrate|exactly|wanted|story'
+    yt: LId3EzrvJYg
+    parts:
+    - [16.61, 19.05]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.4 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-wc-15:
+    match: 'businesses|straight|phone|small'
+    yt: egJ-2TN1h8A
+    parts:
+    - [44.1, 47.82]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.7 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-cr-20:
+    match: 'plainly|failed|times|says'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [57.08, 60.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-id-14:
+    match: 'memory|stays|says'
+    yt: Ak_fJfFOGwU
+    parts:
+    - [40.24, 43.68]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.4 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-id-13:
+    match: 'restaurants|counted|america|europe'
+    yt: Ak_fJfFOGwU
+    parts:
+    - [37.48, 40.08]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-id-18:
+    match: 'carine|after|named|wife'
+    yt: Ak_fJfFOGwU
+    parts:
+    - [52.44, 55.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.3 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-hm-1:
+    match: 'restaurants|reported|himself|spotted'
+    yt: LOchfe1o2NE
+    parts:
+    - [0.08, 2.69]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.6 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-hm-2:
+    match: 'restaurants|reported|himself|spotted'
+    yt: LOchfe1o2NE
+    parts:
+    - [2.85, 6.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.7 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-hm-3:
+    match: 'restaurants|reported|himself|spotted'
+    yt: LOchfe1o2NE
+    parts:
+    - [6.68, 9.35]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.7 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-hm-4:
+    match: 'gazelle|simple|lion|rule'
+    yt: LOchfe1o2NE
+    parts:
+    - [9.51, 13.22]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.7 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-hm-5:
+    match: 'anybody|break|need|says'
+    yt: LOchfe1o2NE
+    parts:
+    - [13.38, 16.62]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-hm-9:
+    match: 'anybody|break|need|down'
+    yt: LOchfe1o2NE
+    parts:
+    - [25.68, 28.39]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.7 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ec-6:
+    match: 'emirates|changing|whole|bank'
+    yt: Wkdw0nvoW4M
+    parts:
+    - [17.18, 20.52]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 3.3 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ec-7:
+    match: 'emirates|changing|whole|bank'
+    yt: Wkdw0nvoW4M
+    parts:
+    - [20.68, 23.92]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ec-8:
+    match: 'building|sulayem|trade|ahmed'
+    yt: Wkdw0nvoW4M
+    parts:
+    - [24.08, 27.45]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 3.4 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ec-11:
+    match: 'building|aviation|mohammed|sheikh'
+    yt: Wkdw0nvoW4M
+    parts:
+    - [33.95, 37.19]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-tx-4:
+    match: 'officially|average|global|builds'
+    yt: a8OPtVeR3C0
+    parts:
+    - [10.08, 13.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-tx-5:
+    match: 'checking|himself|metro|speed'
+    yt: a8OPtVeR3C0
+    parts:
+    - [13.48, 16.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-tx-8:
+    match: 'passport|simplest|airport|project'
+    yt: a8OPtVeR3C0
+    parts:
+    - [23.18, 26.42]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-tx-3:
+    match: 'driverless|launched|taxis|roads'
+    yt: a8OPtVeR3C0
+    parts:
+    - [6.68, 9.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-tx-9:
+    match: 'passport|simplest|airport|project'
+    yt: a8OPtVeR3C0
+    parts:
+    - [26.58, 29.82]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-tx-10:
+    match: 'drives|behind|wheel'
+    yt: a8OPtVeR3C0
+    parts:
+    - [29.98, 33.22]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-tx-12:
+    match: 'simplest|passport|airport|project'
+    yt: a8OPtVeR3C0
+    parts:
+    - [37.0, 40.24]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-tx-13:
+    match: 'simplest|passport|airport|project'
+    yt: a8OPtVeR3C0
+    parts:
+    - [40.4, 43.64]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-tx-14:
+    match: 'simplest|passport|airport|project'
+    yt: a8OPtVeR3C0
+    parts:
+    - [43.8, 47.04]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-bg-12:
+    match: 'winner|thing|same|list'
+    yt: sSLT_iAexHQ
+    parts:
+    - [32.28, 35.15]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: dubai-it story, 2.9 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-e2-10:
+    match: 'mohammed|sheikh|simple|father'
+    yt: xXmvmJDL44E
+    parts:
+    - [27.41, 30.59]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-e2-4:
+    match: 'mohammed|simple|sheikh|father'
+    yt: xXmvmJDL44E
+    parts:
+    - [8.28, 11.45]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-e2-11:
+    match: 'generations|excellence|through|passed'
+    yt: xXmvmJDL44E
+    parts:
+    - [30.75, 34.19]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.4 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-e2-5:
+    match: 'generations|excellence|through|passed'
+    yt: xXmvmJDL44E
+    parts:
+    - [11.61, 15.02]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.4 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-e2-12:
+    match: 'executive|projects|approved|dirhams'
+    yt: xXmvmJDL44E
+    parts:
+    - [34.35, 37.82]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.5 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-e2-6:
+    match: 'executive|projects|approved|dirhams'
+    yt: xXmvmJDL44E
+    parts:
+    - [15.18, 18.42]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-e2-13:
+    match: 'mohammed|sheikh|simple|father'
+    yt: xXmvmJDL44E
+    parts:
+    - [37.98, 41.22]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-st-3:
+    match: 'beginnings|organisers|winners|started'
+    yt: knUPzSPdz_0
+    parts:
+    - [6.68, 9.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-st-5:
+    match: 'november|coming|award|back'
+    yt: knUPzSPdz_0
+    parts:
+    - [12.95, 15.42]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.5 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-st-8:
+    match: 'someone|kitchen|winner|right'
+    yt: knUPzSPdz_0
+    parts:
+    - [20.88, 24.35]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.5 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-st-13:
+    match: 'thirteen|failing|started|kitchen'
+    yt: knUPzSPdz_0
+    parts:
+    - [36.88, 39.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.0 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-st-9:
+    match: 'subscribe|because|moving|keeps'
+    yt: knUPzSPdz_0
+    parts:
+    - [24.51, 27.82]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.3 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-ns-6:
+    match: 'subscribe|because|moving|keeps'
+    yt: DUoUzhegTTg
+    parts:
+    - [19.38, 22.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 2.9 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-st-12:
+    match: 'beginnings|organisers|winners|started'
+    yt: knUPzSPdz_0
+    parts:
+    - [33.75, 36.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.0 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-st-14:
+    match: 'subscribe|because|moving|keeps'
+    yt: knUPzSPdz_0
+    parts:
+    - [40.08, 43.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.2 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)
+  di-st-17:
+    match: 'subscribe|because|moving|keeps'
+    yt: knUPzSPdz_0
+    parts:
+    - [49.48, 52.89]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai-it story, 3.4 s, scan cut (work/s5/scan.py), logos cropped, by Rocky 2026-11-25
+    credit: Dubai Media Office (official YouTube channel)

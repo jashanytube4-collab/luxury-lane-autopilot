@@ -1,0 +1,587 @@
+# Story 5 'dubai-it' (keepbusy 2026-11-25): Dubai-it Award winners (Dubai chocolate/Fix, Ziina, Humantra, Izu Ani,
+# Built by work/s4/build.py - edit there, not here.
+id: dubai-it
+title: How Did a Pregnancy Craving Win Fazza's New Dubai Award? (The Dubai Chocolate Story)
+thumbnail:
+  text: DUBAI CHOCOLATE?
+  tag: FAZZA'S NEW AWARD
+  scene: clip:di-st-17@1.0
+mood: epic
+commons: false
+footage: .
+ready: true
+description: 'Prince Hamdan, Crown Prince of Dubai, honoured the 13 winners of the first Dubai-it Award, for people and teams who turn ideas into results fast: the home kitchen behind the viral Dubai chocolate
+  (Fix Dessert Chocolatier), the Ziina payments app, Humantra, chef Izu Ani, Omniyat''s The Opus, SWS boards, Emaar, Emirates NBD, DMCC, Ounass, Dubai''s roads authority and more, plus his visit to Dubai
+  Founders HQ. Built from official Dubai Media Office videos and news reports (Gulf News/WAM, Khaleej Times, Emirates 24/7, Arabian Business, Entrepreneur Middle East). Figures are as officially stated.
+  Stock footage is for atmosphere only and does not show the people named.'
+tags:
+- Sheikh Hamdan
+- Dubai-it Award
+- Dubai chocolate
+- Fix chocolate
+- Fazza
+- Crown Prince of Dubai
+- Ziina
+- Izu Ani
+- The Opus Dubai
+- Prince Hamdan
+- Dubai success stories
+sections:
+- beats:
+  - say: How did one pregnant woman's craving end up on Prince Hamdan's award stage? Stay to the end for the answer.
+    show:
+    - clip:di-aw-16
+    - clip:di-aw-17
+    - clip:di-aw-14
+    sfx: impact
+  - say: She wanted one sweet taste she could not find anywhere in Dubai.
+    show:
+    - clip:di-mj-11
+    - clip:di-mj-14
+  - say: So she made it herself, at home.
+    show:
+    - clip:di-mj-17
+    - clip:di-mj-7
+  - say: Today, the whole world calls it Dubai chocolate.
+    show:
+    - clip:di-mj-15
+    - clip:di-aw-12
+  - say: And now Prince Hamdan has named her company a winner of his brand new award.
+    show:
+    - clip:di-aw-15
+    - clip:di-aw-13
+    - clip:di-gp-6
+  - say: It is called Dubai-it. There were thirteen winners.
+    show:
+    - clip:di-aw-2
+    - clip:di-mj-6
+    sfx: whoosh
+  - say: A chef who grew up with almost no money in London.
+    show:
+    - clip:di-gp-15
+    - clip:di-gp-5
+  - say: A man who says he failed again and again, before one simple drink worked.
+    show:
+    - clip:di-gp-12
+    - clip:di-gp-4
+    - clip:di-gp-14
+  - say: A tower that everyone said would never be built.
+    show:
+    - clip:di-aw-6
+    - clip:di-aw-3
+    fx: flash
+  - say: 'Also on the list: a bank, a metro builder, a luxury shop, and even the airport passport team.'
+    show:
+    - clip:di-aw-7
+    - clip:di-aw-11
+    - sb-10650841
+  - say: And the last part of this story could one day be about you.
+    show:
+    - clip:di-mj-1
+    - clip:di-aw-10
+    sfx: impact
+  - say: Here is every story, and what is really true.
+    show:
+    - clip:di-mj-3
+    - clip:di-gp-7
+  - say: The winners were honoured in a bright white hall, with Prince Hamdan at the front.
+    show:
+    - clip:di-gp-10
+    - clip:di-mj-9
+    - clip:di-aw-4
+  - say: More than one thousand people and companies were nominated.
+    show:
+    - clip:di-mj-12
+    - clip:di-mj-13
+  - say: The organisers say the whole ceremony was put together in about one month.
+    show:
+    - clip:di-mj-16
+    - clip:di-mj-18
+  - say: Fast. Just like the award itself.
+    show:
+    - clip:di-gp-1
+    - clip:di-gp-2
+    sfx: whoosh
+  - say: Because this award is not about who is the biggest. It is about who gets things done.
+    show:
+    - clip:di-gp-3
+    - clip:di-mj-2
+    - clip:di-gp-8
+    fx: flash
+  - say: Officially, the winners were judged on speed, quality, impact, and how much they can still grow.
+    show:
+    - clip:di-gp-9
+    - clip:di-gp-11
+    - clip:di-gp-13
+  - say: One by one, Prince Hamdan handed each winner the award.
+    show:
+    - clip:di-aw-18
+    - clip:di-aw-19
+    - clip:di-aw-5
+  - say: He said his father taught them that the true value of ideas lies in turning them into reality.
+    show:
+    - clip:di-mj-4
+    - clip:di-aw-8
+    - clip:di-mj-10
+    - clip:di-aw-1
+- beats:
+  - say: So let's start with the chocolate.
+    show:
+    - clip:di-jp-8
+    - clip:di-jp-20
+    sfx: impact
+  - say: Sarah Hamouda was pregnant at home, and she was craving knafeh.
+    show:
+    - clip:di-jp-1
+    - sb-11124789
+  - say: 'That is a famous Arab food: crispy pastry threads, soft cheese and sweet syrup.'
+    show:
+    - clip:di-jp-11
+    - sb-359045739
+    - sb-351862807
+  - say: She wanted that same taste in a chocolate bar she could hold in her hand.
+    show:
+    - clip:di-jp-12
+    - sb-348449232
+    - sb-348447759
+    fx: flash
+  - say: So she and her husband, Yezen Alani, made one, right there in their kitchen.
+    show:
+    - clip:di-jp-10
+    - clip:di-jp-14
+    - sb-352994328
+  - say: Milk chocolate, pistachio cream, and crunchy kataifi pastry, a classic Arab food.
+    show:
+    - clip:di-jp-16
+    - sb-355032144
+    - sb-5946708
+    sfx: whoosh
+  - say: Her husband came up with the name. Can't Get Knafeh of It.
+    show:
+    - clip:di-jp-17
+    - clip:di-jp-18
+  - say: Their small company was called Fix.
+    show:
+    - clip:di-jp-3
+    - clip:di-jp-21
+  - say: And at first? Almost nobody bought it.
+    show:
+    - clip:di-jp-22
+    - clip:di-mu-1
+  - say: By one account, their little kitchen was barely selling one bar a week.
+    show:
+    - clip:di-mu-2
+    - clip:di-mu-4
+    - clip:di-mu-16
+  - say: Then one food creator filmed herself tasting it, and posted it on TikTok.
+    show:
+    - clip:di-mu-3
+    - sb-354985879
+    sfx: impact
+  - say: By one report, that video got close to seven million likes on social media.
+    show:
+    - clip:di-mu-5
+    - sb-354636279
+    fx: flash
+  - say: In Dubai, the daily batches sold out within minutes.
+    show:
+    - clip:di-mu-6
+    - sb-10943038
+  - say: Suddenly, people all over the world wanted the chocolate bar from Dubai.
+    show:
+    - clip:di-mu-7
+    - clip:di-mu-8
+    - sb-346857149
+  - say: Shops everywhere started selling copies.
+    show:
+    - sb-358810464
+  - say: Deliveroo said it became the most ordered item on its app in the whole world.
+    show:
+    - clip:di-mu-9
+    - clip:di-mu-10
+    - sb-352218077
+    sfx: whoosh
+  - say: Even the Swiss chocolate giant Lindt made its own version, and it flew off the shelves in a day.
+    show:
+    - clip:di-mu-12
+    - clip:di-mu-13
+    - sb-354311349
+  - say: Officially, the award says Fix turned a home-based idea into a global business.
+    show:
+    - clip:di-mu-14
+    - clip:di-mu-15
+    - sb-351858649
+  - say: It created a whole new kind of chocolate, named after one city.
+    show:
+    - clip:di-jp-9
+    - clip:di-jp-13
+    - sb-358097672
+  - say: That is exactly the kind of story Prince Hamdan wanted to celebrate.
+    show:
+    - clip:di-jp-23
+    - clip:di-jp-19
+    - clip:di-jp-2
+    sfx: whoosh
+    fx: flash
+- beats:
+  - say: The next winners are three siblings. Faisal, Sarah and Talal Toukan.
+    show:
+    - clip:di-wc-3
+    - clip:di-wc-6
+    - clip:di-wc-1
+  - say: They started Ziina as a simple phone app, to send money to your friends.
+    show:
+    - clip:di-wc-4
+    - sb-10923371
+    - sb-354305456
+  - say: Sending money to a friend used to mean bank transfers, forms and waiting. With Ziina, it takes a few taps.
+    show:
+    - clip:di-wc-11
+    - clip:di-wc-12
+    - sb-354861262
+  - say: It was the first phone app of its kind in the UAE.
+    show:
+    - clip:di-wc-10
+    - sb-348616797
+    - sb-348708463
+    sfx: whoosh
+  - say: Sarah had already seen startups fail before.
+    show:
+    - clip:di-wc-18
+    - clip:di-wc-7
+  - say: This time, it worked.
+    show:
+    - clip:di-wc-9
+  - say: Officially, Ziina grew into a full platform for money and payments, in record time.
+    show:
+    - clip:di-wc-2
+    - clip:di-wc-17
+    - sb-358724835
+    - sb-354250761
+  - say: Today, small businesses in Dubai use it to get paid fast, straight on the phone.
+    show:
+    - clip:di-wc-15
+    - sb-354266131
+    fx: flash
+  - say: No big office. No old bank building. Just an idea, and speed.
+    show:
+    - clip:di-wc-5
+    - sb-358189389
+    sfx: impact
+- beats:
+  - say: Then there is Charlie Wright, an Englishman who has lived in this city for about thirteen years.
+    show:
+    - clip:di-cr-1
+    - clip:di-cr-14
+    - sb-354774292
+  - say: He says it plainly. I've failed a load of times.
+    show:
+    - clip:di-cr-20
+    - clip:di-cr-15
+  - say: Reports say two of his businesses failed before this one.
+    show:
+    - clip:di-cr-13
+    - clip:di-cr-16
+  - say: Then he started to pay attention to his own health.
+    show:
+    - clip:di-cr-9
+    - sb-354218494
+  - say: And he built Humantra, a sugar-free electrolyte mix that you pour into water.
+    show:
+    - clip:di-cr-25
+    - clip:di-cr-17
+    - sb-347405497
+    sfx: whoosh
+  - say: No fancy factory. A health habit, turned into a business.
+    show:
+    - clip:di-cr-18
+    - sb-10961095
+  - say: The award announcement says it reached more than two million customers in just fifteen months.
+    show:
+    - clip:di-cr-8
+    - clip:di-cr-23
+    - clip:di-cr-12
+    fx: flash
+  - say: In ten markets around the world.
+    show:
+    - sb-355476235
+  - say: Emirates 24/7 says it is now sold in more than two thousand shops worldwide.
+    show:
+    - clip:di-cr-2
+    - sb-352785022
+    - sb-354733909
+  - say: His reaction to winning? I feel like it's day one all over again.
+    show:
+    - clip:di-cr-10
+    - clip:di-cr-3
+    sfx: impact
+  - say: There's something about Dubai, he says, that gets you to keep on going.
+    show:
+    - clip:di-cr-6
+    - clip:di-cr-24
+    - clip:di-cr-11
+- beats:
+  - say: Remember the chocolate from the start? Hold that thought, the answer is coming up.
+    show:
+    - clip:di-id-1
+    - clip:di-id-2
+    - clip:di-id-4
+  - say: Chef Izu Ani grew up in Tottenham, in north London.
+    show:
+    - clip:di-id-3
+    - sb-6158011
+  - say: He was raised by a single mother, with four brothers.
+    show:
+    - clip:di-id-5
+    - clip:di-id-10
+  - say: He started working in kitchens at just thirteen.
+    show:
+    - sb-353912798
+    sfx: whoosh
+    fx: flash
+  - say: He still remembers the week one of his brothers lost the fifteen pounds of grocery money their mother gave them.
+    show:
+    - clip:di-hm-17
+    - sb-352917988
+  - say: That memory stays with me, he says.
+    show:
+    - clip:di-hm-18
+    - clip:di-id-9
+    - clip:di-id-15
+  - say: From a boy who counted every pound, to restaurants from the Gulf to Europe and America.
+    show:
+    - clip:di-id-13
+    - clip:di-id-16
+    - sb-349203670
+  - say: Today he has more than fifteen restaurants, in Dubai, Abu Dhabi, Saudi Arabia, and even Monaco.
+    show:
+    - clip:di-hm-16
+    - clip:di-id-17
+    - sb-355182841
+    sfx: whoosh
+  - say: He named one of them, Carine, after his wife.
+    show:
+    - clip:di-id-18
+    - clip:di-id-12
+  - say: And Gulf News has reported that Prince Hamdan himself has been spotted at his restaurants.
+    show:
+    - clip:di-ns-5
+    - sb-358968146
+    - clip:di-hm-1
+  - say: His rule is simple. Be the fast gazelle, not the lion.
+    show:
+    - clip:di-hm-4
+    - sb-354534776
+    fx: flash
+  - say: I don't need to break down anybody to do that, he says.
+    show:
+    - clip:di-hm-5
+    - clip:di-id-19
+    sfx: whoosh
+- beats:
+  - say: Mahdi Amjad builds towers.
+    show:
+    - sb-11019421
+  - say: His hardest building was The Opus, designed by the famous architect Zaha Hadid.
+    show:
+    - clip:di-ns2-17
+    - sb-11019895
+  - say: Two towers joined like a giant glass cube, with a hole right through the middle.
+    show:
+    - clip:di-ns2-1
+    - sb-349101760
+  - say: Everyone said to me, Mahdi, this is a white elephant. It will never be built, he remembers.
+    show:
+    - clip:di-ns2-7
+    - clip:di-ns2-2
+    - sb-355030856
+  - say: To make it stand, his construction team dug twenty-six metres down, and built six floors under the ground.
+    show:
+    - clip:di-ns2-12
+    - clip:di-ns2-11
+    - sb-349220622
+    sfx: impact
+  - say: It was built.
+    show:
+    - clip:di-ns2-14
+    fx: flash
+  - say: Zaha Hadid did not live to see it finished.
+    show:
+    - clip:di-ns2-15
+    - clip:di-ns2-16
+  - say: He credits Sheikh Mohammed for his biggest lesson. The goal is not to be faster and bigger.
+    show:
+    - clip:di-ns2-8
+    - clip:di-ns2-19
+    - clip:di-ns2-10
+  - say: The goal is how being faster and bigger serves the person using it.
+    show:
+    - clip:di-ns2-3
+    - clip:di-ns2-4
+    - clip:di-ns2-5
+- beats:
+  - say: One winner sounds almost like a joke. A company in the desert, making snowboards.
+    show:
+    - clip:di-mk-1
+    - sb-347654439
+    sfx: whoosh
+  - say: Reinier Nohra's SWS is one of the world's biggest makers of snow and water sports boards.
+    show:
+    - clip:di-mk-5
+    - clip:di-mk-2
+    - sb-352319084
+  - say: And it ships them to the world from Dubai.
+    show:
+    - sb-352547417
+  - say: Dubai already has an indoor ski slope, so maybe it is not so strange.
+    show:
+    - clip:di-mk-10
+    - clip:di-mk-9
+  - say: Then came the big names.
+    show:
+    - clip:di-mk-16
+    sfx: whoosh
+    fx: flash
+  - say: Each of them, on the same stage, with the same award.
+    show:
+    - clip:di-ec-1
+    - clip:di-ec-2
+  - say: Emaar, the company behind the Burj Khalifa, for quality and speed.
+    show:
+    - clip:di-ec-4
+    - sb-354569328
+  - say: Ounass, the luxury online shop that delivers in under two hours.
+    show:
+    - clip:di-ec-5
+    - sb-355202267
+  - say: Emirates NBD, for changing a whole bank, fast.
+    show:
+    - clip:di-ec-6
+    - clip:di-ec-7
+  - say: Ahmed bin Sulayem of DMCC, for building new trade hubs.
+    show:
+    - clip:di-ec-8
+    - sb-354156350
+  - say: And Sheikh Ahmed bin Saeed, Sheikh Mohammed's uncle, for building Dubai's aviation.
+    show:
+    - clip:di-ec-9
+    - clip:di-ec-10
+    - sb-349334104
+    sfx: whoosh
+- beats:
+  - say: We are getting closer to the answer. But first, a surprise.
+    show:
+    - clip:di-bl-4
+    - clip:di-bl-6
+  - say: Not every winner was a business.
+    show:
+    - sb-346730283
+  - say: Dubai's roads and transport authority won too.
+    show:
+    - clip:di-tx-1
+    - sb-349101850
+  - say: Officially, it builds roads and rail twice as fast as the global average.
+    show:
+    - clip:di-tx-4
+    - sb-353056810
+    fx: flash
+  - say: Prince Hamdan has been checking that speed himself, at the new Blue Line of the Dubai Metro.
+    show:
+    - clip:di-bl-5
+    - clip:di-tx-5
+  - say: He walked the site, and stepped inside a model of the new train.
+    show:
+    - clip:di-bl-8
+    - sb-353930714
+    sfx: whoosh
+  - say: And he has launched driverless taxis on Dubai's roads.
+    show:
+    - clip:di-tx-3
+    - sb-353764054
+  - say: No one behind the wheel. You just get in, and it drives you.
+    show:
+    - clip:di-bl-9
+    - sb-352945737
+  - say: Even the airport passport team won, for a project it calls the world's fastest and simplest travel.
+    show:
+    - clip:di-tx-8
+    - clip:di-tx-9
+    - sb-358223491
+- beats:
+  - say: So why does Prince Hamdan care so much about speed?
+    show:
+    - clip:di-bg-13
+    - clip:di-bg-9
+    sfx: whoosh
+  - say: Every winner on this list did one thing the same way. They did not wait.
+    show:
+    - clip:di-bg-7
+    - clip:di-bg-11
+    - clip:di-bg-12
+    fx: flash
+  - say: It comes from his father, Sheikh Mohammed. His way is simple. Do it. Dubai it.
+    show:
+    - clip:di-e2-10
+    - clip:di-bg-4
+    - clip:di-e2-9
+    - clip:di-e2-13
+  - say: Prince Hamdan says the goal is an ethos of excellence passed down through generations.
+    show:
+    - clip:di-e2-11
+    - clip:di-e2-5
+    - clip:di-e2-2
+  - say: And in the same week, his Executive Council approved more than eleven billion dirhams of new projects.
+    show:
+    - clip:di-e2-12
+    - clip:di-e2-6
+    - sb-352806684
+    sfx: whoosh
+  - say: Officials around one table, signing off on plans for the whole city.
+    show:
+    - clip:di-e2-8
+    - sb-354386316
+- beats:
+  - say: Now the part that could be about you.
+    show:
+    - clip:di-ns-4
+  - say: Prince Hamdan has just visited Dubai Founders HQ, a home for brand new companies.
+    show:
+    - clip:di-ns-3
+    - clip:di-ns-10
+    - clip:di-ns-9
+  - say: In its first year, it has grown to more than eight hundred startups and two thousand members.
+    show:
+    - clip:di-ns-13
+    - clip:di-st-1
+    - clip:di-st-2
+    sfx: whoosh
+    fx: flash
+  - say: The organisers say some of these winners started from very modest beginnings.
+    show:
+    - clip:di-st-3
+    - clip:di-st-12
+  - say: And the award is coming back next November.
+    show:
+    - clip:di-st-5
+    - clip:di-ns-12
+  - say: So maybe the next winner is a small idea in someone's kitchen right now.
+    show:
+    - clip:di-st-8
+    - sb-11103350
+  - say: You don't need a palace. Sarah started in her kitchen. Charlie started after failing. Izu started at thirteen.
+    show:
+    - clip:di-st-10
+    - clip:di-st-13
+    - clip:di-st-6
+    - clip:di-ns-7
+    sfx: whoosh
+  - say: Which of these thirteen stories surprised you most? Tell me in the comments.
+    show:
+    - clip:di-ns-8
+    - clip:di-ns-1
+    - clip:di-ns-2
+  - say: And subscribe, because Prince Hamdan's city keeps moving fast.
+    show:
+    - clip:di-st-17
+    - clip:di-st-9
+    - clip:di-ns-6

@@ -33485,6 +33485,744 @@ sb-348460476:
     - reef
     - sea
     - underwater
+sb-348467411:
+  dur: 41.7
+  sec:
+  - action: runners' legs moving forward
+    desc: A low-angle shot shows the legs and feet of many runners in motion on a paved road, with water bottles scattered on the ground.
+    person: none
+    quality: ok
+    shot: low-angle
+    t: 0
+    tags:
+    - asphalt
+    - feet
+    - legs
+    - motion blur
+    - road
+    - runners
+    - shoes
+    - shorts
+    - tights
+    - water bottles
+  - action: group of runners moving forward
+    desc: A low-angle shot captures the legs and feet of a large group of runners in motion on an asphalt road, with water bottles scattered on the ground.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 1
+    tags:
+    - asphalt
+    - feet
+    - legs
+    - motion
+    - road
+    - runners
+    - shoes
+    - shorts
+    - t-shirts
+    - water bottles
+  - action: group of runners moving forward
+    desc: A low-angle shot captures the legs and feet of a large group of runners mid-stride on an asphalt road, with sunlight casting long shadows across the ground.
+    person: none
+    quality: ok
+    shot: low-angle
+    t: 2
+    tags:
+    - asphalt
+    - feet
+    - legs
+    - road
+    - runners
+    - shadows
+    - shorts
+    - sneakers
+    - socks
+    - sunlight
+  - action: runners starting race
+    desc: A low-angle shot captures the legs and feet of many runners starting a race on an asphalt road, with bright sunlight casting long shadows.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 3
+    tags:
+    - asphalt
+    - feet
+    - legs
+    - race
+    - road
+    - runners
+    - shadows
+    - shoes
+    - start line
+    - sunlight
+  - action: runners moving past camera
+    desc: A low-angle shot shows the legs and feet of many runners in motion on a paved road, with discarded plastic water bottles scattered on the ground.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 4
+    tags:
+    - asphalt
+    - bottles
+    - debris
+    - feet
+    - knees
+    - legs
+    - road
+    - runners
+    - shoes
+    - sneakers
+  - action: group of runners moving forward
+    desc: A low-angle shot captures the legs and feet of a large group of runners mid-stride on an asphalt road, with white race bibs scattered on the ground.
+    person: none
+    quality: ok
+    shot: low-angle
+    t: 5
+    tags:
+    - asphalt
+    - crowd
+    - feet
+    - legs
+    - motion
+    - race-bibs
+    - road
+    - runners
+    - shoes
+    - shorts
+    - sweat
+    - t-shirts
+  - action: runners' legs moving forward
+    desc: A low-angle shot captures the legs and feet of a large group of runners mid-stride on a paved road, with small white race bibs scattered on the ground.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 6
+    tags:
+    - athletic-shorts
+    - crowd
+    - debris
+    - feet
+    - legs
+    - motion
+    - pavement
+    - race-bibs
+    - road
+    - running
+    - shoes
+    - sunlight
+  - action: runners moving forward
+    desc: A low-angle shot captures the legs and feet of runners mid-stride on a paved road, with white paper confetti scattered across the asphalt. The lighting is bright and natural, suggesting daytime.
+    person: none
+    quality: ok
+    shot: low-angle
+    t: 7
+    tags:
+    - asphalt
+    - confetti
+    - daylight
+    - feet
+    - legs
+    - motion
+    - outdoor
+    - paper
+    - road
+    - runners
+    - shoes
+    - sneakers
+  - action: runners stride forward
+    desc: A low-angle shot captures the legs of runners in athletic shorts and tights as they stride forward on a paved road, surrounded by scattered blue paper confetti.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 8
+    tags:
+    - athletic
+    - confetti
+    - feet
+    - jersey
+    - legs
+    - paper
+    - road
+    - runners
+    - shoes
+    - shorts
+    - skirt
+    - tights
+  - action: runners moving forward
+    desc: A low-angle shot captures the legs and feet of runners mid-stride on a paved road, surrounded by scattered white paper or confetti. The lighting is bright and natural, suggesting an outdoor daytime
+      event.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 9
+    tags:
+    - athletes
+    - confetti
+    - daytime
+    - feet
+    - ground-level
+    - legs
+    - motion
+    - outdoor
+    - paper
+    - road
+    - runners
+    - shoes
+  - action: runners moving past camera
+    desc: A low-angle shot of runners' legs and feet on a gravel road, with a discarded white bottle lying in the foreground; the scene is lit by bright sunlight casting long shadows.
+    person: none
+    quality: ok
+    shot: low-angle
+    t: 10
+    tags:
+    - bottle
+    - disorder
+    - feet
+    - gravel
+    - legs
+    - motion
+    - road
+    - runners
+    - shadows
+    - sunlight
+  - action: runners moving forward on road
+    desc: A low-angle shot captures the legs and feet of runners mid-stride on a paved road, with white paper confetti scattered across the asphalt. The background is filled with more runners in colorful
+      athletic wear, slightly blurred to emphasize motion.
+    person: none
+    quality: ok
+    shot: low-angle
+    t: 11
+    tags:
+    - athletic wear
+    - confetti
+    - feet
+    - legs
+    - motion blur
+    - outdoor
+    - paper
+    - race
+    - road
+    - runners
+  - action: runner's legs moving forward
+    desc: A low-angle shot of a runner's legs and feet mid-stride on an asphalt road, with a blurred crowd of other runners in athletic wear visible in the background.
+    person: none
+    quality: ok
+    shot: low-angle
+    t: 12
+    tags:
+    - asphalt
+    - background
+    - blur
+    - crowd
+    - feet
+    - legs
+    - motion
+    - outdoor
+    - road
+    - runner
+    - shoes
+    - sportswear
+  - action: runners moving in background
+    desc: A low-angle shot captures the asphalt road of a marathon, littered with discarded water bottles and debris. In the background, a blur of runners' legs and race bibs suggests a large crowd is moving
+      forward.
+    person: none
+    quality: blurry
+    shot: low-angle
+    t: 13
+    tags:
+    - asphalt
+    - crowd
+    - debris
+    - legs
+    - marathon
+    - race bibs
+    - road
+    - runners
+    - shadows
+    - water bottles
+  - action: runners' feet moving forward
+    desc: A low-angle shot captures the feet and lower legs of many runners mid-stride on a paved road, with sunlight casting long shadows across the asphalt.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 14
+    tags:
+    - asphalt
+    - feet
+    - legs
+    - marathon
+    - race
+    - road
+    - runners
+    - shadows
+    - shoes
+    - sneakers
+    - socks
+    - sunlight
+  - action: many people running
+    desc: A low-angle shot captures the legs and feet of a large group of runners in motion on an asphalt road, with colorful paper confetti scattered on the ground.
+    person: none
+    quality: blurry
+    shot: close-up
+    t: 15
+    tags:
+    - asphalt
+    - colorful
+    - confetti
+    - feet
+    - group
+    - legs
+    - motion
+    - paper
+    - road
+    - runners
+    - shoes
+    - sneakers
+  - action: runners waiting to start
+    desc: A low-angle shot captures the feet and lower legs of a large group of runners at the starting line, poised to begin a race on an asphalt track.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 16
+    tags:
+    - asphalt
+    - feet
+    - group
+    - legs
+    - race
+    - runners
+    - shoes
+    - sneakers
+    - start line
+    - track
+  - action: runners' feet moving forward
+    desc: A low-angle shot captures the feet of runners mid-stride on a paved road, surrounded by scattered blue and white paper confetti. The runners wear athletic running shoes and shorts; one pair of
+      feet is in sharp focus while others blur in the background.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 17
+    tags:
+    - blur
+    - confetti
+    - feet
+    - ground
+    - motion
+    - paper
+    - road
+    - runners
+    - shoes
+    - shorts
+  - action: runners moving forward
+    desc: A low-angle shot captures the legs of many runners mid-stride on a paved road, with blue and white paper confetti scattered across the asphalt.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 18
+    tags:
+    - asphalt
+    - confetti
+    - crowd
+    - feet
+    - legs
+    - motion
+    - paper
+    - road
+    - runners
+    - shoes
+    - shorts
+    - sleeves
+  - action: runners' feet moving on road
+    desc: A low-angle shot captures the feet and lower legs of many runners mid-stride on a paved road, with scattered white paper cups visible on the ground.
+    person: none
+    quality: blurry
+    shot: low-angle
+    t: 19
+    tags:
+    - asphalt
+    - feet
+    - ground
+    - kicks
+    - legs
+    - paper cups
+    - road
+    - runners
+    - shoes
+    - sneakers
+  - action: runners stepping forward
+    desc: A low-angle shot captures the feet of runners mid-stride on a paved road, with white paper cups scattered across the asphalt. The lighting suggests late afternoon sun casting long shadows.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 20
+    tags:
+    - asphalt
+    - cups
+    - feet
+    - legs
+    - paper
+    - road
+    - runners
+    - shadow
+    - shoes
+    - sunset
+  - action: runners moving forward
+    desc: A low-angle shot captures the legs and feet of runners mid-stride on a paved road, with discarded water bottles scattered across the asphalt. The focus is on the movement and effort of the participants.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 21
+    tags:
+    - asphalt
+    - athletic
+    - feet
+    - legs
+    - marathon
+    - motion
+    - race
+    - road
+    - runners
+    - shoes
+    - sweat
+    - water bottles
+  - action: runners moving forward
+    desc: A low-angle shot of runners' legs and feet on a paved road, with white paper confetti scattered across the ground.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 22
+    tags:
+    - confetti
+    - feet
+    - ground
+    - legs
+    - paper
+    - road
+    - runners
+    - shoes
+  - action: runners moving forward
+    desc: A low-angle shot captures the legs and feet of a large group of runners mid-stride on a paved road, with confetti scattered across the asphalt.
+    person: none
+    quality: ok
+    shot: low-angle
+    t: 23
+    tags:
+    - asphalt
+    - calves
+    - confetti
+    - feet
+    - knees
+    - legs
+    - motion
+    - outdoors
+    - road
+    - runners
+    - shoes
+    - sneakers
+  - action: runners' feet moving forward
+    desc: A low-angle shot captures the feet of runners mid-stride on a paved road, with confetti scattered across the asphalt. The background is filled with blurred legs and colorful athletic wear, suggesting
+      a large group participating in an event.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 24
+    tags:
+    - athletic-wear
+    - blurry-background
+    - confetti
+    - event
+    - feet
+    - ground-level
+    - legs
+    - motion
+    - pavement
+    - road
+    - runners
+    - shoes
+  - action: runners sprinting forward
+    desc: A low-angle shot captures the legs and feet of runners mid-stride on a paved road, with water bottles scattered on the ground; no Prince Hamdan or Fazza is visible in this frame.
+    person: none
+    quality: ok
+    shot: low-angle / ground-level
+    t: 25
+    tags:
+    - asphalt
+    - feet
+    - legs
+    - motion blur
+    - road
+    - runners
+    - shoes
+    - start line
+    - sweat
+    - water bottles
+  - action: runners start race
+    desc: A low-angle shot of runners' legs and feet on a paved road, with white race bibs scattered on the ground; bright daylight illuminates the scene.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 26
+    tags:
+    - athletic-shoes
+    - feet
+    - legs
+    - outdoor
+    - pavement
+    - race-bibs
+    - road
+    - runners
+    - shorts
+    - start-line
+    - t-shirts
+    - white-markers
+  - action: people standing on debris-strewn road
+    desc: A low-angle shot of a paved road littered with discarded paper and plastic debris, with the blurred legs and feet of many people standing or walking in the background.
+    person: none
+    quality: blurry
+    shot: low-angle
+    t: 27
+    tags:
+    - asphalt
+    - debris
+    - feet
+    - legs
+    - paper
+    - pavement
+    - people
+    - plastic
+    - road
+    - shoes
+  - action: runners' feet moving forward
+    desc: A low-angle shot captures the feet and lower legs of runners mid-stride on a paved road, with blue ribbons scattered on the ground; the background shows a crowd of participants in athletic wear
+      under bright daylight.
+    person: none
+    quality: ok
+    shot: low-angle
+    t: 28
+    tags:
+    - athletic-wear
+    - crowd
+    - daylight
+    - feet
+    - legs
+    - pavement
+    - ribbons
+    - road
+    - runners
+    - shoes
+  - action: group of runners moving forward
+    desc: A low-angle shot captures the legs and feet of a large group of runners mid-stride on a paved road, with scattered white debris on the ground.
+    person: none
+    quality: blurry
+    shot: low-angle
+    t: 29
+    tags:
+    - asphalt
+    - crowd
+    - debris
+    - feet
+    - legs
+    - morning light
+    - motion blur
+    - road
+    - runners
+    - shoes
+    - shorts
+    - tracksuit
+  - action: group of runners moving forward
+    desc: A low-angle shot captures the legs and feet of a large group of runners in motion on an asphalt road, with scattered paper debris visible on the ground.
+    person: none
+    quality: blurry
+    shot: low-angle
+    t: 30
+    tags:
+    - asphalt
+    - crowd
+    - debris
+    - feet
+    - legs
+    - motion
+    - paper
+    - road
+    - runners
+    - shoes
+    - shorts
+    - sneakers
+  - action: runners waiting at start line
+    desc: A low-angle shot shows the legs and feet of many runners standing at the starting line on asphalt, with blue tape marking the start; the focus is on the ground while the runners are slightly blurred
+      in the background.
+    person: none
+    quality: ok
+    shot: low-angle close-up
+    t: 31
+    tags:
+    - asphalt
+    - athletic wear
+    - blue tape
+    - calves
+    - feet
+    - ground
+    - knees
+    - legs
+    - runners
+    - shoes
+    - sneakers
+    - start line
+  - action: runner's feet moving forward
+    desc: A low-angle shot captures the feet of a runner in grey and orange sneakers mid-stride on asphalt, surrounded by the legs of other athletes at a race start.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 32
+    tags:
+    - asphalt
+    - athletes
+    - feet
+    - ground
+    - legs
+    - race
+    - running
+    - shoes
+    - sport
+    - start
+  - action: runners moving forward
+    desc: A low-angle shot captures the feet and lower legs of many runners mid-stride on a paved road, with confetti scattered on the ground.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 33
+    tags:
+    - asphalt
+    - calves
+    - confetti
+    - feet
+    - legs
+    - road
+    - runners
+    - shoes
+    - sneakers
+    - socks
+  - action: group of runners moving forward
+    desc: A low-angle shot captures the legs and feet of a large group of runners mid-stride on an asphalt road, with blue and white paper confetti scattered across the ground.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 34
+    tags:
+    - asphalt
+    - confetti
+    - feet
+    - legs
+    - paper
+    - road
+    - runners
+    - shoes
+  - action: runners start race
+    desc: A low-angle shot shows the feet and lower legs of many runners mid-stride on a paved road, with confetti scattered on the ground in front of them.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 35
+    tags:
+    - confetti
+    - feet
+    - legs
+    - road
+    - runners
+    - shoes
+    - socks
+    - start-line
+  - action: runners waiting to start
+    desc: A low-angle shot captures the legs and feet of many runners at the starting line, poised to begin a race on an asphalt track.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 36
+    tags:
+    - asphalt
+    - bibs
+    - feet
+    - legs
+    - numbers
+    - runners
+    - shoes
+    - start-line
+    - sweatbands
+    - track
+  - action: runners waiting to start
+    desc: A low-angle shot captures the legs and feet of a large group of runners at the starting line, poised to begin a race on an asphalt road under bright sunlight.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 37
+    tags:
+    - asphalt
+    - crowd
+    - feet
+    - legs
+    - race
+    - road
+    - shoes
+    - shorts
+    - sneakers
+    - socks
+    - start
+    - sunlight
+  - action: runners poised at start
+    desc: A low-angle shot captures the feet and lower legs of a large group of runners at the starting line, poised to begin a race on an asphalt road.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 38
+    tags:
+    - asphalt
+    - crowd
+    - feet
+    - ground
+    - legs
+    - race
+    - road
+    - runners
+    - shoes
+    - sneakers
+    - socks
+    - start
+  - action: runners' feet pounding pavement
+    desc: A low-angle shot captures the rhythmic pounding of runners' feet on asphalt, with glimpses of legs in athletic shorts and socks; the ground is scattered with blue paper fragments under bright
+      daylight.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 39
+    tags:
+    - asphalt
+    - feet
+    - ground
+    - legs
+    - motion
+    - paper
+    - race
+    - runners
+    - shoes
+    - shorts
+    - socks
+    - track
+  - action: runners start race
+    desc: A low-angle shot captures the legs and feet of many runners starting a race on an asphalt road, with blue tape marking the line.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 40
+    tags:
+    - feet
+    - legs
+    - race
+    - road
+    - runners
+    - shoes
+    - start
+    - tape
 sb-348481046:
   dur: 16.6
   sec:
@@ -33750,6 +34488,339 @@ sb-348481046:
     - ornate design
     - warm light
     - yellow flowers
+sb-348483272:
+  dur: 19.1
+  sec:
+  - action: silhouettes standing against sunset
+    desc: A group of people are seen as dark silhouettes against a bright orange sunset sky. They appear to be standing or walking together in an outdoor setting.
+    person: none
+    quality: ok
+    shot: photo-still
+    t: 0
+    tags:
+    - group
+    - horizon
+    - orange
+    - outdoor
+    - people
+    - silhouette
+    - sky
+    - standing
+    - sunset
+    - walking
+  - action: people standing in silhouette
+    desc: A group of people stand in silhouette against a warm, golden sunset sky. They are dressed in traditional Emirati attire, including kanduras and ghutras.
+    person: none
+    quality: ok
+    shot: photo-still
+    t: 1
+    tags:
+    - attire
+    - ghutra
+    - group
+    - kandura
+    - people
+    - silhouette
+    - sky
+    - standing
+    - sunset
+    - warm light
+  - action: standing in silhouette against sunset
+    desc: A group of people stand in silhouette against a warm, golden sunset sky. They are dressed in traditional attire, including white kanduras and ghutras.
+    person: young man in white kandura and ghutra / woman in abaya / crowd
+    quality: ok
+    shot: wide
+    t: 2
+    tags:
+    - ghutra
+    - golden
+    - group
+    - kandura
+    - people
+    - silhouette
+    - sky
+    - standing
+    - sunset
+    - warm
+  - action: standing in silhouette
+    desc: A group of people are silhouetted against a bright orange sunset sky, standing or walking in an outdoor setting.
+    person: none
+    quality: black-or-flash
+    shot: photo-still
+    t: 3
+    tags:
+    - evening
+    - figure
+    - ground
+    - horizon
+    - orange
+    - outdoor
+    - people
+    - shadow
+    - silhouette
+    - sky
+    - skyline
+    - sunset
+  - action: people standing in silhouette
+    desc: A group of people are silhouetted against a bright orange sunset sky, standing on what appears to be a beach or coastal area.
+    person: none
+    quality: black-or-flash
+    shot: photo-still
+    t: 4
+    tags:
+    - beach
+    - coastal
+    - group
+    - horizon
+    - orange
+    - people
+    - silhouette
+    - sky
+    - standing
+    - sunset
+  - action: standing in silhouette
+    desc: A group of people are silhouetted against a bright orange sunset sky, standing on what appears to be a balcony or terrace. The figures are dark shapes with no visible facial features or clothing
+      details.
+    person: none
+    quality: black-or-flash
+    shot: photo-still
+    t: 5
+    tags:
+    - balcony
+    - darkness
+    - orange
+    - people
+    - silhouette
+    - sky
+    - sunset
+    - terrace
+  - action: standing in silhouette
+    desc: Silhouettes of several people standing against a bright orange sunset, with one figure in the center-right appearing to be a man in traditional dress.
+    person: none
+    quality: flash
+    shot: photo-still
+    t: 6
+    tags:
+    - figures
+    - ground
+    - horizon
+    - orange
+    - people
+    - silhouette
+    - sky
+    - sunset
+  - action: reaching out against sunset
+    desc: Silhouettes of people standing and sitting against a warm orange sunset sky, with one figure in the center reaching out.
+    person: none
+    quality: black-or-flash
+    shot: photo-still
+    t: 7
+    tags:
+    - arm
+    - figure
+    - ground
+    - hand
+    - horizon
+    - light
+    - people
+    - shadow
+    - silhouette
+    - sky
+    - skyline
+    - sunset
+  - action: men standing in silhouette
+    desc: Silhouettes of several men in traditional white kandura and ghutra stand against a warm orange sunset sky, with one figure partially obscuring the view in the foreground.
+    person: none
+    quality: ok
+    shot: photo-still
+    t: 8
+    tags:
+    - evening
+    - ghutra
+    - group
+    - kandura
+    - men
+    - orange
+    - outdoor
+    - silhouette
+    - silhouettes
+    - sky
+    - standing
+    - sunset
+  - action: people standing and sitting
+    desc: A group of people stand in silhouette against a bright orange sunset sky, with one person sitting on the ground nearby.
+    person: none
+    quality: ok
+    shot: photo-still
+    t: 9
+    tags:
+    - ground
+    - group
+    - horizon
+    - orange
+    - people
+    - silhouette
+    - sitting
+    - sky
+    - standing
+    - sunset
+  - action: people standing and sitting
+    desc: A group of people stand in silhouette against a golden sunset, with one figure sitting on the ground to the left.
+    person: none
+    quality: ok
+    shot: photo-still
+    t: 10
+    tags:
+    - ground
+    - group
+    - horizon
+    - light
+    - people
+    - silhouette
+    - sitting
+    - sky
+    - standing
+    - sunset
+  - action: people standing and walking
+    desc: Silhouettes of several people standing and walking against a bright orange sunset sky.
+    person: none
+    quality: black-or-flash
+    shot: photo-still
+    t: 11
+    tags:
+    - dark
+    - group
+    - horizon
+    - orange
+    - people
+    - silhouette
+    - sky
+    - standing
+    - sunset
+    - walking
+  - action: people standing in silhouette
+    desc: A group of people are silhouetted against a bright orange sunset sky, standing on what appears to be a beach or promenade.
+    person: none
+    quality: black-or-flash
+    shot: wide
+    t: 12
+    tags:
+    - beach
+    - group
+    - horizon
+    - orange
+    - people
+    - promenade
+    - silhouette
+    - sky
+    - standing
+    - sunset
+  - action: people standing in silhouette
+    desc: Silhouettes of several people standing against a bright orange sunset, with one figure in the foreground facing away from the camera.
+    person: none
+    quality: ok
+    shot: photo-still
+    t: 13
+    tags:
+    - evening
+    - group
+    - horizon
+    - outdoor
+    - people
+    - silhouette
+    - sky
+    - standing
+    - sunset
+    - warm light
+  - action: people standing in silhouette
+    desc: A group of people are silhouetted against a bright orange sunset sky, standing on a beach or promenade. The figures are dark shapes with no visible faces or specific clothing details.
+    person: none
+    quality: ok
+    shot: photo-still
+    t: 14
+    tags:
+    - beach
+    - group
+    - horizon
+    - orange
+    - people
+    - promenade
+    - silhouette
+    - sky
+    - standing
+    - sunset
+  - action: people standing at sunset
+    desc: Silhouettes of several people standing against a bright orange sunset, including a man in a white kandura and ghutra on the left and a woman in an abaya on the right.
+    person: young man in white kandura and ghutra / woman in abaya / crowd
+    quality: black-or-flash
+    shot: wide
+    t: 15
+    tags:
+    - abaya
+    - ghutra
+    - group
+    - horizon
+    - kandura
+    - man
+    - people
+    - silhouette
+    - sky
+    - standing
+    - sunset
+    - woman
+  - action: group watching sunset
+    desc: Silhouettes of people standing against a bright orange sunset, with one figure in the foreground shielding their eyes from the sun.
+    person: none
+    quality: ok
+    shot: photo-still
+    t: 16
+    tags:
+    - evening
+    - figure
+    - gathering
+    - horizon
+    - light
+    - outdoor
+    - people
+    - shadow
+    - silhouette
+    - sky
+    - sunset
+    - warmth
+  - action: people standing in silhouette
+    desc: Silhouettes of several people standing against a bright orange sunset, with one figure in the foreground shielding their eyes from the sun.
+    person: none
+    quality: black-or-flash
+    shot: photo-still
+    t: 17
+    tags:
+    - darkness
+    - figure
+    - ground
+    - hand
+    - head
+    - horizon
+    - orange
+    - people
+    - shadow
+    - silhouette
+    - sky
+    - sunset
+  - action: standing in silhouette against sunset
+    desc: A group of people stand in silhouette against a golden sunset, with one figure shielding their eyes from the sun.
+    person: none
+    quality: black-or-flash
+    shot: photo-still
+    t: 18
+    tags:
+    - figure
+    - gathering
+    - horizon
+    - people
+    - shadow
+    - silhouette
+    - sky
+    - sunset
 sb-348498441:
   dur: 28.2
   sec:
@@ -34367,6 +35438,436 @@ sb-348542842:
     - surface
     - thumb
     - wrist
+sb-348571898:
+  dur: 12.0
+  sec:
+  - action: looking at smartphone
+    desc: A man in a white kandura and ghutra stands indoors, looking down at a smartphone held in both hands.
+    person: young man in white kandura and ghutra
+    quality: ok
+    shot: medium
+    t: 0
+    tags:
+    - beard
+    - dark background
+    - ghutra
+    - glass wall
+    - indoor setting
+    - modern interior
+    - neutral expression
+    - smartphone
+    - standing still
+    - white kandura
+  - action: man looking at smartphone
+    desc: A man in a white kandura and ghutra stands indoors, looking down at a smartphone he holds in both hands. The lighting is soft and natural, suggesting daytime.
+    person: young man in white kandura and ghutra
+    quality: ok
+    shot: medium
+    t: 1
+    tags:
+    - ghutra
+    - holding phone
+    - indoor
+    - looking down
+    - man
+    - smartphone
+    - standing
+    - white kandura
+  - action: looking at smartphone
+    desc: A man in a white kandura and ghutra stands indoors, looking down at a smartphone he holds in both hands. The lighting is soft and natural, suggesting daytime.
+    person: young man in white kandura and ghutra
+    quality: ok
+    shot: medium
+    t: 2
+    tags:
+    - chair
+    - doorway
+    - floor
+    - ghutra
+    - hands
+    - indoor
+    - smartphone
+    - table
+    - wall
+    - white kandura
+  - action: looking at smartphone screen
+    desc: A man in a white kandura and ghutra stands indoors, looking down at a smartphone held in both hands. He is focused on the screen, with soft indoor lighting illuminating his face.
+    person: young man in white kandura and ghutra
+    quality: ok
+    shot: medium
+    t: 3
+    tags:
+    - beard
+    - chair
+    - ghutra
+    - indoor setting
+    - lighting
+    - man
+    - screen
+    - smartphone
+    - table
+    - white kandura
+  - action: man looking at smartphone
+    desc: A man in a white kandura and ghutra stands indoors looking down at a smartphone held in both hands, with soft ambient lighting illuminating his focused expression.
+    person: young man in white kandura and ghutra
+    quality: ok
+    shot: medium
+    t: 4
+    tags:
+    - beard
+    - black phone
+    - ghutra
+    - indoor setting
+    - looking down
+    - modern interior
+    - neutral background
+    - smartphone
+    - standing
+    - white kandura
+  - action: looking at smartphone with smile
+    desc: A man in a white kandura and ghutra smiles while looking at his smartphone. He stands indoors near a glass wall with modern furniture visible behind him.
+    person: young man in white kandura and ghutra
+    quality: ok
+    shot: medium
+    t: 5
+    tags:
+    - beard
+    - ghutra
+    - glass wall
+    - indoor setting
+    - lighting
+    - man
+    - modern furniture
+    - smartphone
+    - smile
+    - white kandura
+  - action: looking at smartphone with smile
+    desc: A young man in a white kandura and ghutra smiles while looking at his smartphone, standing indoors near modern furniture.
+    person: young man in white kandura and ghutra
+    quality: ok
+    shot: medium
+    t: 6
+    tags:
+    - beard
+    - chair
+    - ghutra
+    - indoor
+    - kandura
+    - lighting
+    - man
+    - smartphone
+    - smile
+    - table
+  - action: man smiling while looking at phone
+    desc: A man in a white kandura and ghutra stands indoors, looking down at a smartphone held in both hands with a smile on his face.
+    person: young man in white kandura and ghutra
+    quality: ok
+    shot: medium
+    t: 7
+    tags:
+    - bearded man
+    - ghutra
+    - holding phone
+    - indoor setting
+    - smartphone
+    - smiling
+    - standing
+    - white kandura
+  - action: looking at smartphone with smile
+    desc: A man in a white kandura and ghutra smiles while looking at a smartphone in his hands, standing indoors near modern furniture.
+    person: young man in white kandura and ghutra
+    quality: ok
+    shot: medium
+    t: 8
+    tags:
+    - beard
+    - ghutra
+    - glass wall
+    - hands
+    - indoor setting
+    - lighting
+    - modern furniture
+    - smartphone
+    - smile
+    - white kandura
+  - action: looking at smartphone with smile
+    desc: A man in a white kandura and ghutra smiles while looking at his smartphone, standing indoors near modern furniture.
+    person: young man in white kandura and ghutra
+    quality: ok
+    shot: medium
+    t: 9
+    tags:
+    - beard
+    - casual pose
+    - ghutra
+    - glass wall
+    - indoor setting
+    - lighting
+    - modern furniture
+    - smartphone
+    - smile
+    - white kandura
+  - action: looking at smartphone with smile
+    desc: A man in a white kandura and ghutra stands indoors, smiling while looking at a smartphone in his hands.
+    person: young man in white kandura and ghutra
+    quality: ok
+    shot: medium
+    t: 10
+    tags:
+    - beard
+    - chair
+    - doorway
+    - floor
+    - ghutra
+    - indoor setting
+    - lighting
+    - smartphone
+    - wall
+    - white kandura
+  - action: holding phone indoors
+    desc: A man in a white kandura and ghutra holds a smartphone, looking at it with a slight smile. He stands indoors near modern furniture.
+    person: young man in white kandura and ghutra
+    quality: ok
+    shot: medium
+    t: 11
+    tags:
+    - beard
+    - chair
+    - ghutra
+    - indoor
+    - kandura
+    - man
+    - modern
+    - smartphone
+    - table
+    - white
+sb-348583414:
+  dur: 7.0
+  sec:
+  - action: cars parked in garage
+    desc: A red Corvette sports car sits parked in a wooden garage alongside other luxury vehicles, its glossy paint reflecting the overhead lights.
+    person: none
+    quality: ok
+    shot: wide
+    t: 0
+    tags:
+    - car
+    - corvette
+    - garage
+    - lights
+    - parked
+    - red
+    - shiny
+    - wooden
+  - action: cars parked in garage
+    desc: Two red sports cars are parked side by side in a wooden-walled garage; the car on the right is fully visible, while the one on the left is partially cut off. The scene is lit by overhead artificial
+      light reflecting off the glossy paint.
+    person: none
+    quality: ok
+    shot: photo-still
+    t: 1
+    tags:
+    - black wheels
+    - floor
+    - garage
+    - headlights
+    - interior
+    - pole
+    - red car
+    - reflection
+    - sports car
+    - wooden wall
+  - action: cars parked in garage
+    desc: A row of luxury sports cars parked inside a wooden-walled garage, with a red Ferrari prominently visible in the center.
+    person: none
+    quality: ok
+    shot: photo-still
+    t: 2
+    tags:
+    - black car
+    - cars
+    - ferrari
+    - garage
+    - interior
+    - luxury vehicles
+    - parked cars
+    - red car
+    - white car
+    - wooden walls
+  - action: cars parked in garage
+    desc: A red sports car with a black hood is parked in a wooden garage next to a white car; the scene is lit by overhead lights reflecting on the glossy paint.
+    person: none
+    quality: ok
+    shot: photo-still
+    t: 3
+    tags:
+    - black hood
+    - ceiling
+    - floor
+    - garage
+    - headlights
+    - light fixture
+    - red car
+    - white car
+    - windshield
+    - wooden wall
+  - action: cars parked in garage
+    desc: A white sports car and a red sports car are parked side by side in a wooden-walled garage, with bright overhead lights reflecting off their glossy surfaces.
+    person: none
+    quality: ok
+    shot: photo-still
+    t: 4
+    tags:
+    - bumper
+    - car
+    - door
+    - floor
+    - garage
+    - headlight
+    - light
+    - mirror
+    - roof
+    - seat
+    - windshield
+    - wooden wall
+  - action: cars parked in garage
+    desc: A white car with black hood vents sits in a wooden garage, next to a red sports car; the scene is lit by overhead lights reflecting on the glossy paint.
+    person: none
+    quality: ok
+    shot: photo-still
+    t: 5
+    tags:
+    - car
+    - ceiling
+    - garage
+    - hood
+    - lights
+    - mirror
+    - paint
+    - red car
+    - vents
+    - white car
+    - window
+    - wooden wall
+  - action: car parked in garage
+    desc: A white luxury sports car sits parked in a wooden garage, its glossy hood reflecting overhead lights; a red vehicle is partially visible beside it.
+    person: none
+    quality: ok
+    shot: photo-still
+    t: 6
+    tags:
+    - car
+    - garage
+    - headlights
+    - hood
+    - interior
+    - light
+    - mirror
+    - parked
+    - roof
+    - wooden wall
+sb-348586848:
+  dur: 6.2
+  sec:
+  - action: aerial view of dubai coast
+    desc: An aerial view of the Dubai coastline with the Burj Al Arab hotel on the left and a cityscape in the distance, showing no people or Prince Hamdan visible.
+    person: none
+    quality: ok
+    shot: aerial
+    t: 0
+    tags:
+    - beach
+    - buildings
+    - burj al arab
+    - cityscape
+    - coastline
+    - dubai skyline
+    - green fields
+    - horizon
+    - ocean
+    - sky
+  - action: aerial view of coastline
+    desc: An aerial view of the Dubai coastline with the Burj Al Arab and city skyline in the distance, showing no people or Prince Hamdan visible.
+    person: none
+    quality: ok
+    shot: aerial
+    t: 1
+    tags:
+    - beach
+    - buildings
+    - burj al arab
+    - cityscape
+    - coastline
+    - dubai skyline
+    - green fields
+    - sand
+    - sky
+    - water
+  - action: aerial view of coastline
+    desc: An aerial view of the Dubai coastline with the Burj Al Arab hotel on the left, a sandy beach in the center, and green fields and buildings on the right.
+    person: none
+    quality: ok
+    shot: aerial
+    t: 2
+    tags:
+    - beach
+    - buildings
+    - burj al arab
+    - city
+    - fields
+    - sand
+    - sea
+    - sky
+    - trees
+    - water
+  - action: aerial view of dubai coastline
+    desc: An aerial view of the Dubai coastline, showing the Burj Al Arab hotel on the left and a sprawling cityscape in the distance. The beach stretches along the shore, with green fields and buildings
+      visible inland.
+    person: none
+    quality: ok
+    shot: aerial
+    t: 3
+    tags:
+    - beach
+    - burj al arab
+    - cityscape
+    - coastline
+    - dubai skyline
+    - green fields
+    - ocean
+    - skyline
+  - action: aerial view of dubai coastline
+    desc: An aerial view of the Dubai coastline, showing the Burj Al Arab hotel on the left and a sandy beach stretching toward the city skyline in the distance.
+    person: none
+    quality: ok
+    shot: aerial
+    t: 4
+    tags:
+    - aerial view
+    - buildings
+    - burj al arab
+    - city skyline
+    - dubai coastline
+    - green fields
+    - horizon
+    - ocean water
+    - sandy beach
+    - skyline
+  - action: aerial shot of dubai coast
+    desc: An aerial view of the Dubai coastline showing the Burj Al Arab hotel on the left, a sandy beach stretching along the turquoise sea, and green sports fields near the city skyline in the distance.
+    person: none
+    quality: ok
+    shot: aerial
+    t: 5
+    tags:
+    - aerial view
+    - beach
+    - burj al arab
+    - city
+    - dubai coastline
+    - sea
+    - skyline
+    - sports fields
 sb-348696260:
   dur: 9.0
   sec:
@@ -35179,6 +36680,1273 @@ sb-348745233:
     - sea
     - skyline
     - sunrise
+    - water
+sb-348758474:
+  dur: 16.3
+  sec:
+  - action: airplane flying over fence
+    desc: A white Emirates airplane is captured mid-flight against a clear blue sky, with the sun shining brightly in the upper left corner. The aircraft is positioned above a barbed-wire fence, suggesting
+      it is either taking off or landing near an airport perimeter.
+    person: none
+    quality: ok
+    shot: wide
+    t: 0
+    tags:
+    - airplane
+    - airport
+    - barbed-wire
+    - emirates
+    - fence
+    - flight
+    - landing
+    - sky
+    - sun
+    - takeoff
+  - action: airplane flying low over coast
+    desc: A white Emirates airplane with landing gear down is captured mid-air against a clear blue sky, flying low over what appears to be a coastal area.
+    person: none
+    quality: ok
+    shot: wide
+    t: 1
+    tags:
+    - airplane
+    - airport
+    - blue
+    - cloudless
+    - coastal
+    - daylight
+    - emirates
+    - flight
+    - horizon
+    - landing gear
+    - ocean
+    - sky
+  - action: airplane descending with gear down
+    desc: A Delta Air Lines passenger jet is captured mid-flight against a clear blue sky, its landing gear extended as it descends toward the ground.
+    person: none
+    quality: ok
+    shot: photo-still
+    t: 2
+    tags:
+    - airplane
+    - delta
+    - engine
+    - fuselage
+    - horizon
+    - landing-gear
+    - sky
+    - wings
+  - action: airplane landing with gear down
+    desc: A Delta Air Lines passenger jet is captured mid-flight against a clear blue sky, its landing gear deployed as it approaches for touchdown.
+    person: none
+    quality: ok
+    shot: wide
+    t: 3
+    tags:
+    - airplane
+    - airport
+    - delta
+    - engine
+    - flight
+    - gear
+    - landing
+    - sky
+    - tail
+    - wings
+  - action: airplane descending for landing
+    desc: A Delta Air Lines passenger jet is captured mid-flight against a clear blue sky, with landing gear deployed as it approaches for touchdown.
+    person: none
+    quality: ok
+    shot: wide
+    t: 4
+    tags:
+    - airplane
+    - clouds
+    - delta logo
+    - engine
+    - flight
+    - horizon
+    - landing gear
+    - sky
+    - tail fin
+    - wings
+  - action: airplane flying in sky
+    desc: A white Emirates airplane with red and blue tail markings flies against a clear blue sky, landing gear extended.
+    person: none
+    quality: ok
+    shot: wide
+    t: 5
+    tags:
+    - airplane
+    - clouds
+    - emirates
+    - engine
+    - flight
+    - horizon
+    - landing gear
+    - sky
+    - tail
+    - wings
+  - action: airplane flying in sky
+    desc: A white Emirates airplane with red and blue tail markings flies against a clear blue sky, landing gear down.
+    person: none
+    quality: ok
+    shot: wide
+    t: 6
+    tags:
+    - airplane
+    - clouds
+    - emirates
+    - horizon
+    - landing gear
+    - sky
+    - tail
+    - wings
+  - action: airplane flying with landing gear down
+    desc: A white commercial airplane with a red and blue tail logo flies against a clear blue sky, its landing gear extended as it approaches the ground.
+    person: none
+    quality: ok
+    shot: aerial
+    t: 7
+    tags:
+    - airplane
+    - cloudless
+    - flight path
+    - fuselage
+    - landing gear
+    - sky
+    - tail logo
+    - wings
+  - action: airplane flying with landing gear down
+    desc: A white passenger airplane with a red and blue tail logo flies against a clear blue sky, its landing gear down as it approaches the ground.
+    person: none
+    quality: ok
+    shot: wide
+    t: 8
+    tags:
+    - airplane
+    - airport
+    - blue sky
+    - clouds
+    - engine
+    - flight
+    - horizon
+    - landing gear
+    - sky
+    - tail
+    - travel
+    - wings
+  - action: airplane descending for landing
+    desc: A large white airplane with a red and blue tail logo is captured mid-air against a clear blue sky, its landing gear extended as it descends toward the ground.
+    person: none
+    quality: ok
+    shot: wide
+    t: 9
+    tags:
+    - airplane
+    - clouds
+    - engine
+    - horizon
+    - landing gear
+    - sky
+    - tail
+    - wings
+  - action: airplane flying low
+    desc: A white airplane with a red and blue tail logo is flying low against a clear blue sky, its landing gear down as it approaches the ground near buildings.
+    person: none
+    quality: ok
+    shot: wide
+    t: 10
+    tags:
+    - airplane
+    - buildings
+    - clouds
+    - horizon
+    - landing gear
+    - sky
+    - tail
+    - wings
+  - action: airplane landing
+    desc: A white commercial airplane with a red and blue tail logo is descending against a clear blue sky, landing gear down, above distant city buildings.
+    person: none
+    quality: ok
+    shot: wide
+    t: 11
+    tags:
+    - airplane
+    - buildings
+    - city
+    - flight
+    - gear
+    - horizon
+    - landing
+    - sky
+    - tail
+    - wings
+  - action: plane lands on runway
+    desc: A white commercial airplane with a red and blue tail descends against a clear blue sky, landing gear extended, above a distant city skyline.
+    person: none
+    quality: ok
+    shot: wide
+    t: 12
+    tags:
+    - airplane
+    - buildings
+    - city
+    - clouds
+    - horizon
+    - landing
+    - runway
+    - sky
+  - action: airplane approaching for landing
+    desc: A white airplane with red and blue tail markings is descending toward an airport runway under a clear blue sky, with buildings and fencing visible in the background.
+    person: none
+    quality: ok
+    shot: wide
+    t: 13
+    tags:
+    - airplane
+    - airport
+    - buildings
+    - fence
+    - horizon
+    - landing gear
+    - runway
+    - sky
+    - tail
+    - wings
+  - action: plane approaching runway for landing
+    desc: A commercial airplane with a red tail logo is descending toward an airport runway under a clear blue sky, with buildings and fencing visible in the background.
+    person: none
+    quality: ok
+    shot: wide
+    t: 14
+    tags:
+    - airplane
+    - airport
+    - buildings
+    - fence
+    - horizon
+    - landing gear
+    - runway
+    - sky
+    - tail
+    - wings
+  - action: airplane lands on runway
+    desc: A commercial airplane with a red and blue tail logo descends against a clear blue sky, its landing gear deployed as it approaches the airport runway below.
+    person: none
+    quality: ok
+    shot: wide
+    t: 15
+    tags:
+    - airplane
+    - airport
+    - buildings
+    - clouds
+    - fence
+    - horizon
+    - landing gear
+    - runway
+    - sky
+    - tail logo
+sb-348873802:
+  dur: 13.8
+  sec:
+  - action: boat moves through water
+    desc: A white speedboat cuts through deep blue water, leaving a frothy white wake behind it. The boat is moving away from the camera, heading toward the horizon.
+    person: none
+    quality: ok
+    shot: aerial
+    t: 0
+    tags:
+    - blue
+    - foam
+    - horizon
+    - ocean
+    - sea
+    - speedboat
+    - wake
+    - water
+    - waves
+    - white
+  - action: boat moves through water
+    desc: A white speedboat cuts through deep blue water, leaving a frothy white wake behind it. The boat is moving away from the camera, showing its stern and the churning sea.
+    person: none
+    quality: ok
+    shot: aerial
+    t: 1
+    tags:
+    - blue
+    - foam
+    - horizon
+    - ocean
+    - sea
+    - speedboat
+    - wake
+    - water
+    - waves
+    - white
+  - action: boat moves through water
+    desc: A small white speedboat cuts through deep blue water, leaving a frothy white wake behind it. The boat is moving away from the camera, viewed from directly above.
+    person: none
+    quality: ok
+    shot: aerial
+    t: 2
+    tags:
+    - blue sea
+    - horizon
+    - ocean
+    - sky
+    - speedboat
+    - wake
+    - water
+    - white foam
+  - action: boat moving through water
+    desc: A small white speedboat cuts through deep blue water, leaving a foamy wake behind it. The boat is moving away from the camera, heading toward the horizon.
+    person: none
+    quality: ok
+    shot: aerial
+    t: 3
+    tags:
+    - blue
+    - foam
+    - horizon
+    - ocean
+    - sea
+    - speedboat
+    - sunset
+    - wake
+    - water
+    - waves
+  - action: boat moving through water
+    desc: An aerial view of a small boat speeding across deep blue water, leaving a white wake behind it.
+    person: none
+    quality: ok
+    shot: aerial
+    t: 4
+    tags:
+    - aerial
+    - blue
+    - boat
+    - motion
+    - ocean
+    - sea
+    - speed
+    - wake
+    - water
+    - white
+  - action: boat moves through water
+    desc: A white speedboat cuts through deep blue water, leaving a frothy white wake behind it. The boat is moving away from the camera, showing its stern and the churning sea.
+    person: none
+    quality: ok
+    shot: aerial
+    t: 5
+    tags:
+    - blue
+    - foam
+    - horizon
+    - ocean
+    - sea
+    - speedboat
+    - wake
+    - water
+    - waves
+    - white
+  - action: boat moving through water
+    desc: An aerial view of a small white speedboat cutting through deep blue water, leaving a long white wake behind it.
+    person: none
+    quality: ok
+    shot: aerial
+    t: 6
+    tags:
+    - blue
+    - boat
+    - marine
+    - ocean
+    - sea
+    - speedboat
+    - vessel
+    - wake
+    - water
+    - white
+  - action: boat moving through water
+    desc: An aerial view shows a white speedboat cutting through deep blue water, leaving a frothy white wake behind it.
+    person: none
+    quality: ok
+    shot: aerial
+    t: 7
+    tags:
+    - aerial
+    - blue
+    - boat
+    - motion
+    - ocean
+    - sea
+    - speedboat
+    - wake
+    - water
+    - white
+  - action: boat moving through water
+    desc: An aerial view of a white speedboat cutting through deep blue water, leaving a foamy wake behind it.
+    person: none
+    quality: ok
+    shot: aerial
+    t: 8
+    tags:
+    - blue
+    - boat
+    - foam
+    - ocean
+    - sea
+    - speedboat
+    - wake
+    - water
+    - waves
+    - white
+  - action: boat moves through water
+    desc: A white speedboat cuts through deep blue water, leaving a frothy white wake behind it as it moves away from the camera.
+    person: none
+    quality: ok
+    shot: aerial
+    t: 9
+    tags:
+    - blue
+    - foam
+    - ocean
+    - sea
+    - speedboat
+    - wake
+    - water
+    - white
+  - action: boat moving through water
+    desc: A small white speedboat cuts through deep blue water, leaving a frothy white wake behind it as it moves away from the camera.
+    person: none
+    quality: ok
+    shot: aerial
+    t: 10
+    tags:
+    - blue
+    - foam
+    - ocean
+    - sea
+    - speedboat
+    - wake
+    - water
+    - white
+  - action: boat moving through water
+    desc: An aerial view shows a small white speedboat cutting through deep blue water, leaving a long white wake behind it.
+    person: none
+    quality: ok
+    shot: aerial
+    t: 11
+    tags:
+    - aerial
+    - blue
+    - boat
+    - foam
+    - horizon
+    - ocean
+    - sea
+    - speedboat
+    - wake
+    - water
+    - wave
+    - white
+  - action: boat moves through water
+    desc: A small speedboat cuts through deep blue water, leaving a white wake behind it.
+    person: none
+    quality: ok
+    shot: aerial
+    t: 12
+    tags:
+    - blue
+    - boat
+    - ocean
+    - sea
+    - speedboat
+    - wake
+    - water
+    - waves
+sb-348886253:
+  dur: 11.0
+  sec:
+  - action: static coral structure
+    desc: A close-up of a textured, honeycomb-like coral reef underwater with warm lighting highlighting its intricate patterns.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 0
+    tags:
+    - coral
+    - lighting
+    - marine
+    - ocean
+    - pattern
+    - reef
+    - texture
+    - underwater
+  - action: static texture display
+    desc: A close-up of a textured, honeycomb-patterned surface with warm golden lighting and soft white highlights.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 1
+    tags:
+    - detail
+    - gold
+    - honeycomb
+    - light
+    - pattern
+    - surface
+    - texture
+    - warm
+  - action: coral reef underwater
+    desc: A close-up underwater shot of a textured, golden-brown coral reef with small circular polyps and white spots; no people or Prince Hamdan are visible.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 2
+    tags:
+    - coral
+    - marine
+    - nature
+    - ocean
+    - polyps
+    - reef
+    - sea
+    - underwater
+  - action: sunlight illuminates coral
+    desc: A close-up underwater shot of a textured, honeycomb-patterned coral reef illuminated by warm sunlight filtering from above.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 3
+    tags:
+    - coral
+    - light
+    - marine
+    - nature
+    - ocean
+    - reef
+    - texture
+    - water
+  - action: coral reef underwater
+    desc: A close-up underwater view of a textured, honeycomb-patterned coral reef in warm golden-brown tones.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 4
+    tags:
+    - coral
+    - marine life
+    - nature
+    - ocean
+    - reef
+    - sea
+    - texture
+    - underwater
+  - action: coral reef underwater
+    desc: A close-up underwater view of a textured, yellowish-brown coral reef with small circular pores, illuminated by soft ambient light.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 5
+    tags:
+    - coral
+    - marine life
+    - nature
+    - ocean
+    - reef
+    - sea
+    - texture
+    - underwater
+  - action: coral sways gently in current
+    desc: A close-up underwater shot of a large, textured coral formation with a honeycomb-like pattern, surrounded by reddish marine plants or algae.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 6
+    tags:
+    - coral
+    - marine life
+    - nature
+    - ocean
+    - reef
+    - sea
+    - texture
+    - underwater
+  - action: still underwater scene
+    desc: A close-up underwater view of a large, textured coral formation with small circular holes, surrounded by reddish marine life and soft lighting.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 7
+    tags:
+    - coral
+    - holes
+    - marine life
+    - ocean
+    - red algae
+    - sea
+    - texture
+    - underwater
+  - action: coral reef underwater
+    desc: A close-up underwater shot of a textured, honeycomb-patterned coral reef in warm brown and orange tones.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 8
+    tags:
+    - coral
+    - marine
+    - nature
+    - ocean
+    - reef
+    - sea
+    - texture
+    - underwater
+  - action: coral reef underwater
+    desc: A textured, honeycomb-patterned coral reef covered in red algae and small green plants, illuminated by underwater light.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 9
+    tags:
+    - algae
+    - coral
+    - green plant
+    - marine life
+    - ocean floor
+    - red algae
+    - reef
+    - underwater
+  - action: coral and seaweed underwater
+    desc: A close-up underwater shot of a large, textured yellow coral formation surrounded by red seaweed and marine life.
+    person: none
+    quality: ok
+    shot: close-up
+    t: 10
+    tags:
+    - coral
+    - depth
+    - life
+    - marine
+    - nature
+    - ocean
+    - red
+    - sea
+    - seaweed
+    - texture
+    - underwater
+    - yellow
+sb-348896723:
+  dur: 25.0
+  sec:
+  - action: walking down corridor
+    desc: A woman in a black abaya and hijab walks away down a white corridor, holding a small object in each hand.
+    person: woman in abaya
+    quality: ok
+    shot: medium
+    t: 0
+    tags:
+    - abaya
+    - back
+    - black
+    - ceiling
+    - corridor
+    - floor
+    - hands
+    - hijab
+    - object
+    - walls
+    - white
+    - woman
+  - action: walking away down corridor
+    desc: A woman in a black abaya and niqab walks away down a white corridor, carrying a large folded object under her arms.
+    person: woman in abaya
+    quality: ok
+    shot: medium
+    t: 1
+    tags:
+    - abaya
+    - ceiling lights
+    - corridor
+    - doorway
+    - floor tiles
+    - folded object
+    - niqab
+    - white walls
+    - window
+    - woman
+  - action: walking away down corridor
+    desc: A woman in a black abaya and hijab walks away down a white corridor, carrying a black garment over her arms.
+    person: woman in abaya
+    quality: ok
+    shot: medium
+    t: 2
+    tags:
+    - abaya
+    - black fabric
+    - corridor
+    - floor tiles
+    - hijab
+    - white walls
+    - window grille
+    - woman
+  - action: walking away down corridor
+    desc: A woman in a black abaya and hijab walks away down a white corridor, carrying a black garment over her arm.
+    person: woman in abaya
+    quality: ok
+    shot: medium
+    t: 3
+    tags:
+    - abaya
+    - black fabric
+    - ceiling lights
+    - corridor
+    - doorway
+    - floor tiles
+    - hijab
+    - white walls
+    - window grille
+    - woman
+  - action: walking down corridor
+    desc: A woman in a black abaya walks down a white corridor, her face hidden by the hood.
+    person: woman in abaya
+    quality: ok
+    shot: medium
+    t: 4
+    tags:
+    - abaya
+    - corridor
+    - doorway
+    - floor
+    - hood
+    - white walls
+    - window
+    - woman
+  - action: walking away down hallway
+    desc: A woman in a black abaya walks away down a white corridor, holding the sides of her garment open. The hallway has white walls with geometric patterns and dark rectangular vents on either side.
+    person: woman in abaya
+    quality: ok
+    shot: medium
+    t: 5
+    tags:
+    - abaya
+    - back view
+    - ceiling
+    - corridor
+    - doorway
+    - fabric
+    - floor
+    - vent
+    - white walls
+    - woman
+  - action: walking while holding fabric open
+    desc: A woman in a black abaya and hijab walks down a white corridor, holding the hem of her garment open as if dancing or posing. The hallway has clean white walls with decorative panels and recessed
+      lighting.
+    person: woman in abaya
+    quality: ok
+    shot: medium
+    t: 6
+    tags:
+    - abaya
+    - ceiling
+    - corridor
+    - doorway
+    - fabric
+    - floor
+    - hijab
+    - lighting
+    - panel
+    - shadow
+    - white walls
+    - woman
+  - action: walking down corridor
+    desc: A woman in a black abaya and niqab walks down a white corridor, holding the hem of her garment to reveal a sheer black skirt underneath.
+    person: woman in abaya
+    quality: ok
+    shot: medium
+    t: 7
+    tags:
+    - abaya
+    - corridor
+    - doorway
+    - floor
+    - heels
+    - niqab
+    - skirt
+    - ventilation
+    - wall
+    - woman
+  - action: walking away with fabric flaring
+    desc: A woman in a black abaya walks away down a white corridor, holding the hem of her garment as it flares out behind her.
+    person: woman in abaya
+    quality: ok
+    shot: medium
+    t: 8
+    tags:
+    - abaya
+    - corridor
+    - doorway
+    - fabric
+    - floor
+    - heels
+    - shadow
+    - white walls
+    - window
+    - woman
+  - action: walking away holding fabric
+    desc: A woman in a black abaya and hijab walks away down a white corridor, holding the hem of her flowing garment. The scene is lit by natural light from windows on the left.
+    person: woman in abaya
+    quality: ok
+    shot: medium
+    t: 9
+    tags:
+    - abaya
+    - back view
+    - corridor
+    - door
+    - fabric
+    - floor
+    - hijab
+    - white walls
+    - windows
+    - woman
+  - action: woman walking away down corridor
+    desc: A woman in a black abaya walks away down a white corridor, holding the hem of her garment as it flares out behind her.
+    person: woman in abaya
+    quality: ok
+    shot: medium
+    t: 10
+    tags:
+    - abaya
+    - black fabric
+    - ceiling
+    - corridor
+    - doorway
+    - fabric
+    - floor
+    - lighting
+    - shadow
+    - walking
+    - white walls
+    - window
+  - action: woman walking away
+    desc: A woman in a black abaya walks away down a white corridor, her cloak billowing behind her.
+    person: woman in abaya
+    quality: ok
+    shot: medium
+    t: 11
+    tags:
+    - abaya
+    - back view
+    - cloak
+    - corridor
+    - door
+    - fabric
+    - floor
+    - lighting
+    - walking
+    - white walls
+    - window
+    - woman
+  - action: walking away holding fabric
+    desc: A woman in a black abaya walks away down a white corridor, holding the hem of her garment. The scene is lit by natural light from above.
+    person: woman in abaya
+    quality: ok
+    shot: medium
+    t: 12
+    tags:
+    - abaya
+    - ceiling
+    - corridor
+    - doorway
+    - fabric
+    - floor
+    - heels
+    - white walls
+    - window
+    - woman
+  - action: woman walking away down corridor
+    desc: A woman in a black abaya walks away down a white corridor, holding the hem of her garment. The scene is lit by natural light from above.
+    person: woman in abaya
+    quality: ok
+    shot: medium
+    t: 13
+    tags:
+    - abaya
+    - back view
+    - corridor
+    - doorway
+    - fabric
+    - floor
+    - walking
+    - white walls
+    - window
+    - woman
+  - action: woman walking away down corridor
+    desc: A woman in a black abaya walks away down a white corridor, her sleeves flaring out behind her.
+    person: woman in abaya
+    quality: ok
+    shot: medium
+    t: 14
+    tags:
+    - abaya
+    - back view
+    - corridor
+    - doorway
+    - floor
+    - sleeves
+    - walking
+    - white walls
+    - window
+    - woman
+  - action: walking away carrying folded fabric
+    desc: A woman in a black abaya walks away down a white corridor carrying a folded grey garment, with sunlight casting her shadow on the floor.
+    person: woman in abaya
+    quality: ok
+    shot: medium
+    t: 15
+    tags:
+    - abaya
+    - corridor
+    - doorway
+    - fabric
+    - floor
+    - garment
+    - light
+    - path
+    - shadow
+    - wall
+    - window
+    - woman
+  - action: walking away carrying fabric
+    desc: A woman in a black abaya walks away down a white corridor carrying a large grey fabric, with bright overhead lighting casting soft shadows on the concrete floor.
+    person: woman in abaya
+    quality: ok
+    shot: medium
+    t: 16
+    tags:
+    - abaya
+    - ceiling light
+    - concrete floor
+    - corridor
+    - doorway
+    - fabric
+    - shadow
+    - ventilation grate
+    - white walls
+    - woman
+  - action: walking away down corridor
+    desc: A woman in a black abaya walks away down a white corridor, holding the hem of her garment. The scene is lit by natural light from above.
+    person: woman in abaya
+    quality: ok
+    shot: medium
+    t: 17
+    tags:
+    - abaya
+    - back view
+    - ceiling
+    - corridor
+    - doorway
+    - fabric
+    - floor
+    - white walls
+    - window
+    - woman
+  - action: walking away down corridor
+    desc: A woman in a black abaya walks away down a white corridor, holding the hem of her dress. The scene is lit by natural light from above.
+    person: woman in abaya
+    quality: ok
+    shot: medium
+    t: 18
+    tags:
+    - abaya
+    - ceiling
+    - corridor
+    - doorway
+    - dress
+    - floor
+    - light
+    - shadow
+    - white walls
+    - woman
+  - action: walking away barefoot
+    desc: A woman in a black abaya walks away down a white corridor, her sheer ghutra billowing behind her as she moves barefoot.
+    person: woman in abaya
+    quality: ok
+    shot: medium
+    t: 19
+    tags:
+    - abaya
+    - barefoot
+    - corridor
+    - doorway
+    - floor
+    - ghutra
+    - shadow
+    - white walls
+    - window
+    - woman
+  - action: walking away carrying fabric
+    desc: A woman in a black abaya walks away down a white corridor carrying a folded dark fabric, with bright overhead lighting casting her shadow on the floor.
+    person: woman in abaya
+    quality: ok
+    shot: photo-still
+    t: 20
+    tags:
+    - abaya
+    - ceiling light
+    - corridor
+    - doorway
+    - fabric
+    - floor
+    - shadow
+    - white walls
+    - window
+    - woman
+  - action: walking away down corridor
+    desc: A woman in a black abaya walks away down a white corridor, holding the hem of her garment. The scene is lit by natural light from above.
+    person: woman in abaya
+    quality: ok
+    shot: medium
+    t: 21
+    tags:
+    - abaya
+    - ceiling
+    - corridor
+    - doorway
+    - floor
+    - light
+    - shadow
+    - white walls
+    - window
+    - woman
+  - action: walking away down corridor
+    desc: A woman in a black abaya walks away down a long, white corridor, holding the hem of her garment. The space is brightly lit with clean, modern architecture and recessed wall panels.
+    person: woman in abaya
+    quality: ok
+    shot: medium-long
+    t: 22
+    tags:
+    - abaya
+    - back view
+    - black fabric
+    - ceiling
+    - corridor
+    - doorway
+    - floor
+    - lighting
+    - shadow
+    - white walls
+    - window
+    - woman
+  - action: walking away down corridor
+    desc: A woman in a black abaya walks away down a long, white corridor, carrying a folded black garment over her arm.
+    person: woman in abaya
+    quality: ok
+    shot: wide
+    t: 23
+    tags:
+    - abaya
+    - ceiling
+    - corridor
+    - doorway
+    - floor
+    - white walls
+    - window
+    - woman
+sb-348917002:
+  dur: 12.0
+  sec:
+  - action: waves gently hit shore
+    desc: A wide shot of the Dubai coastline under a bright blue sky, featuring the Ain Dubai observation wheel in the distance near modern buildings and calm turquoise waters lapping onto a sandy beach.
+    person: none
+    quality: ok
+    shot: wide
+    t: 0
+    tags:
+    - beach
+    - buildings
+    - coastline
+    - dubai
+    - horizon
+    - observation
+    - sand
+    - sea
+    - sky
+    - structure
+    - water
+    - wheel
+  - action: waves gently on shore
+    desc: A wide shot of a beach with turquoise water and a white Ferris wheel in the distance under a blue sky with wispy clouds.
+    person: none
+    quality: ok
+    shot: wide
+    t: 1
+    tags:
+    - beach
+    - clouds
+    - distant buildings
+    - ferris wheel
+    - horizon
+    - sand
+    - sky
+    - water
+  - action: calm sea meets sand
+    desc: A wide shot of a sandy beach with turquoise water and a large white Ferris wheel in the distance against a blue sky.
+    person: none
+    quality: ok
+    shot: wide
+    t: 2
+    tags:
+    - beach
+    - buildings
+    - ferris wheel
+    - horizon
+    - sand
+    - sky
+    - water
+    - waves
+  - action: calm sea waves gently rolling onto shore
+    desc: A wide shot of the Dubai coastline under a bright blue sky, featuring the massive Ain Dubai observation wheel in the distance near the sea and beach.
+    person: none
+    quality: ok
+    shot: wide
+    t: 3
+    tags:
+    - ain dubai
+    - beach
+    - buildings
+    - dubai
+    - horizon
+    - observation wheel
+    - sand
+    - sea
+    - sky
+    - water
+  - action: waves gently on shore
+    desc: A wide shot of a sandy beach with turquoise water and the Dubai Eye Ferris wheel in the distance under a blue sky.
+    person: none
+    quality: ok
+    shot: wide
+    t: 4
+    tags:
+    - beach
+    - buildings
+    - coastline
+    - dubai
+    - ferris wheel
+    - horizon
+    - ocean
+    - sand
+    - sky
+    - water
+  - action: waves gently on shore
+    desc: A wide shot of the Dubai coastline with the Ain Dubai Ferris wheel in the distance, turquoise water lapping at a sandy beach under a bright blue sky.
+    person: none
+    quality: ok
+    shot: wide
+    t: 5
+    tags:
+    - beach
+    - buildings
+    - ferris wheel
+    - horizon
+    - sand
+    - sea
+    - sky
+    - water
+  - action: person standing on beach
+    desc: A wide shot of the Dubai coastline with the Ain Dubai Ferris wheel in the distance; a person is visible on the beach near the water's edge.
+    person: none
+    quality: ok
+    shot: wide
+    t: 6
+    tags:
+    - beach
+    - building
+    - clouds
+    - ferris wheel
+    - horizon
+    - person
+    - sand
+    - sea
+    - sky
+    - water
+  - action: people standing on beach
+    desc: A wide shot of the Dubai coastline under a bright blue sky, featuring the Atlantis The Palm resort and the Ain Dubai observation wheel in the distance. A few tiny figures are visible on the sandy
+      beach near the turquoise water.
+    person: none
+    quality: ok
+    shot: wide
+    t: 7
+    tags:
+    - aisle
+    - atlas
+    - beach
+    - building
+    - dubai
+    - horizon
+    - palm
+    - sand
+    - sea
+    - sky
+    - water
+    - wheel
+  - action: calm sea waves
+    desc: A wide shot of a sunny beach with turquoise water and a large white Ferris wheel in the distance; no people are visible in the frame.
+    person: none
+    quality: ok
+    shot: wide
+    t: 8
+    tags:
+    - beach
+    - building
+    - clouds
+    - coastline
+    - ferris wheel
+    - horizon
+    - ocean
+    - sand
+    - sea
+    - sky
+    - structure
+    - water
+  - action: calm sea and sky
+    desc: A wide shot of a sunny beach with turquoise water and a large white Ferris wheel in the distance; no people are visible in the frame.
+    person: none
+    quality: ok
+    shot: wide
+    t: 9
+    tags:
+    - beach
+    - coastline
+    - daylight
+    - dunes
+    - ferris wheel
+    - horizon
+    - sand
+    - sea
+    - sky
+    - water
+  - action: calm sea meets sandy shore
+    desc: A wide shot of a sunny beach with turquoise water and a large white Ferris wheel in the distance; no people are visible in this frame.
+    person: none
+    quality: ok
+    shot: wide
+    t: 10
+    tags:
+    - beach
+    - buildings
+    - coastline
+    - daylight
+    - ferris wheel
+    - horizon
+    - ocean
+    - sand
+    - sky
     - water
 sb-349321098:
   dur: 15.7

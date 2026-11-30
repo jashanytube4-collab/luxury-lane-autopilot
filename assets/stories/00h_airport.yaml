@@ -1,0 +1,471 @@
+# Story 7 'airport' (keepbusy 2026-11-30): Prince Hamdan announces ~AED56.5bn of new Al Maktoum International Airport
+# Built by work/s7/build.py - edit there, not here.
+id: airport
+title: Fazza Just Started Building the World's Biggest Airport — Here's What's Coming
+thumbnail:
+  text: 400 GATES?
+  tag: FAZZA'S AIRPORT
+  scene: clip:ma-as-7@1.0
+  scene_crop:
+  - 0.38
+  - 0.0
+  - 0.98
+  - 0.6
+mood: epic
+commons: false
+footage: .
+ready: true
+stock_min: 0.15
+stock_min_reason: 'Built on official films: WAM''s own design film of the new Al Maktoum International Airport (terminal, people mover, gates, runways), the design approval, Dubai International, the airshow,
+  the flight kitchens and the Dubai Majlis. Stock only covers what no official film shows (building sites, workers, metro, generic planes); more stock would replace real footage of the actual airport.'
+description: 'Prince Hamdan, Crown Prince of Dubai, announced new contracts worth about AED56.5 billion for Al Maktoum International Airport in Dubai South, planned as the world''s largest airport: 400
+  gates, five runways, more than 260 million passengers a year when every phase is finished. The designs his father approved, the 14,000 people building it, the metro extension, the Dubai Majlis, the airshow
+  next door and why Dubai International needs a successor. Built from official videos of Emirates News Agency WAM (including its official design film of the new airport), Aletihad, Akhbar Al Emarat, Dubai
+  TV, Al Dhafra TV and the Al Ittihad news centre, and the Dubai Media Office and Gulf News reports. Stock footage is for atmosphere only and does not show the airport project or the people named.'
+tags:
+- Sheikh Hamdan
+- Fazza
+- Crown Prince of Dubai
+- Al Maktoum International Airport
+- DWC
+- Dubai South
+- biggest airport in the world
+- Dubai airport
+- Prince Hamdan
+- Dubai Airshow
+- Dubai Metro
+sections:
+- beats:
+  - say: Why is Prince Hamdan putting another fifty-six and a half billion dirhams, by the official figures, into one single airport, when Dubai already runs one of the busiest airports on Earth? Stay with
+      me. The answer is at the end.
+    show:
+    - clip:ma-as-7
+    - clip:ma-as-3
+    - clip:ma-as-16
+    - clip:ma-as-9
+    - clip:ma-as-5
+    - clip:ma-as-14
+    - clip:ma-as-13
+    sfx: impact
+  - say: Not a palace. Not a tower. Not a stadium. An airport.
+    show:
+    - clip:ma-as-12
+    - clip:ma-as-18
+    - clip:ma-dl-9
+  - say: And he says it will be the biggest airport in the world. And the best. Prince Hamdan knows planes better than most people think.
+    show:
+    - clip:ma-as-11
+    - clip:ma-dl-15
+    - clip:ma-dl-22
+    sfx: impact
+  - say: At the last Dubai Airshow, he climbed inside the newest jets. One after another.
+    show:
+    - clip:ma-as-1
+    - clip:ma-dl-7
+    - sb-347674355
+  - say: He sat in the seats, looked out of the windows, and listened to the people who build them.
+    show:
+    - clip:ma-as-10
+    - clip:ma-as-6
+    fx: flash
+  - say: He walked the long cabins, row after row. And he asked questions.
+    show:
+    - clip:ma-as-17
+    - clip:ma-as-8
+    sfx: whoosh
+  - say: He wanted to see, up close, what the airlines of the world will be flying next.
+    show:
+    - clip:ma-as-4
+    - clip:ma-as-19
+    - clip:ma-as-2
+  - say: At the same show, Prince Hamdan and Sheikh Khaled bin Mohamed bin Zayed received the heads of the delegations from around the world.
+    show:
+    - clip:ma-dl-18
+    - clip:ma-dl-6
+    - clip:ma-dl-1
+    - clip:ma-dl-4
+  - say: Generals, pilots and officials, one handshake after another.
+    show:
+    - clip:ma-dl-11
+    - clip:ma-dl-5
+    - clip:ma-dl-13
+    sfx: impact
+  - say: Dubai does not just host the aviation world. It wants to lead it.
+    show:
+    - sb-9321
+    - sb-347581123
+  - say: Then they sat down to watch the flying display. Jets roared over the desert, painting the sky with coloured smoke.
+    show:
+    - clip:ma-dl-14
+    - clip:ma-dl-10
+    - clip:ma-dl-17
+    - clip:ma-dl-20
+    fx: flash
+  - say: Prince Hamdan watched from his seat, eyes on the sky.
+    show:
+    - clip:ma-dl-19
+    - clip:ma-dl-21
+  - say: That airshow is held at Dubai World Central. Right next door, his giant new airport is rising out of the sand.
+    show:
+    - clip:ma-dl-16
+    - clip:ma-dl-8
+    - sb-352133869
+    - sb-351683557
+    sfx: impact
+  - say: Every visitor who flew in for the show was standing beside what is planned to become the biggest airport on Earth.
+    show:
+    - clip:ma-dl-24
+    - clip:ma-dl-23
+    - clip:ma-dl-12
+- beats:
+  - say: Its name is Al Maktoum International Airport, in Dubai South.
+    show:
+    - clip:ma-dz-24
+    - clip:ma-wa-39
+  - say: Prince Hamdan has just announced a new set of contracts for it, worth about fifty-six and a half billion dirhams.
+    show:
+    - clip:ma-dz-2
+    - clip:ma-dz-12
+    - clip:ma-dz-8
+    sfx: whoosh
+  - say: With that, the contracts already handed out come to about eighty billion dirhams.
+    show:
+    - clip:ma-dz-19
+    - clip:ma-wa-49
+    - clip:ma-wa-50
+    fx: flash
+  - say: Eighty billion. And this is only the first phase.
+    show:
+    - clip:ma-dz-17
+    - clip:ma-dz-3
+  - say: He called it a project for generations, and an investment in Dubai's future.
+    show:
+    - clip:ma-wa-9
+    - clip:ma-dz-16
+  - say: And he said he did it guided by his father's directions, and with his blessing.
+    show:
+    - clip:ma-dz-21
+    - clip:ma-wa-18
+    sfx: whoosh
+  - say: But this story did not start with that announcement. In an official film, Prince Hamdan sits with his father, Sheikh Mohammed bin Rashid, in front of the airport designs.
+    show:
+    - clip:ma-dz-20
+    - clip:ma-wa-22
+    - clip:ma-dz-62
+    - clip:ma-dz-10
+  - say: Big white models of the terminal are laid out on the tables, every gate and every roof in miniature.
+    show:
+    - clip:ma-wa-15
+    - clip:ma-dz-6
+    - sb-354241685
+  - say: Sheikh Ahmed bin Saeed, who runs Emirates and chairs Dubai Airports, stands with them at the models.
+    show:
+    - clip:ma-dz-5
+    - clip:ma-wa-7
+    - clip:ma-dz-38
+    sfx: impact
+    fx: flash
+  - say: 'One board says simply: rank one. The team explains the plans, and Prince Hamdan listens closely, hand on his chin.'
+    show:
+    - clip:ma-dz-9
+    - clip:ma-dz-33
+    - clip:ma-dz-29
+    - clip:ma-dz-15
+  - say: That day, Sheikh Mohammed approved the design of a brand new passenger terminal, with an official budget of one hundred and twenty-eight billion dirhams.
+    show:
+    - clip:ma-dz-41
+    - clip:ma-dz-28
+    - clip:ma-wa-29
+    - clip:ma-wa-34
+  - say: Now the paper plans are turning into concrete and steel.
+    show:
+    - clip:ma-dz-4
+    - sb-347740956
+    sfx: whoosh
+  - say: So how big is it really? Picture four hundred gates for aircraft.
+    show:
+    - clip:ma-dz-47
+    - clip:ma-wa-41
+  - say: Five runways, running side by side. Dubai International, the airport most visitors know today, has just two.
+    show:
+    - clip:ma-wa-53
+    - clip:ma-dz-23
+    - sb-352006275
+  - say: Two runways, for one of the busiest airports on the planet.
+    show:
+    - sb-352590829
+    fx: flash
+  - say: An airport spread over seventy square kilometres of desert.
+    show:
+    - clip:ma-dz-22
+    - clip:ma-wa-8
+    sfx: whoosh
+  - say: Officially, it will be five times the size of Dubai International. Five airports like the one you know, side by side.
+    show:
+    - clip:ma-dz-25
+    - clip:ma-wa-11
+    - clip:ma-wa-5
+  - say: And when every phase is finished, the plan says it will handle more than two hundred and sixty million passengers a year.
+    show:
+    - clip:ma-dz-14
+    - clip:ma-wa-25
+    - clip:ma-dz-32
+    - clip:ma-wa-28
+  - say: That is more passengers every year than the population of almost every country on Earth.
+    show:
+    - clip:ma-dz-26
+    - clip:ma-wa-43
+    - clip:ma-dz-31
+    sfx: impact
+  - say: The new contracts pay for the deep basements, the tunnels and the car parks of the West Terminal.
+    show:
+    - clip:ma-wa-19
+    - clip:ma-dz-37
+    - sb-347090828
+  - say: They pay for the giant steel roofs of two new concourses.
+    show:
+    - clip:ma-wa-35
+    - sb-348452709
+    fx: flash
+  - say: They pay for the ground work under a fourth concourse, and for two huge power stations to run it all.
+    show:
+    - clip:ma-dz-42
+    - clip:ma-wa-1
+    - sb-348854623
+  - say: Earlier contracts already covered the little trains that will carry passengers between the concourses, and the baggage system.
+    show:
+    - clip:ma-wa-30
+    - clip:ma-wa-14
+    - sb-349333525
+    sfx: impact
+  - say: Remember the question from the start? Why build a second giant airport? We are getting closer.
+    show:
+    - clip:ma-wa-33
+    - clip:ma-dz-27
+    - clip:ma-wa-52
+  - say: Enjoying this story? Tap like. It helps more than you think.
+    show:
+    - clip:ma-dz-13
+    - clip:ma-wa-26
+    - clip:ma-wa-51
+- beats:
+  - say: But an airport is not only steel. It is people.
+    show:
+    - sb-358897357
+    - clip:ma-ct-15
+  - say: Right now, about fourteen thousand people are working on the site.
+    show:
+    - sb-352395828
+    sfx: impact
+  - say: That is a small town of workers, on one building site.
+    show:
+    - sb-351810798
+    - clip:ma-ct-11
+    fx: flash
+  - say: By the official count, they have already dug out more than twenty-four million cubic metres of earth.
+    show:
+    - sb-347284183
+    - sb-353342743
+  - say: They have driven seven thousand six hundred and thirty-five piles deep into the ground.
+    show:
+    - clip:ma-ct-1
+    - sb-351783104
+  - say: Together, by the official numbers, these workers have put in more than twenty-one million hours.
+    show:
+    - clip:ma-ct-16
+    - sb-353652884
+    sfx: impact
+  - say: Day and night. In the desert heat. Cranes, trucks and workers in hard hats.
+    show:
+    - clip:ma-ct-14
+    - sb-349328360
+  - say: When the sun goes down, the floodlights come on, and the work goes on.
+    show:
+    - clip:ma-ct-5
+    - sb-351836685
+  - say: And Prince Hamdan does not only look at the drawings. He visits the people who keep Dubai's airport running.
+    show:
+    - clip:ma-ct-13
+    - clip:ma-ct-4
+    - clip:ma-ct-3
+  - say: In one official film, he walks through the Emirates flight kitchens, one of the biggest airline kitchens in the world.
+    show:
+    - clip:ma-ct-9
+    - clip:ma-ct-6
+    - clip:ma-ct-12
+    sfx: impact
+    fx: flash
+  - say: Workers in hair nets and blue gloves line up the food, plate by plate, for thousands of meals.
+    show:
+    - clip:ma-ct-10
+    - clip:ma-ct-2
+    - sb-346692139
+  - say: He stops at the bread, at the desserts, at every station.
+    show:
+    - clip:ma-ct-7
+    - clip:ma-ct-8
+  - say: At the end, the whole kitchen team gathers around him for a photo.
+    show:
+    - clip:ma-ct-18
+    - clip:ma-ct-17
+  - say: Every one of those meals will one day leave from the new airport too. So, we are almost at the answer to our question.
+    show:
+    - sb-4610709
+    - sb-349020364
+    sfx: impact
+- beats:
+  - say: And it will not stand alone in the desert.
+    show:
+    - clip:ma-mj-16
+    - sb-351922195
+  - say: Around the airport, a whole new city is planned in Dubai South, with homes for about one million people.
+    show:
+    - clip:ma-mj-7
+    - clip:ma-mj-18
+    - clip:ma-mj-17
+    fx: flash
+  - say: Prince Hamdan's Executive Council has also approved a new Dubai Metro extension to Al Maktoum International Airport City.
+    show:
+    - clip:ma-mj-13
+    - clip:ma-mj-11
+    - sb-349066785
+    sfx: whoosh
+  - say: So one day you could land, step onto the metro, and ride into the city without a car.
+    show:
+    - clip:ma-mj-5
+    - sb-354569516
+    - sb-2672937
+  - say: Imagine a family landing after a long flight, walking out of the terminal, and taking the train straight home.
+    show:
+    - clip:ma-mj-8
+    - sb-355182628
+    - sb-10943783
+  - say: One day before the airport announcement, Prince Hamdan was at the Dubai Majlis, at Qasr Al Bahr.
+    show:
+    - clip:ma-mj-12
+    - clip:ma-mj-1
+    - clip:ma-mj-20
+    sfx: impact
+  - say: Hundreds of business leaders sat at round tables, sharing ideas for the city.
+    show:
+    - clip:ma-mj-6
+    - clip:ma-mj-10
+    - clip:ma-mj-3
+    fx: flash
+  - say: He sat down at the tables with them, and simply listened.
+    show:
+    - clip:ma-mj-9
+    - clip:ma-mj-19
+  - say: Pens on paper, notes on the tables, and questions about Dubai's next chapter.
+    show:
+    - clip:ma-mj-2
+    - clip:ma-mj-14
+    - sb-348487819
+  - say: The very next day, the airport contracts were announced.
+    show:
+    - clip:ma-mj-15
+    - clip:ma-mj-4
+    sfx: impact
+- beats:
+  - say: So, why does Dubai need it? Here it is.
+    show:
+    - clip:ma-dx-12
+    - clip:ma-dx-31
+  - say: Dubai International is one of the busiest airports on Earth for international travellers.
+    show:
+    - clip:ma-dx-1
+    - clip:ma-dx-20
+    - clip:ma-dx-19
+  - say: It sits right in the middle of the city, with no space left to grow.
+    show:
+    - clip:ma-dx-3
+    - sb-354769074
+  - say: Homes, roads and towers have grown right up to its fences.
+    show:
+    - clip:ma-dx-8
+    - sb-11019623
+  - say: In another official film, Prince Hamdan walks through it himself.
+    show:
+    - clip:ma-dx-6
+    - clip:ma-dx-14
+    sfx: whoosh
+    fx: flash
+  - say: He meets the police officers at passport control, and watches the long lines of travellers.
+    show:
+    - clip:ma-dx-4
+    - clip:ma-dx-9
+    - clip:ma-dj-55
+  - say: He sits in the operations room, where every flight is watched on big screens.
+    show:
+    - clip:ma-dx-26
+    - clip:ma-dx-10
+  - say: And at the end, hundreds of airport, Emirates and flydubai staff fill every floor to see him.
+    show:
+    - clip:ma-dx-35
+    - clip:ma-dx-38
+    - clip:ma-dj-37
+  - say: 'Above them hangs one banner: Proud of UAE. And he told them he is proud of these teams.'
+    show:
+    - clip:ma-dx-39
+    - clip:ma-dx-2
+    - clip:ma-dx-40
+    sfx: whoosh
+  - say: But even the best team cannot make an old airport bigger. The city has grown all around it.
+    show:
+    - clip:ma-dj-56
+    - clip:ma-dj-54
+    - clip:ma-dx-16
+  - say: That is why, in the coming years, all of Dubai International's flights are planned to move to the new airport.
+    show:
+    - clip:ma-dx-37
+    - clip:ma-dj-38
+    - clip:ma-dj-47
+    fx: flash
+  - say: The old giant will hand over to a much bigger one, out in the open desert, with room to grow for decades.
+    show:
+    - clip:ma-dx-13
+    - clip:ma-dx-30
+    - sb-11084364
+    sfx: impact
+  - say: Dubai's first airport started with one runway of hard-packed sand. Now it is planning five, side by side.
+    show:
+    - clip:ma-dx-28
+    - clip:ma-dx-7
+    - sb-347793274
+  - say: 'Dubai was built on one simple idea: the world passes through here.'
+    show:
+    - clip:ma-dx-32
+    - sb-354656929
+  - say: In Prince Hamdan's words, Dubai remains the world's airport and destination.
+    show:
+    - clip:ma-dj-18
+    - clip:ma-dx-21
+    - clip:ma-dx-34
+    - clip:ma-dx-22
+    sfx: whoosh
+  - say: If the old airport cannot grow, the world will fly somewhere else.
+    show:
+    - clip:ma-dx-29
+    - clip:ma-dx-15
+    - sb-8866069
+  - say: So he is building the next one now. Before it is needed. Not after.
+    show:
+    - clip:ma-dx-17
+    - clip:ma-dx-18
+    fx: flash
+  - say: He said they are moving decisively ahead with phase one. Not for today, and not only for his generation.
+    show:
+    - clip:ma-dx-25
+    - clip:ma-dx-27
+    - clip:ma-dx-23
+  - say: In his own words, it is a project for generations.
+    show:
+    - clip:ma-dx-33
+    - clip:ma-dx-5
+    sfx: whoosh
+  - say: Can Dubai really pull off the biggest airport on the planet? Drop your answer in the comments, and subscribe so you never miss the next story.
+    show:
+    - clip:ma-dj-36
+    - clip:ma-dj-57
+    - clip:ma-dx-24
+    - clip:ma-dx-36

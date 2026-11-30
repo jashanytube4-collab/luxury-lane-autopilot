@@ -13394,3 +13394,1611 @@ clips:
     crop: [0.03, 0.14, 0.97, 0.845]
     note: first-pilot story, 2.5 s, scan cut (work/s6/scan.py), logos/captions cropped, by Rocky 2026-11-30
     credit: Dubai Media Office (official YouTube channel)
+  ma-as-7:
+    match: 'official|airports|putting|another'
+    yt: lfv5BeKJ8J4
+    parts:
+    - [19.24, 22.8]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.6 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-as-3:
+    match: 'official|airports|putting|another'
+    yt: lfv5BeKJ8J4
+    parts:
+    - [5.92, 8.88]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.0 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-as-16:
+    match: 'official|airports|putting|another'
+    yt: lfv5BeKJ8J4
+    parts:
+    - [48.32, 52.04]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.7 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-as-12:
+    match: 'stadium|airport|palace|tower'
+    yt: lfv5BeKJ8J4
+    parts:
+    - [36.36, 39.08]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 2.7 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-as-13:
+    match: 'official|airports|putting|another'
+    yt: lfv5BeKJ8J4
+    parts:
+    - [39.24, 41.84]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 2.6 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-as-1:
+    match: 'airshow|another|climbed|inside'
+    yt: lfv5BeKJ8J4
+    parts:
+    - [0.08, 2.36]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 2.3 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-as-9:
+    match: 'official|airports|putting|another'
+    yt: lfv5BeKJ8J4
+    parts:
+    - [25.72, 28.96]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-as-18:
+    match: 'stadium|airport|palace|tower'
+    yt: lfv5BeKJ8J4
+    parts:
+    - [55.6, 58.4]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 2.8 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-as-5:
+    match: 'official|airports|putting|another'
+    yt: lfv5BeKJ8J4
+    parts:
+    - [12.44, 15.68]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-as-11:
+    match: 'biggest|airport|planes|better'
+    yt: lfv5BeKJ8J4
+    parts:
+    - [32.52, 36.2]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.7 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-as-14:
+    match: 'official|airports|putting|another'
+    yt: lfv5BeKJ8J4
+    parts:
+    - [42.0, 45.24]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-as-2:
+    match: 'airlines|wanted|flying|close'
+    yt: lfv5BeKJ8J4
+    parts:
+    - [2.52, 5.76]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-as-15:
+    match: 'airshow|climbed|another|inside'
+    yt: lfv5BeKJ8J4
+    parts:
+    - [45.4, 48.16]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 2.8 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-as-10:
+    match: 'listened|windows|looked|build'
+    yt: lfv5BeKJ8J4
+    parts:
+    - [29.12, 32.36]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-as-6:
+    match: 'listened|windows|looked|build'
+    yt: lfv5BeKJ8J4
+    parts:
+    - [15.84, 19.08]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-as-17:
+    match: 'questions|cabins|walked|after'
+    yt: lfv5BeKJ8J4
+    parts:
+    - [52.2, 55.44]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-as-8:
+    match: 'questions|cabins|walked|after'
+    yt: lfv5BeKJ8J4
+    parts:
+    - [22.96, 25.56]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 2.6 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-as-4:
+    match: 'airlines|wanted|flying|close'
+    yt: lfv5BeKJ8J4
+    parts:
+    - [9.04, 12.28]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-as-19:
+    match: 'airlines|wanted|flying|close'
+    yt: lfv5BeKJ8J4
+    parts:
+    - [58.56, 61.24]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 2.7 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dz-24:
+    match: 'international|maktoum|airport|south'
+    yt: fGEM_-h_64w
+    parts:
+    - [110.96, 114.36]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 3.4 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-15:
+    match: 'explains|closely|listens|simply'
+    yt: fGEM_-h_64w
+    parts:
+    - [81.96, 85.2]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-2:
+    match: 'announced|contracts|dirhams|billion'
+    yt: fGEM_-h_64w
+    parts:
+    - [39.68, 42.92]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-3:
+    match: 'billion|eighty|first|phase'
+    yt: fGEM_-h_64w
+    parts:
+    - [43.08, 46.28]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-26:
+    match: 'population|passengers|country|almost'
+    yt: fGEM_-h_64w
+    parts:
+    - [117.92, 121.64]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 3.7 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-19:
+    match: 'contracts|dirhams|already|billion'
+    yt: fGEM_-h_64w
+    parts:
+    - [94.16, 97.4]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-16:
+    match: 'generations|investment|project|future'
+    yt: fGEM_-h_64w
+    parts:
+    - [85.36, 89.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 3.6 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-33:
+    match: 'explains|closely|listens|simply'
+    yt: fGEM_-h_64w
+    parts:
+    - [141.24, 144.4]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-21:
+    match: 'directions|blessing|father|guided'
+    yt: fGEM_-h_64w
+    parts:
+    - [100.6, 104.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 3.4 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-32:
+    match: 'passengers|finished|hundred|million'
+    yt: fGEM_-h_64w
+    parts:
+    - [137.84, 141.08]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-30:
+    match: 'emirates|airports|chairs|stands'
+    yt: fGEM_-h_64w
+    parts:
+    - [131.44, 134.68]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-20:
+    match: 'announcement|official|mohammed|designs'
+    yt: fGEM_-h_64w
+    parts:
+    - [97.56, 100.44]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 2.9 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-37:
+    match: 'basements|contracts|terminal|tunnels'
+    yt: fGEM_-h_64w
+    parts:
+    - [153.92, 156.96]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 3.0 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-10:
+    match: 'announcement|official|mohammed|designs'
+    yt: fGEM_-h_64w
+    parts:
+    - [66.0, 69.24]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-12:
+    match: 'announced|contracts|dirhams|billion'
+    yt: fGEM_-h_64w
+    parts:
+    - [72.8, 75.44]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 2.6 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-7:
+    match: 'announcement|mohammed|official|designs'
+    yt: fGEM_-h_64w
+    parts:
+    - [56.64, 60.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 3.4 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-38:
+    match: 'emirates|airports|chairs|models'
+    yt: fGEM_-h_64w
+    parts:
+    - [157.12, 159.88]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 2.8 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-6:
+    match: 'miniature|terminal|models|tables'
+    yt: fGEM_-h_64w
+    parts:
+    - [53.24, 56.48]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-8:
+    match: 'announced|contracts|dirhams|billion'
+    yt: fGEM_-h_64w
+    parts:
+    - [60.16, 63.2]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 3.0 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-5:
+    match: 'emirates|airports|chairs|models'
+    yt: fGEM_-h_64w
+    parts:
+    - [49.84, 53.08]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-11:
+    match: 'emirates|airports|chairs|stands'
+    yt: fGEM_-h_64w
+    parts:
+    - [69.4, 72.64]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-1:
+    match: 'explains|closely|listens|simply'
+    yt: fGEM_-h_64w
+    parts:
+    - [36.28, 39.52]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-9:
+    match: 'explains|closely|listens|simply'
+    yt: fGEM_-h_64w
+    parts:
+    - [63.36, 65.84]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 2.5 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-29:
+    match: 'explains|closely|listens|simply'
+    yt: fGEM_-h_64w
+    parts:
+    - [128.44, 131.28]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 2.8 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-18:
+    match: 'explains|closely|listens|simply'
+    yt: fGEM_-h_64w
+    parts:
+    - [91.64, 94.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 2.4 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-41:
+    match: 'passenger|official|approved|terminal'
+    yt: fGEM_-h_64w
+    parts:
+    - [165.92, 169.4]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 3.5 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-28:
+    match: 'passenger|official|approved|terminal'
+    yt: fGEM_-h_64w
+    parts:
+    - [124.72, 128.28]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 3.6 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-42:
+    match: 'concourse|stations|fourth|ground'
+    yt: fGEM_-h_64w
+    parts:
+    - [169.56, 172.24]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 2.7 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-4:
+    match: 'concrete|turning|paper|plans'
+    yt: fGEM_-h_64w
+    parts:
+    - [46.44, 49.68]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-47:
+    match: 'aircraft|hundred|picture|really'
+    yt: fGEM_-h_64w
+    parts:
+    - [186.56, 189.84]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 3.3 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-62:
+    match: 'announcement|official|mohammed|designs'
+    yt: fGEM_-h_64w
+    parts:
+    - [233.4, 236.64]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-22:
+    match: 'kilometres|seventy|airport|desert'
+    yt: fGEM_-h_64w
+    parts:
+    - [104.16, 107.4]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-25:
+    match: 'international|officially|airports|times'
+    yt: fGEM_-h_64w
+    parts:
+    - [114.52, 117.76]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-23:
+    match: 'international|visitors|running|runways'
+    yt: fGEM_-h_64w
+    parts:
+    - [107.56, 110.8]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-17:
+    match: 'billion|eighty|first|phase'
+    yt: fGEM_-h_64w
+    parts:
+    - [89.16, 91.48]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 2.3 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-14:
+    match: 'passengers|finished|hundred|million'
+    yt: fGEM_-h_64w
+    parts:
+    - [78.56, 81.8]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-31:
+    match: 'population|passengers|country|almost'
+    yt: fGEM_-h_64w
+    parts:
+    - [134.84, 137.68]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 2.8 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-27:
+    match: 'question|remember|getting|airport'
+    yt: fGEM_-h_64w
+    parts:
+    - [121.8, 124.56]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 2.8 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-dz-13:
+    match: 'enjoying|story|helps|think'
+    yt: fGEM_-h_64w
+    parts:
+    - [75.6, 78.4]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: first-pilot story, 2.8 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Akhbar Al Emarat (official YouTube channel)
+  ma-ct-15:
+    match: 'airport|steel|only'
+    yt: dqHJNCvTX7M
+    parts:
+    - [42.68, 46.32]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: first-pilot story, 3.6 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Dhafra TV (official YouTube channel)
+  ma-ct-11:
+    match: 'building|workers|small|town'
+    yt: dqHJNCvTX7M
+    parts:
+    - [28.68, 32.08]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: first-pilot story, 3.4 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Dhafra TV (official YouTube channel)
+  ma-ct-14:
+    match: 'workers|desert|trucks|cranes'
+    yt: dqHJNCvTX7M
+    parts:
+    - [39.28, 42.52]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Dhafra TV (official YouTube channel)
+  ma-ct-16:
+    match: 'official|together|workers|million'
+    yt: dqHJNCvTX7M
+    parts:
+    - [46.48, 49.72]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Dhafra TV (official YouTube channel)
+  ma-ct-1:
+    match: 'thousand|hundred|driven|thirty'
+    yt: dqHJNCvTX7M
+    parts:
+    - [0.08, 2.72]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: first-pilot story, 2.6 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Dhafra TV (official YouTube channel)
+  ma-ct-13:
+    match: 'drawings|running|airport|visits'
+    yt: dqHJNCvTX7M
+    parts:
+    - [35.88, 39.12]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Dhafra TV (official YouTube channel)
+  ma-ct-4:
+    match: 'drawings|running|airport|visits'
+    yt: dqHJNCvTX7M
+    parts:
+    - [8.24, 10.72]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: first-pilot story, 2.5 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Dhafra TV (official YouTube channel)
+  ma-ct-9:
+    match: 'official|emirates|kitchens|biggest'
+    yt: dqHJNCvTX7M
+    parts:
+    - [22.36, 25.84]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: first-pilot story, 3.5 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Dhafra TV (official YouTube channel)
+  ma-ct-6:
+    match: 'official|emirates|kitchens|biggest'
+    yt: dqHJNCvTX7M
+    parts:
+    - [13.48, 16.04]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: first-pilot story, 2.6 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Dhafra TV (official YouTube channel)
+  ma-ct-5:
+    match: 'floodlights|work|goes|down'
+    yt: dqHJNCvTX7M
+    parts:
+    - [10.88, 13.32]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: first-pilot story, 2.4 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Dhafra TV (official YouTube channel)
+  ma-ct-10:
+    match: 'thousands|workers|gloves|meals'
+    yt: dqHJNCvTX7M
+    parts:
+    - [26.0, 28.52]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: first-pilot story, 2.5 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Dhafra TV (official YouTube channel)
+  ma-ct-12:
+    match: 'official|emirates|kitchens|biggest'
+    yt: dqHJNCvTX7M
+    parts:
+    - [32.24, 35.72]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: first-pilot story, 3.5 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Dhafra TV (official YouTube channel)
+  ma-ct-7:
+    match: 'desserts|station|stops|bread'
+    yt: dqHJNCvTX7M
+    parts:
+    - [16.2, 18.8]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: first-pilot story, 2.6 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Dhafra TV (official YouTube channel)
+  ma-ct-8:
+    match: 'desserts|station|stops|bread'
+    yt: dqHJNCvTX7M
+    parts:
+    - [18.96, 22.2]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Dhafra TV (official YouTube channel)
+  ma-ct-17:
+    match: 'gathers|kitchen|around|photo'
+    yt: dqHJNCvTX7M
+    parts:
+    - [49.88, 52.32]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: first-pilot story, 2.4 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Dhafra TV (official YouTube channel)
+  ma-ct-18:
+    match: 'gathers|kitchen|around|photo'
+    yt: dqHJNCvTX7M
+    parts:
+    - [52.48, 55.72]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Dhafra TV (official YouTube channel)
+  ma-ct-3:
+    match: 'drawings|running|airport|visits'
+    yt: dqHJNCvTX7M
+    parts:
+    - [5.56, 8.08]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: first-pilot story, 2.5 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Dhafra TV (official YouTube channel)
+  ma-ct-2:
+    match: 'thousands|workers|gloves|meals'
+    yt: dqHJNCvTX7M
+    parts:
+    - [2.88, 5.4]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: first-pilot story, 2.5 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Dhafra TV (official YouTube channel)
+  ma-mj-7:
+    match: 'million|airport|planned|around'
+    yt: rwd_zGgfYSQ
+    parts:
+    - [16.95, 19.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: first-pilot story, 2.8 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Ittihad news centre (official YouTube channel)
+  ma-mj-17:
+    match: 'million|airport|planned|around'
+    yt: rwd_zGgfYSQ
+    parts:
+    - [45.18, 47.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: first-pilot story, 2.7 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Ittihad news centre (official YouTube channel)
+  ma-mj-3:
+    match: 'hundreds|business|sharing|leaders'
+    yt: rwd_zGgfYSQ
+    parts:
+    - [5.65, 8.39]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: first-pilot story, 2.7 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Ittihad news centre (official YouTube channel)
+  ma-mj-13:
+    match: 'international|extension|executive|approved'
+    yt: rwd_zGgfYSQ
+    parts:
+    - [33.91, 36.55]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: first-pilot story, 2.6 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Ittihad news centre (official YouTube channel)
+  ma-mj-16:
+    match: 'desert|stand|alone'
+    yt: rwd_zGgfYSQ
+    parts:
+    - [42.41, 45.02]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: first-pilot story, 2.6 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Ittihad news centre (official YouTube channel)
+  ma-mj-11:
+    match: 'international|extension|executive|approved'
+    yt: rwd_zGgfYSQ
+    parts:
+    - [28.25, 30.99]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: first-pilot story, 2.7 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Ittihad news centre (official YouTube channel)
+  ma-mj-5:
+    match: 'without|metro|land|ride'
+    yt: rwd_zGgfYSQ
+    parts:
+    - [11.31, 13.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: first-pilot story, 2.6 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Ittihad news centre (official YouTube channel)
+  ma-mj-18:
+    match: 'million|airport|planned|around'
+    yt: rwd_zGgfYSQ
+    parts:
+    - [48.08, 50.69]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: first-pilot story, 2.6 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Ittihad news centre (official YouTube channel)
+  ma-mj-8:
+    match: 'terminal|straight|landing|walking'
+    yt: rwd_zGgfYSQ
+    parts:
+    - [19.88, 22.45]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: first-pilot story, 2.6 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Ittihad news centre (official YouTube channel)
+  ma-mj-1:
+    match: 'announcement|airport|before|majlis'
+    yt: rwd_zGgfYSQ
+    parts:
+    - [0.08, 2.75]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: first-pilot story, 2.7 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Ittihad news centre (official YouTube channel)
+  ma-mj-20:
+    match: 'announcement|airport|before|majlis'
+    yt: rwd_zGgfYSQ
+    parts:
+    - [53.51, 56.59]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: first-pilot story, 3.1 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Ittihad news centre (official YouTube channel)
+  ma-mj-6:
+    match: 'hundreds|business|sharing|leaders'
+    yt: rwd_zGgfYSQ
+    parts:
+    - [14.08, 16.79]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: first-pilot story, 2.7 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Ittihad news centre (official YouTube channel)
+  ma-mj-10:
+    match: 'hundreds|business|sharing|leaders'
+    yt: rwd_zGgfYSQ
+    parts:
+    - [25.45, 28.09]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: first-pilot story, 2.6 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Ittihad news centre (official YouTube channel)
+  ma-mj-4:
+    match: 'announced|contracts|airport|next'
+    yt: rwd_zGgfYSQ
+    parts:
+    - [8.55, 11.15]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: first-pilot story, 2.6 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Ittihad news centre (official YouTube channel)
+  ma-mj-9:
+    match: 'listened|simply|tables|down'
+    yt: rwd_zGgfYSQ
+    parts:
+    - [22.61, 25.29]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: first-pilot story, 2.7 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Ittihad news centre (official YouTube channel)
+  ma-mj-19:
+    match: 'listened|simply|tables|down'
+    yt: rwd_zGgfYSQ
+    parts:
+    - [50.85, 53.35]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: first-pilot story, 2.5 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Ittihad news centre (official YouTube channel)
+  ma-mj-14:
+    match: 'questions|chapter|tables|notes'
+    yt: rwd_zGgfYSQ
+    parts:
+    - [36.71, 39.42]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: first-pilot story, 2.7 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Ittihad news centre (official YouTube channel)
+  ma-mj-12:
+    match: 'announcement|airport|before|majlis'
+    yt: rwd_zGgfYSQ
+    parts:
+    - [31.15, 33.75]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: first-pilot story, 2.6 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Ittihad news centre (official YouTube channel)
+  ma-mj-15:
+    match: 'announced|contracts|airport|next'
+    yt: rwd_zGgfYSQ
+    parts:
+    - [39.58, 42.25]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: first-pilot story, 2.7 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Ittihad news centre (official YouTube channel)
+  ma-mj-2:
+    match: 'questions|chapter|tables|notes'
+    yt: rwd_zGgfYSQ
+    parts:
+    - [2.91, 5.49]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: first-pilot story, 2.6 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Al Ittihad news centre (official YouTube channel)
+  ma-dl-16:
+    match: 'airshow|central|airport|rising'
+    yt: xbVQCmsX0JU
+    parts:
+    - [45.19, 47.47]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 2.3 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Aletihad (official YouTube channel)
+  ma-dl-10:
+    match: 'coloured|painting|display|desert'
+    yt: xbVQCmsX0JU
+    parts:
+    - [27.04, 30.28]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Aletihad (official YouTube channel)
+  ma-dl-1:
+    match: 'delegations|received|mohamed|khaled'
+    yt: xbVQCmsX0JU
+    parts:
+    - [0.08, 2.89]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 2.8 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Aletihad (official YouTube channel)
+  ma-dl-7:
+    match: 'airshow|another|climbed|inside'
+    yt: xbVQCmsX0JU
+    parts:
+    - [18.06, 20.94]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 2.9 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Aletihad (official YouTube channel)
+  ma-dl-15:
+    match: 'biggest|airport|planes|better'
+    yt: xbVQCmsX0JU
+    parts:
+    - [42.06, 45.03]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.0 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Aletihad (official YouTube channel)
+  ma-dl-6:
+    match: 'delegations|received|mohamed|khaled'
+    yt: xbVQCmsX0JU
+    parts:
+    - [14.26, 17.9]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.6 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Aletihad (official YouTube channel)
+  ma-dl-9:
+    match: 'stadium|airport|palace|tower'
+    yt: xbVQCmsX0JU
+    parts:
+    - [24.07, 26.88]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 2.8 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Aletihad (official YouTube channel)
+  ma-dl-8:
+    match: 'airshow|central|airport|rising'
+    yt: xbVQCmsX0JU
+    parts:
+    - [21.1, 23.91]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 2.8 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Aletihad (official YouTube channel)
+  ma-dl-4:
+    match: 'delegations|received|mohamed|khaled'
+    yt: xbVQCmsX0JU
+    parts:
+    - [8.89, 11.26]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 2.4 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Aletihad (official YouTube channel)
+  ma-dl-5:
+    match: 'officials|handshake|generals|another'
+    yt: xbVQCmsX0JU
+    parts:
+    - [11.42, 14.1]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 2.7 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Aletihad (official YouTube channel)
+  ma-dl-11:
+    match: 'officials|handshake|generals|another'
+    yt: xbVQCmsX0JU
+    parts:
+    - [30.44, 32.95]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 2.5 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Aletihad (official YouTube channel)
+  ma-dl-13:
+    match: 'officials|handshake|generals|another'
+    yt: xbVQCmsX0JU
+    parts:
+    - [36.68, 38.93]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 2.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Aletihad (official YouTube channel)
+  ma-dl-22:
+    match: 'biggest|airport|planes|better'
+    yt: xbVQCmsX0JU
+    parts:
+    - [63.04, 66.28]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Aletihad (official YouTube channel)
+  ma-dl-18:
+    match: 'delegations|received|mohamed|khaled'
+    yt: xbVQCmsX0JU
+    parts:
+    - [51.03, 53.74]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 2.7 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Aletihad (official YouTube channel)
+  ma-dl-17:
+    match: 'coloured|painting|display|desert'
+    yt: xbVQCmsX0JU
+    parts:
+    - [47.63, 50.87]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Aletihad (official YouTube channel)
+  ma-dl-20:
+    match: 'coloured|painting|display|desert'
+    yt: xbVQCmsX0JU
+    parts:
+    - [57.04, 60.28]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Aletihad (official YouTube channel)
+  ma-dl-21:
+    match: 'watched|seat|eyes'
+    yt: xbVQCmsX0JU
+    parts:
+    - [60.44, 62.88]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 2.4 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Aletihad (official YouTube channel)
+  ma-dl-19:
+    match: 'watched|seat|eyes'
+    yt: xbVQCmsX0JU
+    parts:
+    - [53.9, 56.88]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.0 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Aletihad (official YouTube channel)
+  ma-dl-14:
+    match: 'coloured|painting|display|desert'
+    yt: xbVQCmsX0JU
+    parts:
+    - [39.09, 41.9]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 2.8 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Aletihad (official YouTube channel)
+  ma-dl-24:
+    match: 'standing|biggest|visitor|planned'
+    yt: xbVQCmsX0JU
+    parts:
+    - [69.62, 71.96]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 2.3 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Aletihad (official YouTube channel)
+  ma-dl-23:
+    match: 'standing|biggest|visitor|planned'
+    yt: xbVQCmsX0JU
+    parts:
+    - [66.44, 69.46]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.0 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Aletihad (official YouTube channel)
+  ma-dl-12:
+    match: 'standing|biggest|visitor|planned'
+    yt: xbVQCmsX0JU
+    parts:
+    - [33.11, 36.52]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.4 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Aletihad (official YouTube channel)
+  ma-dx-12:
+    match: 'need|does|here'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [36.2, 39.32]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.1 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-31:
+    match: 'need|does|here'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [98.88, 102.0]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.1 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-1:
+    match: 'international|travellers|airports|busiest'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [0.08, 3.04]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.0 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-19:
+    match: 'international|travellers|airports|busiest'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [58.64, 61.88]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-2:
+    match: 'banner|proud|hangs|teams'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [3.2, 6.88]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.7 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-3:
+    match: 'middle|space|right|sits'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [7.04, 9.56]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 2.5 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-8:
+    match: 'fences|towers|grown|roads'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [23.32, 26.52]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-6:
+    match: 'official|through|another|himself'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [16.52, 19.76]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-14:
+    match: 'official|through|another|himself'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [42.88, 46.12]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-4:
+    match: 'travellers|passport|officers|watches'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [9.72, 12.96]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-9:
+    match: 'travellers|passport|officers|watches'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [26.68, 29.24]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 2.6 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-7:
+    match: 'planning|started|airport|packed'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [19.92, 23.16]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-26:
+    match: 'operations|watched|screens|flight'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [82.48, 85.52]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.0 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-10:
+    match: 'operations|watched|screens|flight'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [29.4, 32.64]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-24:
+    match: 'subscribe|comments|biggest|airport'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [75.68, 78.92]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-35:
+    match: 'flydubai|emirates|hundreds|airport'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [111.96, 114.48]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 2.5 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-37:
+    match: 'international|flights|planned|airport'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [117.52, 121.24]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.7 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-38:
+    match: 'flydubai|emirates|hundreds|airport'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [121.4, 124.64]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-41:
+    match: 'banner|teams|proud|above'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [130.88, 134.12]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-39:
+    match: 'banner|proud|hangs|teams'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [124.8, 127.32]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 2.5 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-40:
+    match: 'banner|proud|hangs|teams'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [127.48, 130.72]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-15:
+    match: 'somewhere|airport|cannot|world'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [46.28, 48.52]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 2.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-16:
+    match: 'airport|cannot|around|bigger'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [48.68, 51.6]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 2.9 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-20:
+    match: 'international|travellers|airports|busiest'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [62.04, 65.08]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.0 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-22:
+    match: 'destination|remains|airport|words'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [68.44, 71.52]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.1 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-11:
+    match: 'international|airport|planned|flights'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [32.8, 36.04]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-13:
+    match: 'decades|desert|bigger|giant'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [39.48, 42.72]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-28:
+    match: 'planning|started|airport|packed'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [89.6, 92.84]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-29:
+    match: 'somewhere|airport|cannot|world'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [93.0, 95.72]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 2.7 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-21:
+    match: 'destination|remains|airport|words'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [65.24, 68.28]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.0 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-34:
+    match: 'destination|remains|airport|words'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [108.44, 111.8]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.4 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-30:
+    match: 'decades|desert|bigger|giant'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [95.88, 98.72]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 2.8 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-17:
+    match: 'building|before|needed|after'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [51.76, 55.08]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.3 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-18:
+    match: 'building|before|needed|after'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [55.24, 58.48]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-25:
+    match: 'decisively|generation|moving|ahead'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [79.08, 82.32]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-27:
+    match: 'decisively|generation|moving|ahead'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [85.68, 89.44]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.8 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-23:
+    match: 'decisively|generation|moving|ahead'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [71.68, 75.52]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.8 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-32:
+    match: 'through|passes|simple|world'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [102.16, 104.92]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 2.8 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-33:
+    match: 'generations|project|words'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [105.08, 108.28]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-5:
+    match: 'generations|project|words'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [13.12, 16.36]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dx-36:
+    match: 'subscribe|comments|biggest|airport'
+    yt: 6ds_EzLnWeU
+    parts:
+    - [114.64, 117.36]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: first-pilot story, 2.7 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-wa-49:
+    match: 'contracts|dirhams|already|billion'
+    yt: Ywt7pDM2AwE
+    parts:
+    - [156.2, 158.68]
+    crop: [0.125, 0.135, 0.875, 0.865]
+    note: first-pilot story, 2.5 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-wa-1:
+    match: 'concourse|stations|fourth|ground'
+    yt: Ywt7pDM2AwE
+    parts:
+    - [0.08, 2.4]
+    crop: [0.125, 0.135, 0.875, 0.865]
+    note: first-pilot story, 2.3 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-wa-15:
+    match: 'miniature|terminal|models|tables'
+    yt: Ywt7pDM2AwE
+    parts:
+    - [47.24, 50.48]
+    crop: [0.125, 0.135, 0.875, 0.865]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-wa-29:
+    match: 'passenger|official|approved|terminal'
+    yt: Ywt7pDM2AwE
+    parts:
+    - [91.6, 94.84]
+    crop: [0.125, 0.135, 0.875, 0.865]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-wa-33:
+    match: 'question|remember|getting|airport'
+    yt: Ywt7pDM2AwE
+    parts:
+    - [104.96, 108.08]
+    crop: [0.125, 0.135, 0.875, 0.865]
+    note: first-pilot story, 3.1 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-wa-18:
+    match: 'directions|blessing|father|guided'
+    yt: Ywt7pDM2AwE
+    parts:
+    - [56.52, 59.12]
+    crop: [0.125, 0.135, 0.875, 0.865]
+    note: first-pilot story, 2.6 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-wa-50:
+    match: 'contracts|dirhams|already|billion'
+    yt: Ywt7pDM2AwE
+    parts:
+    - [158.84, 161.08]
+    crop: [0.125, 0.135, 0.875, 0.865]
+    note: first-pilot story, 2.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-wa-17:
+    match: x
+    yt: Ywt7pDM2AwE
+    parts:
+    - [54.04, 56.36]
+    crop: [0.125, 0.135, 0.875, 0.865]
+    note: first-pilot story, 2.3 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-wa-39:
+    match: 'international|maktoum|airport|south'
+    yt: Ywt7pDM2AwE
+    parts:
+    - [123.52, 126.96]
+    crop: [0.125, 0.135, 0.875, 0.865]
+    note: first-pilot story, 3.4 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-wa-41:
+    match: 'aircraft|hundred|picture|really'
+    yt: Ywt7pDM2AwE
+    parts:
+    - [130.52, 133.92]
+    crop: [0.125, 0.135, 0.875, 0.865]
+    note: first-pilot story, 3.4 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-wa-53:
+    match: 'international|visitors|running|runways'
+    yt: Ywt7pDM2AwE
+    parts:
+    - [166.4, 169.64]
+    crop: [0.125, 0.135, 0.875, 0.865]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-wa-8:
+    match: 'kilometres|seventy|airport|desert'
+    yt: Ywt7pDM2AwE
+    parts:
+    - [23.04, 26.28]
+    crop: [0.125, 0.135, 0.875, 0.865]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-wa-11:
+    match: 'international|officially|airports|times'
+    yt: Ywt7pDM2AwE
+    parts:
+    - [33.24, 36.48]
+    crop: [0.125, 0.135, 0.875, 0.865]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-wa-5:
+    match: 'international|officially|airports|times'
+    yt: Ywt7pDM2AwE
+    parts:
+    - [12.52, 16.16]
+    crop: [0.125, 0.135, 0.875, 0.865]
+    note: first-pilot story, 3.6 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-wa-25:
+    match: 'passengers|finished|hundred|million'
+    yt: Ywt7pDM2AwE
+    parts:
+    - [79.28, 82.52]
+    crop: [0.125, 0.135, 0.875, 0.865]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-wa-28:
+    match: 'passengers|finished|hundred|million'
+    yt: Ywt7pDM2AwE
+    parts:
+    - [88.36, 91.44]
+    crop: [0.125, 0.135, 0.875, 0.865]
+    note: first-pilot story, 3.1 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-wa-43:
+    match: 'population|passengers|country|almost'
+    yt: Ywt7pDM2AwE
+    parts:
+    - [136.68, 140.32]
+    crop: [0.125, 0.135, 0.875, 0.865]
+    note: first-pilot story, 3.6 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-wa-19:
+    match: 'basements|contracts|terminal|tunnels'
+    yt: Ywt7pDM2AwE
+    parts:
+    - [59.28, 62.52]
+    crop: [0.125, 0.135, 0.875, 0.865]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-wa-44:
+    match: x
+    yt: Ywt7pDM2AwE
+    parts:
+    - [140.48, 143.12]
+    crop: [0.125, 0.135, 0.875, 0.865]
+    note: first-pilot story, 2.6 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-wa-35:
+    match: 'concourses|roofs|giant|steel'
+    yt: Ywt7pDM2AwE
+    parts:
+    - [111.52, 114.28]
+    crop: [0.125, 0.135, 0.875, 0.865]
+    note: first-pilot story, 2.8 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-wa-9:
+    match: 'generations|investment|project|future'
+    yt: Ywt7pDM2AwE
+    parts:
+    - [26.44, 29.68]
+    crop: [0.125, 0.135, 0.875, 0.865]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-wa-30:
+    match: 'passengers|concourses|contracts|earlier'
+    yt: Ywt7pDM2AwE
+    parts:
+    - [95.0, 97.52]
+    crop: [0.125, 0.135, 0.875, 0.865]
+    note: first-pilot story, 2.5 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-wa-14:
+    match: 'passengers|concourses|contracts|earlier'
+    yt: Ywt7pDM2AwE
+    parts:
+    - [43.84, 47.08]
+    crop: [0.125, 0.135, 0.875, 0.865]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-wa-52:
+    match: 'question|remember|getting|airport'
+    yt: Ywt7pDM2AwE
+    parts:
+    - [163.84, 166.24]
+    crop: [0.125, 0.135, 0.875, 0.865]
+    note: first-pilot story, 2.4 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-wa-7:
+    match: 'emirates|airports|chairs|models'
+    yt: Ywt7pDM2AwE
+    parts:
+    - [19.72, 22.88]
+    crop: [0.125, 0.135, 0.875, 0.865]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-wa-51:
+    match: 'enjoying|story|helps|think'
+    yt: Ywt7pDM2AwE
+    parts:
+    - [161.24, 163.68]
+    crop: [0.125, 0.135, 0.875, 0.865]
+    note: first-pilot story, 2.4 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dj-56:
+    match: 'airport|cannot|around|bigger'
+    yt: JffVnFAFlr4
+    parts:
+    - [230.32, 233.8]
+    crop: [0.05, 0.06, 0.88, 0.8]
+    note: first-pilot story, 3.5 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Dubai TV (official YouTube channel)
+  ma-dj-57:
+    match: 'subscribe|comments|biggest|airport'
+    yt: JffVnFAFlr4
+    parts:
+    - [233.96, 237.2]
+    crop: [0.05, 0.06, 0.88, 0.8]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Dubai TV (official YouTube channel)
+  ma-dj-37:
+    match: 'flydubai|emirates|hundreds|airport'
+    yt: JffVnFAFlr4
+    parts:
+    - [168.4, 171.64]
+    crop: [0.05, 0.06, 0.88, 0.8]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Dubai TV (official YouTube channel)
+  ma-dj-45:
+    match: 'decades|desert|bigger|giant'
+    yt: JffVnFAFlr4
+    parts:
+    - [193.84, 197.08]
+    crop: [0.05, 0.06, 0.88, 0.8]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Dubai TV (official YouTube channel)
+  ma-dj-43:
+    match: 'international|travellers|airports|busiest'
+    yt: JffVnFAFlr4
+    parts:
+    - [188.6, 190.92]
+    crop: [0.05, 0.06, 0.88, 0.8]
+    note: first-pilot story, 2.3 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Dubai TV (official YouTube channel)
+  ma-dj-58:
+    match: 'airport|cannot|bigger|around'
+    yt: JffVnFAFlr4
+    parts:
+    - [237.36, 240.2]
+    crop: [0.05, 0.06, 0.88, 0.8]
+    note: first-pilot story, 2.8 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Dubai TV (official YouTube channel)
+  ma-dj-54:
+    match: 'airport|cannot|around|bigger'
+    yt: JffVnFAFlr4
+    parts:
+    - [223.72, 226.64]
+    crop: [0.05, 0.06, 0.88, 0.8]
+    note: first-pilot story, 2.9 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Dubai TV (official YouTube channel)
+  ma-wa-26:
+    match: 'enjoying|story|helps|think'
+    yt: Ywt7pDM2AwE
+    parts:
+    - [82.68, 85.52]
+    crop: [0.125, 0.135, 0.875, 0.865]
+    note: first-pilot story, 2.8 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-wa-22:
+    match: 'announcement|official|mohammed|designs'
+    yt: Ywt7pDM2AwE
+    parts:
+    - [69.6, 72.8]
+    crop: [0.125, 0.135, 0.875, 0.865]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dj-18:
+    match: 'destination|remains|airport|words'
+    yt: JffVnFAFlr4
+    parts:
+    - [107.92, 110.28]
+    crop: [0.05, 0.06, 0.88, 0.8]
+    note: first-pilot story, 2.4 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Dubai TV (official YouTube channel)
+  ma-dj-38:
+    match: 'international|flights|planned|airport'
+    yt: JffVnFAFlr4
+    parts:
+    - [171.8, 175.04]
+    crop: [0.05, 0.06, 0.88, 0.8]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Dubai TV (official YouTube channel)
+  ma-dj-55:
+    match: 'travellers|passport|officers|watches'
+    yt: JffVnFAFlr4
+    parts:
+    - [226.8, 230.16]
+    crop: [0.05, 0.06, 0.88, 0.8]
+    note: first-pilot story, 3.4 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Dubai TV (official YouTube channel)
+  ma-dj-44:
+    match: 'travellers|passport|officers|control'
+    yt: JffVnFAFlr4
+    parts:
+    - [191.08, 193.68]
+    crop: [0.05, 0.06, 0.88, 0.8]
+    note: first-pilot story, 2.6 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Dubai TV (official YouTube channel)
+  ma-dj-36:
+    match: 'subscribe|comments|biggest|airport'
+    yt: JffVnFAFlr4
+    parts:
+    - [165.0, 168.24]
+    crop: [0.05, 0.06, 0.88, 0.8]
+    note: first-pilot story, 3.2 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Dubai TV (official YouTube channel)
+  ma-wa-34:
+    match: 'passenger|official|approved|terminal'
+    yt: Ywt7pDM2AwE
+    parts:
+    - [108.24, 111.36]
+    crop: [0.125, 0.135, 0.875, 0.865]
+    note: first-pilot story, 3.1 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Emirates News Agency WAM (official YouTube channel)
+  ma-dj-47:
+    match: 'international|flights|planned|airport'
+    yt: JffVnFAFlr4
+    parts:
+    - [200.64, 203.92]
+    crop: [0.05, 0.06, 0.88, 0.8]
+    note: first-pilot story, 3.3 s, scan cut (work/s7/scan.py), logos/captions cropped, by Rocky 2026-11-30
+    credit: Dubai TV (official YouTube channel)

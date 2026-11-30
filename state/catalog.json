@@ -21129,7 +21129,7 @@
   "last_short": "2026-12-01",
   "long": "2026-10-14",
   "montage_exhausted": true,
-  "montage_used": 26,
+  "montage_used": 27,
   "remix_ranges": [
    [
     69.8570571289648,
@@ -21170,6 +21170,10 @@
    [
     75.52868812483389,
     77.1073716176171
+   ],
+   [
+    65.44,
+    67.36
    ]
   ],
   "remix_reset": "2026-11-24",
@@ -21709,7 +21713,7 @@
  },
  "official film 7jcVd90JBfk official footage of sheikh hamdan": {
   "last_short": "2026-12-01",
-  "montage_used": 3,
+  "montage_used": 4,
   "remix_ranges": [
    [
     77.46179049148992,
@@ -21718,6 +21722,10 @@
    [
     71.75484079769451,
     74.23139595726099
+   ],
+   [
+    28.69691178133179,
+    30.452037383987303
    ]
   ],
   "shot_ranges": [
@@ -21772,22 +21780,30 @@
  },
  "official film C57H2NuvHzw official footage of sheikh hamdan": {
   "last_short": "2026-12-01",
-  "montage_used": 1,
+  "montage_used": 2,
   "remix_ranges": [
    [
     113.74264013395796,
     115.53325159370104
+   ],
+   [
+    128.71727062129355,
+    131.02433262934923
    ]
   ],
   "video_len": 143
  },
  "official film D5ZOCEaVXCo ..": {
   "last_short": "2026-12-01",
-  "montage_used": 1,
+  "montage_used": 2,
   "remix_ranges": [
    [
     21.976483184532743,
     24.380743616285333
+   ],
+   [
+    15.351450818574758,
+    17.65528323523546
    ]
   ],
   "video_exhausted": true,
@@ -21839,7 +21855,7 @@
  },
  "official film GUwZ4jFrDak official footage of sheikh hamdan": {
   "last_short": "2026-12-01",
-  "montage_used": 5,
+  "montage_used": 6,
   "remix_ranges": [
    [
     567.5600000000001,
@@ -21860,6 +21876,10 @@
    [
     629.025365396376,
     631.4583320940668
+   ],
+   [
+    554.72,
+    556.4
    ]
   ],
   "video_len": 706
@@ -21898,7 +21918,7 @@
  "official film K7Z17wuIxso uae president hugs indian pilot smit machchhar, who averted": {
   "fails": 1,
   "last_short": "2026-12-01",
-  "montage_used": 4,
+  "montage_used": 5,
   "remix_ranges": [
    [
     17.33124911125836,
@@ -21915,6 +21935,10 @@
    [
     66.4041686591705,
     68.16921631748319
+   ],
+   [
+    59.334647900582645,
+    61.699386479479834
    ]
   ],
   "shorts_made": 1,
@@ -21958,7 +21982,7 @@
  },
  "official film MFmLhUDzoO4 uae honours indian captain smit machchhar for averting hijac": {
   "last_short": "2026-12-01",
-  "montage_used": 2,
+  "montage_used": 3,
   "remix_ranges": [
    [
     175.73223848378242,
@@ -21967,6 +21991,10 @@
    [
     79.08869885546194,
     80.76241309406993
+   ],
+   [
+    115.64775374104859,
+    117.86821369944998
    ]
   ],
   "shorts_made": 1,
@@ -22251,11 +22279,15 @@
  },
  "official film egJ-2TN1h8A official footage of sheikh hamdan": {
   "last_short": "2026-12-01",
-  "montage_used": 2,
+  "montage_used": 3,
   "remix_ranges": [
    [
     12.939999837545978,
     14.534259386017858
+   ],
+   [
+    38.90548850966072,
+    40.6812519778178
    ]
   ],
   "shot_ranges": [
@@ -22388,6 +22420,7 @@
  },
  "official film l4bzl4gKFfg co-pilot stabs captain aboard israel-bound flight fz1073, pl": {
   "montage_exhausted": true,
+  "remix_exhausted": true,
   "video_exhausted": true,
   "video_len": 353
  },

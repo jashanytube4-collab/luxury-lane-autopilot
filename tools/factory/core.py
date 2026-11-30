@@ -43,6 +43,11 @@ def profile(key):
 
 
 # ----------------------------------------------------------------------------- voice
+def _speakable(text):
+    from lane.speech_fix import speakable
+    return speakable(text)
+
+
 def tts_beat(text, prof, out: Path):
     """Return (wav path, [(word, start, end)]) for one beat; cached."""
     import edge_tts
@@ -51,7 +56,7 @@ def tts_beat(text, prof, out: Path):
     if not (mp3.exists() and js.exists()):
         async def go():
             words = []
-            comm = edge_tts.Communicate(text, prof["voice"], rate=prof["rate"], pitch=prof["pitch"], boundary="WordBoundary")
+            comm = edge_tts.Communicate(_speakable(text), prof["voice"], rate=prof["rate"], pitch=prof["pitch"], boundary="WordBoundary")
             with open(mp3, "wb") as f:
                 async for ch in comm.stream():
                     if ch["type"] == "audio":
@@ -541,8 +546,18 @@ def synth_sfx(events, total, path: Path, sr=48000):
     except Exception:  # noqa: BLE001
         pass
     try:
+        from . import flat
+        bank.update(flat.sfx_bank(sr))
+    except Exception:  # noqa: BLE001
+        pass
+    try:
         from . import charts
         bank.update(charts.sfx_bank(sr))
+    except Exception:  # noqa: BLE001
+        pass
+    try:
+        from . import maps
+        bank.update(maps.sfx_bank(sr))
     except Exception:  # noqa: BLE001
         pass
     for tm, kind in events:
@@ -562,7 +577,7 @@ def ass_from_words(all_words, path: Path, prof):
     bgr = acc[4:6] + acc[2:4] + acc[0:2]
     head = ("[Script Info]\nScriptType: v4.00+\nPlayResX: 1920\nPlayResY: 1080\n[V4+ Styles]\n"
             "Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding\n"
-            f"Style: Default,Montserrat ExtraBold,72,{'&H00B0E035,&H00FFFFFF' if prof.get('engine') == 'tech' else '&H00FFFFFF,&H00FFFFFF' if prof.get('engine') == 'charts' else '&H00FFFFFF,&H00' + bgr},&H00101010,&H80000000,1,0,0,0,100,100,0,0,1,5,1,2,120,120,70,1\n"
+            f"Style: Default,Montserrat ExtraBold,72,{'&H00B0E035,&H00FFFFFF' if prof.get('engine') == 'tech' else '&H00FFFFFF,&H00FFFFFF' if prof.get('engine') == 'charts' else '&H00' + bgr + ',&H00FFFFFF' if prof.get('engine') == 'maps' else '&H00FFFFFF,&H00' + bgr},&H00101010,&H80000000,1,0,0,0,100,100,0,0,1,5,1,2,120,120,70,1\n"
             "[Events]\nFormat: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text\n")
     lines = []
     for beat in all_words:                      # all_words = list of per-beat word lists: never group across beats
@@ -579,7 +594,7 @@ def ass_from_words(all_words, path: Path, prof):
         if gi + 1 < len(lines):
             e = min(e, lines[gi + 1][0][1] - 0.01)
         txt = " ".join(x[0] for x in g).upper()
-        if prof.get("engine") == "tech":                       # kinetic: pop-in, words light up as spoken
+        if prof.get("engine") in ("tech", "flat", "mind"):                       # kinetic: pop-in, words light up as spoken
             txt = "{\\fad(70,50)\\fscx88\\fscy88\\t(0,140,\\fscx100\\fscy100)}" + " ".join(
                 "{\\k%d}%s" % (max(int(round((x[2] - x[1]) * 100)), 8), x[0].upper()) for x in g)
         ev.append(f"Dialogue: 0,{t(s)},{t(e)},Default,,0,0,0,,{txt}")
@@ -623,6 +638,15 @@ def build(pack_path, preview=0):
     if prof.get("engine") == "charts":
         from . import charts
         shots, credits, events = charts.plan_shots(beats, timing, prof, work, pack.get("broll", []))
+    elif prof.get("engine") == "flat":
+        from . import flat
+        shots, credits, events = flat.plan_shots(beats, timing, prof, work, pack.get("broll", []))
+    elif prof.get("engine") == "mind":
+        from . import mind
+        shots, credits, events = mind.plan_shots(beats, timing, prof, work, pack.get("broll", []))
+    elif prof.get("engine") == "maps":
+        from . import maps
+        shots, credits, events = maps.plan_shots(beats, timing, prof, work, pack.get("broll", []))
     elif prof.get("engine") == "tech":
         from . import tech
         shots, credits, events = tech.plan_shots(beats, timing, prof, work, pack.get("broll", []))

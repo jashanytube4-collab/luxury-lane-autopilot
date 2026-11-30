@@ -21602,6 +21602,7 @@
  "official film 18KEmcjJqgc \" 10\"": {
   "montage_exhausted": true,
   "remix_exhausted": true,
+  "video_exhausted": true,
   "video_len": 26
  },
  "official film 1I5nCjycbjo \" \"": {
@@ -21711,6 +21712,7 @@
   "video_len": 136
  },
  "official film 7Tqv7qJkXTo flydubai co-pilot arrested after stabbing captain in alleged": {
+  "montage_exhausted": true,
   "remix_exhausted": true,
   "video_exhausted": true,
   "video_len": 209
@@ -21784,6 +21786,7 @@
  },
  "official film BrMZsOHcLMQ sheikh hamdan fazza dubai crown prince deputy pm visit bse o": {
   "remix_exhausted": true,
+  "video_exhausted": true,
   "video_len": 64
  },
  "official film C57H2NuvHzw official footage of sheikh hamdan": {
@@ -21819,7 +21822,7 @@
  },
  "official film DP6JQvdlJyU 40": {
   "last_short": "2026-12-01",
-  "montage_used": 2,
+  "montage_used": 3,
   "remix_exhausted": true,
   "remix_ranges": [
    [
@@ -21829,6 +21832,12 @@
    [
     39.09389930793118,
     41.15694011032394
+   ]
+  ],
+  "shot_ranges": [
+   [
+    36.2,
+    41.2
    ]
   ],
   "video_len": 61
@@ -21901,6 +21910,7 @@
   "video_len": 706
  },
  "official film H6YoEuoTQYw official footage of sheikh hamdan": {
+  "montage_exhausted": true,
   "remix_exhausted": true,
   "video_exhausted": true,
   "video_len": 64
@@ -22059,6 +22069,7 @@
   "video_len": 243
  },
  "official film RzBCeUMVYks sheikh hamdan bin mohammed bin rashid al maktoum, crown prin": {
+  "video_exhausted": true,
   "video_len": 246
  },
  "official film S0F-ZizBHm4 mohammed bin rashid approves designs of new passenger termin": {
@@ -22136,6 +22147,7 @@
   "video_len": 61
  },
  "official film _5Sjl-T8e7g hamdan bin mohammed volunteers in dubai marine-clean up dive": {
+  "montage_exhausted": true,
   "remix_exhausted": true,
   "video_len": 85
  },
@@ -22195,6 +22207,7 @@
  },
  "official film clb9ONuVN7Q fazza’s thrilling dive with sharks – a royal adventure!\" #sh": {
   "remix_exhausted": true,
+  "video_exhausted": true,
   "video_len": 62
  },
  "official film clip-camels official footage of sheikh hamdan": {
@@ -22318,6 +22331,7 @@
  },
  "official film eoBysvS3RtY dubai crown prince sheikh hamdan arrives in india | welcomed": {
   "remix_exhausted": true,
+  "video_exhausted": true,
   "video_len": 172
  },
  "official film fGEM_-h_64w official footage of sheikh hamdan": {
@@ -22343,6 +22357,7 @@
  },
  "official film fbaMdGfHvBw \" 10\"": {
   "remix_exhausted": true,
+  "video_exhausted": true,
   "video_len": 45
  },
  "official film hCEhlGIG8QA \" \" \" \"": {
@@ -22569,6 +22584,7 @@
  },
  "official film umQNJES3cXM official footage of sheikh hamdan": {
   "last_short": "2026-12-01",
+  "montage_exhausted": true,
   "montage_used": 1,
   "remix_exhausted": true,
   "remix_ranges": [
@@ -22586,6 +22602,7 @@
  "official film wSZx-cBwTn0 why the military is creating artificial reefs to protect u.s": {
   "montage_exhausted": true,
   "remix_exhausted": true,
+  "video_exhausted": true,
   "video_len": 327
  },
  "official film wVmO5LbwaO0 take a ride with me! fasza's son rashid boldly walking a hor": {
@@ -22605,13 +22622,19 @@
   "video_len": 84
  },
  "official film wWHRkFaH7UI hamdan bin mohammed visits uae ministry of defence, reviews": {
-  "last_short": "2026-11-30",
-  "montage_used": 1,
+  "last_short": "2026-12-01",
+  "montage_used": 2,
   "remix_exhausted": true,
   "remix_ranges": [
    [
     66.35886376268138,
     67.8560808230903
+   ]
+  ],
+  "shot_ranges": [
+   [
+    66.32000000000001,
+    69.0
    ]
   ],
   "video_len": 71
@@ -22678,7 +22701,7 @@
  },
  "official film yUdnxULJOEU official footage of sheikh hamdan": {
   "last_short": "2026-12-01",
-  "montage_used": 3,
+  "montage_used": 4,
   "remix_ranges": [
    [
     333.5983900965539,
@@ -22691,6 +22714,12 @@
    [
     318.9796808880819,
     321.1295692415607
+   ]
+  ],
+  "shot_ranges": [
+   [
+    182.48000000000002,
+    187.48000000000002
    ]
   ],
   "video_len": 444

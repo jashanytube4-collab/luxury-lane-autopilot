@@ -21649,11 +21649,15 @@
  },
  "official film 6ds_EzLnWeU :": {
   "last_short": "2026-12-01",
-  "montage_used": 2,
+  "montage_used": 3,
   "remix_ranges": [
    [
     37.12,
     39.28
+   ],
+   [
+    99.97688457692159,
+    101.44080743779281
    ]
   ],
   "shot_ranges": [
@@ -21670,12 +21674,16 @@
   "video_len": 209
  },
  "official film 7jcVd90JBfk official footage of sheikh hamdan": {
-  "last_short": "2026-11-30",
-  "montage_used": 2,
+  "last_short": "2026-12-01",
+  "montage_used": 3,
   "remix_ranges": [
    [
     77.46179049148992,
     79.8008475855321
+   ],
+   [
+    71.75484079769451,
+    74.23139595726099
    ]
   ],
   "shot_ranges": [
@@ -21843,7 +21851,14 @@
   "video_len": 109
  },
  "official film MFmLhUDzoO4 uae honours indian captain smit machchhar for averting hijac": {
-  "last_short": "2026-11-30",
+  "last_short": "2026-12-01",
+  "montage_used": 1,
+  "remix_ranges": [
+   [
+    175.73223848378242,
+    177.49116794288273
+   ]
+  ],
   "shorts_made": 1,
   "shot_ranges": [
    [
@@ -21884,6 +21899,9 @@
   "montage_exhausted": true,
   "remix_exhausted": true,
   "video_len": 243
+ },
+ "official film RzBCeUMVYks sheikh hamdan bin mohammed bin rashid al maktoum, crown prin": {
+  "video_len": 246
  },
  "official film S0F-ZizBHm4 mohammed bin rashid approves designs of new passenger termin": {
   "remix_exhausted": true,
@@ -22016,6 +22034,9 @@
   "remix_exhausted": true,
   "video_len": 5
  },
+ "official film clip-hxm-m1 official footage of sheikh hamdan": {
+  "video_len": 4
+ },
  "official film clip-inf-01 official footage of sheikh hamdan": {
   "remix_exhausted": true,
   "video_len": 6
@@ -22053,6 +22074,17 @@
   "montage_exhausted": true,
   "remix_exhausted": true,
   "video_len": 96
+ },
+ "official film cxnLQg-p1p8 ..": {
+  "last_short": "2026-12-01",
+  "montage_used": 1,
+  "remix_ranges": [
+   [
+    23.62,
+    25.346666666666664
+   ]
+  ],
+  "video_len": 60
  },
  "official film dfX6B6H5P1o dubai crown prince takes twins on beautiful bike ride throug": {
   "video_len": 193
@@ -22128,6 +22160,14 @@
   "video_len": 189
  },
  "official film hIc4CMSthfw ;": {
+  "last_short": "2026-12-01",
+  "montage_used": 1,
+  "remix_ranges": [
+   [
+    36.27712026780476,
+    37.93014110130394
+   ]
+  ],
   "video_exhausted": true,
   "video_len": 108
  },
@@ -22174,11 +22214,15 @@
  },
  "official film kxry15MvurA sheikh hamdan fazza dubai crown prince meets icc president j": {
   "last_short": "2026-12-01",
-  "montage_used": 1,
+  "montage_used": 2,
   "remix_ranges": [
    [
     7.42,
     9.346666666666668
+   ],
+   [
+    42.05333333333333,
+    43.980000000000004
    ]
   ],
   "video_len": 66
@@ -22376,7 +22420,7 @@
  },
  "official film yUdnxULJOEU official footage of sheikh hamdan": {
   "last_short": "2026-12-01",
-  "montage_used": 2,
+  "montage_used": 3,
   "remix_ranges": [
    [
     333.5983900965539,
@@ -22385,6 +22429,10 @@
    [
     407.5287695035684,
     409.0453358424101
+   ],
+   [
+    318.9796808880819,
+    321.1295692415607
    ]
   ],
   "video_len": 444

@@ -21129,7 +21129,7 @@
   "last_short": "2026-12-01",
   "long": "2026-10-14",
   "montage_exhausted": true,
-  "montage_used": 25,
+  "montage_used": 26,
   "remix_ranges": [
    [
     69.8570571289648,
@@ -21166,6 +21166,10 @@
    [
     58.67487311269954,
     60.16869200276279
+   ],
+   [
+    75.52868812483389,
+    77.1073716176171
    ]
   ],
   "remix_reset": "2026-11-24",
@@ -21605,7 +21609,9 @@
   "video_len": 166
  },
  "official film 26laBLS02aE official footage of sheikh hamdan": {
+  "no_hamdan": true,
   "remix_exhausted": true,
+  "video_exhausted": true,
   "video_len": 90
  },
  "official film 2g8jv7AO87U dubai run 2023 with astronauts and opening sheikh hamdan, cr": {
@@ -21626,7 +21632,9 @@
   "video_len": 15
  },
  "official film 58e7E9NokRg 4,631 5.3": {
+  "no_hamdan": true,
   "remix_exhausted": true,
+  "video_exhausted": true,
   "video_len": 96
  },
  "official film 59Q9L_U9ALA saving coral reefs in dubai": {
@@ -21666,7 +21674,7 @@
  },
  "official film 6ds_EzLnWeU :": {
   "last_short": "2026-12-01",
-  "montage_used": 4,
+  "montage_used": 5,
   "remix_ranges": [
    [
     37.12,
@@ -21679,6 +21687,10 @@
    [
     109.84522338694893,
     111.67782768780708
+   ],
+   [
+    66.60000000000001,
+    68.24
    ]
   ],
   "shot_ranges": [
@@ -21729,7 +21741,7 @@
  },
  "official film BTBBySHMTck : \" \"": {
   "last_short": "2026-12-01",
-  "montage_used": 3,
+  "montage_used": 4,
   "remix_ranges": [
    [
     18.21590894069381,
@@ -21742,6 +21754,10 @@
    [
     7.149888169612545,
     9.12650303141375
+   ],
+   [
+    68.54517380737516,
+    70.10613075465446
    ]
   ],
   "video_len": 95
@@ -21823,7 +21839,7 @@
  },
  "official film GUwZ4jFrDak official footage of sheikh hamdan": {
   "last_short": "2026-12-01",
-  "montage_used": 4,
+  "montage_used": 5,
   "remix_ranges": [
    [
     567.5600000000001,
@@ -21840,6 +21856,10 @@
    [
     145.28743303810361,
     147.2378917010082
+   ],
+   [
+    629.025365396376,
+    631.4583320940668
    ]
   ],
   "video_len": 706
@@ -21850,23 +21870,35 @@
   "video_len": 64
  },
  "official film I39um_hlFM8 sheikh hamdan finds dubai-based pakistani delivery rider aft": {
+  "last_short": "2026-12-01",
+  "montage_used": 1,
+  "remix_ranges": [
+   [
+    1.3552864431563303,
+    3.753519210509998
+   ]
+  ],
   "video_len": 89
  },
  "official film IUSQdlVusbM dubai crown prince sheikh hamdan rescued his friend during j": {
   "video_len": 55
  },
  "official film JJuYXc8SC9M official footage of sheikh hamdan": {
+  "no_hamdan": true,
   "remix_exhausted": true,
+  "video_exhausted": true,
   "video_len": 44
  },
  "official film JffVnFAFlr4 ..": {
+  "no_hamdan": true,
   "remix_exhausted": true,
+  "video_exhausted": true,
   "video_len": 410
  },
  "official film K7Z17wuIxso uae president hugs indian pilot smit machchhar, who averted": {
   "fails": 1,
   "last_short": "2026-12-01",
-  "montage_used": 3,
+  "montage_used": 4,
   "remix_ranges": [
    [
     17.33124911125836,
@@ -21879,6 +21911,10 @@
    [
     33.594526855171424,
     35.92095788295989
+   ],
+   [
+    66.4041686591705,
+    68.16921631748319
    ]
   ],
   "shorts_made": 1,
@@ -21950,6 +21986,8 @@
   "video_len": 60
  },
  "official film O1nXLKx9Yr0 \" \"": {
+  "no_hamdan": true,
+  "video_exhausted": true,
   "video_len": 211
  },
  "official film O2eX48Bqvb4 official footage of sheikh hamdan": {
@@ -22175,7 +22213,9 @@
  },
  "official film ct6kmgsK-W0 mohammed bin rashid approves allocation of 4,631 residential": {
   "montage_exhausted": true,
+  "no_hamdan": true,
   "remix_exhausted": true,
+  "video_exhausted": true,
   "video_len": 96
  },
  "official film cxnLQg-p1p8 ..": {
@@ -22286,7 +22326,7 @@
  },
  "official film iHKrgTnh6j8 pm modi hosts hh sheikh hamdan bin mohammed bin rashid al ma": {
   "last_short": "2026-12-01",
-  "montage_used": 2,
+  "montage_used": 3,
   "remix_ranges": [
    [
     117.24000000000001,
@@ -22295,6 +22335,10 @@
    [
     18.943200697872953,
     21.22120617100031
+   ],
+   [
+    146.8967918115839,
+    148.72089865804705
    ]
   ],
   "video_len": 156
@@ -22317,7 +22361,9 @@
   "video_len": 118
  },
  "official film kdBiGZWU1Ww new footage captures booming fish life in dubai reef ecosyst": {
+  "no_hamdan": true,
   "remix_exhausted": true,
+  "video_exhausted": true,
   "video_len": 55
  },
  "official film kxry15MvurA sheikh hamdan fazza dubai crown prince meets icc president j": {
@@ -22347,7 +22393,7 @@
  },
  "official film lfv5BeKJ8J4 official footage of sheikh hamdan": {
   "last_short": "2026-12-01",
-  "montage_used": 4,
+  "montage_used": 5,
   "remix_ranges": [
    [
     20.50191272054322,
@@ -22360,6 +22406,10 @@
    [
     36.90532414203179,
     38.647493684397084
+   ],
+   [
+    54.279999999999994,
+    56.480000000000004
    ]
   ],
   "shot_ranges": [
@@ -22430,6 +22480,10 @@
  "official film stock-55329 official footage of sheikh hamdan": {
   "remix_exhausted": true,
   "video_len": 28
+ },
+ "official film stock-56334 official footage of sheikh hamdan": {
+  "remix_exhausted": true,
+  "video_len": 9
  },
  "official film stock-59411 official footage of sheikh hamdan": {
   "remix_exhausted": true,

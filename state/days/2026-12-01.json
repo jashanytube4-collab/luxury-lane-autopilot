@@ -93,13 +93,18 @@
   },
   {
    "at": "2026-12-01T13:16:44+04:00",
-   "status": "open",
+   "status": "skipped",
    "type": "short"
   },
   {
    "at": "2026-12-01T14:11:07+04:00",
-   "status": "open",
-   "type": "short"
+   "event": "montage",
+   "kind": "remix",
+   "status": "scheduled",
+   "title": "Built by the desert, loved by the world. #youtubeshorts #ytshorts",
+   "type": "short",
+   "video_id": "FUHNL0I_xYg",
+   "voiced": true
   },
   {
    "at": "2026-12-01T14:56:26+04:00",
@@ -108,12 +113,12 @@
   },
   {
    "at": "2026-12-01T15:49:22+04:00",
-   "status": "open",
+   "status": "skipped",
    "type": "short"
   },
   {
    "at": "2026-12-01T16:30:15+04:00",
-   "status": "open",
+   "status": "skipped",
    "type": "short"
   },
   {
@@ -146,7 +151,7 @@
   },
   {
    "at": "2026-12-01T20:10:32+04:00",
-   "status": "open",
+   "status": "skipped",
    "type": "short"
   },
   {
@@ -161,12 +166,12 @@
   },
   {
    "at": "2026-12-01T21:41:47+04:00",
-   "status": "open",
+   "status": "skipped",
    "type": "short"
   },
   {
    "at": "2026-12-01T22:36:24+04:00",
-   "status": "open",
+   "status": "skipped",
    "type": "short"
   },
   {
@@ -181,7 +186,7 @@
   },
   {
    "at": "2026-12-02T01:00:32+04:00",
-   "status": "open",
+   "status": "skipped",
    "type": "short"
   },
   {
@@ -201,7 +206,7 @@
   },
   {
    "at": "2026-12-02T04:11:51+04:00",
-   "status": "open",
+   "status": "skipped",
    "type": "short"
   },
   {

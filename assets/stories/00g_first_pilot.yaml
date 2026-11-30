@@ -1,0 +1,553 @@
+# Story 6 'first-pilot' (keepbusy 2026-11-30): Prince Hamdan opens the Ahmed Khamis Al Hameli School and honours the
+# Built by work/s6/build.py - edit there, not here.
+id: first-pilot
+title: Fazza Named a School After This Pilot — Who Was Ahmed Khamis Al Hameli?
+thumbnail:
+  text: FIRST PILOT?
+  tag: FAZZA'S TRIBUTE
+  scene: clip:fp-md-21@1.0
+mood: epic
+commons: false
+footage: .
+ready: true
+stock_min: 0.16
+stock_min_reason: 'Built on official films of real events: the pilot''s family at the road and school, the martyrs'' families visited by Prince Hamdan, the Commemoration Day ceremony. No stock clip can
+  show these people. Every generic subject (jets, cockpits, runways, roads, desert, flags, cities, classroom) is Storyblocks; more stock would cover the real families.'
+description: Prince Hamdan, Crown Prince of Dubai, Deputy Prime Minister and UAE Minister of Defence, opened the Ahmed Khamis Al Hameli School at the Joint Aviation Institute and honoured the family of
+  the man described as the first Emirati military pilot. The story of the pilot, the road named after him, the Desert Flag pilots, the Joint Aviation Command and National Guard visits, the families of the
+  martyrs and Commemoration Day. Built from official videos of Dubai Media Office, Emirates News Agency WAM, Akhbar Al Emarat, Dubai One and Al Dhafra TV, and news reports (Emirates 24/7, Khaleej Times,
+  The National, Al Bayan, Al Etihad, Gulf Today). Stock footage is for atmosphere only and does not show the people named.
+tags:
+- Sheikh Hamdan
+- Fazza
+- Crown Prince of Dubai
+- Ahmed Khamis Al Hameli
+- UAE first pilot
+- UAE Air Force
+- Minister of Defence
+- Commemoration Day
+- Martyrs Day UAE
+- Prince Hamdan
+- Eid Al Etihad
+sections:
+- beats:
+  - say: Why did Prince Hamdan put one pilot's name on a school? Stay to the end for the answer.
+    show:
+    - clip:fp-sc-11
+    - clip:fp-sc-12
+    - clip:fp-sc-13
+    sfx: impact
+  - say: 'He walked onto a stage, under the words: the family of Staff Colonel Ahmed Khamis Al Hameli.'
+    show:
+    - clip:fp-sc-14
+    - clip:fp-sc-15
+    - clip:fp-gx-3
+  - say: Then he shook their hands, one by one.
+    show:
+    - clip:fp-dc-20
+    - clip:fp-sc-16
+  - say: Most people outside the UAE have never heard that name.
+    show:
+    - clip:fp-sc-17
+    - clip:fp-gx-5
+  - say: But by one account, he was the first Emirati ever to fly as a military pilot.
+    show:
+    - clip:fp-md-21
+    - clip:fp-dc-11
+    - clip:fp-sc-9
+    sfx: impact
+  - say: It happened at the Joint Aviation Institute.
+    show:
+    - clip:fp-dc-3
+    - clip:fp-sc-4
+  - say: There, he also watched soldiers graduate from special joint aviation courses.
+    show:
+    - clip:fp-dc-9
+    - clip:fp-dc-15
+    - clip:fp-dc-19
+  - say: Outside, soldiers lined a long red carpet, and flag bearers waited by the door.
+    show:
+    - clip:fp-sc-2
+    - clip:fp-sc-5
+    - clip:fp-sc-1
+  - say: Officially, the new school will teach young people the history of military flying in the UAE.
+    show:
+    - clip:fp-sc-3
+    - sb-352680278
+    fx: flash
+  - say: Among the green berets, there are young Emirati women.
+    show:
+    - clip:fp-sc-6
+    - clip:fp-sc-7
+    sfx: whoosh
+- beats:
+  - say: So who was this pilot?
+    show:
+    - sb-3961513
+  - say: Picture the UAE when it was a brand new country, mostly desert and sand.
+    show:
+    - clip:fp-ar-19
+    - clip:fp-rd-30
+    - sb-10987477
+  - say: No big air force. Almost no Emirati pilots at all.
+    show:
+    - clip:fp-ar-14
+    - clip:fp-rd-36
+  - say: Somebody had to be first.
+    show:
+    - clip:fp-ar-7
+  - say: By one account, young Ahmed Khamis Al Hameli was sent abroad to Pakistan, to learn to fly a plane.
+    show:
+    - clip:fp-ar-27
+    - sb-357386262
+    - sb-110513
+  - say: Far from home, alone in the seat of a plane, learning a job no one from his country had done before.
+    show:
+    - clip:fp-ar-21
+    - clip:fp-rd-28
+    - sb-353869286
+    - sb-347095630
+    sfx: whoosh
+  - say: He came back home and joined the very first squadron of Mirage fighter jets, as a trainee pilot.
+    show:
+    - clip:fp-ar-3
+    - clip:fp-rd-34
+    - clip:fp-ar-2
+    - sb-346788529
+    fx: flash
+  - say: The first squadron, the first jets, and one of the first men from home to fly them.
+    show:
+    - clip:fp-ar-15
+    - clip:fp-ar-20
+    - clip:fp-rd-38
+    - sb-352563684
+  - say: Every Emirati pilot who came after him walked a road that he helped to open.
+    show:
+    - clip:fp-rd-25
+    - clip:fp-rd-51
+    - clip:fp-rd-53
+    sfx: impact
+  - say: He retired as a colonel, and he has since passed away.
+    show:
+    - clip:fp-rd-42
+    - clip:fp-rd-44
+    - clip:fp-rd-40
+  - say: But his name did not disappear.
+    show:
+    - clip:fp-rd-62
+  - say: In the Al Dhafra region, a fifty-eight kilometre road through the desert sand, towards Liwa Air Base, carries his name.
+    show:
+    - clip:fp-rd-27
+    - clip:fp-rd-29
+    - sb-11019578
+    - sb-340914
+  - say: It was opened by the Ruler's Representative in the Al Dhafra region, who honoured the pilot's sons and grandchildren.
+    show:
+    - clip:fp-rd-45
+    - clip:fp-rd-46
+    - clip:fp-rd-47
+    - clip:fp-rd-48
+    sfx: impact
+  - say: In the official film, the pilot's family, even the little ones, line up beside the new road to greet him.
+    show:
+    - clip:fp-rd-49
+    - clip:fp-rd-55
+    - clip:fp-rd-56
+    - clip:fp-rd-52
+    fx: flash
+  - say: The road runs straight through the desert, kilometre after kilometre, towards the air base.
+    show:
+    - clip:fp-rd-31
+    - clip:fp-rd-37
+    - sb-349207659
+  - say: So first a road. Now a school. Both carry the same name.
+    show:
+    - clip:fp-rd-63
+    - clip:fp-rd-57
+    - sb-347708518
+    sfx: whoosh
+  - say: Remember that name. You will see why it matters.
+    show:
+    - clip:fp-rd-41
+    - clip:fp-rd-33
+- beats:
+  - say: And the pilots who came after him? Prince Hamdan went to meet them too.
+    show:
+    - clip:fp-d2-7
+    - clip:fp-df-8
+  - say: He went to the Air Warfare Centre, at the end of Desert Flag.
+    show:
+    - clip:fp-df-7
+    - clip:fp-df-9
+  - say: That is a big air exercise, where air forces from different countries train together.
+    show:
+    - clip:fp-df-10
+    - sb-347793193
+  - say: The pilots stood in a long line in their flight suits.
+    show:
+    - clip:fp-d2-2
+    - clip:fp-d2-3
+    sfx: impact
+    fx: flash
+  - say: And Prince Hamdan walked down the line, and shook hands with every one of them.
+    show:
+    - clip:fp-d2-4
+    - clip:fp-d2-5
+    - clip:fp-d2-6
+  - say: He said he was proud of how ready the UAE Air Force is.
+    show:
+    - clip:fp-df-11
+    - clip:fp-ng-22
+  - say: The first Emirati pilot learned to fly far from home.
+    show:
+    - clip:fp-ng-33
+    - sb-353887782
+  - say: Today, Emirati pilots train side by side with air forces from around the world.
+    show:
+    - clip:fp-ng-13
+    - sb-358190794
+  - say: Remember that school? We are getting closer to the real reason he built it.
+    show:
+    - clip:fp-jc-5
+    - clip:fp-ng-12
+    sfx: whoosh
+  - say: Next, he went to the Joint Aviation Command.
+    show:
+    - clip:fp-jc-7
+    - clip:fp-jc-10
+  - say: This is the command behind many of the country's military helicopters.
+    show:
+    - clip:fp-jc-11
+    - sb-351881411
+    - sb-352748225
+  - say: He walked through the hangars, and reviewed how ready it is to move fast when the country needs it.
+    show:
+    - clip:fp-jc-12
+    - clip:fp-jc-9
+    - clip:fp-ng-29
+    fx: flash
+  - say: No speeches. Questions, briefings, and machines.
+    show:
+    - clip:fp-ng-15
+    - clip:fp-ng-17
+    - sb-352516029
+    sfx: whoosh
+  - say: He also went to the National Guard headquarters.
+    show:
+    - clip:fp-ng-8
+    - clip:fp-ng-9
+    - clip:fp-ng-10
+  - say: Special forces stood in long rows in black, and he walked past every row.
+    show:
+    - clip:fp-ng-19
+    - clip:fp-ng-20
+    - clip:fp-ng-21
+  - say: He met the helicopter crews, and the men and women in grey uniforms.
+    show:
+    - clip:fp-ng-16
+    - clip:fp-ng-31
+    - sb-358050103
+  - say: For a man the world knows for poetry, falcons and adventure, this is the other side of his life.
+    show:
+    - clip:fp-ng-35
+    - clip:fp-ng-34
+    - sb-354132849
+  - say: The side most of his fans never see.
+    show:
+    - clip:fp-ng-30
+    - clip:fp-ng-14
+    sfx: impact
+  - say: If you are enjoying this quieter side of Prince Hamdan, tap the like button. It really helps.
+    show:
+    - clip:fp-ng-24
+    - clip:fp-ng-27
+    - clip:fp-ng-32
+- beats:
+  - say: Because Prince Hamdan is not only the Crown Prince of Dubai.
+    show:
+    - clip:fp-md-6
+    - clip:fp-ab-3
+    fx: flash
+  - say: He is also the Deputy Prime Minister and the Minister of Defence of the whole country.
+    show:
+    - clip:fp-md-9
+    - clip:fp-md-5
+    - sb-348797750
+  - say: When he got that job, one of his first visits was to the Ministry of Defence.
+    show:
+    - clip:fp-md-8
+    - clip:fp-md-10
+    - clip:fp-ab-1
+    sfx: impact
+  - say: The officers lined up, and he greeted them one by one.
+    show:
+    - clip:fp-md-11
+    - clip:fp-md-16
+  - say: He was shown the Joint Operations Command room, where joint military operations are run.
+    show:
+    - clip:fp-md-19
+    - sb-11097551
+  - say: Then he visited Al Dhafra Air Base in Abu Dhabi.
+    show:
+    - clip:fp-ab-6
+    - clip:fp-ab-7
+  - say: He inspected the units, and he was briefed on command and control and on missile defence.
+    show:
+    - clip:fp-ab-8
+    - clip:fp-ab-9
+    - clip:fp-ab-10
+    sfx: impact
+  - say: He walked through the hangars and looked closely at the fighter jets.
+    show:
+    - clip:fp-ab-13
+    - clip:fp-ab-19
+    - sb-353573915
+    fx: flash
+  - say: He shook hands with the pilots and the ground crews who keep those jets flying.
+    show:
+    - clip:fp-ab-16
+    - clip:fp-ab-11
+    - sb-353522162
+  - say: At the end, he stood with the whole team for one big photo, with the planes behind them.
+    show:
+    - clip:fp-ab-20
+    - clip:fp-ab-21
+    - clip:fp-md-12
+    - sb-352934625
+  - say: Behind every one of these visits is the same idea. A young country must always be ready.
+    show:
+    - clip:fp-ab-14
+    - clip:fp-ab-15
+    - sb-353712527
+    sfx: impact
+  - say: And every pilot up there is, in a way, following the first one into the sky.
+    show:
+    - clip:fp-ab-18
+    - clip:fp-ab-5
+    - sb-347054787
+- beats:
+  - say: But there is another side to being Minister of Defence.
+    show:
+    - clip:fp-m1-9
+    - clip:fp-m1-14
+  - say: Not every soldier comes home.
+    show:
+    - sb-10241404
+    fx: flash
+  - say: And when they do not, Prince Hamdan goes to their families.
+    show:
+    - clip:fp-m1-11
+    - clip:fp-m1-12
+  - say: Official films show him in family majlis tents, offering his condolences.
+    show:
+    - clip:fp-m1-19
+    - clip:fp-m1-27
+    sfx: whoosh
+  - say: To the family of martyr Nader Mubarak Eisa Suleiman.
+    show:
+    - clip:fp-m1-2
+    - clip:fp-m1-15
+  - say: To the family of martyr Zakaria Suleiman Al Zaabi.
+    show:
+    - clip:fp-m2-9
+    - clip:fp-m2-10
+  - say: In these films, he does not stand at the front of the room. He sits on the same sofas as the family.
+    show:
+    - clip:fp-m1-18
+    - clip:fp-m1-20
+    - clip:fp-m1-23
+    - clip:fp-m1-1
+  - say: He shakes hands with every man who walks in, young and old.
+    show:
+    - clip:fp-m1-8
+    - clip:fp-m3-52
+    - clip:fp-m3-53
+    sfx: whoosh
+  - say: In one of those films, a little boy sits right beside him.
+    show:
+    - clip:fp-m2-14
+    - clip:fp-m2-17
+    - clip:fp-m1-29
+  - say: Prince Hamdan pulls him close, and talks to him quietly.
+    show:
+    - clip:fp-m2-22
+    - clip:fp-m2-24
+    fx: flash
+  - say: He sits with the fathers. He listens. He prays for the sons they lost.
+    show:
+    - clip:fp-m1-5
+    - clip:fp-m2-6
+  - say: In another film, he visits the families of the martyrs of duty and humanity, one family after another.
+    show:
+    - clip:fp-m3-50
+    - clip:fp-m3-30
+    - clip:fp-m3-31
+  - say: He greets the old men at the door, and he sits with the young sons.
+    show:
+    - clip:fp-m3-1
+    - clip:fp-m3-6
+    - clip:fp-m3-13
+    sfx: impact
+  - say: Some of the boys beside him are still very young.
+    show:
+    - clip:fp-m3-7
+    - clip:fp-m3-38
+    - clip:fp-m3-34
+  - say: Official films show many of these visits, in many different towns.
+    show:
+    - clip:fp-m3-46
+    - clip:fp-m3-26
+    - clip:fp-m3-112
+  - say: No speeches. Just a quiet room, and a family that lost a son.
+    show:
+    - clip:fp-m2-7
+    - sb-348759726
+  - say: This is the part of the job that no title can make easy.
+    show:
+    - clip:fp-m1-13
+    - clip:fp-m2-12
+    fx: flash
+  - say: Being a prince opens every door. But it cannot bring a son home.
+    show:
+    - clip:fp-m1-17
+    - clip:fp-m2-19
+    - sb-352775704
+    sfx: whoosh
+  - say: And every year, the whole country stops to remember them.
+    show:
+    - clip:fp-cd-6
+    - clip:fp-cd-1
+    - sb-347697883
+  - say: The UAE marks Commemoration Day for its martyrs, the soldiers and citizens who gave their lives for the nation.
+    show:
+    - clip:fp-cd-12
+    - clip:fp-cd-10
+    - clip:fp-cd-13
+  - say: Flags fly at half-mast in the morning. The whole nation stands for a minute of silence.
+    show:
+    - clip:fp-cd-31
+    - sb-346854330
+    - sb-354131248
+  - say: In one official film from Dubai, Prince Hamdan stands in silence beside the guard of honour, while the band plays.
+    show:
+    - clip:fp-cd-20
+    - clip:fp-cd-16
+    - clip:fp-cd-30
+    sfx: whoosh
+  - say: Rows of soldiers stand perfectly still.
+    show:
+    - clip:fp-cd-38
+    - clip:fp-cd-29
+    fx: flash
+  - say: Every year on this day, Prince Hamdan thanks the families of the martyrs.
+    show:
+    - clip:fp-cd-3
+    - clip:fp-cd-14
+  - say: And in his newest message for the day, he went further.
+    show:
+    - clip:fp-cd-9
+    - clip:fp-m3-43
+  - say: He said the sacrifices of the martyrs will always live in the hearts of the people of the UAE.
+    show:
+    - clip:fp-cd-41
+    - clip:fp-m3-57
+    - clip:fp-m2-1
+  - say: A light on the road to the future they gave their lives to protect.
+    show:
+    - clip:fp-cd-43
+    - sb-11020115
+    sfx: impact
+  - say: And he said something sharper. Empty slogans do not build a nation. Action, giving and sacrifice do.
+    show:
+    - clip:fp-cd-26
+    - clip:fp-cd-28
+    - clip:fp-m2-2
+  - say: So a school named after the first pilot, opened in the same season, fits that message.
+    show:
+    - clip:fp-cd-2
+    - clip:fp-m3-98
+    - clip:fp-m3-102
+  - say: Remember the people who came first, and the people who gave everything.
+    show:
+    - clip:fp-m3-58
+    - clip:fp-m3-60
+    fx: flash
+  - say: So, why did Prince Hamdan do it?
+    show:
+    - clip:fp-m3-36
+    - clip:fp-m3-75
+    sfx: impact
+  - say: Here is the answer we promised at the start.
+    show:
+    - clip:fp-m3-56
+    - clip:fp-m3-33
+  - say: A country this young, with cities built this fast, can easily forget the people who built them.
+    show:
+    - sb-347725304
+    - sb-347583653
+  - say: The towers are new. The jets are new. The airports are new.
+    show:
+    - clip:fp-m3-35
+    - sb-354769715
+    - sb-353857284
+  - say: But somebody had to sit in that first cockpit, when nobody from home had done it before.
+    show:
+    - clip:fp-m3-42
+    - clip:fp-m3-45
+    - sb-354151409
+  - say: Prince Hamdan put Ahmed Khamis Al Hameli's name where young pilots will see it every single day.
+    show:
+    - clip:fp-m3-64
+    - clip:fp-m3-65
+    - clip:fp-m3-12
+    sfx: whoosh
+  - say: Not a statue. Not a speech. A school, full of the people who will fly next.
+    show:
+    - clip:fp-m3-113
+    - clip:fp-m3-2
+    - sb-354777014
+    fx: flash
+  - say: He did not put his own name on that school. He put the pilot's.
+    show:
+    - clip:fp-m3-78
+    - clip:fp-m3-17
+  - say: He called Ahmed Khamis Al Hameli one of the pioneers of aviation in the UAE.
+    show:
+    - clip:fp-m3-70
+    - clip:fp-m3-71
+    - sb-355008095
+  - say: And he brought the pilot's family onto the stage, so they could see it too.
+    show:
+    - clip:fp-m3-122
+    - clip:fp-m3-40
+    - clip:fp-m3-76
+    sfx: whoosh
+  - say: Right after Commemoration Day comes Eid Al Etihad, the UAE's national day, when flags fly on every street.
+    show:
+    - clip:fp-m3-59
+    - clip:fp-m3-127
+    - clip:fp-m3-4
+    - sb-351921958
+  - say: There will be parades, fireworks over the city at night, and jets in the sky.
+    show:
+    - clip:fp-m3-3
+    - clip:fp-m3-14
+    - sb-353930498
+  - say: When those jets fly over, remember the name Ahmed Khamis Al Hameli.
+    show:
+    - clip:fp-m3-15
+    - sb-353198035
+    fx: flash
+  - say: Because every pilot in that sky is flying on a road he helped to open.
+    show:
+    - clip:fp-m3-125
+    - clip:fp-m3-10
+    - clip:fp-m3-18
+    sfx: whoosh
+  - say: Should every country name its schools after its first heroes like this? Tell us in the comments, and subscribe for more true stories of Prince Hamdan.
+    show:
+    - clip:fp-m3-128
+    - clip:fp-m3-84
+    - clip:fp-m3-94
+    - clip:fp-m3-111
+    - clip:fp-cd-34

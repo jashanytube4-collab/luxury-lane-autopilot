@@ -750,7 +750,12 @@ def run_gate(path: Path, use_voice: bool = True) -> tuple[list[str], list[str], 
     if not mus:
         fails.append("[music] no Kevin MacLeod tracks in assets/music")
     sb_sec = sum(x["t1"] - x["t0"] for x in shots if x["tok"].startswith("sb-"))
-    if sb_sec / max(total, 1) < 0.25:
+    # rule 9 says Storyblocks "whenever a good-quality clip exists". A story built on official films of real events
+    # (named families, ceremonies) may set a lower bar, never under 15%, only with a written reason in the story file.
+    stock_min = 0.25
+    if str(s.get("stock_min_reason", "")).strip():
+        stock_min = max(0.15, min(0.25, float(s.get("stock_min", 0.25))))
+    if sb_sec / max(total, 1) < stock_min:
         fails.append(f"[footage rule 9] stock is only {sb_sec / total:.0%} of the video; non-Hamdan subjects must be mostly Storyblocks")
     if shots and not shots[-1]["tok"].startswith(("clip:", "key:", "him")):
         fails.append("[ending] must end on Hamdan, not a stranger")

@@ -12234,8 +12234,8 @@
   "video_len": 279
  },
  "hamdan bin mohammed opens cityscape global 2018": {
-  "last_short": "2026-11-28",
-  "montage_used": 53,
+  "last_short": "2026-12-01",
+  "montage_used": 54,
   "remix_ranges": [
    [
     317.08,
@@ -12328,6 +12328,10 @@
    [
     84.08,
     86.03999999999999
+   ],
+   [
+    216.20000000000002,
+    218.2
    ]
   ],
   "remix_reset": "2026-11-20",
@@ -21749,7 +21753,7 @@
  },
  "official film BTBBySHMTck : \" \"": {
   "last_short": "2026-12-01",
-  "montage_used": 4,
+  "montage_used": 5,
   "remix_ranges": [
    [
     18.21590894069381,
@@ -21766,6 +21770,10 @@
    [
     68.54517380737516,
     70.10613075465446
+   ],
+   [
+    84.29233522806668,
+    86.66952875664406
    ]
   ],
   "video_len": 95
@@ -21843,6 +21851,14 @@
   "video_len": 139
  },
  "official film ErDSTdQP8_0 official footage of sheikh hamdan": {
+  "last_short": "2026-12-01",
+  "montage_used": 1,
+  "remix_ranges": [
+   [
+    66.88824434281288,
+    68.9378676525432
+   ]
+  ],
   "video_len": 107
  },
  "official film FaKfMgDgHYo 70 \" \"": {
@@ -21957,6 +21973,7 @@
  "official film LOchfe1o2NE official footage of sheikh hamdan": {
   "last_short": "2026-12-01",
   "montage_used": 2,
+  "remix_exhausted": true,
   "remix_ranges": [
    [
     19.453333333333333,
@@ -22280,6 +22297,7 @@
  "official film egJ-2TN1h8A official footage of sheikh hamdan": {
   "last_short": "2026-12-01",
   "montage_used": 3,
+  "remix_exhausted": true,
   "remix_ranges": [
    [
     12.939999837545978,
@@ -22493,11 +22511,15 @@
  },
  "official film qi3G9vWoOmM \" \"": {
   "last_short": "2026-12-01",
-  "montage_used": 1,
+  "montage_used": 2,
   "remix_ranges": [
    [
     72.64829611142365,
     74.44660558863409
+   ],
+   [
+    34.36,
+    36.760000000000005
    ]
   ],
   "video_len": 201
@@ -22675,7 +22697,7 @@
  },
  "official film yeorow1zzyk \" 2024\"": {
   "last_short": "2026-12-01",
-  "montage_used": 2,
+  "montage_used": 3,
   "remix_ranges": [
    [
     41.67853092843685,
@@ -22684,6 +22706,10 @@
    [
     23.91605505182891,
     25.985730419475203
+   ],
+   [
+    7.62,
+    9.246666666666668
    ]
   ],
   "video_len": 53
@@ -22908,7 +22934,7 @@
   "last_short": "2026-12-01",
   "long": "2026-10-28",
   "montage_exhausted": true,
-  "montage_used": 27,
+  "montage_used": 28,
   "remix_ranges": [
    [
     234.30383566880639,
@@ -22957,6 +22983,10 @@
    [
     116.4609699662018,
     118.96750828507243
+   ],
+   [
+    97.87599833812506,
+    99.80912569961134
    ]
   ],
   "remix_reset": "2026-11-24",

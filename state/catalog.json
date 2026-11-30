@@ -21121,7 +21121,7 @@
   "last_short": "2026-12-01",
   "long": "2026-10-14",
   "montage_exhausted": true,
-  "montage_used": 24,
+  "montage_used": 25,
   "remix_ranges": [
    [
     69.8570571289648,
@@ -21154,6 +21154,10 @@
    [
     81.22703483966875,
     83.45476976062612
+   ],
+   [
+    58.67487311269954,
+    60.16869200276279
    ]
   ],
   "remix_reset": "2026-11-24",
@@ -21707,11 +21711,15 @@
  },
  "official film BTBBySHMTck : \" \"": {
   "last_short": "2026-12-01",
-  "montage_used": 1,
+  "montage_used": 2,
   "remix_ranges": [
    [
     18.21590894069381,
     19.739296544623812
+   ],
+   [
+    76.83264523902174,
+    78.70942937150832
    ]
   ],
   "video_len": 95
@@ -21752,12 +21760,16 @@
   "video_len": 61
  },
  "official film EoswAtT6xc0 flydubai attack: 'highest degree of courage!' uae crown prin": {
-  "last_short": "2026-11-30",
-  "montage_used": 1,
+  "last_short": "2026-12-01",
+  "montage_used": 2,
   "remix_ranges": [
    [
     121.30278271850052,
     122.13107900255957
+   ],
+   [
+    39.281730218181224,
+    41.00524771607331
    ]
   ],
   "video_exhausted": true,
@@ -21831,8 +21843,14 @@
   "video_len": 85
  },
  "official film LOchfe1o2NE official footage of sheikh hamdan": {
-  "last_short": "2026-11-30",
-  "montage_used": 1,
+  "last_short": "2026-12-01",
+  "montage_used": 2,
+  "remix_ranges": [
+   [
+    19.453333333333333,
+    21.646666666666665
+   ]
+  ],
   "shot_ranges": [
    [
     19.453333333333333,
@@ -21913,7 +21931,7 @@
  },
  "official film WFahD-cr5s8 official footage of sheikh hamdan": {
   "last_short": "2026-12-01",
-  "montage_used": 5,
+  "montage_used": 6,
   "remix_ranges": [
    [
     31.046879780049615,
@@ -21930,6 +21948,10 @@
    [
     55.444320130053505,
     57.46431447112265
+   ],
+   [
+    75.78148951681595,
+    77.78690907735056
    ]
   ],
   "shot_ranges": [
@@ -21979,7 +22001,7 @@
  },
  "official film aWIybRj2qo4 dubai’s crown sheikh hamdan meets pakistani viral delivery m": {
   "last_short": "2026-12-01",
-  "montage_used": 4,
+  "montage_used": 5,
   "remix_ranges": [
    [
     5.748256955529919,
@@ -21996,6 +22018,10 @@
    [
     34.061910135538,
     35.880102078762725
+   ],
+   [
+    70.56167380578958,
+    72.34537641414079
    ]
   ],
   "video_len": 103
@@ -22234,7 +22260,7 @@
  },
  "official film lfv5BeKJ8J4 official footage of sheikh hamdan": {
   "last_short": "2026-12-01",
-  "montage_used": 3,
+  "montage_used": 4,
   "remix_ranges": [
    [
     20.50191272054322,
@@ -22243,6 +22269,10 @@
    [
     5.363362855646389,
     6.874856188062443
+   ],
+   [
+    36.90532414203179,
+    38.647493684397084
    ]
   ],
   "shot_ranges": [
@@ -22330,6 +22360,14 @@
   "video_len": 84
  },
  "official film umQNJES3cXM official footage of sheikh hamdan": {
+  "last_short": "2026-12-01",
+  "montage_used": 1,
+  "remix_ranges": [
+   [
+    35.64,
+    37.28
+   ]
+  ],
   "video_len": 115
  },
  "official film vhuB7ER8eHs under the directives of hamdan bin mohammed ..dubai launches": {
@@ -22380,6 +22418,7 @@
  "official film wts4UHCOAYY dubai crown prince hamdan accorded ceremonial welcome on his": {
   "last_short": "2026-12-01",
   "montage_used": 2,
+  "remix_exhausted": true,
   "remix_ranges": [
    [
     23.013748482867577,

@@ -31,7 +31,7 @@ def decap(text: str) -> str:
     for i, t in enumerate(toks):
         if _is_caps(t):
             near = any(0 <= j < len(toks) and _is_caps(toks[j]) for j in (i - 2, i + 2))
-            if len(re.sub(r"\W", "", t)) >= 5 or near:
+            if len(re.sub(r"\W", "", t)) >= 4 or near:
                 t = t.capitalize()
         out.append(t)
     return "".join(out)

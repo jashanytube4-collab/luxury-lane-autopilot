@@ -8,7 +8,7 @@ from __future__ import annotations
 import re
 
 KEEP_CAPS = {"NASA", "ESA", "JWST", "SETI", "UFO", "AI", "USA", "UK", "UAE", "ISS", "DNA", "CERN", "JAXA", "ALMA",
-             "LIGO", "FBI", "CIA", "NATO", "TV", "GPS", "LED", "USB", "CEO", "NOAA", "JPL", "MIT", "UN", "EU"}
+             "LIGO", "FBI", "CIA", "NATO", "TV", "GPS", "LED", "USB", "CEO", "NOAA", "JPL", "MIT", "UN", "EU", "LHC", "IAU", "HST", "VLT", "SKA", "ESO", "ISRO", "CNSA", "TESS", "BBC", "CNN", "NBA", "FIFA"}
 
 # spelling the voice reads correctly (single words, so word timing stays aligned)
 GLOBAL_SAY = {

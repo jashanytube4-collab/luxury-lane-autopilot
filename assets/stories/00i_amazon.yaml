@@ -1,0 +1,450 @@
+# Story 8 'amazon' (keepbusy 2026-11-30): Prince Hamdan at Amazon's new Dubai Internet City HQ, received by Ronaldo
+# Built by work/s8/build.py - edit there, not here.
+id: amazon
+title: Amazon Paid $580 Million for His Dubai Start-up — Now He Gave Fazza the Tour
+thumbnail:
+  text: $580 MILLION?
+  tag: AMAZON x FAZZA
+  scene: clip:az-ak-24@1.0
+mood: epic
+commons: false
+footage: .
+ready: true
+description: 'Prince Hamdan, Crown Prince of Dubai, toured Amazon''s new headquarters in Dubai Internet City and saw a private demo of Alexa for Shopping. The man who showed him around, Ronaldo Mouchawar,
+  once helped start Souq in Dubai, which Amazon bought for $580 million in cash and turned into Amazon.ae, and his father Sheikh Mohammed''s visit to Souq''s giant Dubai warehouse. Plus his visit to Google''s
+  Dubai offices and the first year of Dubai Founders HQ: 800+ start-ups, AED440 million raised, AED6 billion combined value. Built from official videos of the Dubai Media Office, Akhbar Al Emarat, Emirates
+  News Agency WAM, Sharjah24 News and the Dubai news centre, official footage of the Google visit, and hamdan.ae / Dubai Media Office reports. Stock footage is for atmosphere only and does not show the
+  companies or the people named.'
+tags:
+- Sheikh Hamdan
+- Fazza
+- Crown Prince of Dubai
+- Amazon Dubai
+- Amazon headquarters Dubai
+- Souq
+- Ronaldo Mouchawar
+- Alexa for Shopping
+- Dubai Internet City
+- Google Dubai
+- Dubai Founders HQ
+- Prince Hamdan
+- Dubai startups
+sections:
+- beats:
+  - say: The man waiting for Prince Hamdan at Amazon's new Dubai headquarters once started a small Dubai website. Amazon bought it for five hundred and eighty million dollars in cash, according to its own
+      filing. So why did Fazza really come? Stay to the end for the answer.
+    show:
+    - clip:az-ak-24
+    - clip:az-ak-22
+    - clip:az-ak-30
+    - clip:az-ak-31
+    - clip:az-ak-20
+    - clip:az-ak-14
+    - clip:az-ak-35
+    - clip:az-ak-36
+    sfx: impact
+  - say: Prince Hamdan walked in, and the private tour began.
+    show:
+    - clip:az-ak-11
+    - clip:az-ak-12
+  - say: 'Amazon gave him a demo of its new shopping assistant: one that talks back.'
+    show:
+    - clip:az-ak-18
+    - clip:az-ak-26
+    sfx: impact
+  - say: He leaned in, listened closely, and asked his own questions about it.
+    show:
+    - clip:az-ak-32
+    - clip:az-ak-33
+  - say: But the most interesting thing in the building was not a screen. It was the man showing him around.
+    show:
+    - clip:az-az-7
+    - sb-10824696
+  - say: His name is Ronaldo Mouchawar. Today he runs Amazon in a big part of the world.
+    show:
+    - sb-354706699
+    - clip:az-ak-16
+    fx: flash
+  - say: His story started with one small Dubai website. Today, its boxes reach doors across the country.
+    show:
+    - sb-349308789
+    - sb-352132677
+    sfx: impact
+  - say: So why does Fazza care about one company's new office in this city? Let's go inside.
+    show:
+    - clip:az-az-4
+    - sb-11019653
+  - say: The new headquarters is in Dubai Internet City.
+    show:
+    - clip:az-ak-9
+    - sb-11019749
+  - say: The building covers more than one hundred and ninety-six thousand square feet.
+    show:
+    - clip:az-ak-28
+    - sb-354991659
+  - say: Inside, there are sixty-two meeting rooms and a hundred and sixty-seven team spaces.
+    show:
+    - clip:az-ak-13
+    - sb-4277572
+    sfx: impact
+  - say: 'Then came the part Amazon was proudest of: an exclusive demo of Alexa for Shopping.'
+    show:
+    - clip:az-ak-17
+    - clip:az-ak-23
+  - say: It is an artificial intelligence helper inside the Amazon shopping app, right on your screen.
+    show:
+    - clip:az-ak-15
+    - sb-354438724
+    fx: flash
+  - say: You talk to it on your phone like a friend, and it suggests what fits what you actually need.
+    show:
+    - sb-348724581
+    - clip:az-az-9
+  - say: It is still a test for online shoppers in the UAE, with more coming soon.
+    show:
+    - sb-351961372
+    - clip:az-ak-27
+    sfx: impact
+  - say: Amazon told him this country has been at the heart of its journey from the very beginning.
+    show:
+    - clip:az-ak-10
+    - sb-349101748
+  - say: Today, more than three thousand Amazon employees work in offices across the country.
+    show:
+    - sb-10968623
+    - clip:az-az-3
+  - say: From here it runs its online store, its cloud services and devices like Alexa.
+    show:
+    - sb-352249888
+    - clip:az-az-1
+  - say: 'Prince Hamdan''s message was clear: Dubai wants to lead the digital world. And the man beside him is living proof.'
+    show:
+    - clip:az-az-13
+    - sb-353366398
+    - clip:az-ak-34
+    - clip:az-az-8
+    sfx: impact
+    fx: flash
+- beats:
+  - say: Ronaldo Mouchawar was born in Aleppo, in Syria.
+    show:
+    - clip:az-sq-28
+    - clip:az-az-10
+  - say: His father was a merchant. A trader in the market.
+    show:
+    - sb-348921141
+    - clip:az-az-16
+  - say: Remember that, because it gave his company its name.
+    show:
+    - clip:az-sq-9
+    - clip:az-sq-30
+  - say: As a young man, he went to study in the city of Boston, in America. Electrical and computer engineering, then a master's degree.
+    show:
+    - clip:az-sq-32
+    - clip:az-sq-69
+    - sb-352594544
+  - say: Then he came to the city of Dubai, and with a few computers, he helped start a website.
+    show:
+    - clip:az-sq-77
+    - clip:az-sq-49
+    - sb-354821422
+    - sb-358132333
+    sfx: whoosh
+  - say: It began as a simple auction site, where people sold things to each other, inside a group called Maktoob.
+    show:
+    - clip:az-sq-19
+    - sb-353048158
+    fx: flash
+  - say: 'He named it after the place his father worked: Souq. The Arabic word for market.'
+    show:
+    - clip:az-sq-108
+    - sb-354570963
+    - sb-354570803
+  - say: Slowly, Souq grew into a real online store, with warehouses full of phones, clothes, books, everything.
+    show:
+    - clip:az-sq-38
+    - sb-349203032
+    - sb-351734954
+    sfx: impact
+  - say: And he did something clever. In America, the biggest sale of the year, with bags full of deals, is called Black Friday.
+    show:
+    - clip:az-sq-57
+    - clip:az-sq-44
+    - sb-352828825
+  - say: But in the Arab world, Friday is the day of prayer, and even busy markets pause for it. Calling it black did not feel right.
+    show:
+    - clip:az-sq-17
+    - clip:az-sq-51
+    - sb-349039580
+  - say: So he called his sale White Friday. Shoppers loved it, and it became a giant yearly sale for shops and markets across the region.
+    show:
+    - clip:az-sq-16
+    - sb-354565900
+    - sb-349280617
+    sfx: whoosh
+    fx: flash
+  - say: News reporters on every screen started calling Souq the Amazon of the Arab world.
+    show:
+    - clip:az-sq-2
+    - clip:az-sq-88
+    - sb-348678906
+  - say: And then the real Amazon came knocking.
+    show:
+    - clip:az-sq-5
+    - clip:az-sq-11
+  - say: Amazon bought Souq, warehouses and all. According to its own official filing, the price was five hundred and eighty million dollars, in cash.
+    show:
+    - clip:az-sq-103
+    - clip:az-sq-62
+    - sb-348632669
+  - say: When the deal was announced, Prince Hamdan wrote that he was happy Souq was a success story that came out of Dubai.
+    show:
+    - clip:az-az-2
+    - clip:az-sq-71
+    - clip:az-az-12
+    sfx: whoosh
+  - say: Then Sheikh Mohammed, the Ruler of Dubai, came in person to see what Amazon was building.
+    show:
+    - clip:az-sq-1
+    - clip:az-sq-25
+    - clip:az-sq-73
+    fx: flash
+  - say: Souq had opened a giant new warehouse in Dubai South, about forty thousand square metres, its first since the deal.
+    show:
+    - clip:az-sq-4
+    - clip:az-sq-15
+    - clip:az-sq-13
+  - say: He walked between the shelves and watched how a customer's order is picked, packed and sent on its way.
+    show:
+    - clip:az-sq-35
+    - clip:az-sq-43
+    - clip:az-sq-26
+    - clip:az-sq-68
+    sfx: impact
+  - say: The centre was set to create more than six hundred new jobs.
+    show:
+    - clip:az-sq-21
+    - clip:az-sq-81
+  - say: And before he left, he signed one of the boxes himself.
+    show:
+    - clip:az-sq-99
+    - clip:az-sq-101
+  - say: Later, Souq in the UAE became Amazon dot A E, and the boxes got a new name.
+    show:
+    - clip:az-sq-102
+    - sb-352378755
+  - say: The small Dubai auction site became Amazon's own store for the UAE.
+    show:
+    - clip:az-sq-105
+    - clip:az-sq-46
+    - clip:az-sq-52
+    sfx: impact
+    fx: flash
+  - say: And the merchant's son is now the man who welcomes the Crown Prince of Dubai to Amazon's new home.
+    show:
+    - clip:az-sq-60
+    - clip:az-az-15
+    - clip:az-az-14
+  - say: That is the kind of story Prince Hamdan wants Dubai to repeat. Again and again.
+    show:
+    - clip:az-sq-40
+    - clip:az-az-17
+    - clip:az-sq-72
+- beats:
+  - say: And Amazon is not the only tech giant that rolls out the welcome for him.
+    show:
+    - clip:az-go-3
+    - clip:az-gk-20
+  - say: On an earlier visit, Prince Hamdan walked into Google's offices in Dubai.
+    show:
+    - clip:az-go-18
+    - clip:az-gk-19
+    - clip:az-gg-3
+    sfx: impact
+  - say: Waiting for him was Ruth Porat, then the president and chief investment officer of Google and its parent company, Alphabet.
+    show:
+    - clip:az-gg-20
+    - clip:az-gk-24
+    - clip:az-go-5
+  - say: He also met Anthony Nakache, who runs Google across the Middle East and North Africa.
+    show:
+    - clip:az-go-23
+    - clip:az-gk-22
+    fx: flash
+  - say: Google runs its whole regional business from Dubai.
+    show:
+    - clip:az-gg-4
+    - sb-354789991
+  - say: That means decisions for a whole region are made right here.
+    show:
+    - clip:az-gk-14
+    - clip:az-gk-6
+    sfx: impact
+  - say: They showed him Gemini, Google's artificial intelligence, and NotebookLM, a tool that turns your notes and documents into answers.
+    show:
+    - clip:az-gg-7
+    - clip:az-gs-14
+    - sb-162047
+  - say: He also saw Google's Accessibility Discovery Center in Dubai, built for people with disabilities.
+    show:
+    - clip:az-gg-14
+    - clip:az-gk-12
+    - clip:az-gg-5
+  - say: He walked through the office, met the teams, and saw the tools up close.
+    show:
+    - clip:az-gg-16
+    - sb-358143799
+  - say: He folded his arms, watched closely and asked questions.
+    show:
+    - clip:az-gg-21
+    - clip:az-gk-2
+    sfx: impact
+  - say: Remember the question from the start? Why does Fazza go himself? We are getting closer to the answer.
+    show:
+    - clip:az-gk-8
+    - clip:az-gk-4
+    - clip:az-gg-18
+    fx: flash
+  - say: Afterwards, he said these partnerships help Dubai reach its big economic goals.
+    show:
+    - clip:az-gk-9
+    - clip:az-gg-11
+    - clip:az-gk-15
+  - say: So here is the pattern. The world's biggest tech companies open their doors, and Fazza walks in.
+    show:
+    - clip:az-gg-22
+    - clip:az-gg-15
+    - clip:az-gs-17
+  - say: But giants like Google and Amazon were not born in Dubai. They came here, by choice.
+    show:
+    - clip:az-gk-16
+    - clip:az-gg-19
+    - clip:az-gk-5
+    sfx: impact
+  - say: 'The bigger question is this: can Dubai grow its own giants? One week after Amazon, he went looking for the answer.'
+    show:
+    - clip:az-gg-6
+    - clip:az-gk-18
+    - clip:az-go-13
+- beats:
+  - say: 'One week later, Prince Hamdan walked into a very different building: Dubai Founders HQ.'
+    show:
+    - clip:az-fh-23
+    - clip:az-fh-7
+    - clip:az-fh-2
+  - say: No giant logos on the walls. Just young founders, laptops, and big ideas.
+    show:
+    - clip:az-fn-33
+    - sb-8870908
+    sfx: whoosh
+    fx: flash
+  - say: He launched this place himself. Now it has just had its first birthday.
+    show:
+    - clip:az-fl-1
+    - clip:az-fl-4
+  - say: It is a home for start-ups, where young founders meet investors and big companies.
+    show:
+    - clip:az-fn-18
+    - sb-353032446
+  - say: And the numbers he heard were big.
+    show:
+    - clip:az-fn-23
+  - say: In one year, more than eight hundred start-ups and two thousand members have joined.
+    show:
+    - clip:az-fh-12
+    - sb-354365736
+  - say: According to official numbers, those start-ups have raised more than four hundred and forty million dirhams.
+    show:
+    - clip:az-fl-5
+    - sb-354420865
+    sfx: impact
+  - say: And their combined value is now more than six billion dirhams.
+    show:
+    - clip:az-fh-18
+    - clip:az-fh-4
+  - say: Nearly one hundred and fifty founders have sat down in meetings with leading investors.
+    show:
+    - clip:az-fn-21
+    - sb-351909937
+    fx: flash
+  - say: In one programme, three out of four beginners launched a product or a website within just six weeks.
+    show:
+    - clip:az-fl-7
+    - sb-352632610
+  - say: One in five was already making money.
+    show:
+    - sb-354420914
+    sfx: impact
+  - say: Ten start-ups signed trial deals with big companies, three times faster than usual.
+    show:
+    - clip:az-fl-2
+    - sb-2586840
+  - say: And forty fast-growing companies are now being coached to become the next big giants of the region.
+    show:
+    - sb-349063874
+    - clip:az-fn-14
+  - say: Some founders have even caught flights to London and San Francisco.
+    show:
+    - sb-4350723
+  - say: Prince Hamdan walked from table to table, and the founders told him their stories.
+    show:
+    - clip:az-fl-3
+    - clip:az-fn-30
+  - say: Then he gave them a promise.
+    show:
+    - clip:az-fn-26
+    sfx: whoosh
+    fx: flash
+  - say: He said the goal is to turn ideas into success stories that reach the world.
+    show:
+    - clip:az-fn-16
+    - clip:az-fh-16
+  - say: And he said Dubai will remain the best launchpad for anyone with great ambitions.
+    show:
+    - clip:az-fn-24
+    - clip:az-fh-13
+  - say: So why did Fazza walk into Amazon's new office, and then a room full of start-ups, in the same month?
+    show:
+    - clip:az-fl-10
+    - clip:az-fn-29
+    - clip:az-fh-22
+  - say: Here is the answer. Souq showed that a Dubai idea can grow so big that the biggest company in the world wants to buy it.
+    show:
+    - clip:az-fl-9
+    - clip:az-fh-15
+    - clip:az-fn-17
+    sfx: whoosh
+  - say: Now he wants a hundred more stories like that. Not one.
+    show:
+    - clip:az-fh-10
+    - clip:az-fl-6
+  - say: The tech giants bring jobs, money and know-how to the city. But the start-ups are the giants of tomorrow.
+    show:
+    - clip:az-fh-3
+    - sb-354766834
+    fx: flash
+  - say: Somewhere in that building, there might be a young founder with a laptop and an idea, just like a merchant's son once was.
+    show:
+    - clip:az-fn-15
+    - sb-351951517
+    - clip:az-fh-17
+    sfx: impact
+  - say: And one day, a company like Amazon may come knocking on their door too.
+    show:
+    - clip:az-fh-19
+    - sb-352053758
+  - say: That is the real reason Fazza goes to see them himself.
+    show:
+    - clip:az-fh-20
+    - clip:az-fn-28
+  - say: He is not just visiting offices. He is looking for the next Souq. And maybe, the next Ronaldo Mouchawar.
+    show:
+    - clip:az-fh-9
+    - clip:az-fh-8
+    - clip:az-fh-1
+  - say: Would you start your business in Dubai? Tell me in the comments, and subscribe so you never miss the next story about Fazza.
+    show:
+    - clip:az-fn-19
+    - clip:az-fh-14
+    - clip:az-fh-6
+    sfx: impact

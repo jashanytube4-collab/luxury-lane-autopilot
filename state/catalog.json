@@ -21829,6 +21829,7 @@
   "video_len": 998
  },
  "official film 93sk6EY2LgI sheikh hamdan sky diving|sky dive dubai": {
+  "video_exhausted": true,
   "video_len": 87
  },
  "official film Ak_fJfFOGwU official footage of sheikh hamdan": {
@@ -22028,6 +22029,7 @@
   "video_len": 49
  },
  "official film GE0myFtCN4I queen elizabeth honors sheikh hamdan on winning windsor roya": {
+  "montage_exhausted": true,
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
@@ -22106,6 +22108,7 @@
   "video_len": 89
  },
  "official film IUSQdlVusbM dubai crown prince sheikh hamdan rescued his friend during j": {
+  "video_exhausted": true,
   "video_len": 55
  },
  "official film JJuYXc8SC9M official footage of sheikh hamdan": {
@@ -22123,7 +22126,7 @@
  "official film K7Z17wuIxso uae president hugs indian pilot smit machchhar, who averted": {
   "fails": 1,
   "last_short": "2026-12-02",
-  "montage_used": 11,
+  "montage_used": 12,
   "remix_ranges": [
    [
     43.0786233606775,
@@ -22148,6 +22151,10 @@
    [
     57.919999999999995,
     72.01333333333334
+   ],
+   [
+    79.18666666666667,
+    82.34666666666666
    ]
   ],
   "video_len": 85
@@ -22175,6 +22182,7 @@
   "montage_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 49
  },
  "official film Ljy-Ppvg-bM :": {
@@ -22327,6 +22335,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 338
  },
  "official film Ywt7pDM2AwE : 260 12": {
@@ -22354,6 +22363,7 @@
   "video_len": 164
  },
  "official film _5RY_UvYN3Q sheikh hamdan at deep dive dubai| deepest pool in the world": {
+  "video_exhausted": true,
   "video_len": 61
  },
  "official film _5Sjl-T8e7g hamdan bin mohammed volunteers in dubai marine-clean up dive": {
@@ -22371,7 +22381,7 @@
  },
  "official film aWIybRj2qo4 dubai’s crown sheikh hamdan meets pakistani viral delivery m": {
   "last_short": "2026-12-02",
-  "montage_used": 9,
+  "montage_used": 10,
   "remix_ranges": [
    [
     37.91218597560244,
@@ -22387,6 +22397,12 @@
    ]
   ],
   "remix_reset": "2026-12-01",
+  "shot_ranges": [
+   [
+    2.5199999999999996,
+    7.52
+   ]
+  ],
   "video_len": 103
  },
  "official film bTBHDtvcFQE \" \"": {
@@ -22649,8 +22665,8 @@
   "video_len": 189
  },
  "official film hIc4CMSthfw ;": {
-  "last_short": "2026-12-01",
-  "montage_used": 2,
+  "last_short": "2026-12-02",
+  "montage_used": 3,
   "remix_exhausted": true,
   "remix_ranges": [
    [
@@ -22659,6 +22675,12 @@
    ]
   ],
   "remix_reset": "2026-12-01",
+  "shot_ranges": [
+   [
+    36.12,
+    38.120000000000005
+   ]
+  ],
   "video_exhausted": true,
   "video_len": 108
  },
@@ -22707,6 +22729,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 123
  },
  "official film kBWsaf6o0j8 dubai crown prince visits injured indian pilot smit machchha": {
@@ -22926,6 +22949,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 84
  },
  "official film umQNJES3cXM official footage of sheikh hamdan": {
@@ -22976,6 +23000,7 @@
  },
  "official film wWHRkFaH7UI hamdan bin mohammed visits uae ministry of defence, reviews": {
   "last_short": "2026-12-02",
+  "montage_exhausted": true,
   "montage_used": 3,
   "remix_exhausted": true,
   "remix_ranges": [
@@ -22994,6 +23019,7 @@
   "video_len": 71
  },
  "official film wb-B3LWNXxE \" \"": {
+  "montage_exhausted": true,
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
@@ -23001,6 +23027,7 @@
   "video_len": 96
  },
  "official film wm7BL1jNn4s official footage of sheikh hamdan": {
+  "montage_exhausted": true,
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
@@ -23073,7 +23100,7 @@
  },
  "official film yUdnxULJOEU official footage of sheikh hamdan": {
   "last_short": "2026-12-02",
-  "montage_used": 8,
+  "montage_used": 9,
   "remix_ranges": [
    [
     333.5983900965539,
@@ -23108,6 +23135,10 @@
    [
     182.48000000000002,
     187.48000000000002
+   ],
+   [
+    414.5,
+    417.34
    ]
   ],
   "video_len": 444

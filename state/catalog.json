@@ -21142,7 +21142,7 @@
   "last_short": "2026-12-02",
   "long": "2026-10-14",
   "montage_exhausted": true,
-  "montage_used": 30,
+  "montage_used": 31,
   "remix_ranges": [
    [
     69.8570571289648,
@@ -21199,6 +21199,10 @@
    [
     91.73190832638231,
     93.45223308324913
+   ],
+   [
+    86.910191198061,
+    88.84361427084644
    ]
   ],
   "remix_reset": "2026-11-24",
@@ -21637,6 +21641,7 @@
  },
  "official film 18KEmcjJqgc \" 10\"": {
   "montage_exhausted": true,
+  "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
   "video_exhausted": true,
@@ -21776,7 +21781,7 @@
  },
  "official film 7jcVd90JBfk official footage of sheikh hamdan": {
   "last_short": "2026-12-02",
-  "montage_used": 7,
+  "montage_used": 8,
   "remix_ranges": [
    [
     71.92189571242774,
@@ -21785,6 +21790,10 @@
    [
     28.068857311766614,
     30.393583513946698
+   ],
+   [
+    78.21205681731627,
+    79.64842139961388
    ]
   ],
   "remix_reset": "2026-12-01",
@@ -22135,8 +22144,8 @@
   "video_len": 109
  },
  "official film MFmLhUDzoO4 uae honours indian captain smit machchhar for averting hijac": {
-  "last_short": "2026-12-01",
-  "montage_used": 6,
+  "last_short": "2026-12-02",
+  "montage_used": 7,
   "remix_ranges": [
    [
     175.73223848378242,
@@ -22157,6 +22166,10 @@
    [
     38.28518824243469,
     40.311032064096295
+   ],
+   [
+    123.57388419721174,
+    125.60772809705227
    ]
   ],
   "shorts_made": 1,
@@ -22229,12 +22242,16 @@
   "video_len": 85
  },
  "official film WFahD-cr5s8 official footage of sheikh hamdan": {
-  "last_short": "2026-12-01",
-  "montage_used": 9,
+  "last_short": "2026-12-02",
+  "montage_used": 10,
   "remix_ranges": [
    [
     12.769662780331977,
     14.54963062198861
+   ],
+   [
+    75.18529013715795,
+    76.58901702465204
    ]
   ],
   "remix_reset": "2026-12-01",
@@ -22482,12 +22499,16 @@
   "video_len": 58
  },
  "official film egJ-2TN1h8A official footage of sheikh hamdan": {
-  "last_short": "2026-12-01",
-  "montage_used": 4,
+  "last_short": "2026-12-02",
+  "montage_used": 5,
   "remix_ranges": [
    [
     12.84,
     14.540000000000001
+   ],
+   [
+    39.00596875233446,
+    40.62465563635975
    ]
   ],
   "remix_reset": "2026-12-01",
@@ -22576,7 +22597,7 @@
  },
  "official film iHKrgTnh6j8 pm modi hosts hh sheikh hamdan bin mohammed bin rashid al ma": {
   "last_short": "2026-12-02",
-  "montage_used": 7,
+  "montage_used": 8,
   "remix_ranges": [
    [
     19.706325360335793,
@@ -22589,6 +22610,10 @@
    [
     146.56053594364016,
     148.65242473904908
+   ],
+   [
+    99.9041227674605,
+    101.9835651472007
    ]
   ],
   "remix_reset": "2026-12-01",
@@ -22835,9 +22860,14 @@
   "video_len": 84
  },
  "official film wWHRkFaH7UI hamdan bin mohammed visits uae ministry of defence, reviews": {
-  "last_short": "2026-12-01",
-  "montage_used": 2,
-  "remix_ranges": [],
+  "last_short": "2026-12-02",
+  "montage_used": 3,
+  "remix_ranges": [
+   [
+    66.38042280151403,
+    68.390308324173
+   ]
+  ],
   "remix_reset": "2026-12-01",
   "shot_ranges": [
    [
@@ -22920,8 +22950,8 @@
   "video_len": 41
  },
  "official film yUdnxULJOEU official footage of sheikh hamdan": {
-  "last_short": "2026-12-01",
-  "montage_used": 6,
+  "last_short": "2026-12-02",
+  "montage_used": 7,
   "remix_ranges": [
    [
     333.5983900965539,
@@ -22942,6 +22972,10 @@
    [
     397.11450688732543,
     399.6602608816742
+   ],
+   [
+    184.531565661238,
+    186.43866182198337
    ]
   ],
   "shot_ranges": [

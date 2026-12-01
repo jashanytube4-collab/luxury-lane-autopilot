@@ -12,6 +12,7 @@ and runs readiness checks (CHECKED.txt, resolution, title length, description le
 A channel's 'upload' stage (factory/upload_ok/<channel>.txt) is written ONLY by `--mark-tested <channel>` after the owner has
 approved a real private test upload, so status.py never reports an upload path that was not tested.
 """
+import html
 import json
 import re
 import subprocess
@@ -40,7 +41,8 @@ def _credits(out):
         return []
     seen, res = set(), []
     for ln in f.read_text(encoding="utf-8").splitlines():
-        t = re.sub(r"\s+", " ", ln).strip()
+        t = re.sub(r"\s+", " ", html.unescape(html.unescape(ln))).strip()   # Commons API gives &amp;amp;
+        t = t.replace("<", "(").replace(">", ")")                            # Studio rejects < >
         if t and t not in seen:
             seen.add(t)
             res.append(t)
@@ -54,7 +56,7 @@ def _thumb_credit(channel, thumb):
         return ""
     for h in reversed(json.loads(idx.read_text(encoding="utf-8"))):
         if Path(h.get("file", "")).resolve() == Path(thumb).resolve():
-            return re.sub(r"\s+", " ", h.get("credit") or "").strip()
+            return re.sub(r"\s+", " ", html.unescape(html.unescape(h.get("credit") or ""))).strip()
     return ""
 
 
@@ -83,6 +85,8 @@ def _tags(pack, prof):
     words = re.findall(r"[A-Za-z][A-Za-z']+", pack["title"])
     base = [w.lower() for w in words if len(w) > 3 and w.lower() not in STOP
             and not any(w.lower() in t or t in w.lower() for t in own)][:6]   # no repeats of pack tags
+    if len(own) >= 5:      # enough real topic tags: single title words ('down', 'agent', 'forgotten') only add noise
+        base = []
     return list(dict.fromkeys(own + base + [prof.get("name", "").lower(), pack["channel"]]))[:15]
 
 
@@ -144,6 +148,9 @@ def stage(channel, slug):
                 channel_id=prof.get("channel_id"), account=prof.get("account"), visibility="private",
                 made_for_kids=False, altered_content="synthetic voice (disclose in Studio: realistic altered/synthetic = yes for voice)",
                 problems=problems, ready=not problems, thumbnail_reviewed=reviewed)
+    for k in ("uploaded", "pin_on_publish"):   # re-staging must never forget an upload (uploader refuses a 2nd upload)
+        if old.get(k):
+            meta[k] = old[k]
     (dest / "meta.json").write_text(json.dumps(meta, indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"{channel}/{slug}: {'READY' if not problems else 'PROBLEMS: ' + '; '.join(problems)}")
     return meta

@@ -21592,6 +21592,7 @@
   "video_len": 249
  },
  "official film -aHPwk_ug0E dubai run | sheikh hamdan dubai crown prince leads 146,000 j": {
+  "montage_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
   "video_len": 681
@@ -21630,7 +21631,7 @@
  },
  "official film 1I5nCjycbjo \" \"": {
   "last_short": "2026-12-01",
-  "montage_used": 2,
+  "montage_used": 3,
   "remix_exhausted": true,
   "remix_ranges": [
    [
@@ -21639,6 +21640,12 @@
    ]
   ],
   "remix_reset": "2026-12-01",
+  "shot_ranges": [
+   [
+    117.24000000000001,
+    119.88
+   ]
+  ],
   "video_len": 166
  },
  "official film 26laBLS02aE official footage of sheikh hamdan": {
@@ -21650,6 +21657,7 @@
  "official film 2g8jv7AO87U dubai run 2023 with astronauts and opening sheikh hamdan, cr": {
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 675
  },
  "official film 2m4Im6TZd-A religious, focused: machchhar family shares captain smit’s j": {
@@ -21678,6 +21686,7 @@
  "official film 59Q9L_U9ALA saving coral reefs in dubai": {
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 239
  },
  "official film 5fI4mIRmpWY uae deputy pm meets captain smit machchhar in hospital follo": {
@@ -21752,13 +21761,17 @@
  },
  "official film 7jcVd90JBfk official footage of sheikh hamdan": {
   "last_short": "2026-12-01",
-  "montage_used": 4,
+  "montage_used": 5,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
   "shot_ranges": [
    [
     25.84,
     30.8
+   ],
+   [
+    77.44,
+    79.83999999999999
    ]
   ],
   "video_len": 88
@@ -21767,19 +21780,22 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 998
  },
  "official film 93sk6EY2LgI sheikh hamdan sky diving|sky dive dubai": {
   "video_len": 87
  },
  "official film Ak_fJfFOGwU official footage of sheikh hamdan": {
+  "montage_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 75
  },
  "official film BTBBySHMTck : \" \"": {
   "last_short": "2026-12-01",
-  "montage_used": 6,
+  "montage_used": 7,
   "remix_ranges": [
    [
     18.21590894069381,
@@ -21804,6 +21820,12 @@
    [
     24.28,
     26.08
+   ]
+  ],
+  "shot_ranges": [
+   [
+    17.78,
+    20.56
    ]
   ],
   "video_len": 95
@@ -22072,7 +22094,7 @@
  },
  "official film MFmLhUDzoO4 uae honours indian captain smit machchhar for averting hijac": {
   "last_short": "2026-12-01",
-  "montage_used": 5,
+  "montage_used": 6,
   "remix_ranges": [
    [
     175.73223848378242,
@@ -22100,6 +22122,10 @@
    [
     164.92000000000002,
     178.27
+   ],
+   [
+    78.84,
+    83.11999999999999
    ]
   ],
   "video_len": 220
@@ -22153,6 +22179,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 85
  },
  "official film TTidoMuILjM 2026-2027": {
@@ -22462,10 +22489,16 @@
   "video_len": 45
  },
  "official film hCEhlGIG8QA \" \" \" \"": {
-  "last_short": "2026-11-30",
-  "montage_used": 1,
+  "last_short": "2026-12-01",
+  "montage_used": 2,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "shot_ranges": [
+   [
+    0.1200000000000001,
+    2.28
+   ]
+  ],
   "video_len": 189
  },
  "official film hIc4CMSthfw ;": {
@@ -22518,6 +22551,7 @@
   "video_len": 23
  },
  "official film kOn0pLpweOA | 193": {
+  "montage_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
   "video_len": 118
@@ -22705,6 +22739,7 @@
  "official film vhuB7ER8eHs under the directives of hamdan bin mohammed ..dubai launches": {
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 76
  },
  "official film wSZx-cBwTn0 why the military is creating artificial reefs to protect u.s": {
@@ -22744,6 +22779,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 96
  },
  "official film wm7BL1jNn4s official footage of sheikh hamdan": {

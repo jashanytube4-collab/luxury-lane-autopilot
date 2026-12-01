@@ -169,6 +169,14 @@ def probe(p, *a):
     return sh(["ffprobe", "-v", "error", *a, p]).stdout.strip()
 
 
+def is_empty_dark(im):
+    """A dark frame is only 'black' when it shows nothing: <0.3% of pixels brighter than 60.
+    Dark-theme engines (abyssarchive deep sea) have navy frames at mean 5-8 that still carry captions/drawings
+    (0.8-5% bright pixels) - body-at-1000m failed 6/37 on those, 2026-12-02."""
+    h = im.histogram()
+    return sum(h[60:]) / max(1, sum(h)) < 0.003
+
+
 def frame_check(job):
     """1920x1080, audio present, sampled frames (every 3 s) not black and not frozen. Writes CHECKED.txt; raises with the reason."""
     o = out_dir(job)
@@ -191,7 +199,7 @@ def frame_check(job):
     prev = None
     for p in imgs:
         im = Image.open(p).convert("L")
-        if ImageStat.Stat(im).mean[0] < 8:
+        if ImageStat.Stat(im).mean[0] < 8 and is_empty_dark(im):
             black += 1
         if prev is not None and ImageStat.Stat(ImageChops.difference(im, prev)).mean[0] < 0.3:
             same += 1

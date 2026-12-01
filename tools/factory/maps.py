@@ -243,13 +243,49 @@ class Scene:
         v = sc.get("view") or self.autoview()
         self.cam1 = fit(v, self.split)
         self.cam0 = cam0 or self.cam1
-        self.move = min(1.9, 0.5 * d) if cam0 else 0.01
         moved = math.hypot(self.cam1[0] - self.cam0[0], self.cam1[1] - self.cam0[1]) > 0.002 or abs(math.log(self.cam1[2] / self.cam0[2])) > 0.15
+        self.move = min(1.9, 0.5 * d) if (cam0 and moved) else 0.01
         if moved and cam0:
             self.events.append((0.05, "m_pan"))
-        self.t_next = self.move * 0.7 + 0.2
+        self.t_next = self.move * 0.35 + 0.2               # first item lands during the camera move (no bare-map opening)
         self.items = {}
         self.build()
+        self.close = self.cam1[2] < 0.03                      # ~11 deg wide or less: viewers need names to orient
+        self.name_pts = self.interior_names() if (sc.get("names", True) or self.close) else []
+
+    def interior_names(self):
+        """Name every big country visible in the FINAL view at the deepest interior point of its on-screen part,
+        so close-up maps (straits, borders) still say which country is which."""
+        import cv2
+        cx, cy, ww = self.cam1
+        z = W / ww
+        sx = W * (0.30 if self.split else 0.5)
+        x0, y0 = cx - sx / z, cy - CEN_Y / z
+        x1, y1 = cx + (W - sx) / z, cy + (H - CEN_Y) / z
+        k = 8
+        out = []
+        for c in data()["c"]:
+            if not c["label"]:
+                continue
+            m = np.zeros((H // k, W // k), np.uint8)
+            hit = False
+            for p, bb in zip(c["polys"], c["bb"]):
+                if bb[2] < x0 or bb[0] > x1 or bb[3] < y0 or bb[1] > y1:
+                    continue
+                pl = np.column_stack([(p[:, 0] - cx) * z + sx, (p[:, 1] - cy) * z + CEN_Y]) / k
+                cv2.fillPoly(m, [np.round(pl).astype(np.int32)], 255)
+                hit = True
+            if not hit:
+                continue
+            m[: 70 // k] = 0; m[850 // k:] = 0; m[:, : 60 // k] = 0; m[:, -60 // k:] = 0
+            if m.sum() / 255 * k * k < 25000:          # too small on screen to carry a name
+                continue
+            dt = cv2.distanceTransform(m, cv2.DIST_L2, 3)
+            yy, xx = np.unravel_index(int(dt.argmax()), dt.shape)
+            if dt[yy, xx] * k < 28:
+                continue
+            out.append((c, (cx + (xx * k - sx) / z, cy + (yy * k - CEN_Y) / z)))
+        return out
 
     def autoview(self):
         fl = [f["c"] for f in self.fills_raw()]
@@ -304,7 +340,7 @@ class Scene:
         self.card = dict(sc["card"], t=0.25) if sc.get("card") else None
         if self.card:
             for i in range(len(self.card["items"])):
-                self.events.append((0.7 + i * 0.85, "m_ping"))
+                self.events.append((0.3 + i * 0.6, "m_ping"))
         self.text = sc.get("text")
         self.dim = 0.62 if (self.card or self.text) else 0.0
         self.disputed = any(f.get("style") == "disputed" for f in self.fills_raw())
@@ -403,6 +439,7 @@ class Scene:
                 if visible(bb):
                     bd.line([tuple(q) for q in scr(r).tolist()], fill=(70, 130, 165, 150), width=2 if ww < 0.1 else 1)
         # names
+        done = set()
         if self.sc.get("names", True):
             best = {}
             for c, pl, bb in vis:
@@ -414,6 +451,17 @@ class Scene:
                     if 40 < mx < W - 40 and 60 < my < 860:
                         f = font(MONT, 26)
                         bd.text((mx, my), c["label"], font=f, fill=(150, 156, 164, 130), anchor="mm")
+                        done.add(id(c))
+        if self.name_pts:
+            done = done if self.sc.get("names", True) else set()
+            filled = {lb[0] for lb in lab}
+            for c, (wx, wy) in self.name_pts:            # close-up: centre off screen -> interior point
+                if id(c) in done or c["label"] in filled:
+                    continue
+                mx, my = (wx - cx) * z + sx, (wy - cy) * z + sy
+                if 60 < mx < W - 60 and 70 < my < 850:
+                    f = font(MONT, 34 if ww < 0.12 else 26)
+                    bd.text((mx, my), c["label"], font=f, fill=(170, 176, 184, 165), anchor="mm")
         for text, (lx, ly), a, f in lab:
             if 40 < lx < W - 40 and 70 < ly < 850:
                 pill(im, (lx, ly), text, 34, alpha=min(a, 1), anchor="m", under=col(f.get("color", "red")))
@@ -437,7 +485,7 @@ class Scene:
                     n = np.array([-(q[1] - p[1]), q[0] - p[0]]); n /= max(np.hypot(*n), 1e-6)
                     over.line((p[0], p[1], p[0] + n[0] * 16 * a, p[1] + n[1] * 16 * a), fill=(235, 70, 60, int(255 * a)), width=3)
             mid = pts[len(pts) // 2]
-            pill(im, (mid[0], mid[1] - 52), fr.get("label", "CONTACT LINE"), 26, anchor="m", under=(235, 70, 60), alpha=a)
+            pill(im, (mid[0], mid[1] - 56), fr.get("label", "CONTACT LINE"), 32, anchor="m", under=(235, 70, 60), alpha=a)
         # arrows / supply
         for ar in self.arrows:
             p = (t - ar["t"]) / ar["dur"]
@@ -476,7 +524,7 @@ class Scene:
                     over.polygon([tuple(tip), tuple(b_ - dv * 10 + nv * 22), tuple(b_ - dv * 10 - nv * 22)], fill=cc + (255,), outline=(10, 12, 16, 255))
                     lbl_pt = pts[len(pts) // 2]
             if len(pts) > 1 and ar.get("label") and p > 0.45:
-                pill(im, (lbl_pt[0], lbl_pt[1] - 40), ar["label"].upper(), 26, anchor="m", under=cc, alpha=ease((p - 0.45) / 0.3))
+                pill(im, (lbl_pt[0], lbl_pt[1] - 44), ar["label"].upper(), 32, anchor="m", under=cc, alpha=ease((p - 0.45) / 0.3))
         gl = glowl.filter(ImageFilter.GaussianBlur(6)).resize((W, H), Image.BILINEAR)
         im.alpha_composite(gl)
         # rulers
@@ -545,10 +593,16 @@ class Scene:
             if "lat" in c:
                 q = ((np.array(merc(c["lat"], c["lon"])) - [cx, cy]) * z + [sx, sy])
                 xy = (q[0], q[1])
+                for pn in self.pins:
+                    pq = ((np.array(merc(pn["lat"], pn["lon"])) - [cx, cy]) * z + [sx, sy])
+                    if abs(pq[0] - q[0]) < 260 and abs(pq[1] - q[1]) < 60:
+                        xy = (q[0], q[1] + (62 if pn.get("dir", "r") != "d" else -62))
+                        break
             else:
-                xy = (180, 150 + i * 70)
+                xy = (120, 130 + i * 84)
             cc = col(c.get("color", "red"))
-            pill(im, xy, c["text"].upper(), 30, fill=cc + (245,), under=None, anchor="m" if "lat" in c else "l", alpha=min(p, 1))
+            pill(im, xy, c["text"].upper(), 30 if "lat" in c else 40, fill=cc + (245,), under=None, fg=(245, 245, 245) if "lat" in c else (12, 12, 14),
+                 anchor="m" if "lat" in c else "l", alpha=min(p, 1))
         # timeline strip (top)
         if self.tl:
             self.draw_timeline(im, t)
@@ -661,7 +715,7 @@ class Scene:
         a = ease(t / 0.4)
         d.text((W // 2, 150), c["title"].upper(), font=font(ANTON, 96), fill=self.acc + (int(255 * a),), anchor="mm", stroke_width=4, stroke_fill=(0, 0, 0, int(255 * a)))
         for i, it in enumerate(c["items"]):
-            p = out_back(min(max((t - 0.7 - i * 0.85) / 0.4, 0), 1))
+            p = out_back(min(max((t - 0.3 - i * 0.6) / 0.4, 0), 1))
             if p <= 0:
                 continue
             y = 330 + i * 150

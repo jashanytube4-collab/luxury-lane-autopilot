@@ -1,0 +1,730 @@
+{
+ "channel": "frontlineatlas",
+ "slug": "hormuz-20-percent",
+ "title": "Why One 33 km Strait Carries A Fifth Of The World's Oil",
+ "description": "Facts used (US Energy Information Administration, World Oil Transit Chokepoints; IMO traffic separation scheme): the Strait of Hormuz is about 33 km wide at its narrowest; the two shipping lanes are about 3 km wide each with a buffer between them; roughly 20 million barrels of oil a day pass through it, about one fifth of world petroleum liquids consumption; a large share of global liquefied natural gas trade also passes through, mainly from Qatar. Bypass pipelines (Saudi East-West line, UAE Habshan-Fujairah line) can carry only part of the volume. Map: Natural Earth (public domain). Figures are rounded and change year to year.",
+ "tags": [
+  "geography",
+  "strait of hormuz",
+  "oil",
+  "maps"
+ ],
+ "thumb": {
+  "text": "33 KM"
+ },
+ "beats": [
+  {
+   "text": "This channel of water is about thirty-three kilometres wide at its narrowest. Yet roughly one fifth of the world's oil passes through it.",
+   "scene": {
+    "view": {
+     "fit": [
+      "Iran",
+      "Oman",
+      "United Arab Emirates"
+     ]
+    },
+    "fill": [
+     {
+      "c": "Iran",
+      "color": "grey"
+     },
+     {
+      "c": "Oman",
+      "color": "teal"
+     },
+     {
+      "c": "United Arab Emirates",
+      "color": "gold"
+     }
+    ],
+    "pins": [
+     {
+      "name": "Strait of Hormuz",
+      "lat": 26.57,
+      "lon": 56.25,
+      "dir": "u"
+     }
+    ],
+    "big": {
+     "text": "33 KM",
+     "sub": "at its narrowest"
+    },
+    "src": "EIA, Natural Earth"
+   }
+  },
+  {
+   "text": "That is about twenty million barrels a day, squeezed through two shipping lanes, each only a few kilometres wide.",
+   "scene": {
+    "view": {
+     "lat": 26.4,
+     "lon": 56.4,
+     "span": 3.6
+    },
+    "arrows": [
+     {
+      "pts": [
+       [
+        25.6,
+        58.8
+       ],
+       [
+        26.3,
+        56.9
+       ],
+       [
+        26.55,
+        56.3
+       ],
+       [
+        26.3,
+        55.3
+       ],
+       [
+        26.0,
+        54.0
+       ]
+      ],
+      "label": "20 million barrels a day",
+      "color": "gold"
+     }
+    ],
+    "names": false,
+    "src": "EIA"
+   }
+  },
+  {
+   "text": "So why does so much depend on such a small place? Stay with me, and by the end you will see the map the way a shipping planner does.",
+   "scene": {
+    "card": {
+     "title": "Three reasons",
+     "items": [
+      "The geography",
+      "The alternatives",
+      "The consequences"
+     ]
+    }
+   },
+   "chapter": true
+  },
+  {
+   "text": "First, the geography. The strait sits between Iran in the north and Oman and the United Arab Emirates in the south, and it is the only sea exit for the Persian Gulf.",
+   "scene": {
+    "view": {
+     "fit": [
+      "Iran",
+      "Saudi Arabia",
+      "Oman",
+      "United Arab Emirates",
+      "Iraq"
+     ]
+    },
+    "fill": [
+     {
+      "c": "Iran",
+      "color": "grey"
+     },
+     {
+      "c": "Oman",
+      "color": "teal"
+     },
+     {
+      "c": "United Arab Emirates",
+      "color": "gold"
+     },
+     {
+      "c": "Saudi Arabia",
+      "color": "green"
+     },
+     {
+      "c": "Iraq",
+      "color": "blue"
+     }
+    ],
+    "pins": [
+     {
+      "name": "Strait of Hormuz",
+      "lat": 26.57,
+      "lon": 56.25,
+      "dir": "r"
+     }
+    ],
+    "src": "Natural Earth"
+   }
+  },
+  {
+   "text": "Think of the Gulf as a large room with one door. Producers on its shores, from Saudi Arabia and Iraq to Kuwait, Qatar and the Emirates, load their tankers inside that room.",
+   "scene": {
+    "view": {
+     "fit": [
+      "Kuwait",
+      "Qatar",
+      "United Arab Emirates",
+      "Iran"
+     ]
+    },
+    "fill": [
+     {
+      "c": "Kuwait",
+      "color": "green"
+     },
+     {
+      "c": "Qatar",
+      "color": "green"
+     },
+     {
+      "c": "United Arab Emirates",
+      "color": "green"
+     },
+     {
+      "c": "Saudi Arabia",
+      "color": "green"
+     }
+    ],
+    "pins": [
+     {
+      "name": "Strait of Hormuz",
+      "lat": 26.57,
+      "lon": 56.25,
+      "dir": "r"
+     }
+    ],
+    "chips": [
+     {
+      "text": "ONE EXIT",
+      "color": "red",
+      "lat": 26.57,
+      "lon": 56.25
+     }
+    ],
+    "src": "Natural Earth"
+   }
+  },
+  {
+   "text": "Second, the narrow part. At its tightest, the water is about thirty-three kilometres across. That sounds wide until you consider a loaded supertanker needs room.",
+   "scene": [
+    {
+     "view": {
+      "lat": 26.4,
+      "lon": 56.4,
+      "span": 2.4
+     },
+     "ruler": [
+      {
+       "a": [
+        26.35,
+        56.45
+       ],
+       "b": [
+        26.62,
+        56.95
+       ],
+       "label": "~33 KM"
+      }
+     ],
+     "names": false,
+     "src": "EIA",
+     "w": 1
+    },
+    {
+     "view": {
+      "lat": 26.4,
+      "lon": 56.4,
+      "span": 2.4
+     },
+     "ruler": [
+      {
+       "a": [
+        26.35,
+        56.45
+       ],
+       "b": [
+        26.62,
+        56.95
+       ],
+       "label": "~33 KM",
+       "at": -1
+      }
+     ],
+     "big": {
+      "text": "33 KM",
+      "sub": "and supertankers need deep water"
+     },
+     "src": "EIA",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "text": "And ships cannot use all of it. The shallow areas and islands leave two lanes for traffic, each about three kilometres wide, with a buffer zone between them.",
+   "scene": {
+    "view": {
+     "lat": 26.5,
+     "lon": 56.5,
+     "span": 1.8
+    },
+    "front": [
+     {
+      "pts": [
+       [
+        26.62,
+        56.2
+       ],
+       [
+        26.72,
+        56.6
+       ]
+      ],
+      "label": "INBOUND LANE"
+     },
+     {
+      "pts": [
+       [
+        26.48,
+        56.2
+       ],
+       [
+        26.58,
+        56.6
+       ]
+      ],
+      "label": "OUTBOUND LANE"
+     }
+    ],
+    "chips": [
+     {
+      "text": "3 KM LANES",
+      "color": "gold"
+     }
+    ],
+    "names": false,
+    "src": "IMO traffic separation scheme"
+   }
+  },
+  {
+   "text": "Traffic goes in one lane out and one lane in, like a two-way road, to reduce the risk of collisions between very large ships.",
+   "scene": {
+    "view": {
+     "lat": 26.5,
+     "lon": 56.4,
+     "span": 2.2
+    },
+    "arrows": [
+     {
+      "pts": [
+       [
+        26.8,
+        57.0
+       ],
+       [
+        26.68,
+        56.3
+       ],
+       [
+        26.5,
+        55.6
+       ]
+      ],
+      "label": "In",
+      "color": "cyan"
+     },
+     {
+      "pts": [
+       [
+        26.3,
+        55.6
+       ],
+       [
+        26.5,
+        56.3
+       ],
+       [
+        26.62,
+        57.0
+       ]
+      ],
+      "label": "Out",
+      "color": "gold"
+     }
+    ],
+    "names": false,
+    "src": "IMO"
+   }
+  },
+  {
+   "text": "Now the numbers. Around twenty million barrels of oil pass through every day. That is about one fifth of what the whole world uses.",
+   "scene": {
+    "view": {
+     "fit": [
+      "Iran",
+      "Oman",
+      "United Arab Emirates"
+     ]
+    },
+    "panel": {
+     "title": "Oil through Hormuz",
+     "big": "~20M",
+     "caption": "barrels a day, about one fifth of world use",
+     "bars": [
+      {
+       "label": "Hormuz",
+       "value": 20
+      },
+      {
+       "label": "Rest of world supply",
+       "value": 80
+      }
+     ]
+    },
+    "src": "EIA, rounded"
+   }
+  },
+  {
+   "text": "It is not only oil. A large share of the world's liquefied natural gas, mostly from Qatar, also leaves the Gulf through the same channel.",
+   "scene": {
+    "view": {
+     "fit": [
+      "Qatar",
+      "Iran",
+      "United Arab Emirates"
+     ]
+    },
+    "fill": [
+     {
+      "c": "Qatar",
+      "color": "teal"
+     }
+    ],
+    "arrows": [
+     {
+      "pts": [
+       [
+        25.9,
+        51.7
+       ],
+       [
+        26.3,
+        53.5
+       ],
+       [
+        26.5,
+        55.5
+       ],
+       [
+        26.55,
+        56.3
+       ],
+       [
+        25.5,
+        58.5
+       ]
+      ],
+      "label": "Gas exports",
+      "color": "cyan"
+     }
+    ],
+    "src": "EIA"
+   }
+  },
+  {
+   "text": "So the question is obvious. If the door is that narrow, can anyone go around it? Engineers have tried. The answer is a partial yes.",
+   "scene": {
+    "text": "Is there a way around?"
+   },
+   "chapter": true
+  },
+  {
+   "text": "There are pipelines that carry oil across land to ports outside the Gulf. Saudi Arabia has one that runs east to west, to the Red Sea coast.",
+   "scene": {
+    "view": {
+     "fit": [
+      "Saudi Arabia"
+     ]
+    },
+    "supply": [
+     {
+      "pts": [
+       [
+        26.3,
+        50.1
+       ],
+       [
+        25.5,
+        46.0
+       ],
+       [
+        24.1,
+        38.1
+       ]
+      ],
+      "label": "East-West pipeline"
+     }
+    ],
+    "pins": [
+     {
+      "name": "Gulf coast",
+      "lat": 26.3,
+      "lon": 50.1,
+      "dir": "r"
+     },
+     {
+      "name": "Red Sea coast",
+      "lat": 24.1,
+      "lon": 38.1,
+      "dir": "l"
+     }
+    ],
+    "src": "EIA"
+   }
+  },
+  {
+   "text": "The United Arab Emirates has a shorter line from its oil fields to Fujairah, a port on the Gulf of Oman, which is already outside the strait.",
+   "scene": {
+    "view": {
+     "fit": [
+      "United Arab Emirates"
+     ]
+    },
+    "supply": [
+     {
+      "pts": [
+       [
+        23.9,
+        53.7
+       ],
+       [
+        24.6,
+        55.4
+       ],
+       [
+        25.12,
+        56.34
+       ]
+      ],
+      "label": "Habshan-Fujairah line"
+     }
+    ],
+    "pins": [
+     {
+      "name": "Fujairah",
+      "lat": 25.12,
+      "lon": 56.34,
+      "dir": "r"
+     }
+    ],
+    "src": "EIA"
+   }
+  },
+  {
+   "text": "But these pipelines can carry only part of the volume. Their combined spare capacity is a fraction of what the tankers move through the strait.",
+   "scene": {
+    "view": {
+     "fit": [
+      "Iran",
+      "Oman",
+      "United Arab Emirates"
+     ]
+    },
+    "panel": {
+     "title": "Bypass capacity",
+     "big": "A part",
+     "caption": "pipelines cover only a share of strait volumes",
+     "bars": [
+      {
+       "label": "Strait volume",
+       "value": 20
+      },
+      {
+       "label": "Bypass capacity (rounded)",
+       "value": 6
+      }
+     ]
+    },
+    "src": "EIA, approximate"
+   }
+  },
+  {
+   "text": "Third, the consequences. Because so much flows through one place, any serious disruption, even a short one, makes energy buyers nervous at once.",
+   "scene": {
+    "view": {
+     "fit": [
+      "Iran",
+      "Oman",
+      "United Arab Emirates"
+     ]
+    },
+    "chips": [
+     {
+      "text": "PRICE SENSITIVE",
+      "color": "red"
+     }
+    ],
+    "xs": [
+     {
+      "lat": 26.57,
+      "lon": 56.25
+     }
+    ],
+    "src": "illustrative"
+   }
+  },
+  {
+   "text": "Markets react to threats and incidents before any ship is actually stopped, because traders price in risk. That is why news from this strait moves prices far away.",
+   "scene": {
+    "timeline": [
+     {
+      "label": "Incident",
+      "at": 0.15
+     },
+     {
+      "label": "Headlines",
+      "at": 0.4
+     },
+     {
+      "label": "Prices move",
+      "at": 0.7
+     }
+    ],
+    "view": {
+     "fit": [
+      "Iran",
+      "Oman",
+      "United Arab Emirates"
+     ]
+    },
+    "names": false
+   }
+  },
+  {
+   "text": "Shipping companies and insurers watch it too. Insurance costs for ships can change when the risk in a region changes.",
+   "scene": {
+    "view": {
+     "fit": [
+      "Iran",
+      "Oman",
+      "United Arab Emirates"
+     ]
+    },
+    "chips": [
+     {
+      "text": "INSURANCE COSTS",
+      "color": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Importers far from here, in Asia especially, depend heavily on these shipments, so the strait matters most to countries that never border it.",
+   "scene": {
+    "view": {
+     "fit": [
+      "India",
+      "China",
+      "Japan",
+      "South Korea",
+      "Iran"
+     ]
+    },
+    "arrows": [
+     {
+      "pts": [
+       [
+        26.5,
+        56.3
+       ],
+       [
+        22.0,
+        62.0
+       ],
+       [
+        18.0,
+        70.0
+       ],
+       [
+        15.0,
+        80.0
+       ]
+      ],
+      "label": "to Asia",
+      "color": "gold"
+     }
+    ],
+    "names": true,
+    "src": "EIA"
+   }
+  },
+  {
+   "text": "Let us be careful about one thing. Wide maps can make it look like the strait is always on the edge. In practice, traffic flows every day, and most days nothing dramatic happens.",
+   "scene": {
+    "text": "Most days: ships pass normally"
+   }
+  },
+  {
+   "text": "The real lesson is about concentration. When one narrow place carries so much, the system has little room for surprise.",
+   "scene": {
+    "card": {
+     "title": "The pattern",
+     "items": [
+      "Narrow passage",
+      "Huge volume",
+      "Few alternatives"
+     ]
+    }
+   }
+  },
+  {
+   "text": "So let us recap. A strait about thirty-three kilometres wide, two lanes of about three kilometres each, around twenty million barrels a day, and only partial bypasses.",
+   "scene": {
+    "view": {
+     "fit": [
+      "Iran",
+      "Oman",
+      "United Arab Emirates"
+     ]
+    },
+    "big": {
+     "text": "33 KM / 3 KM / 20M",
+     "sub": "width, lane, barrels a day"
+    },
+    "src": "EIA, IMO"
+   }
+  },
+  {
+   "text": "And here is the distinction to keep. Importance is not the same as danger. A place can matter enormously and still be one of the busiest, most routine routes on Earth.",
+   "scene": {
+    "text": "Important is not the same as dangerous"
+   }
+  },
+  {
+   "text": "If you want the next map in this series, tell me which strait, canal or border you would like to see explained. I read the comments.",
+   "scene": {
+    "view": {
+     "fit": [
+      "Egypt",
+      "Saudi Arabia",
+      "Yemen"
+     ]
+    },
+    "pins": [
+     {
+      "name": "Bab el-Mandeb",
+      "lat": 12.6,
+      "lon": 43.3,
+      "dir": "r"
+     },
+     {
+      "name": "Suez",
+      "lat": 30.0,
+      "lon": 32.55,
+      "dir": "r"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Subscribe to Frontline Atlas for one clear map explained every week, and I will see you in the next one.",
+   "scene": {
+    "text": "Subscribe for the next map"
+   }
+  }
+ ]
+}

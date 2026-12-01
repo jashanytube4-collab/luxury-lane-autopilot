@@ -21631,6 +21631,7 @@
  "official film 1I5nCjycbjo \" \"": {
   "last_short": "2026-12-01",
   "montage_used": 2,
+  "remix_exhausted": true,
   "remix_ranges": [
    [
     117.48901371154173,
@@ -21712,7 +21713,7 @@
  },
  "official film 6ds_EzLnWeU :": {
   "last_short": "2026-12-01",
-  "montage_used": 8,
+  "montage_used": 9,
   "remix_ranges": [
    [
     37.418939585808886,
@@ -21725,6 +21726,10 @@
    [
     110.01071513818043,
     111.54395419204663
+   ],
+   [
+    66.60000000000001,
+    68.24
    ]
   ],
   "remix_reset": "2026-12-01",
@@ -22036,6 +22041,7 @@
  "official film LOchfe1o2NE official footage of sheikh hamdan": {
   "last_short": "2026-12-01",
   "montage_used": 3,
+  "remix_exhausted": true,
   "remix_ranges": [
    [
     19.453333333333333,
@@ -22155,8 +22161,13 @@
  },
  "official film WFahD-cr5s8 official footage of sheikh hamdan": {
   "last_short": "2026-12-01",
-  "montage_used": 8,
-  "remix_ranges": [],
+  "montage_used": 9,
+  "remix_ranges": [
+   [
+    12.769662780331977,
+    14.54963062198861
+   ]
+  ],
   "remix_reset": "2026-12-01",
   "shot_ranges": [
    [
@@ -22412,6 +22423,7 @@
   "video_len": 57
  },
  "official film eoBysvS3RtY dubai crown prince sheikh hamdan arrives in india | welcomed": {
+  "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
   "video_exhausted": true,
@@ -22476,11 +22488,15 @@
  },
  "official film iHKrgTnh6j8 pm modi hosts hh sheikh hamdan bin mohammed bin rashid al ma": {
   "last_short": "2026-12-01",
-  "montage_used": 5,
+  "montage_used": 6,
   "remix_ranges": [
    [
     19.706325360335793,
     21.10997909405947
+   ],
+   [
+    117.26139356813817,
+    119.20681410009554
    ]
   ],
   "remix_reset": "2026-12-01",
@@ -22492,6 +22508,7 @@
   "video_len": 183
  },
  "official film kAnZwy3waYY prince of dubai sheikh hamdan helped in pulling a truck with": {
+  "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
   "video_len": 123
@@ -22582,7 +22599,7 @@
  },
  "official film qi3G9vWoOmM \" \"": {
   "last_short": "2026-12-01",
-  "montage_used": 6,
+  "montage_used": 7,
   "remix_ranges": [
    [
     72.64829611142365,
@@ -22607,6 +22624,10 @@
    [
     110.53012994024459,
     112.74260667015889
+   ],
+   [
+    187.59087921486022,
+    189.54236676335228
    ]
   ],
   "video_len": 201
@@ -22818,11 +22839,15 @@
  },
  "official film yeorow1zzyk \" 2024\"": {
   "last_short": "2026-12-01",
-  "montage_used": 6,
+  "montage_used": 7,
   "remix_ranges": [
    [
     41.50509711347551,
     43.78302868442096
+   ],
+   [
+    23.737651841130905,
+    26.04366852328124
    ]
   ],
   "remix_reset": "2026-12-01",
@@ -22830,8 +22855,13 @@
  },
  "official film yqpEb67KObI watch: dubai crown prince sheikh hamdan arrives in delhi | i": {
   "last_short": "2026-12-01",
-  "montage_used": 2,
-  "remix_ranges": [],
+  "montage_used": 3,
+  "remix_ranges": [
+   [
+    105.50527517208472,
+    107.95926439486462
+   ]
+  ],
   "remix_reset": "2026-12-01",
   "shot_ranges": [
    [

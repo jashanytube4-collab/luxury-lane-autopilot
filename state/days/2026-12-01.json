@@ -276,8 +276,13 @@
   },
   {
    "at": "2026-12-02T05:55:00+04:00",
-   "status": "open",
-   "type": "short"
+   "event": "montage",
+   "kind": "remix",
+   "status": "scheduled",
+   "title": "The desert falcon of Dubai. 🤍 #youtube #youtubeshorts",
+   "type": "short",
+   "video_id": "RwGUEIlbinU",
+   "voiced": true
   }
  ],
  "timezone": "Asia/Dubai"

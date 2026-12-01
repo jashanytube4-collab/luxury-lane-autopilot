@@ -102,6 +102,9 @@ def stage(channel, slug):
     final = out / "final.mp4"
     if not final.exists():
         problems.append("final.mp4 missing")
+    from tools.factory.length import pack_words, MIN_WORDS, reason
+    if pack_words(pack) < MIN_WORDS:
+        problems.append(reason(pack_words(pack)))
     title = pack["title"].strip()
     if len(title) > 100:
         problems.append(f"title {len(title)} chars (max 100)")

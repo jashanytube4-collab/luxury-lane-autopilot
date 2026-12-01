@@ -68,6 +68,9 @@ def main() -> int:
         ch, slug = pack.parent.name, pack.stem
         if (ch, slug) in known or (ROOT / "factory" / "out" / ch / slug / "final.mp4").exists():
             continue
+        from tools.factory.length import too_short   # 2026-12-02: 2-minute packs are not long videos
+        if too_short(pack):
+            continue
         print(f"queue add {ch}/{slug}", flush=True)
         if _run("add", ch, slug, timeout=300) == 0:
             waiting.append({"channel": ch, "slug": slug})

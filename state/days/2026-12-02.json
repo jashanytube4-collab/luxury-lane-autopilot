@@ -83,22 +83,27 @@
   },
   {
    "at": "2026-12-02T12:23:06+04:00",
-   "status": "open",
-   "type": "short"
-  },
-  {
-   "at": "2026-12-02T13:12:00+04:00",
-   "status": "open",
-   "type": "short"
-  },
-  {
-   "at": "2026-12-02T14:00:05+04:00",
    "status": "skipped",
    "type": "short"
   },
   {
-   "at": "2026-12-02T14:40:10+04:00",
+   "at": "2026-12-02T13:12:00+04:00",
+   "event": "montage",
+   "kind": "montage",
+   "status": "scheduled",
+   "title": "A legacy written in courage. ❤️ #fazza #youtubeshorts #youtube",
+   "type": "short",
+   "video_id": "yZLlDKWVSu8",
+   "voiced": true
+  },
+  {
+   "at": "2026-12-02T14:00:05+04:00",
    "status": "open",
+   "type": "short"
+  },
+  {
+   "at": "2026-12-02T14:40:10+04:00",
+   "status": "skipped",
    "type": "short"
   },
   {
@@ -108,7 +113,7 @@
   },
   {
    "at": "2026-12-02T16:15:45+04:00",
-   "status": "open",
+   "status": "skipped",
    "type": "short"
   },
   {
@@ -156,7 +161,7 @@
   },
   {
    "at": "2026-12-02T21:40:26+04:00",
-   "status": "skipped",
+   "status": "open",
    "type": "short"
   },
   {
@@ -201,7 +206,7 @@
   },
   {
    "at": "2026-12-03T04:47:31+04:00",
-   "status": "skipped",
+   "status": "open",
    "type": "short"
   },
   {

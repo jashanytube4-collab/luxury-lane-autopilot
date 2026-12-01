@@ -1,0 +1,364 @@
+{
+ "channel": "leviathanlore",
+ "slug": "great-white-runs",
+ "title": "The Only Animals That Make Great White Sharks Run Away",
+ "description": "Facts: great white up to ~6 m; orca up to ~8-9 m and ~6 t; great whites have been seen fleeing orcas and leaving feeding sites; orcas have killed great whites off South Africa; sharks can enter tonic immobility when flipped; humans kill roughly 100 million sharks a year (estimate, wide range). All animal art is drawn procedurally; nothing to credit.",
+ "tags": [
+  "great white",
+  "orca",
+  "shark"
+ ],
+ "thumb": {
+  "text": "SHARK RUNS",
+  "query": "great white shark"
+ },
+ "beats": [
+  {
+   "text": "You are on a boat, watching the most feared predator in the ocean. A great white. Then it vanishes.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "shark",
+     "len": 0.6,
+     "y": 0.55,
+     "depth": 0.35,
+     "dir": 1,
+     "cap": "THE MOST *FEARED*",
+     "label": "GREAT WHITE",
+     "sub": "UP TO ~6 M",
+     "glow": true,
+     "school": true,
+     "w": 1.3
+    },
+    {
+     "kind": "ocean",
+     "animal": "shark",
+     "len": 0.3,
+     "y": 0.48,
+     "depth": 0.45,
+     "dir": -1,
+     "cap": "THEN IT *VANISHED*"
+    }
+   ]
+  },
+  {
+   "text": "Not because it was hunted by a bigger shark. There is no bigger shark. Something else did this.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "shark",
+     "len": 0.68,
+     "y": 0.55,
+     "depth": 0.5,
+     "dir": -1,
+     "cap": "NOT A *BIGGER* SHARK",
+     "school": true
+    },
+    {
+     "kind": "text",
+     "text": "What scares an *apex*?",
+     "depth": 0.4,
+     "animal": "shark",
+     "dir": 1
+    }
+   ]
+  },
+  {
+   "text": "A great white can reach about six metres, with around three hundred teeth in rows.",
+   "scene": [
+    {
+     "kind": "scale",
+     "title": "HOW *BIG* IS IT",
+     "items": [
+      {
+       "animal": "shark",
+       "m": 6,
+       "label": "GREAT WHITE",
+       "hl": true
+      },
+      {
+       "animal": "diver",
+       "m": 1.8,
+       "label": "YOU"
+      }
+     ],
+     "w": 1.4
+    },
+    {
+     "kind": "big",
+     "big": 300,
+     "prefix": "~",
+     "suffix": " TEETH",
+     "caption": "TEETH IN *ROWS*",
+     "animal": "shark",
+     "depth": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Most people think nothing hunts it. They are wrong. There are only a few things that make it flee.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "shark",
+     "len": 0.6,
+     "y": 0.55,
+     "depth": 0.5,
+     "dir": 1,
+     "cap": "NOTHING *HUNTS* IT?",
+     "school": true
+    },
+    {
+     "kind": "text",
+     "text": "Only *three* things",
+     "depth": 0.5,
+     "animal": "shark",
+     "dir": -1
+    }
+   ]
+  },
+  {
+   "text": "Number one. The orca. A killer whale, about eight metres, six tonnes, and nearly as smart as a person.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "orca",
+     "len": 0.62,
+     "y": 0.55,
+     "depth": 0.4,
+     "dir": 1,
+     "cap": "NUMBER ONE: THE *ORCA*",
+     "label": "ORCA",
+     "sub": "~8 M · ~6 T",
+     "glow": true
+    },
+    {
+     "kind": "big",
+     "big": 6,
+     "prefix": "~",
+     "suffix": " TONNES",
+     "caption": "ONE *ORCA*",
+     "animal": "orca",
+     "depth": 0.45
+    }
+   ]
+  },
+  {
+   "text": "An orca is bigger than a great white and works in a pack. The shark is the one outnumbered.",
+   "scene": [
+    {
+     "kind": "bars",
+     "title": "LENGTH IN *METRES*",
+     "unit": "M",
+     "items": [
+      {
+       "label": "Orca",
+       "value": 8
+      },
+      {
+       "label": "Great white",
+       "value": 6
+      }
+     ],
+     "hl": [
+      0
+     ]
+    },
+    {
+     "kind": "ocean",
+     "animal": "orca",
+     "len": 0.55,
+     "y": 0.5,
+     "depth": 0.4,
+     "dir": -1,
+     "cap": "IT HUNTS IN A *PACK*",
+     "school": true
+    }
+   ]
+  },
+  {
+   "text": "Off South Africa, great whites washed up with their livers missing. The cause was a pair of orcas.",
+   "scene": [
+    {
+     "kind": "pin",
+     "region": [
+      5,
+      -38,
+      40,
+      -20
+     ],
+     "title": "OFF *SOUTH AFRICA*",
+     "pins": [
+      {
+       "lon": 18.4,
+       "lat": -34.6,
+       "label": "CAPE COAST"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "The *livers* were gone",
+     "depth": 0.55,
+     "animal": "orca",
+     "dir": -1
+    }
+   ]
+  },
+  {
+   "text": "Researchers tracking sharks near California saw something stranger. When orcas appeared, the great whites left the whole area for weeks.",
+   "scene": [
+    {
+     "kind": "pin",
+     "region": [
+      -128,
+      31,
+      -112,
+      43
+     ],
+     "title": "OFF *CALIFORNIA*",
+     "pins": [
+      {
+       "lon": -123.0,
+       "lat": 37.7,
+       "label": "SHARK WATCH SITE"
+      }
+     ]
+    },
+    {
+     "kind": "ocean",
+     "animal": "shark",
+     "len": 0.28,
+     "y": 0.5,
+     "depth": 0.5,
+     "dir": -1,
+     "cap": "GONE FOR *WEEKS*"
+    }
+   ]
+  },
+  {
+   "text": "Number two. A trick of biology. Flip a shark upside down and it can freeze, a state called tonic immobility.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "shark",
+     "len": 0.55,
+     "y": 0.5,
+     "depth": 0.5,
+     "dir": -1,
+     "cap": "NUMBER TWO: *FROZEN*",
+     "label": "TONIC IMMOBILITY"
+    },
+    {
+     "kind": "text",
+     "text": "Flip it. It *freezes*.",
+     "depth": 0.5,
+     "animal": "shark",
+     "dir": 1
+    }
+   ]
+  },
+  {
+   "text": "Orcas have been seen doing exactly that. They flip the shark and hold it still, and it cannot fight.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "orca",
+     "len": 0.6,
+     "y": 0.55,
+     "depth": 0.45,
+     "dir": 1,
+     "cap": "ORCAS *USE* THE TRICK"
+    },
+    {
+     "kind": "text",
+     "text": "A shark *switched off*",
+     "depth": 0.5,
+     "animal": "shark",
+     "dir": -1
+    }
+   ]
+  },
+  {
+   "text": "Number three. And this is the one that changes everything. People.",
+   "scene": {
+    "kind": "ocean",
+    "animal": "ship",
+    "len": 0.5,
+    "y": 0.5,
+    "depth": 0.3,
+    "dir": 1,
+    "cap": "NUMBER THREE: *US*",
+    "label": "FISHING FLEETS"
+   }
+  },
+  {
+   "text": "Humans kill an estimated hundred million sharks every year, mostly in fishing nets and on lines. The apex predator is not the one at the top.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "ship",
+     "len": 0.55,
+     "y": 0.42,
+     "depth": 0.3,
+     "dir": -1,
+     "cap": "NETS AND *LINES*",
+     "school": true
+    },
+    {
+     "kind": "big",
+     "big": 100,
+     "prefix": "~",
+     "suffix": " M",
+     "caption": "MILLION SHARKS A *YEAR* (EST.)",
+     "animal": "shark",
+     "depth": 0.4
+    }
+   ]
+  },
+  {
+   "text": "So who really rules the ocean? Not the shark. The orca fears nothing. And humans fear only each other.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Who really *rules*?",
+     "depth": 0.5,
+     "animal": "orca",
+     "dir": 1
+    },
+    {
+     "kind": "ocean",
+     "animal": "orca",
+     "len": 0.62,
+     "y": 0.55,
+     "depth": 0.4,
+     "dir": -1,
+     "cap": "THE ORCA FEARS *NOTHING*",
+     "glow": true
+    }
+   ]
+  },
+  {
+   "text": "Three things that make the great white run. One is a hunter. One is a trick. One is us.",
+   "scene": {
+    "kind": "cards",
+    "title": "WHO *BEATS* THE SHARK",
+    "hl": 0,
+    "cards": [
+     {
+      "animal": "orca",
+      "label": "Orca"
+     },
+     {
+      "animal": "shark",
+      "label": "Flipped"
+     },
+     {
+      "animal": "ship",
+      "label": "Humans"
+     }
+    ]
+   }
+  }
+ ]
+}

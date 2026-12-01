@@ -160,20 +160,33 @@ def _squid(L):
     return im.resize((cw // S, ch // S), Image.LANCZOS), {"eye": (.53 * L, .15 * L), "fy": .17 * L}
 
 
-def _diver(L):
-    L = int(L)
+def _rr(d, box, r, fill):
+    """rounded_rectangle that tolerates float boxes / radius larger than half the height (older Pillow raises)."""
+    x0, y0, x1, y1 = [int(round(v)) for v in box]
+    x1, y1 = max(x1, x0 + 1), max(y1, y0 + 1)
+    try:
+        d.rounded_rectangle((x0, y0, x1, y1), max(0, min(int(r), (y1 - y0 - 2) // 2, (x1 - x0 - 2) // 2)), fill=fill)
+    except ValueError:
+        d.rectangle((x0, y0, x1, y1), fill=fill)
+
+
+def _diver(L0):
+    L0 = int(L0)
+    L = max(L0, 120)
     cw, ch = int(L * 1.1) * S, int(L * 0.4) * S
     LL, cy = L * S, int(L * 0.2) * S
     im = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
-    d.rounded_rectangle((.2 * LL, cy - .05 * LL, .62 * LL, cy + .05 * LL), .05 * LL, fill=(22, 30, 40, 255))     # torso
-    d.rounded_rectangle((.55 * LL, cy - .035 * LL, .92 * LL, cy + .035 * LL), .035 * LL, fill=(30, 40, 52, 255))  # legs
+    _rr(d, (.2 * LL, cy - .05 * LL, .62 * LL, cy + .05 * LL), .05 * LL, fill=(22, 30, 40, 255))     # torso
+    _rr(d, (.55 * LL, cy - .035 * LL, .92 * LL, cy + .035 * LL), .035 * LL, fill=(30, 40, 52, 255))  # legs
     d.polygon([(.9 * LL, cy - .02 * LL), (1.06 * LL, cy - .09 * LL), (1.08 * LL, cy + .05 * LL), (.9 * LL, cy + .035 * LL)], fill=(236, 190, 40, 255))
-    d.rounded_rectangle((.26 * LL, cy - .1 * LL, .5 * LL, cy - .035 * LL), .03 * LL, fill=(200, 206, 210, 255))   # tank
-    d.rounded_rectangle((.1 * LL, cy - .03 * LL, .34 * LL, cy + .025 * LL), .025 * LL, fill=(30, 40, 52, 255))    # arm
+    _rr(d, (.26 * LL, cy - .1 * LL, .5 * LL, cy - .035 * LL), .03 * LL, fill=(200, 206, 210, 255))   # tank
+    _rr(d, (.1 * LL, cy - .03 * LL, .34 * LL, cy + .025 * LL), .025 * LL, fill=(30, 40, 52, 255))    # arm
     d.ellipse((.05 * LL, cy - .06 * LL, .19 * LL, cy + .045 * LL), fill=(26, 34, 44, 255))                       # head
-    d.rounded_rectangle((.02 * LL, cy - .04 * LL, .1 * LL, cy + .01 * LL), .02 * LL, fill=(120, 190, 210, 255))   # mask
-    return im.resize((cw // S, ch // S), Image.LANCZOS), {"eye": (.06 * L, .2 * L), "fy": .2 * L}
+    _rr(d, (.02 * LL, cy - .04 * LL, .1 * LL, cy + .01 * LL), .02 * LL, fill=(120, 190, 210, 255))   # mask
+    k = L0 / L
+    im = im.resize((max(int(cw // S * k), 2), max(int(ch // S * k), 2)), Image.LANCZOS)
+    return im, {"eye": (.06 * L0, .2 * L0), "fy": .2 * L0}
 
 
 def _bus(L):
@@ -183,11 +196,11 @@ def _bus(L):
     im = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
     top, bot = .02 * LL, .22 * LL
-    d.rounded_rectangle((.005 * LL, top, .995 * LL, bot), .02 * LL, fill=(232, 176, 34, 255))
+    _rr(d, (.005 * LL, top, .995 * LL, bot), .02 * LL, fill=(232, 176, 34, 255))
     d.rectangle((.005 * LL, bot - .04 * LL, .995 * LL, bot), fill=(190, 140, 24, 255))
     for k in range(8):
         x = (.06 + k * .105) * LL
-        d.rounded_rectangle((x, top + .025 * LL, x + .08 * LL, top + .09 * LL), .008 * LL, fill=(40, 56, 66, 255))
+        _rr(d, (x, top + .025 * LL, x + .08 * LL, top + .09 * LL), .008 * LL, fill=(40, 56, 66, 255))
     for x in (.18, .78):
         d.ellipse(((x - .045) * LL, bot - .04 * LL, (x + .045) * LL, bot + .05 * LL), fill=(18, 22, 28, 255))
         d.ellipse(((x - .02) * LL, bot - .015 * LL, (x + .02) * LL, bot + .025 * LL), fill=(120, 128, 134, 255))
@@ -273,7 +286,7 @@ def backdrop(t, depth, seed):
         y = (H - (h1 * 7 % H) - t * (10 + i % 6 * 4)) % H
         r_ = 1 + i % 3
         d.ellipse((x - r_, y - r_, x + r_, y + r_), fill=(190, 225, 235, 30 + i % 5 * 16))
-    return bg
+    return bg.convert("RGB")
 
 
 # ----------------------------------------------------------------------------- drawing helpers
@@ -332,11 +345,11 @@ def glow_dot(im, x, y, r, col, a=1.0):
 
 
 def title(im, ctx, text, t, y=92):
-    rich(im, text, W / 2, y, 34, ctx.acc, a=ease(prog(t, .15, .7)), track=5)
-    ln = ease(prog(t, .2, .9)) * 70
+    rich(im, text, W / 2, y, 48, ctx.acc, a=ease(prog(t, .15, .7)), track=5)
+    ln = ease(prog(t, .2, .9)) * 90
     if ln > 1:
         d = ImageDraw.Draw(im)
-        d.line([(W / 2 - ln, y + 34), (W / 2 + ln, y + 34)], fill=DIM, width=2)
+        d.line([(W / 2 - ln, y + 44), (W / 2 + ln, y + 44)], fill=DIM, width=3)
 
 
 class Ctx:
@@ -354,7 +367,7 @@ def s_ocean(sc, ctx):
     dr = sc.get("dir", 1)
     flip = dr < 0
     sp, meta = sprite(name, L, flip)
-    dv = sprite("diver", max(int(L * 1.8 / {"blue_whale": 28, "sperm_whale": 16, "orca": 7, "shark": 5.5, "squid": 12}.get(name, 10)), 40), flip) if sc.get("diver") else None
+    dv = sprite("diver", max(int(L * 1.8 / {"blue_whale": 28, "sperm_whale": 16, "orca": 7, "shark": 5.5, "squid": 12}.get(name, 10)), 220), flip) if sc.get("diver") else None
     y0 = H * sc.get("y", .5)
     d = ctx.d
     ctx.events.append((0.1, "bubbles")) if sc.get("diver") else None
@@ -374,16 +387,19 @@ def s_ocean(sc, ctx):
             glow_dot(im, x + ex, y + ey, 16 + 5 * math.sin(t * 3), ctx.acc, ease(prog(t, .5, 1.1)))
         if dv:
             dsp, _ = dv
-            xd = W * (.15 if dr > 0 else .75) - dr * e * W * .05
-            blit(im, dsp, xd, H * .22 + math.sin(t * .7) * 10, ease(prog(t, .2, .8)))
+            xd = W * (.12 if dr > 0 else .72) - dr * e * W * .05
+            yd = H * .26 + math.sin(t * .7) * 10
+            a_ = ease(prog(t, .2, .8))
+            blit(im, dsp, xd, yd, a_)
+            T(im, "YOU", xd + dsp.width / 2, yd + dsp.height + 26, 26, MUTED, a_, "mm", MONT, 4)
         if sc.get("label"):
-            lx, ly = x + sp.width * (.5), y + sp.height + 64
+            lx, ly = x + sp.width * (.5), min(y + sp.height + 64, H * .72)   # keep clear of burned-in subtitles
             a = ease(prog(t, .6, 1.1))
-            T(im, sc["label"], lx, ly, 38, INK, a, "mm", MONT, 5)
+            T(im, sc["label"], lx, ly, 46, INK, a, "mm", MONT, 5)
             if sc.get("sub"):
-                T(im, sc["sub"], lx, ly + 44, 26, MUTED, a, "mm", MONT, 2)
+                T(im, sc["sub"], lx, ly + 52, 34, MUTED, a, "mm", MONT, 2)
         if sc.get("cap"):
-            rich(im, sc["cap"], W / 2, 170 if not dv else 110, 44, ctx.acc, ease(prog(t, .35, .9)), track=4)
+            rich(im, sc["cap"], W / 2, 150 if not dv else 110, 60, ctx.acc, ease(prog(t, .35, .9)), track=4)
     return sc.get("depth", .3), ctx.idx, frame
 
 
@@ -394,7 +410,7 @@ def s_depth(sc, ctx):
     d = ctx.d
     marks = sc.get("marks", [])
     animal = sc.get("animal")
-    diver, _ = sprite("diver", 150)
+    diver, _ = sprite("diver", 230)
     dvr = diver.rotate(-90, expand=True)
     asp = sprite(animal, 560)[0] if animal else None
     ctx.events.append((0.1, "bubbles"))
@@ -413,45 +429,49 @@ def s_depth(sc, ctx):
         while m <= tmax:
             yy = Y(m)
             dd.line([(gx - 12, yy), (gx, yy)], fill=DIM + (255,), width=2)
-            T(im, f"{int(m):,} {unit}" if m else f"0 {unit}", gx + 22, yy, 22, DIM, 1, "l", MONT, 2)
+            T(im, f"{int(m):,} {unit}" if m else f"0 {unit}", gx + 22, yy, 28, MUTED, 1, "l", MONT, 2)
             m += step
         for mk in marks:
             a = ease(prog(cur, mk["d"] - to * .02, mk["d"] + to * .03))
             yy = Y(mk["d"])
-            T(im, mk["t"], gx - 34, yy, 24, INK, a, "r", MONT, 3)
+            T(im, mk["t"], gx - 34, yy, 30, INK, a, "r", MONT, 3)
             dd.line([(gx - 28, yy), (gx - 12, yy)], fill=ctx.acc + (int(255 * a),), width=3)
         my = Y(cur)
         dd.polygon([(gx - 2, my), (gx - 24, my - 13), (gx - 24, my + 13)], fill=ctx.acc + (255,))
         blit(im, dvr, gx - 180 - dvr.width / 2, my - dvr.height / 2 + 30)
-        T(im, f"{int(cur):,}", gx - 260, 460, 150, INK, 1, "r", ANTON)
-        T(im, unit + (" DOWN" if to >= 100 else ""), gx - 250, 490, 34, ctx.acc, 1, "l", MONT, 5)
+        T(im, f"{int(cur):,}", W * .5, 300, 190, INK, 1, "r", ANTON)
+        T(im, unit + (" DOWN" if to >= 100 else ""), W * .5 + 20, 330, 40, ctx.acc, 1, "l", MONT, 5)
         if asp is not None:
             a = ease(prog(t, d * .55, d * .55 + .8))
             blit(im, asp, W * .12, Y(to) - asp.height / 2 + math.sin(t) * 8, a)
             if sc.get("label"):
-                T(im, sc["label"], W * .12 + asp.width / 2, Y(to) + asp.height / 2 + 36, 30, INK, a, "mm", MONT, 4)
+                T(im, sc["label"], W * .12 + asp.width / 2, Y(to) + asp.height / 2 + 40, 34, INK, a, "mm", MONT, 4)
     return .08 + .9 * min(1, to / 4000), ctx.idx, frame
 
 
 def s_scale(sc, ctx):
     items = sc["items"]
     ctx.events.append((.4, "whoosh"))
-    x0, availW = 210, W - 420
+    availW = W - 460
     mx = max(i["m"] for i in items)
     scl = availW / mx
-    top = 160 if sc.get("title") else 130
+    top = 180 if sc.get("title") else 130
+    gap, minw = 96, 90
 
-    def total(sl):
-        return sum(max(aspect(i["animal"]) * i["m"] * sl, 34) + 100 for i in items)
-    while total(scl) > 700:
-        scl *= .93
+    def hgt(i, sl):
+        return aspect(i["animal"]) * max(i["m"] * sl, minw)
+    bottom = H * .76                                  # keep measure labels clear of the burned-in subtitles
+    while top + sum(hgt(i, scl) + gap for i in items) > bottom:
+        scl *= .95
+    x0 = (W - max(i["m"] * scl for i in items if True)) / 2
+    x0 = max(x0, 120)
     rows, y = [], top
     for k, it in enumerate(items):
-        Lpx = max(int(it["m"] * scl), 24)
+        Lpx = max(int(it["m"] * scl), minw)
         sp, _ = sprite(it["animal"], Lpx)
         rows.append((it, sp, y, k))
-        y += sp.height + 100
-    shift = (860 - y) / 2 * .6
+        y += sp.height + gap
+    shift = max(0, (bottom - y) / 2) * .9
 
     def frame(t, im):
         if sc.get("title"):
@@ -461,17 +481,17 @@ def s_scale(sc, ctx):
             a = ease(prog(t, .3 + k * .5, .85 + k * .5))
             yy = ry + shift
             blit(im, sp, x0 + (1 - a) * -40, yy, a)
-            ly = yy + sp.height + 26
+            ly = yy + sp.height + 20
             ln = ease(prog(t, .5 + k * .5, 1.3 + k * .5))
             x1 = x0 + sp.width * ln
-            dd.line([(x0, ly), (x1, ly)], fill=MUTED + (int(255 * a),), width=2)
+            dd.line([(x0, ly), (x1, ly)], fill=MUTED + (int(255 * a),), width=3)
             for xe in (x0, x1):
-                dd.line([(xe, ly - 8), (xe, ly + 8)], fill=MUTED + (int(255 * a),), width=2)
+                dd.line([(xe, ly - 9), (xe, ly + 9)], fill=MUTED + (int(255 * a),), width=3)
             v = it["m"] * ln
             txt = (f"~{v:.0f} M" if it["m"] >= 10 else f"~{v:.1f} M")
-            T(im, txt, x0 + sp.width / 2, ly + 30, 34, INK, a, "mm", MONT, 4)
+            T(im, txt, x0 + sp.width / 2, ly + 34, 38, INK, a, "mm", MONT, 4)
             if it.get("label"):
-                T(im, it["label"], x0, yy - 20 if sp.height > 50 else yy - 10, 24, ctx.acc if it.get("hl") else MUTED, a, "l", MONT, 4)
+                T(im, it["label"], x0, yy - 30, 40, ctx.acc if it.get("hl") else MUTED, a, "l", MONT, 4)
     return .25, ctx.idx, frame
 
 
@@ -481,8 +501,9 @@ def s_bars(sc, ctx):
     hl = set(sc.get("hl", []))
     dec, pre, unit = sc.get("dec", 0), sc.get("prefix", ""), sc.get("unit", "")
     bx0, bx1 = 640, 1640
-    rh = min(112, 600 // len(its))
-    top = 230
+    rh = min(170, 600 // len(its))
+    bh = max(20, min(44, rh * .3))                     # half bar thickness, thicker when there are few bars
+    top = max(230, (H - (len(its) - 1) * rh) / 2 - 10)  # few bars -> centred, not stuck at the top
     ctx.events.append((.5, "whoosh"))
     ctx.events.append((.9 + len(its) * .22, "impact")) if hl else None
 
@@ -490,16 +511,16 @@ def s_bars(sc, ctx):
         title(im, ctx, sc.get("title", ""), t)
         dd = ImageDraw.Draw(im, "RGBA")
         for k, it in enumerate(its):
-            a = ease(prog(t, .3 + k * .22, .8 + k * .22))
-            e = ease(prog(t, .5 + k * .22, 1.5 + k * .22))
+            a = ease(prog(t, .05 + k * .15, .4 + k * .15))   # bars visible fast: no blank-looking first second
+            e = ease(prog(t, .2 + k * .15, 1.1 + k * .15))
             y = top + k * rh
-            T(im, it["label"].upper(), bx0 - 40, y, 30, INK if k in hl else MUTED, a, "r", MONT, 3)
-            dd.rounded_rectangle((bx0, y - 20, bx1, y + 20), 6, fill=(255, 255, 255, int(14 * a)))
+            T(im, it["label"].upper(), bx0 - 40, y, 42, INK if k in hl else MUTED, a, "r", MONT, 3)
+            dd.rounded_rectangle((bx0, y - bh, bx1, y + bh), 8, fill=(255, 255, 255, int(14 * a)))
             wv = (bx1 - bx0) * it["value"] / mx * e
             if wv > 4:
-                dd.rounded_rectangle((bx0, y - 20, bx0 + wv, y + 20), 6, fill=(ctx.acc if k in hl else (96, 138, 156)) + (int(255 * a),))
+                dd.rounded_rectangle((bx0, y - bh, bx0 + wv, y + bh), 8, fill=(ctx.acc if k in hl else (96, 138, 156)) + (int(255 * a),))
             v = it["value"] * e
-            T(im, f"{pre}{v:,.{dec}f}{(' ' + unit) if unit else ''}", bx0 + wv + 24, y, 30, INK, a * min(1, e * 4), "l", MONT, 2)
+            T(im, f"{pre}{v:,.{dec}f}{(' ' + unit) if unit else ''}", bx0 + wv + 24, y, 40, INK, a * min(1, e * 4), "l", MONT, 2)
     return .35, ctx.idx, frame
 
 
@@ -529,9 +550,9 @@ def s_pin(sc, ctx):
         ctx.events.append((.5 + k * .6, "ping"))
 
     def frame(t, im):
+        im.paste(lay, (0, 0), lay)
         if sc.get("title"):
             title(im, ctx, sc["title"], t)
-        im.paste(lay, (0, 0), lay)
         for k, p in enumerate(pins):
             t0 = .5 + k * .6
             a = ease(prog(t, t0, t0 + .4))
@@ -544,7 +565,7 @@ def s_pin(sc, ctx):
             ImageDraw.Draw(im, "RGBA").ellipse((x - r2, y - r2, x + r2, y + r2), fill=ctx.acc + (int(255 * a),), outline=(255, 255, 255, int(255 * a)), width=2)
             if p.get("label"):
                 lx = x + 28 if x < W * .7 else x - 28
-                T(im, p["label"], lx, y - 4, 30, INK, a, "l" if x < W * .7 else "r", MONT, 3)
+                T(im, p["label"], lx, y - 4, 36, INK, a, "l" if x < W * .7 else "r", MONT, 3)
     return .7, ctx.idx, frame
 
 
@@ -569,7 +590,7 @@ def s_cards(sc, ctx):
                                  outline=(ctx.acc if on else (60, 92, 106)) + (int(255 * a),), width=3)
             sp, _ = sprite(c["animal"], cw_ - 90)
             blit(im, sp, x + 45, y + chh / 2 - sp.height / 2 - 20 + math.sin(t * .8 + k) * 6, a)
-            T(im, c["label"].upper(), x + cw_ / 2, y + chh - 70, 32, INK, a, "mm", MONT, 4)
+            T(im, c["label"].upper(), x + cw_ / 2, y + chh - 72, 42, INK, a, "mm", MONT, 4)
             T(im, f"{k + 1:02d}", x + cw_ / 2, y + chh - 30, 22, ctx.acc if on else DIM, a, "mm", MONT, 3)
     return .3, ctx.idx, frame
 
@@ -597,6 +618,10 @@ def s_text(sc, ctx):
     words = []
     on = False
     for chunk in sc["text"].split("*"):
+        if words and chunk and not chunk[0].isspace() and not chunk[0].isalnum():
+            lead = chunk.split(" ", 1)
+            words[-1] = (words[-1][0] + lead[0], words[-1][1])
+            chunk = lead[1] if len(lead) > 1 else ""
         for w in chunk.split():
             words.append((w, on))
         on = not on
@@ -609,8 +634,18 @@ def s_text(sc, ctx):
         cur.append((w.upper(), o, l_)); wd += l_
     lines.append(cur)
     n = 0
+    an = sc.get("animal")
+    bg = sprite(an, 900, sc.get("dir", 1) < 0)[0] if an else None   # faint silhouette so text scenes are never blank
+    fish = sprite("fish", 56, sc.get("dir", 1) > 0)[0]
 
     def frame(t, im):
+        if bg is not None:
+            blit(im, bg, W / 2 - bg.width / 2 + math.sin(t * .5) * 20, H * .5 - bg.height / 2, .2 * ease(prog(t, 0, .6)))
+        else:
+            dr = sc.get("dir", 1)
+            for j in range(10):
+                fx = (W * ((j * .173 + ctx.idx * .07) % 1) - dr * t * (40 + j * 6)) % (W + 200) - 100
+                blit(im, fish, fx, H * (.12 + (j * .37) % .76) + math.sin(t + j) * 10, .28)
         k = 0
         y = H * .42 - (len(lines) - 1) * 62
         for ln in lines:

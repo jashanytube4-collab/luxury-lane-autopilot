@@ -21658,6 +21658,7 @@
   "video_len": 495
  },
  "official film 47RlnicuI4s his highness sheikh hamdan (fazza3) at the top of burj khali": {
+  "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
   "video_len": 15
@@ -21706,8 +21707,13 @@
  },
  "official film 6ds_EzLnWeU :": {
   "last_short": "2026-12-01",
-  "montage_used": 5,
-  "remix_ranges": [],
+  "montage_used": 6,
+  "remix_ranges": [
+   [
+    37.418939585808886,
+    39.11969519675289
+   ]
+  ],
   "remix_reset": "2026-12-01",
   "shot_ranges": [
    [
@@ -21753,7 +21759,7 @@
  },
  "official film BTBBySHMTck : \" \"": {
   "last_short": "2026-12-01",
-  "montage_used": 5,
+  "montage_used": 6,
   "remix_ranges": [
    [
     18.21590894069381,
@@ -21774,6 +21780,10 @@
    [
     84.29233522806668,
     86.66952875664406
+   ],
+   [
+    24.28,
+    26.08
    ]
   ],
   "video_len": 95
@@ -22051,6 +22061,7 @@
   "video_len": 21
  },
  "official film Olsmzj2q5qo official footage of sheikh hamdan": {
+  "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
   "video_exhausted": true,
@@ -22058,6 +22069,7 @@
  },
  "official film OsWFzojD6NY dubai crown prince's parachute jump scare": {
   "montage_exhausted": true,
+  "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
   "video_len": 45
@@ -22131,14 +22143,20 @@
   "video_len": 85
  },
  "official film _phAShIYK4c dubai sheikh helps truck who got stuck in sand": {
+  "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
   "video_len": 68
  },
  "official film aWIybRj2qo4 dubai’s crown sheikh hamdan meets pakistani viral delivery m": {
   "last_short": "2026-12-01",
-  "montage_used": 6,
-  "remix_ranges": [],
+  "montage_used": 7,
+  "remix_ranges": [
+   [
+    37.91218597560244,
+    40.2408323610185
+   ]
+  ],
   "remix_reset": "2026-12-01",
   "video_len": 103
  },
@@ -22188,11 +22206,13 @@
   "video_len": 4
  },
  "official film clip-inf-00 official footage of sheikh hamdan": {
+  "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
   "video_len": 8
  },
  "official film clip-inf-01 official footage of sheikh hamdan": {
+  "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
   "video_len": 6
@@ -22298,8 +22318,13 @@
  },
  "official film egJ-2TN1h8A official footage of sheikh hamdan": {
   "last_short": "2026-12-01",
-  "montage_used": 3,
-  "remix_ranges": [],
+  "montage_used": 4,
+  "remix_ranges": [
+   [
+    12.84,
+    14.540000000000001
+   ]
+  ],
   "remix_reset": "2026-12-01",
   "shot_ranges": [
    [
@@ -22368,8 +22393,13 @@
  },
  "official film iHKrgTnh6j8 pm modi hosts hh sheikh hamdan bin mohammed bin rashid al ma": {
   "last_short": "2026-12-01",
-  "montage_used": 4,
-  "remix_ranges": [],
+  "montage_used": 5,
+  "remix_ranges": [
+   [
+    19.706325360335793,
+    21.10997909405947
+   ]
+  ],
   "remix_reset": "2026-12-01",
   "video_len": 156
  },
@@ -22400,8 +22430,13 @@
  },
  "official film kxry15MvurA sheikh hamdan fazza dubai crown prince meets icc president j": {
   "last_short": "2026-12-01",
-  "montage_used": 3,
-  "remix_ranges": [],
+  "montage_used": 4,
+  "remix_ranges": [
+   [
+    7.596188636724814,
+    9.132811155316116
+   ]
+  ],
   "remix_reset": "2026-12-01",
   "video_len": 66
  },
@@ -22440,8 +22475,13 @@
  },
  "official film nyVZE1Gms4Y \"cricket royal meet: jay shah x sheikh hamdan x indian icons": {
   "last_short": "2026-12-01",
-  "montage_used": 2,
-  "remix_ranges": [],
+  "montage_used": 3,
+  "remix_ranges": [
+   [
+    21.792184067340546,
+    24.07578358288392
+   ]
+  ],
   "remix_reset": "2026-12-01",
   "video_len": 35
  },

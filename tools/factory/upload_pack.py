@@ -121,8 +121,8 @@ def stage(channel, slug):
     eng = prof.get("engine")
     cr = _credits(out)
     tc = _thumb_credit(channel, thumb)
-    if tc and tc not in cr:
-        cr = cr + ["Thumbnail photo: " + tc]
+    if tc:                                  # thumbnail credit first: it must never be the line that gets cut
+        cr = ["Thumbnail photo: " + tc] + [c for c in cr if c != tc]
     if eng == "maps":
         cr = cr + ["Base map: Natural Earth (naturalearthdata.com) - public domain"]
     if eng in DRAWN_ENGINES and (out / "credits.txt").exists() and not _credits(out):
@@ -130,12 +130,15 @@ def stage(channel, slug):
     else:
         desc += [DISCLOSURE, ""]
     if cr:
-        desc += ["Credits:"] + cr
-    elif eng not in DRAWN_ENGINES:
-        problems.append("no credits.txt lines (CC attribution)")
-    description = "\n".join(desc)
-    if len(description) > 5000:
-        description = description[:4990] + "..."
+        description, _dropped = _fit_credits(desc, cr)
+        (dest / "credits_full.txt").write_text("Credits:\n" + "\n".join(cr) + "\n", encoding="utf-8")
+        if description is None:
+            problems.append("CC credits alone exceed 5000 chars (shorten the film list)")
+            description = "\n".join(desc)[:4990]
+    else:
+        if eng not in DRAWN_ENGINES:
+            problems.append("no credits.txt lines (CC attribution)")
+        description = "\n".join(desc)[:4990]
     meta = dict(channel=channel, slug=slug, title=title, description=description, tags=_tags(pack, prof),
                 thumbnail=str(thumb) if thumb.exists() else None, video=str(final),
                 channel_id=prof.get("channel_id"), account=prof.get("account"), visibility="private",
@@ -144,6 +147,31 @@ def stage(channel, slug):
     (dest / "meta.json").write_text(json.dumps(meta, indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"{channel}/{slug}: {'READY' if not problems else 'PROBLEMS: ' + '; '.join(problems)}")
     return meta
+
+
+def _is_free_pd(line):
+    """Public-domain / CC0 lines need no attribution (CC BY / BY-SA lines do)."""
+    return bool(re.search(r"public domain|\bCC0\b", line, re.I)) and "CC BY" not in line
+
+
+def _fit_credits(desc, cr, limit=5000):
+    """Description + credits within YouTube's 5000-char limit WITHOUT cutting attribution (was: hard cut at 4990, which dropped
+    CC BY/BY-SA lines and the thumbnail credit at the end - found 02 Dec on 7 staged videos). Order: thumbnail, CC lines,
+    public-domain lines; public-domain lines are dropped first (note -> pinned comment = credits_full.txt).
+    Returns (text, n_dropped); text None if the required lines alone do not fit."""
+    thumb = [c for c in cr if c.startswith("Thumbnail photo: ")]
+    rest = [c for c in cr if c not in thumb]
+    req = thumb + [c for c in rest if not _is_free_pd(c)]
+    pd = [c for c in rest if _is_free_pd(c)]
+    head = "\n".join(desc + ["Credits:"])
+    for keep in range(len(pd), -1, -1):
+        lines = req + pd[:keep]
+        if keep < len(pd):
+            lines = lines + [f"+ {len(pd) - keep} more public-domain sources (full list in the pinned comment)"]
+        text = head + "\n" + "\n".join(lines)
+        if len(text) <= limit:
+            return text, len(pd) - keep
+    return None, len(pd)
 
 
 def main():

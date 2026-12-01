@@ -79,8 +79,10 @@ def render(channel, text, photo_path, layout, mirror, colour, zoom=1.0):
     # subject photo: fills the frame, punchy, subject biased to the side opposite the text
     fx = {"left": 0.8, "right": 0.2, "bottom": 0.5, "top": 0.5}[layout]
     fy = {"bottom": 0.15, "top": 0.8}.get(layout, 0.35)
-    if zoom > 1:
-        base = base.crop((0, 0, int(base.width / zoom), int(base.height / zoom)))
+    if zoom > 1:                       # zoom around the subject side (was top-left corner: cut faces off, Dillinger 02 Dec)
+        cw, chh = int(base.width / zoom), int(base.height / zoom)
+        x0, y0 = int((base.width - cw) * fx), int((base.height - chh) * fy)
+        base = base.crop((x0, y0, x0 + cw, y0 + chh))
     im = _cover(base, TW, TH, (fx, fy))
     im = ImageEnhance.Contrast(im).enhance(1.22)
     im = ImageEnhance.Color(im).enhance(1.15)

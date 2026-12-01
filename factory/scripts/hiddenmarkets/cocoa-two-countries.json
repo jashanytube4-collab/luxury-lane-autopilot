@@ -1,0 +1,157 @@
+{
+ "channel": "hiddenmarkets",
+ "slug": "cocoa-two-countries",
+ "title": "Why Two Countries Control Most Of The World's Chocolate",
+ "description": "Shares are rounded from ICCO production data (about 40% Cote d'Ivoire, about 15% Ghana of world cocoa). Price context from ICE cocoa futures. Education only, not financial advice.",
+ "tags": [
+  "cocoa",
+  "chocolate",
+  "commodities",
+  "economics"
+ ],
+ "thumb": {
+  "text": "CHOCOLATE CONTROL",
+  "query": "cocoa beans"
+ },
+ "beats": [
+  {
+   "text": "Every chocolate bar you have ever eaten starts in one small corner of the world. And that corner is shockingly small.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 2,
+     "caption": "countries grow more than half of the world's cocoa",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "text": "Look at the map. Cote d'Ivoire alone grows about forty percent of the world's cocoa. Ghana adds roughly fifteen percent more.",
+   "scene": [
+    {
+     "kind": "map",
+     "region": [
+      -20,
+      -5,
+      20,
+      20
+     ],
+     "title": "The cocoa belt of West Africa",
+     "source": "ICCO, rounded",
+     "items": [
+      {
+       "country": "Ivory Coast",
+       "color": "red",
+       "label": "COTE D'IVOIRE ~40%"
+      },
+      {
+       "country": "Ghana",
+       "color": "red",
+       "label": "GHANA ~15%",
+       "dy": 50
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So the biggest chocolate companies buy from the same two places. When the weather turns bad there, the whole world feels it.",
+   "scene": [
+    {
+     "kind": "stack",
+     "title": "Share of world cocoa",
+     "source": "ICCO, rounded",
+     "mode": "donut",
+     "parts": [
+      {
+       "label": "Cote d'Ivoire",
+       "value": 40
+      },
+      {
+       "label": "Ghana",
+       "value": 15
+      },
+      {
+       "label": "Everyone else",
+       "value": 45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And it did. After poor harvests and crop disease, cocoa futures passed ten thousand dollars a tonne for the first time in late twenty twenty-four.",
+   "scene": [
+    {
+     "kind": "compare",
+     "prefix": "$",
+     "dec": 0,
+     "title": "Cocoa, per tonne",
+     "source": "ICE futures, rounded",
+     "left": {
+      "label": "Typical for years",
+      "value": 3000,
+      "note": "roughly two to three thousand",
+      "icon": "coin"
+     },
+     "right": {
+      "label": "Late 2024 record zone",
+      "value": 10000,
+      "note": "above ten thousand",
+      "icon": "up"
+     },
+     "win": "right"
+    }
+   ]
+  },
+  {
+   "text": "That is more than three times the usual price. Shop prices rose, and many brands made bars smaller instead of dearer.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 3,
+     "suffix": "x",
+     "caption": "rise from the usual price",
+     "tone": "red",
+     "icon": "up"
+    }
+   ]
+  },
+  {
+   "text": "Here is the part that surprises people. The farmers who grow the beans earn only a small slice of what a finished bar sells for. Most of the value is made later, in factories and brands.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The *farmer* gets the smallest slice."
+    }
+   ]
+  },
+  {
+   "text": "Both governments tried to fix it with a minimum price premium for farmers. It helps, but it has not ended the squeeze.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "A *premium* helps. It does not end the squeeze."
+    }
+   ]
+  },
+  {
+   "text": "So the next time chocolate costs more, remember the map. Two countries, one fragile crop, and a very long chain between the farm and your hand.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Two countries. One *fragile* crop."
+    }
+   ]
+  },
+  {
+   "text": "Subscribe to Hidden Markets for the hidden machinery behind everyday things.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The hidden *machinery* behind everyday things"
+    }
+   ]
+  }
+ ]
+}

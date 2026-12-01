@@ -1,0 +1,364 @@
+{
+ "channel": "byteodyssey",
+ "slug": "mars-orbiter-unit-mixup",
+ "title": "The Unit Mix-Up That Lost A Mars Probe",
+ "description": "Facts used: Mars Climate Orbiter launched 11 December 1998, lost at Mars orbit insertion on 23 September 1999; ground software from a contractor (Lockheed Martin) produced thruster impulse data in pound-force seconds while the navigation team expected newton-seconds (1 pound-force is about 4.45 newtons); the spacecraft passed much lower than planned (about 57 km versus a planned altitude of about 150 km, with roughly 80 km considered the minimum for survival); NASA investigation board report published November 1999; spacecraft cost commonly cited about 125 million US dollars. Snippets and charts are simplified illustrations.",
+ "tags": [
+  "mars climate orbiter",
+  "nasa",
+  "software bugs",
+  "programming history"
+ ],
+ "thumb": {
+  "text": "WRONG UNITS"
+ },
+ "beats": [
+  {
+   "text": "September twenty-third, nineteen ninety-nine. A NASA spacecraft is about to fire its engine and slip into orbit around Mars. The room is waiting for a signal that never comes.",
+   "scene": {
+    "kind": "terminal",
+    "title": "Mars Climate Orbiter",
+    "lines": [
+     "> ORBIT INSERTION BURN",
+     "> SIGNAL: ...",
+     "> SIGNAL: NONE"
+    ]
+   }
+  },
+  {
+   "text": "After nine months in space and about one hundred twenty-five million dollars of work, the probe was gone. And the reason was not a rocket failure. It was a unit.",
+   "scene": {
+    "kind": "stat",
+    "new": "~$125M",
+    "caption": "spacecraft, lost to a *units* error"
+   }
+  },
+  {
+   "text": "Today we follow the data from the thrusters to the navigation team, find the exact mistake, and ask why nobody caught it for nine months.",
+   "scene": {
+    "kind": "flow",
+    "title": "Today",
+    "nodes": [
+     {
+      "label": "The probe",
+      "sub": "mission and plan"
+     },
+     {
+      "label": "The data",
+      "sub": "two systems"
+     },
+     {
+      "label": "The slip",
+      "sub": "pounds versus newtons"
+     },
+     {
+      "label": "The lesson",
+      "sub": "why it hid"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Mars Climate Orbiter launched in December nineteen ninety-eight. Its job was to study the Martian weather and act as a radio relay for a second spacecraft.",
+   "scene": {
+    "kind": "bullets",
+    "title": "Mission goals",
+    "items": [
+     "Study Mars *weather*",
+     "Map the *atmosphere*",
+     "Relay *radio* for a lander"
+    ]
+   }
+  },
+  {
+   "text": "To reach Mars, navigators need to know exactly how the spacecraft is moving. Every small push from its thrusters changes the path, so those pushes are measured.",
+   "scene": {
+    "kind": "flow",
+    "title": "How navigation works",
+    "nodes": [
+     {
+      "label": "Thrusters",
+      "sub": "small pushes"
+     },
+     {
+      "label": "Ground software",
+      "sub": "records pushes"
+     },
+     {
+      "label": "Navigators",
+      "sub": "update the path"
+     }
+    ]
+   }
+  },
+  {
+   "text": "The small pushes came from firings that kept the spacecraft spinning in a safe direction. Each firing gave a tiny nudge to the path as well.",
+   "scene": {
+    "kind": "stat",
+    "new": "Tiny pushes",
+    "caption": "added up over *nine months*"
+   }
+  },
+  {
+   "text": "The ground software that recorded those pushes was written by one team. The navigation software that used the numbers was run by another team at NASA's Jet Propulsion Laboratory.",
+   "scene": {
+    "kind": "compare",
+    "title": "Two teams",
+    "left": {
+     "label": "CONTRACTOR",
+     "unit": "wrote the data file",
+     "items": [
+      "Thruster impulse",
+      "Output units",
+      "?"
+     ]
+    },
+    "right": {
+     "label": "NASA NAVIGATION",
+     "unit": "used the data file",
+     "items": [
+      "Expected units",
+      "Path updates",
+      "?"
+     ]
+    }
+   }
+  },
+  {
+   "text": "The agreement between them said the numbers would be in newtons, the metric unit of force, times seconds. That is the standard in science.",
+   "scene": {
+    "kind": "code",
+    "lang": "spec",
+    "title": "interface agreement (simplified)",
+    "lines": [
+     "impulse : newton-seconds",
+     "-- required by the specification"
+    ],
+    "hl": [
+     0
+    ]
+   }
+  },
+  {
+   "text": "But the contractor's software produced the numbers in pound-force seconds, the unit used in the United States. Same kind of number, different unit.",
+   "scene": {
+    "kind": "code",
+    "lang": "output",
+    "title": "actual output (simplified)",
+    "lines": [
+     "impulse : pound-force seconds",
+     "-- not what the spec said"
+    ],
+    "hl": [
+     0
+    ]
+   }
+  },
+  {
+   "text": "The two units are not close. One pound-force is about four point four five newtons. So every push was being read as less than a quarter of its true size.",
+   "scene": {
+    "kind": "bars",
+    "title": "Same push, two readings",
+    "bars": [
+     {
+      "label": "Reported",
+      "value": 1.0
+     },
+     {
+      "label": "Actual",
+      "value": 4.45
+     }
+    ],
+    "unit": "units",
+    "best": "high",
+    "note": "1 pound-force is about 4.45 newtons"
+   }
+  },
+  {
+   "text": "Think about what that does. The navigators believed the spacecraft was being pushed gently. In truth, every firing had pushed it several times harder.",
+   "scene": {
+    "kind": "stat",
+    "new": "4.45x",
+    "caption": "the real push versus the number *used*"
+   }
+  },
+  {
+   "text": "So the computed path and the real path slowly drifted apart. After nine months, that small error had grown into hundreds of kilometres.",
+   "scene": {
+    "kind": "flow",
+    "title": "Drift builds up",
+    "nodes": [
+     {
+      "label": "Week one",
+      "sub": "tiny gap"
+     },
+     {
+      "label": "Months later",
+      "sub": "growing gap"
+     },
+     {
+      "label": "Arrival",
+      "sub": "serious gap"
+     }
+    ]
+   }
+  },
+  {
+   "text": "And there were clues. Navigators noticed that the spacecraft was not quite where their models said it should be. They raised questions, but the problem was not treated as an emergency.",
+   "scene": {
+    "kind": "bullets",
+    "title": "The warning signs",
+    "items": [
+     "Path *did not match* the model",
+     "Questions were *raised*",
+     "Not escalated as *urgent*"
+    ]
+   }
+  },
+  {
+   "text": "Near arrival, the planned closest approach was about one hundred fifty kilometres above Mars. Engineers believed the spacecraft would pass at roughly the right height.",
+   "scene": {
+    "kind": "bars",
+    "title": "Closest approach, in kilometres",
+    "bars": [
+     {
+      "label": "Survivable minimum",
+      "value": 80
+     },
+     {
+      "label": "Actual",
+      "value": 57
+     },
+     {
+      "label": "Planned",
+      "value": 150
+     }
+    ],
+    "unit": "km",
+    "best": "high",
+    "note": "Approximate values from the NASA investigation"
+   }
+  },
+  {
+   "text": "The real figure was only about fifty-seven kilometres. That is lower than the minimum of about eighty kilometres the spacecraft could survive.",
+   "scene": {
+    "kind": "stat",
+    "new": "57 km",
+    "caption": "versus about *80 km* needed to survive"
+   }
+  },
+  {
+   "text": "The probe went around the far side of Mars, out of contact, as expected. But it entered the atmosphere too low, and it was lost.",
+   "scene": {
+    "kind": "terminal",
+    "title": "Mars Climate Orbiter",
+    "lines": [
+     "> LOSS OF SIGNAL (expected)",
+     "> RE-ACQUISITION: NONE",
+     "> SPACECRAFT LOST"
+    ]
+   }
+  },
+  {
+   "text": "A NASA board investigated and published a report that November. The headline cause was the unit mix-up. But the report said that was not the whole story.",
+   "scene": {
+    "kind": "text",
+    "text": "The unit was the *symptom*."
+   }
+  },
+  {
+   "text": "The deeper causes were about process. The interface agreement was not checked. The software was not tested end to end. And the team that saw the drift did not have a clear path to raise an alarm.",
+   "scene": {
+    "kind": "bullets",
+    "title": "Deeper causes",
+    "items": [
+     "Interface *not verified*",
+     "No *end-to-end* test",
+     "Weak *escalation* path"
+    ],
+    "check": true
+   }
+  },
+  {
+   "text": "One lesson is simple: always put the unit next to the number. A value with no unit is only half an answer.",
+   "scene": {
+    "kind": "compare",
+    "title": "A number, two ways",
+    "left": {
+     "label": "BARE",
+     "unit": "ambiguous",
+     "items": [
+      "Impulse: 12",
+      "Which unit?",
+      "Easy to misread"
+     ]
+    },
+    "right": {
+     "label": "LABELLED",
+     "unit": "clear",
+     "items": [
+      "Impulse: 12 N-s",
+      "Unit is explicit",
+      "Checked in tests"
+     ]
+    }
+   }
+  },
+  {
+   "text": "A second lesson is to test across the boundary. Each team's part can pass its own test and the system can still fail when the parts meet.",
+   "scene": {
+    "kind": "flow",
+    "title": "Test at the boundary",
+    "nodes": [
+     {
+      "label": "Part A",
+      "sub": "passes alone"
+     },
+     {
+      "label": "Part B",
+      "sub": "passes alone"
+     },
+     {
+      "label": "A plus B",
+      "sub": "must be tested"
+     }
+    ]
+   }
+  },
+  {
+   "text": "A third lesson is cultural. If someone sees a worrying drift, the system should make it easy and safe to say so, loudly, and early.",
+   "scene": {
+    "kind": "text",
+    "text": "Make it *easy* to raise the alarm."
+   }
+  },
+  {
+   "text": "Let us recap. A unit mismatch hid in the data. Small errors added up for nine months. And a warning sign was not escalated.",
+   "scene": {
+    "kind": "bullets",
+    "title": "The chain",
+    "items": [
+     "*Wrong unit* in a data file",
+     "Small errors *accumulate*",
+     "Clues *not escalated*",
+     "Probe entered *too low*"
+    ],
+    "check": true
+   }
+  },
+  {
+   "text": "So the mystery was never about advanced physics. It was a label on a number. What is a number in your own work that nobody has ever double checked? Tell me below.",
+   "scene": {
+    "kind": "text",
+    "text": "Which number has *nobody* checked?"
+   }
+  },
+  {
+   "text": "If you like stories where small details decide big missions, subscribe, and I will see you in the next Byte Odyssey.",
+   "scene": {
+    "kind": "text",
+    "text": "Subscribe for the next *Odyssey*."
+   }
+  }
+ ]
+}

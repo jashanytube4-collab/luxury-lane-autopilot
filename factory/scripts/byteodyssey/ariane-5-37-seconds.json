@@ -1,0 +1,386 @@
+{
+ "channel": "byteodyssey",
+ "slug": "ariane-5-37-seconds",
+ "title": "The 37-Second Bug That Destroyed A Rocket",
+ "description": "Facts used: Ariane 5 maiden flight (Flight 501), 4 June 1996, Kourou; failure about 37 seconds after the start of the flight sequence; inertial reference software reused from Ariane 4; a 64-bit floating point value converted to a 16-bit signed integer overflowed; both redundant units ran the same software and failed; four Cluster satellites lost; commonly cited cost about 370 million US dollars; independent inquiry board chaired by Jacques-Louis Lions. Code snippets and bar values are simplified illustrations, not the original Ada source.",
+ "tags": [
+  "ariane 5",
+  "programming history",
+  "software bugs",
+  "rocket"
+ ],
+ "thumb": {
+  "text": "37 SECONDS"
+ },
+ "beats": [
+  {
+   "text": "June fourth, nineteen ninety-six. Europe's brand new rocket leaves the pad in French Guiana. Thirty-seven seconds later, it turns itself into fireworks.",
+   "scene": {
+    "kind": "terminal",
+    "title": "Flight 501",
+    "lines": [
+     "> LIFT-OFF",
+     "> T+36.7 s  ATTITUDE ERROR",
+     "> T+39 s   SELF-DESTRUCT"
+    ]
+   }
+  },
+  {
+   "text": "The engines were fine. The fuel was fine. The cause was a number that did not fit in the box the software had prepared for it.",
+   "scene": {
+    "kind": "text",
+    "text": "A number that *did not fit*."
+   }
+  },
+  {
+   "text": "That rocket carried four scientific satellites, and a design that took about ten years. So how does one conversion line end a mission in under a minute?",
+   "scene": {
+    "kind": "stat",
+    "new": "~$370M",
+    "caption": "commonly cited loss, from one *overflow*"
+   }
+  },
+  {
+   "text": "Today we follow the chain: the old software, the new rocket, the overflow, and the two computers that failed together. Then we look at what the inquiry learned.",
+   "scene": {
+    "kind": "flow",
+    "title": "The investigation",
+    "nodes": [
+     {
+      "label": "Old code",
+      "sub": "reused from Ariane 4"
+     },
+     {
+      "label": "New rocket",
+      "sub": "faster and steeper"
+     },
+     {
+      "label": "Overflow",
+      "sub": "number too big"
+     },
+     {
+      "label": "Both fail",
+      "sub": "same software"
+     }
+    ]
+   }
+  },
+  {
+   "text": "The new rocket was called Ariane five. It was bigger and more powerful than Ariane four, which had flown reliably for years.",
+   "scene": {
+    "kind": "bullets",
+    "title": "Ariane 5 at a glance",
+    "items": [
+     "Bigger *payload*",
+     "More *thrust*",
+     "A *new* trajectory"
+    ]
+   }
+  },
+  {
+   "text": "To save time and risk, engineers reused a proven part from Ariane four: the inertial reference system, the unit that tells the rocket where it is pointing.",
+   "scene": {
+    "kind": "flow",
+    "title": "Reused part",
+    "nodes": [
+     {
+      "label": "Sensors",
+      "sub": "measure motion"
+     },
+     {
+      "label": "Software",
+      "sub": "computes attitude"
+     },
+     {
+      "label": "Computer",
+      "sub": "steers the nozzles"
+     }
+    ]
+   }
+  },
+  {
+   "text": "That is a sensible idea. Proven code is usually safer than brand new code. But proven only means proven for the conditions it was tested for.",
+   "scene": {
+    "kind": "compare",
+    "title": "Same code, two rockets",
+    "left": {
+     "label": "ARIANE 4",
+     "unit": "tested range",
+     "items": [
+      "Slower build-up",
+      "Smaller values",
+      "Years of flights"
+     ]
+    },
+    "right": {
+     "label": "ARIANE 5",
+     "unit": "new range",
+     "items": [
+      "Faster build-up",
+      "Larger values",
+      "Never tested here"
+     ]
+    }
+   }
+  },
+  {
+   "text": "Inside that software, one value described the horizontal speed of the rocket. It was stored as a sixty-four-bit decimal number.",
+   "scene": {
+    "kind": "code",
+    "lang": "ada",
+    "title": "alignment (simplified)",
+    "lines": [
+     "BH : Float64;   -- horizontal speed value",
+     "..."
+    ],
+    "hl": [
+     0
+    ]
+   }
+  },
+  {
+   "text": "Then the software converted that value into a sixteen-bit whole number. A sixteen-bit signed number can hold values up to only thirty-two thousand, seven hundred and sixty-seven.",
+   "scene": {
+    "kind": "code",
+    "lang": "ada",
+    "title": "conversion (simplified)",
+    "lines": [
+     "BH_int : Int16 := Int16(BH);",
+     "-- max value: 32,767",
+     "-- larger value: OVERFLOW"
+    ],
+    "hl": [
+     0,
+     2
+    ]
+   }
+  },
+  {
+   "text": "On Ariane four, the value never grew that large. On Ariane five, the rocket picked up horizontal speed much faster, and the value went past the limit.",
+   "scene": {
+    "kind": "bars",
+    "title": "Horizontal value, simplified",
+    "bars": [
+     {
+      "label": "Ariane 4",
+      "value": 20
+     },
+     {
+      "label": "Limit",
+      "value": 33
+     },
+     {
+      "label": "Ariane 5",
+      "value": 70
+     }
+    ],
+    "unit": "units",
+    "best": "low",
+    "note": "Illustrative values, not measured data"
+   }
+  },
+  {
+   "text": "The conversion raised an error. And here is a detail that surprises people: that conversion was one of a few that engineers had decided not to protect.",
+   "scene": {
+    "kind": "stat",
+    "new": "Not protected",
+    "caption": "an *assumption* that it could never overflow"
+   }
+  },
+  {
+   "text": "Why leave it unprotected? On Ariane four, analysis showed it could not happen, and every extra check used limited computer time. The reasoning was not careless. It was just old.",
+   "scene": {
+    "kind": "bullets",
+    "title": "The reasoning",
+    "items": [
+     "Analysis said *impossible*",
+     "Checks cost *processing time*",
+     "Written for a *different* rocket"
+    ]
+   }
+  },
+  {
+   "text": "So the error was not handled. The software shut down the unit. And rockets have a backup for exactly this, so you might think the story ends here.",
+   "scene": {
+    "kind": "flow",
+    "title": "Redundancy",
+    "nodes": [
+     {
+      "label": "Unit one",
+      "sub": "fails"
+     },
+     {
+      "label": "Unit two",
+      "sub": "backup"
+     },
+     {
+      "label": "Result",
+      "sub": "?"
+     }
+    ]
+   }
+  },
+  {
+   "text": "But the backup ran the same software, with the same data, at nearly the same moment. It hit the same overflow, and it failed too. Redundancy does not help against a shared bug.",
+   "scene": {
+    "kind": "compare",
+    "title": "Two computers",
+    "left": {
+     "label": "UNIT ONE",
+     "unit": "failed",
+     "items": [
+      "Same code",
+      "Same input",
+      "Overflow"
+     ]
+    },
+    "right": {
+     "label": "BACKUP",
+     "unit": "failed too",
+     "items": [
+      "Same code",
+      "Same input",
+      "Overflow"
+     ]
+    }
+   }
+  },
+  {
+   "text": "Next comes the cruel part. The failing unit sent an error message, and the flight computer treated it as real steering data.",
+   "scene": {
+    "kind": "chat",
+    "title": "Flight computer",
+    "msgs": [
+     {
+      "role": "user",
+      "text": "Where am I pointing?"
+     },
+     {
+      "role": "ai",
+      "text": "*0xFFFF*... diagnostic data, read as attitude."
+     }
+    ]
+   }
+  },
+  {
+   "text": "The main computer believed the rocket was badly off course and swivelled the nozzles hard to correct a problem that did not exist.",
+   "scene": {
+    "kind": "stat",
+    "new": "Full swivel",
+    "caption": "to fix an error that was *not real*"
+   }
+  },
+  {
+   "text": "The rocket began to tilt, and the forces on it grew until it started to break up. Then the safety system destroyed it, as designed, to protect people on the ground.",
+   "scene": {
+    "kind": "terminal",
+    "title": "Flight 501",
+    "lines": [
+     "> NOZZLES: FULL DEFLECTION",
+     "> STRUCTURAL LOAD HIGH",
+     "> SELF-DESTRUCT"
+    ]
+   }
+  },
+  {
+   "text": "An independent inquiry board, led by Jacques-Louis Lions, published its findings within weeks. It did not blame a person. It blamed a chain of decisions.",
+   "scene": {
+    "kind": "bullets",
+    "title": "What the inquiry found",
+    "items": [
+     "*Reused* code not re-tested",
+     "Errors not *handled* safely",
+     "Backup was *identical*"
+    ]
+   }
+  },
+  {
+   "text": "One recommendation became a lesson taught to engineers everywhere: test reused software against the new conditions, with real simulations, before flight.",
+   "scene": {
+    "kind": "text",
+    "text": "Reused code needs *new tests*."
+   }
+  },
+  {
+   "text": "Another lesson: when a unit fails, its error output must never be treated as real flight data. Failure must be handled, not just detected.",
+   "scene": {
+    "kind": "flow",
+    "title": "Handle failure",
+    "nodes": [
+     {
+      "label": "Detect",
+      "sub": "an error"
+     },
+     {
+      "label": "Contain",
+      "sub": "do not trust output"
+     },
+     {
+      "label": "Recover",
+      "sub": "safe mode"
+     }
+    ]
+   }
+  },
+  {
+   "text": "A third lesson is about backups. If two systems run the same software, they share the same weakness. Real redundancy needs some difference between the copies.",
+   "scene": {
+    "kind": "compare",
+    "title": "Backup design",
+    "left": {
+     "label": "COPY",
+     "unit": "same code",
+     "items": [
+      "Same weakness",
+      "Fails together",
+      "False comfort"
+     ]
+    },
+    "right": {
+     "label": "DIFFERENT",
+     "unit": "separate design",
+     "items": [
+      "Different weakness",
+      "Fails apart",
+      "Real protection"
+     ]
+    }
+   }
+  },
+  {
+   "text": "Let us recap. Reused code met a faster rocket. A number overflowed. Both computers failed together. And a bad error message steered the rocket.",
+   "scene": {
+    "kind": "bullets",
+    "title": "The chain",
+    "items": [
+     "*Reused* code",
+     "*Overflow* in a conversion",
+     "*Identical* backup failed too",
+     "Error read as *real data*"
+    ],
+    "check": true
+   }
+  },
+  {
+   "text": "So what was the mystery? Not that the software was bad. It was good for the rocket it was written for. The problem was the silent assumption.",
+   "scene": {
+    "kind": "text",
+    "text": "The assumption was *invisible*."
+   }
+  },
+  {
+   "text": "If a bug can hide for years in code that works, what else is hiding in the software you trust? Tell me your guess in the comments.",
+   "scene": {
+    "kind": "text",
+    "text": "What else is *hiding*?"
+   }
+  },
+  {
+   "text": "If you like stories where one small line changes history, subscribe, and I will see you in the next Byte Odyssey.",
+   "scene": {
+    "kind": "text",
+    "text": "Subscribe for the next *Odyssey*."
+   }
+  }
+ ]
+}

@@ -1,0 +1,327 @@
+{
+ "channel": "byteodyssey",
+ "slug": "apollo-alarm-1202",
+ "title": "The Alarm That Almost Cancelled The Moon Landing",
+ "description": "Facts used: Apollo 11 lunar descent, 20 July 1969, program alarms 1201 and 1202 caused by rendezvous radar data load; Apollo Guidance Computer designed at MIT Instrumentation Laboratory (about 36K words fixed rope memory, about 2K words erasable); Margaret Hamilton led the onboard flight software team; Steve Bales (GUIDO) and Jack Garman; Hamilton received the Presidential Medal of Freedom in 2016. Scheduler snippet and bar chart are simplified illustrations.",
+ "tags": [
+  "apollo 11",
+  "margaret hamilton",
+  "programming history",
+  "software"
+ ],
+ "thumb": {
+  "text": "ALARM 1202"
+ },
+ "beats": [
+  {
+   "text": "It is July twentieth, nineteen sixty-nine. Two men are minutes from landing on the Moon. Then an alarm lights up, and nobody in the room knows what it means.",
+   "scene": {
+    "kind": "terminal",
+    "title": "Apollo 11 - Eagle",
+    "lines": [
+     "> DESCENT ENGINE ON",
+     "> PROGRAM ALARM 1202",
+     "> ???"
+    ]
+   }
+  },
+  {
+   "text": "Alarm twelve-oh-two. The crew had never seen it in training. If the mission control team got this wrong, the landing would be aborted.",
+   "scene": {
+    "kind": "text",
+    "text": "1202. *Nobody* had seen it before."
+   }
+  },
+  {
+   "text": "The answer sat in a computer smaller than a suitcase, with less memory than a modern greeting card. And in the mind of the woman who led its software.",
+   "scene": {
+    "kind": "stat",
+    "new": "~4 KB",
+    "caption": "of *erasable* memory in the Apollo computer"
+   }
+  },
+  {
+   "text": "Today, we open that computer. We will find out what alarm twelve-oh-two meant, why the landing did not fail, and how one design choice saved the mission.",
+   "scene": {
+    "kind": "flow",
+    "title": "Today's investigation",
+    "nodes": [
+     {
+      "label": "The computer",
+      "sub": "tiny and fast"
+     },
+     {
+      "label": "The alarm",
+      "sub": "what 1202 meant"
+     },
+     {
+      "label": "The call",
+      "sub": "a young controller"
+     },
+     {
+      "label": "The design",
+      "sub": "why it survived"
+     }
+    ]
+   }
+  },
+  {
+   "text": "The machine was the Apollo Guidance Computer, built at the MIT Instrumentation Laboratory. It held its programs in a fixed memory made of wires woven through magnetic cores.",
+   "scene": {
+    "kind": "bullets",
+    "title": "Apollo Guidance Computer",
+    "items": [
+     "Built at *MIT*",
+     "About *36,000* words of fixed memory",
+     "About *2,000* words of erasable memory",
+     "Programs *woven* into wire"
+    ]
+   }
+  },
+  {
+   "text": "Wire rope memory meant the software was physical. Women at the factory threaded wires by hand, and a mistake in the code could mean a mistake in the weave.",
+   "scene": {
+    "kind": "text",
+    "text": "Software you could *hold in your hand*."
+   }
+  },
+  {
+   "text": "The person in charge of the flight software was Margaret Hamilton, then in her early thirties. She led a team that wrote the code for the Moon landing.",
+   "scene": {
+    "kind": "code",
+    "lang": "shell",
+    "title": "mit_instrumentation_lab",
+    "lines": [
+     "$ lead: Margaret Hamilton",
+     "$ project: Apollo flight software",
+     "$ goal: land on the Moon and fly home"
+    ],
+    "hl": [
+     1
+    ]
+   }
+  },
+  {
+   "text": "Hamilton made a decision that was unusual at the time. She insisted the software must handle errors. It would assume that something could go wrong, and plan for it.",
+   "scene": {
+    "kind": "compare",
+    "title": "Two ways to build software",
+    "left": {
+     "label": "HOPE IT WORKS",
+     "value": 1,
+     "unit": "failure = crash",
+     "items": [
+      "Assumes perfect input",
+      "Stops at the first error"
+     ]
+    },
+    "right": {
+     "label": "PLAN FOR FAILURE",
+     "value": 1,
+     "unit": "failure = recover",
+     "items": [
+      "Expects bad input",
+      "Keeps the critical work going"
+     ]
+    }
+   }
+  },
+  {
+   "text": "Now back to the descent. Neil Armstrong and Buzz Aldrin were falling toward the surface. And the computer was juggling many tasks at once.",
+   "scene": {
+    "kind": "bars",
+    "title": "Computer tasks during descent",
+    "unit": "priority",
+    "best": "high",
+    "bars": [
+     {
+      "label": "Steer the descent",
+      "value": 100
+     },
+     {
+      "label": "Read the engine",
+      "value": 90
+     },
+     {
+      "label": "Update the display",
+      "value": 50
+     },
+     {
+      "label": "Radar housekeeping",
+      "value": 20
+     }
+    ],
+    "note": "Simplified illustration"
+   }
+  },
+  {
+   "text": "Then came the problem. A radar switch, used for the rendezvous in orbit, had been left in a position that kept feeding the computer extra data.",
+   "scene": {
+    "kind": "flow",
+    "title": "What went wrong",
+    "nodes": [
+     {
+      "label": "Radar switch",
+      "sub": "left on"
+     },
+     {
+      "label": "Extra data",
+      "sub": "floods in"
+     },
+     {
+      "label": "Computer",
+      "sub": "runs out of time"
+     },
+     {
+      "label": "Alarm 1202",
+      "sub": "overload"
+     }
+    ]
+   }
+  },
+  {
+   "text": "The computer had no spare time. Twelve-oh-two meant, in plain words, there is more work than I can finish. It was an overload alarm.",
+   "scene": {
+    "kind": "text",
+    "text": "1202 meant: *too much work*."
+   }
+  },
+  {
+   "text": "This is the moment where Hamilton's design mattered. The computer did not freeze. It started dropping the least important tasks, and kept the critical ones running.",
+   "scene": {
+    "kind": "code",
+    "lang": "python",
+    "title": "scheduler_idea.py",
+    "lines": [
+     "if overloaded:",
+     "    drop(lowest_priority_tasks)",
+     "    keep(steering, engine)",
+     "    restart_cleanly()"
+    ],
+    "hl": [
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "text": "In Houston, a twenty-six-year-old guidance officer named Steve Bales had seconds to decide. He needed to know if the alarms were dangerous.",
+   "scene": {
+    "kind": "stat",
+    "new": "26",
+    "caption": "the age of the *controller* who made the call"
+   }
+  },
+  {
+   "text": "A support engineer, Jack Garman, had prepared a cheat sheet of every alarm. He told Bales that as long as the alarms did not repeat constantly, the landing could continue.",
+   "scene": {
+    "kind": "bullets",
+    "title": "The cheat sheet",
+    "items": [
+     "Alarm *once in a while*: keep going",
+     "Alarm *constantly*: abort",
+     "Navigation *still working*: go"
+    ]
+   }
+  },
+  {
+   "text": "Bales said go. The alarms came back a few times, and each time the answer was the same. The computer kept steering, and the crew kept descending.",
+   "scene": {
+    "kind": "text",
+    "text": "*Go.* Then go again."
+   }
+  },
+  {
+   "text": "There was a second problem. Fuel was running low, and the landing site was covered with boulders. Armstrong took over the controls, and flew past the rocks by hand.",
+   "scene": {
+    "kind": "stat",
+    "new": "~25 s",
+    "caption": "of fuel margin left at *touchdown* (reported)"
+   }
+  },
+  {
+   "text": "At last, the words came down. Houston, Tranquility Base here. The Eagle has landed. And a computer with a few kilobytes of memory had helped carry them there.",
+   "scene": {
+    "kind": "text",
+    "text": "The Eagle has *landed*."
+   }
+  },
+  {
+   "text": "Afterwards, engineers worked out the cause of the alarms. The radar switch position made the computer waste time, which ate into its safety margin.",
+   "scene": {
+    "kind": "flow",
+    "title": "Root cause",
+    "nodes": [
+     {
+      "label": "Procedure",
+      "sub": "switch position"
+     },
+     {
+      "label": "Extra load",
+      "sub": "steals time"
+     },
+     {
+      "label": "Overload",
+      "sub": "alarms"
+     },
+     {
+      "label": "Fix",
+      "sub": "later missions changed it"
+     }
+    ]
+   }
+  },
+  {
+   "text": "The deeper lesson belongs to software engineers everywhere. It is not enough for a program to work. It must also survive the day when everything goes wrong.",
+   "scene": {
+    "kind": "bullets",
+    "title": "The Hamilton lessons",
+    "check": true,
+    "items": [
+     "*Expect* errors",
+     "Rank tasks by *priority*",
+     "Fail *gracefully*",
+     "Test the *impossible* case"
+    ]
+   }
+  },
+  {
+   "text": "Hamilton also gave the field a name. She is credited with popularising the term software engineering, to give the work the same seriousness as any other branch of engineering.",
+   "scene": {
+    "kind": "text",
+    "text": "*Software engineering.* A name with weight."
+   }
+  },
+  {
+   "text": "In two thousand sixteen, she received the Presidential Medal of Freedom. A photograph of her standing next to the printed Apollo code, stacked as tall as she is, became famous.",
+   "scene": {
+    "kind": "stat",
+    "new": "2016",
+    "caption": "Presidential *Medal of Freedom*"
+   }
+  },
+  {
+   "text": "So what was alarm twelve-oh-two? It was not a failure. It was the computer telling the truth about its limits, and doing the right thing about it.",
+   "scene": {
+    "kind": "text",
+    "text": "An alarm that *saved* the landing."
+   }
+  },
+  {
+   "text": "Look at your own phone. It is millions of times more powerful than that computer. And yet the same rule applies. Plan for failure, or fail when it matters.",
+   "scene": {
+    "kind": "stat",
+    "new": "millions x",
+    "caption": "more powerful, same *rule*"
+   }
+  },
+  {
+   "text": "If you like stories from the hidden history of code, subscribe. Next, we investigate a bug that destroyed a rocket in under a minute.",
+   "scene": {
+    "kind": "text",
+    "text": "Next: the bug that *destroyed a rocket*."
+   }
+  }
+ ]
+}

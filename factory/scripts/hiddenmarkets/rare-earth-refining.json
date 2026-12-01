@@ -1,0 +1,136 @@
+{
+ "channel": "hiddenmarkets",
+ "slug": "rare-earth-refining",
+ "title": "Why China Dominates Rare Earths Without Owning Most Of The Ore",
+ "description": "Shares rounded from USGS Mineral Commodity Summaries (China about two thirds of mining) and IEA Global Critical Minerals Outlook (China about 90% of refining). Education only, not financial advice.",
+ "tags": [
+  "rare earths",
+  "china",
+  "supply chain",
+  "economics"
+ ],
+ "thumb": {
+  "text": "RARE EARTH POWER",
+  "query": "rare earth"
+ },
+ "beats": [
+  {
+   "text": "Rare earths are not actually rare. The ore is found all over the world. So why does one country control the market?",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 90,
+     "suffix": "%",
+     "caption": "of rare earth refining happens in China",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "text": "China mines about two thirds of the world's rare earth ore. That is a lot, but it is not the whole story.",
+   "scene": [
+    {
+     "kind": "bars",
+     "title": "Rare earth mining, rough shares",
+     "source": "USGS, rounded",
+     "suffix": "%",
+     "items": [
+      {
+       "label": "China",
+       "value": 69
+      },
+      {
+       "label": "United States",
+       "value": 12
+      },
+      {
+       "label": "Myanmar",
+       "value": 8
+      },
+      {
+       "label": "Others",
+       "value": 11
+      }
+     ],
+     "hl": [
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The real power is in the step after mining. Separating the seventeen elements from each other is slow, chemical, and messy.",
+   "scene": [
+    {
+     "kind": "compare",
+     "prefix": "",
+     "suffix": "%",
+     "dec": 0,
+     "title": "China's share, mining versus refining",
+     "source": "USGS and IEA, rounded",
+     "left": {
+      "label": "Mining",
+      "value": 69,
+      "note": "about two thirds",
+      "icon": "house"
+     },
+     "right": {
+      "label": "Refining",
+      "value": 90,
+      "note": "about nine in ten",
+      "icon": "flame"
+     },
+     "win": "right"
+    }
+   ]
+  },
+  {
+   "text": "Other countries mined ore and then stopped, because refining produces toxic waste and thin profits. China built the skills and the plants and kept them.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Mining is the *easy* part."
+    }
+   ]
+  },
+  {
+   "text": "These metals are tiny ingredients with a huge role. They go into magnets for wind turbines, electric motors, and many electronics.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 17,
+     "caption": "rare earth elements, all needed by modern industry",
+     "tone": "blue",
+     "icon": "globe"
+    }
+   ]
+  },
+  {
+   "text": "That is why export rules matter so much. When China limited some exports in recent years, buyers everywhere started looking for other suppliers.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Control the *refining*, control the *supply*."
+    }
+   ]
+  },
+  {
+   "text": "Other countries are now building new plants and recycling lines. But a refinery takes years to build, so the picture changes slowly.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "A refinery takes *years*, not months."
+    }
+   ]
+  },
+  {
+   "text": "So China does not own most of the ore. It owns the know-how in the middle. Subscribe to Hidden Markets for more hidden supply chains.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The *middle* is where the power sits."
+    }
+   ]
+  }
+ ]
+}

@@ -324,10 +324,9 @@ def scene_code(sc, ctx, bg):
 def scene_chat(sc, ctx, bg):
     base = bg.convert("RGBA")
     box = (MX + 60, TOP + 20, W - MX - 60, BOT)
-    cb = window(base, box, sc.get("title", "Assistant"), ctx.acc)
     msgs = sc["msgs"][:3]
-    cw = cb[2] - cb[0]
-    avail = cb[3] - cb[1] - 10
+    cw = (box[2] - box[0]) - 80
+    avail = (box[3] - box[1]) - 120 - 10
     size = 60
     while True:
         f = font(MONO, size)
@@ -341,7 +340,12 @@ def scene_chat(sc, ctx, bg):
     f = font(MONO, size)
     n = len(msgs)
     seg = (ctx.d - 0.5) / n
-    y = cb[1] + max((avail - sum(h for _, h in lay) - 28 * (len(msgs) - 1)) / 2, 6)
+    need = sum(h for _, h in lay) + 28 * (len(msgs) - 1)
+    wh = min(box[3] - box[1], need + 150 + 40)                  # window hugs its content, centred in the safe area
+    top = TOP + 20 + ((BOT - TOP - 20) - wh) / 2
+    box = (box[0], top, box[2], top + wh)
+    cb = window(base, box, sc.get("title", "Assistant"), ctx.acc)
+    y = cb[1] + 10
     items = []
     for i, (m, (ls, bh)) in enumerate(zip(msgs, lay)):
         user = m["role"] == "user"

@@ -652,12 +652,12 @@ def s_text(sc, ctx, base):
             words.append((w, hl, x, y0 + li * lh)); x += f.getlength(w) + sp
     ctx.events.append((0.2, "cpop"))
     n = len(words)
-    step = min(0.28, ctx.A * 0.8 / max(n, 1))
+    step = min(0.22, ctx.A * 0.8 / max(n, 1))
 
     def frame(t, cv):
         for i, (w, hl, x, y) in enumerate(words):
             e = ease((t - 0.15 - i * step) / 0.3)
-            cv.text(x, y + 40 * (1 - e), w, f, RED if hl else INK, 255 * e, "la")
+            cv.text(x, y + 40 * (1 - e), w, f, RED if hl else INK, 255 * (0.16 + 0.84 * e), "la")   # ghost text always visible
         draw_pills(sc, ctx, cv, t)
     return frame
 
@@ -680,13 +680,13 @@ def render_scene(sc, prof, d, out: Path, nframes, trans=None, still_at=None):
     if still_at is not None:
         cv = Cv(); frame(still_at, cv); return cv.done(base)
     cmd = [core.FF, "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", FPS, "-i", "-",
-           "-vf", f"{core._fade(trans)[1:] + ',' if trans else ''}format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "17",
+           "-vf", f"{(('fade=t=in:st=0:d=0.08:color=white' if trans == 'dip' else core._fade(trans)[1:]) + ',') if trans else ''}format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "17",
            "-pix_fmt", "yuv420p", "-threads", "3", out]
     p = subprocess.Popen([str(c) for c in cmd], stdin=subprocess.PIPE, stderr=subprocess.PIPE)
     try:
         for i in range(nframes):
             cv = Cv()
-            frame(i / FPS, cv)
+            frame(i / FPS + 0.3, cv)                       # animations start 0.3 s in: no empty opening frames
             p.stdin.write(cv.done(base).tobytes())
         p.stdin.close()
         err = p.stderr.read().decode()[-600:]

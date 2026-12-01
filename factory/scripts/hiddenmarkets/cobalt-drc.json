@@ -1,0 +1,163 @@
+{
+ "channel": "hiddenmarkets",
+ "slug": "cobalt-drc",
+ "title": "Why One Country Mines Most Of The World's Cobalt",
+ "description": "Shares rounded from USGS Mineral Commodity Summaries (DRC about three quarters of mined cobalt) and IEA critical-minerals reporting (China refines most of it). Education only, not financial advice.",
+ "tags": [
+  "cobalt",
+  "batteries",
+  "critical minerals",
+  "economics"
+ ],
+ "thumb": {
+  "text": "ONE COUNTRY",
+  "query": "cobalt mine"
+ },
+ "beats": [
+  {
+   "text": "There is a metal inside almost every phone and electric car battery. And about three quarters of it comes from one single country.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 75,
+     "suffix": "%",
+     "caption": "of mined cobalt comes from the DR Congo",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "text": "That country is the Democratic Republic of the Congo. Indonesia is a distant second, and every other miner is smaller still.",
+   "scene": [
+    {
+     "kind": "bars",
+     "title": "Mined cobalt by country",
+     "source": "USGS, rounded shares",
+     "suffix": "%",
+     "items": [
+      {
+       "label": "DR Congo",
+       "value": 75
+      },
+      {
+       "label": "Indonesia",
+       "value": 10
+      },
+      {
+       "label": "Russia",
+       "value": 3
+      },
+      {
+       "label": "All others",
+       "value": 12
+      }
+     ],
+     "hl": [
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Here is the twist. Mining is only half the story. Most of that cobalt is shipped to China to be refined.",
+   "scene": [
+    {
+     "kind": "map",
+     "region": [
+      0,
+      -15,
+      125,
+      40
+     ],
+     "title": "Where the cobalt goes",
+     "source": "IEA, simplified",
+     "items": [
+      {
+       "country": "Democratic Republic of the Congo",
+       "color": "red",
+       "label": "MINED: DR CONGO",
+       "dy": 40
+      },
+      {
+       "country": "China",
+       "color": "blue",
+       "label": "REFINED: CHINA"
+      }
+     ],
+     "arcs": [
+      {
+       "from": "Democratic Republic of the Congo",
+       "to": "China"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "China refines roughly three quarters of the world's cobalt, so two countries sit at either end of one supply chain.",
+   "scene": [
+    {
+     "kind": "stack",
+     "title": "Who refines cobalt",
+     "source": "IEA, rounded",
+     "mode": "donut",
+     "parts": [
+      {
+       "label": "China",
+       "value": 75
+      },
+      {
+       "label": "Everyone else",
+       "value": 25
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Why does it matter? Cobalt helps keep many batteries stable and long lasting, which is why carmakers have wanted it.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "A small metal with a *big* job."
+    }
+   ]
+  },
+  {
+   "text": "When one country supplies most of a metal, a mine closing, an export rule, or a conflict can move the price of batteries everywhere.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "One *supplier*. A whole world of *risk*."
+    }
+   ]
+  },
+  {
+   "text": "Part of Congo's cobalt comes from small, informal mines, where safety and child labour have been documented by human rights groups. Big buyers now audit their chains for exactly that reason.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "*Audits* now follow the metal."
+    }
+   ]
+  },
+  {
+   "text": "Battery makers are responding. Newer designs use less cobalt, or none, and recycling is growing.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Less *cobalt*. More *recycling*."
+    }
+   ]
+  },
+  {
+   "text": "The map of your battery starts in one country and passes through another. That is the hidden market. Subscribe to Hidden Markets for more.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Mined in *one* place. Refined in *another*."
+    }
+   ]
+  }
+ ]
+}

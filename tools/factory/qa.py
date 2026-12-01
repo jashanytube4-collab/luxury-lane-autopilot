@@ -19,6 +19,8 @@ def check(video, step=0.5):
         if not ok:
             break
         g = cv2.cvtColor(cv2.resize(fr, (480, 270)), cv2.COLOR_BGR2GRAY).astype(np.float32)
+        if np.median(g[:200]) > 140:                            # light-background engines (charts): invert so ink counts as 'bright'
+            g = 255 - g
         body = g[:200]                                          # above subtitle zone
         if t > 0.6 and (cv2.Canny(body.astype(np.uint8), 60, 150) > 0).mean() < 0.004:
             flags.append((t, "BLANK"))

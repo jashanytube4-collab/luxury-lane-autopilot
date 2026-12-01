@@ -4,7 +4,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 STAGES = ["profile", "style", "voice", "engine", "thumb", "topics", "scripts", "test_video", "upload"]
-ENGINES_DONE = {"docu", "flat", "tech", "mind", "maps"}            # formats whose scene engine exists in core.py (update as engines are built)
+ENGINES_DONE = {"docu", "flat", "tech", "mind", "maps", "charts"}            # formats whose scene engine exists in core.py (update as engines are built)
 TOPICS_MIN = 20                    # owner: 20 topics per channel bank
 
 

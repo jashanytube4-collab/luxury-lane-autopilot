@@ -10,6 +10,7 @@ Never publishes anything. Output videos land in factory/out/<channel>/<slug>/ fo
 import json
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -31,11 +32,37 @@ def _run(*args: str, timeout: int = 4 * 3600) -> int:
     return p.returncode
 
 
+def _lock_alive() -> bool:
+    """queue.py holds factory/queue.lock for the whole run-next; without it a github/local job is an orphan."""
+    lock = ROOT / "factory" / "queue.lock"
+    return lock.exists() and time.time() - lock.stat().st_mtime < 6 * 3600
+
+
+def _packs_fair(jobs: list) -> list:
+    """Unrendered packs, channels with the fewest finished videos first (all channels progress, not A-Z)."""
+    out = ROOT / "factory" / "out"
+    done = {}
+    for f in out.glob("*/*/final.mp4"):
+        if not f.parent.name.startswith("_"):
+            done[f.parent.parent.name] = done.get(f.parent.parent.name, 0) + 1
+    rank, seen = [], {}
+    for p in sorted(p for p in (ROOT / "factory" / "scripts").glob("*/*.json") if not p.stem.startswith("_")):
+        ch = p.parent.name
+        k = 0 if (out / ch / p.stem / "final.mp4").exists() else seen.setdefault(ch, 0)
+        if not (out / ch / p.stem / "final.mp4").exists():
+            seen[ch] += 1
+        rank.append((done.get(ch, 0) + k, ch, p.stem, p))   # interleave: 1st new pack of every channel, then 2nd, ...
+    return [r[3] for r in sorted(rank, key=lambda r: r[:3])]
+
+
 def main() -> int:
     jobs = _queue()
     known = {(j.get("channel"), j.get("slug")) for j in jobs if isinstance(j, dict)}
-    waiting = [j for j in jobs if isinstance(j, dict) and j.get("state") in ("queued", "github", "local")]
-    for pack in sorted((ROOT / "factory" / "scripts").glob("*/*.json")):
+    # 2026-12-02: two orphaned jobs (state github/local from runs that died on 21-22 Nov) filled both slots, so 22 packs
+    # were never queued and the worker printed 'nothing to render' for 10 days. Only a live lock makes them 'waiting'.
+    active = ("queued", "github", "local") if _lock_alive() else ("queued",)
+    waiting = [j for j in jobs if isinstance(j, dict) and j.get("state") in active]
+    for pack in _packs_fair(jobs):
         if len(waiting) >= MAX_WAITING:
             break
         ch, slug = pack.parent.name, pack.stem

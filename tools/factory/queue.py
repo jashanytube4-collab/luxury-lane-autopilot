@@ -221,6 +221,13 @@ def cmd_run_next(args):
     LOCK.write_text(now())
     try:
         JOBS = load()
+        # no live lock = no run-next is working on a github/local job -> it is an orphan of a run that died
+        # (2026-12-02: two such jobs from 21-22 Nov blocked the idle worker for 10 days); close it with the reason
+        for j in JOBS:
+            if j["state"] in ("github", "local"):
+                j.update(state="failed", reason=f"orphaned: run-next died while state={j['state']} (closed {now()})")
+                log(j, j["reason"])
+        save(JOBS)
         job = next((j for j in JOBS if j["state"] == "queued"), None)
         if not job:
             print("nothing queued")

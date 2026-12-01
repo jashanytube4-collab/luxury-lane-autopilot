@@ -262,8 +262,9 @@ def sc_hero(sc, ctx):
     pose, pose2, side = sc.get("pose", "stand"), sc.get("pose2", sc.get("pose", "stand")), sc.get("side", "r")
     f, ls, lh = fit_rich(sc.get("text", ""), SANS, 104, 56, 880, 520, 1.12)
     words = sum(len(x) for x in ls)
-    step = min(0.2, (ctx.d - 0.3) / max(words, 1))
-    for k in range(words):
+    pre = max(1, int(words * 0.35))                         # words already on screen at the cut
+    step = min(0.2, (ctx.d - 0.3) / max(words - pre, 1))
+    for k in range(max(words - pre, 0)):
         ctx.events.append((k * step, "tick"))
     eye = sc.get("eye", False)
     left_text = side == "r"
@@ -277,14 +278,15 @@ def sc_hero(sc, ctx):
         d = ImageDraw.Draw(im)
         th = len(ls) * lh
         y0 = CY - th / 2
-        x0 = 110 if left_text else W - 110 - 880
+        x0 = 230 if left_text else W - 160 - 880      # keep clear of the grade vignette
         n = 0
         sp = f.getlength(" ")
         for i, ln in enumerate(ls):
             x = x0
             for wd, hl in ln:
-                e = out_back((t - n * step) / 0.22)
-                if t >= n * step:
+                tn = (n - pre) * step
+                e = out_back((t - tn) / 0.22) if n >= pre else 1.0
+                if t >= tn:
                     d.text((x, y0 + i * lh + (1 - min(e, 1)) * 36), wd, font=f, fill=ctx.acc if hl else INK, stroke_width=0)
                 x += f.getlength(wd) + sp
                 n += 1
@@ -354,8 +356,8 @@ def sc_rule(sc, ctx):
 def sc_loop(sc, ctx):
     nodes = [n if isinstance(n, dict) else {"label": n} for n in sc["nodes"]][:4]
     n = len(nodes)
-    R, cx, cy = 330, W / 2, CY + 30
-    pos = [(cx + R * 1.6 * math.sin(2 * math.pi * i / n), cy - R * 0.92 * math.cos(2 * math.pi * i / n)) for i in range(n)]
+    R, cx, cy = 330, W / 2, CY + 80
+    pos = [(cx + R * 1.6 * math.sin(2 * math.pi * i / n), cy - R * 0.78 * math.cos(2 * math.pi * i / n)) for i in range(n)]
     for i in range(n):
         ctx.events.append((0.2 + i * 0.5, "pop"))
 
@@ -411,7 +413,7 @@ def sc_before_after(sc, ctx):
         im.alpha_composite(hp, (int(x0 + 680 - hp.width / 2), int(790 - hp.height)))
         for i, it in enumerate(items[:4]):
             a = prog(t, t0 + 0.25 + i * 0.22, t0 + 0.55 + i * 0.22)
-            f, ls, lh = fit_rich(it, SANS, 48, 32, 400, 130, 1.15)
+            f, ls, lh = fit_rich(it, SANS, 60, 40, 500, 130, 1.12)
             y = 250 + i * 128
             d.ellipse((x0 + 40, y + 6, x0 + 66, y + 32), fill=col if a > 0.5 else (60, 56, 56))
             draw_rich(d, x0 + 84, y - 4 + (1 - a) * 18, ls[:2], f, lh, tuple(int(c * (0.25 + 0.75 * a)) for c in INK), col)
@@ -510,8 +512,9 @@ def sc_brain(sc, ctx):
 def sc_text(sc, ctx):
     f, ls, lh = fit_rich(sc["text"], SERIF, 150, 64, W - 360, 560, 1.12)
     words = sum(len(x) for x in ls)
-    step = min(0.3, (ctx.d - 0.4) / max(words, 1))
-    for k in range(words):
+    pre = max(1, int(words * 0.35))
+    step = min(0.3, (ctx.d - 0.4) / max(words - pre, 1))
+    for k in range(max(words - pre, 0)):
         ctx.events.append((k * step, "pop" if k % 2 == 0 else "tick"))
 
     def frame(t, im):
@@ -522,8 +525,9 @@ def sc_text(sc, ctx):
             lw = sum(f.getlength(w0[0]) for w0 in ln) + sp * (len(ln) - 1)
             x = (W - lw) / 2
             for wd, hl in ln:
-                if t >= n * step:
-                    e = out_back((t - n * step) / 0.25)
+                tn = (n - pre) * step
+                if t >= tn:
+                    e = out_back((t - tn) / 0.25) if n >= pre else 1.0
                     d.text((x, y + i * lh + (1 - min(e, 1)) * 40), wd, font=f, fill=ctx.acc if hl else INK)
                 x += f.getlength(wd) + sp
                 n += 1
@@ -538,7 +542,7 @@ SCENES = {"slam": sc_slam, "hero": sc_hero, "quote": sc_quote, "rule": sc_rule, 
 def _vignette():
     yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
     r = np.sqrt(((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2)
-    a = np.clip((r - 0.55) / 0.9, 0, 1) ** 1.5 * 200
+    a = np.clip((r - 0.7) / 0.9, 0, 1) ** 1.5 * 150
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     im.putalpha(Image.fromarray(a.astype("uint8")))
     return im
@@ -603,6 +607,36 @@ def auto_scene(b, bi):
     return {"kind": "text", "text": key}
 
 
+SPLITTABLE = ("slam", "text", "hero")                      # one-idea scenes: safe to cut into variants; build-up scenes stay whole
+POSE_CYCLE = ["think", "point", "walk", "reach", "stand", "up"]
+
+
+def pace_split(sc, sd, words, w0, w1, pace, bi):
+    """A one-idea scene longer than ~1.5x the channel pace -> n shots: the original first, then re-staged variants of the SAME
+    phrase (other layout / side / pose, or a one-word slam of its key word) so the picture changes every <= pace seconds
+    without inventing word salad."""
+    if sc.get("kind") not in SPLITTABLE or sd <= pace * 1.5:
+        return [(sc, 1.0)]
+    n = min(int(math.ceil(sd / pace)), 6)
+    txt = sc.get("text", "").strip() or " ".join(words[w0:w1][:6])
+    toks = [w.strip(".,;:!?\"'()") for w in txt.split()]
+    starred = [w.replace("*", "") for w in toks if "*" in w]
+    key = (starred or sorted([w.replace("*", "") for w in toks if len(w) > 3] or [toks[0] if toks else "Now"], key=len, reverse=True))[0]
+    short = len(toks) <= 3
+    out = [(sc, 1.0)]
+    for k in range(1, n):
+        side = "l" if (sc.get("side", "r") == "r") ^ (k % 2 == 0) else "r"
+        pose = POSE_CYCLE[(bi + k) % len(POSE_CYCLE)]
+        if short:                                           # slam beats: restage the same words with the hero on the other side
+            v = {"kind": "slam" if k % 2 == 0 else "hero", "text": txt, "pose": pose, "side": side}
+        elif k % 2:                                         # 1, 3, 5: one-word slam of the key word
+            v = {"kind": "slam", "text": "*" + key + "*", "pose": pose, "side": side}
+        else:                                               # 2, 4: full phrase in the other layout
+            v = {"kind": "text" if sc.get("kind") == "hero" else "hero", "text": txt, "pose": pose, "side": side}
+        out.append((v, 1.0))
+    return out
+
+
 def plan_shots(beats, timing, prof, work: Path, broll=()):
     shots, events, t = [], [], 0.0
     (work / "shots").mkdir(exist_ok=True)
@@ -611,7 +645,18 @@ def plan_shots(beats, timing, prof, work: Path, broll=()):
         D = tm["dur"]
         scs = b.get("scene") or auto_scene(b, bi)
         scs = scs if isinstance(scs, list) else [scs]
-        ws = [float(s.get("w", 1)) for s in scs]
+        ws0 = [float(s.get("w", 1)) for s in scs]
+        bw = b["text"].split()
+        pace = float(prof.get("pace_max", 4.5))
+        exp, ws, acc_w = [], [], 0.0
+        for si0, sc0 in enumerate(scs):
+            sd0 = D * ws0[si0] / sum(ws0)
+            w0 = int(len(bw) * acc_w / sum(ws0)); acc_w += ws0[si0]
+            w1 = int(len(bw) * acc_w / sum(ws0))
+            parts = pace_split(sc0, sd0, bw, w0, w1, pace, bi)
+            for v, _ in parts:
+                exp.append(v); ws.append(ws0[si0] / len(parts))
+        scs = exp
         mood = core.mood(b["text"])
         newchap = bi > 0 and b.get("chapter", bi % 4 == 0)
         if newchap:

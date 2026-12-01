@@ -193,11 +193,11 @@ def window(base, box, title, acc, tag=None):
     for i, c in enumerate([(255, 95, 86), (255, 189, 46), (39, 201, 63)]):
         d.ellipse((box[0] + 28 + i * 34, box[1] + 21, box[0] + 46 + i * 34, box[1] + 39), fill=c)
     if title:
-        d.text(((box[0] + box[2]) / 2, box[1] + 31), title, font=font(MONO, 25), fill=MUTED, anchor="mm")
+        d.text(((box[0] + box[2]) / 2, box[1] + 31), title, font=font(MONO, 34), fill=INK, anchor="mm")
     if tag:
-        tw = font(MONOB, 21).getlength(tag) + 28
-        rrect(d, (box[2] - 30 - tw, box[1] + 15, box[2] - 30, box[1] + 47), 16, fill=mix((21, 26, 46), acc, 0.25), outline=acc, width=2)
-        d.text((box[2] - 30 - tw / 2, box[1] + 31), tag, font=font(MONOB, 21), fill=acc, anchor="mm")
+        tw = font(MONOB, 28).getlength(tag) + 36
+        rrect(d, (box[2] - 30 - tw, box[1] + 12, box[2] - 30, box[1] + 50), 19, fill=mix((21, 26, 46), acc, 0.25), outline=acc, width=2)
+        d.text((box[2] - 30 - tw / 2, box[1] + 31), tag, font=font(MONOB, 28), fill=acc, anchor="mm")
     return (box[0] + 40, box[1] + 62 + 30, box[2] - 40, box[3] - 28)
 
 
@@ -328,7 +328,7 @@ def scene_chat(sc, ctx, bg):
     msgs = sc["msgs"][:3]
     cw = cb[2] - cb[0]
     avail = cb[3] - cb[1] - 10
-    size = 52
+    size = 60
     while True:
         f = font(MONO, size)
         lay = []
@@ -349,7 +349,8 @@ def scene_chat(sc, ctx, bg):
         if len(ls) > 1:
             bw = cw * 0.72
         x0 = cb[2] - bw if user else cb[0] + 66
-        items.append((m, ls, bh, (x0, y, x0 + bw, y + bh), user, 0.45 + i * seg, 0.45 + i * seg + seg * (0.55 if user else 0.8)))
+        a0 = 0.0 if i == 0 else 0.45 + i * seg                 # first bubble is already on screen at the cut
+        items.append((m, ls, bh, (x0, y, x0 + bw, y + bh), user, a0, 0.45 + i * seg + seg * (0.55 if user else 0.8)))
         y += bh + 28
         for k in range(0, sum(len(t[0]) + 1 for l2 in ls for t in l2), 4):
             ctx.events.append((0.45 + i * seg + 0.2 + k / max(sum(len(t[0]) + 1 for l2 in ls for t in l2), 1) * seg * 0.6, "tick" if user else "tick"))
@@ -368,7 +369,7 @@ def scene_chat(sc, ctx, bg):
             else:
                 rrect(d, bb, 26, fill=(26, 33, 58, 255), outline=(52, 62, 98, 255), width=2)
                 d.ellipse((bb[0] - 58, bb[1] + 4, bb[0] - 10, bb[1] + 52), fill=MINT)
-                d.text((bb[0] - 34, bb[1] + 28), "AI", font=font(HEADB, 20), fill=(8, 20, 20), anchor="mm")
+                d.text((bb[0] - 34, bb[1] + 28), "AI", font=font(HEADB, 24), fill=(8, 20, 20), anchor="mm")
                 fg, ac = INK, MINT
             think = (not user) and t < a + 0.7
             if think:
@@ -378,7 +379,10 @@ def scene_chat(sc, ctx, bg):
                 continue
             ta = a + (0.7 if not user else 0.1)
             tot = sum(len(tk[0]) for ln in ls for tk in ln)
-            cnt = int(tot * prog(t, ta, b))
+            pr = prog(t, ta, b)
+            if user:                                           # user bubble never opens as an empty slab: 30% already typed
+                pr = 0.3 + 0.7 * pr
+            cnt = int(tot * pr)
             used = 0
             for li, ln in enumerate(ls):
                 x = bb[0] + 28
@@ -401,7 +405,7 @@ def scene_flow(sc, ctx, bg):
     per = math.ceil(n / rows)
     gw = W - 2 * MX
     nw = min(380, (gw - (per - 1) * 90) / per)
-    nh = 330
+    nh = 400
     pos = []
     for i in range(n):
         r, c = divmod(i, per)
@@ -449,11 +453,11 @@ def scene_flow(sc, ctx, bg):
             if e > 0.9:
                 d.ellipse((b[0] + 22, b[1] + 22, b[0] + 74, b[1] + 74), fill=ctx.acc)
                 d.text((b[0] + 48, b[1] + 48), str(i + 1), font=font(HEADB, 28), fill=(255, 255, 255), anchor="mm")
-                f, ls, lh = fit_rich(nd["label"], HEADB, 56, 28, nw - 50, 130, 1.15)
+                f, ls, lh = fit_rich(nd["label"], HEADB, 72, 32, nw - 50, 150, 1.15)
                 th = len(ls) * lh
-                draw_rich(d, cx, cy - th / 2 + 14, ls, f, lh, INK, MINT, "m")
+                draw_rich(d, cx, cy - th / 2 + 4, ls, f, lh, INK, MINT, "m")
                 if nd.get("sub"):
-                    d.text((cx, b[3] - 44), nd["sub"], font=font(MONO, 28), fill=MUTED, anchor="mm")
+                    d.text((cx, b[3] - 44), nd["sub"], font=font(MONO, 38), fill=MUTED, anchor="mm")
     return base, frame, (0.3, 0.0)
 
 
@@ -474,21 +478,28 @@ def scene_compare(sc, ctx, bg):
         d.text((b[0] + 48, b[1] + 52), p["label"], font=font(MONOB, 28), fill=col, anchor="lm")
         panels.append((b, col, p))
     ctx.events += [(0.4, "pop"), (0.7, "pop"), (min(ctx.d - 0.6, 1.6), "impact")]
-    mx = max(float(L["value"]), float(R["value"]), 1)
+    mx = max(float(L.get("value") or 0), float(R.get("value") or 0), 1)
 
     def frame(t, im):
         d = ImageDraw.Draw(im)
         for i, (b, col, p) in enumerate(panels):
             e = prog(t, 0.4 + i * 0.3, 1.6 + i * 0.3)
-            val = float(p["value"]) * e
-            txt = f"{val:.0f}" if float(p["value"]) >= 10 or float(p["value"]) == int(float(p["value"])) else f"{val:.1f}"
-            d.text(((b[0] + b[2]) / 2, b[1] + 175), txt, font=font("Anton-Regular.ttf", 170), fill=col, anchor="mm")
-            d.text(((b[0] + b[2]) / 2, b[1] + 280), p.get("unit", "").upper(), font=font(HEAD, 44), fill=INK, anchor="mm")
-            bx0, bx1, by = b[0] + 50, b[2] - 50, b[1] + 335
-            rrect(d, (bx0, by, bx1, by + 22), 11, fill=(34, 42, 72, 255))
-            wv = (bx1 - bx0) * float(p["value"]) / mx * e
-            if wv > 22:
-                rrect(d, (bx0, by, bx0 + wv, by + 22), 11, fill=col + (255,))
+            has_val = p.get("value") is not None      # no value -> no big number / bar, the unit line becomes the headline
+            if has_val:
+                val = float(p["value"]) * e
+                txt = f"{val:.0f}" if float(p["value"]) >= 10 or float(p["value"]) == int(float(p["value"])) else f"{val:.1f}"
+                d.text(((b[0] + b[2]) / 2, b[1] + 175), txt, font=font("Anton-Regular.ttf", 170), fill=col, anchor="mm")
+                d.text(((b[0] + b[2]) / 2, b[1] + 280), p.get("unit", "").upper(), font=font(HEAD, 44), fill=INK, anchor="mm")
+                bx0, bx1, by = b[0] + 50, b[2] - 50, b[1] + 335
+                rrect(d, (bx0, by, bx1, by + 22), 11, fill=(34, 42, 72, 255))
+                wv = (bx1 - bx0) * float(p["value"]) / mx * e
+                if wv > 22:
+                    rrect(d, (bx0, by, bx0 + wv, by + 22), 11, fill=col + (255,))
+            else:
+                a0 = prog(t, 0.4 + i * 0.3, 0.9 + i * 0.3)
+                d.text(((b[0] + b[2]) / 2, b[1] + 165), p.get("unit", "").upper(), font=font("Anton-Regular.ttf", 74), fill=mix((16, 21, 40), col, a0), anchor="mm")
+                bx0, bx1, by = b[0] + 50, b[2] - 50, b[1] + 225
+                rrect(d, (bx0, by, bx0 + (bx1 - bx0) * a0, by + 8), 4, fill=col + (255,))
             items = p.get("items", [])[:3]
             iy = by + 52
             for k, it in enumerate(items):
@@ -683,16 +694,16 @@ def render_scene(sc, prof, idx, chap, d, out: Path, nframes, trans=None):
     z0, z1 = (1.0, 1.07) if idx % 2 == 0 else (1.07, 1.0)      # camera push-in / pull-out, alternating
     side = 1 if idx % 3 else -1
     cmd = [core.FF, "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", FPS, "-i", "-",
-           "-vf", f"{prof['grade']}{core._fade(trans)},format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
+           "-vf", f"{prof['grade']}{(',fade=t=in:st=0:d=0.06' if trans == 'dip' else core._fade(trans))},format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
            "-pix_fmt", "yuv420p", "-threads", "3", out]
     p = subprocess.Popen([str(c) for c in cmd], stdin=subprocess.PIPE, stderr=subprocess.PIPE)
     try:
         for i in range(nframes):
             t = i / FPS
             im = base.copy()
-            frame(t, im)
+            frame(t + 0.5, im)                                     # animations start 0.25 s in: no empty first frames
             if t < 0.12:                                           # short fade-up, never near-empty
-                im = Image.blend(bg4, im, 0.8 + 0.2 * ease(t / 0.12))
+                im = Image.blend(bg4, im, 0.92 + 0.08 * ease(t / 0.12))
             ph = t * 0.35 + idx
             im.alpha_composite(blob, (int(W * (0.05 + 0.3 * (0.5 + 0.5 * math.sin(ph)))) - 350, int(H * (0.3 + 0.2 * math.cos(ph * 0.8))) - 450))
             im.alpha_composite(blob2, (int(W * (0.7 - 0.2 * (0.5 + 0.5 * math.sin(ph * 0.9)))) - 300, int(H * (0.7 + 0.15 * math.sin(ph * 0.7))) - 500))

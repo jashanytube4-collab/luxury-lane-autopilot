@@ -123,6 +123,9 @@ def main(argv: list[str]) -> int:
     if not ids and "--all" not in argv and not check:
         print("give the new video's id (older videos are left alone on purpose); --all scans every long video")
         return 2
+    if not ids and not long_ids(1):
+        print("could not read the video list (wrong Studio channel or signed out): NOT 'all on', nothing checked")
+        return 1
     ids = ids or videos_with_ads_off()
     if not ids:
         print("every long video already has ads on")
@@ -134,6 +137,7 @@ def main(argv: list[str]) -> int:
     with sync_playwright() as p:
         ctx, page = st._open(p)
         try:
+            st.ensure_luxury(page)
             for vid in ids:
                 try:
                     res = turn_on(page, vid, "--rate-none" in argv)

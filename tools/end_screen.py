@@ -129,6 +129,7 @@ def run(ids: list[str]) -> dict[str, str]:
         ctx, page = st._open(p)
         page.set_default_timeout(60000)
         try:
+            st.ensure_luxury(page)
             for vid in ids:
                 try:
                     res = add(page, vid)

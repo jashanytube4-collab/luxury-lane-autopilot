@@ -13,6 +13,7 @@ Never opens a window on the owner's screen.
 """
 from __future__ import annotations
 
+import os
 import re
 import sys
 from pathlib import Path
@@ -45,7 +46,35 @@ def _open(p):
     return ctx, page
 
 
+LUXURY_NAME = "The Luxury Lane"
+_ensured = False
+
+
+def ensure_luxury(page) -> None:
+    """Studio remembers ONE active channel per login, and the channel-setup tools of the other channels move it
+    (root cause of 'ads must be switched on by hand', 2026-12-01: Studio sat on 'Manhunt Files', so the Luxury video
+    list was empty and ads_on/end_screen silently did nothing). Call before reading/changing anything of Luxury Lane."""
+    global _ensured
+    if _ensured:
+        return
+    page.goto("https://studio.youtube.com/channel/UC/videos/upload", wait_until="domcontentloaded", timeout=60000)
+    page.wait_for_timeout(8000)
+    txt = page.locator("body").inner_text()
+    m = re.search(r"Your channel\s*\n\s*([^\n]+)", txt)
+    name = m.group(1).strip() if m else ""
+    if name and name != LUXURY_NAME:
+        page.goto("https://www.youtube.com/channel_switcher?next=%2Faccount&feature=settings", wait_until="domcontentloaded")
+        page.wait_for_timeout(7000)
+        page.get_by_text(LUXURY_NAME).first.click()
+        page.wait_for_timeout(7000)
+        page.goto("https://studio.youtube.com/channel/UC/videos/upload", wait_until="domcontentloaded", timeout=60000)
+        page.wait_for_timeout(8000)
+    _ensured = True
+
+
 def _go(page, url: str, wait: int = 8000) -> None:
+    if "/channel/UC/" in url and not os.environ.get("STUDIO_KEEP_CHANNEL"):
+        ensure_luxury(page)
     page.goto(url, wait_until="domcontentloaded", timeout=60000)
     page.wait_for_timeout(wait)
     if "accounts.google.com" in page.url:

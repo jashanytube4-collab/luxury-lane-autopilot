@@ -142,7 +142,8 @@ def ImageChops_multiply_vignette(im):
     return Image.composite(im, black, v.point(lambda x: 90 + int(x * 0.65)))
 
 
-def make_thumb(channel, text, query, out=None, photo=None):
+def make_thumb(channel, text, query, out=None, photo=None, prefer=None, layout=None):
+    """prefer = search-result id (e.g. 'wm75534458') a human picked after looking; tried first, credit kept."""
     colour = channel_colour(channel)
     tdir = ROOT / "factory" / "thumbs" / channel
     tdir.mkdir(parents=True, exist_ok=True)
@@ -155,7 +156,14 @@ def make_thumb(channel, text, query, out=None, photo=None):
     if not pics:
         raise RuntimeError(f"no free photo found for '{query}'")
     cands = [p for p in pics if p["id"] not in seen_p] or pics
+    if prefer:
+        pick = [p for p in pics if p["id"] == prefer]
+        if not pick:
+            raise RuntimeError(f"preferred photo {prefer} not in results for '{query}'")
+        cands = pick
     layouts = [l for l in LAYOUTS if l not in seen_l] + [l for l in LAYOUTS if l in seen_l]
+    if layout:                                   # picked after looking (subject must stay visible)
+        layouts = [layout]
     best = None
     for p in cands:
         for lay in layouts:

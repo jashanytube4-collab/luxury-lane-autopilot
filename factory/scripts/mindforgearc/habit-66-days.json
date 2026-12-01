@@ -1,0 +1,214 @@
+{
+ "channel": "mindforgearc",
+ "slug": "habit-66-days",
+ "title": "Everyone Says 21 Days. The Real Study Says Something Different",
+ "description": "Where the 21 day habit idea came from, what a University College London study actually measured, and four rules that follow from it. Sources: Maltz, Psycho-Cybernetics (1960); Lally et al., European Journal of Social Psychology, 2009.",
+ "tags": [
+  "habits",
+  "psychology",
+  "self improvement",
+  "discipline",
+  "motivation"
+ ],
+ "thumb": {
+  "text": "NOT 21 DAYS",
+  "query": "glass of water morning",
+  "photo": "wm200054169"
+ },
+ "sources": [
+  "Lally, van Jaarsveld, Potts, Wardle (2009) 'How are habits formed', European Journal of Social Psychology 40(6): 96 volunteers, median 66 days to plateau, range 18 to 254 days",
+  "Maxwell Maltz, Psycho-Cybernetics (1960): 'a minimum of about 21 days' for patients to adjust to a new face"
+ ],
+ "beats": [
+  {
+   "text": "You have heard it a hundred times. It takes twenty one days to build a habit. And if you have ever failed at day nine, you probably blamed yourself.",
+   "scene": {
+    "kind": "slam",
+    "text": "21 DAYS. *REALLY?*",
+    "pose": "stand",
+    "side": "r"
+   }
+  },
+  {
+   "text": "But where does that number come from? And what did the real research find? Stay to the end, because the last answer is the one that matters most.",
+   "scene": {
+    "kind": "hero",
+    "text": "Where did *21* come from?",
+    "pose": "think",
+    "side": "r",
+    "eye": true
+   }
+  },
+  {
+   "text": "It starts in nineteen sixty. A plastic surgeon named Maxwell Maltz noticed that his patients took about twenty one days to get used to a new face. He wrote that it takes a minimum of about twenty one days. Minimum. Then the word minimum quietly disappeared.",
+   "scene": [
+    {
+     "kind": "quote",
+     "text": "A *minimum* of about twenty one days.",
+     "by": "Maxwell Maltz, Psycho-Cybernetics",
+     "w": 1
+    },
+    {
+     "kind": "text",
+     "text": "The word *minimum* vanished",
+     "w": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Decades later, researchers at University College London decided to measure it properly. Ninety six volunteers each picked one small daily habit, like drinking a glass of water with lunch, or a short walk after breakfast.",
+   "scene": {
+    "kind": "hero",
+    "text": "*96* people. One small habit each.",
+    "pose": "walk",
+    "side": "l"
+   }
+  },
+  {
+   "text": "Every day for twelve weeks, they reported how automatic the habit felt. Not how motivated they were. How automatic. That is the real test of a habit, doing it without having to argue with yourself.",
+   "scene": {
+    "kind": "streak",
+    "days": 84,
+    "caption": "Twelve weeks of tracking"
+   }
+  },
+  {
+   "text": "So how long did it take? On average, about sixty six days. Not twenty one. And the range was huge. For one person it took eighteen days. For another, two hundred and fifty four.",
+   "scene": {
+    "kind": "slam",
+    "text": "*66* DAYS.",
+    "pose": "reach",
+    "side": "r"
+   }
+  },
+  {
+   "text": "Here is why that matters. If you believe the answer is twenty one, then day twenty two without an automatic feeling looks like proof that something is wrong with you. It is not. You are simply inside the normal range.",
+   "scene": {
+    "kind": "before_after",
+    "left": {
+     "label": "The myth",
+     "items": [
+      "21 days, done",
+      "Hard at day 30?",
+      "I must be weak"
+     ]
+    },
+    "right": {
+     "label": "The study",
+     "items": [
+      "About 66 days",
+      "18 to 254 days",
+      "Hard is normal"
+     ]
+    }
+   }
+  },
+  {
+   "text": "Rule one. Start smaller than feels useful. In the study, simple habits, like drinking water, became automatic faster than exercise did. The more effort a habit needs, the longer it takes. So shrink it until it is almost easy.",
+   "scene": [
+    {
+     "kind": "rule",
+     "n": 1,
+     "title": "Shrink *it*",
+     "sub": "Simple habits become automatic faster.",
+     "try": "Cut today's habit to two minutes.",
+     "w": 0.8
+    },
+    {
+     "kind": "hero",
+     "text": "Smaller *wins*",
+     "pose": "stand",
+     "pose2": "walk",
+     "side": "r"
+    }
+   ]
+  },
+  {
+   "text": "Rule two. Attach it to something you already do. The volunteers linked their habit to a daily event, like lunch or breakfast. A cue that already exists saves your brain from having to remember.",
+   "scene": [
+    {
+     "kind": "rule",
+     "n": 2,
+     "title": "Use an *anchor*",
+     "sub": "Link it to something you already do daily.",
+     "try": "After I pour coffee, I will ...",
+     "w": 0.8
+    },
+    {
+     "kind": "loop",
+     "title": "Anchor loop",
+     "nodes": [
+      {
+       "label": "Anchor",
+       "sub": "pour coffee"
+      },
+      {
+       "label": "Habit",
+       "sub": "two minutes"
+      },
+      {
+       "label": "Reward",
+       "sub": "tick the box"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Rule three. Do not panic when you miss a day. The researchers found that missing a single opportunity did not seriously harm the habit. What matters is the pattern over weeks, not a perfect streak.",
+   "scene": [
+    {
+     "kind": "rule",
+     "n": 3,
+     "title": "One miss is *fine*",
+     "sub": "A single missed day did not derail habit formation.",
+     "try": "Plan your comeback day in advance.",
+     "w": 0.8
+    },
+    {
+     "kind": "quote",
+     "text": "Never miss *twice*.",
+     "by": "A simple rule of thumb"
+    }
+   ]
+  },
+  {
+   "text": "Rule four. Measure automatic, not perfect. Ask yourself each week, did this feel a bit easier than last week? That is the signal the study tracked, and it is more honest than a streak counter.",
+   "scene": [
+    {
+     "kind": "rule",
+     "n": 4,
+     "title": "Track the *feeling*",
+     "sub": "Ask: did it feel easier than last week?",
+     "try": "Rate it one to ten every Sunday.",
+     "w": 0.8
+    },
+    {
+     "kind": "brain",
+     "text": "Less effort means a *habit* is forming",
+     "labels": [
+      "Effort",
+      "Repeat",
+      "Automatic"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So here is the answer I promised. The question is not how long until a habit is built. The question is whether you will still be showing up on day forty, when the novelty is gone and nobody is clapping.",
+   "scene": {
+    "kind": "slam",
+    "text": "SHOW UP ON *DAY FORTY*.",
+    "pose": "up",
+    "side": "r"
+   }
+  },
+  {
+   "text": "Remember, the average was sixty six days, but your number is yours. Start small, anchor it, forgive one miss, and watch for the feeling of easy. If this helped, subscribe, and tell me in the comments which rule you will try first.",
+   "scene": {
+    "kind": "text",
+    "text": "Start *small*. Stay *long*."
+   }
+  }
+ ]
+}

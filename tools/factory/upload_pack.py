@@ -70,10 +70,20 @@ def _chapters(pack):
     return res
 
 
+STOP = set("the a an and or of to in on at for with from by is are was were be been that this these those it its "
+           "only make makes made why how what who when where which says say real really something different "
+           "everyone nobody never ever just than then into your you they their them our away days happened went "
+           "feared true story behind years most country last found took turned million minutes fixes hunted aimed "
+           "carries fifth world's almost lost changed could would after before inside".split())
+
+
 def _tags(pack, prof):
+    """Pack tags first (topic words a viewer searches), then title keywords without filler words, then channel."""
+    own = [t.strip().lower() for t in (pack.get("tags") or pack.get("keywords") or []) if t.strip()]
     words = re.findall(r"[A-Za-z][A-Za-z']+", pack["title"])
-    base = [w.lower() for w in words if len(w) > 3][:8]
-    return list(dict.fromkeys(base + [prof.get("name", "").lower(), pack["channel"]]))[:15]
+    base = [w.lower() for w in words if len(w) > 3 and w.lower() not in STOP
+            and not any(w.lower() in t or t in w.lower() for t in own)][:6]   # no repeats of pack tags
+    return list(dict.fromkeys(own + base + [prof.get("name", "").lower(), pack["channel"]]))[:15]
 
 
 def stage(channel, slug):
@@ -93,11 +103,14 @@ def stage(channel, slug):
         problems.append(f"title {len(title)} chars (max 100)")
     th = pack.get("thumb", {})
     thumb = dest / "thumb.jpg"
+    old = json.loads((dest / "meta.json").read_text(encoding="utf-8")) if (dest / "meta.json").exists() else {}
+    reviewed = bool(old.get("thumbnail_reviewed")) and thumb.exists()   # a new thumb needs a new look
     if not thumb.exists():
         try:
             from tools.factory.thumb import make_thumb
             make_thumb(channel, th.get("words") or th.get("text") or title.split(":")[0],   # packs use words/face_q (docu)
-                       th.get("face_q") or th.get("query") or title, str(thumb))            # or text/query (engines)
+                       th.get("face_q") or th.get("query") or title, str(thumb),          # or text/query (engines)
+                       prefer=th.get("photo"), layout=th.get("layout"))                                           # optional picked photo id
         except Exception as e:  # noqa: BLE001
             problems.append(f"thumbnail failed: {str(e)[:120]}")
     hook = pack["beats"][0]["text"]
@@ -127,7 +140,7 @@ def stage(channel, slug):
                 thumbnail=str(thumb) if thumb.exists() else None, video=str(final),
                 channel_id=prof.get("channel_id"), account=prof.get("account"), visibility="private",
                 made_for_kids=False, altered_content="synthetic voice (disclose in Studio: realistic altered/synthetic = yes for voice)",
-                problems=problems, ready=not problems, thumbnail_reviewed=False)
+                problems=problems, ready=not problems, thumbnail_reviewed=reviewed)
     (dest / "meta.json").write_text(json.dumps(meta, indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"{channel}/{slug}: {'READY' if not problems else 'PROBLEMS: ' + '; '.join(problems)}")
     return meta

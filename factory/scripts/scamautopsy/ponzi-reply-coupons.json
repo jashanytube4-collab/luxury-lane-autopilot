@@ -1,0 +1,743 @@
+{
+ "channel": "scamautopsy",
+ "slug": "ponzi-reply-coupons",
+ "title": "How Charles Ponzi Turned Postage Stamps Into $15 Million In 8 Months",
+ "thumb": {
+  "strip": "AUTOPSY",
+  "words": "THE COUPON",
+  "face_q": "Charles Ponzi"
+ },
+ "sources": [
+  "Smithsonian Magazine and National Archives (NARA) history notes on Charles Ponzi; US v. Ponzi (1920) federal mail fraud case; Boston Post series July 1920 (LoC / Boston Public Library holdings).",
+  "Wikipedia 'Charles Ponzi' / 'International reply coupon' / 'Securities Exchange Company': IRC created by the Universal Postal Union 1906; Ponzi founded the Securities Exchange Company Dec 1919; promised 50% in 45 days; Clarence Barron (Barron's) calculated about 160 million coupons would be needed vs about 27,000 in circulation; Hanover Trust Bank collapse; federal arrest Aug 1920; 5-year federal sentence; deported to Italy 1934; died Rio de Janeiro 1949.",
+  "Hedged in script: total taken ('about $15 million'), number of investors ('tens of thousands'), exact dates, Ponzi's death in poverty. No victim faces. Footage/photos: LoC and Wikimedia Commons PD photos of Boston 1920, archive.org 1920s Boston/street/bank films."
+ ],
+ "beats": [
+  {
+   "text": "Boston, July 1920. On School Street, a line of people stretches out of the door and down the pavement.",
+   "v": [
+    {
+     "t": "video",
+     "q": "Boston 1920 street film",
+     "alt": "1920s American city street film"
+    },
+    {
+     "t": "big",
+     "big": "BOSTON",
+     "small": "July 1920"
+    }
+   ]
+  },
+  {
+   "text": "There are clerks, factory workers, policemen, widows. Many of them are holding cash, savings of a lifetime, in their hands.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Boston 1920 crowd",
+     "alt": "1920s crowd waiting line"
+    },
+    {
+     "t": "card",
+     "text": "A LINE OF SAVERS"
+    }
+   ]
+  },
+  {
+   "text": "They are all waiting to see one man. A small, smiling man in a straw hat and a white suit, with a cane.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Charles Ponzi",
+     "alt": "Charles Ponzi 1920"
+    },
+    {
+     "t": "card",
+     "text": "ONE MAN"
+    }
+   ]
+  },
+  {
+   "text": "His name is Charles Ponzi. And he has promised that, in just forty five days, their money will grow by fifty percent.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Charles Ponzi",
+     "alt": "Ponzi Securities Exchange Company"
+    },
+    {
+     "t": "big",
+     "big": "50%",
+     "small": "in 45 days"
+    }
+   ]
+  },
+  {
+   "text": "And the strange thing is, for a while, it works.",
+   "v": [
+    {
+     "t": "video",
+     "q": "1920s bank teller money",
+     "alt": "bank teller vintage"
+    },
+    {
+     "t": "card",
+     "text": "IT WORKS"
+    }
+   ]
+  },
+  {
+   "text": "This is the story of the scam that gave a name to every scam like it. And it begins with something small. A piece of paper you could buy at the post office.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "international reply coupon",
+     "alt": "international reply coupon 1920"
+    },
+    {
+     "t": "card",
+     "text": "A SMALL PIECE OF PAPER"
+    }
+   ]
+  },
+  {
+   "text": "Autopsy of a con. Step one. The idea.",
+   "v": [
+    {
+     "t": "card",
+     "text": "STEP 1: THE IDEA"
+    }
+   ]
+  },
+  {
+   "text": "In 1906, countries agreed on a system called the international reply coupon.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Universal Postal Union Bern",
+     "alt": "Universal Postal Union 1906"
+    },
+    {
+     "t": "card",
+     "text": "THE REPLY COUPON"
+    }
+   ]
+  },
+  {
+   "text": "Here is how it worked. You wanted a reply from someone overseas. You sent a coupon in your letter. They could trade it at their local post office for stamps to send the answer back.",
+   "v": [
+    {
+     "t": "video",
+     "q": "vintage postal letters",
+     "alt": "1920s post office"
+    },
+    {
+     "t": "list",
+     "title": "HOW IT WORKED",
+     "lines": [
+      "buy a coupon at home",
+      "mail it overseas",
+      "swap it for stamps"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The coupon cost the same everywhere, in each country's own money. And that was the problem.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "postage stamps 1920",
+     "alt": "1920s postage stamps"
+    },
+    {
+     "t": "card",
+     "text": "THE SAME PRICE EVERYWHERE"
+    }
+   ]
+  },
+  {
+   "text": "After the First World War, some currencies, like the Italian lira, collapsed in value.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Italian lira 1920",
+     "alt": "Italy 1920 lira banknote"
+    },
+    {
+     "t": "card",
+     "text": "THE LIRA FALLS"
+    }
+   ]
+  },
+  {
+   "text": "A coupon in Italy cost very little. But it could still be swapped for stamps in the United States, which were worth much more.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Italy post office 1920",
+     "alt": "Italy 1920 street"
+    },
+    {
+     "t": "card",
+     "text": "A GAP"
+    }
+   ]
+  },
+  {
+   "text": "So, on paper, there was a profit in buying cheap coupons abroad and cashing them for stamps in America.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "postage stamps 1920",
+     "alt": "American postage stamps 1920"
+    },
+    {
+     "t": "card",
+     "text": "A REAL GAP"
+    }
+   ]
+  },
+  {
+   "text": "Ponzi did not invent that. It was real. And that is why it worked as a story.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Charles Ponzi",
+     "alt": "Ponzi 1920"
+    },
+    {
+     "t": "card",
+     "text": "THE TRUE PART"
+    }
+   ]
+  },
+  {
+   "text": "There was only one problem. It could never be done on a large scale.",
+   "v": [
+    {
+     "t": "video",
+     "q": "post office sorting mail 1920s",
+     "alt": "1920s post office clerks"
+    },
+    {
+     "t": "card",
+     "text": "THE CATCH"
+    }
+   ]
+  },
+  {
+   "text": "Because the paperwork was slow. The stamps could not be traded back into cash easily. And every coupon had to be bought, shipped, counted and exchanged by hand.",
+   "v": [
+    {
+     "t": "video",
+     "q": "post office clerks vintage",
+     "alt": "1920s mailroom"
+    },
+    {
+     "t": "list",
+     "title": "THE PROBLEM",
+     "lines": [
+      "coupons shipped one by one",
+      "exchanged by hand",
+      "stamps hard to sell"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Ponzi knew that. But he told his investors a different story.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Charles Ponzi",
+     "alt": "Ponzi smiling 1920"
+    },
+    {
+     "t": "card",
+     "text": "A DIFFERENT STORY"
+    }
+   ]
+  },
+  {
+   "text": "Step two. The pitch.",
+   "v": [
+    {
+     "t": "card",
+     "text": "STEP 2: THE PITCH"
+    }
+   ]
+  },
+  {
+   "text": "In December 1919, he opens an office, with a name that sounds solid. The Securities Exchange Company.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Boston financial district 1920",
+     "alt": "Boston School Street 1920"
+    },
+    {
+     "t": "big",
+     "big": "DEC 1919",
+     "small": "Securities Exchange Co."
+    }
+   ]
+  },
+  {
+   "text": "He tells people a simple thing. Give me a hundred dollars. In forty five days, I will give you back a hundred and fifty.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Charles Ponzi office",
+     "alt": "Ponzi Securities Exchange Company"
+    },
+    {
+     "t": "card",
+     "text": "$100 BECOMES $150"
+    }
+   ]
+  },
+  {
+   "text": "It sounds too good to be true. So he gives them something to hold on to. A promissory note, and a story about a secret way of using the coupons.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "promissory note 1920",
+     "alt": "1920 promissory note"
+    },
+    {
+     "t": "card",
+     "text": "A SECRET METHOD"
+    }
+   ]
+  },
+  {
+   "text": "He does not explain more. He says it is private. And those who ask for details, he tells to trust him.",
+   "v": [
+    {
+     "t": "video",
+     "q": "1920s office men suits",
+     "alt": "1920s businessmen meeting"
+    },
+    {
+     "t": "card",
+     "text": "\"TRUST ME\""
+    }
+   ]
+  },
+  {
+   "text": "Red flag number one. A guaranteed return, much higher than any bank or any honest business could pay.",
+   "v": [
+    {
+     "t": "big",
+     "big": "50%",
+     "small": "in 45 days"
+    },
+    {
+     "t": "card",
+     "text": "RED FLAG 1: IMPOSSIBLE RETURNS"
+    }
+   ]
+  },
+  {
+   "text": "Step three. The first payout.",
+   "v": [
+    {
+     "t": "card",
+     "text": "STEP 3: THE FIRST PAYOUT"
+    }
+   ]
+  },
+  {
+   "text": "The first investors do get paid. On time. In full.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "1920s bank teller",
+     "alt": "1920s banknotes cash"
+    },
+    {
+     "t": "card",
+     "text": "PAID ON TIME"
+    }
+   ]
+  },
+  {
+   "text": "And they tell their neighbours. They tell their cousins. They tell their church.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "1920s family street Boston",
+     "alt": "1920s neighborhood Boston"
+    },
+    {
+     "t": "card",
+     "text": "THEY TELL EVERYONE"
+    }
+   ]
+  },
+  {
+   "text": "Many of them put in their winnings again, and a lot more.",
+   "v": [
+    {
+     "t": "video",
+     "q": "1920s men counting money",
+     "alt": "counting money vintage"
+    },
+    {
+     "t": "card",
+     "text": "GOING BACK IN"
+    }
+   ]
+  },
+  {
+   "text": "But there is no profit machine. The money paying the old investors comes from the new ones.",
+   "v": [
+    {
+     "t": "list",
+     "title": "WHERE THE MONEY CAME FROM",
+     "lines": [
+      "investor one",
+      "paid by investor two",
+      "paid by investor three"
+     ]
+    },
+    {
+     "t": "card",
+     "text": "NEW MONEY PAYS OLD"
+    }
+   ]
+  },
+  {
+   "text": "That is what we now call a Ponzi scheme. And it needs one thing to survive. More and more new people, every week.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Charles Ponzi",
+     "alt": "Ponzi scheme 1920"
+    },
+    {
+     "t": "card",
+     "text": "NEEDS NEW MONEY"
+    }
+   ]
+  },
+  {
+   "text": "By the summer of 1920, he is bringing in huge sums every day. In total, about fifteen million dollars, from tens of thousands of people.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Boston 1920 bank",
+     "alt": "Boston bank 1920"
+    },
+    {
+     "t": "big",
+     "big": "$15 MILLION",
+     "small": "in about 8 months"
+    }
+   ]
+  },
+  {
+   "text": "He buys a big house. A chauffeured car. He becomes a celebrity. Boston's own financial genius.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Charles Ponzi car",
+     "alt": "1920 automobile"
+    },
+    {
+     "t": "card",
+     "text": "A BOSTON CELEBRITY"
+    }
+   ]
+  },
+  {
+   "text": "Step four. The questions.",
+   "v": [
+    {
+     "t": "card",
+     "text": "STEP 4: THE QUESTIONS"
+    }
+   ]
+  },
+  {
+   "text": "Then, in July, the Boston Post starts to ask where the money is really coming from.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Boston Post 1920",
+     "alt": "Boston Post newspaper"
+    },
+    {
+     "t": "card",
+     "text": "THE BOSTON POST"
+    }
+   ]
+  },
+  {
+   "text": "The paper hires an expert, a financial publisher named Clarence Barron. He does a simple calculation.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Clarence Barron",
+     "alt": "Clarence W. Barron"
+    },
+    {
+     "t": "card",
+     "text": "A SIMPLE SUM"
+    }
+   ]
+  },
+  {
+   "text": "To make the profit Ponzi promised, he would have to buy about a hundred and sixty million reply coupons.",
+   "v": [
+    {
+     "t": "big",
+     "big": "160 MILLION",
+     "small": "coupons needed"
+    }
+   ]
+  },
+  {
+   "text": "But at that time, the whole world only had about twenty seven thousand of them in circulation.",
+   "v": [
+    {
+     "t": "big",
+     "big": "27,000",
+     "small": "coupons in existence"
+    }
+   ]
+  },
+  {
+   "text": "The numbers did not even come close.",
+   "v": [
+    {
+     "t": "video",
+     "q": "1920s newspaper printing press",
+     "alt": "vintage newspaper press"
+    },
+    {
+     "t": "card",
+     "text": "IT DID NOT ADD UP"
+    }
+   ]
+  },
+  {
+   "text": "Red flag number two. A strategy that cannot work at the size it claims.",
+   "v": [
+    {
+     "t": "card",
+     "text": "RED FLAG 2: THE MATH FAILS"
+    }
+   ]
+  },
+  {
+   "text": "The Post publishes the story. And the next morning, the crowds outside Ponzi's office are even bigger.",
+   "v": [
+    {
+     "t": "video",
+     "q": "Boston 1920 street film",
+     "alt": "1920s crowd street"
+    },
+    {
+     "t": "card",
+     "text": "A RUN ON THE OFFICE"
+    }
+   ]
+  },
+  {
+   "text": "Step five. The collapse.",
+   "v": [
+    {
+     "t": "card",
+     "text": "STEP 5: THE COLLAPSE"
+    }
+   ]
+  },
+  {
+   "text": "Investors come to ask for their money back. For a few days, Ponzi pays out, with a smile, to anyone who asks.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Charles Ponzi smiling",
+     "alt": "Charles Ponzi 1920"
+    },
+    {
+     "t": "card",
+     "text": "PAYING EVERYONE"
+    }
+   ]
+  },
+  {
+   "text": "But the money is not there. In August, federal agents arrest him.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "United States Post Office Inspector 1920",
+     "alt": "Boston federal building 1920"
+    },
+    {
+     "t": "big",
+     "big": "AUGUST 1920",
+     "small": "arrested"
+    }
+   ]
+  },
+  {
+   "text": "The bank that held his money, Hanover Trust, collapses. Thousands of ordinary people lose their savings.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Hanover Trust Bank Boston",
+     "alt": "bank closed sign 1920s"
+    },
+    {
+     "t": "card",
+     "text": "THE BANK FAILS"
+    }
+   ]
+  },
+  {
+   "text": "Ponzi pleads guilty to mail fraud and serves years in prison.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Charles Ponzi mugshot",
+     "alt": "Charles Ponzi arrest"
+    },
+    {
+     "t": "card",
+     "text": "PRISON"
+    }
+   ]
+  },
+  {
+   "text": "Investors got back only a part of what they lost.",
+   "v": [
+    {
+     "t": "video",
+     "q": "1920s newspaper reading",
+     "alt": "vintage newspaper reading men"
+    },
+    {
+     "t": "card",
+     "text": "A FRACTION BACK"
+    }
+   ]
+  },
+  {
+   "text": "In the end, Ponzi was sent back to Italy. He later lived in Brazil, and died there in poverty.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Rio de Janeiro 1940s",
+     "alt": "Rio de Janeiro 1949"
+    },
+    {
+     "t": "card",
+     "text": "DIED POOR"
+    }
+   ]
+  },
+  {
+   "text": "Now the lessons. What the investors missed.",
+   "v": [
+    {
+     "t": "card",
+     "text": "THE AUTOPSY"
+    }
+   ]
+  },
+  {
+   "text": "A promise of high, steady returns, with no risk. A secret method no one can check. Early payouts that made people trust him.",
+   "v": [
+    {
+     "t": "list",
+     "title": "THE RED FLAGS",
+     "lines": [
+      "huge guaranteed return",
+      "a secret method",
+      "early payouts",
+      "no outside audit"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "He did not need a complicated trick. He needed people to want the story to be true.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Charles Ponzi",
+     "alt": "Charles Ponzi 1920"
+    },
+    {
+     "t": "card",
+     "text": "A STORY, NOT A PLAN"
+    }
+   ]
+  },
+  {
+   "text": "And it still works today. Every few years, someone finds the same fraud again, with new names, and new gadgets.",
+   "v": [
+    {
+     "t": "video",
+     "q": "modern city stock market",
+     "alt": "stock market screen"
+    },
+    {
+     "t": "card",
+     "text": "THE SAME SCAM"
+    }
+   ]
+  },
+  {
+   "text": "If an investment promises a fixed, huge return, and cannot explain exactly how, walk away.",
+   "v": [
+    {
+     "t": "video",
+     "q": "1920s bank teller money",
+     "alt": "bank teller vintage"
+    },
+    {
+     "t": "card",
+     "text": "WALK AWAY"
+    }
+   ]
+  },
+  {
+   "text": "Boston's smiling genius never found a way to make money from stamps. He found a way to make people believe in it.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Charles Ponzi",
+     "alt": "Charles Ponzi 1920"
+    },
+    {
+     "t": "card",
+     "text": "THE REAL PRODUCT"
+    }
+   ]
+  },
+  {
+   "text": "If you like seeing how scams really worked, subscribe. Next time, the man who sold the Eiffel Tower, twice.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Eiffel Tower 1925",
+     "alt": "Eiffel Tower Paris 1920s"
+    },
+    {
+     "t": "card",
+     "text": "SUBSCRIBE"
+    }
+   ]
+  }
+ ],
+ "tags": [
+  "charles ponzi",
+  "ponzi scheme",
+  "scam history",
+  "fraud",
+  "financial scams"
+ ]
+}

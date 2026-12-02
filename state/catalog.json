@@ -21622,41 +21622,8 @@
  "official film 0NWonDkskvo \" \"": {
   "last_short": "2026-12-02",
   "montage_used": 9,
-  "remix_exhausted": true,
-  "remix_ranges": [
-   [
-    324.04861947313253,
-    325.6640924112432
-   ],
-   [
-    62.12,
-    63.84
-   ],
-   [
-    159.80075677423108,
-    161.07663103866045
-   ],
-   [
-    171.04,
-    173.28
-   ],
-   [
-    276.87113024878107,
-    278.4355069936218
-   ],
-   [
-    5.505496035705015,
-    7.342881377309631
-   ],
-   [
-    73.60000000000001,
-    75.83999999999999
-   ],
-   [
-    34.72,
-    36.52
-   ]
-  ],
+  "remix_ranges": [],
+  "remix_reset": "2026-12-02",
   "shot_ranges": [
    [
     275.48,
@@ -21892,6 +21859,7 @@
   "video_len": 95
  },
  "official film BYvwVrbxVCU h.h. sheikh hamdan bin mohammed bin rashid al maktoum enjoyi": {
+  "montage_exhausted": true,
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
@@ -21908,7 +21876,7 @@
  },
  "official film C57H2NuvHzw official footage of sheikh hamdan": {
   "last_short": "2026-12-02",
-  "montage_used": 10,
+  "montage_used": 11,
   "remix_ranges": [
    [
     63.88270475622452,
@@ -21916,6 +21884,12 @@
    ]
   ],
   "remix_reset": "2026-12-02",
+  "shot_ranges": [
+   [
+    62.8,
+    66.56
+   ]
+  ],
   "video_len": 143
  },
  "official film D5ZOCEaVXCo ..": {
@@ -21957,7 +21931,7 @@
  },
  "official film EoswAtT6xc0 flydubai attack: 'highest degree of courage!' uae crown prin": {
   "last_short": "2026-12-02",
-  "montage_used": 5,
+  "montage_used": 6,
   "remix_exhausted": true,
   "remix_ranges": [
    [
@@ -21974,6 +21948,10 @@
    [
     118.07499999999999,
     123.07499999999999
+   ],
+   [
+    39.78,
+    44.78
    ]
   ],
   "video_exhausted": true,
@@ -21981,7 +21959,7 @@
  },
  "official film ErDSTdQP8_0 official footage of sheikh hamdan": {
   "last_short": "2026-12-02",
-  "montage_used": 8,
+  "montage_used": 9,
   "remix_exhausted": true,
   "remix_ranges": [
    [
@@ -22006,6 +21984,10 @@
    [
     63.93333333333334,
     68.93333333333334
+   ],
+   [
+    85.58666666666667,
+    88.11333333333333
    ]
   ],
   "video_len": 107
@@ -22181,7 +22163,7 @@
  },
  "official film MFmLhUDzoO4 uae honours indian captain smit machchhar for averting hijac": {
   "last_short": "2026-12-02",
-  "montage_used": 14,
+  "montage_used": 15,
   "remix_ranges": [
    [
     175.73223848378242,
@@ -22245,6 +22227,10 @@
    [
     140.04,
     144.32
+   ],
+   [
+    17.64,
+    21.919999999999998
    ]
   ],
   "video_len": 220
@@ -22503,6 +22489,7 @@
   "video_len": 4
  },
  "official film clip-inf-00 official footage of sheikh hamdan": {
+  "montage_exhausted": true,
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
@@ -22700,6 +22687,7 @@
  },
  "official film hCEhlGIG8QA \" \" \" \"": {
   "last_short": "2026-12-02",
+  "montage_exhausted": true,
   "montage_used": 3,
   "remix_exhausted": true,
   "remix_ranges": [
@@ -23124,6 +23112,7 @@
  },
  "official film xbVQCmsX0JU khaled bin mohamed bin zayed, hamdan bin mohammed receive de": {
   "last_short": "2026-12-02",
+  "montage_exhausted": true,
   "montage_used": 5,
   "remix_exhausted": true,
   "remix_ranges": [

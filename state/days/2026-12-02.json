@@ -191,8 +191,13 @@
   },
   {
    "at": "2026-12-02T20:50:12+04:00",
-   "status": "open",
-   "type": "short"
+   "event": "montage",
+   "kind": "montage",
+   "status": "scheduled",
+   "title": "The desert made him strong. 👑 #youtubeshorts #youtube #fazza",
+   "type": "short",
+   "video_id": "mYqECEwmo6w",
+   "voiced": true
   },
   {
    "at": "2026-12-02T21:00:00+04:00",
@@ -201,12 +206,12 @@
   },
   {
    "at": "2026-12-02T21:40:26+04:00",
-   "status": "open",
+   "status": "skipped",
    "type": "short"
   },
   {
    "at": "2026-12-02T22:30:55+04:00",
-   "status": "open",
+   "status": "skipped",
    "type": "short"
   },
   {
@@ -226,7 +231,7 @@
   },
   {
    "at": "2026-12-03T01:40:14+04:00",
-   "status": "skipped",
+   "status": "open",
    "type": "short"
   },
   {
@@ -246,7 +251,7 @@
   },
   {
    "at": "2026-12-03T04:47:31+04:00",
-   "status": "skipped",
+   "status": "open",
    "type": "short"
   },
   {

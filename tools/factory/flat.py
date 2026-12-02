@@ -625,7 +625,8 @@ def s_text(sc, ctx):
         for w in chunk.split():
             words.append((w, on))
         on = not on
-    f = font(MONT, 88)
+    sz = 150 if len(words) <= 2 else 88                    # one/two-word slam (pace_split variant) reads big
+    f = font(MONT, sz)
     lines, cur, wd = [], [], 0
     for w, o in words:
         l_ = f.getlength(w.upper() + " ")
@@ -640,22 +641,23 @@ def s_text(sc, ctx):
 
     def frame(t, im):
         if bg is not None:
-            blit(im, bg, W / 2 - bg.width / 2 + math.sin(t * .5) * 20, H * .5 - bg.height / 2, .2 * ease(prog(t, 0, .6)))
+            blit(im, bg, W / 2 - bg.width / 2 + math.sin(t * .5) * 20, H * .5 - bg.height / 2, .2 * (.5 + .5 * ease(prog(t, 0, .6))))
         else:
             dr = sc.get("dir", 1)
             for j in range(10):
                 fx = (W * ((j * .173 + ctx.idx * .07) % 1) - dr * t * (40 + j * 6)) % (W + 200) - 100
                 blit(im, fish, fx, H * (.12 + (j * .37) % .76) + math.sin(t + j) * 10, .28)
         k = 0
-        y = H * .42 - (len(lines) - 1) * 62
+        lh = sz * 124 // 88
+        y = H * .42 - (len(lines) - 1) * lh / 2
         for ln in lines:
             tot = sum(w[2] for w in ln)
             x = W / 2 - tot / 2
             for w, o, l_ in ln:
-                a = ease(prog(t, .15 + k * .12, .5 + k * .12))
-                T(im, w, x, y + (1 - a) * 24, 88, ctx.acc if o else INK, a, "l", MONT)
+                a = ease(prog(t, k * .1 - .12, .25 + k * .1))   # first word ~1/3 in on frame 0: no empty card opening a cut
+                T(im, w, x, y + (1 - a) * 24, sz, ctx.acc if o else INK, a, "l", MONT)
                 x += l_; k += 1
-            y += 124
+            y += lh
     return sc.get("depth", .45), ctx.idx, frame
 
 
@@ -676,7 +678,7 @@ def render_scene(sc, prof, idx, chap, d, out: Path, nframes, trans=None):
         for i in range(nframes):
             t = i / FPS
             im = backdrop(t, depth, seed)
-            frame(t, im)
+            frame(t + (.8 if idx == 0 else 0), im)            # video opens on a full picture, not an empty fade-in frame
             e = ease(t / max(d, .1))
             zz = z0 + (z1 - z0) * e
             cw_, ch_ = W / zz, H / zz
@@ -699,15 +701,52 @@ def auto_scene(b):
     return {"kind": "text", "text": " ".join(ws[:4]) or b["text"][:30]}
 
 
+def pace_split(sc, sd, pace):
+    """A one-idea card (text / big number) held longer than ~1.5x the channel pace (profile pace_max) -> 2-3 shots so the
+    picture changes every <= pace s (giant-squid render: 19 text cards held 7-11 s, text = 286 of 579 s, vs pace_max 4.5).
+    Variants re-stage the SAME words, never new ones: text -> its highlighted word(s) alone as a slam, then the full card
+    again; big -> number + caption as a text card. Animal / depth / direction are kept so the scene still reads as one.
+    Moving scenes (ocean, depth, pin, scale, bars, cards) stay whole."""
+    import re
+    kind = sc.get("kind")
+    if kind not in ("text", "big") or sd <= pace * 1.5:
+        return [sc]
+    keep = {k: sc[k] for k in ("animal", "depth", "dir") if k in sc}
+    if kind == "big":
+        cap = sc.get("caption", "").strip()
+        num = f"{sc.get('prefix', '')}{float(sc['big']):,.{sc.get('dec', 0)}f}{sc.get('suffix', '')}"
+        return [sc, dict(keep, kind="text", text=f"*{num}* {cap}".strip(), _var=True)] if cap else [sc]
+    txt = sc.get("text", "").strip()
+    starred = [s.strip(" .,;:!?") for s in re.findall(r"\*([^*]+)\*", txt)]
+    toks = [w.strip(".,;:!?\"'()*") for w in txt.split()]
+    keys = [s for s in starred if s] or [max(toks or ["NOW"], key=len)]
+    if keys[0].upper() == txt.replace("*", "").strip(" .,!?").upper():
+        return [sc]                                        # the card IS one word already: nothing to re-stage
+    n = min(int(math.ceil(sd / pace)), 3)
+    out = [sc]
+    for k in range(1, n):
+        if k == 1 or len(keys) > 1:
+            out.append(dict(keep, kind="text", text=f"*{keys[(k - 1) % len(keys)]}*", _var=True))
+        else:
+            out.append(dict(sc, _var=True))
+    return out
+
+
 def plan_shots(beats, timing, prof, work: Path, broll=()):
     shots, events, t = [], [], 0.0
     (work / "shots").mkdir(exist_ok=True)
     chap, since_flash = 0, 99
+    pace = float(prof.get("pace_max", 4.5))
     for bi, (b, tm) in enumerate(zip(beats, timing)):
         D = tm["dur"]
         scs = b.get("scene") or auto_scene(b)
         scs = scs if isinstance(scs, list) else [scs]
-        ws = [float(s.get("w", 1)) for s in scs]
+        ws0 = [float(s.get("w", 1)) for s in scs]
+        exp, ws = [], []
+        for sc0, w0 in zip(scs, ws0):
+            parts = pace_split(sc0, D * w0 / sum(ws0), pace)
+            exp += parts; ws += [w0 / len(parts)] * len(parts)
+        scs = exp
         mood = core.mood(b["text"])
         if bi > 0 and b.get("chapter", bi % 4 == 0):
             chap += 1

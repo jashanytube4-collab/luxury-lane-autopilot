@@ -2,7 +2,7 @@
  "channel": "abyssarchive",
  "slug": "giant-squid",
  "title": "The Sea Monster Nobody Could Film Alive",
- "description": "How the kraken legend turned into a real animal, and how scientists finally filmed a living giant squid in the deep with dim red light and a glowing lure.\n\nSources: Smithsonian Ocean (giant squid); Kubodera & Mori, Proceedings of the Royal Society B (first photos of a live giant squid in the wild); Nilsson et al., Current Biology (giant eyes and sperm whales); Winkelmann et al., Proceedings of the Royal Society B (one global species); NOAA Ocean Exploration (Gulf of Mexico footage); Schmidt Ocean Institute (colossal squid on film). All animal art is drawn procedurally; nothing to credit.",
+ "description": "How the kraken legend turned into a real animal, and how scientists finally filmed a living giant squid in the deep with dim red light and a glowing lure.\n\nSources: Smithsonian Ocean (giant squid); Kubodera & Mori, Proceedings of the Royal Society B (first photos of a live giant squid in the wild); Nilsson et al., Current Biology (giant eyes and sperm whales); Winkelmann et al., Proceedings of the Royal Society B (one global species); NOAA Ocean Exploration (Gulf of Mexico footage); Schmidt Ocean Institute (colossal squid on film). All animal art is drawn procedurally; nothing to credit.\n\nSubscribe to Abyss Archive, and we will keep looking.",
  "tags": [
   "giant squid",
   "kraken",
@@ -1122,6 +1122,16 @@
     {
      "kind": "text",
      "text": "What else is *down there*?",
+     "depth": 1.0
+    }
+   ]
+  },
+  {
+   "text": "Subscribe to Abyss Archive, and we will keep looking.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Subscribe to *Abyss Archive*",
      "depth": 1.0
     }
    ]

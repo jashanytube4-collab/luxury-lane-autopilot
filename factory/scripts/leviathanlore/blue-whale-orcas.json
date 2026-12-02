@@ -2,7 +2,7 @@
  "channel": "leviathanlore",
  "slug": "blue-whale-orcas",
  "title": "The Only Animals That Dare Hunt A Blue Whale",
- "description": "Orcas killing the largest animal that has ever lived: the first recorded kills of blue whales off Bremer Bay, Western Australia, why scientists doubted it for so long, and what whaling has to do with it.\n\nSources: Totterdell et al., Marine Mammal Science ('The first three records of killer whales (Orcinus orca) killing and eating blue whales (Balaenoptera musculus)'); Tarpy, National Geographic (killer whale attack off Baja California); Ford & Reeves, Mammal Review ('Fight or flight: antipredator strategies of baleen whales'); Pitman et al., Marine Mammal Science (humpback whales interfering with killer whale attacks); NOAA Fisheries (blue whale, killer whale); Branch et al. (Southern Hemisphere blue whale catches). All animal art is drawn procedurally; nothing to credit.",
+ "description": "Orcas killing the largest animal that has ever lived: the first recorded kills of blue whales off Bremer Bay, Western Australia, why scientists doubted it for so long, and what whaling has to do with it.\n\nSources: Totterdell et al., Marine Mammal Science ('The first three records of killer whales (Orcinus orca) killing and eating blue whales (Balaenoptera musculus)'); Tarpy, National Geographic (killer whale attack off Baja California); Ford & Reeves, Mammal Review ('Fight or flight: antipredator strategies of baleen whales'); Pitman et al., Marine Mammal Science (humpback whales interfering with killer whale attacks); NOAA Fisheries (blue whale, killer whale); Branch et al. (Southern Hemisphere blue whale catches). All animal art is drawn procedurally; nothing to credit.\n\nSubscribe to Leviathan Lore for the next great hunt.",
  "tags": [
   "blue whale",
   "orca",
@@ -1086,6 +1086,17 @@
      "y": 0.55,
      "depth": 0.55,
      "label": "ORCA POD"
+    }
+   ]
+  },
+  {
+   "text": "Subscribe to Leviathan Lore for the next great hunt.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Subscribe to *Leviathan Lore*",
+     "animal": "orca",
+     "depth": 0.5
     }
    ]
   }

@@ -33,7 +33,7 @@ def test_long_ocean_shot_gets_a_continued_close_up_with_unzoomed_heading():
     parts = flat.pace_split(sc, 12.0, 4.5)
     assert len(parts) == 2 and parts[0] is sc
     cl = parts[1]
-    assert cl["_focus"] == (.5, .52) and cl["_t0"] == 6.0 and cl["label"] == "GIANT SQUID"
+    assert cl["_focus"] == (.5, .52) and cl["_t0"] == 6.0 and cl["_ovl"]["label"] == "GIANT SQUID"
     assert "cap" not in cl and cl["_ovl"]["cap"] == "Never seen *alive*"
 
 

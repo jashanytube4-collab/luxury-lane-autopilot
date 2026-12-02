@@ -408,13 +408,7 @@ def s_ocean(sc, ctx):
         if sc.get("label"):
             lx, ly = x + sp.width * (.5), min(y + sp.height + 64, H * .72)   # keep clear of burned-in subtitles
             a = ease(prog(t, .6, 1.1))
-            if ly - 34 < y + sp.height:                    # clamped onto the body (big orca: white label on white belly)
-                wd = max(tw(sc["label"], 46, 5), tw(sc.get("sub", ""), 34, 2)) + 56
-                ImageDraw.Draw(im, "RGBA").rounded_rectangle(
-                    (lx - wd / 2, ly - 36, lx + wd / 2, ly + (82 if sc.get("sub") else 34)), 14, fill=(6, 14, 20, int(190 * a)))
-            T(im, sc["label"], lx, ly, 46, INK, a, "mm", MONT, 5)
-            if sc.get("sub"):
-                T(im, sc["sub"], lx, ly + 52, 34, MUTED, a, "mm", MONT, 2)
+            animal_label(im, sc["label"], sc.get("sub", ""), lx, ly, a, ly - 34 < y + sp.height)  # plate when clamped onto the body
         if sc.get("cap"):
             rich(im, sc["cap"], W / 2, 150 if not dv else 110, 60, ctx.acc, ease(prog(t, .35, .9)), track=4)
     return sc.get("depth", .3), ctx.idx, frame
@@ -743,6 +737,19 @@ def overlay(im, ctx, ov):
         rich(im, ov["cap"], W / 2, 110 if ov.get("diver") else 150, 60, ctx.acc, 1.0, track=4)
     if ov.get("title"):
         title(im, ctx, ov["title"], 9.0)
+    if ov.get("label"):          # a zoomed label would slide down into the burned-in subtitles (giant-squid 0:24, 7:43)
+        animal_label(im, ov["label"], ov.get("sub", ""), W / 2, H * .72, 1.0, True)
+
+
+def animal_label(im, label, sub, lx, ly, a, plate):
+    """Name + small sub line under an ocean animal; dark plate behind it when it sits on the body (or on a close-up)."""
+    if plate:
+        wd = max(tw(label, 46, 5), tw(sub, 34, 2)) + 56
+        ImageDraw.Draw(im, "RGBA").rounded_rectangle(
+            (lx - wd / 2, ly - 36, lx + wd / 2, ly + (82 if sub else 34)), 14, fill=(6, 14, 20, int(190 * a)))
+    T(im, label, lx, ly, 46, INK, a, "mm", MONT, 5)
+    if sub:
+        T(im, sub, lx, ly + 52, 34, MUTED, a, "mm", MONT, 2)
 
 
 def close_focus(sc):
@@ -775,9 +782,10 @@ def pace_split(sc, sd, pace):
         foc = close_focus(sc)
         if not foc:
             return [sc]
-        cl = {k: v for k, v in sc.items() if k not in ("cap", "title")}   # heading is re-drawn unzoomed on top
+        cl = {k: v for k, v in sc.items() if k not in ("cap", "title", "label", "sub")}   # heading + label re-drawn unzoomed
         cl.update(_focus=foc, _t0=round(sd / 2, 3), _var=True,
-                  _ovl={"cap": sc.get("cap"), "title": sc.get("title"), "diver": bool(sc.get("diver"))})
+                  _ovl={"cap": sc.get("cap"), "title": sc.get("title"), "diver": bool(sc.get("diver")),
+                        "label": sc.get("label"), "sub": sc.get("sub", "")})
         return [sc, cl]
     if kind not in ("text", "big"):
         return [sc]

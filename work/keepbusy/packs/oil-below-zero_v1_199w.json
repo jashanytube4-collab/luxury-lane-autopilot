@@ -1,0 +1,116 @@
+{
+ "channel": "barrelbrief",
+ "slug": "oil-below-zero",
+ "title": "The Day Oil Was Worth Less Than Nothing",
+ "description": "Based on the settlement of the May WTI futures contract during the pandemic demand collapse (about minus 37 dollars a barrel), per CME Group and US EIA data. Education only, not financial advice.\n\nSubscribe to Barrel Brief for the numbers behind the price at the pump.",
+ "tags": [
+  "oil",
+  "negative oil price",
+  "WTI",
+  "futures",
+  "economics"
+ ],
+ "thumb": {
+  "text": "BELOW ZERO",
+  "query": "oil storage tanks"
+ },
+ "beats": [
+  {
+   "text": "Once, the price of a barrel of American oil fell below zero. Sellers were paying buyers to take it away. How can oil be worth less than nothing?",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 37,
+     "prefix": "-$",
+     "caption": "a barrel: the price of US oil that day, about",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "text": "It happened when the world stopped moving. Lockdowns emptied roads and grounded planes, and demand for fuel collapsed.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Roads empty. Planes *grounded*."
+    }
+   ]
+  },
+  {
+   "text": "But wells kept pumping, and the oil had to go somewhere. Storage tanks began to fill up.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The tanks were *filling*."
+    }
+   ]
+  },
+  {
+   "text": "The key is how oil is traded. Most traders buy futures, a promise to take oil later. Nobody expects to actually receive it.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "A *promise* to take oil."
+    }
+   ]
+  },
+  {
+   "text": "When a contract expires, though, whoever still holds it must take real barrels. At a storage hub in Oklahoma, there was almost no room left.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "No room. *Anywhere.*"
+    }
+   ]
+  },
+  {
+   "text": "Holders could not find space, so they paid to get out of the contract. The May contract for West Texas oil settled at about minus thirty-seven dollars.",
+   "scene": [
+    {
+     "kind": "compare",
+     "title": "US oil, dollars per barrel",
+     "source": "CME Group, rounded",
+     "dec": 0,
+     "left": {
+      "label": "Start of the year",
+      "value": 61,
+      "note": "about"
+     },
+     "right": {
+      "label": "Day before",
+      "value": 18,
+      "note": "already very low"
+     },
+     "win": "right"
+    }
+   ]
+  },
+  {
+   "text": "It was a one-day squeeze on one contract, not the price of every barrel in the world. Other oil prices stayed positive.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "One contract. *One* day."
+    }
+   ]
+  },
+  {
+   "text": "But it showed something real. Oil is not just a product. It is something you have to store, move and own, and that has a cost.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Oil needs *a place to go*."
+    }
+   ]
+  },
+  {
+   "text": "Subscribe to Barrel Brief for the numbers behind the price at the pump.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "*Barrel Brief*"
+    }
+   ]
+  }
+ ]
+}

@@ -317,7 +317,8 @@ def s_line(sc, ctx, base):
                 fr = r - k
                 pts.append((X(k) + (X(k + 1) - X(k)) * fr, Y(vs[k] + (vs[k + 1] - vs[k]) * fr)))
             if sc.get("area", True) and len(series) == 1 and len(pts) > 1:
-                cv.poly(pts + [(pts[-1][0], bot), (pts[0][0], bot)], BLUE, 46)
+                by = Y(0) if lo < 0 < hi else bot     # negative values: shade to the $0 line, not up from the axis floor
+                cv.poly(pts + [(pts[-1][0], by), (pts[0][0], by)], BLUE, 46)
             cv.line(pts, 8, cols[si % 4])
             hx, hy = pts[-1]
             col = cols[si % 4]
@@ -331,7 +332,10 @@ def s_line(sc, ctx, base):
                 cv.pill(min(hx, R - 70), hy - 62, fmt(vv, sc), 44, RED if si == 0 else col)
         for c in calls:
             fr_i = c["i"] / max(n - 1, 1)
-            e = out_back((r / max(n - 1, 1) - fr_i) / 0.06 + 0.0)
+            if c["i"] >= n - 1:     # last point: r never passes it, so pop on time once the line has arrived (was never shown)
+                e = out_back((t - 0.3 - A) / 0.35)
+            else:
+                e = out_back((r / max(n - 1, 1) - fr_i) / 0.06 + 0.0)
             if r >= c["i"] and e > 0.02:
                 px, py = X(c["i"]), Y(float(series[c.get("s", 0)]["values"][c["i"]]))
                 cv.line([(px, py), (px, py - 54)], 4, RED, 200)

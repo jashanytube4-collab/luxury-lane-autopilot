@@ -1,0 +1,965 @@
+{
+ "channel": "barrelbrief",
+ "slug": "oil-below-zero",
+ "title": "The Day Oil Was Worth Less Than Nothing",
+ "description": "The day a barrel of American oil settled at minus 37.63 dollars: lockdowns, the price war, full tanks at Cushing, and how a futures contract can fall below zero. Figures: CME Group settlements, US EIA, TSA, IEA, OPEC, Interactive Brokers, rounded.\n\nSubscribe to Barrel Brief for the numbers behind the price at the pump.",
+ "tags": [
+  "oil",
+  "negative oil price",
+  "WTI",
+  "oil futures",
+  "crude oil",
+  "Cushing Oklahoma",
+  "oil price crash",
+  "oil storage",
+  "OPEC",
+  "futures contract",
+  "economics",
+  "energy"
+ ],
+ "thumb": {
+  "text": "BELOW ZERO",
+  "query": "oil storage tanks"
+ },
+ "beats": [
+  {
+   "text": "On one Monday in April, the price of a barrel of American oil fell below zero. Not to one cent. Below zero, all the way to minus thirty-seven dollars.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 37.63,
+     "dec": 2,
+     "prefix": "-$",
+     "caption": "a barrel of US oil, at the close",
+     "tone": "red",
+     "source": "CME Group",
+     "w": 1.3
+    },
+    {
+     "kind": "text",
+     "text": "Below *zero*.",
+     "w": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Sellers were paying buyers to take their oil away. The product the whole world runs on was suddenly worth less than nothing.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Sellers *paid* the buyers."
+    },
+    {
+     "kind": "text",
+     "text": "Worth less than *nothing*."
+    }
+   ]
+  },
+  {
+   "text": "How does that even happen? Who was paying, who got paid, and could it happen again? To understand it, you need three things. An empty world, a full tank, and a piece of paper.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Who *paid* whom?"
+    },
+    {
+     "kind": "text",
+     "text": "An empty *world*."
+    },
+    {
+     "kind": "text",
+     "text": "A full *tank*. A *piece of paper*."
+    }
+   ]
+  },
+  {
+   "text": "Start with the empty world. As the virus spread, country after country locked down. Roads emptied, offices closed, and planes stayed on the ground.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Country after country: *locked down*."
+    },
+    {
+     "kind": "text",
+     "text": "Roads *empty*. Planes *grounded*."
+    }
+   ]
+  },
+  {
+   "text": "On one day in mid April, American airport checkpoints screened fewer than ninety thousand people. On the same day a year earlier, it was more than two million.",
+   "scene": [
+    {
+     "kind": "compare",
+     "title": "US airport screenings, one day",
+     "source": "TSA, rounded",
+     "dec": 0,
+     "left": {
+      "label": "A year earlier",
+      "value": 2200,
+      "note": "thousand people"
+     },
+     "right": {
+      "label": "Mid April",
+      "value": 88,
+      "note": "thousand people"
+     },
+     "win": "right",
+     "w": 1.4
+    },
+    {
+     "kind": "text",
+     "text": "Down about *96 percent*.",
+     "w": 0.6
+    }
+   ]
+  },
+  {
+   "text": "On the roads it was the same story. American drivers were burning about five million barrels of petrol a day, against more than nine million in a normal spring.",
+   "scene": [
+    {
+     "kind": "compare",
+     "title": "US petrol use, million barrels a day",
+     "source": "US EIA weekly, rounded",
+     "dec": 0,
+     "left": {
+      "label": "Normal spring",
+      "value": 9,
+      "note": "more than"
+     },
+     "right": {
+      "label": "Early April",
+      "value": 5,
+      "note": "about"
+     },
+     "win": "right",
+     "w": 1.4
+    },
+    {
+     "kind": "text",
+     "text": "Petrol use nearly *halved*.",
+     "w": 0.6
+    }
+   ]
+  },
+  {
+   "text": "Across the planet, oil demand fell by a fifth or more in a matter of weeks. Nothing like that had ever happened so fast.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 20,
+     "prefix": "-",
+     "suffix": "%",
+     "caption": "world oil demand at the worst point, at least",
+     "tone": "red",
+     "source": "IEA estimates",
+     "w": 1.3
+    },
+    {
+     "kind": "text",
+     "text": "Never this *fast*.",
+     "w": 0.7
+    }
+   ]
+  },
+  {
+   "text": "And at the worst possible moment, the biggest producers started a price war. Saudi Arabia and Russia failed to agree on cuts, and Saudi Arabia promised to pump even more.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "War in a *collapse*.",
+     "w": 0.6
+    },
+    {
+     "kind": "map",
+     "region": [
+      15,
+      5,
+      180,
+      78
+     ],
+     "title": "The price war",
+     "source": "OPEC; Reuters, simplified",
+     "items": [
+      {
+       "country": "Saudi Arabia",
+       "color": "red",
+       "label": "PUMP MORE"
+      },
+      {
+       "country": "Russia",
+       "color": "blue",
+       "label": "NO DEAL"
+      }
+     ],
+     "w": 1.4
+    }
+   ]
+  },
+  {
+   "text": "By April they made peace and agreed a record cut of nearly ten million barrels a day. But it would not start until May. Too late for what was coming.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 9.7,
+     "dec": 1,
+     "suffix": "M",
+     "caption": "barrels a day: the record OPEC+ cut",
+     "tone": "blue",
+     "source": "OPEC",
+     "w": 1.2
+    },
+    {
+     "kind": "text",
+     "text": "May: *too late*.",
+     "w": 0.8
+    }
+   ]
+  },
+  {
+   "text": "So now the full tank. An oil well is not a tap. Shutting one in costs money, and some never flow the same way again, so many kept pumping.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Now: the *full tank*."
+    },
+    {
+     "kind": "text",
+     "text": "A well is not a *tap*."
+    },
+    {
+     "kind": "text",
+     "text": "So they kept *pumping*."
+    }
+   ]
+  },
+  {
+   "text": "Every barrel that nobody burned had to be stored somewhere. Tank farms filled up. Pipelines were left full. Traders even hired giant tankers just to sit at sea, loaded with oil that had nowhere to go.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Every unburned barrel: *stored*."
+    },
+    {
+     "kind": "text",
+     "text": "Tanks. *Pipelines*. Ships."
+    },
+    {
+     "kind": "big",
+     "big": 100,
+     "suffix": "M+",
+     "caption": "barrels stored on tankers at sea",
+     "icon": "ship",
+     "tone": "blue",
+     "source": "Tanker-tracking estimates"
+    }
+   ]
+  },
+  {
+   "text": "Storage got so scarce that its price exploded. Renting a supertanker cost several times what it had a few months before.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Space became *scarce*."
+    },
+    {
+     "kind": "text",
+     "text": "Tanker rents: *several times* higher."
+    }
+   ]
+  },
+  {
+   "text": "That brings us to the piece of paper. Most oil is not traded as oil. It is traded as a futures contract, a promise to buy or sell a set amount, at a set price, on a set date.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Now: the *piece of paper*."
+    },
+    {
+     "kind": "text",
+     "text": "A *futures* contract."
+    },
+    {
+     "kind": "text",
+     "text": "Amount. *Price*. Date."
+    }
+   ]
+  },
+  {
+   "text": "The famous American benchmark is West Texas Intermediate, or WTI. One contract is a thousand barrels, and every month has its own contract.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 1000,
+     "caption": "barrels in one WTI futures contract",
+     "icon": "barrel",
+     "tone": "ink",
+     "source": "CME Group",
+     "w": 1.3
+    },
+    {
+     "kind": "text",
+     "text": "Every *month*: its own contract.",
+     "w": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Here is the catch. If you still hold a contract when it expires, you must actually take delivery. A thousand real barrels, handed over in one small town.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Here is the *catch*."
+    },
+    {
+     "kind": "text",
+     "text": "Hold it to the end: *take the oil*."
+    },
+    {
+     "kind": "text",
+     "text": "Real barrels. One *small town*."
+    }
+   ]
+  },
+  {
+   "text": "That town is Cushing, Oklahoma. Its sign calls it the pipeline crossroads of the world, and it is ringed by tanks that hold tens of millions of barrels.",
+   "scene": [
+    {
+     "kind": "map",
+     "region": [
+      -125,
+      24,
+      -66,
+      50
+     ],
+     "title": "Where WTI oil is delivered",
+     "source": "CME Group; US EIA",
+     "items": [
+      {
+       "country": "United States of America",
+       "color": "red",
+       "label": "CUSHING, OKLAHOMA"
+      }
+     ],
+     "w": 1.3
+    },
+    {
+     "kind": "text",
+     "text": "The pipeline *crossroads* of the world.",
+     "w": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Most traders never want to see that oil. Funds and speculators simply sell their contract before it expires, and roll their bet into the next month.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Nobody wants the *barrels*."
+    },
+    {
+     "kind": "text",
+     "text": "Sell before *expiry*."
+    },
+    {
+     "kind": "text",
+     "text": "Roll to *next month*."
+    }
+   ]
+  },
+  {
+   "text": "Normally that is easy, because there is always a refiner or a storage company happy to take the barrels.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Normally: always a *buyer*."
+    },
+    {
+     "kind": "text",
+     "text": "A refiner. *A tank*."
+    }
+   ]
+  },
+  {
+   "text": "In April, there was not. Cushing was filling by millions of barrels a week. Government figures showed roughly sixty million barrels in its tanks, against about seventy-six million barrels of working space.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "In April: *no* buyer.",
+     "w": 0.6
+    },
+    {
+     "kind": "text",
+     "text": "Filling *every week*.",
+     "w": 0.6
+    },
+    {
+     "kind": "compare",
+     "title": "Cushing, Oklahoma, million barrels",
+     "source": "US EIA, rounded",
+     "dec": 0,
+     "left": {
+      "label": "Working space",
+      "value": 76,
+      "note": "about"
+     },
+     "right": {
+      "label": "Already stored",
+      "value": 60,
+      "note": "mid April"
+     },
+     "win": "right",
+     "w": 1.4
+    }
+   ]
+  },
+  {
+   "text": "And most of the space that was left had already been booked. If you held a May contract and had no tank, you had a very serious problem.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "What was left: *already booked*."
+    },
+    {
+     "kind": "text",
+     "text": "A contract. *No tank.*"
+    }
+   ]
+  },
+  {
+   "text": "The May contract expired on a Tuesday, the twenty-first. On Monday, the day before, everyone who still held it rushed for the exit at once.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Expiry: *Tuesday*."
+    },
+    {
+     "kind": "text",
+     "text": "Monday: everyone *runs*."
+    }
+   ]
+  },
+  {
+   "text": "There were almost no buyers. The price slid through ten dollars, then five, then one. And then, in the last minutes of trading, it went straight through zero.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Ten. *Five*. One."
+    },
+    {
+     "kind": "text",
+     "text": "Then: *straight through zero*."
+    }
+   ]
+  },
+  {
+   "text": "It settled at minus thirty-seven dollars and sixty-three cents a barrel. On Friday it had closed at eighteen dollars. A fall of almost fifty-six dollars in a single day.",
+   "scene": [
+    {
+     "kind": "compare",
+     "title": "May WTI contract, dollars a barrel",
+     "source": "CME Group settlements",
+     "dec": 2,
+     "left": {
+      "label": "Friday",
+      "value": 18.27,
+      "note": "close"
+     },
+     "right": {
+      "label": "Monday",
+      "value": -37.63,
+      "note": "close"
+     },
+     "win": "right",
+     "w": 1.4
+    },
+    {
+     "kind": "text",
+     "text": "*Fifty-six* dollars. One day.",
+     "w": 0.6
+    }
+   ]
+  },
+  {
+   "text": "Think about what that meant. If you owned one contract, you did not just lose your money. You had to pay someone more than thirty-seven thousand dollars to take your oil.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Not just *lost*.",
+     "w": 0.6
+    },
+    {
+     "kind": "big",
+     "big": 37630,
+     "prefix": "$",
+     "caption": "paid per contract, just to give the oil away",
+     "tone": "red",
+     "w": 1.4
+    }
+   ]
+  },
+  {
+   "text": "And the buyers on the other side? They were paid thirty-seven dollars for every barrel they agreed to take, as long as they had somewhere to put it.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Buyers got *paid* to take it."
+    },
+    {
+     "kind": "text",
+     "text": "If they had a *tank*."
+    }
+   ]
+  },
+  {
+   "text": "On a chart it looks unreal. The price had started the year near sixty-one dollars, and it had already been sliding for months before that Monday.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "It looks *unreal*.",
+     "w": 0.6
+    },
+    {
+     "kind": "line",
+     "title": "WTI front month, dollars a barrel",
+     "source": "CME Group, rounded",
+     "prefix": "$",
+     "dec": 0,
+     "x": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr 1",
+      "Apr 17",
+      "Apr 20"
+     ],
+     "series": [
+      {
+       "name": "WTI",
+       "values": [
+        61,
+        50,
+        47,
+        20,
+        18,
+        -38
+       ]
+      }
+     ],
+     "call": [
+      {
+       "i": 5,
+       "text": "BELOW ZERO"
+      }
+     ],
+     "w": 1.4
+    }
+   ]
+  },
+  {
+   "text": "But here is what most headlines missed. It was one contract, on one day. The June contract never went negative. It closed that same Monday at around twenty dollars.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "What the headlines *missed*.",
+     "w": 0.6
+    },
+    {
+     "kind": "compare",
+     "title": "WTI contracts, same Monday, $ a barrel",
+     "source": "CME Group, rounded",
+     "dec": 0,
+     "left": {
+      "label": "June contract",
+      "value": 20,
+      "note": "about"
+     },
+     "right": {
+      "label": "May contract",
+      "value": -38,
+      "note": "expiring"
+     },
+     "win": "right",
+     "w": 1.4
+    }
+   ]
+  },
+  {
+   "text": "Brent, the global benchmark traded in London, stayed above twenty-five dollars. Refineries across the world kept paying normal prices, very low ones, but above zero.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 25,
+     "prefix": "$",
+     "caption": "Brent crude, the same day, about",
+     "tone": "blue",
+     "source": "ICE",
+     "w": 1.2
+    },
+    {
+     "kind": "text",
+     "text": "Low. But *not negative*.",
+     "w": 0.8
+    }
+   ]
+  },
+  {
+   "text": "And the next day, on its final day of trading, the same May contract bounced back to about plus ten dollars.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 10,
+     "prefix": "+$",
+     "caption": "the same May contract, on its last day",
+     "tone": "blue",
+     "source": "CME Group",
+     "w": 1.2
+    },
+    {
+     "kind": "text",
+     "text": "Minus 37. *Plus 10*.",
+     "w": 0.8
+    }
+   ]
+  },
+  {
+   "text": "So oil itself was never really worth less than nothing. What went below zero was the right to own a thousand barrels, in one Oklahoma town, on one exact date, with nowhere to put them.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Oil was *never* worthless."
+    },
+    {
+     "kind": "text",
+     "text": "A *right* to a thousand barrels."
+    },
+    {
+     "kind": "text",
+     "text": "One town. One *date*. No space."
+    }
+   ]
+  },
+  {
+   "text": "So who got hurt? Some of the biggest losses landed on small investors, who did not know they could lose more than they put in.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Who got *hurt*?"
+    },
+    {
+     "kind": "text",
+     "text": "Small investors. *Caught out*."
+    }
+   ]
+  },
+  {
+   "text": "In China, customers of a bank's oil product watched their money wiped out, and some were told they owed the bank more on top. Regulators later fined the bank.",
+   "scene": [
+    {
+     "kind": "map",
+     "region": [
+      70,
+      12,
+      140,
+      55
+     ],
+     "title": "A bank oil product",
+     "source": "Reuters; China banking regulator",
+     "items": [
+      {
+       "country": "China",
+       "color": "red",
+       "label": "SAVINGS WIPED OUT"
+      }
+     ],
+     "w": 1.2
+    },
+    {
+     "kind": "text",
+     "text": "Then told they *owed more*.",
+     "w": 0.8
+    },
+    {
+     "kind": "text",
+     "text": "The bank was *fined*.",
+     "w": 0.6
+    }
+   ]
+  },
+  {
+   "text": "In America, the broker Interactive Brokers said its systems could not show a price below zero. It booked a loss of about eighty-eight million dollars for customer accounts that went into the red.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The screen *stopped at zero*.",
+     "w": 0.7
+    },
+    {
+     "kind": "big",
+     "big": 88,
+     "prefix": "$",
+     "suffix": "M",
+     "caption": "broker loss on accounts below zero, about",
+     "tone": "red",
+     "source": "Interactive Brokers",
+     "w": 1.3
+    }
+   ]
+  },
+  {
+   "text": "Just days earlier, the exchange itself had warned that its systems were ready for prices below zero. Few people believed it would really happen.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The exchange had *warned*."
+    },
+    {
+     "kind": "text",
+     "text": "Ready for prices *below zero*."
+    },
+    {
+     "kind": "text",
+     "text": "Few *believed* it."
+    }
+   ]
+  },
+  {
+   "text": "The biggest oil fund for small investors, called USO, held a huge share of the next month's contracts. After the crash, it spread its money into later months, so it could not be caught at expiry again.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The biggest oil *fund*."
+    },
+    {
+     "kind": "text",
+     "text": "Moved to *later months*."
+    },
+    {
+     "kind": "text",
+     "text": "Never caught at *expiry* again."
+    }
+   ]
+  },
+  {
+   "text": "For producers, the message was brutal. American output fell from about thirteen million barrels a day to around ten million in roughly two months, as wells were shut in from Texas to North Dakota.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "For producers: *brutal*.",
+     "w": 0.6
+    },
+    {
+     "kind": "compare",
+     "title": "US crude output, million barrels a day",
+     "source": "US EIA, rounded",
+     "dec": 0,
+     "left": {
+      "label": "Before",
+      "value": 13,
+      "note": "about"
+     },
+     "right": {
+      "label": "Two months on",
+      "value": 10,
+      "note": "about"
+     },
+     "win": "right",
+     "w": 1.4
+    }
+   ]
+  },
+  {
+   "text": "Now here is the part that sounds strange. Prices below zero are not as rare as you might think. They show up whenever something cannot be stored, and cannot be switched off.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Below zero: *not so rare*."
+    },
+    {
+     "kind": "text",
+     "text": "Can't *store* it. Can't *stop* it."
+    }
+   ]
+  },
+  {
+   "text": "Power markets in Germany and Texas often go negative on windy, sunny days, when there is more electricity than anyone needs. Natural gas at a Texas hub has gone below zero too, when the pipelines ran out of room.",
+   "scene": [
+    {
+     "kind": "map",
+     "region": [
+      -115,
+      18,
+      25,
+      62
+     ],
+     "title": "Other prices below zero",
+     "source": "Grid operators; US EIA",
+     "items": [
+      {
+       "country": "Germany",
+       "color": "red",
+       "label": "POWER"
+      },
+      {
+       "country": "United States of America",
+       "color": "blue",
+       "label": "TEXAS: POWER + GAS"
+      }
+     ],
+     "w": 1.3
+    },
+    {
+     "kind": "text",
+     "text": "Too much power: *negative* price.",
+     "w": 0.7
+    },
+    {
+     "kind": "text",
+     "text": "Gas: *pipes full*.",
+     "w": 0.6
+    }
+   ]
+  },
+  {
+   "text": "Oil just proved it can happen to anything heavy and bulky that has to go somewhere. Oil is not only a price on a screen. It is a physical thing you must store, move and own.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Heavy. *Bulky*. Must go somewhere."
+    },
+    {
+     "kind": "text",
+     "text": "Not just a *price on a screen*."
+    },
+    {
+     "kind": "text",
+     "text": "Store it. *Move* it. Own it."
+    }
+   ]
+  },
+  {
+   "text": "The price recovered faster than almost anyone expected. By June, American oil was back near forty dollars. Within two years, it was trading above a hundred.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Faster than *anyone* expected.",
+     "w": 0.6
+    },
+    {
+     "kind": "line",
+     "title": "WTI, dollars a barrel",
+     "source": "CME Group; US EIA monthly averages, rounded",
+     "prefix": "$",
+     "dec": 0,
+     "x": [
+      "Crash day",
+      "2 months",
+      "9 months",
+      "21 months",
+      "23 months"
+     ],
+     "series": [
+      {
+       "name": "WTI",
+       "values": [
+        -38,
+        38,
+        52,
+        83,
+        108
+       ]
+      }
+     ],
+     "call": [
+      {
+       "i": 4,
+       "text": "ABOVE $100"
+      }
+     ],
+     "w": 1.4
+    }
+   ]
+  },
+  {
+   "text": "So could it happen again? The rules have changed a little. Exchanges and brokers now plan for negative prices, and the big funds avoid holding the expiring month.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Could it happen *again*?"
+    },
+    {
+     "kind": "text",
+     "text": "Brokers now *plan* for it."
+    },
+    {
+     "kind": "text",
+     "text": "Funds avoid the *expiring* month."
+    }
+   ]
+  },
+  {
+   "text": "But the basic trap is still there. Any time demand collapses faster than wells can stop, and storage runs out, the nearest contract can crash far below the real value of the oil.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The *trap* remains."
+    },
+    {
+     "kind": "text",
+     "text": "Demand drops. Wells *don't*."
+    },
+    {
+     "kind": "text",
+     "text": "Storage *runs out*."
+    }
+   ]
+  },
+  {
+   "text": "So here is how to judge it yourself. Ask three questions. Is demand falling faster than supply? How full are the tanks at Cushing? And how close is the contract to expiry?",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Judge it *yourself*.",
+     "w": 0.6
+    },
+    {
+     "kind": "text",
+     "text": "1. Demand falling *faster*?"
+    },
+    {
+     "kind": "text",
+     "text": "2. Cushing tanks *full*?"
+    },
+    {
+     "kind": "text",
+     "text": "3. Close to *expiry*?"
+    }
+   ]
+  },
+  {
+   "text": "If all three answers are yes, the price on your screen may be telling you about tanks and calendars, not about oil.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Tanks and *calendars*."
+    },
+    {
+     "kind": "text",
+     "text": "Not *oil*."
+    }
+   ]
+  },
+  {
+   "text": "This is education, not financial advice. Subscribe to Barrel Brief for the numbers behind the price at the pump.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Education *only*."
+    },
+    {
+     "kind": "text",
+     "text": "Subscribe to *Barrel Brief*."
+    }
+   ]
+  }
+ ]
+}

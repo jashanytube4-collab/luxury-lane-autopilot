@@ -27,6 +27,7 @@ DISCLOSURE = ("Narration is a synthetic (text-to-speech) voice. Images and foota
 # Engines that draw every frame themselves (no downloaded images/footage -> nothing to credit). maps adds the public-domain
 # Natural Earth base map as a courtesy line.
 DRAWN_ENGINES = {"flat", "tech", "mind", "maps"}
+VOICE_SENTENCE_RE = re.compile(r"Narration is a synthetic \(text-to-speech\) voice\. ")
 DISCLOSURE_DRAWN = ("Narration is a synthetic (text-to-speech) voice. All animations, maps and graphics are original and made "
                     "for this channel. This video is for education and entertainment.")
 
@@ -138,6 +139,8 @@ def stage(channel, slug):
         desc += [DISCLOSURE_DRAWN, ""]     # charts draws every frame; its credits are data sources, not footage
     else:
         desc += [DISCLOSURE, ""]
+    if prof.get("no_ai_words"):            # owner NO-AI-MENTION rule (Barrel Brief, Rate Desk): no 'synthetic'/'AI' words in
+        desc = [VOICE_SENTENCE_RE.sub("", x) for x in desc]   # public text; the Studio altered-content box is the disclosure
     if prof.get("disclaimer"):             # e.g. finance channels: 'Education only. Not financial advice.'
         desc += [prof["disclaimer"], ""]
     if cr:

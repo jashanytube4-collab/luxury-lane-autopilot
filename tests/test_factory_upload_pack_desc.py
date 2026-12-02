@@ -38,3 +38,11 @@ def test_charts_with_photo_credit_keeps_footage_disclosure(tmp_path, monkeypatch
            {"engine": "charts", "name": "Chan"})
     d = up.stage("chan", "s")["description"]
     assert up.DISCLOSURE in d and "Not financial advice" not in d
+
+
+def test_no_ai_words_profile_drops_synthetic_voice_sentence(tmp_path, monkeypatch):
+    _setup(tmp_path, monkeypatch, ["Data: US EIA, rounded"],
+           {"engine": "charts", "name": "Chan", "no_ai_words": True, "disclaimer": "Education only. Not financial advice."})
+    d = up.stage("chan", "s")["description"]
+    assert "synthetic" not in d.lower() and " AI" not in d
+    assert "All animations, maps and graphics are original" in d and "Not financial advice." in d

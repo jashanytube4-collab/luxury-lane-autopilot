@@ -21981,9 +21981,14 @@
   "video_len": 139
  },
  "official film ErDSTdQP8_0 official footage of sheikh hamdan": {
-  "last_short": "2026-12-01",
-  "montage_used": 4,
-  "remix_ranges": [],
+  "last_short": "2026-12-02",
+  "montage_used": 5,
+  "remix_ranges": [
+   [
+    55.58783749040989,
+    56.25682868169167
+   ]
+  ],
   "remix_reset": "2026-12-01",
   "shot_ranges": [
    [
@@ -22012,7 +22017,7 @@
  },
  "official film GUwZ4jFrDak official footage of sheikh hamdan": {
   "last_short": "2026-12-02",
-  "montage_used": 10,
+  "montage_used": 11,
   "remix_ranges": [
    [
     567.5600000000001,
@@ -22053,6 +22058,10 @@
    [
     585.96,
     587.76
+   ],
+   [
+    359.24902650274447,
+    361.49754737008396
    ]
   ],
   "video_len": 706
@@ -22101,7 +22110,7 @@
  "official film K7Z17wuIxso uae president hugs indian pilot smit machchhar, who averted": {
   "fails": 1,
   "last_short": "2026-12-02",
-  "montage_used": 13,
+  "montage_used": 14,
   "remix_ranges": [
    [
     43.0786233606775,
@@ -22114,6 +22123,10 @@
    [
     52.38666666666666,
     54.24666666666667
+   ],
+   [
+    17.309727167600713,
+    18.734410249660698
    ]
   ],
   "remix_reset": "2026-12-01",
@@ -22372,7 +22385,7 @@
  },
  "official film aWIybRj2qo4 dubai’s crown sheikh hamdan meets pakistani viral delivery m": {
   "last_short": "2026-12-02",
-  "montage_used": 11,
+  "montage_used": 12,
   "remix_ranges": [
    [
     37.91218597560244,
@@ -22385,6 +22398,10 @@
    [
     71.60082251109151,
     73.23312991713293
+   ],
+   [
+    2.3189140880553527,
+    3.7190283909207285
    ]
   ],
   "remix_reset": "2026-12-01",
@@ -22612,7 +22629,7 @@
  },
  "official film fGEM_-h_64w official footage of sheikh hamdan": {
   "last_short": "2026-12-02",
-  "montage_used": 6,
+  "montage_used": 7,
   "remix_ranges": [
    [
     68.43878932346112,
@@ -22633,6 +22650,10 @@
    [
     87.0,
     88.96
+   ],
+   [
+    91.68,
+    93.96
    ]
   ],
   "shot_ranges": [
@@ -22761,7 +22782,7 @@
  },
  "official film kxry15MvurA sheikh hamdan fazza dubai crown prince meets icc president j": {
   "last_short": "2026-12-02",
-  "montage_used": 5,
+  "montage_used": 6,
   "remix_ranges": [
    [
     7.596188636724814,
@@ -22770,6 +22791,10 @@
    [
     24.78666666666667,
     26.646666666666665
+   ],
+   [
+    42.05333333333333,
+    43.980000000000004
    ]
   ],
   "remix_reset": "2026-12-01",
@@ -22857,7 +22882,7 @@
  },
  "official film qi3G9vWoOmM \" \"": {
   "last_short": "2026-12-02",
-  "montage_used": 11,
+  "montage_used": 12,
   "remix_ranges": [
    [
     72.64829611142365,
@@ -22898,6 +22923,10 @@
    [
     19.604797934666532,
     21.13385966447131
+   ],
+   [
+    59.43489273450884,
+    61.15591662429554
    ]
   ],
   "shot_ranges": [
@@ -23165,8 +23194,8 @@
   "video_len": 444
  },
  "official film yeorow1zzyk \" 2024\"": {
-  "last_short": "2026-12-01",
-  "montage_used": 7,
+  "last_short": "2026-12-02",
+  "montage_used": 8,
   "remix_ranges": [
    [
     41.50509711347551,
@@ -23175,6 +23204,10 @@
    [
     23.737651841130905,
     26.04366852328124
+   ],
+   [
+    19.853333333333335,
+    21.513333333333332
    ]
   ],
   "remix_reset": "2026-12-01",

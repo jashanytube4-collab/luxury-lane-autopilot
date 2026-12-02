@@ -29,7 +29,13 @@
      "big": 75,
      "suffix": "%",
      "caption": "of the world's mined cobalt: one country",
-     "tone": "red"
+     "tone": "red",
+     "w": 1.2
+    },
+    {
+     "kind": "text",
+     "text": "Now imagine it *stops selling*.",
+     "w": 0.8
     }
    ]
   },
@@ -69,13 +75,24 @@
      "prefix": "+",
      "suffix": "%",
      "caption": "price jump within weeks of the ban",
-     "tone": "red"
+     "tone": "red",
+     "w": 1.1
+    },
+    {
+     "kind": "text",
+     "text": "Dumping it. Then *scrambling* for it.",
+     "w": 0.9
     }
    ]
   },
   {
    "text": "And the ban was not the end. Congo replaced it with strict export quotas, capping shipments at well under half of what it had been mining.",
    "scene": [
+    {
+     "kind": "text",
+     "text": "The ban was *not the end*.",
+     "w": 0.7
+    },
     {
      "kind": "compare",
      "title": "Congo's cobalt, thousand tonnes",
@@ -91,7 +108,8 @@
       "value": 97,
       "note": "set for the next two years"
      },
-     "win": "right"
+     "win": "right",
+     "w": 1.3
     }
    ]
   },
@@ -101,6 +119,10 @@
     {
      "kind": "text",
      "text": "Why *choke* your own biggest export?"
+    },
+    {
+     "kind": "text",
+     "text": "Power over your *phone*. And your *car*."
     }
    ]
   },
@@ -109,7 +131,15 @@
    "scene": [
     {
      "kind": "text",
+     "text": "Follow the *cobalt*."
+    },
+    {
+     "kind": "text",
      "text": "Ground. *Refinery*. Battery."
+    },
+    {
+     "kind": "text",
+     "text": "Who holds the *power*?"
     }
    ]
   },
@@ -118,13 +148,26 @@
    "scene": [
     {
      "kind": "text",
-     "text": "Cobalt rides along with *copper* and *nickel*."
+     "text": "Start with the *rock*."
+    },
+    {
+     "kind": "text",
+     "text": "Rarely mined *on its own*."
+    },
+    {
+     "kind": "text",
+     "text": "A by-product of *copper* and *nickel*."
     }
    ]
   },
   {
    "text": "And the richest copper and cobalt belt on Earth runs through southern Congo, around the mining city of Kolwezi, and on into Zambia.",
    "scene": [
+    {
+     "kind": "text",
+     "text": "The richest *copper-cobalt* belt on Earth.",
+     "w": 0.7
+    },
     {
      "kind": "map",
      "region": [
@@ -148,7 +191,8 @@
        "label": "ZAMBIA",
        "dy": 70
       }
-     ]
+     ],
+     "w": 1.3
     }
    ]
   },
@@ -157,7 +201,15 @@
    "scene": [
     {
      "kind": "text",
-     "text": "Richer *rock*. Cheaper *cobalt*."
+     "text": "Unusually *rich* ore."
+    },
+    {
+     "kind": "text",
+     "text": "Among the *highest grade* anywhere."
+    },
+    {
+     "kind": "text",
+     "text": "Every tonne dug *pays more*."
     }
    ]
   },
@@ -182,13 +234,24 @@
      ],
      "hl": [
       0
-     ]
+     ],
+     "w": 1.3
+    },
+    {
+     "kind": "text",
+     "text": "Not luck. Written into the *map*.",
+     "w": 0.7
     }
    ]
   },
   {
    "text": "On the mining chart, nobody else is even close. Indonesia is a distant second, Russia third, and every other country is far smaller.",
    "scene": [
+    {
+     "kind": "text",
+     "text": "Nobody else is *even close*.",
+     "w": 0.7
+    },
     {
      "kind": "bars",
      "title": "Mined cobalt by country",
@@ -214,13 +277,18 @@
      ],
      "hl": [
       0
-     ]
+     ],
+     "w": 1.3
     }
    ]
   },
   {
    "text": "But here is the first twist. Owning the ground is not the same as owning the mines.",
    "scene": [
+    {
+     "kind": "text",
+     "text": "The *first twist*."
+    },
     {
      "kind": "text",
      "text": "Owning the *ground* is not owning the *mines*."
@@ -232,13 +300,26 @@
    "scene": [
     {
      "kind": "text",
-     "text": "Then came the *buyers*. Deal after *deal*."
+     "text": "For years: *Western* firms ran the big mines."
+    },
+    {
+     "kind": "text",
+     "text": "Then came *Chinese* buyers."
+    },
+    {
+     "kind": "text",
+     "text": "Deal after *deal*."
     }
    ]
   },
   {
    "text": "One of the biggest moments came when the American miner Freeport-McMoRan sold its giant Tenke Fungurume mine to China Molybdenum, now called CMOC.",
    "scene": [
+    {
+     "kind": "text",
+     "text": "One of the *biggest* deals.",
+     "w": 0.6
+    },
     {
      "kind": "map",
      "region": [
@@ -271,7 +352,8 @@
        "from": "United States of America",
        "to": "China"
       }
-     ]
+     ],
+     "w": 1.4
     }
    ]
   },
@@ -279,17 +361,28 @@
    "text": "A New York Times investigation later counted fifteen of Congo's nineteen cobalt producing mines as owned or financed by Chinese companies.",
    "scene": [
     {
+     "kind": "text",
+     "text": "A *New York Times* investigation.",
+     "w": 0.7
+    },
+    {
      "kind": "big",
      "big": 15,
      "suffix": " of 19",
      "caption": "mines owned or financed by Chinese firms",
-     "tone": "red"
+     "tone": "red",
+     "w": 1.3
     }
    ]
   },
   {
    "text": "And then CMOC overtook Glencore, the Swiss commodity giant, to become the largest cobalt producer on the planet, by a wide margin.",
    "scene": [
+    {
+     "kind": "text",
+     "text": "*CMOC* overtook *Glencore*.",
+     "w": 0.7
+    },
     {
      "kind": "columns",
      "title": "Cobalt mined, thousand tonnes",
@@ -306,13 +399,18 @@
      ],
      "hl": [
       0
-     ]
+     ],
+     "w": 1.3
     }
    ]
   },
   {
    "text": "The second twist is where the cobalt goes next. Most of it is never turned into battery chemicals inside Congo at all.",
    "scene": [
+    {
+     "kind": "text",
+     "text": "The *second twist*."
+    },
     {
      "kind": "text",
      "text": "Mined *here*. Finished *elsewhere*."
@@ -322,6 +420,11 @@
   {
    "text": "It is processed into a rough intermediate called cobalt hydroxide, loaded onto trucks, and driven thousands of kilometres to the coast.",
    "scene": [
+    {
+     "kind": "text",
+     "text": "A rough *cobalt hydroxide*.",
+     "w": 0.7
+    },
     {
      "kind": "map",
      "region": [
@@ -360,7 +463,8 @@
        "from": "Democratic Republic of the Congo",
        "to": "South Africa"
       }
-     ]
+     ],
+     "w": 1.3
     }
    ]
   },
@@ -401,13 +505,24 @@
        "from": "South Africa",
        "to": "China"
       }
-     ]
+     ],
+     "w": 1.3
+    },
+    {
+     "kind": "text",
+     "text": "Across the *Indian Ocean*. Mostly to *China*.",
+     "w": 0.7
     }
    ]
   },
   {
    "text": "China then refines roughly three quarters of the world's cobalt, turning that rough material into the chemicals battery makers actually buy.",
    "scene": [
+    {
+     "kind": "text",
+     "text": "China *refines* it.",
+     "w": 0.6
+    },
     {
      "kind": "stack",
      "title": "Who refines cobalt",
@@ -426,13 +541,19 @@
      ],
      "hl": [
       0
-     ]
+     ],
+     "w": 1.4
     }
    ]
   },
   {
    "text": "So the chain has two chokepoints. One country digs most of it up. Another country refines most of it.",
    "scene": [
+    {
+     "kind": "text",
+     "text": "*Two* chokepoints.",
+     "w": 0.6
+    },
     {
      "kind": "compare",
      "title": "Two chokepoints",
@@ -448,7 +569,8 @@
       "value": 75,
       "note": "share of world refining"
      },
-     "win": "right"
+     "win": "right",
+     "w": 1.4
     }
    ]
   },
@@ -484,7 +606,13 @@
        "color": "blue",
        "label": "SMALL SLICE"
       }
-     ]
+     ],
+     "w": 1.3
+    },
+    {
+     "kind": "text",
+     "text": "Together: only a *small slice*.",
+     "w": 0.7
     }
    ]
   },
@@ -493,13 +621,25 @@
    "scene": [
     {
      "kind": "text",
+     "text": "Why does this *matter*?"
+    },
+    {
+     "kind": "text",
      "text": "The *cathode*: where the energy lives."
+    },
+    {
+     "kind": "text",
+     "text": "It decides how much a battery *holds*."
     }
    ]
   },
   {
    "text": "Phone and laptop batteries have used cobalt rich cathodes for decades, because cobalt keeps them stable while packing a lot of energy into a small space.",
    "scene": [
+    {
+     "kind": "text",
+     "text": "Phones. Laptops. *Decades* of cobalt."
+    },
     {
      "kind": "text",
      "text": "*Stable*. Dense. *Small*."
@@ -511,7 +651,11 @@
    "scene": [
     {
      "kind": "text",
-     "text": "A phone: *grams*. A car: *kilograms*."
+     "text": "A phone: a few *grams*."
+    },
+    {
+     "kind": "text",
+     "text": "An electric car: *kilograms*."
     }
    ]
   },
@@ -520,7 +664,15 @@
    "scene": [
     {
      "kind": "text",
+     "text": "*Millions* of electric cars a year."
+    },
+    {
+     "kind": "text",
      "text": "Batteries became cobalt's *biggest* customer."
+    },
+    {
+     "kind": "text",
+     "text": "Ahead of *jet engines*, *magnets*, *pigments*."
     }
    ]
   },
@@ -529,13 +681,25 @@
    "scene": [
     {
      "kind": "text",
+     "text": "Even the *name* is dark."
+    },
+    {
+     "kind": "text",
      "text": "*Kobold*: the goblin in the mine."
+    },
+    {
+     "kind": "text",
+     "text": "Blamed for *poisonous fumes*."
     }
    ]
   },
   {
    "text": "Now the uncomfortable part. Not all of Congo's cobalt comes from big industrial mines.",
    "scene": [
+    {
+     "kind": "text",
+     "text": "Now the *uncomfortable* part."
+    },
     {
      "kind": "text",
      "text": "Not all of it comes from *big* mines."
@@ -548,6 +712,14 @@
     {
      "kind": "text",
      "text": "Dug by *hand*."
+    },
+    {
+     "kind": "text",
+     "text": "*Simple tools*. Deep pits."
+    },
+    {
+     "kind": "text",
+     "text": "Tunnels that can *collapse*."
     }
    ]
   },
@@ -555,11 +727,17 @@
    "text": "Human rights groups like Amnesty International have documented children at these sites, and UNICEF once estimated forty thousand children worked in mines across southern Congo.",
    "scene": [
     {
+     "kind": "text",
+     "text": "*Amnesty International*: children at the sites.",
+     "w": 0.9
+    },
+    {
      "kind": "big",
      "big": 40000,
      "caption": "children in southern Congo's mines",
      "tone": "red",
-     "source": "UNICEF estimate"
+     "source": "UNICEF estimate",
+     "w": 1.1
     }
    ]
   },
@@ -568,13 +746,25 @@
    "scene": [
     {
      "kind": "text",
-     "text": "*Audits* now follow the metal."
+     "text": "Carmakers now *audit* their supply."
+    },
+    {
+     "kind": "text",
+     "text": "Electronics brands *too*."
+    },
+    {
+     "kind": "text",
+     "text": "A state company: the *only buyer*."
     }
    ]
   },
   {
    "text": "Critics say the problem is far from solved, because hand-mined ore can still be mixed into the industrial flow before anyone checks it.",
    "scene": [
+    {
+     "kind": "text",
+     "text": "Critics: far from *solved*."
+    },
     {
      "kind": "text",
      "text": "Once *mixed*, hard to *trace*."
@@ -586,7 +776,15 @@
    "scene": [
     {
      "kind": "text",
+     "text": "Another cost: *wild prices*."
+    },
+    {
+     "kind": "text",
      "text": "One *supplier*. A whole world of *risk*."
+    },
+    {
+     "kind": "text",
+     "text": "Every shock is felt *everywhere*."
     }
    ]
   },
@@ -625,7 +823,13 @@
        "i": 4,
        "text": "-73%"
       }
-     ]
+     ],
+     "w": 1.5
+    },
+    {
+     "kind": "text",
+     "text": "Boom. Crash. Boom. *Collapse*.",
+     "w": 0.6
     }
    ]
   },
@@ -638,13 +842,29 @@
      "prefix": "$",
      "suffix": "k",
      "caption": "per tonne at the peak",
-     "tone": "ink"
+     "tone": "ink",
+     "w": 1.2
+    },
+    {
+     "kind": "text",
+     "text": "Carmakers rushed to *lock in* supply.",
+     "w": 0.8
     }
    ]
   },
   {
    "text": "Then the market flipped. Glencore shut its Mutanda mine, which alone had supplied around a fifth of the world's cobalt, partly because prices had fallen so far.",
    "scene": [
+    {
+     "kind": "text",
+     "text": "Then the market *flipped*.",
+     "w": 0.6
+    },
+    {
+     "kind": "text",
+     "text": "Glencore shut *Mutanda*.",
+     "w": 0.7
+    },
     {
      "kind": "stack",
      "title": "One mine, one fifth of supply",
@@ -663,7 +883,8 @@
      ],
      "hl": [
       0
-     ]
+     ],
+     "w": 1.3
     }
    ]
   },
@@ -672,7 +893,15 @@
    "scene": [
     {
      "kind": "text",
-     "text": "Supply came from *two* directions at once."
+     "text": "The next crash came from *inside* Congo."
+    },
+    {
+     "kind": "text",
+     "text": "*CMOC* ramped up two huge mines."
+    },
+    {
+     "kind": "text",
+     "text": "*Indonesia's* nickel plants added cobalt."
     }
    ]
   },
@@ -680,17 +909,36 @@
    "text": "The world was suddenly drowning in cobalt. Prices fell by roughly three quarters from their last peak, and that pain landed hardest in Congo.",
    "scene": [
     {
+     "kind": "text",
+     "text": "The world was *drowning* in cobalt.",
+     "w": 0.7
+    },
+    {
      "kind": "big",
      "big": -73,
      "suffix": "%",
      "caption": "from peak to low",
-     "tone": "red"
+     "tone": "red",
+     "w": 1.0
+    },
+    {
+     "kind": "text",
+     "text": "Hardest hit: *Congo*.",
+     "w": 0.7
     }
    ]
   },
   {
    "text": "That is the real logic behind the ban. Congo was not trying to punish buyers. It was trying to stop selling its most valuable resource at a bargain price.",
    "scene": [
+    {
+     "kind": "text",
+     "text": "The *real* logic behind the ban."
+    },
+    {
+     "kind": "text",
+     "text": "Not to *punish* buyers."
+    },
     {
      "kind": "text",
      "text": "Stop selling *cheap*."
@@ -700,6 +948,10 @@
   {
    "text": "In other words, the country finally played its biggest card: being the supplier the world cannot easily replace.",
    "scene": [
+    {
+     "kind": "text",
+     "text": "Congo played its *biggest card*."
+    },
     {
      "kind": "text",
      "text": "The supplier you *cannot* replace."
@@ -712,6 +964,10 @@
     {
      "kind": "text",
      "text": "But how strong is the *grip*?"
+    },
+    {
+     "kind": "text",
+     "text": "Its power has *limits*."
     }
    ]
   },
@@ -720,13 +976,26 @@
    "scene": [
     {
      "kind": "text",
+     "text": "First: batteries are *changing*."
+    },
+    {
+     "kind": "text",
      "text": "LFP batteries: *zero* cobalt."
+    },
+    {
+     "kind": "text",
+     "text": "Huge in *China's* new electric cars."
     }
    ]
   },
   {
    "text": "Even the batteries that still use cobalt need less of it. Newer nickel rich designs cut cobalt's share of the cathode metals from a third to a tenth.",
    "scene": [
+    {
+     "kind": "text",
+     "text": "Even cobalt batteries need *less*.",
+     "w": 0.7
+    },
     {
      "kind": "columns",
      "title": "Cobalt share of cathode metals",
@@ -748,13 +1017,19 @@
      ],
      "hl": [
       0
-     ]
+     ],
+     "w": 1.3
     }
    ]
   },
   {
    "text": "Second, Indonesia is growing fast. Its nickel industry, built largely with Chinese money, is turning out more cobalt as a by-product.",
    "scene": [
+    {
+     "kind": "text",
+     "text": "Second: *Indonesia*.",
+     "w": 0.6
+    },
     {
      "kind": "map",
      "region": [
@@ -782,7 +1057,8 @@
        "from": "China",
        "to": "Indonesia"
       }
-     ]
+     ],
+     "w": 1.4
     }
    ]
   },
@@ -791,13 +1067,26 @@
    "scene": [
     {
      "kind": "text",
+     "text": "Third: *recycling*."
+    },
+    {
+     "kind": "text",
      "text": "The next mine is a *scrapyard*."
+    },
+    {
+     "kind": "text",
+     "text": "The first electric cars are *retiring*."
     }
    ]
   },
   {
    "text": "And the West is building its own route, the Lobito railway corridor, backed by the United States and Europe, from the copper belt to Angola's Atlantic coast.",
    "scene": [
+    {
+     "kind": "text",
+     "text": "The *West* builds its own route.",
+     "w": 0.6
+    },
     {
      "kind": "map",
      "region": [
@@ -827,7 +1116,8 @@
        "from": "Democratic Republic of the Congo",
        "to": "Angola"
       }
-     ]
+     ],
+     "w": 1.4
     }
    ]
   },
@@ -837,6 +1127,14 @@
     {
      "kind": "text",
      "text": "None of these fixes is *fast*."
+    },
+    {
+     "kind": "text",
+     "text": "Mines: *years*. Refineries: *years*."
+    },
+    {
+     "kind": "text",
+     "text": "Recycling waits for cars *still on the road*."
     }
    ]
   },
@@ -845,7 +1143,15 @@
    "scene": [
     {
      "kind": "text",
-     "text": "Geology into *leverage*."
+     "text": "The likely *road ahead*."
+    },
+    {
+     "kind": "text",
+     "text": "Geology into *higher prices*."
+    },
+    {
+     "kind": "text",
+     "text": "More *processing* at home."
     }
    ]
   },
@@ -867,7 +1173,13 @@
       "value": 10,
       "note": "down from a third"
      },
-     "win": "left"
+     "win": "left",
+     "w": 1.3
+    },
+    {
+     "kind": "text",
+     "text": "Less cobalt. Or *none at all*.",
+     "w": 0.7
     }
    ]
   },
@@ -876,7 +1188,15 @@
    "scene": [
     {
      "kind": "text",
-     "text": "Push too hard, and the world *learns* to live without you."
+     "text": "Push too *hard*..."
+    },
+    {
+     "kind": "text",
+     "text": "...and speed up the *shift*."
+    },
+    {
+     "kind": "text",
+     "text": "The world *learns* to live without you."
     }
    ]
   },
@@ -922,6 +1242,10 @@
   {
    "text": "If you want to see which other everyday products hide a single point of failure, subscribe to Hidden Markets. The next one may surprise you.",
    "scene": [
+    {
+     "kind": "text",
+     "text": "Other products with *one point of failure*?"
+    },
     {
      "kind": "text",
      "text": "Subscribe to *Hidden Markets*."

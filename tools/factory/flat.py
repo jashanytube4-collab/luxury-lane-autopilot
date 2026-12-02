@@ -670,6 +670,10 @@ def render_scene(sc, prof, idx, chap, d, out: Path, nframes, trans=None):
     depth, seed, frame = SCENES[sc["kind"]](sc, ctx)
     z0, z1 = (1.0, 1.06) if idx % 2 == 0 else (1.06, 1.0)
     side = 1 if idx % 3 else -1
+    toff = float(sc.get("_t0", 0))                            # close-up variant continues the wide shot's animation
+    foc = sc.get("_focus")
+    if foc:
+        z0, z1, side = CLOSE_Z, CLOSE_Z + .06, 0
     cmd = [core.FF, "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", FPS, "-i", "-",
            "-vf", f"{prof['grade']}{core._fade(trans)},format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
            "-pix_fmt", "yuv420p", "-threads", "3", out]
@@ -678,14 +682,26 @@ def render_scene(sc, prof, idx, chap, d, out: Path, nframes, trans=None):
         for i in range(nframes):
             t = i / FPS
             im = backdrop(t, depth, seed)
-            frame(t + (.8 if idx == 0 else 0), im)            # video opens on a full picture, not an empty fade-in frame
+            frame(t + toff + (.8 if idx == 0 else 0), im)     # video opens on a full picture, not an empty fade-in frame
             e = ease(t / max(d, .1))
             zz = z0 + (z1 - z0) * e
             cw_, ch_ = W / zz, H / zz
             px = (W - cw_) * (.5 + .1 * side * (e - .5))
             py = (H - ch_) * .5
-            p.stdin.write(im.convert("RGB").resize((W, H), Image.BILINEAR, box=(px, py, px + cw_, py + ch_)).tobytes())
-        p.stdin.close()
+            if foc:
+                px = min(max(foc[0] * W - cw_ / 2, 0), W - cw_)
+                py = min(max(foc[1] * H - ch_ / 2, 0), H - ch_)
+            fr = im.convert("RGB").resize((W, H), Image.BILINEAR, box=(px, py, px + cw_, py + ch_))
+            if foc:
+                overlay(fr, ctx, sc.get("_ovl") or {})
+            try:
+                p.stdin.write(fr.tobytes())
+            except OSError:
+                break
+        try:
+            p.stdin.close()
+        except OSError:
+            pass
         err = p.stderr.read().decode()[-600:]
         p.wait()
         if p.returncode:
@@ -701,15 +717,52 @@ def auto_scene(b):
     return {"kind": "text", "text": " ".join(ws[:4]) or b["text"][:30]}
 
 
+CLOSE_Z = 1.36
+
+
+def overlay(im, ctx, ov):
+    """Heading of a close-up shot, drawn after the zoom at its normal place/size (a zoomed heading would be cut at the top)."""
+    if ov.get("cap"):
+        rich(im, ov["cap"], W / 2, 110 if ov.get("diver") else 150, 60, ctx.acc, 1.0, track=4)
+    if ov.get("title"):
+        title(im, ctx, ov["title"], 9.0)
+
+
+def close_focus(sc):
+    """Centre (0..1) of a close-up for an ocean / pin scene, or None when it would not hold the subject:
+    ocean -> the animal (scene y); pin -> the pins' centre, only if all pins fit well inside the close-up crop."""
+    if sc.get("kind") == "ocean":
+        return None if sc.get("diver") else (.5, float(sc.get("y", .5)))   # diver scale shot needs the whole frame
+    if sc.get("kind") == "pin" and sc.get("pins"):
+        _, P = land(sc.get("region", [-170, -58, 180, 84]))
+        xs, ys = zip(*[P(p["lon"], p["lat"]) for p in sc["pins"]])
+        if max(xs) - min(xs) > W / CLOSE_Z * .7 or max(ys) - min(ys) > H / CLOSE_Z * .6:
+            return None
+        return (round((max(xs) + min(xs)) / 2 / W, 3), round((max(ys) + min(ys)) / 2 / H, 3))
+    return None
+
+
 def pace_split(sc, sd, pace):
     """A one-idea card (text / big number) held longer than ~1.5x the channel pace (profile pace_max) -> 2-3 shots so the
     picture changes every <= pace s (giant-squid render: 19 text cards held 7-11 s, text = 286 of 579 s, vs pace_max 4.5).
     Variants re-stage the SAME words, never new ones: text -> its highlighted word(s) alone as a slam, then the full card
     again; big -> number + caption as a text card. Animal / depth / direction are kept so the scene still reads as one.
-    Moving scenes (ocean, depth, pin, scale, bars, cards) stay whole."""
+    Long ocean / map-pin shots (giant-squid re-render: squid and ship scenes still sat 12-17 s, Ogasawara map 12 s) ->
+    wide shot + a close-up camera cut on the animal / the pins (same drawing, animation continued, no repeated sounds).
+    Other moving scenes (depth, scale, bars, cards) stay whole."""
     import re
     kind = sc.get("kind")
-    if kind not in ("text", "big") or sd <= pace * 1.5:
+    if sd <= pace * 1.5:
+        return [sc]
+    if kind in ("ocean", "pin"):
+        foc = close_focus(sc)
+        if not foc:
+            return [sc]
+        cl = {k: v for k, v in sc.items() if k not in ("cap", "title")}   # heading is re-drawn unzoomed on top
+        cl.update(_focus=foc, _t0=round(sd / 2, 3), _var=True,
+                  _ovl={"cap": sc.get("cap"), "title": sc.get("title"), "diver": bool(sc.get("diver"))})
+        return [sc, cl]
+    if kind not in ("text", "big"):
         return [sc]
     keep = {k: sc[k] for k in ("animal", "depth", "dir") if k in sc}
     if kind == "big":
@@ -764,7 +817,8 @@ def plan_shots(beats, timing, prof, work: Path, broll=()):
             since_flash += 1
             sp = work / "shots" / f"f{bi:03d}_{si}.mp4"
             evs = render_scene(sc, prof, bi * 3 + si, chap, nf / FPS, sp, nf, trans)
-            events += [(st + e, k) for e, k in evs]
+            if not sc.get("_t0"):                          # a continued close-up must not replay the wide shot's sounds
+                events += [(st + e, k) for e, k in evs]
             if trans:
                 events.append((max(st - .1, 0), "whoosh"))
             shots.append((sp, nf / FPS))

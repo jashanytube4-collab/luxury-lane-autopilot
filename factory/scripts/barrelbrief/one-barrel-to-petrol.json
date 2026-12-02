@@ -50,7 +50,15 @@
    "scene": [
     {
      "kind": "text",
-     "text": "More *out* than *in*."
+     "text": "More *out* than *in*?"
+    },
+    {
+     "kind": "text",
+     "text": "It happens *every day*."
+    },
+    {
+     "kind": "text",
+     "text": "And it sets your *pump price*."
     }
    ]
   },
@@ -59,7 +67,15 @@
    "scene": [
     {
      "kind": "text",
+     "text": "What is *inside* one barrel?"
+    },
+    {
+     "kind": "text",
      "text": "Where does *every gallon* go?"
+    },
+    {
+     "kind": "text",
+     "text": "*$5* on crude. *Not the same* at every pump."
     }
    ]
   },
@@ -68,7 +84,11 @@
    "scene": [
     {
      "kind": "text",
-     "text": "From the *tank* to the *pump*."
+     "text": "One barrel, *taken apart*."
+    },
+    {
+     "kind": "text",
+     "text": "Who decides what it is *worth*?"
     }
    ]
   },
@@ -77,11 +97,19 @@
    "scene": [
     {
      "kind": "big",
-     "big": 159,
-     "suffix": " L",
-     "caption": "in one 42-gallon oil barrel",
+     "big": 42,
+     "caption": "US gallons in one oil barrel",
      "icon": "barrel",
      "tone": "ink"
+    },
+    {
+     "kind": "big",
+     "big": 159,
+     "caption": "litres in the same barrel",
+     "prefix": "~",
+     "suffix": " L",
+     "icon": "barrel",
+     "tone": "red"
     }
    ]
   },
@@ -90,13 +118,26 @@
    "scene": [
     {
      "kind": "text",
-     "text": "Every barrel a *different* size."
+     "text": "Why *42*?",
+     "w": 0.7
+    },
+    {
+     "kind": "text",
+     "text": "Barrels of *every size*."
+    },
+    {
+     "kind": "text",
+     "text": "Buyers got *cheated*."
     }
    ]
   },
   {
    "text": "So producers agreed on one standard, borrowed from an old English wine and fish measure. Forty-two gallons stuck, and it never changed.",
    "scene": [
+    {
+     "kind": "text",
+     "text": "One *standard*: an old English *wine* measure."
+    },
     {
      "kind": "text",
      "text": "*Forty-two* gallons. It stuck."
@@ -109,15 +150,28 @@
     {
      "kind": "big",
      "big": 135,
+     "caption": "one barrel of typical crude",
+     "prefix": "~",
      "suffix": " kg",
-     "caption": "one barrel of medium crude, about",
      "tone": "ink"
+    },
+    {
+     "kind": "text",
+     "text": "About *two grown adults*."
     }
    ]
   },
   {
    "text": "And here is the funny part. Almost no oil travels in barrels any more. It moves through pipelines, and across the sea in giant tankers.",
    "scene": [
+    {
+     "kind": "text",
+     "text": "Almost no oil moves in *barrels*."
+    },
+    {
+     "kind": "text",
+     "text": "*Pipelines*. *Tankers*."
+    },
     {
      "kind": "text",
      "text": "The barrel is just a *unit* now."
@@ -131,8 +185,13 @@
      "kind": "big",
      "big": 2000000,
      "caption": "barrels on one very large crude carrier",
+     "prefix": "~",
      "icon": "ship",
      "tone": "blue"
+    },
+    {
+     "kind": "text",
+     "text": "One ship. *Two million* of these barrels."
     }
    ]
   },
@@ -140,10 +199,16 @@
    "text": "When that crude reaches a refinery, the first step is simple. It is heated in a furnace to around four hundred degrees Celsius.",
    "scene": [
     {
+     "kind": "text",
+     "text": "Step one: the *furnace*.",
+     "w": 0.8
+    },
+    {
      "kind": "big",
      "big": 400,
+     "caption": "crude heated before distillation",
+     "prefix": "~",
      "suffix": "°C",
-     "caption": "crude heated before distillation, about",
      "icon": "flame",
      "tone": "red"
     }
@@ -154,7 +219,15 @@
    "scene": [
     {
      "kind": "text",
-     "text": "Hot vapour *rises*. Each part *settles*."
+     "text": "Into the *distillation tower*."
+    },
+    {
+     "kind": "text",
+     "text": "Hot vapour *rises*."
+    },
+    {
+     "kind": "text",
+     "text": "Each part *settles* at its own height."
     }
    ]
   },
@@ -163,7 +236,11 @@
    "scene": [
     {
      "kind": "text",
-     "text": "Gas. *Petrol*. Kerosene. *Diesel*."
+     "text": "Top: *gases*. Then *petrol*."
+    },
+    {
+     "kind": "text",
+     "text": "Then *kerosene*. Then *diesel*."
     }
    ]
   },
@@ -172,7 +249,15 @@
    "scene": [
     {
      "kind": "text",
-     "text": "The bottom of the barrel."
+     "text": "At the bottom: heavy *residue*."
+    },
+    {
+     "kind": "text",
+     "text": "It will *not boil* at all."
+    },
+    {
+     "kind": "text",
+     "text": "A big part of the barrel ends up *here*."
     }
    ]
   },
@@ -182,6 +267,10 @@
     {
      "kind": "text",
      "text": "Heavy is *cheap*. Light is *valuable*."
+    },
+    {
+     "kind": "text",
+     "text": "So refineries do something *clever*."
     }
    ]
   },
@@ -190,7 +279,11 @@
    "scene": [
     {
      "kind": "text",
-     "text": "*Crack* the heavy molecules."
+     "text": "They *crack* it."
+    },
+    {
+     "kind": "text",
+     "text": "*Heat*. *Pressure*. *Catalysts*."
     }
    ]
   },
@@ -214,6 +307,14 @@
   {
    "text": "Now the mystery of the extra gallons. Lighter products are less dense than crude, so the same weight of oil takes up more space after cracking.",
    "scene": [
+    {
+     "kind": "text",
+     "text": "The mystery of the *extra gallons*."
+    },
+    {
+     "kind": "text",
+     "text": "Lighter products are *less dense*."
+    },
     {
      "kind": "text",
      "text": "Same *weight*. More *volume*."
@@ -311,6 +412,10 @@
     {
      "kind": "text",
      "text": "The *last nine* gallons."
+    },
+    {
+     "kind": "text",
+     "text": "Hiding *all around you*."
     }
    ]
   },
@@ -319,7 +424,11 @@
    "scene": [
     {
      "kind": "text",
-     "text": "Gas. *Asphalt*. Oil. *Wax*."
+     "text": "*Propane*: cooking. *Asphalt*: roads."
+    },
+    {
+     "kind": "text",
+     "text": "*Oil*: engines. *Wax*: candles."
     }
    ]
   },
@@ -328,7 +437,15 @@
    "scene": [
     {
      "kind": "text",
-     "text": "Coke for *aluminium*."
+     "text": "Petroleum *coke*: a black solid."
+    },
+    {
+     "kind": "text",
+     "text": "Burned as *fuel*."
+    },
+    {
+     "kind": "text",
+     "text": "Electrodes for *aluminium*."
     }
    ]
   },
@@ -337,13 +454,25 @@
    "scene": [
     {
      "kind": "text",
-     "text": "Even *sulphur* comes out."
+     "text": "Sour crude: rich in *sulphur*."
+    },
+    {
+     "kind": "text",
+     "text": "Refineries pull it out *pure*."
+    },
+    {
+     "kind": "text",
+     "text": "Most of the world's sulphur: from *oil and gas*."
     }
    ]
   },
   {
    "text": "Some of the light gases never leave at all. The refinery burns them to heat its own furnaces.",
    "scene": [
+    {
+     "kind": "text",
+     "text": "Some gas never *leaves*."
+    },
     {
      "kind": "text",
      "text": "The refinery eats its *own* gas."
@@ -353,6 +482,10 @@
   {
    "text": "But here is the catch. That neat split is an average. Every barrel of crude is different, and that changes everything.",
    "scene": [
+    {
+     "kind": "text",
+     "text": "The catch: that split is an *average*."
+    },
     {
      "kind": "text",
      "text": "No two barrels are the *same*."
@@ -386,7 +519,15 @@
    "scene": [
     {
      "kind": "text",
-     "text": "Light: *easy*. Heavy: *cheap*."
+     "text": "Light sweet: more *petrol*, less work."
+    },
+    {
+     "kind": "text",
+     "text": "Heavy sour: *cheaper*."
+    },
+    {
+     "kind": "text",
+     "text": "But it needs a *complex* refinery."
     }
    ]
   },
@@ -429,7 +570,15 @@
    "scene": [
     {
      "kind": "text",
+     "text": "US *Gulf Coast* refineries."
+    },
+    {
+     "kind": "text",
      "text": "Built for *heavy* oil."
+    },
+    {
+     "kind": "text",
+     "text": "Light crude would *waste* the machines."
     }
    ]
   },
@@ -459,6 +608,11 @@
   {
    "text": "That is why the giant Dangote refinery near Lagos was such big news. It is built to process about six hundred and fifty thousand barrels a day.",
    "scene": [
+    {
+     "kind": "text",
+     "text": "Dangote refinery, near *Lagos*.",
+     "w": 0.8
+    },
     {
      "kind": "big",
      "big": 650000,
@@ -500,7 +654,15 @@
    "scene": [
     {
      "kind": "text",
-     "text": "The *crack spread*: the refiner's cut."
+     "text": "Now the *money*."
+    },
+    {
+     "kind": "text",
+     "text": "Buy *crude*. Sell *products*."
+    },
+    {
+     "kind": "text",
+     "text": "The gap: the *crack spread*."
     }
    ]
   },
@@ -531,6 +693,14 @@
   {
    "text": "When that spread is wide, refiners print money. When it is thin, they cut runs. And the pump price can move even when crude stands still.",
    "scene": [
+    {
+     "kind": "text",
+     "text": "Wide spread: refiners *print money*."
+    },
+    {
+     "kind": "text",
+     "text": "Thin spread: they *cut runs*."
+    },
     {
      "kind": "text",
      "text": "Crude *flat*. Pump *moving*."
@@ -574,12 +744,23 @@
    "text": "Refining, distribution and the station each take a slice, and then come taxes. The federal tax alone is eighteen point four cents a gallon on petrol, and states add their own.",
    "scene": [
     {
+     "kind": "text",
+     "text": "Then come *taxes*.",
+     "w": 0.8
+    },
+    {
      "kind": "big",
      "big": 18.4,
+     "caption": "federal tax on every US gallon of petrol",
      "dec": 1,
      "suffix": "¢",
-     "caption": "federal tax on every US gallon of petrol",
-     "tone": "ink"
+     "tone": "ink",
+     "w": 1.4
+    },
+    {
+     "kind": "text",
+     "text": "And *states* add their own.",
+     "w": 0.8
     }
    ]
   },
@@ -587,12 +768,23 @@
    "text": "Here is a rule of thumb you can use forever. A barrel is forty-two gallons, so every one dollar rise in crude adds about two point four cents to a gallon.",
    "scene": [
     {
+     "kind": "text",
+     "text": "A rule you can use *forever*.",
+     "w": 0.8
+    },
+    {
+     "kind": "text",
+     "text": "$1 a barrel / *42* gallons"
+    },
+    {
      "kind": "big",
      "big": 2.4,
+     "caption": "per gallon for every $1 a barrel, all else equal",
+     "prefix": "~",
      "dec": 1,
      "suffix": "¢",
-     "caption": "per gallon for every $1 a barrel, all else equal",
-     "tone": "red"
+     "tone": "red",
+     "w": 1.3
     }
    ]
   },
@@ -625,6 +817,10 @@
     {
      "kind": "text",
      "text": "The barrel *splits*."
+    },
+    {
+     "kind": "text",
+     "text": "Watch *diesel* after Russia invaded Ukraine."
     }
    ]
   },
@@ -706,7 +902,15 @@
    "scene": [
     {
      "kind": "text",
+     "text": "Seasons *matter*."
+    },
+    {
+     "kind": "text",
      "text": "Summer blend. *Summer* price."
+    },
+    {
+     "kind": "text",
+     "text": "One reason prices climb in *spring*."
     }
    ]
   },
@@ -737,7 +941,11 @@
    "scene": [
     {
      "kind": "text",
-     "text": "One: divide by *42*."
+     "text": "One: how much did *crude* move?"
+    },
+    {
+     "kind": "text",
+     "text": "Divide by *42*."
     }
    ]
   },
@@ -747,6 +955,14 @@
     {
      "kind": "text",
      "text": "Two: *which* product?"
+    },
+    {
+     "kind": "text",
+     "text": "Petrol. Diesel. Jet. *Own* supply."
+    },
+    {
+     "kind": "text",
+     "text": "Check the *crack spread*."
     }
    ]
   },
@@ -756,12 +972,20 @@
     {
      "kind": "text",
      "text": "Three: what *else* changed?"
+    },
+    {
+     "kind": "text",
+     "text": "*Taxes*. *Blend*. *Outages*."
     }
    ]
   },
   {
    "text": "If the answers do not add up to the headline, someone is selling you a scarier story than the numbers support.",
    "scene": [
+    {
+     "kind": "text",
+     "text": "Doesn't add up? A *scarier* story."
+    },
     {
      "kind": "text",
      "text": "Check the *numbers*, not the *panic*."
@@ -772,10 +996,16 @@
    "text": "So that is one barrel. Forty-two gallons of crude in, about forty-five gallons out, and less than half of it ever becomes petrol.",
    "scene": [
     {
+     "kind": "text",
+     "text": "*42* in. *45* out.",
+     "w": 0.8
+    },
+    {
      "kind": "big",
      "big": 20,
+     "caption": "of petrol from one 42-gallon barrel",
+     "prefix": "~",
      "suffix": " gal",
-     "caption": "of petrol from one 42-gallon barrel, about",
      "icon": "barrel",
      "tone": "red"
     }
@@ -786,7 +1016,11 @@
    "scene": [
     {
      "kind": "text",
-     "text": "Planes. Trucks. Roads. *Cans*."
+     "text": "*Planes*. *Trucks*. *Roads*."
+    },
+    {
+     "kind": "text",
+     "text": "Candles. Even your soda *can*."
     }
    ]
   },
@@ -796,6 +1030,10 @@
     {
      "kind": "text",
      "text": "Watch the *right part* of the barrel."
+    },
+    {
+     "kind": "text",
+     "text": "Education only. *Not* financial advice."
     }
    ]
   },

@@ -652,9 +652,15 @@ def s_compare(sc, ctx, base):
     return frame
 
 
-def s_text(sc, ctx, base):
+def text_tokens(text):
+    """'One *standard*: an old...' -> [(WORD, red?)]. Punctuation right after a *red* word stays on it (was only one of .,!?
+    -> 'STANDARD : AN', 'CRACKER : PETROL', 'CHEAPER. ..' on the one-barrel-to-petrol render)."""
     import re
-    toks = [(w.replace("*", ""), "*" in w) for w in re.findall(r"\*[^*]+\*[.,!?]?|\S+", sc["text"].upper())]
+    return [(w.replace("*", ""), "*" in w) for w in re.findall(r"\*[^*]+\*[^\s*]*|\S+", text.upper())]
+
+
+def s_text(sc, ctx, base):
+    toks = text_tokens(sc["text"])
     f = font(ANTON, 90); lines = []
     for sz in range(190, 88, -6):
         f = font(ANTON, sz)

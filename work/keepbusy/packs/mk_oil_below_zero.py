@@ -167,7 +167,7 @@ pack["description"] = ("The day a barrel of American oil settled at minus 37.63 
     "rounded.\n\nSubscribe to Barrel Brief for the numbers behind the price at the pump.")
 pack["tags"] = ["oil", "negative oil price", "WTI", "oil futures", "crude oil", "Cushing Oklahoma", "oil price crash",
                 "oil storage", "OPEC", "futures contract", "economics", "energy"]
-pack["thumb"] = {"text": "BELOW ZERO", "query": "oil storage tanks"}
+pack["thumb"] = {"text": "BELOW ZERO", "query": "oil pump jack", "photo": "wm150213352", "layout": "left"}
 pack["beats"] = [{"text": t, "scene": s} for t, s in B]
 p.write_text(json.dumps(pack, indent=1, ensure_ascii=False), encoding="utf-8")
 n = sum(len(b["scene"]) for b in pack["beats"])

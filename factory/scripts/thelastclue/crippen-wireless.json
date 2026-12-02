@@ -1,0 +1,934 @@
+{
+ "channel": "thelastclue",
+ "slug": "crippen-wireless",
+ "title": "The Captain Who Noticed A Boy Holding Hands: How A Ship's Radio Caught Dr Crippen",
+ "thumb": {
+  "strip": "SCOTLAND YARD FILE",
+  "words": "THE \"BOY\"",
+  "face_q": "Hawley Harvey Crippen"
+ },
+ "sources": [
+  "UK National Archives (MEPO 3 and DPP files on Dr Crippen); Old Bailey Proceedings, trial of Hawley Harvey Crippen and Ethel Le Neve, October 1910 (oldbaileyonline.org): Le Neve acquitted, Crippen convicted.",
+  "Wikipedia 'Hawley Harvey Crippen' and 'SS Montrose (1897)' / 'SS Laurentic (1908)': Cora Crippen last seen 31 Jan 1910; Dew interviews 8 July; Crippen and Le Neve flee 9 July; remains found 13 July; Montrose leaves Antwerp 20 July; Capt Kendall's Marconi message 22 July; Dew sails on Laurentic 23 July; arrest at Father Point, Quebec, 31 July; Crippen hanged 23 Nov 1910 at Pentonville.",
+  "Marconi Company / Science Museum Group note on the Crippen case as an early wireless-telegraph arrest ('often described as the first'). Hedged in script: the Kendall message wording, the 'first' claim. No gore: victim's remains mentioned only in one line.",
+  "Trial evidence (Old Bailey Proceedings / Notable British Trials 'Trial of H. H. Crippen', ed. Filson Young): Lewis & Burrows hyoscine purchase, Spilsbury scar evidence, Jones Brothers pyjama jacket and matching trousers, the brooch and the Guild letter.",
+  "Later DNA claim: Foran, Trestrail et al., Journal of Forensic Sciences (mitochondrial DNA/Y-chromosome test of the Crippen slide) - reported as a disputed claim.",
+  "Empress of Ireland: Library and Archives Canada / Canadian Museum of History - sank off Pointe-au-Pere (Father Point) after a collision with the collier Storstad, 1,012 dead; Captain Henry Kendall survived.",
+  "Footage/photos: Wikimedia Commons and LoC 1910 photos (PD), archive.org early 1900s ocean liner and London street film."
+ ],
+ "beats": [
+  {
+   "text": "July 1910. A big passenger ship is crossing the Atlantic, on its way to Canada, with a few hundred people on board.",
+   "v": [
+    {
+     "t": "video",
+     "q": "ocean liner 1910",
+     "alt": "steamship ocean liner"
+    },
+    {
+     "t": "big",
+     "big": "JULY",
+     "small": "1910"
+    }
+   ]
+  },
+  {
+   "text": "On the deck of the ship, the captain notices something odd about two of the passengers.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "SS Montrose 1897",
+     "alt": "ocean liner passengers 1910"
+    },
+    {
+     "t": "card",
+     "text": "SOMETHING ODD"
+    }
+   ]
+  },
+  {
+   "text": "A middle aged man in glasses, and a slim young boy, travelling as father and son. And they are holding hands.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Hawley Harvey Crippen",
+     "alt": "Crippen disguise"
+    },
+    {
+     "t": "card",
+     "text": "HOLDING HANDS"
+    }
+   ]
+  },
+  {
+   "text": "Boys that age do not usually hold their fathers' hands. And this boy's clothes do not seem to fit well.",
+   "v": [
+    {
+     "t": "video",
+     "q": "Edwardian passengers ship deck",
+     "alt": "passengers on ship deck vintage"
+    },
+    {
+     "t": "card",
+     "text": "A BAD FIT"
+    }
+   ]
+  },
+  {
+   "text": "The captain has read the newspapers. He has a very strong suspicion. And on board his ship, there is a machine that no hunted man had faced before.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Marconi wireless telegraph",
+     "alt": "Marconi wireless operator"
+    },
+    {
+     "t": "card",
+     "text": "A NEW MACHINE"
+    }
+   ]
+  },
+  {
+   "text": "It is a wireless telegraph. And in the next few days, it will turn a quiet voyage into the first great chase of the radio age.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Marconi wireless station",
+     "alt": "early radio operator"
+    },
+    {
+     "t": "card",
+     "text": "THE RADIO AGE"
+    }
+   ]
+  },
+  {
+   "text": "To understand why, we have to go back six months, to a house in north London.",
+   "v": [
+    {
+     "t": "video",
+     "q": "London street 1910",
+     "alt": "Edwardian London street"
+    },
+    {
+     "t": "big",
+     "big": "LONDON",
+     "small": "six months earlier"
+    }
+   ]
+  },
+  {
+   "text": "The man is Hawley Harvey Crippen, an American doctor, quiet and polite. He lives at number thirty nine Hilldrop Crescent with his wife Cora.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Hawley Harvey Crippen",
+     "alt": "Crippen Hilldrop Crescent"
+    },
+    {
+     "t": "card",
+     "text": "DR CRIPPEN"
+    }
+   ]
+  },
+  {
+   "text": "He was born in Coldwater, Michigan, and trained in homeopathic medicine. In London he did not work in a hospital. He sold patent medicines, little bottles that promised to cure almost anything.",
+   "v": [
+    {
+     "t": "video",
+     "q": "patent medicine bottles",
+     "alt": "old pharmacy bottles"
+    },
+    {
+     "t": "card",
+     "text": "A MEDICINE SELLER"
+    }
+   ]
+  },
+  {
+   "text": "Cora was a would be music hall singer, with the stage name Belle Elmore. She had many friends in the music hall world.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Cora Crippen Belle Elmore",
+     "alt": "Belle Elmore music hall"
+    },
+    {
+     "t": "card",
+     "text": "BELLE ELMORE"
+    }
+   ]
+  },
+  {
+   "text": "Her real name was Kunigunde Mackamotzki. She was loud, lively and loved to be seen. Her husband was the opposite: small, quiet and careful.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "music hall 1910",
+     "alt": "Edwardian theatre stage"
+    },
+    {
+     "t": "card",
+     "text": "LOUD AND LIVELY"
+    }
+   ]
+  },
+  {
+   "text": "She was also the honorary treasurer of the Music Hall Ladies' Guild, a charity run by performers.",
+   "v": [
+    {
+     "t": "video",
+     "q": "Edwardian theatre audience",
+     "alt": "music hall"
+    },
+    {
+     "t": "card",
+     "text": "THE LADIES' GUILD"
+    }
+   ]
+  },
+  {
+   "text": "After a party at the end of January, she was never seen again.",
+   "v": [
+    {
+     "t": "video",
+     "q": "Edwardian London house",
+     "alt": "London house 1910"
+    },
+    {
+     "t": "big",
+     "big": "JAN 31",
+     "small": "last seen"
+    }
+   ]
+  },
+  {
+   "text": "Crippen told her friends she had gone to America. Then he said she was ill. Then he said she had died there.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Edwardian steamship New York",
+     "alt": "steamship to America 1910"
+    },
+    {
+     "t": "card",
+     "text": "THREE STORIES"
+    }
+   ]
+  },
+  {
+   "text": "The Guild even got a letter, signed with her stage name, resigning from her job in a hurry, because she had to sail to America.",
+   "v": [
+    {
+     "t": "video",
+     "q": "old letter handwriting",
+     "alt": "vintage letter"
+    },
+    {
+     "t": "card",
+     "text": "A HURRIED LETTER"
+    }
+   ]
+  },
+  {
+   "text": "And soon his young secretary, Ethel Le Neve, was seen wearing Cora's jewellery, and living in the house.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Ethel Le Neve",
+     "alt": "Ethel Le Neve 1910"
+    },
+    {
+     "t": "card",
+     "text": "ETHEL LE NEVE"
+    }
+   ]
+  },
+  {
+   "text": "At a music hall ball, Ethel turned up wearing a brooch. The Guild ladies knew that brooch. It was Cora's.",
+   "v": [
+    {
+     "t": "video",
+     "q": "antique brooch jewellery",
+     "alt": "vintage jewellery"
+    },
+    {
+     "t": "card",
+     "text": "CORA'S BROOCH"
+    }
+   ]
+  },
+  {
+   "text": "Cora's friends were not convinced. They went to the police.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Scotland Yard 1910",
+     "alt": "Scotland Yard New Scotland Yard"
+    },
+    {
+     "t": "card",
+     "text": "THE FRIENDS TALK"
+    }
+   ]
+  },
+  {
+   "text": "A Scotland Yard inspector named Walter Dew came to ask Dr Crippen some questions.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Walter Dew inspector",
+     "alt": "Inspector Walter Dew"
+    },
+    {
+     "t": "card",
+     "text": "INSPECTOR DEW"
+    }
+   ]
+  },
+  {
+   "text": "Crippen was calm. He told Dew that he had lied about his wife's death because he was embarrassed. She had actually left him for another man.",
+   "v": [
+    {
+     "t": "video",
+     "q": "Edwardian detective interview",
+     "alt": "vintage detective police 1910"
+    },
+    {
+     "t": "card",
+     "text": "A CALM LIE"
+    }
+   ]
+  },
+  {
+   "text": "Dew looked around the house, and found nothing. And he almost let it go.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Inspector Walter Dew",
+     "alt": "Scotland Yard detectives 1910"
+    },
+    {
+     "t": "card",
+     "text": "NOTHING FOUND"
+    }
+   ]
+  },
+  {
+   "text": "But a few days later, he came back to ask one last question. And Crippen and Le Neve were gone.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Hilldrop Crescent London",
+     "alt": "London terraced house 1910"
+    },
+    {
+     "t": "big",
+     "big": "GONE",
+     "small": "vanished"
+    }
+   ]
+  },
+  {
+   "text": "This time, Dew searched the house properly. And in the cellar, under the bricks, he found human remains.",
+   "v": [
+    {
+     "t": "video",
+     "q": "old cellar",
+     "alt": "cellar bricks old house"
+    },
+    {
+     "t": "card",
+     "text": "THE CELLAR"
+    }
+   ]
+  },
+  {
+   "text": "It was Cora. Doctors found traces of a poison called hyoscine.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "hyoscine poison",
+     "alt": "old pharmacy bottles"
+    },
+    {
+     "t": "list",
+     "title": "THE EVIDENCE",
+     "lines": [
+      "remains in the cellar",
+      "traces of hyoscine",
+      "a missing doctor"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And a chemist's shop near his office had a record. In January, Dr Crippen had bought five grains of hyoscine. A rare thing for anyone to buy.",
+   "v": [
+    {
+     "t": "video",
+     "q": "old pharmacy chemist shop",
+     "alt": "apothecary bottles"
+    },
+    {
+     "t": "big",
+     "big": "5 GRAINS",
+     "small": "of hyoscine"
+    }
+   ]
+  },
+  {
+   "text": "But there was a problem. There was no head, and almost no bones. So how could anyone prove the remains were Cora?",
+   "v": [
+    {
+     "t": "video",
+     "q": "old cellar",
+     "alt": "dark cellar stairs"
+    },
+    {
+     "t": "card",
+     "text": "NO FACE"
+    }
+   ]
+  },
+  {
+   "text": "A young pathologist, Bernard Spilsbury, found a piece of skin with a scar. Cora had had an operation, and the scar matched.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Bernard Spilsbury",
+     "alt": "Edwardian laboratory microscope"
+    },
+    {
+     "t": "card",
+     "text": "A SCAR"
+    }
+   ]
+  },
+  {
+   "text": "And there was one more clue, wrapped around the remains. Part of a pyjama jacket, with a shop label inside.",
+   "v": [
+    {
+     "t": "video",
+     "q": "vintage pyjamas",
+     "alt": "old clothes fabric"
+    },
+    {
+     "t": "card",
+     "text": "A SHOP LABEL"
+    }
+   ]
+  },
+  {
+   "text": "That pattern had only gone on sale after the Crippens moved into the house. And the matching pyjama trousers were found in Crippen's bedroom.",
+   "v": [
+    {
+     "t": "video",
+     "q": "Edwardian bedroom",
+     "alt": "old wardrobe"
+    },
+    {
+     "t": "card",
+     "text": "THE MATCHING HALF"
+    }
+   ]
+  },
+  {
+   "text": "Now the whole country was looking for Dr Crippen. Posters went up. Newspapers printed his face.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Crippen wanted poster",
+     "alt": "Crippen wanted notice 1910"
+    },
+    {
+     "t": "card",
+     "text": "WANTED"
+    }
+   ]
+  },
+  {
+   "text": "And somewhere in Europe, Crippen and Le Neve were hiding. He had shaved off his moustache and taken off his glasses.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Ethel Le Neve",
+     "alt": "Le Neve disguise"
+    },
+    {
+     "t": "card",
+     "text": "A NEW LOOK"
+    }
+   ]
+  },
+  {
+   "text": "They sailed from Antwerp, in Belgium, on a ship called the Montrose, bound for Quebec. They bought tickets as Mr Robinson and his sixteen year old son.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Antwerp harbour 1910",
+     "alt": "Antwerp port 1910"
+    },
+    {
+     "t": "big",
+     "big": "JULY 20",
+     "small": "sailing from Antwerp"
+    }
+   ]
+  },
+  {
+   "text": "She wore a boy's suit. Crippen, it seems, thought it was the perfect disguise.",
+   "v": [
+    {
+     "t": "video",
+     "q": "Edwardian boy suit",
+     "alt": "vintage boy clothes"
+    },
+    {
+     "t": "card",
+     "text": "THE DISGUISE"
+    }
+   ]
+  },
+  {
+   "text": "But the Montrose's captain was Henry Kendall, an observant man, who paid attention to his passengers.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Henry Kendall captain",
+     "alt": "Captain Henry George Kendall"
+    },
+    {
+     "t": "card",
+     "text": "CAPTAIN KENDALL"
+    }
+   ]
+  },
+  {
+   "text": "By his own later account, he saw that the pair were unusually close. That the boy's suit fitted badly, and that the trousers seemed to be held up with a pin.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Captain Henry Kendall",
+     "alt": "ship captain 1910"
+    },
+    {
+     "t": "card",
+     "text": "SMALL DETAILS"
+    }
+   ]
+  },
+  {
+   "text": "He also noticed that the father had a pale patch on his upper lip, where a moustache had recently been. And the captain had read the newspaper stories about the wanted doctor.",
+   "v": [
+    {
+     "t": "video",
+     "q": "ship deck 1910",
+     "alt": "ocean liner deck vintage"
+    },
+    {
+     "t": "card",
+     "text": "A PALE PATCH"
+    }
+   ]
+  },
+  {
+   "text": "So the captain made a quiet decision. He went to the ship's wireless room, and sent a message.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Marconi wireless telegraph",
+     "alt": "ship wireless room 1910"
+    },
+    {
+     "t": "card",
+     "text": "THE WIRELESS ROOM"
+    }
+   ]
+  },
+  {
+   "text": "It was, in short, a message to Scotland Yard. The captain said he had strong suspicions that the wanted doctor was on board, with a woman dressed as a boy.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Marconi wireless station",
+     "alt": "telegraph message 1910"
+    },
+    {
+     "t": "big",
+     "big": "JULY 22",
+     "small": "the message"
+    }
+   ]
+  },
+  {
+   "text": "The message is usually quoted with one line that sums it up. Voice, manner and build undoubtedly a girl.",
+   "v": [
+    {
+     "t": "video",
+     "q": "telegraph operator morse",
+     "alt": "old telegraph key"
+    },
+    {
+     "t": "card",
+     "text": "\"A GIRL\""
+    }
+   ]
+  },
+  {
+   "text": "Remember, Crippen had no idea. On the Montrose, he was walking the decks, chatting with the other passengers.",
+   "v": [
+    {
+     "t": "video",
+     "q": "ocean liner passengers 1910",
+     "alt": "ocean liner 1910"
+    },
+    {
+     "t": "card",
+     "text": "HE HAD NO IDEA"
+    }
+   ]
+  },
+  {
+   "text": "Kendall later said that Crippen heard the crackle of the ship's wireless and told him what a wonderful invention it was. He had no idea it was talking about him.",
+   "v": [
+    {
+     "t": "video",
+     "q": "old radio spark",
+     "alt": "vintage radio equipment"
+    },
+    {
+     "t": "card",
+     "text": "\"A WONDERFUL INVENTION\""
+    }
+   ]
+  },
+  {
+   "text": "The message was passed on to Scotland Yard. And Inspector Dew did something bold.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Scotland Yard 1910",
+     "alt": "London Scotland Yard 1910"
+    },
+    {
+     "t": "card",
+     "text": "THE CHASE BEGINS"
+    }
+   ]
+  },
+  {
+   "text": "He got on a faster ship. The Montrose was slow. The Laurentic, leaving Liverpool, would cross much faster.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "SS Laurentic 1908",
+     "alt": "steamship Liverpool 1910"
+    },
+    {
+     "t": "big",
+     "big": "JULY 23",
+     "small": "Dew sails"
+    }
+   ]
+  },
+  {
+   "text": "So he would beat them across the Atlantic. And he did.",
+   "v": [
+    {
+     "t": "video",
+     "q": "Atlantic ocean liner",
+     "alt": "Atlantic ocean waves ship"
+    },
+    {
+     "t": "card",
+     "text": "A RACE ACROSS THE OCEAN"
+    }
+   ]
+  },
+  {
+   "text": "In the meantime, the whole world was reading about it. Day by day, newspapers followed the chase. Readers on both sides of the Atlantic knew what Crippen did not.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "1910 newspaper Crippen",
+     "alt": "London newspaper 1910"
+    },
+    {
+     "t": "card",
+     "text": "THE WORLD WATCHES"
+    }
+   ]
+  },
+  {
+   "text": "At the Saint Lawrence River in Canada, a pilot boat goes out to meet every ship coming in. The Laurentic had arrived days ahead.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Father Point Quebec",
+     "alt": "Saint Lawrence River ship"
+    },
+    {
+     "t": "card",
+     "text": "FATHER POINT, QUEBEC"
+    }
+   ]
+  },
+  {
+   "text": "And on the morning of July thirty first, a small boat climbed up the side of the Montrose. In it were some men dressed as pilots.",
+   "v": [
+    {
+     "t": "video",
+     "q": "pilot boat Saint Lawrence",
+     "alt": "ship pilot boat vintage"
+    },
+    {
+     "t": "big",
+     "big": "JULY 31",
+     "small": "at Father Point"
+    }
+   ]
+  },
+  {
+   "text": "One of them was Inspector Dew. He walked up the deck. He found Mr Robinson. And he took off his hat.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Inspector Walter Dew",
+     "alt": "Walter Dew arrest"
+    },
+    {
+     "t": "card",
+     "text": "THE ARREST"
+    }
+   ]
+  },
+  {
+   "text": "Crippen looked up and recognised him. According to Dew, he said, thank God it is over. The suspense, he said, had been too much.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Hawley Harvey Crippen",
+     "alt": "Crippen arrested ship"
+    },
+    {
+     "t": "card",
+     "text": "\"IT IS OVER\""
+    }
+   ]
+  },
+  {
+   "text": "The chase was over. And it had all begun with a ship's captain, and a wireless.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Crippen Le Neve arrest",
+     "alt": "Crippen Le Neve Dew Montrose"
+    },
+    {
+     "t": "card",
+     "text": "THE WIRELESS CAUGHT HIM"
+    }
+   ]
+  },
+  {
+   "text": "In October, at the Old Bailey in London, Crippen was put on trial for murder.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Old Bailey",
+     "alt": "Old Bailey London 1910"
+    },
+    {
+     "t": "big",
+     "big": "OCTOBER",
+     "small": "the Old Bailey"
+    }
+   ]
+  },
+  {
+   "text": "Ethel Le Neve was tried separately, and she was found not guilty.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Ethel Le Neve",
+     "alt": "Le Neve trial"
+    },
+    {
+     "t": "card",
+     "text": "NOT GUILTY"
+    }
+   ]
+  },
+  {
+   "text": "Crippen was convicted, and in November, he was hanged.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Pentonville Prison",
+     "alt": "Pentonville Prison London"
+    },
+    {
+     "t": "big",
+     "big": "NOV 23",
+     "small": "Pentonville"
+    }
+   ]
+  },
+  {
+   "text": "He told the court he knew nothing about the remains in his cellar. The jury took less than half an hour to decide.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Hawley Harvey Crippen",
+     "alt": "Crippen trial"
+    },
+    {
+     "t": "card",
+     "text": "THE VERDICT"
+    }
+   ]
+  },
+  {
+   "text": "For almost a century, that seemed to be the end of it. Then, much later, a team of American scientists tested a slide of the old tissue.",
+   "v": [
+    {
+     "t": "video",
+     "q": "DNA laboratory",
+     "alt": "science laboratory microscope"
+    },
+    {
+     "t": "card",
+     "text": "A NEW TEST"
+    }
+   ]
+  },
+  {
+   "text": "They claimed the sample came from a man, not a woman. Other experts questioned how the sample and the relatives were chosen. It has never been settled.",
+   "v": [
+    {
+     "t": "video",
+     "q": "DNA sequence",
+     "alt": "laboratory test tubes"
+    },
+    {
+     "t": "card",
+     "text": "NEVER SETTLED"
+    }
+   ]
+  },
+  {
+   "text": "Ethel Le Neve went on to live quietly under another name. She married, raised a family, and rarely spoke about the case.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Ethel Le Neve",
+     "alt": "Edwardian woman portrait"
+    },
+    {
+     "t": "card",
+     "text": "A QUIET LIFE"
+    }
+   ]
+  },
+  {
+   "text": "The case changed the way police thought about speed. Messages could now cross the sea faster than any ship.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Marconi wireless telegraph",
+     "alt": "Marconi radio operator"
+    },
+    {
+     "t": "card",
+     "text": "FASTER THAN SHIPS"
+    }
+   ]
+  },
+  {
+   "text": "And ever since, the Crippen chase has been told as one of the first times a criminal was caught with the help of radio.",
+   "v": [
+    {
+     "t": "video",
+     "q": "vintage radio",
+     "alt": "early radio equipment"
+    },
+    {
+     "t": "card",
+     "text": "FIRST OF ITS KIND"
+    }
+   ]
+  },
+  {
+   "text": "And Captain Kendall? A few years later, he was in command of another liner, the Empress of Ireland.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Empress of Ireland ship",
+     "alt": "ocean liner"
+    },
+    {
+     "t": "card",
+     "text": "EMPRESS OF IRELAND"
+    }
+   ]
+  },
+  {
+   "text": "On a foggy night in the Saint Lawrence, near Father Point, the same place Crippen was arrested, another ship hit her. More than a thousand people died. Kendall survived.",
+   "v": [
+    {
+     "t": "video",
+     "q": "foggy sea night",
+     "alt": "fog ocean"
+    },
+    {
+     "t": "big",
+     "big": "1,000+",
+     "small": "lost near Father Point"
+    }
+   ]
+  },
+  {
+   "text": "Some people later said Crippen had cursed him. There is no proof of that. But it is one more strange turn in this story.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Henry Kendall captain",
+     "alt": "ship captain portrait"
+    },
+    {
+     "t": "card",
+     "text": "A CURSE?"
+    }
+   ]
+  },
+  {
+   "text": "Dr Crippen planned the disguise, the ticket and the route. What he didn't plan for was a captain who paid attention.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Henry Kendall captain",
+     "alt": "Captain Henry Kendall"
+    },
+    {
+     "t": "card",
+     "text": "THE LAST CLUE"
+    }
+   ]
+  },
+  {
+   "text": "If you like cases cracked by one tiny detail, subscribe. Next time, a pair of glasses with a rare hinge that broke the perfect crime.",
+   "v": [
+    {
+     "t": "video",
+     "q": "vintage spectacles glasses",
+     "alt": "antique eyeglasses"
+    },
+    {
+     "t": "card",
+     "text": "SUBSCRIBE"
+    }
+   ]
+  }
+ ]
+}

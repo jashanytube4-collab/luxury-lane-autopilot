@@ -21620,12 +21620,16 @@
   "video_len": 681
  },
  "official film 0NWonDkskvo \" \"": {
-  "last_short": "2026-12-02",
-  "montage_used": 10,
+  "last_short": "2026-12-03",
+  "montage_used": 11,
   "remix_ranges": [
    [
     4.971630536790862,
     6.638663743725623
+   ],
+   [
+    62.23397835841542,
+    63.81279806967055
    ]
   ],
   "remix_reset": "2026-12-02",
@@ -21858,8 +21862,8 @@
   "video_len": 75
  },
  "official film BTBBySHMTck : \" \"": {
-  "last_short": "2026-12-02",
-  "montage_used": 12,
+  "last_short": "2026-12-03",
+  "montage_used": 13,
   "remix_ranges": [
    [
     7.798414374906613,
@@ -21876,6 +21880,10 @@
    [
     48.95276914569017,
     51.27939763767484
+   ],
+   [
+    75.86797830962969,
+    78.43007784383899
    ]
   ],
   "remix_reset": "2026-12-01",
@@ -21905,7 +21913,7 @@
  },
  "official film C57H2NuvHzw official footage of sheikh hamdan": {
   "last_short": "2026-12-03",
-  "montage_used": 13,
+  "montage_used": 14,
   "remix_ranges": [
    [
     63.88270475622452,
@@ -21918,6 +21926,10 @@
    [
     128.93349206920655,
     131.1647131789368
+   ],
+   [
+    27.981018943102814,
+    29.802948312567228
    ]
   ],
   "remix_reset": "2026-12-02",
@@ -22048,7 +22060,7 @@
  },
  "official film GUwZ4jFrDak official footage of sheikh hamdan": {
   "last_short": "2026-12-03",
-  "montage_used": 15,
+  "montage_used": 16,
   "remix_ranges": [
    [
     567.6045447408729,
@@ -22065,6 +22077,10 @@
    [
     49.44,
     51.32
+   ],
+   [
+    684.556705534552,
+    686.5915382200982
    ]
   ],
   "remix_reset": "2026-12-02",
@@ -22705,8 +22721,8 @@
   "video_len": 172
  },
  "official film fGEM_-h_64w official footage of sheikh hamdan": {
-  "last_short": "2026-12-02",
-  "montage_used": 11,
+  "last_short": "2026-12-03",
+  "montage_used": 12,
   "remix_ranges": [
    [
     57.993493874103166,
@@ -22723,6 +22739,10 @@
    [
     101.39918355991325,
     103.68559620041654
+   ],
+   [
+    87.4454972857883,
+    88.898461237573
    ]
   ],
   "remix_reset": "2026-12-02",
@@ -22963,7 +22983,7 @@
  },
  "official film qi3G9vWoOmM \" \"": {
   "last_short": "2026-12-03",
-  "montage_used": 15,
+  "montage_used": 16,
   "remix_ranges": [
    [
     63.741311776100865,
@@ -22976,6 +22996,10 @@
    [
     69.38848524343668,
     71.66516090406385
+   ],
+   [
+    19.935727984674983,
+    22.348644415502566
    ]
   ],
   "remix_reset": "2026-12-02",
@@ -23208,8 +23232,8 @@
   "video_len": 41
  },
  "official film yUdnxULJOEU official footage of sheikh hamdan": {
-  "last_short": "2026-12-02",
-  "montage_used": 12,
+  "last_short": "2026-12-03",
+  "montage_used": 13,
   "remix_ranges": [
    [
     333.5983900965539,
@@ -23246,6 +23270,10 @@
    [
     113.68795689199031,
     115.82981752314483
+   ],
+   [
+    128.67439427539247,
+    130.8181739475475
    ]
   ],
   "shot_ranges": [
@@ -23267,6 +23295,7 @@
  "official film yeorow1zzyk \" 2024\"": {
   "last_short": "2026-12-03",
   "montage_used": 10,
+  "remix_exhausted": true,
   "remix_ranges": [
    [
     41.50509711347551,

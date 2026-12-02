@@ -1,0 +1,1091 @@
+{
+ "channel": "leviathanlore",
+ "slug": "blue-whale-orcas",
+ "title": "The Only Animals That Dare Hunt A Blue Whale",
+ "description": "Orcas killing the largest animal that has ever lived: the first recorded kills of blue whales off Bremer Bay, Western Australia, why scientists doubted it for so long, and what whaling has to do with it.\n\nSources: Totterdell et al., Marine Mammal Science ('The first three records of killer whales (Orcinus orca) killing and eating blue whales (Balaenoptera musculus)'); Tarpy, National Geographic (killer whale attack off Baja California); Ford & Reeves, Mammal Review ('Fight or flight: antipredator strategies of baleen whales'); Pitman et al., Marine Mammal Science (humpback whales interfering with killer whale attacks); NOAA Fisheries (blue whale, killer whale); Branch et al. (Southern Hemisphere blue whale catches). All animal art is drawn procedurally; nothing to credit.",
+ "tags": [
+  "blue whale",
+  "orca",
+  "killer whale",
+  "orca vs blue whale",
+  "Bremer Bay",
+  "ocean predators",
+  "apex predator",
+  "whale hunt",
+  "marine biology"
+ ],
+ "thumb": {
+  "text": "WHALE KILLERS",
+  "query": "blue whale"
+ },
+ "beats": [
+  {
+   "text": "Imagine you are the biggest animal that has ever lived. Thirty metres long. Heavier than any dinosaur we know. Nothing in the ocean dares to touch you.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "blue_whale",
+     "cap": "THE BIGGEST *EVER*",
+     "len": 0.74,
+     "y": 0.55,
+     "depth": 0.3,
+     "label": "BLUE WHALE",
+     "sub": "UP TO ~30 M"
+    },
+    {
+     "kind": "text",
+     "text": "Nothing *dares* touch you",
+     "animal": "blue_whale",
+     "depth": 0.3
+    }
+   ]
+  },
+  {
+   "text": "Then, off the south coast of Australia, a pack of hunters a fraction of your size closes in around you. And they are not leaving.",
+   "scene": [
+    {
+     "kind": "pin",
+     "title": "BREMER BAY, *AUSTRALIA*",
+     "region": [
+      105,
+      -45,
+      160,
+      -10
+     ],
+     "pins": [
+      {
+       "lon": 119.4,
+       "lat": -34.4,
+       "label": "BREMER BAY"
+      }
+     ]
+    },
+    {
+     "kind": "ocean",
+     "animal": "orca",
+     "cap": "YOU ARE *SURROUNDED*",
+     "len": 0.5,
+     "y": 0.55,
+     "depth": 0.4,
+     "dir": -1,
+     "label": "ORCA PACK"
+    }
+   ]
+  },
+  {
+   "text": "For a long time, scientists were not sure this could happen at all. A healthy adult blue whale seemed too big, too fast and too strong for anything except humans.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Too big to *kill*?",
+     "animal": "blue_whale",
+     "depth": 0.35
+    }
+   ]
+  },
+  {
+   "text": "They were wrong. And the animals that proved it are the smartest hunters in the sea.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "They were *wrong*",
+     "animal": "orca",
+     "depth": 0.4
+    }
+   ]
+  },
+  {
+   "text": "Three questions. Who are these hunters? How do you kill the largest animal on Earth? And why did it take us so long to see it?",
+   "scene": [
+    {
+     "kind": "cards",
+     "title": "THREE *QUESTIONS*",
+     "hl": 0,
+     "cards": [
+      {
+       "animal": "orca",
+       "label": "Who hunts?"
+      },
+      {
+       "animal": "blue_whale",
+       "label": "How?"
+      },
+      {
+       "animal": "diver",
+       "label": "Why so late?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "To answer them, we start with the giant itself. A blue whale can grow to around thirty metres. That is longer than two city buses parked end to end.",
+   "scene": [
+    {
+     "kind": "scale",
+     "title": "HOW *BIG* IS BIG",
+     "items": [
+      {
+       "animal": "blue_whale",
+       "m": 30,
+       "label": "BLUE WHALE",
+       "hl": true
+      },
+      {
+       "animal": "bus",
+       "m": 12,
+       "label": "CITY BUS"
+      },
+      {
+       "animal": "diver",
+       "m": 1.8,
+       "label": "YOU"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The biggest ones weigh more than one hundred and fifty tonnes.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 150,
+     "prefix": "",
+     "suffix": "+ T",
+     "caption": "TONNES: THE *HEAVIEST* EVER",
+     "animal": "blue_whale",
+     "depth": 0.4
+    }
+   ]
+  },
+  {
+   "text": "Its heart alone weighs about one hundred and eighty kilograms. That number comes from a real heart, taken from a whale that washed ashore and weighed by scientists.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 180,
+     "prefix": "~",
+     "suffix": " KG",
+     "caption": "KG: ITS *HEART* ALONE",
+     "animal": "blue_whale",
+     "depth": 0.45
+    }
+   ]
+  },
+  {
+   "text": "And its tongue can weigh as much as an elephant. Remember that tongue. It matters later.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "A tongue like an *elephant*",
+     "depth": 0.4
+    },
+    {
+     "kind": "text",
+     "text": "*Remember* the tongue",
+     "animal": "blue_whale",
+     "depth": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Even a newborn calf is about seven metres long and weighs around two and a half tonnes. It drinks hundreds of litres of milk every single day.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "blue_whale",
+     "cap": "EVEN THE *BABY* IS HUGE",
+     "len": 0.42,
+     "y": 0.58,
+     "depth": 0.35,
+     "dir": -1,
+     "label": "NEWBORN CALF",
+     "sub": "~7 M, ~2.5 T"
+    }
+   ]
+  },
+  {
+   "text": "And yet, the blue whale has almost no weapons. No teeth. No claws. Just baleen plates for filtering tiny krill out of the water.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "No teeth. No *weapons*.",
+     "animal": "blue_whale",
+     "depth": 0.35
+    }
+   ]
+  },
+  {
+   "text": "It gulps huge mouthfuls of sea water and pushes it out through the baleen. On a good day, that adds up to several tonnes of krill.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "blue_whale",
+     "cap": "A *GENTLE* GIANT",
+     "len": 0.7,
+     "y": 0.5,
+     "depth": 0.3,
+     "school": true,
+     "label": "BLUE WHALE",
+     "sub": "KRILL EATER"
+    }
+   ]
+  },
+  {
+   "text": "Its only real defences are its size and its speed. In a short burst, a blue whale can swim at around thirty kilometres an hour.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Size and *speed*",
+     "animal": "blue_whale",
+     "dir": -1,
+     "depth": 0.35
+    }
+   ]
+  },
+  {
+   "text": "For something that large, that is very fast. But there is one hunter that is faster.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "One hunter is *faster*",
+     "animal": "orca",
+     "depth": 0.45
+    }
+   ]
+  },
+  {
+   "text": "The orca. People call it the killer whale, but it is actually the largest member of the dolphin family.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "orca",
+     "cap": "THE *KILLER* WHALE",
+     "len": 0.6,
+     "y": 0.55,
+     "depth": 0.4,
+     "label": "ORCA",
+     "sub": "THE BIGGEST DOLPHIN",
+     "glow": true
+    }
+   ]
+  },
+  {
+   "text": "Old sailors watched it attack whales and called it the whale killer. Over time, the name got flipped around.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "From whale killer to *killer whale*",
+     "animal": "orca",
+     "dir": -1,
+     "depth": 0.4
+    }
+   ]
+  },
+  {
+   "text": "A big male can reach about nine metres. Its teeth are around ten centimetres long. And it can burst through the water at around fifty kilometres an hour.",
+   "scene": [
+    {
+     "kind": "bars",
+     "title": "TOP SPEED IN *KM/H*",
+     "unit": "KM/H",
+     "items": [
+      {
+       "label": "Orca",
+       "value": 50,
+       "animal": "orca"
+      },
+      {
+       "label": "Blue whale",
+       "value": 30,
+       "animal": "blue_whale"
+      },
+      {
+       "label": "Top swimmer",
+       "value": 8,
+       "animal": "diver"
+      }
+     ],
+     "hl": [
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Next to a blue whale, though, a single orca is tiny.",
+   "scene": [
+    {
+     "kind": "scale",
+     "title": "ONE ORCA VS *THE GIANT*",
+     "items": [
+      {
+       "animal": "blue_whale",
+       "m": 30,
+       "label": "BLUE WHALE"
+      },
+      {
+       "animal": "orca",
+       "m": 9,
+       "label": "ORCA",
+       "hl": true
+      },
+      {
+       "animal": "diver",
+       "m": 1.8,
+       "label": "YOU"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "One orca could never kill a blue whale. So orcas never hunt a whale alone.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "They never hunt *alone*",
+     "animal": "orca",
+     "depth": 0.45
+    }
+   ]
+  },
+  {
+   "text": "They live in tight family groups called pods, and they are led by the oldest females.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "orca",
+     "cap": "LED BY *GRANDMOTHERS*",
+     "len": 0.55,
+     "y": 0.55,
+     "depth": 0.45,
+     "dir": -1,
+     "label": "ORCA POD"
+    }
+   ]
+  },
+  {
+   "text": "In fact, orcas are one of only a few animals, along with humans, where females keep living for decades after they stop having young. Those grandmothers lead the pod to food, especially in hard years.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The *grandmothers* lead",
+     "animal": "orca",
+     "depth": 0.45
+    }
+   ]
+  },
+  {
+   "text": "And every pod has its own culture. Its own calls. Its own favourite food. Its own way of hunting.",
+   "scene": [
+    {
+     "kind": "cards",
+     "title": "EVERY POD IS *DIFFERENT*",
+     "hl": 2,
+     "cards": [
+      {
+       "animal": "fish",
+       "label": "Fish eaters"
+      },
+      {
+       "animal": "shark",
+       "label": "Shark hunters"
+      },
+      {
+       "animal": "blue_whale",
+       "label": "Whale hunters"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Some orcas eat only fish, and will ignore a seal swimming right next to them. Others hunt seals, dolphins and whales.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Fish only. Or *meat* only.",
+     "animal": "fish",
+     "depth": 0.4
+    }
+   ]
+  },
+  {
+   "text": "In Antarctica, some pods swim side by side to make a wave that washes seals off floating ice. In Argentina, some orcas charge up onto the beach to grab sea lion pups, then wriggle back into the sea.",
+   "scene": [
+    {
+     "kind": "pin",
+     "title": "LEARNED *TRICKS*",
+     "region": [
+      -95,
+      -75,
+      -25,
+      -20
+     ],
+     "pins": [
+      {
+       "lon": -63.8,
+       "lat": -42.1,
+       "label": "BEACH ATTACKS"
+      },
+      {
+       "lon": -62.0,
+       "lat": -65.0,
+       "label": "WAVE WASHING"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "None of this is instinct alone. Young orcas learn it by watching the adults. It is passed down like a family recipe.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Passed down like a *recipe*",
+     "animal": "orca",
+     "depth": 0.45
+    }
+   ]
+  },
+  {
+   "text": "And off the south coast of Australia, one population of orcas has learned the hardest recipe of all.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "orca",
+     "cap": "THE *HARDEST* RECIPE",
+     "len": 0.6,
+     "y": 0.5,
+     "depth": 0.5,
+     "label": "BREMER ORCAS"
+    }
+   ]
+  },
+  {
+   "text": "But first, here is why scientists doubted it. For a long time, people had seen orcas chase big whales, but almost never seen the end.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Seen the *chase*. Never the end.",
+     "depth": 0.35
+    }
+   ]
+  },
+  {
+   "text": "Off Mexico's Baja California, researchers once watched around thirty orcas attack a young blue whale for about five hours. They tore chunks from its body.",
+   "scene": [
+    {
+     "kind": "pin",
+     "title": "BAJA *CALIFORNIA*",
+     "region": [
+      -128,
+      12,
+      -92,
+      40
+     ],
+     "pins": [
+      {
+       "lon": -112.5,
+       "lat": 25.0,
+       "label": "FIVE-HOUR ATTACK"
+      }
+     ]
+    },
+    {
+     "kind": "ocean",
+     "animal": "blue_whale",
+     "cap": "FIVE *HOURS*",
+     "len": 0.6,
+     "y": 0.55,
+     "depth": 0.35,
+     "dir": -1,
+     "label": "YOUNG BLUE WHALE"
+    }
+   ]
+  },
+  {
+   "text": "Then the orcas simply swam away. The badly wounded whale was never seen again.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Then they *left*",
+     "animal": "orca",
+     "dir": -1,
+     "depth": 0.4
+    }
+   ]
+  },
+  {
+   "text": "Did it die? Nobody knows. And so the big question stayed open.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Did it *die*?",
+     "depth": 0.35
+    }
+   ]
+  },
+  {
+   "text": "There were other clues. Many blue whales carry long parallel scars on their tails and flippers. They are rake marks from orca teeth.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Rake marks from *teeth*",
+     "animal": "blue_whale",
+     "depth": 0.35
+    }
+   ]
+  },
+  {
+   "text": "Those scars told a clear story. Orcas do attack blue whales. But every whale with scars was a whale that got away.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The ones that got *away*",
+     "animal": "blue_whale",
+     "dir": -1,
+     "depth": 0.35
+    }
+   ]
+  },
+  {
+   "text": "So most experts believed orcas went after calves and weak animals. A healthy adult, they thought, would simply outrun them.",
+   "scene": [
+    {
+     "kind": "cards",
+     "title": "THE OLD *BELIEF*",
+     "hl": 0,
+     "cards": [
+      {
+       "animal": "blue_whale",
+       "label": "Calves: at risk"
+      },
+      {
+       "animal": "blue_whale",
+       "label": "Adults: safe"
+      },
+      {
+       "animal": "orca",
+       "label": "Orcas: give up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then came Bremer Bay, a small town on the coast of Western Australia. Just offshore, the sea floor drops into a deep canyon, and the water is full of life.",
+   "scene": [
+    {
+     "kind": "pin",
+     "title": "BREMER BAY, *AUSTRALIA*",
+     "region": [
+      105,
+      -45,
+      160,
+      -10
+     ],
+     "pins": [
+      {
+       "lon": 119.4,
+       "lat": -34.4,
+       "label": "BREMER BAY"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Every year, large numbers of orcas gather there, and whale watching boats go out to see them.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "ship",
+     "cap": "THE WHALE *WATCHERS*",
+     "len": 0.45,
+     "y": 0.3,
+     "depth": 0.1
+    }
+   ]
+  },
+  {
+   "text": "One day, researchers and a tour boat came across something new.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Something *new*",
+     "depth": 0.4
+    }
+   ]
+  },
+  {
+   "text": "A dozen or more orcas were attacking an adult blue whale. Not a calf. A pygmy blue whale, the smaller kind, but still an adult around twenty metres long.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 20,
+     "prefix": "~",
+     "suffix": " M",
+     "caption": "M: AN *ADULT* BLUE WHALE",
+     "animal": "blue_whale",
+     "depth": 0.4
+    }
+   ]
+  },
+  {
+   "text": "The orcas worked as a team. Some swam ahead and blocked its path. Some rammed it from the side. Others bit at its flanks and fins.",
+   "scene": [
+    {
+     "kind": "cards",
+     "title": "THE *TEAM* PLAN",
+     "hl": 0,
+     "cards": [
+      {
+       "animal": "orca",
+       "label": "Block"
+      },
+      {
+       "animal": "orca",
+       "label": "Ram"
+      },
+      {
+       "animal": "orca",
+       "label": "Bite"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The most dangerous move came from above. Orcas pushed onto the whale's head, over its blowhole, so it could not rise to breathe.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "orca",
+     "cap": "BLOCK THE *BLOWHOLE*",
+     "len": 0.55,
+     "y": 0.35,
+     "depth": 0.3,
+     "label": "ORCA"
+    }
+   ]
+  },
+  {
+   "text": "A blue whale can hold its breath for a long time. But it cannot fight forever while it is being held under.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "It cannot hold *forever*",
+     "animal": "blue_whale",
+     "depth": 0.4
+    }
+   ]
+  },
+  {
+   "text": "And then came the strangest moment. While the whale was still alive, one orca pushed its head inside the whale's mouth, and started eating its tongue.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "They went for the *tongue*",
+     "animal": "orca",
+     "depth": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Remember that tongue? It is one of the softest, richest parts of a great whale. Orcas often eat it first.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Soft. Rich. *First*.",
+     "depth": 0.45
+    }
+   ]
+  },
+  {
+   "text": "In the end, the largest animal on Earth lost the fight. Afterwards, dozens of orcas gathered to feed, young ones included.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "orca",
+     "cap": "THE *FEAST*",
+     "len": 0.5,
+     "y": 0.55,
+     "depth": 0.5,
+     "dir": -1,
+     "school": true,
+     "label": "DOZENS OF ORCAS"
+    }
+   ]
+  },
+  {
+   "text": "It was the first time anyone had recorded orcas killing an adult blue whale.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "A *first* on record",
+     "depth": 0.45
+    }
+   ]
+  },
+  {
+   "text": "And it was not a one-time accident. Researchers recorded two more kills in the same waters, both on younger blue whales.",
+   "scene": [
+    {
+     "kind": "cards",
+     "title": "THREE *KILLS*",
+     "hl": 0,
+     "cards": [
+      {
+       "animal": "blue_whale",
+       "label": "Adult"
+      },
+      {
+       "animal": "blue_whale",
+       "label": "Young"
+      },
+      {
+       "animal": "blue_whale",
+       "label": "Young"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "They published all three in a study with a very plain title. The first three records of killer whales killing and eating blue whales.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The *first three* records",
+     "depth": 0.4
+    }
+   ]
+  },
+  {
+   "text": "Three kills, by the same population, in the same canyon. This was a skill. Not luck.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "A skill. Not *luck*.",
+     "animal": "orca",
+     "depth": 0.45
+    }
+   ]
+  },
+  {
+   "text": "So why had nobody seen this before? The answer is not really about the orcas. It is about us.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The answer is *us*",
+     "depth": 0.3
+    }
+   ]
+  },
+  {
+   "text": "During the whaling era, ships hunted blue whales across every ocean. In the southern half of the world alone, whalers killed around three hundred and sixty thousand of them.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 360000,
+     "prefix": "~",
+     "suffix": "",
+     "caption": "BLUE WHALES *KILLED* BY WHALERS",
+     "animal": "blue_whale",
+     "depth": 0.3
+    },
+    {
+     "kind": "ocean",
+     "animal": "ship",
+     "cap": "THE REAL *HUNTERS*",
+     "len": 0.5,
+     "y": 0.3,
+     "depth": 0.15,
+     "dir": -1
+    }
+   ]
+  },
+  {
+   "text": "Their numbers fell to a tiny fraction of what they had been. For orcas, the biggest prey in the sea almost vanished.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The giants *vanished*",
+     "animal": "blue_whale",
+     "depth": 0.3
+    }
+   ]
+  },
+  {
+   "text": "The scientists behind the study suggest that hunts like this were probably more common before whaling, when the ocean was full of great whales.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "An *old* hunt",
+     "animal": "orca",
+     "depth": 0.4
+    }
+   ]
+  },
+  {
+   "text": "Now, with blue whales protected, their numbers are slowly recovering. And the old hunt may be coming back with them.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The old hunt is *back*",
+     "animal": "orca",
+     "dir": -1,
+     "depth": 0.45
+    }
+   ]
+  },
+  {
+   "text": "In other words, we may not be seeing something new. We may be seeing the ocean as it used to be, before we emptied it.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The ocean as it *used* to be",
+     "depth": 0.35
+    }
+   ]
+  },
+  {
+   "text": "This also explains something else. Big whales have two very different ways to survive orcas. Scientists call it fight or flight.",
+   "scene": [
+    {
+     "kind": "cards",
+     "title": "FIGHT OR *FLIGHT*",
+     "hl": 1,
+     "cards": [
+      {
+       "animal": "sperm_whale",
+       "label": "Fight"
+      },
+      {
+       "animal": "blue_whale",
+       "label": "Flight"
+      },
+      {
+       "animal": "orca",
+       "label": "The hunter"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Some, like humpbacks and right whales, fight. They are slower and heavier, they keep their calves close, and they swing their huge tails and flippers.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Some whales *fight*",
+     "depth": 0.4
+    }
+   ]
+  },
+  {
+   "text": "Others, like the blue whale and the fin whale, are built to flee. Long, slim and fast, they run for the open ocean.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "blue_whale",
+     "cap": "BUILT TO *RUN*",
+     "len": 0.74,
+     "y": 0.5,
+     "depth": 0.35,
+     "label": "BLUE WHALE",
+     "sub": "FLIGHT, NOT FIGHT"
+    }
+   ]
+  },
+  {
+   "text": "Running works against most chases. But a big, practised pack can keep up for kilometres. In the end, the runner runs out of air.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The runner runs out of *air*",
+     "animal": "blue_whale",
+     "dir": -1,
+     "depth": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Sperm whales use a different defence. When orcas come, a group forms a circle, heads in the middle and powerful tails facing out, with the young protected inside.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "sperm_whale",
+     "cap": "THE *CIRCLE* DEFENCE",
+     "len": 0.6,
+     "y": 0.55,
+     "depth": 0.6,
+     "label": "SPERM WHALE",
+     "sub": "TAILS OUT"
+    }
+   ]
+  },
+  {
+   "text": "And humpbacks do something even stranger. They have been seen charging into orca attacks on other animals. Seals. Sea lions. Even other kinds of whales. Almost like bodyguards.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Humpback *bodyguards*",
+     "depth": 0.4
+    }
+   ]
+  },
+  {
+   "text": "Nobody fully knows why. But the blue whale has no bodyguards. It only has its size and its speed.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "No *bodyguards*",
+     "animal": "blue_whale",
+     "depth": 0.4
+    }
+   ]
+  },
+  {
+   "text": "So who really rules the ocean?",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Who really *rules*?",
+     "depth": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Not the biggest animal. The blue whale is the largest creature that has ever lived, and a family of smaller hunters can still bring it down.",
+   "scene": [
+    {
+     "kind": "scale",
+     "title": "BIGGEST IS NOT *STRONGEST*",
+     "items": [
+      {
+       "animal": "blue_whale",
+       "m": 30,
+       "label": "BLUE WHALE"
+      },
+      {
+       "animal": "orca",
+       "m": 9,
+       "label": "ORCA",
+       "hl": true
+      },
+      {
+       "animal": "orca",
+       "m": 8,
+       "label": "ORCA",
+       "hl": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Not the strongest single animal either. One orca alone would lose that fight every time.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "One orca *loses*",
+     "animal": "orca",
+     "depth": 0.45
+    }
+   ]
+  },
+  {
+   "text": "The ocean is ruled by the animal that learns, remembers and works as a team. The adult orca has no natural predators at all.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "orca",
+     "cap": "*NO* PREDATORS",
+     "len": 0.62,
+     "y": 0.52,
+     "depth": 0.5,
+     "dir": -1,
+     "label": "ORCA",
+     "sub": "APEX HUNTER",
+     "glow": true
+    }
+   ]
+  },
+  {
+   "text": "Three lessons from the hunt in Bremer Bay.",
+   "scene": [
+    {
+     "kind": "cards",
+     "title": "WHO *RULES* THE OCEAN",
+     "hl": 1,
+     "cards": [
+      {
+       "animal": "blue_whale",
+       "label": "Size fails"
+      },
+      {
+       "animal": "orca",
+       "label": "Teamwork wins"
+      },
+      {
+       "animal": "ship",
+       "label": "We changed it"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "One. Size is not safety. Even the biggest animal that has ever lived can be hunted.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Size is not *safety*",
+     "animal": "blue_whale",
+     "depth": 0.4
+    }
+   ]
+  },
+  {
+   "text": "Two. Teamwork and knowledge beat raw strength. A family that remembers is more dangerous than any single giant.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "A family that *remembers*",
+     "animal": "orca",
+     "depth": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Three. The ocean we see today is not the ocean that was. As the giants come back, the old hunters may come back too.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The giants are coming *back*",
+     "animal": "blue_whale",
+     "dir": -1,
+     "depth": 0.4
+    }
+   ]
+  },
+  {
+   "text": "And somewhere off Western Australia, a pod of orcas is teaching its young the hardest hunt on Earth.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "orca",
+     "cap": "THE *HUNT* GOES ON",
+     "len": 0.62,
+     "y": 0.55,
+     "depth": 0.55,
+     "label": "ORCA POD"
+    }
+   ]
+  }
+ ]
+}

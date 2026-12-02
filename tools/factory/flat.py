@@ -290,6 +290,19 @@ def backdrop(t, depth, seed):
 
 
 # ----------------------------------------------------------------------------- drawing helpers
+def tw(s, size, track=0, fname=MONT):
+    """Drawn width of s (same tracking rule as T)."""
+    f = font(fname, size)
+    return sum(f.getlength(c) + track for c in s) - track if track and s else f.getlength(s or "")
+
+
+def fit(s, size, maxw, track=0, fname=MONT, smin=24):
+    """Largest font size <= size at which s fits in maxw px (card labels ran into the next card)."""
+    while size > smin and tw(s, size, track, fname) > maxw:
+        size -= 2
+    return size
+
+
 def T(im, s, x, y, size, fill=INK, a=1.0, anchor="mm", fname=MONT, track=0):
     f = font(fname, size)
     if a <= 0.01 or not s:
@@ -395,6 +408,10 @@ def s_ocean(sc, ctx):
         if sc.get("label"):
             lx, ly = x + sp.width * (.5), min(y + sp.height + 64, H * .72)   # keep clear of burned-in subtitles
             a = ease(prog(t, .6, 1.1))
+            if ly - 34 < y + sp.height:                    # clamped onto the body (big orca: white label on white belly)
+                wd = max(tw(sc["label"], 46, 5), tw(sc.get("sub", ""), 34, 2)) + 56
+                ImageDraw.Draw(im, "RGBA").rounded_rectangle(
+                    (lx - wd / 2, ly - 36, lx + wd / 2, ly + (82 if sc.get("sub") else 34)), 14, fill=(6, 14, 20, int(190 * a)))
             T(im, sc["label"], lx, ly, 46, INK, a, "mm", MONT, 5)
             if sc.get("sub"):
                 T(im, sc["sub"], lx, ly + 52, 34, MUTED, a, "mm", MONT, 2)
@@ -590,7 +607,7 @@ def s_cards(sc, ctx):
                                  outline=(ctx.acc if on else (60, 92, 106)) + (int(255 * a),), width=3)
             sp, _ = sprite(c["animal"], cw_ - 90)
             blit(im, sp, x + 45, y + chh / 2 - sp.height / 2 - 20 + math.sin(t * .8 + k) * 6, a)
-            T(im, c["label"].upper(), x + cw_ / 2, y + chh - 72, 42, INK, a, "mm", MONT, 4)
+            T(im, c["label"].upper(), x + cw_ / 2, y + chh - 72, fit(c["label"].upper(), 42, cw_ - 36, 4), INK, a, "mm", MONT, 4)
             T(im, f"{k + 1:02d}", x + cw_ / 2, y + chh - 30, 22, ctx.acc if on else DIM, a, "mm", MONT, 3)
     return .3, ctx.idx, frame
 

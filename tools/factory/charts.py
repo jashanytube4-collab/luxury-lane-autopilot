@@ -703,11 +703,17 @@ def render_scene(sc, prof, d, out: Path, nframes, trans=None, still_at=None):
            "-vf", f"{(('fade=t=in:st=0:d=0.08:color=white' if trans == 'dip' else core._fade(trans)[1:]) + ',') if trans else ''}format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "17",
            "-pix_fmt", "yuv420p", "-threads", "3", out]
     p = subprocess.Popen([str(c) for c in cmd], stdin=subprocess.PIPE, stderr=subprocess.PIPE)
+    zmax = push_in(nframes / FPS)
     try:
         for i in range(nframes):
             cv = Cv()
             frame(i / FPS + 0.3, cv)                       # animations start 0.3 s in: no empty opening frames
-            p.stdin.write(cv.done(base).tobytes())
+            im = cv.done(base)
+            if zmax > 0:                                   # slow push-in (reference: 'push-ins on charts'): picture never freezes
+                z = 1 + zmax * (i / max(nframes - 1, 1))
+                cx, cy = W / 2, H * PUSH_CY
+                im = im.transform((W, H), Image.AFFINE, (1 / z, 0, cx - cx / z, 0, 1 / z, cy - cy / z), Image.BILINEAR)
+            p.stdin.write(im.tobytes())
         p.stdin.close()
         err = p.stderr.read().decode()[-600:]
         p.wait()
@@ -719,9 +725,42 @@ def render_scene(sc, prof, d, out: Path, nframes, trans=None, still_at=None):
     return ctx.events
 
 
+PUSH_CY = 0.30                                             # zoom anchor high in frame: the title row at the top stays fully visible
+
+
+def push_in(dur):
+    """Total zoom over a scene: ~0.6 %/s, max 4 %; none for flash-length shots."""
+    return 0.0 if dur < 1.0 else min(0.006 * dur, 0.04)
+
+
 def auto_scene(b):
     ws = [w.strip(".,;:!?\"'") for w in b["text"].split() if len(w) > 3]
     return {"kind": "text", "text": " ".join(ws[:4]) or b["text"][:30]}
+
+
+def pace_split(sc, sd, pace):
+    """A one-idea card (text / big number) held longer than ~1.5x the channel pace (profile pace_max) -> 2-3 shots so the
+    picture changes every <= pace s (cobalt-drc render: 48 static holds of 5-11.5 s vs pace_max 3.5). Variants re-stage the
+    SAME words, never new ones: text -> its red key word alone, then the full card again; big -> number + caption as a text card.
+    Chart scenes are build-ups and stay whole (they keep moving with the push-in)."""
+    import re
+    kind = sc.get("kind")
+    if kind not in ("text", "big") or sd <= pace * 1.5:
+        return [sc]
+    if kind == "big":
+        cap = sc.get("caption", "").strip()
+        return [sc, {"kind": "text", "text": f"*{fmt(float(sc['big']), sc)}* {cap}".strip(), "_var": True}] if cap else [sc]
+    txt = sc.get("text", "").strip()
+    starred = re.findall(r"\*([^*]+)\*", txt)
+    toks = [w.strip(".,;:!?\"'()*") for w in txt.split()]
+    key = starred[0] if starred else max(toks or ["NOW"], key=len)
+    if key.strip().upper() == txt.replace("*", "").strip(" .,!?").upper():
+        return [sc]                                        # the card IS one word already: nothing to re-stage
+    n = min(int(math.ceil(sd / pace)), 3)
+    out = [sc]
+    for k in range(1, n):
+        out.append({"kind": "text", "text": f"*{key.strip()}*", "_var": True} if k % 2 else dict(sc, _var=True))
+    return out
 
 
 def plan_shots(beats, timing, prof, work: Path, broll=()):
@@ -732,7 +771,13 @@ def plan_shots(beats, timing, prof, work: Path, broll=()):
         D = tm["dur"]
         scs = b.get("scene") or auto_scene(b)
         scs = scs if isinstance(scs, list) else [scs]
-        ws = [float(s.get("w", 1)) for s in scs]
+        ws0 = [float(s.get("w", 1)) for s in scs]
+        pace = float(prof.get("pace_max", 4.5))
+        exp, ws = [], []
+        for sc0, w0 in zip(scs, ws0):
+            parts = pace_split(sc0, D * w0 / sum(ws0), pace)
+            exp += parts; ws += [w0 / len(parts)] * len(parts)
+        scs = exp
         mood = core.mood(b["text"])
         st = t
         for si, sc in enumerate(scs):
@@ -748,7 +793,7 @@ def plan_shots(beats, timing, prof, work: Path, broll=()):
             sp = work / "shots" / f"c{bi:03d}_{si}.mp4"
             evs = render_scene(sc, prof, nf / FPS, sp, nf, trans)
             events += [(st + e, k) for e, k in evs]
-            if si > 0 or bi > 0:
+            if (si > 0 or bi > 0) and not sc.get("_var"):   # re-staged variants cut silently (a whoosh every 3 s = noise)
                 events.append((max(st - 0.05, 0), "cwhoosh"))
             if sc.get("source"):
                 credits.append("Data: " + sc["source"])

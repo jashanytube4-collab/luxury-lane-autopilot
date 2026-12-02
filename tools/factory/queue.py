@@ -5,7 +5,7 @@
 Flow: dispatch .github/workflows/factory_render.yml -> poll -> download artifact into factory/out/<key>/<slug>/ -> frame check.
 GitHub failure/timeout -> retry once -> FALL BACK to a local render (one at a time) -> on final failure the exact reason is
 stored in the job and sent by Telegram (bot token + owner id from rocky/, never printed). Never publishes anything.
-States: queued, github, local, done, failed."""
+States: queued, held (pack too short), github, local, done, failed, superseded."""
 import argparse
 import base64
 import gzip
@@ -33,6 +33,21 @@ def load():
 def save(jobs):
     QUEUE.parent.mkdir(parents=True, exist_ok=True)
     QUEUE.write_text(json.dumps(jobs, indent=1), encoding="utf-8")
+
+
+def persist(job):
+    """Write ONE job back without clobbering the rest of the file.
+    2026-12-02: run-next kept the whole queue in memory for a 25-min GitHub render and saved it at the end, wiping an
+    'add --redo giant-squid' made meanwhile (lost update). Re-read, replace only this job (key channel+slug+added)."""
+    jobs = load()
+    key = (job["channel"], job["slug"], job.get("added"))
+    for i, j in enumerate(jobs):
+        if (j.get("channel"), j.get("slug"), j.get("added")) == key:
+            jobs[i] = job
+            break
+    else:
+        jobs.append(job)
+    save(jobs)
 
 
 def now():
@@ -96,7 +111,7 @@ def cmd_add(args):
     for j in jobs:                                         # --redo: re-render a finished video after an engine/script fix
         if args.redo and j["channel"] == pack["channel"] and j["slug"] == p.stem and j["state"] == "done":
             j.update(state="superseded", reason=f"re-render queued {now()}")
-    if any(j["channel"] == pack["channel"] and j["slug"] == p.stem and j["state"] not in ("failed", "superseded") for j in jobs):
+    if any(j["channel"] == pack["channel"] and j["slug"] == p.stem and j["state"] not in ("failed", "superseded", "held") for j in jobs):
         raise SystemExit("already queued/done (use --redo to re-render a done one)")
     jobs.append(dict(channel=pack["channel"], slug=p.stem, out_slug=pack.get("slug", p.stem), pack=str(p.relative_to(ROOT)),
                      state="queued", github=github_ok(pack) and not args.local, added=now(), attempts=0, log=[]))
@@ -128,7 +143,7 @@ def dispatch(job):
 def github_render(job, timeout_min):
     rid = dispatch(job)
     job["run_id"] = rid
-    save(JOBS)
+    persist(job)
     log(job, f"github run {rid} dispatched")
     t0 = time.time()
     while True:
@@ -221,7 +236,7 @@ def frame_check(job):
 def finish_fail(job, reason):
     job["state"], job["reason"] = "failed", reason
     log(job, "FAILED: " + reason[:300])
-    save(JOBS)
+    persist(job)
     telegram(f"Factory render FAILED: {job['channel']} / {job['slug']}\nReason: {reason[:900]}\nNothing was published.")
 
 
@@ -238,6 +253,13 @@ def cmd_run_next(args):
             if j["state"] in ("github", "local"):
                 j.update(state="failed", reason=f"orphaned: run-next died while state={j['state']} (closed {now()})")
                 log(j, j["reason"])
+        # length gate (tools/factory/length.py): a queued pack below MIN_WORDS is HELD, not rendered (a 1-2 min file
+        # would only be marked PROBLEMS at upload staging = wasted render). Re-add it after the pack is expanded.
+        from tools.factory.length import too_short, reason as short_reason
+        for j in JOBS:
+            if j["state"] == "queued" and (ROOT / j["pack"]).exists() and too_short(ROOT / j["pack"]):
+                j.update(state="held", reason=short_reason(too_short(ROOT / j["pack"])))
+                log(j, "HELD: " + j["reason"])
         save(JOBS)
         job = next((j for j in JOBS if j["state"] == "queued"), None)
         if not job:
@@ -255,14 +277,14 @@ def cmd_run_next(args):
                 except Exception as e:
                     log(job, f"github attempt {attempt} failed: {str(e)[:300]}")
                     job["reason"] = str(e)[:500]
-                    save(JOBS)
+                    persist(job)
             if not via:
                 log(job, "falling back to laptop")
         elif args.force_fallback:
             log(job, "forced fallback: laptop render")
         if not via:
             job["state"] = "local"
-            save(JOBS)
+            persist(job)
             try:
                 local_render(job)
                 frame_check(job)
@@ -272,7 +294,7 @@ def cmd_run_next(args):
                 return
         job.update(state="done", via=via, finished=now())
         job.pop("reason", None)
-        save(JOBS)
+        persist(job)
         print("DONE via", via, out_dir(job) / "final.mp4")
     finally:
         LOCK.unlink(missing_ok=True)

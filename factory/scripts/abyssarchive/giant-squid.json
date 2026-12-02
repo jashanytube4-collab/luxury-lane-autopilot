@@ -1092,6 +1092,12 @@
      "text": "Our own lights *hid* it",
      "animal": "diver",
      "depth": 0.8
+    },
+    {
+     "kind": "text",
+     "text": "Hidden by our *own glare*",
+     "animal": "squid",
+     "depth": 0.8
     }
    ]
   },
@@ -1122,6 +1128,11 @@
     {
      "kind": "text",
      "text": "What else is *down there*?",
+     "depth": 1.0
+    },
+    {
+     "kind": "text",
+     "text": "Waiting for the *right light*",
      "depth": 1.0
     }
    ]

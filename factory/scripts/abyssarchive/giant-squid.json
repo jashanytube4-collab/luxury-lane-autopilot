@@ -1,0 +1,1128 @@
+{
+ "channel": "abyssarchive",
+ "slug": "giant-squid",
+ "title": "The Sea Monster Nobody Could Film Alive",
+ "description": "How the kraken legend turned into a real animal, and how scientists finally filmed a living giant squid in the deep with dim red light and a glowing lure.\n\nSources: Smithsonian Ocean (giant squid); Kubodera & Mori, Proceedings of the Royal Society B (first photos of a live giant squid in the wild); Nilsson et al., Current Biology (giant eyes and sperm whales); Winkelmann et al., Proceedings of the Royal Society B (one global species); NOAA Ocean Exploration (Gulf of Mexico footage); Schmidt Ocean Institute (colossal squid on film). All animal art is drawn procedurally; nothing to credit.",
+ "tags": [
+  "giant squid",
+  "kraken",
+  "deep sea",
+  "sperm whale",
+  "colossal squid",
+  "ocean mysteries",
+  "sea monster",
+  "deep sea creatures",
+  "Edith Widder"
+ ],
+ "thumb": {
+  "text": "GIANT SQUID",
+  "query": "giant squid"
+ },
+ "beats": [
+  {
+   "text": "For hundreds of years, sailors swore that something enormous lived in the deep. Arms as thick as a man. Eyes the size of plates.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "ship",
+     "cap": "THE SAILORS *SWORE*",
+     "len": 0.5,
+     "y": 0.3,
+     "depth": 0.1
+    },
+    {
+     "kind": "text",
+     "text": "Arms like *ropes*. Eyes like *plates*.",
+     "animal": "squid"
+    }
+   ]
+  },
+  {
+   "text": "Scientists called it a sailor's tale. And yet, the bodies kept washing up.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Just a sailor's *tale*?",
+     "depth": 0.2
+    }
+   ]
+  },
+  {
+   "text": "Rotting arms on beaches. Huge beaks inside the bellies of whales. Something real was down there, and nobody had ever seen it alive in its home.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "NEVER SEEN *ALIVE*",
+     "len": 0.62,
+     "depth": 0.5,
+     "label": "GIANT SQUID",
+     "sub": "UP TO ~13 M",
+     "glow": true
+    }
+   ]
+  },
+  {
+   "text": "This is the story of how we finally found it, and why it took so long.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "How we finally *found* it",
+     "animal": "squid",
+     "dir": -1,
+     "depth": 0.6
+    }
+   ]
+  },
+  {
+   "text": "To find it, we have to go down. Past the sunlight, past the twilight, into water where almost no light ever reaches.",
+   "scene": [
+    {
+     "kind": "depth",
+     "to": 1000,
+     "marks": [
+      {
+       "d": 200,
+       "t": "SUNLIGHT FADES"
+      },
+      {
+       "d": 1000,
+       "t": "TOTAL DARKNESS"
+      }
+     ],
+     "animal": "squid",
+     "label": "GIANT SQUID"
+    }
+   ]
+  },
+  {
+   "text": "Norwegian sailors had a name for the monster. They called it the kraken, a beast so big it could be mistaken for an island.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "They called it the *kraken*",
+     "depth": 0.15
+    },
+    {
+     "kind": "ocean",
+     "animal": "ship",
+     "cap": "AN *ISLAND* THAT MOVED",
+     "len": 0.45,
+     "y": 0.32,
+     "depth": 0.1,
+     "dir": -1
+    }
+   ]
+  },
+  {
+   "text": "A bishop in Norway even wrote about it in a book of natural history, and warned that it could drag a ship under the waves.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "ship",
+     "cap": "IT COULD DRAG A SHIP *UNDER*",
+     "len": 0.4,
+     "y": 0.3,
+     "depth": 0.2
+    }
+   ]
+  },
+  {
+   "text": "Most of that was myth. But the myth had a real animal hiding inside it.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "A myth with a *real* animal inside",
+     "animal": "squid",
+     "depth": 0.4
+    }
+   ]
+  },
+  {
+   "text": "A Danish zoologist named Japetus Steenstrup studied the old reports and a huge beak that had washed ashore.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "One *beak* on a beach",
+     "depth": 0.3
+    }
+   ]
+  },
+  {
+   "text": "He gave the animal a scientific name, Architeuthis. It means chief squid.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Architeuthis: the *chief* squid",
+     "animal": "squid",
+     "depth": 0.4
+    }
+   ]
+  },
+  {
+   "text": "Then came a close encounter the world could not ignore.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Then came the *proof*",
+     "depth": 0.3
+    }
+   ]
+  },
+  {
+   "text": "Off the Canary Islands, a French warship named the Alecton found a giant squid floating at the surface.",
+   "scene": [
+    {
+     "kind": "pin",
+     "title": "THE *ALECTON* ENCOUNTER",
+     "region": [
+      -40,
+      10,
+      20,
+      55
+     ],
+     "pins": [
+      {
+       "lon": -16.6,
+       "lat": 28.3,
+       "label": "TENERIFE"
+      }
+     ]
+    },
+    {
+     "kind": "ocean",
+     "animal": "ship",
+     "cap": "A FRENCH *WARSHIP*",
+     "len": 0.45,
+     "y": 0.3,
+     "depth": 0.1
+    }
+   ]
+  },
+  {
+   "text": "The crew shot at it, threw harpoons, and tried to haul it aboard with a rope.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "THEY TRIED TO *HAUL* IT IN",
+     "len": 0.55,
+     "y": 0.6,
+     "depth": 0.15,
+     "dir": -1
+    }
+   ]
+  },
+  {
+   "text": "But the body tore apart under its own weight. All they brought home was a piece of the tail.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "All they kept was the *tail*",
+     "depth": 0.2
+    }
+   ]
+  },
+  {
+   "text": "Their report reached the French Academy of Sciences, and soon a famous writer put the creature into a novel.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "From a ship's log to a *novel*",
+     "depth": 0.2
+    }
+   ]
+  },
+  {
+   "text": "In Jules Verne's Twenty Thousand Leagues Under the Sea, a giant squid attacks Captain Nemo's submarine.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Jules Verne made it *famous*",
+     "animal": "squid",
+     "dir": -1,
+     "depth": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Then in Newfoundland, two fishermen and a boy in a small boat were attacked by a giant squid.",
+   "scene": [
+    {
+     "kind": "pin",
+     "title": "ATTACK AT *PORTUGAL COVE*",
+     "region": [
+      -75,
+      38,
+      -40,
+      58
+     ],
+     "pins": [
+      {
+       "lon": -52.9,
+       "lat": 47.6,
+       "label": "NEWFOUNDLAND"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The boy grabbed a hatchet and chopped off a piece of tentacle nearly six metres long. The squid let go and vanished.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 6,
+     "prefix": "~",
+     "suffix": " M",
+     "caption": "OF *TENTACLE* CUT OFF WITH A HATCHET",
+     "animal": "squid",
+     "depth": 0.3
+    }
+   ]
+  },
+  {
+   "text": "A local minister, Moses Harvey, kept that tentacle, and soon he photographed a whole giant squid draped over his bathtub. It was one of the first photos ever taken of one.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "A squid in a *bathtub*",
+     "depth": 0.25
+    },
+    {
+     "kind": "text",
+     "text": "One of the first *photos*",
+     "animal": "squid",
+     "depth": 0.3
+    }
+   ]
+  },
+  {
+   "text": "So what is this animal, really? Let's measure it properly, without the sailors' exaggeration.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Now measure it *properly*",
+     "depth": 0.5
+    }
+   ]
+  },
+  {
+   "text": "The longest reliably measured giant squid reach about twelve to thirteen metres, from the tip of the body to the end of the two long feeding tentacles.",
+   "scene": [
+    {
+     "kind": "scale",
+     "title": "HOW *BIG* IS IT",
+     "items": [
+      {
+       "animal": "squid",
+       "m": 13,
+       "label": "GIANT SQUID",
+       "hl": true
+      },
+      {
+       "animal": "bus",
+       "m": 12,
+       "label": "CITY BUS"
+      },
+      {
+       "animal": "diver",
+       "m": 1.8,
+       "label": "YOU"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "That is as long as a city bus. But most of that length is the two thin tentacles, which can stretch like elastic.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "MOSTLY *TENTACLE*",
+     "len": 0.7,
+     "depth": 0.55,
+     "label": "TWO FEEDING TENTACLES"
+    }
+   ]
+  },
+  {
+   "text": "The body itself, the mantle, is about two metres long. Females grow much bigger than males.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 2,
+     "prefix": "~",
+     "suffix": " M",
+     "caption": "THE *BODY* ITSELF",
+     "animal": "squid",
+     "depth": 0.55
+    }
+   ]
+  },
+  {
+   "text": "The heaviest females weigh around two hundred and seventy-five kilos, more than three grown men.",
+   "scene": [
+    {
+     "kind": "bars",
+     "title": "WEIGHT IN *KILOS*",
+     "unit": "KG",
+     "items": [
+      {
+       "label": "Female squid",
+       "value": 275
+      },
+      {
+       "label": "Male squid",
+       "value": 150
+      },
+      {
+       "label": "Adult human",
+       "value": 80
+      }
+     ],
+     "hl": [
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "It has eight arms covered in suckers, and two tentacles with wide clubs at the end.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "8 ARMS. *2* TENTACLES.",
+     "len": 0.6,
+     "depth": 0.6,
+     "dir": -1
+    }
+   ]
+  },
+  {
+   "text": "And every sucker is ringed with tiny sharp teeth, so whatever it grabs cannot slip away.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Every sucker has *teeth*",
+     "animal": "squid",
+     "depth": 0.6
+    }
+   ]
+  },
+  {
+   "text": "In the middle of the arms sits a hard beak, shaped like a parrot's, strong enough to slice through fish.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "A beak like a *parrot's*",
+     "depth": 0.6
+    }
+   ]
+  },
+  {
+   "text": "And here is the strange part. Its brain is shaped like a ring, and its throat runs right through the middle of it.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Its throat runs through its *brain*",
+     "depth": 0.65
+    }
+   ]
+  },
+  {
+   "text": "So the beak and a rough, toothed tongue must cut every meal into small pieces. Swallow something too big, and it could hurt its own brain.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Bite *small*, or hurt your brain",
+     "animal": "squid",
+     "dir": -1,
+     "depth": 0.65
+    }
+   ]
+  },
+  {
+   "text": "It has three hearts and blue blood, because its blood carries oxygen with copper instead of iron.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 3,
+     "suffix": " HEARTS",
+     "caption": "AND *BLUE* BLOOD",
+     "animal": "squid",
+     "depth": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Its flesh is full of ammonium, which is lighter than seawater. That lets it hang in the deep without swimming, but it makes the meat taste bitter.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "It floats on *ammonia*",
+     "depth": 0.7
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "NO SWIMMING *NEEDED*",
+     "len": 0.5,
+     "depth": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Then there are the eyes. The giant squid and its cousin, the colossal squid, have the largest eyes in the animal kingdom.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "THE BIGGEST *EYES* ON EARTH",
+     "len": 0.66,
+     "depth": 0.75,
+     "glow": true
+    }
+   ]
+  },
+  {
+   "text": "About twenty-seven centimetres across. As big as a dinner plate, in an animal that lives where it is almost totally dark.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 27,
+     "prefix": "~",
+     "suffix": " CM",
+     "caption": "ACROSS: ONE *EYE*",
+     "animal": "squid",
+     "depth": 0.75
+    }
+   ]
+  },
+  {
+   "text": "Why would you need eyes that big in the dark? For a long time, nobody knew.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Why such *big* eyes in the dark?",
+     "depth": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Then a team of scientists worked it out. The deep is not perfectly black. Tiny animals flash with light when something big pushes past them.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The deep is not *black*",
+     "depth": 0.85,
+     "dir": -1
+    }
+   ]
+  },
+  {
+   "text": "A diving sperm whale leaves a faint glowing trail behind it. Huge eyes can spot that glow from more than a hundred metres away.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "sperm_whale",
+     "cap": "A *GLOWING* TRAIL",
+     "len": 0.62,
+     "depth": 0.85,
+     "label": "SPERM WHALE"
+    },
+    {
+     "kind": "big",
+     "big": 120,
+     "prefix": ">",
+     "suffix": " M",
+     "caption": "HOW FAR AWAY IT CAN SPOT A *WHALE*",
+     "depth": 0.85
+    }
+   ]
+  },
+  {
+   "text": "So these eyes are not mainly for hunting. They are an early warning system, built to see the one animal that hunts them.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "An early warning for *whales*",
+     "animal": "sperm_whale",
+     "depth": 0.85
+    }
+   ]
+  },
+  {
+   "text": "That hunter is the sperm whale, the largest predator with teeth on the planet.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "sperm_whale",
+     "cap": "THE *HUNTER*",
+     "len": 0.7,
+     "depth": 0.6,
+     "label": "SPERM WHALE",
+     "sub": "UP TO ~16 M",
+     "dir": -1
+    }
+   ]
+  },
+  {
+   "text": "It dives a thousand metres or more, holds its breath for up to an hour, and hunts in total darkness using sound.",
+   "scene": [
+    {
+     "kind": "depth",
+     "to": 2000,
+     "marks": [
+      {
+       "d": 200,
+       "t": "SUNLIGHT FADES"
+      },
+      {
+       "d": 1000,
+       "t": "GIANT SQUID ZONE"
+      },
+      {
+       "d": 2000,
+       "t": "SPERM WHALE DIVES"
+      }
+     ],
+     "animal": "sperm_whale",
+     "label": "SPERM WHALE"
+    }
+   ]
+  },
+  {
+   "text": "Whalers who cut open sperm whales found squid beaks in their stomachs, sometimes thousands of them, mostly from smaller squid, but some from giants.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "*Thousands* of beaks in one stomach",
+     "animal": "sperm_whale",
+     "depth": 0.6
+    }
+   ]
+  },
+  {
+   "text": "Beaks are too hard to digest, so they pile up. That is how we know these whales eat the giants.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The *beaks* never digest",
+     "depth": 0.7
+    }
+   ]
+  },
+  {
+   "text": "And the whales carry the scars. Round marks on their heads, left by toothed suckers fighting back.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The *scars* tell the story",
+     "animal": "sperm_whale",
+     "depth": 0.75
+    }
+   ]
+  },
+  {
+   "text": "A big male sperm whale is around sixteen metres long and more than a hundred times heavier than any giant squid. This is not a fair fight.",
+   "scene": [
+    {
+     "kind": "bars",
+     "title": "LENGTH IN *METRES*",
+     "unit": "M",
+     "items": [
+      {
+       "label": "Sperm whale",
+       "value": 16
+      },
+      {
+       "label": "Giant squid",
+       "value": 13
+      },
+      {
+       "label": "Great white",
+       "value": 6
+      }
+     ],
+     "hl": [
+      0
+     ]
+    },
+    {
+     "kind": "big",
+     "big": 100,
+     "prefix": ">",
+     "suffix": "X",
+     "caption": "HEAVIER THAN THE *SQUID*",
+     "animal": "sperm_whale",
+     "depth": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Nobody has ever filmed the two fighting. That battle still happens in the dark, unseen.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The fight no one has *filmed*",
+     "depth": 0.95
+    }
+   ]
+  },
+  {
+   "text": "For more than a century after it got its name, the giant squid was known only from dead bodies and pieces in whale stomachs.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Known only from the *dead*",
+     "depth": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Expeditions went looking. Big budgets, submarines, bright lights. They found nothing.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Big lights. Big subs. *Nothing*.",
+     "depth": 0.85
+    }
+   ]
+  },
+  {
+   "text": "The problem may have been the lights. Bright white lamps and noisy engines probably scared it away long before a camera got close.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Our lights *scared* it away",
+     "animal": "squid",
+     "dir": -1,
+     "depth": 0.9
+    }
+   ]
+  },
+  {
+   "text": "A Japanese zoologist, Tsunemi Kubodera, tried something simpler. He lowered a camera on a long line, with bait, near islands far south of Tokyo.",
+   "scene": [
+    {
+     "kind": "pin",
+     "title": "THE *OGASAWARA* ISLANDS",
+     "region": [
+      125,
+      18,
+      155,
+      42
+     ],
+     "pins": [
+      {
+       "lon": 139.7,
+       "lat": 35.7,
+       "label": "TOKYO"
+      },
+      {
+       "lon": 142.2,
+       "lat": 27.1,
+       "label": "CAMERA DROP"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "About nine hundred metres down, a giant squid attacked the bait. The camera snapped more than five hundred photos as it fought to get free.",
+   "scene": [
+    {
+     "kind": "depth",
+     "to": 900,
+     "marks": [
+      {
+       "d": 200,
+       "t": "SUNLIGHT FADES"
+      },
+      {
+       "d": 900,
+       "t": "THE BAIT"
+      }
+     ],
+     "animal": "squid",
+     "label": "IT BIT"
+    },
+    {
+     "kind": "big",
+     "big": 500,
+     "prefix": ">",
+     "caption": "*PHOTOS* OF A LIVING GIANT",
+     "animal": "squid",
+     "depth": 0.9
+    }
+   ]
+  },
+  {
+   "text": "After hours of struggle, it tore itself free and swam away, leaving behind a tentacle about five and a half metres long.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "IT TORE ITSELF *FREE*",
+     "len": 0.55,
+     "depth": 0.9,
+     "dir": -1
+    },
+    {
+     "kind": "text",
+     "text": "It left a *tentacle* behind",
+     "depth": 0.9
+    }
+   ]
+  },
+  {
+   "text": "For the first time, a living giant squid had been photographed in its own home. But photos were not enough. People wanted to see it move.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Photos were not *enough*",
+     "animal": "squid",
+     "depth": 0.9
+    }
+   ]
+  },
+  {
+   "text": "Kubodera later teamed up with two other squid hunters, the American deep-sea biologist Edith Widder and the New Zealand scientist Steve O'Shea.",
+   "scene": [
+    {
+     "kind": "cards",
+     "title": "THE *SQUID HUNTERS*",
+     "hl": 1,
+     "cards": [
+      {
+       "animal": "diver",
+       "label": "Kubodera"
+      },
+      {
+       "animal": "diver",
+       "label": "Widder"
+      },
+      {
+       "animal": "diver",
+       "label": "O'Shea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Widder had a theory. Many deep animals cannot see red light. So her camera, called Medusa, used only dim red light that a squid would not notice.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The trick was *red* light",
+     "depth": 0.9
+    }
+   ]
+  },
+  {
+   "text": "Then she added a lure that copies a glowing jellyfish. When that jellyfish is attacked, it flashes like a burglar alarm, calling bigger hunters to eat its attacker.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "A *burglar alarm* made of light",
+     "depth": 0.92
+    },
+    {
+     "kind": "ocean",
+     "animal": "fish",
+     "cap": "THE ALARM *CALLS* HUNTERS",
+     "len": 0.2,
+     "depth": 0.92,
+     "school": true
+    }
+   ]
+  },
+  {
+   "text": "Her idea was simple. A big predator like the giant squid would come to that alarm, looking for a meal.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Bait the alarm. *Wait*.",
+     "animal": "squid",
+     "depth": 0.92
+    }
+   ]
+  },
+  {
+   "text": "It worked. Off the same Japanese islands, Widder's camera caught a giant squid in the dark.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "IT *WORKED*",
+     "len": 0.6,
+     "depth": 0.92,
+     "glow": true
+    }
+   ]
+  },
+  {
+   "text": "Then Kubodera, inside a small submarine, followed one between about six and nine hundred metres down, and filmed it face to face, shining silver and gold.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "FILMED *ALIVE*",
+     "len": 0.7,
+     "depth": 0.95,
+     "label": "FACE TO FACE",
+     "sub": "~600-900 M DOWN",
+     "glow": true
+    }
+   ]
+  },
+  {
+   "text": "The sailors' monster was real. And it was not a monster at all. It was a shy animal that had been hiding from our lights.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Not a monster. Just *shy*.",
+     "animal": "squid",
+     "depth": 0.95
+    }
+   ]
+  },
+  {
+   "text": "Later, Widder and a colleague used the same trick in the Gulf of Mexico. A young giant squid, about three metres long, rose out of the dark and grabbed at the lure.",
+   "scene": [
+    {
+     "kind": "pin",
+     "title": "THE *GULF OF MEXICO*",
+     "region": [
+      -100,
+      15,
+      -75,
+      35
+     ],
+     "pins": [
+      {
+       "lon": -88.4,
+       "lat": 28.3,
+       "label": "THE LURE"
+      }
+     ]
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "THE TRICK WORKED *AGAIN*",
+     "len": 0.45,
+     "depth": 0.9,
+     "dir": -1
+    }
+   ]
+  },
+  {
+   "text": "It was the first giant squid ever filmed in American waters. The same trick had worked on opposite sides of the world.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Opposite sides of the *world*",
+     "depth": 0.85
+    }
+   ]
+  },
+  {
+   "text": "One giant squid even swam into a shallow harbour in Japan. A diver filmed it up close, then gently guided it back toward deeper water.",
+   "scene": [
+    {
+     "kind": "pin",
+     "title": "*TOYAMA BAY*, JAPAN",
+     "region": [
+      125,
+      25,
+      150,
+      45
+     ],
+     "pins": [
+      {
+       "lon": 137.2,
+       "lat": 36.8,
+       "label": "HARBOUR"
+      }
+     ]
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "A GIANT IN THE *HARBOUR*",
+     "len": 0.5,
+     "y": 0.55,
+     "depth": 0.15,
+     "diver": true
+    }
+   ]
+  },
+  {
+   "text": "Genetic tests on giant squid from many oceans gave another surprise. They are all one single species.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Every ocean. *One* species.",
+     "animal": "squid",
+     "depth": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Squid caught thousands of kilometres apart turned out to be almost identical in their DNA, as if one huge population drifts through every ocean.",
+   "scene": [
+    {
+     "kind": "pin",
+     "title": "ONE SPECIES, *EVERYWHERE*",
+     "region": [
+      -170,
+      -58,
+      180,
+      75
+     ],
+     "pins": [
+      {
+       "lon": 140,
+       "lat": 33,
+       "label": "JAPAN"
+      },
+      {
+       "lon": -80,
+       "lat": 27,
+       "label": "FLORIDA"
+      },
+      {
+       "lon": -6,
+       "lat": 43.5,
+       "label": "SPAIN"
+      },
+      {
+       "lon": 172,
+       "lat": -42,
+       "label": "NEW ZEALAND"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Its heavier cousin, the colossal squid, was filmed alive in the deep only much later. And that one was a baby, about thirty centimetres long.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 30,
+     "prefix": "~",
+     "suffix": " CM",
+     "caption": "THE FIRST *COLOSSAL* SQUID ON FILM",
+     "animal": "squid",
+     "depth": 0.8
+    }
+   ]
+  },
+  {
+   "text": "We still do not know how long a giant squid lives, how it finds a mate, or how many are out there.",
+   "scene": [
+    {
+     "kind": "cards",
+     "title": "STILL *UNKNOWN*",
+     "hl": 2,
+     "cards": [
+      {
+       "animal": "squid",
+       "label": "Lifespan"
+      },
+      {
+       "animal": "squid",
+       "label": "Mating"
+      },
+      {
+       "animal": "squid",
+       "label": "How many"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Most of what we know still comes from dead animals. Only a handful have ever been seen alive in the dark.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Only a *handful* seen alive",
+     "depth": 0.9
+    }
+   ]
+  },
+  {
+   "text": "So here is what the deep has taught us. One. The monster was real, but it was never really a monster. Just shy.",
+   "scene": [
+    {
+     "kind": "cards",
+     "title": "WHAT THE *DEEP* TAUGHT US",
+     "hl": 0,
+     "cards": [
+      {
+       "animal": "squid",
+       "label": "It was shy"
+      },
+      {
+       "animal": "diver",
+       "label": "Our lights"
+      },
+      {
+       "animal": "sperm_whale",
+       "label": "The dark"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Two. Our own bright lights were the reason we could not find it for so long.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Our own lights *hid* it",
+     "animal": "diver",
+     "depth": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Three. The ocean is so big and so dark that a thirteen metre animal could hide from us for centuries.",
+   "scene": [
+    {
+     "kind": "depth",
+     "to": 1000,
+     "marks": [
+      {
+       "d": 200,
+       "t": "WHERE WE LOOK"
+      },
+      {
+       "d": 1000,
+       "t": "WHERE IT HID"
+      }
+     ],
+     "animal": "squid",
+     "label": "13 M, HIDDEN"
+    }
+   ]
+  },
+  {
+   "text": "And if something that big stayed hidden that long, what else is still down there, waiting for the right light?",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "What else is *down there*?",
+     "depth": 1.0
+    }
+   ]
+  }
+ ]
+}

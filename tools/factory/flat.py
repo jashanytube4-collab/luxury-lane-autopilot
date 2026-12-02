@@ -438,7 +438,7 @@ def s_depth(sc, ctx):
             dd.line([(gx - 28, yy), (gx - 12, yy)], fill=ctx.acc + (int(255 * a),), width=3)
         my = Y(cur)
         dd.polygon([(gx - 2, my), (gx - 24, my - 13), (gx - 24, my + 13)], fill=ctx.acc + (255,))
-        blit(im, dvr, gx - 180 - dvr.width / 2, my - dvr.height / 2 + 30)
+        blit(im, dvr, gx + 215 - dvr.width / 2, my - dvr.height / 2 + 30)   # right of the tick labels: never covers a mark label
         T(im, f"{int(cur):,}", W * .5, 300, 190, INK, 1, "r", ANTON)
         T(im, unit + (" DOWN" if to >= 100 else ""), W * .5 + 20, 330, 40, ctx.acc, 1, "l", MONT, 5)
         if asp is not None:
@@ -455,7 +455,7 @@ def s_scale(sc, ctx):
     availW = W - 460
     mx = max(i["m"] for i in items)
     scl = availW / mx
-    top = 180 if sc.get("title") else 130
+    top = 210 if sc.get("title") else 130             # label sits 30 px above each sprite: clear of the title rule
     gap, minw = 96, 90
 
     def hgt(i, sl):
@@ -489,7 +489,7 @@ def s_scale(sc, ctx):
                 dd.line([(xe, ly - 9), (xe, ly + 9)], fill=MUTED + (int(255 * a),), width=3)
             v = it["m"] * ln
             txt = (f"~{v:.0f} M" if it["m"] >= 10 else f"~{v:.1f} M")
-            T(im, txt, x0 + sp.width / 2, ly + 34, 38, INK, a, "mm", MONT, 4)
+            T(im, txt, x1 + 24, ly, 38, INK, a, "lm", MONT, 4)   # beside the ruler end: never runs into the next row's label
             if it.get("label"):
                 T(im, it["label"], x0, yy - 30, 40, ctx.acc if it.get("hl") else MUTED, a, "l", MONT, 4)
     return .25, ctx.idx, frame

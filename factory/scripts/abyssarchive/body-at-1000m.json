@@ -2,7 +2,7 @@
  "channel": "abyssarchive",
  "slug": "body-at-1000m",
  "title": "What Happens To Your Body 1,000 Metres Down",
- "description": "What really happens to a human body as it sinks toward 1,000 metres: pressure, ears, lungs, nitrogen narcosis, oxygen toxicity, the bends, the deepest human dives, and the whales that go three times deeper.\n\nSources: NOAA Ocean Service (pressure and depth, ocean zones); U.S. Navy Diving Manual (narcosis, oxygen toxicity, decompression sickness, atmospheric diving systems); Guinness World Records (deepest scuba dive, Ahmed Gabr); AIDA (no-limits free-dive record); COMEX (Hydra 8 and Hydra 10 deep-diving experiments); Schorr et al., PLOS ONE and Quick et al., Journal of Experimental Biology (Cuvier's beaked whale dives); Yancey et al., PNAS (fish depth limit, TMAO); Minderoo-UWA Deep Sea Research Centre (deepest fish filmed). All animal art is drawn procedurally; nothing to credit.",
+ "description": "What really happens to a human body as it sinks toward 1,000 metres: pressure, ears, lungs, nitrogen narcosis, oxygen toxicity, the bends, the deepest human dives, and the whales that go three times deeper.\n\nSources: NOAA Ocean Service (pressure and depth, ocean zones); U.S. Navy Diving Manual (narcosis, oxygen toxicity, decompression sickness, atmospheric diving systems); Guinness World Records (deepest scuba dive, Ahmed Gabr); AIDA (no-limits free-dive record); COMEX (Hydra 8 and Hydra 10 deep-diving experiments); Schorr et al., PLOS ONE and Quick et al., Journal of Experimental Biology (Cuvier's beaked whale dives); Yancey et al., PNAS (fish depth limit, TMAO); Minderoo-UWA Deep Sea Research Centre (deepest fish filmed). All animal art is drawn procedurally; nothing to credit.\n\nSubscribe to Abyss Archive, and next time we go even deeper.",
  "tags": [
   "ocean",
   "deep sea",
@@ -19,7 +19,9 @@
  ],
  "thumb": {
   "text": "1,000 M DOWN",
-  "query": "deep sea diver"
+  "query": "deep diving helmet underwater",
+  "photo": "wp96639733",
+  "layout": "right"
  },
  "beats": [
   {
@@ -1178,8 +1180,23 @@
    "scene": [
     {
      "kind": "text",
-     "text": "It doesn't *hunt*. It waits.",
+     "text": "The ocean doesn't *hunt*.",
      "depth": 0.9
+    },
+    {
+     "kind": "text",
+     "text": "It *waits*.",
+     "depth": 0.95
+    }
+   ]
+  },
+  {
+   "text": "Subscribe to Abyss Archive, and next time we go even deeper.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Subscribe to *Abyss Archive*",
+     "depth": 0.95
     }
    ]
   }

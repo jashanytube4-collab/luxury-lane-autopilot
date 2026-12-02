@@ -189,7 +189,9 @@ B = [
  ("Three. The animals that rule the deep did not fight the pressure. They gave in to it, and let it fold them.",
   [T("They gave *in*", "sperm_whale", depth=.8), T("They let it *fold* them", "sperm_whale", depth=.8)]),
  ("The ocean does not hunt you. It simply waits, one atmosphere at a time.",
-  [T("It doesn't *hunt*. It waits.", depth=.9)]),
+  [T("The ocean doesn't *hunt*.", depth=.9), T("It *waits*.", depth=.95)]),
+ ("Subscribe to Abyss Archive, and next time we go even deeper.",
+  [T("Subscribe to *Abyss Archive*", depth=.95)]),
 ]
 
 DESC = ("What really happens to a human body as it sinks toward 1,000 metres: pressure, ears, lungs, nitrogen narcosis, "
@@ -198,7 +200,8 @@ DESC = ("What really happens to a human body as it sinks toward 1,000 metres: pr
         "decompression sickness, atmospheric diving systems); Guinness World Records (deepest scuba dive, Ahmed Gabr); AIDA "
         "(no-limits free-dive record); COMEX (Hydra 8 and Hydra 10 deep-diving experiments); Schorr et al., PLOS ONE and "
         "Quick et al., Journal of Experimental Biology (Cuvier's beaked whale dives); Yancey et al., PNAS (fish depth limit, "
-        "TMAO); Minderoo-UWA Deep Sea Research Centre (deepest fish filmed). All animal art is drawn procedurally; nothing to credit.")
+        "TMAO); Minderoo-UWA Deep Sea Research Centre (deepest fish filmed). All animal art is drawn procedurally; nothing to credit.\n\n"
+        "Subscribe to Abyss Archive, and next time we go even deeper.")
 
 pack = {
     "channel": "abyssarchive",
@@ -207,7 +210,7 @@ pack = {
     "description": DESC,
     "tags": ["ocean", "deep sea", "pressure", "deep diving", "the bends", "free diving", "scuba diving", "ocean depth",
              "human body", "sperm whale", "beaked whale", "Challenger Deep"],
-    "thumb": {"text": "1,000 M DOWN", "query": "deep sea diver"},
+    "thumb": {"text": "1,000 M DOWN", "query": "deep diving helmet underwater", "photo": "wp96639733", "layout": "right"},
     "beats": [{"text": t, "scene": s} for t, s in B],
 }
 out = Path("factory/scripts/abyssarchive/body-at-1000m.json")

@@ -148,12 +148,17 @@
   },
   {
    "at": "2026-12-02T17:51:31+04:00",
-   "status": "open",
-   "type": "short"
+   "event": "montage",
+   "kind": "montage",
+   "status": "scheduled",
+   "title": "Every step forward is a promise kept. #youtubeshorts #youtube #fazza",
+   "type": "short",
+   "video_id": "XQMzEHFZcAo",
+   "voiced": true
   },
   {
    "at": "2026-12-02T18:35:25+04:00",
-   "status": "open",
+   "status": "skipped",
    "type": "short"
   },
   {
@@ -191,7 +196,7 @@
   },
   {
    "at": "2026-12-02T22:30:55+04:00",
-   "status": "skipped",
+   "status": "open",
    "type": "short"
   },
   {
@@ -206,12 +211,12 @@
   },
   {
    "at": "2026-12-03T00:49:31+04:00",
-   "status": "skipped",
+   "status": "open",
    "type": "short"
   },
   {
    "at": "2026-12-03T01:40:14+04:00",
-   "status": "open",
+   "status": "skipped",
    "type": "short"
   },
   {

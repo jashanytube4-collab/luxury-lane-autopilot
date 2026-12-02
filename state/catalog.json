@@ -21731,6 +21731,7 @@
   "video_len": 96
  },
  "official film 59Q9L_U9ALA saving coral reefs in dubai": {
+  "montage_exhausted": true,
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
@@ -21903,45 +21904,8 @@
  "official film C57H2NuvHzw official footage of sheikh hamdan": {
   "last_short": "2026-12-02",
   "montage_used": 9,
-  "remix_exhausted": true,
-  "remix_ranges": [
-   [
-    113.74264013395796,
-    115.53325159370104
-   ],
-   [
-    128.71727062129355,
-    131.02433262934923
-   ],
-   [
-    120.61460768097342,
-    122.4553817847133
-   ],
-   [
-    57.13496201804961,
-    59.58997627903773
-   ],
-   [
-    81.48029846474007,
-    83.22597874113204
-   ],
-   [
-    20.52483060085198,
-    22.838717024255505
-   ],
-   [
-    102.93209431047235,
-    105.17367728954476
-   ],
-   [
-    28.10659578703719,
-    30.531193844469634
-   ],
-   [
-    64.18336603025898,
-    66.15324045311763
-   ]
-  ],
+  "remix_ranges": [],
+  "remix_reset": "2026-12-02",
   "video_len": 143
  },
  "official film D5ZOCEaVXCo ..": {
@@ -22151,6 +22115,7 @@
  },
  "official film LOchfe1o2NE official footage of sheikh hamdan": {
   "last_short": "2026-12-01",
+  "montage_exhausted": true,
   "montage_used": 3,
   "remix_exhausted": true,
   "remix_ranges": [
@@ -22185,7 +22150,7 @@
  },
  "official film MFmLhUDzoO4 uae honours indian captain smit machchhar for averting hijac": {
   "last_short": "2026-12-02",
-  "montage_used": 12,
+  "montage_used": 13,
   "remix_ranges": [
    [
     175.73223848378242,
@@ -22241,6 +22206,10 @@
    [
     78.84,
     83.11999999999999
+   ],
+   [
+    140.04,
+    144.32
    ]
   ],
   "video_len": 220
@@ -22478,6 +22447,7 @@
   "video_len": 26
  },
  "official film clip-ekh-m1 official footage of sheikh hamdan": {
+  "montage_exhausted": true,
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
@@ -22583,6 +22553,7 @@
  },
  "official film cxnLQg-p1p8 ..": {
   "last_short": "2026-12-01",
+  "montage_exhausted": true,
   "montage_used": 2,
   "remix_exhausted": true,
   "remix_ranges": [
@@ -22708,6 +22679,7 @@
  },
  "official film hIc4CMSthfw ;": {
   "last_short": "2026-12-02",
+  "montage_exhausted": true,
   "montage_used": 3,
   "remix_exhausted": true,
   "remix_ranges": [
@@ -22900,53 +22872,8 @@
  "official film qi3G9vWoOmM \" \"": {
   "last_short": "2026-12-02",
   "montage_used": 12,
-  "remix_exhausted": true,
-  "remix_ranges": [
-   [
-    72.64829611142365,
-    74.44660558863409
-   ],
-   [
-    34.36,
-    36.760000000000005
-   ],
-   [
-    30.60645242074371,
-    32.34330199611071
-   ],
-   [
-    102.57894185173387,
-    104.07230548490628
-   ],
-   [
-    65.26652998559528,
-    66.11233459956469
-   ],
-   [
-    110.53012994024459,
-    112.74260667015889
-   ],
-   [
-    187.59087921486022,
-    189.54236676335228
-   ],
-   [
-    55.97671701084982,
-    57.94111610889289
-   ],
-   [
-    87.0566942589676,
-    89.15937312552333
-   ],
-   [
-    19.604797934666532,
-    21.13385966447131
-   ],
-   [
-    59.43489273450884,
-    61.15591662429554
-   ]
-  ],
+  "remix_ranges": [],
+  "remix_reset": "2026-12-02",
   "shot_ranges": [
    [
     19.28,
@@ -23045,7 +22972,7 @@
  },
  "official film wVmO5LbwaO0 take a ride with me! fasza's son rashid boldly walking a hor": {
   "last_short": "2026-12-02",
-  "montage_used": 4,
+  "montage_used": 5,
   "remix_exhausted": true,
   "remix_ranges": [
    [
@@ -23058,6 +22985,12 @@
    ]
   ],
   "remix_reset": "2026-12-01",
+  "shot_ranges": [
+   [
+    37.75333333333333,
+    42.24666666666667
+   ]
+  ],
   "video_len": 84
  },
  "official film wWHRkFaH7UI hamdan bin mohammed visits uae ministry of defence, reviews": {
@@ -23098,7 +23031,7 @@
  },
  "official film wts4UHCOAYY dubai crown prince hamdan accorded ceremonial welcome on his": {
   "last_short": "2026-12-02",
-  "montage_used": 4,
+  "montage_used": 5,
   "remix_exhausted": true,
   "remix_ranges": [
    [
@@ -23111,6 +23044,12 @@
    ]
   ],
   "remix_reset": "2026-12-01",
+  "shot_ranges": [
+   [
+    19.24,
+    24.24
+   ]
+  ],
   "video_len": 164
  },
  "official film wxQMlZ3mEzk dubai run 2021 with sheikh hamdan crown prince of dubai on s": {

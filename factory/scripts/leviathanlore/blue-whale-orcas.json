@@ -1049,6 +1049,13 @@
      "text": "Size is not *safety*",
      "animal": "blue_whale",
      "depth": 0.4
+    },
+    {
+     "kind": "text",
+     "text": "Even the *biggest* can fall",
+     "animal": "blue_whale",
+     "dir": -1,
+     "depth": 0.45
     }
    ]
   },
@@ -1057,8 +1064,15 @@
    "scene": [
     {
      "kind": "text",
+     "text": "Teamwork beats *strength*",
+     "animal": "orca",
+     "depth": 0.45
+    },
+    {
+     "kind": "text",
      "text": "A family that *remembers*",
      "animal": "orca",
+     "dir": -1,
      "depth": 0.45
     }
    ]
@@ -1068,10 +1082,22 @@
    "scene": [
     {
      "kind": "text",
+     "text": "The ocean has *changed*",
+     "animal": "blue_whale",
+     "depth": 0.35
+    },
+    {
+     "kind": "text",
      "text": "The giants are coming *back*",
      "animal": "blue_whale",
      "dir": -1,
      "depth": 0.4
+    },
+    {
+     "kind": "text",
+     "text": "So are the *old hunters*",
+     "animal": "orca",
+     "depth": 0.45
     }
    ]
   },

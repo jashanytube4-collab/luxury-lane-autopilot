@@ -1,0 +1,235 @@
+{
+ "channel": "abyssarchive",
+ "slug": "body-at-1000m",
+ "title": "What Happens To Your Body 1,000 Metres Down",
+ "description": "Facts: pressure rises about 1 atmosphere per 10 m; sunlight fades around 200 m; recreational scuba limit 40 m; free-diving record ~214 m (no-limits); sperm whales dive past 2,000 m. All animal art is drawn procedurally; nothing to credit.",
+ "tags": [
+  "ocean",
+  "deep sea",
+  "pressure"
+ ],
+ "thumb": {
+  "text": "1,000 M DOWN",
+  "query": "deep sea"
+ },
+ "beats": [
+  {
+   "text": "Let's go down together. Slowly. And see exactly where your body stops being yours.",
+   "scene": {
+    "kind": "text",
+    "text": "How *deep* can you go?",
+    "depth": 0.2
+   }
+  },
+  {
+   "text": "At ten metres, the water presses on you with twice the pressure of the surface. Your ears already hurt.",
+   "scene": {
+    "kind": "depth",
+    "to": 40,
+    "marks": [
+     {
+      "d": 10,
+      "t": "2X PRESSURE"
+     },
+     {
+      "d": 30,
+      "t": "4X PRESSURE"
+     }
+    ],
+    "animal": "diver",
+    "label": "YOU"
+   }
+  },
+  {
+   "text": "Every ten metres adds one more atmosphere. That is roughly the weight of a car on every square metre of you.",
+   "scene": {
+    "kind": "big",
+    "big": 10,
+    "prefix": "",
+    "suffix": " M",
+    "caption": "METRES PER EXTRA *ATMOSPHERE*",
+    "animal": "diver",
+    "depth": 0.35
+   }
+  },
+  {
+   "text": "Forty metres is about the limit for recreational scuba divers. The deepest breath-hold dive ever recorded is more than five times that.",
+   "scene": {
+    "kind": "bars",
+    "title": "DEPTH IN *METRES*",
+    "unit": "M",
+    "items": [
+     {
+      "label": "Scuba limit",
+      "value": 40
+     },
+     {
+      "label": "Free-dive record",
+      "value": 214
+     },
+     {
+      "label": "Sperm whale",
+      "value": 2000
+     }
+    ],
+    "hl": [
+     1
+    ]
+   }
+  },
+  {
+   "text": "Around two hundred metres, the sunlight begins to fade. You are entering the twilight zone.",
+   "scene": {
+    "kind": "ocean",
+    "animal": "diver",
+    "len": 0.3,
+    "y": 0.5,
+    "depth": 0.6,
+    "dir": 1,
+    "cap": "THE *TWILIGHT* ZONE"
+   }
+  },
+  {
+   "text": "By one thousand metres, there is no sunlight at all. The pressure is about one hundred times the surface.",
+   "scene": {
+    "kind": "depth",
+    "to": 1000,
+    "marks": [
+     {
+      "d": 200,
+      "t": "SUNLIGHT FADES"
+     },
+     {
+      "d": 1000,
+      "t": "TOTAL DARKNESS"
+     }
+    ],
+    "animal": "diver",
+    "label": "YOU"
+   }
+  },
+  {
+   "text": "Your lungs would shrink to a fraction of their size. Air in your body is crushed into a tiny space.",
+   "scene": {
+    "kind": "text",
+    "text": "Your lungs would *collapse* inward",
+    "depth": 0.75
+   }
+  },
+  {
+   "text": "But the strangest part is not the crushing. It is the cold, and the silence.",
+   "scene": {
+    "kind": "ocean",
+    "animal": "fish",
+    "len": 0.3,
+    "y": 0.5,
+    "depth": 0.85,
+    "dir": 1,
+    "cap": "A WORLD OF *DARKNESS*",
+    "label": "DEEP-SEA FISH",
+    "glow": true
+   }
+  },
+  {
+   "text": "Yet life is here. Fish with their own lights. Squid with eyes the size of dinner plates.",
+   "scene": {
+    "kind": "ocean",
+    "animal": "squid",
+    "len": 0.45,
+    "y": 0.5,
+    "depth": 0.9,
+    "dir": 1,
+    "cap": "LIFE IN THE *DARK*",
+    "label": "SQUID",
+    "glow": true
+   }
+  },
+  {
+   "text": "And one mammal visits this place for dinner. The sperm whale, holding its breath for over an hour.",
+   "scene": {
+    "kind": "ocean",
+    "animal": "sperm_whale",
+    "len": 0.65,
+    "y": 0.55,
+    "depth": 0.85,
+    "dir": 1,
+    "cap": "IT *DIVES* HERE ON ONE BREATH",
+    "label": "SPERM WHALE",
+    "sub": "BELOW 2,000 M"
+   }
+  },
+  {
+   "text": "The deepest place of all is the Mariana Trench, nearly eleven kilometres down.",
+   "scene": {
+    "kind": "pin",
+    "title": "THE *MARIANA* TRENCH",
+    "region": [
+     100,
+     -30,
+     200,
+     45
+    ],
+    "pins": [
+     {
+      "lon": 142.2,
+      "lat": 11.4,
+      "label": "CHALLENGER DEEP  ~10,900 M"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Only a handful of people have ever been there. And at that depth, the pressure is over one thousand times the surface.",
+   "scene": {
+    "kind": "depth",
+    "to": 10900,
+    "marks": [
+     {
+      "d": 1000,
+      "t": "TOTAL DARKNESS"
+     },
+     {
+      "d": 6000,
+      "t": "HADAL ZONE"
+     },
+     {
+      "d": 10900,
+      "t": "CHALLENGER DEEP"
+     }
+    ],
+    "animal": "diver",
+    "label": "A SUBMERSIBLE"
+   }
+  },
+  {
+   "text": "So the ocean never has to attack you. It simply has to wait.",
+   "scene": {
+    "kind": "text",
+    "text": "The ocean doesn't *hunt*. It waits.",
+    "depth": 0.9
+   }
+  },
+  {
+   "text": "Three limits. Your breath. Your lungs. Your light. The sea takes all three before you reach the bottom.",
+   "scene": {
+    "kind": "cards",
+    "title": "WHAT THE *DEEP* TAKES",
+    "hl": 2,
+    "cards": [
+     {
+      "animal": "diver",
+      "label": "Your breath"
+     },
+     {
+      "animal": "fish",
+      "label": "Your light"
+     },
+     {
+      "animal": "sperm_whale",
+      "label": "Your depth"
+     }
+    ]
+   }
+  }
+ ]
+}

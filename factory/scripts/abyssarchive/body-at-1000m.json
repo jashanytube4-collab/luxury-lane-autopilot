@@ -1,0 +1,1187 @@
+{
+ "channel": "abyssarchive",
+ "slug": "body-at-1000m",
+ "title": "What Happens To Your Body 1,000 Metres Down",
+ "description": "What really happens to a human body as it sinks toward 1,000 metres: pressure, ears, lungs, nitrogen narcosis, oxygen toxicity, the bends, the deepest human dives, and the whales that go three times deeper.\n\nSources: NOAA Ocean Service (pressure and depth, ocean zones); U.S. Navy Diving Manual (narcosis, oxygen toxicity, decompression sickness, atmospheric diving systems); Guinness World Records (deepest scuba dive, Ahmed Gabr); AIDA (no-limits free-dive record); COMEX (Hydra 8 and Hydra 10 deep-diving experiments); Schorr et al., PLOS ONE and Quick et al., Journal of Experimental Biology (Cuvier's beaked whale dives); Yancey et al., PNAS (fish depth limit, TMAO); Minderoo-UWA Deep Sea Research Centre (deepest fish filmed). All animal art is drawn procedurally; nothing to credit.",
+ "tags": [
+  "ocean",
+  "deep sea",
+  "pressure",
+  "deep diving",
+  "the bends",
+  "free diving",
+  "scuba diving",
+  "ocean depth",
+  "human body",
+  "sperm whale",
+  "beaked whale",
+  "Challenger Deep"
+ ],
+ "thumb": {
+  "text": "1,000 M DOWN",
+  "query": "deep sea diver"
+ },
+ "beats": [
+  {
+   "text": "Take one breath. Now step off the boat and start sinking. No suit, no submarine. Just you, the water, and a thousand metres of darkness below your feet.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "diver",
+     "cap": "ONE *BREATH*",
+     "len": 0.3,
+     "y": 0.5,
+     "depth": 0.15,
+     "label": "YOU"
+    },
+    {
+     "kind": "text",
+     "text": "No suit. No *submarine*.",
+     "animal": "diver",
+     "depth": 0.2
+    },
+    {
+     "kind": "text",
+     "text": "1,000 metres of *darkness*",
+     "animal": "diver",
+     "depth": 0.35
+    }
+   ]
+  },
+  {
+   "text": "Films have told you what happens next. Somewhere down there, the water crushes you flat, like a can under a boot.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Crushed *flat*?",
+     "animal": "diver",
+     "depth": 0.3
+    },
+    {
+     "kind": "text",
+     "text": "That is the *film* version",
+     "depth": 0.3
+    }
+   ]
+  },
+  {
+   "text": "That is not quite what happens. The real story is stranger, and it starts hurting much sooner than you think.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The real story is *stranger*",
+     "animal": "diver",
+     "depth": 0.3
+    },
+    {
+     "kind": "text",
+     "text": "And it hurts *sooner*",
+     "depth": 0.3
+    }
+   ]
+  },
+  {
+   "text": "Three questions. Where does your body start to fail? What actually breaks first? And how do some animals go three times deeper and come back up smiling?",
+   "scene": [
+    {
+     "kind": "cards",
+     "title": "THREE *QUESTIONS*",
+     "hl": 0,
+     "cards": [
+      {
+       "animal": "diver",
+       "label": "Where?"
+      },
+      {
+       "animal": "fish",
+       "label": "What breaks?"
+      },
+      {
+       "animal": "sperm_whale",
+       "label": "How do they?"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "Let's go *down*",
+     "animal": "diver",
+     "depth": 0.25
+    }
+   ]
+  },
+  {
+   "text": "Here is the one rule you need. At the surface, the air above you presses on every part of your body. Scientists call that one atmosphere.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Your *one* rule",
+     "depth": 0.15
+    },
+    {
+     "kind": "big",
+     "big": 1,
+     "prefix": "",
+     "suffix": "",
+     "caption": "ATMOSPHERE AT THE *SURFACE*",
+     "animal": "diver",
+     "depth": 0.1
+    }
+   ]
+  },
+  {
+   "text": "Every ten metres of seawater adds one more atmosphere on top of that. Ten metres down, the squeeze is double. Thirty metres down, it is four times.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 10,
+     "prefix": "",
+     "suffix": " M",
+     "caption": "METRES = ONE MORE *ATMOSPHERE*",
+     "animal": "diver",
+     "depth": 0.2
+    },
+    {
+     "kind": "depth",
+     "to": 40,
+     "marks": [
+      {
+       "d": 10,
+       "t": "2X PRESSURE"
+      },
+      {
+       "d": 30,
+       "t": "4X PRESSURE"
+      }
+     ],
+     "animal": "diver",
+     "label": "YOU"
+    }
+   ]
+  },
+  {
+   "text": "And anything filled with air shrinks to match. At ten metres your lungs are squeezed to half their size. At thirty metres, to a quarter.",
+   "scene": [
+    {
+     "kind": "bars",
+     "title": "YOUR LUNGS (% OF SURFACE *SIZE*)",
+     "unit": "%",
+     "items": [
+      {
+       "label": "Surface",
+       "value": 100
+      },
+      {
+       "label": "10 m",
+       "value": 50
+      },
+      {
+       "label": "30 m",
+       "value": 25
+      }
+     ],
+     "hl": [
+      2
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "Air *shrinks*. Water doesn't.",
+     "animal": "diver",
+     "depth": 0.25
+    }
+   ]
+  },
+  {
+   "text": "You feel it almost at once. Within the first few metres, your ears start to ache, because the air behind each eardrum is being pushed inward.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "diver",
+     "cap": "THE FIRST *METRES*",
+     "len": 0.3,
+     "y": 0.5,
+     "depth": 0.2,
+     "label": "YOU",
+     "sub": "~3 M"
+    },
+    {
+     "kind": "text",
+     "text": "Your *ears* go first",
+     "animal": "diver",
+     "depth": 0.2
+    }
+   ]
+  },
+  {
+   "text": "Divers fix this by pushing air up into their ears. Skip that, and an eardrum can tear before you are deeper than a swimming pool.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "*Equalise*. Or tear.",
+     "animal": "diver",
+     "depth": 0.22
+    },
+    {
+     "kind": "text",
+     "text": "Torn in a *pool*",
+     "depth": 0.22
+    }
+   ]
+  },
+  {
+   "text": "Then the colours go. Water swallows red light in the first few metres. By twenty or thirty metres, a cut on your hand would bleed something that looks dark green.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "*Red* disappears first",
+     "depth": 0.3
+    },
+    {
+     "kind": "ocean",
+     "animal": "diver",
+     "cap": "THE COLOURS *FADE*",
+     "len": 0.3,
+     "y": 0.5,
+     "depth": 0.35,
+     "label": "20-30 M"
+    },
+    {
+     "kind": "text",
+     "text": "Your blood looks *green*",
+     "animal": "diver",
+     "depth": 0.4
+    }
+   ]
+  },
+  {
+   "text": "But your body is not helpless. The moment cold water hits your face, an ancient switch flips. Doctors call it the mammalian dive reflex.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "An ancient *switch*",
+     "animal": "diver",
+     "depth": 0.3
+    },
+    {
+     "kind": "text",
+     "text": "The *dive* reflex",
+     "animal": "sperm_whale",
+     "depth": 0.35
+    }
+   ]
+  },
+  {
+   "text": "Your heart slows down to save oxygen. In trained free-divers it can drop below thirty beats a minute.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 30,
+     "prefix": "<",
+     "suffix": "",
+     "caption": "HEARTBEATS A MINUTE: *BELOW*",
+     "animal": "diver",
+     "depth": 0.35
+    },
+    {
+     "kind": "text",
+     "text": "Save every drop of *oxygen*",
+     "animal": "diver",
+     "depth": 0.35
+    }
+   ]
+  },
+  {
+   "text": "Blood is pulled away from your hands and feet and pushed into your chest, filling the space your shrinking lungs leave behind. Your body is quietly turning you into a seal.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Blood floods your *chest*",
+     "animal": "diver",
+     "depth": 0.4
+    },
+    {
+     "kind": "text",
+     "text": "Filling the *gap*",
+     "depth": 0.4
+    },
+    {
+     "kind": "text",
+     "text": "You become a *seal*",
+     "animal": "diver",
+     "depth": 0.4
+    }
+   ]
+  },
+  {
+   "text": "Now say you came down with a scuba tank instead. At around thirty metres, a new problem arrives. The air you breathe starts to make you drunk.",
+   "scene": [
+    {
+     "kind": "depth",
+     "to": 70,
+     "marks": [
+      {
+       "d": 30,
+       "t": "NARCOSIS"
+      },
+      {
+       "d": 40,
+       "t": "SCUBA LIMIT"
+      },
+      {
+       "d": 66,
+       "t": "OXYGEN TOXIC"
+      }
+     ],
+     "animal": "diver",
+     "label": "YOU"
+    },
+    {
+     "kind": "text",
+     "text": "The air makes you *drunk*",
+     "animal": "diver",
+     "depth": 0.45
+    }
+   ]
+  },
+  {
+   "text": "It is called nitrogen narcosis. Divers joke that every ten metres past thirty feels like one more drink. Divers tell stories of trying to hand their mouthpiece to a passing fish.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Nitrogen *narcosis*",
+     "animal": "diver",
+     "depth": 0.45
+    },
+    {
+     "kind": "text",
+     "text": "One more *drink* every 10 m",
+     "depth": 0.45
+    },
+    {
+     "kind": "ocean",
+     "animal": "fish",
+     "cap": "OFFER THE FISH YOUR *AIR*?",
+     "len": 0.3,
+     "y": 0.5,
+     "depth": 0.45,
+     "diver": true
+    }
+   ]
+  },
+  {
+   "text": "That is one reason most diving schools stop ordinary divers at forty metres.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 40,
+     "prefix": "",
+     "suffix": " M",
+     "caption": "THE *LIMIT* FOR ORDINARY SCUBA",
+     "animal": "diver",
+     "depth": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Go further on normal air and something stranger happens. Below about sixty-five metres, the oxygen that keeps you alive becomes poisonous. It can trigger a seizure underwater, with no warning.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 65,
+     "prefix": "~",
+     "suffix": " M",
+     "caption": "AIR TURNS *POISONOUS*",
+     "animal": "diver",
+     "depth": 0.5
+    },
+    {
+     "kind": "text",
+     "text": "Oxygen becomes *poison*",
+     "animal": "diver",
+     "depth": 0.5
+    },
+    {
+     "kind": "text",
+     "text": "A seizure. No *warning*.",
+     "depth": 0.5
+    }
+   ]
+  },
+  {
+   "text": "And the way up is just as dangerous as the way down. Under pressure, nitrogen soaks into your blood and tissues, like gas in a sealed bottle of soda.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The way *up* can kill you",
+     "animal": "diver",
+     "depth": 0.5
+    },
+    {
+     "kind": "text",
+     "text": "Nitrogen *soaks* in",
+     "animal": "diver",
+     "depth": 0.5
+    },
+    {
+     "kind": "text",
+     "text": "Like a sealed *soda*",
+     "depth": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Rise too fast, and it is like opening that bottle. Bubbles form inside your joints, your spine and your brain. Divers call it the bends.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Open the *bottle*...",
+     "depth": 0.4
+    },
+    {
+     "kind": "text",
+     "text": "Bubbles in your *blood*",
+     "animal": "diver",
+     "depth": 0.4
+    },
+    {
+     "kind": "text",
+     "text": "The *bends*",
+     "animal": "diver",
+     "depth": 0.4
+    }
+   ]
+  },
+  {
+   "text": "So how deep has a human actually gone with a tank on their back? The record belongs to an Egyptian diver, Ahmed Gabr, in the Red Sea.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The deepest *tank* dive",
+     "animal": "diver",
+     "depth": 0.5
+    },
+    {
+     "kind": "pin",
+     "title": "THE *RED SEA*",
+     "region": [
+      25,
+      5,
+      60,
+      35
+     ],
+     "pins": [
+      {
+       "lon": 34.3,
+       "lat": 27.9,
+       "label": "DAHAB  332 M"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "He reached three hundred and thirty-two metres. The trip down took about fifteen minutes. The trip back up, stopping again and again to let the gas leave his body, took around fourteen hours.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 332,
+     "prefix": "",
+     "suffix": " M",
+     "caption": "METRES ON A *TANK*",
+     "animal": "diver",
+     "depth": 0.6
+    },
+    {
+     "kind": "text",
+     "text": "Stop. Wait. *Stop* again.",
+     "animal": "diver",
+     "depth": 0.55
+    },
+    {
+     "kind": "bars",
+     "title": "THE *RECORD* DIVE (MINUTES)",
+     "unit": "MIN",
+     "items": [
+      {
+       "label": "Down",
+       "value": 15
+      },
+      {
+       "label": "Back up",
+       "value": 840
+      }
+     ],
+     "hl": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Free-divers, on a single breath, are even more extreme. The official record for riding a weighted sled down and a balloon back up is two hundred and fourteen metres.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "On a single *breath*",
+     "animal": "diver",
+     "depth": 0.5
+    },
+    {
+     "kind": "big",
+     "big": 214,
+     "prefix": "",
+     "suffix": " M",
+     "caption": "METRES ON ONE *BREATH*",
+     "animal": "diver",
+     "depth": 0.55
+    },
+    {
+     "kind": "bars",
+     "title": "DEPTH IN *METRES*",
+     "unit": "M",
+     "items": [
+      {
+       "label": "Scuba limit",
+       "value": 40
+      },
+      {
+       "label": "One breath",
+       "value": 214
+      },
+      {
+       "label": "Tank record",
+       "value": 332
+      }
+     ],
+     "hl": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The same diver later went to two hundred and fifty-three metres. He came back up alive, but with the bends so severe he suffered a series of strokes and had to learn to walk again.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 253,
+     "prefix": "",
+     "suffix": " M",
+     "caption": "METRES: ONE DIVE TOO *FAR*",
+     "animal": "diver",
+     "depth": 0.6
+    },
+    {
+     "kind": "text",
+     "text": "Then a series of *strokes*",
+     "animal": "diver",
+     "depth": 0.6
+    },
+    {
+     "kind": "text",
+     "text": "Learning to *walk* again",
+     "depth": 0.55
+    }
+   ]
+  },
+  {
+   "text": "The deepest working divers do something that sounds like science fiction. They live for weeks inside sealed chambers kept at the pressure of the sea floor, and commute to work in a diving bell.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "They *live* under pressure",
+     "animal": "diver",
+     "depth": 0.5
+    },
+    {
+     "kind": "text",
+     "text": "For *weeks*",
+     "depth": 0.5
+    },
+    {
+     "kind": "ocean",
+     "animal": "diver",
+     "cap": "COMMUTING IN A *DIVING BELL*",
+     "len": 0.3,
+     "y": 0.5,
+     "depth": 0.6,
+     "label": "SATURATION DIVER"
+    }
+   ]
+  },
+  {
+   "text": "They breathe helium instead of nitrogen, which keeps their heads clear but makes them sound like cartoon characters. And deeper than about one hundred and fifty metres, their hands can start to shake from the pressure itself.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "*Helium* instead of air",
+     "depth": 0.55
+    },
+    {
+     "kind": "text",
+     "text": "Cartoon *voices*",
+     "animal": "diver",
+     "depth": 0.55
+    },
+    {
+     "kind": "text",
+     "text": "Hands that *shake*",
+     "animal": "diver",
+     "depth": 0.6
+    }
+   ]
+  },
+  {
+   "text": "A French team once sent divers to five hundred and thirty-four metres in the open sea, breathing a mix that even contained hydrogen. In a test chamber, they reached seven hundred and one.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "A mix with *hydrogen* in it",
+     "animal": "diver",
+     "depth": 0.6
+    },
+    {
+     "kind": "big",
+     "big": 534,
+     "prefix": "",
+     "suffix": " M",
+     "caption": "METRES IN THE *OPEN SEA*",
+     "animal": "diver",
+     "depth": 0.62
+    },
+    {
+     "kind": "bars",
+     "title": "DEEPEST *HUMANS* (METRES)",
+     "unit": "M",
+     "items": [
+      {
+       "label": "Free-dive",
+       "value": 214
+      },
+      {
+       "label": "Scuba",
+       "value": 332
+      },
+      {
+       "label": "Open sea",
+       "value": 534
+      },
+      {
+       "label": "Chamber",
+       "value": 701
+      }
+     ],
+     "hl": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Seven hundred metres. That is as far as the human body has ever been taken. Not one person has ever reached a thousand metres exposed to the water.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 701,
+     "prefix": "",
+     "suffix": " M",
+     "caption": "THE HUMAN *LIMIT* SO FAR",
+     "animal": "diver",
+     "depth": 0.65
+    },
+    {
+     "kind": "text",
+     "text": "Nobody has reached *1,000*",
+     "animal": "diver",
+     "depth": 0.7
+    }
+   ]
+  },
+  {
+   "text": "So what would happen if you did? At a thousand metres, the pressure is about one hundred times the surface. That is roughly one hundred kilograms pushing on every square centimetre of your skin.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "So what *would* happen?",
+     "animal": "diver",
+     "depth": 0.7
+    },
+    {
+     "kind": "depth",
+     "to": 1000,
+     "marks": [
+      {
+       "d": 200,
+       "t": "SUNLIGHT FADES"
+      },
+      {
+       "d": 1000,
+       "t": "TOTAL DARKNESS"
+      }
+     ],
+     "animal": "diver",
+     "label": "YOU"
+    },
+    {
+     "kind": "big",
+     "big": 100,
+     "prefix": "~",
+     "suffix": "",
+     "caption": "KG ON EVERY SQUARE *CENTIMETRE*",
+     "animal": "diver",
+     "depth": 0.75
+    }
+   ]
+  },
+  {
+   "text": "Picture a grown man standing on your thumbnail. Now picture that on every patch of your body at once.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "A man on your *thumbnail*",
+     "animal": "diver",
+     "depth": 0.75
+    },
+    {
+     "kind": "text",
+     "text": "Everywhere. At *once*.",
+     "depth": 0.8
+    }
+   ]
+  },
+  {
+   "text": "And yet here is the twist. Your body would not be squashed flat. It is mostly water, and water barely squeezes at all. Your muscles, your bones and your blood would hold their shape.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Here is the *twist*",
+     "depth": 0.8
+    },
+    {
+     "kind": "text",
+     "text": "You are mostly *water*",
+     "animal": "diver",
+     "depth": 0.8
+    },
+    {
+     "kind": "text",
+     "text": "Water barely *squeezes*",
+     "depth": 0.8
+    }
+   ]
+  },
+  {
+   "text": "What fails are the pockets of air. Your lungs would shrink to about one hundredth of their size. Your sinuses and middle ears would cave in. Fluid and blood would be pulled into the empty spaces.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The *air* pockets fail",
+     "animal": "diver",
+     "depth": 0.85
+    },
+    {
+     "kind": "big",
+     "big": 1,
+     "prefix": "~",
+     "suffix": "%",
+     "caption": "OF YOUR LUNG SIZE LEFT",
+     "animal": "diver",
+     "depth": 0.85
+    },
+    {
+     "kind": "text",
+     "text": "Sinuses. Ears. *Lungs*.",
+     "depth": 0.85
+    }
+   ]
+  },
+  {
+   "text": "Long before that, you would have run out of breath in the cold. At a thousand metres, in most oceans, the water sits at around four degrees. And there is no light at all.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Out of *breath*. In the cold.",
+     "animal": "diver",
+     "depth": 0.85
+    },
+    {
+     "kind": "big",
+     "big": 4,
+     "prefix": "~",
+     "suffix": "°C",
+     "caption": "DEGREES. *NO* LIGHT.",
+     "animal": "diver",
+     "depth": 0.9
+    },
+    {
+     "kind": "ocean",
+     "animal": "fish",
+     "cap": "A WORLD OF *DARKNESS*",
+     "len": 0.3,
+     "y": 0.5,
+     "depth": 0.9,
+     "label": "DEEP-SEA FISH",
+     "glow": true
+    }
+   ]
+  },
+  {
+   "text": "To go there and live, a human needs a hard metal shell. The navy's rigid diving suits keep surface pressure inside, and are built for around six hundred metres.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "A hard metal *shell*",
+     "animal": "diver",
+     "depth": 0.7
+    },
+    {
+     "kind": "big",
+     "big": 610,
+     "prefix": "~",
+     "suffix": " M",
+     "caption": "METRES IN A *HARD SUIT*",
+     "animal": "diver",
+     "depth": 0.7
+    },
+    {
+     "kind": "text",
+     "text": "Surface pressure *inside*",
+     "depth": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Yet down here, in the dark, something is breathing out on purpose. Sperm whales dive past two thousand metres on one breath.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Breathing out on *purpose*",
+     "animal": "sperm_whale",
+     "depth": 0.85
+    },
+    {
+     "kind": "ocean",
+     "animal": "sperm_whale",
+     "cap": "IT *DIVES* HERE ON ONE BREATH",
+     "len": 0.65,
+     "y": 0.55,
+     "depth": 0.85,
+     "label": "SPERM WHALE",
+     "sub": "BELOW 2,000 M"
+    }
+   ]
+  },
+  {
+   "text": "The champion is a shy animal most people have never heard of. Cuvier's beaked whale has been tracked at almost three thousand metres, and can stay down for more than two hours.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The *champion* diver",
+     "animal": "sperm_whale",
+     "depth": 0.85
+    },
+    {
+     "kind": "big",
+     "big": 2992,
+     "prefix": "",
+     "suffix": " M",
+     "caption": "METRES: CUVIER'S *BEAKED* WHALE",
+     "animal": "sperm_whale",
+     "depth": 0.9
+    },
+    {
+     "kind": "text",
+     "text": "Over *two hours* down",
+     "depth": 0.85
+    }
+   ]
+  },
+  {
+   "text": "Their trick is the opposite of yours. They let their lungs collapse on the way down, so there is almost no air left to cause trouble.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Lungs that *collapse*",
+     "animal": "sperm_whale",
+     "depth": 0.8
+    },
+    {
+     "kind": "text",
+     "text": "Less air, less *trouble*",
+     "depth": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Their oxygen is stored in their blood and in dark, dense muscle. And their rib cages fold, instead of breaking.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Oxygen stored in *muscle*",
+     "animal": "sperm_whale",
+     "depth": 0.75
+    },
+    {
+     "kind": "text",
+     "text": "Ribs that *fold*",
+     "depth": 0.75
+    }
+   ]
+  },
+  {
+   "text": "Even seals beat us by miles. Elephant seals hunt past fifteen hundred metres, again and again, day and night.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Seals beat us by *miles*",
+     "depth": 0.7
+    },
+    {
+     "kind": "bars",
+     "title": "ON *ONE* BREATH (METRES)",
+     "unit": "M",
+     "items": [
+      {
+       "label": "Human",
+       "value": 214
+      },
+      {
+       "label": "Elephant seal",
+       "value": 1500
+      },
+      {
+       "label": "Sperm whale",
+       "value": 2000
+      },
+      {
+       "label": "Beaked whale",
+       "value": 2992
+      }
+     ],
+     "hl": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Below them, even fish hit a wall. Deep-sea fish fill their cells with a natural chemical that stops pressure from bending their proteins out of shape.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "fish",
+     "cap": "FISH HIT A *WALL*",
+     "len": 0.3,
+     "y": 0.5,
+     "depth": 0.92,
+     "label": "SNAILFISH",
+     "glow": true
+    },
+    {
+     "kind": "text",
+     "text": "A chemical *shield*",
+     "animal": "fish",
+     "depth": 0.92
+    }
+   ]
+  },
+  {
+   "text": "The deeper they live, the more they need. Somewhere past eight thousand metres, they would need so much that their cells would stop working. The deepest fish ever filmed swam at about eight thousand three hundred metres.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "More depth, more *shield*",
+     "animal": "fish",
+     "depth": 0.94
+    },
+    {
+     "kind": "text",
+     "text": "Past 8,000 m, cells *fail*",
+     "depth": 0.94
+    },
+    {
+     "kind": "big",
+     "big": 8300,
+     "prefix": "~",
+     "suffix": " M",
+     "caption": "METRES: THE DEEPEST *FISH*",
+     "animal": "fish",
+     "depth": 0.95
+    }
+   ]
+  },
+  {
+   "text": "And the very bottom, the Challenger Deep in the Pacific, lies almost eleven thousand metres down. There, more than a tonne presses on every square centimetre.",
+   "scene": [
+    {
+     "kind": "pin",
+     "title": "THE *MARIANA* TRENCH",
+     "region": [
+      100,
+      -30,
+      200,
+      45
+     ],
+     "pins": [
+      {
+       "lon": 142.2,
+       "lat": 11.4,
+       "label": "CHALLENGER DEEP  ~10,900 M"
+      }
+     ]
+    },
+    {
+     "kind": "depth",
+     "to": 10900,
+     "marks": [
+      {
+       "d": 1000,
+       "t": "TOTAL DARKNESS"
+      },
+      {
+       "d": 6000,
+       "t": "HADAL ZONE"
+      },
+      {
+       "d": 10900,
+       "t": "CHALLENGER DEEP"
+      }
+     ],
+     "animal": "diver",
+     "label": "A SUBMERSIBLE"
+    }
+   ]
+  },
+  {
+   "text": "The few crews who have reached it sat inside thick spheres of steel or titanium. The shape matters. A sphere shares the squeeze evenly. A weak spot does not.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "A sphere of *steel*",
+     "depth": 0.95
+    },
+    {
+     "kind": "text",
+     "text": "The shape *matters*",
+     "depth": 0.95
+    },
+    {
+     "kind": "text",
+     "text": "A weak spot *fails*",
+     "depth": 0.95
+    }
+   ]
+  },
+  {
+   "text": "Near the Titanic wreck, at about three thousand eight hundred metres, a small submersible with a carbon-fibre hull gave way. It collapsed in a fraction of a second, faster than anyone inside could have noticed.",
+   "scene": [
+    {
+     "kind": "pin",
+     "title": "THE *TITANIC* WRECK",
+     "region": [
+      -75,
+      25,
+      -20,
+      60
+     ],
+     "pins": [
+      {
+       "lon": -49.9,
+       "lat": 41.7,
+       "label": "~3,800 M DOWN"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "A *carbon-fibre* hull",
+     "depth": 0.95
+    },
+    {
+     "kind": "text",
+     "text": "A fraction of a *second*",
+     "depth": 0.95
+    }
+   ]
+  },
+  {
+   "text": "So, three things to remember about the deep.",
+   "scene": [
+    {
+     "kind": "cards",
+     "title": "WHAT THE *DEEP* TAKES",
+     "hl": 0,
+     "cards": [
+      {
+       "animal": "diver",
+       "label": "Your air"
+      },
+      {
+       "animal": "fish",
+       "label": "Your light"
+      },
+      {
+       "animal": "sperm_whale",
+       "label": "Your limit"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "One. It is not the water that kills you first. It is the air inside you.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Not the *water*",
+     "depth": 0.6
+    },
+    {
+     "kind": "text",
+     "text": "It is the *air* inside you",
+     "animal": "diver",
+     "depth": 0.6
+    }
+   ]
+  },
+  {
+   "text": "Two. The way up can be deadlier than the way down.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The way *up* is deadlier",
+     "animal": "diver",
+     "depth": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Three. The animals that rule the deep did not fight the pressure. They gave in to it, and let it fold them.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "They gave *in*",
+     "animal": "sperm_whale",
+     "depth": 0.8
+    },
+    {
+     "kind": "text",
+     "text": "They let it *fold* them",
+     "animal": "sperm_whale",
+     "depth": 0.8
+    }
+   ]
+  },
+  {
+   "text": "The ocean does not hunt you. It simply waits, one atmosphere at a time.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "It doesn't *hunt*. It waits.",
+     "depth": 0.9
+    }
+   ]
+  }
+ ]
+}

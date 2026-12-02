@@ -206,8 +206,10 @@ def render_document(g, prof, d, out: Path):
     hf = _font("Anton-Regular.ttf", 150)
     hy, hbox = 300, None
     hl = g.get("highlight", "").upper()
+    hw = 0                                                # widest headline line: the end zoom must keep all of it readable
     for ln in _wrap(pd, g.get("headline", "").upper(), hf, PW - 200):
         pd.text((100, hy), ln, font=hf, fill=ink)
+        hw = max(hw, pd.textlength(ln, font=hf))
         if hl and hl in ln and not hbox:
             s = ln.index(hl)
             xa = 100 + pd.textlength(ln[:s], font=hf)
@@ -235,12 +237,17 @@ def render_document(g, prof, d, out: Path):
     n = int(d * FPS)
     pipe = _pipe(out)
     cxh, cyh = (hbox[0] + hbox[2]) / 2, (hbox[1] + hbox[3]) / 2
+    zend = 0.75                                           # old fixed 1.8x push-in cut long headlines ('WRITE DOWN ON')
+    if hw:
+        zend = min(0.75, max(0.12, PW * 0.9 / (hw + 120) - 1.05))
+        if PW / (1.05 + zend) < hw + 300:                 # wide headline: aim at the headline block, not one word
+            cxh = 100 + hw / 2
     for i in range(n):
         k = i / max(n - 1, 1)
         e = _ease(k)
-        vw = PW / (1.05 + 0.75 * e)
+        vw = PW / (1.05 + zend * e)
         vh = vw * H / W
-        cx, cy = _lerp(PW / 2, cxh, e * 0.85), _lerp(PH * 0.28, cyh, e * 0.9)
+        cx, cy = _lerp(PW / 2, cxh, e * (1.0 if cxh == 100 + hw / 2 else 0.85)), _lerp(PH * 0.28, cyh, e * 0.9)
         x0, y0 = min(max(cx - vw / 2, 0), PW - vw), min(max(cy - vh / 2, 0), PH - vh)
         fr = paper.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + vw, y0 + vh))
         fd = ImageDraw.Draw(fr, "RGBA")

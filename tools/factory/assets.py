@@ -126,11 +126,15 @@ BAD_PHOTO = re.compile(r"obama|trump|biden|bush|president|diver|snorkel|pmnm|noa
 _PH_YEAR = re.compile(r"(?<!\d)(19[5-9]\d|20[0-3]\d)(?!\d)")
 
 
+# AI-made pictures (owner: real footage only) and modern police bodycam/dashcam clips never fit a documentary/self-help video
+AI_OR_CAM = re.compile(r"chatgpt|dall-?e|midjourney|stable diffusion|ai[- ]generated|bodycam|body[- ]?cam|dash[- ]?cam|rams his vehicle", re.I)
+
+
 def _photo_bad(x):
 
     t = _title(x.get("credit", ""))
 
-    return bool(BAD_PHOTO.search(t) or _PH_YEAR.search(t))
+    return bool(BAD_PHOTO.search(t) or _PH_YEAR.search(t) or AI_OR_CAM.search(x.get("credit", "")))
 
 
 ERA = [None, None]       # (lo, hi) years the current pack is about; set by core.build
@@ -254,7 +258,7 @@ def clip_ok(query: str, src: dict, ctx: str = "") -> bool:
 
     title = _title(cr)
 
-    if BAD_CLIP.search(cr) or BAD_MODERN.search(title):
+    if BAD_CLIP.search(cr) or BAD_MODERN.search(title) or AI_OR_CAM.search(cr):
 
         return False
 

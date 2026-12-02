@@ -405,11 +405,13 @@ def plan_shots(beats, timing, prof, work: Path, broll=()):
     (work / "shots").mkdir(exist_ok=True)
     pk = Picker(prof, work, list(broll) + list(prof.get("broll", [])))
     prev, since_photo, since_flash, photo_t, t = "none", 99, 99, 0.0, 0.0
+    last_q = ""
     credits = []
     total = sum(tm["dur"] for tm in timing)
     for bi, (b, tm) in enumerate(zip(beats, timing)):
         D = tm["dur"]
         vis = b.get("v") or [{"t": "photo", "q": b.get("q", "")}]
+        doc_src = next((v for v in vis if v["t"] in ("card", "big", "quote", "list")), None)   # real on-screen words, kept for the document fallback
         if b.get("graphic"):                                   # locally drawn map / timeline / document shot leads the beat
             vis = [{"t": "graphic", "g": b["graphic"]}] + [v for v in vis if v["t"] not in ("big", "quote", "list", "card", "graphic")][:1]
         isc = lambda v: v["t"] in ("big", "quote", "list", "card", "graphic")
@@ -451,7 +453,8 @@ def plan_shots(beats, timing, prof, work: Path, broll=()):
                 if v["t"] == "big":
                     events.append((t, "impact"))
             else:
-                alts = v["q"] if isinstance(v.get("q"), list) else [x.strip() for x in (v.get("q") or _keyword(b["text"])).split("|")]
+                # no query (beat had only cards) -> stay on the previous beat's subject; never search with two random words (gave Poke Balls / bodycam)
+                alts = v["q"] if isinstance(v.get("q"), list) else [x.strip() for x in (v.get("q") or last_q or _keyword(b["text"])).split("|")]
                 if v.get("alt"):
                     alts = alts + [x.strip() for x in str(v["alt"]).split("|")]
                 q = alts[0]
@@ -487,8 +490,9 @@ def plan_shots(beats, timing, prof, work: Path, broll=()):
                     finally:
                         pk.reuse = False
                 if kind is None:                                            # channel-style graphic shot (document page, no invented facts)
-                    graphics.render(dict(type="document", masthead=prof.get("name", "THE CHRONICLE"), headline=_keyword(b["text"]),
-                                         highlight=_keyword(b["text"]).split()[0]), prof, sd, sp); kind = "graphic"
+                    graphics.render(doc_fallback(b["text"], doc_src if doc_src not in vis else None, prof), prof, sd, sp); kind = "graphic"
+            if kind in ("clip", "photo") and v.get("q") and not isinstance(v.get("q"), list):
+                last_q = v["q"]
             if kind == "photo":
                 since_photo, photo_t = 0, photo_t + sd
             else:
@@ -505,6 +509,40 @@ def plan_shots(beats, timing, prof, work: Path, broll=()):
             shots.append((sp, sd)); t += sd
     credits += pk.credits
     return shots, sorted(set(credits)), events
+
+
+_FILL = set("a an the and but or so if also even only of to in on at by for with from as is are was were be been it its this that these those then than "
+             "you your yours we our they their he his she her i my me us them what which who when where why how there here very just "
+             "not no do does did can could would should will may might one".split())
+
+
+def _phrase(text, k=4):
+    """A real headline from the narration: the first clause with >= 2 content words, filler trimmed at both ends, <= k words
+    ('Tonight, write down one disagreement you lost.' -> 'WRITE DOWN ONE DISAGREEMENT'), never two unrelated words."""
+    for cl in re.split(r"[.,;:!?()—]+| - ", text):
+        ws = [w.strip("\"'").upper() for w in cl.split() if w.strip("\"'")]
+        while ws and ws[0].lower() in _FILL:
+            ws = ws[1:]
+        ws = ws[:k]
+        while ws and ws[-1].lower() in _FILL:
+            ws = ws[:-1]
+        if sum(1 for w in ws if w.lower() not in _FILL) >= 2:
+            return " ".join(ws)
+    return _keyword(text)
+
+
+def doc_fallback(text, card, prof):
+    """Document page used when no footage exists: carries the beat's own dropped card (title + list lines) if there was one,
+    otherwise a real phrase of the narration. Highlight = the longest word of the headline."""
+    lines = []
+    if card:
+        head = str(card.get("title") or card.get("text") or "").upper()
+        lines = [str(x) for x in (card.get("lines") or [])][:3]
+    else:
+        head = ""
+    head = head or _phrase(text)
+    hl = max(head.split(), key=len) if head.split() else ""
+    return dict(type="document", masthead=prof.get("name", "THE CHRONICLE"), headline=head, lines=lines, highlight=hl)
 
 
 def _keyword(text):

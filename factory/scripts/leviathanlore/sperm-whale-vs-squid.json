@@ -1,0 +1,1286 @@
+{
+ "channel": "leviathanlore",
+ "slug": "sperm-whale-vs-squid",
+ "title": "Could A Sperm Whale Really Beat A Giant Squid?",
+ "description": "Could a sperm whale really beat a giant squid? No one has ever filmed the fight, so here is what the evidence says: the whale's sound weapon, the squid's giant eyes, thousands of beaks in whale stomachs, sucker scars, and the honest verdict.\n\nSources: Nilsson et al., Current Biology ('A unique advantage for giant eyes in giant squid'); Kubodera & Mori, Proceedings of the Royal Society B ('First-ever observations of a live giant squid in the wild'); Mohl et al., Journal of the Acoustical Society of America (sperm whale click source levels); Benoit-Bird, Au & Kastelein, Journal of the Acoustical Society of America (testing the acoustic prey-stunning hypothesis); Clarke, cephalopods in sperm whale diets; NOAA Fisheries (sperm whale); Smithsonian Ocean (giant squid, colossal squid); F. T. Bullen, The Cruise of the Cachalot. All animal art is drawn procedurally; nothing to credit.\n\nSubscribe to Leviathan Lore, and next time we go back into the dark.",
+ "tags": [
+  "sperm whale",
+  "giant squid",
+  "sperm whale vs giant squid",
+  "colossal squid",
+  "deep sea",
+  "deep sea creatures",
+  "echolocation",
+  "ocean predators",
+  "marine biology"
+ ],
+ "thumb": {
+  "text": "WHALE VS SQUID",
+  "query": "sperm whale"
+ },
+ "beats": [
+  {
+   "text": "Two thousand metres below you, there is no light at all. Somewhere in that darkness, the biggest hunter with teeth on Earth is looking for the biggest squid that ever lived.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "sperm_whale",
+     "cap": "A HUNT IN THE *DARK*",
+     "len": 0.66,
+     "y": 0.55,
+     "depth": 0.85,
+     "label": "SPERM WHALE",
+     "sub": "BELOW 2,000 M"
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "THE *PREY*",
+     "len": 0.42,
+     "y": 0.5,
+     "depth": 0.85,
+     "dir": -1,
+     "label": "GIANT SQUID"
+    }
+   ]
+  },
+  {
+   "text": "No human has ever watched these two fight. Not once. Not a single photo. Not a single video.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "No one has ever *seen* it",
+     "depth": 0.8
+    },
+    {
+     "kind": "text",
+     "text": "Not one *video*",
+     "animal": "squid",
+     "depth": 0.8
+    }
+   ]
+  },
+  {
+   "text": "And yet, we know the battles happen. Because the losers leave something behind, and the winners carry scars.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "But the battles are *real*",
+     "animal": "sperm_whale",
+     "depth": 0.75
+    },
+    {
+     "kind": "text",
+     "text": "The winners carry *scars*",
+     "animal": "sperm_whale",
+     "dir": -1,
+     "depth": 0.75
+    }
+   ]
+  },
+  {
+   "text": "So, three questions. How does a whale find a squid in total darkness? Can the squid fight back? And who really wins?",
+   "scene": [
+    {
+     "kind": "cards",
+     "title": "THREE *QUESTIONS*",
+     "hl": 0,
+     "cards": [
+      {
+       "animal": "sperm_whale",
+       "label": "How does it find it?"
+      },
+      {
+       "animal": "squid",
+       "label": "Can it fight back?"
+      },
+      {
+       "animal": "diver",
+       "label": "Who wins?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Start with the hunter. A big male sperm whale grows to about sixteen metres. That is longer than a city bus, with room to spare.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "sperm_whale",
+     "cap": "THE *HUNTER*",
+     "len": 0.62,
+     "y": 0.55,
+     "depth": 0.4,
+     "label": "SPERM WHALE",
+     "sub": "~16 M"
+    },
+    {
+     "kind": "scale",
+     "title": "HOW *BIG* IS BIG",
+     "items": [
+      {
+       "animal": "sperm_whale",
+       "m": 16,
+       "label": "SPERM WHALE",
+       "hl": true
+      },
+      {
+       "animal": "bus",
+       "m": 12,
+       "label": "CITY BUS"
+      },
+      {
+       "animal": "diver",
+       "m": 1.8,
+       "label": "YOU"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "It can weigh around forty tonnes. Females are smaller, about eleven metres, and they stay in warm waters with their families.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 40,
+     "prefix": "~",
+     "suffix": " T",
+     "caption": "A MALE CAN *WEIGH*",
+     "animal": "sperm_whale",
+     "depth": 0.35
+    },
+    {
+     "kind": "text",
+     "text": "Females stay with *family*",
+     "animal": "sperm_whale",
+     "dir": -1,
+     "depth": 0.3
+    }
+   ]
+  },
+  {
+   "text": "Up to a third of its body is head. And inside that head is the largest brain of any animal alive, around eight kilograms.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "A third of it is *head*",
+     "animal": "sperm_whale",
+     "depth": 0.4
+    },
+    {
+     "kind": "big",
+     "big": 8,
+     "prefix": "~",
+     "suffix": " KG",
+     "caption": "THE BIGGEST *BRAIN*",
+     "animal": "sperm_whale",
+     "depth": 0.45
+    }
+   ]
+  },
+  {
+   "text": "An elephant's brain weighs about five kilograms. Yours weighs about one point four.",
+   "scene": [
+    {
+     "kind": "bars",
+     "title": "BRAIN WEIGHT IN *KG*",
+     "unit": "KG",
+     "dec": 1,
+     "items": [
+      {
+       "label": "Sperm whale",
+       "value": 7.8,
+       "animal": "sperm_whale"
+      },
+      {
+       "label": "Elephant",
+       "value": 5.0
+      },
+      {
+       "label": "You",
+       "value": 1.4,
+       "animal": "diver"
+      }
+     ],
+     "hl": [
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "But that head holds something stranger than a brain. A huge organ full of oil, called spermaceti. Whalers once thought it was sperm, and that mistake gave the whale its name.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "A head full of *oil*",
+     "animal": "sperm_whale",
+     "depth": 0.4
+    },
+    {
+     "kind": "text",
+     "text": "Whalers got it *wrong*",
+     "depth": 0.25
+    },
+    {
+     "kind": "text",
+     "text": "A name from a *mistake*",
+     "animal": "sperm_whale",
+     "dir": -1,
+     "depth": 0.4
+    }
+   ]
+  },
+  {
+   "text": "That oil is part of a giant sound machine. And sound is the weapon that wins this hunt.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "A giant sound *machine*",
+     "animal": "sperm_whale",
+     "depth": 0.45
+    },
+    {
+     "kind": "text",
+     "text": "The weapon is *sound*",
+     "animal": "sperm_whale",
+     "dir": -1,
+     "depth": 0.5
+    }
+   ]
+  },
+  {
+   "text": "When a sperm whale goes hunting, it takes a few deep breaths at the surface, lifts its tail into the air, and goes straight down.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "sperm_whale",
+     "cap": "THE *DIVE*",
+     "len": 0.6,
+     "y": 0.45,
+     "depth": 0.1,
+     "label": "SPERM WHALE",
+     "sub": "TAIL UP, STRAIGHT DOWN"
+    },
+    {
+     "kind": "text",
+     "text": "A few breaths. Then *down*.",
+     "animal": "sperm_whale",
+     "dir": -1,
+     "depth": 0.25
+    }
+   ]
+  },
+  {
+   "text": "Two hundred metres down, the sunlight is almost gone. By one thousand metres, it is completely black.",
+   "scene": [
+    {
+     "kind": "depth",
+     "to": 2000,
+     "unit": "M",
+     "animal": "sperm_whale",
+     "label": "SPERM WHALE",
+     "marks": [
+      {
+       "d": 200,
+       "t": "SUNLIGHT FADES"
+      },
+      {
+       "d": 1000,
+       "t": "TOTAL DARKNESS"
+      },
+      {
+       "d": 2000,
+       "t": "THE HUNTING GROUND"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Sperm whales have been tracked deeper than two thousand metres. A single dive can last more than an hour, on one breath.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 2000,
+     "prefix": "",
+     "suffix": "+ M",
+     "caption": "ON ONE *BREATH*",
+     "animal": "sperm_whale",
+     "depth": 0.85
+    },
+    {
+     "kind": "text",
+     "text": "More than an *hour*",
+     "animal": "sperm_whale",
+     "dir": -1,
+     "depth": 0.85
+    }
+   ]
+  },
+  {
+   "text": "The pressure down there would crush a human lung. The whale simply lets its lungs collapse, and keeps its oxygen stored in its blood and muscles.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Pressure that *crushes*",
+     "depth": 0.8
+    },
+    {
+     "kind": "text",
+     "text": "Oxygen stored in *muscle*",
+     "animal": "sperm_whale",
+     "depth": 0.85
+    }
+   ]
+  },
+  {
+   "text": "And at that depth, eyes are almost useless. There is nothing to see. So the whale listens.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Nothing to *see*",
+     "depth": 0.9
+    },
+    {
+     "kind": "text",
+     "text": "So it *listens*",
+     "animal": "sperm_whale",
+     "depth": 0.9
+    }
+   ]
+  },
+  {
+   "text": "Sperm whales make clicks. Not quiet clicks. They are among the loudest sounds made by any animal, measured at around two hundred and thirty decibels underwater.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "It *clicks*",
+     "animal": "sperm_whale",
+     "depth": 0.85
+    },
+    {
+     "kind": "big",
+     "big": 230,
+     "prefix": "~",
+     "suffix": " DB",
+     "caption": "AMONG THE *LOUDEST* SOUNDS",
+     "animal": "sperm_whale",
+     "depth": 0.85
+    }
+   ]
+  },
+  {
+   "text": "Underwater decibels are not the same as decibels in air, so you cannot compare that number with a jet engine. But it is still enormous.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Not like decibels in *air*",
+     "depth": 0.8
+    },
+    {
+     "kind": "text",
+     "text": "Still *enormous*",
+     "animal": "sperm_whale",
+     "depth": 0.85
+    }
+   ]
+  },
+  {
+   "text": "Each click flies out through the water, hits whatever is out there, and bounces back. The whale reads the echo like a picture.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Sound out. *Echo* back.",
+     "animal": "sperm_whale",
+     "depth": 0.85
+    },
+    {
+     "kind": "text",
+     "text": "A picture made of *sound*",
+     "animal": "squid",
+     "depth": 0.85
+    }
+   ]
+  },
+  {
+   "text": "When it closes in on prey, the clicks speed up into a fast buzz, like a creaking door. Scientists call it a creak.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Clicks become a *buzz*",
+     "animal": "sperm_whale",
+     "depth": 0.85
+    },
+    {
+     "kind": "text",
+     "text": "They call it a *creak*",
+     "depth": 0.85
+    }
+   ]
+  },
+  {
+   "text": "And this is the squid's problem. You can hide from eyes in the dark. You cannot hide from an echo.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The squid's *problem*",
+     "animal": "squid",
+     "depth": 0.85
+    },
+    {
+     "kind": "text",
+     "text": "You can't hide from an *echo*",
+     "animal": "squid",
+     "dir": -1,
+     "depth": 0.9
+    }
+   ]
+  },
+  {
+   "text": "Now meet the prey. The giant squid. The longest ones measured reach about twelve or thirteen metres, from the tip of the body to the end of the two long tentacles.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "THE *GIANT* SQUID",
+     "len": 0.6,
+     "y": 0.52,
+     "depth": 0.7,
+     "label": "GIANT SQUID",
+     "sub": "UP TO ~13 M"
+    },
+    {
+     "kind": "scale",
+     "title": "ALMOST *AS LONG*",
+     "items": [
+      {
+       "animal": "sperm_whale",
+       "m": 16,
+       "label": "SPERM WHALE"
+      },
+      {
+       "animal": "squid",
+       "m": 13,
+       "label": "GIANT SQUID",
+       "hl": true
+      },
+      {
+       "animal": "diver",
+       "m": 1.8,
+       "label": "YOU"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "But most of that length is tentacle. The body is much lighter. A big female weighs around two hundred and seventy-five kilograms.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Most of it is *tentacle*",
+     "animal": "squid",
+     "depth": 0.7
+    },
+    {
+     "kind": "big",
+     "big": 275,
+     "prefix": "~",
+     "suffix": " KG",
+     "caption": "A BIG *FEMALE*",
+     "animal": "squid",
+     "depth": 0.7
+    }
+   ]
+  },
+  {
+   "text": "So in length, they are close. In weight, it is not even a contest.",
+   "scene": [
+    {
+     "kind": "bars",
+     "title": "WEIGHT IN *TONNES*",
+     "unit": "T",
+     "dec": 1,
+     "items": [
+      {
+       "label": "Sperm whale",
+       "value": 40,
+       "animal": "sperm_whale"
+      },
+      {
+       "label": "Giant squid",
+       "value": 0.3,
+       "animal": "squid"
+      }
+     ],
+     "hl": [
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Eight arms. Two longer feeding tentacles. And every sucker is lined with a ring of tiny, sharp teeth.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Eight arms. Two *tentacles*.",
+     "animal": "squid",
+     "depth": 0.7
+    },
+    {
+     "kind": "text",
+     "text": "Suckers with *teeth*",
+     "animal": "squid",
+     "dir": -1,
+     "depth": 0.7
+    }
+   ]
+  },
+  {
+   "text": "In the middle of those arms is a beak, hard and hooked like a parrot's, strong enough to cut through flesh.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "A beak like a *parrot*",
+     "animal": "squid",
+     "depth": 0.7
+    },
+    {
+     "kind": "text",
+     "text": "Sharp enough to cut *flesh*",
+     "animal": "squid",
+     "dir": -1,
+     "depth": 0.7
+    }
+   ]
+  },
+  {
+   "text": "And it has the largest eyes in the animal kingdom. Up to around twenty-seven centimetres across, about the size of a dinner plate.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 27,
+     "prefix": "~",
+     "suffix": " CM",
+     "caption": "THE BIGGEST *EYES*",
+     "animal": "squid",
+     "depth": 0.7
+    },
+    {
+     "kind": "text",
+     "text": "The size of a *dinner plate*",
+     "animal": "squid",
+     "dir": -1,
+     "depth": 0.7
+    }
+   ]
+  },
+  {
+   "text": "It also has three hearts and blue blood. And its brain is shaped like a ring, wrapped around its own throat.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Three hearts. *Blue* blood.",
+     "animal": "squid",
+     "depth": 0.7
+    },
+    {
+     "kind": "text",
+     "text": "A brain around its *throat*",
+     "animal": "squid",
+     "dir": -1,
+     "depth": 0.7
+    }
+   ]
+  },
+  {
+   "text": "For a very long time, nobody had seen one alive. Sailors told stories of sea monsters. Scientists only had dead bodies washed ashore.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Stories of *sea monsters*",
+     "animal": "squid",
+     "depth": 0.3
+    },
+    {
+     "kind": "text",
+     "text": "Only *dead* ones",
+     "depth": 0.6
+    }
+   ]
+  },
+  {
+   "text": "Then Japanese researchers photographed a living giant squid in the deep, off the Ogasawara Islands. Later, they filmed one.",
+   "scene": [
+    {
+     "kind": "pin",
+     "title": "OGASAWARA, *JAPAN*",
+     "region": [
+      122,
+      14,
+      160,
+      40
+     ],
+     "pins": [
+      {
+       "lon": 142.2,
+       "lat": 27.1,
+       "label": "FIRST LIVE PHOTOS"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "Finally, a *live* one",
+     "animal": "squid",
+     "depth": 0.7
+    }
+   ]
+  },
+  {
+   "text": "And here is the twist. Why does a squid need eyes that big, in a place with almost no light?",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Here is the *twist*",
+     "depth": 0.8
+    },
+    {
+     "kind": "text",
+     "text": "Why eyes that *big*?",
+     "animal": "squid",
+     "depth": 0.8
+    }
+   ]
+  },
+  {
+   "text": "A team of scientists worked it out. Giant eyes are not much better for spotting small prey. But they are very good at one thing.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Not for *hunting*",
+     "animal": "squid",
+     "depth": 0.8
+    },
+    {
+     "kind": "text",
+     "text": "Good at *one* thing",
+     "animal": "squid",
+     "dir": -1,
+     "depth": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Seeing something huge, far away, in the dark. When a sperm whale swims through the deep, it disturbs tiny glowing animals, and they light up all around it.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Something *huge*, far away",
+     "depth": 0.85
+    },
+    {
+     "kind": "ocean",
+     "animal": "sperm_whale",
+     "cap": "A WHALE MADE OF *LIGHT*",
+     "len": 0.6,
+     "y": 0.55,
+     "depth": 0.85,
+     "glow": true,
+     "label": "SPERM WHALE"
+    }
+   ]
+  },
+  {
+   "text": "The researchers calculated that those huge eyes could spot that glow from more than a hundred and twenty metres away.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 120,
+     "prefix": "",
+     "suffix": "+ M",
+     "caption": "SEEING THE *GLOW*",
+     "animal": "squid",
+     "depth": 0.85
+    },
+    {
+     "kind": "text",
+     "text": "Long before the whale *arrives*",
+     "animal": "squid",
+     "dir": -1,
+     "depth": 0.85
+    }
+   ]
+  },
+  {
+   "text": "In other words, the biggest eyes on Earth may exist for one job. To see a sperm whale coming.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Eyes built to see the *whale*",
+     "animal": "squid",
+     "depth": 0.85
+    },
+    {
+     "kind": "text",
+     "text": "An early *warning*",
+     "animal": "squid",
+     "dir": -1,
+     "depth": 0.85
+    }
+   ]
+  },
+  {
+   "text": "So picture the hunt. The whale clicks. The squid watches the dark for a glow. Each one is using its best sense against the other.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Each uses its *best* sense",
+     "depth": 0.85
+    },
+    {
+     "kind": "cards",
+     "title": "SENSE VS *SENSE*",
+     "hl": 0,
+     "cards": [
+      {
+       "animal": "sperm_whale",
+       "label": "Ears: the echo"
+      },
+      {
+       "animal": "squid",
+       "label": "Eyes: the glow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then the clicks turn into a creak. The whale has found it.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "sperm_whale",
+     "cap": "*LOCKED* ON",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.9,
+     "label": "SPERM WHALE"
+    }
+   ]
+  },
+  {
+   "text": "How does it catch the squid? Here is a surprise. The sperm whale only has teeth in its lower jaw, and that jaw is long and narrow.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "How does it *catch* it?",
+     "animal": "squid",
+     "depth": 0.8
+    },
+    {
+     "kind": "text",
+     "text": "Teeth on the *bottom* only",
+     "animal": "sperm_whale",
+     "depth": 0.6
+    }
+   ]
+  },
+  {
+   "text": "The biggest teeth can weigh around a kilogram each. But whales have been found with broken, twisted jaws, and still well fed.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "A tooth can weigh a *kilogram*",
+     "animal": "sperm_whale",
+     "depth": 0.6
+    },
+    {
+     "kind": "text",
+     "text": "Broken jaw. Still *well fed*.",
+     "animal": "sperm_whale",
+     "dir": -1,
+     "depth": 0.6
+    }
+   ]
+  },
+  {
+   "text": "So some scientists think it does not need to bite much at all. It may suck the squid into its mouth and swallow it whole.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Maybe no *bite* at all",
+     "animal": "sperm_whale",
+     "depth": 0.7
+    },
+    {
+     "kind": "text",
+     "text": "Sucked *in*?",
+     "animal": "squid",
+     "dir": -1,
+     "depth": 0.75
+    },
+    {
+     "kind": "text",
+     "text": "Swallowed *whole*",
+     "animal": "sperm_whale",
+     "depth": 0.7
+    }
+   ]
+  },
+  {
+   "text": "There is another old idea: that the clicks are so loud, they stun the squid. It sounds great. But when researchers blasted squid with loud sound in tests, the squid were not stunned.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "An old idea: *stun* it",
+     "animal": "sperm_whale",
+     "depth": 0.8
+    },
+    {
+     "kind": "text",
+     "text": "Blasted with *sound*",
+     "animal": "squid",
+     "dir": -1,
+     "depth": 0.8
+    },
+    {
+     "kind": "text",
+     "text": "Tested: the squid were *fine*",
+     "animal": "squid",
+     "depth": 0.8
+    }
+   ]
+  },
+  {
+   "text": "So if nobody has ever seen it, how do we know any of this? The answer is in the stomach.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Nobody has *seen* it",
+     "animal": "squid",
+     "depth": 0.6
+    },
+    {
+     "kind": "text",
+     "text": "The proof is in the *stomach*",
+     "animal": "sperm_whale",
+     "dir": -1,
+     "depth": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Squid bodies are soft, and they digest quickly. But the beaks are hard. They do not digest. They pile up inside the whale.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Bodies *vanish*",
+     "depth": 0.5
+    },
+    {
+     "kind": "text",
+     "text": "Beaks *stay*",
+     "animal": "squid",
+     "depth": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Scientists have counted thousands of beaks inside a single sperm whale. From the size and shape of each beak, they can tell which squid it came from, and how big it was.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "*Thousands* of beaks",
+     "animal": "sperm_whale",
+     "depth": 0.5
+    },
+    {
+     "kind": "text",
+     "text": "In *one* whale",
+     "animal": "sperm_whale",
+     "dir": -1,
+     "depth": 0.5
+    },
+    {
+     "kind": "text",
+     "text": "Each beak tells a *size*",
+     "animal": "squid",
+     "depth": 0.6
+    }
+   ]
+  },
+  {
+   "text": "And giant squid beaks are there. So are beaks of the colossal squid, the heaviest invertebrate ever found. One weighed around four hundred and ninety-five kilograms.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Giant squid *beaks*",
+     "animal": "squid",
+     "depth": 0.6
+    },
+    {
+     "kind": "big",
+     "big": 495,
+     "prefix": "",
+     "suffix": " KG",
+     "caption": "THE *COLOSSAL* SQUID",
+     "animal": "squid",
+     "depth": 0.8
+    }
+   ]
+  },
+  {
+   "text": "In fact, the colossal squid was first discovered from pieces of its arms, found inside a sperm whale's stomach.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Its *first* clue",
+     "animal": "squid",
+     "depth": 0.8
+    },
+    {
+     "kind": "text",
+     "text": "Found inside a *whale*",
+     "animal": "sperm_whale",
+     "dir": -1,
+     "depth": 0.6
+    }
+   ]
+  },
+  {
+   "text": "Some beaks end up in one of the strangest things in the sea. Ambergris, a waxy lump that forms in the whale's gut, often packed with squid beaks. It is so rare, it has been used in expensive perfume.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "A lump full of *beaks*",
+     "animal": "sperm_whale",
+     "depth": 0.4
+    },
+    {
+     "kind": "text",
+     "text": "It is called *ambergris*",
+     "depth": 0.35
+    },
+    {
+     "kind": "text",
+     "text": "Used in *perfume*",
+     "animal": "sperm_whale",
+     "dir": -1,
+     "depth": 0.35
+    }
+   ]
+  },
+  {
+   "text": "A big sperm whale may eat around a tonne of food every day. Most of it is squid.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "About a *tonne* a day",
+     "animal": "sperm_whale",
+     "depth": 0.5
+    },
+    {
+     "kind": "text",
+     "text": "Mostly *squid*",
+     "animal": "squid",
+     "depth": 0.6
+    }
+   ]
+  },
+  {
+   "text": "But does the squid fight back? The whales carry the answer on their skin.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Does it fight *back*?",
+     "animal": "squid",
+     "depth": 0.6
+    },
+    {
+     "kind": "text",
+     "text": "Read the *skin*",
+     "animal": "sperm_whale",
+     "dir": -1,
+     "depth": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Many sperm whales have round scars on their heads and around their jaws. Sucker marks, where those toothed rings dug into the skin.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Round *scars*",
+     "animal": "sperm_whale",
+     "depth": 0.5
+    },
+    {
+     "kind": "text",
+     "text": "Where the suckers *dug in*",
+     "animal": "squid",
+     "dir": -1,
+     "depth": 0.6
+    }
+   ]
+  },
+  {
+   "text": "In the Southern Ocean, the colossal squid has something worse than suckers. Its arms carry sharp, swivelling hooks.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "THE *COLOSSAL* SQUID",
+     "len": 0.55,
+     "y": 0.52,
+     "depth": 0.85,
+     "label": "COLOSSAL SQUID",
+     "sub": "SOUTHERN OCEAN"
+    },
+    {
+     "kind": "text",
+     "text": "Arms with *hooks*",
+     "animal": "squid",
+     "depth": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Some whales have long cuts that may come from those hooks. So yes, the squid fights. It just almost never wins.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The squid *fights*",
+     "animal": "squid",
+     "depth": 0.7
+    },
+    {
+     "kind": "text",
+     "text": "It almost never *wins*",
+     "animal": "sperm_whale",
+     "dir": -1,
+     "depth": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Could a giant squid kill a sperm whale? There is no proof that one ever has. A squid weighs a few hundred kilograms. The whale weighs forty tonnes, and it is the one doing the chasing.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "A squid *killing* a whale?",
+     "animal": "squid",
+     "depth": 0.6
+    },
+    {
+     "kind": "text",
+     "text": "Kilos against *tonnes*",
+     "animal": "sperm_whale",
+     "dir": -1,
+     "depth": 0.6
+    },
+    {
+     "kind": "text",
+     "text": "*No* proof. Ever.",
+     "animal": "squid",
+     "depth": 0.6
+    }
+   ]
+  },
+  {
+   "text": "The famous pictures of a squid wrapped around a whale come from paintings, museum models and old sailors' stories. Not from any film.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Paintings. *Museum* models.",
+     "animal": "squid",
+     "depth": 0.3
+    },
+    {
+     "kind": "text",
+     "text": "Never on *film*",
+     "animal": "squid",
+     "dir": -1,
+     "depth": 0.5
+    }
+   ]
+  },
+  {
+   "text": "One whaler wrote that he watched a sperm whale fight a huge squid at the surface, under the moon. Nobody could ever check his story.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "A whaler's *story*",
+     "animal": "sperm_whale",
+     "depth": 0.2
+    },
+    {
+     "kind": "text",
+     "text": "Never *checked*",
+     "animal": "squid",
+     "depth": 0.4
+    }
+   ]
+  },
+  {
+   "text": "So who wins? Most of the time, it is not even a fight. Giant squid are only a small part of the whale's diet. Most of what it eats are much smaller squid, many under a metre long.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Mostly *not* a fight",
+     "depth": 0.6
+    },
+    {
+     "kind": "text",
+     "text": "Giant squid: a *rare* meal",
+     "animal": "squid",
+     "dir": -1,
+     "depth": 0.7
+    },
+    {
+     "kind": "cards",
+     "title": "WHAT SPERM WHALES *EAT*",
+     "hl": 0,
+     "cards": [
+      {
+       "animal": "squid",
+       "label": "Small squid: most"
+      },
+      {
+       "animal": "squid",
+       "label": "Giant squid: rare"
+      },
+      {
+       "animal": "fish",
+       "label": "Fish: some"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Three reasons the whale wins.",
+   "scene": [
+    {
+     "kind": "cards",
+     "title": "WHY THE *WHALE* WINS",
+     "hl": 1,
+     "cards": [
+      {
+       "animal": "sperm_whale",
+       "label": "Hunts with sound"
+      },
+      {
+       "animal": "sperm_whale",
+       "label": "100x heavier"
+      },
+      {
+       "animal": "sperm_whale",
+       "label": "One swallow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "One. It hunts with sound, in a place built for sound. Two. It is more than a hundred times heavier. Three. It never needs to win a long fight. One quick swallow is enough.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "It hunts with *sound*",
+     "animal": "sperm_whale",
+     "depth": 0.85
+    },
+    {
+     "kind": "text",
+     "text": "A hundred times *heavier*",
+     "animal": "sperm_whale",
+     "dir": -1,
+     "depth": 0.8
+    },
+    {
+     "kind": "text",
+     "text": "One quick *swallow*",
+     "animal": "sperm_whale",
+     "depth": 0.85
+    }
+   ]
+  },
+  {
+   "text": "But the squid is not helpless. It may see the whale coming from far away. It leaves scars. And every escape we never see is a fight the squid won.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Not *helpless*",
+     "animal": "squid",
+     "depth": 0.8
+    },
+    {
+     "kind": "text",
+     "text": "It leaves *scars*",
+     "animal": "sperm_whale",
+     "dir": -1,
+     "depth": 0.7
+    },
+    {
+     "kind": "text",
+     "text": "Every escape is a *win*",
+     "animal": "squid",
+     "depth": 0.8
+    }
+   ]
+  },
+  {
+   "text": "So, the honest verdict. The sperm whale wins almost every time. But nobody has ever seen it happen, and the giant squid makes sure it never comes for free.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The honest *verdict*",
+     "depth": 0.85
+    },
+    {
+     "kind": "text",
+     "text": "The *whale* wins",
+     "animal": "sperm_whale",
+     "dir": -1,
+     "depth": 0.85
+    },
+    {
+     "kind": "text",
+     "text": "But never for *free*",
+     "animal": "squid",
+     "depth": 0.85
+    }
+   ]
+  },
+  {
+   "text": "Right now, somewhere in the dark below you, the clicks are getting faster.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "sperm_whale",
+     "cap": "THE HUNT *GOES ON*",
+     "len": 0.62,
+     "y": 0.55,
+     "depth": 0.9,
+     "label": "SPERM WHALE"
+    }
+   ]
+  },
+  {
+   "text": "Subscribe to Leviathan Lore, and next time we go back into the dark.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Subscribe to *Leviathan Lore*",
+     "animal": "sperm_whale",
+     "depth": 0.6
+    }
+   ]
+  }
+ ]
+}

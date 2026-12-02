@@ -93,8 +93,11 @@ def cmd_add(args):
     p = resolve_pack(args.a, args.b)
     pack = json.loads(p.read_text(encoding="utf-8"))
     jobs = load()
-    if any(j["channel"] == pack["channel"] and j["slug"] == p.stem and j["state"] != "failed" for j in jobs):
-        raise SystemExit("already queued/done")
+    for j in jobs:                                         # --redo: re-render a finished video after an engine/script fix
+        if args.redo and j["channel"] == pack["channel"] and j["slug"] == p.stem and j["state"] == "done":
+            j.update(state="superseded", reason=f"re-render queued {now()}")
+    if any(j["channel"] == pack["channel"] and j["slug"] == p.stem and j["state"] not in ("failed", "superseded") for j in jobs):
+        raise SystemExit("already queued/done (use --redo to re-render a done one)")
     jobs.append(dict(channel=pack["channel"], slug=p.stem, out_slug=pack.get("slug", p.stem), pack=str(p.relative_to(ROOT)),
                      state="queued", github=github_ok(pack) and not args.local, added=now(), attempts=0, log=[]))
     save(jobs)
@@ -290,6 +293,7 @@ def main():
     a.add_argument("a")
     a.add_argument("b", nargs="?")
     a.add_argument("--local", action="store_true")
+    a.add_argument("--redo", action="store_true")
     sp.add_parser("status")
     r = sp.add_parser("run-next")
     r.add_argument("--force-fallback", action="store_true")

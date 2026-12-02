@@ -322,7 +322,9 @@ def s_line(sc, ctx, base):
             hx, hy = pts[-1]
             col = cols[si % 4]
             if len(series) > 1:
-                cv.text(L + 20 + si * 330, top - 28, "● " + s.get("name", ""), font(BODY, 32), col, 255, "lm")
+                # legend dot drawn as a shape: Montserrat has no U+25CF, the old dot-character text rendered as an empty box (tofu)
+                cv.ell(L + 32 + si * 330, top - 28, 11, col)
+                cv.text(L + 54 + si * 330, top - 28, s.get("name", ""), font(BODY, 34), col, 255, "lm")
             if not calls:
                 cv.ell(hx, hy, 13, RED); cv.ell(hx, hy, 13, None, 255, WHITE, 4)
                 vv = vs[min(k, n - 1)] + ((vs[min(k + 1, n - 1)] - vs[min(k, n - 1)]) * (r - k) if k < n - 1 else 0)

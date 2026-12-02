@@ -1,0 +1,812 @@
+{
+ "channel": "barrelbrief",
+ "slug": "one-barrel-to-petrol",
+ "title": "42 Gallons In, 45 Out: What's Really Inside One Barrel Of Oil",
+ "description": "Why one 42-gallon barrel of crude comes out of a US refinery as about 45 gallons of products, where every gallon goes (petrol, diesel, jet fuel, asphalt, wax, coke, sulphur), why light and heavy crude are priced differently, what the crack spread is, and three quick questions to judge any pump-price headline yourself.\n\nSources (figures rounded): US Energy Information Administration (refinery yields, processing gain, gasoline price components, weekly and annual retail prices); company figures for Reliance Jamnagar, Dangote and Motiva Port Arthur; California Energy Commission. Education only, not financial advice.\n\nSubscribe to Barrel Brief for the numbers behind the price at the pump.",
+ "tags": [
+  "oil",
+  "crude oil",
+  "oil refinery",
+  "gas prices",
+  "diesel prices",
+  "how refineries work",
+  "crack spread",
+  "energy",
+  "petrol",
+  "barrel of oil",
+  "oil prices explained"
+ ],
+ "thumb": {
+  "text": "42 IN, 45 OUT?",
+  "query": "oil refinery"
+ },
+ "beats": [
+  {
+   "text": "Put forty-two gallons of crude oil into a refinery, and you get about forty-five gallons of fuel back out. More than you put in.",
+   "scene": [
+    {
+     "kind": "compare",
+     "title": "Gallons, per barrel",
+     "source": "US EIA, rounded",
+     "dec": 0,
+     "left": {
+      "label": "Crude in",
+      "value": 42,
+      "note": "one barrel",
+      "icon": "barrel"
+     },
+     "right": {
+      "label": "Products out",
+      "value": 45,
+      "note": "after refining",
+      "icon": "drop"
+     },
+     "win": "right"
+    }
+   ]
+  },
+  {
+   "text": "That sounds impossible. But it is real, it happens every single day, and it explains a lot about the price you pay at the pump.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "More *out* than *in*."
+    }
+   ]
+  },
+  {
+   "text": "So what is actually inside one barrel of oil? Where does every gallon go? And why does a five dollar move in crude never hit every fuel the same way?",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Where does *every gallon* go?"
+    }
+   ]
+  },
+  {
+   "text": "Let's take one barrel apart, from the tank to the pump, and find out who decides what it is really worth.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "From the *tank* to the *pump*."
+    }
+   ]
+  },
+  {
+   "text": "First, the barrel itself. One oil barrel is exactly forty-two US gallons, which is about a hundred and fifty-nine litres.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 159,
+     "suffix": " L",
+     "caption": "in one 42-gallon oil barrel",
+     "icon": "barrel",
+     "tone": "ink"
+    }
+   ]
+  },
+  {
+   "text": "Why forty-two? In the early Pennsylvania oil boom, crude was shipped in wooden barrels of every size, and buyers kept getting cheated.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Every barrel a *different* size."
+    }
+   ]
+  },
+  {
+   "text": "So producers agreed on one standard, borrowed from an old English wine and fish measure. Forty-two gallons stuck, and it never changed.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "*Forty-two* gallons. It stuck."
+    }
+   ]
+  },
+  {
+   "text": "A barrel of typical crude weighs around a hundred and thirty-five kilograms. About as much as two grown adults.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 135,
+     "suffix": " kg",
+     "caption": "one barrel of medium crude, about",
+     "tone": "ink"
+    }
+   ]
+  },
+  {
+   "text": "And here is the funny part. Almost no oil travels in barrels any more. It moves through pipelines, and across the sea in giant tankers.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The barrel is just a *unit* now."
+    }
+   ]
+  },
+  {
+   "text": "The biggest tankers, called very large crude carriers, hold about two million barrels each. One ship, two million of the barrels in this video.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 2000000,
+     "caption": "barrels on one very large crude carrier",
+     "icon": "ship",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "text": "When that crude reaches a refinery, the first step is simple. It is heated in a furnace to around four hundred degrees Celsius.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 400,
+     "suffix": "°C",
+     "caption": "crude heated before distillation, about",
+     "icon": "flame",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "text": "Then it flows into a tall distillation tower. The hot vapour rises, and each part of the oil cools and turns back to liquid at its own height.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Hot vapour *rises*. Each part *settles*."
+    }
+   ]
+  },
+  {
+   "text": "The lightest gases come off the very top. Below them, naphtha and petrol. Then kerosene for jet fuel. Then diesel.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Gas. *Petrol*. Kerosene. *Diesel*."
+    }
+   ]
+  },
+  {
+   "text": "At the bottom sits the heavy, sticky residue that will not boil at all. In a simple refinery, a big part of the barrel ends up here.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The bottom of the barrel."
+    }
+   ]
+  },
+  {
+   "text": "And that is a problem, because the heavy stuff is worth far less than petrol or diesel. So modern refineries do something clever.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Heavy is *cheap*. Light is *valuable*."
+    }
+   ]
+  },
+  {
+   "text": "They crack it. Huge units use heat, pressure and catalysts to break long, heavy molecules into shorter, lighter ones.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "*Crack* the heavy molecules."
+    }
+   ]
+  },
+  {
+   "text": "A fluid catalytic cracker turns heavy gas oil into petrol. A hydrocracker makes diesel and jet fuel. A coker squeezes the last residue into lighter fuels and solid coke.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "*Cracker*: petrol."
+    },
+    {
+     "kind": "text",
+     "text": "*Hydrocracker*: diesel and jet."
+    },
+    {
+     "kind": "text",
+     "text": "*Coker*: the last drops."
+    }
+   ]
+  },
+  {
+   "text": "Now the mystery of the extra gallons. Lighter products are less dense than crude, so the same weight of oil takes up more space after cracking.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Same *weight*. More *volume*."
+    }
+   ]
+  },
+  {
+   "text": "Nothing is created. The mass stays the same. But measured in gallons, one barrel in becomes about forty-five gallons out. The industry calls it processing gain.",
+   "scene": [
+    {
+     "kind": "waterfall",
+     "title": "One barrel through a US refinery, gallons",
+     "source": "US EIA, rounded",
+     "items": [
+      {
+       "label": "Crude in",
+       "value": 42
+      },
+      {
+       "label": "Processing gain",
+       "value": 3
+      },
+      {
+       "label": "Products out",
+       "total": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So where do those forty-five gallons go? According to the US Energy Information Administration, the biggest slice is petrol, at about twenty gallons.",
+   "scene": [
+    {
+     "kind": "stack",
+     "title": "Products from one barrel, gallons",
+     "source": "US EIA, rounded",
+     "mode": "donut",
+     "suffix": "",
+     "parts": [
+      {
+       "label": "Petrol (gasoline)",
+       "value": 20
+      },
+      {
+       "label": "Diesel and heating oil",
+       "value": 12
+      },
+      {
+       "label": "Jet fuel",
+       "value": 4
+      },
+      {
+       "label": "Everything else",
+       "value": 9
+      }
+     ],
+     "hl": [
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "That is less than half. Diesel and heating oil take about twelve gallons, and jet fuel about four.",
+   "scene": [
+    {
+     "kind": "bars",
+     "title": "One barrel, the fuels",
+     "source": "US EIA, rounded",
+     "suffix": " gal",
+     "items": [
+      {
+       "label": "Petrol",
+       "value": 20
+      },
+      {
+       "label": "Diesel + heating oil",
+       "value": 12
+      },
+      {
+       "label": "Jet fuel",
+       "value": 4
+      }
+     ],
+     "hl": [
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The last nine or so gallons are the part nobody thinks about. And they are hiding all around you.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The *last nine* gallons."
+    }
+   ]
+  },
+  {
+   "text": "Propane and butane for cooking and lighters. Asphalt for the roads you drive on. Lubricating oil for engines. And wax for candles.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Gas. *Asphalt*. Oil. *Wax*."
+    }
+   ]
+  },
+  {
+   "text": "Some of it becomes petroleum coke, a black solid that is burned as fuel, and in a purer form is used to make the electrodes for smelting aluminium.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Coke for *aluminium*."
+    }
+   ]
+  },
+  {
+   "text": "And from crude that is rich in sulphur, refineries pull out pure sulphur. Oil and gas processing is now where most of the world's sulphur comes from.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Even *sulphur* comes out."
+    }
+   ]
+  },
+  {
+   "text": "Some of the light gases never leave at all. The refinery burns them to heat its own furnaces.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The refinery eats its *own* gas."
+    }
+   ]
+  },
+  {
+   "text": "But here is the catch. That neat split is an average. Every barrel of crude is different, and that changes everything.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "No two barrels are the *same*."
+    }
+   ]
+  },
+  {
+   "text": "Traders sort crude by two things. Is it light or heavy? And is it sweet, meaning low in sulphur, or sour, meaning high in it?",
+   "scene": [
+    {
+     "kind": "compare",
+     "title": "API gravity: higher = lighter",
+     "source": "Typical grade specs, rounded",
+     "dec": 0,
+     "left": {
+      "label": "WTI (light sweet)",
+      "value": 40,
+      "note": "about 0.4% sulphur"
+     },
+     "right": {
+      "label": "Canadian heavy (WCS)",
+      "value": 21,
+      "note": "about 3.5% sulphur"
+     },
+     "win": "left"
+    }
+   ]
+  },
+  {
+   "text": "Light sweet crude, like West Texas Intermediate, gives more petrol with less work. Heavy sour crude is cheaper, but only a complex refinery can upgrade it.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Light: *easy*. Heavy: *cheap*."
+    }
+   ]
+  },
+  {
+   "text": "That is why the United States does something that looks strange. It exports a lot of its own light shale oil, and imports heavy crude, much of it from Canada.",
+   "scene": [
+    {
+     "kind": "map",
+     "region": [
+      -135,
+      22,
+      -60,
+      62
+     ],
+     "title": "Light out, heavy in",
+     "source": "US EIA, simplified",
+     "items": [
+      {
+       "country": "Canada",
+       "color": "blue",
+       "label": "HEAVY CRUDE"
+      },
+      {
+       "country": "United States of America",
+       "color": "red",
+       "label": "LIGHT SHALE OUT"
+      }
+     ],
+     "arcs": [
+      {
+       "from": "Canada",
+       "to": "United States of America"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Many big refineries on the US Gulf Coast were built to chew through heavy oil. Feeding them light crude would waste the expensive machines they paid for.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Built for *heavy* oil."
+    }
+   ]
+  },
+  {
+   "text": "And having oil is not the same as having fuel. Nigeria is Africa's biggest oil producer, yet for years it imported most of its petrol, because its state refineries barely ran.",
+   "scene": [
+    {
+     "kind": "map",
+     "region": [
+      -20,
+      -10,
+      30,
+      25
+     ],
+     "title": "Oil rich, petrol poor",
+     "source": "NNPC; Reuters, simplified",
+     "items": [
+      {
+       "country": "Nigeria",
+       "color": "red",
+       "label": "CRUDE OUT, PETROL IN"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "That is why the giant Dangote refinery near Lagos was such big news. It is built to process about six hundred and fifty thousand barrels a day.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 650000,
+     "caption": "barrels a day: Dangote refinery capacity",
+     "tone": "blue",
+     "source": "Dangote Group"
+    }
+   ]
+  },
+  {
+   "text": "Even that is not the biggest. Reliance's Jamnagar complex in India handles around one point four million barrels every day, the largest refining site on Earth.",
+   "scene": [
+    {
+     "kind": "bars",
+     "title": "Giant refineries, thousand barrels a day",
+     "source": "Company figures, rounded",
+     "items": [
+      {
+       "label": "Jamnagar, India",
+       "value": 1400
+      },
+      {
+       "label": "Dangote, Nigeria",
+       "value": 650
+      },
+      {
+       "label": "Port Arthur, USA",
+       "value": 630
+      }
+     ],
+     "hl": [
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Now the money. A refinery buys crude and sells products. The gap between the two is its margin, and traders call it the crack spread.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The *crack spread*: the refiner's cut."
+    }
+   ]
+  },
+  {
+   "text": "The classic benchmark is the three-two-one crack. Three barrels of crude in, two barrels of petrol and one barrel of diesel out.",
+   "scene": [
+    {
+     "kind": "compare",
+     "title": "The 3-2-1 crack spread",
+     "source": "Market benchmark",
+     "dec": 0,
+     "left": {
+      "label": "Crude in",
+      "value": 3,
+      "note": "barrels",
+      "icon": "barrel"
+     },
+     "right": {
+      "label": "Fuel out",
+      "value": 3,
+      "note": "2 petrol + 1 diesel",
+      "icon": "drop"
+     },
+     "win": "right"
+    }
+   ]
+  },
+  {
+   "text": "When that spread is wide, refiners print money. When it is thin, they cut runs. And the pump price can move even when crude stands still.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Crude *flat*. Pump *moving*."
+    }
+   ]
+  },
+  {
+   "text": "So what are you really paying for at the pump? In the US, crude oil is usually the biggest piece, around half of the price of a gallon of petrol.",
+   "scene": [
+    {
+     "kind": "stack",
+     "title": "A US gallon of petrol, typical split",
+     "source": "US EIA, approximate",
+     "mode": "donut",
+     "suffix": "%",
+     "parts": [
+      {
+       "label": "Crude oil",
+       "value": 55
+      },
+      {
+       "label": "Refining",
+       "value": 15
+      },
+      {
+       "label": "Distribution and stations",
+       "value": 15
+      },
+      {
+       "label": "Taxes",
+       "value": 15
+      }
+     ],
+     "hl": [
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Refining, distribution and the station each take a slice, and then come taxes. The federal tax alone is eighteen point four cents a gallon on petrol, and states add their own.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 18.4,
+     "dec": 1,
+     "suffix": "¢",
+     "caption": "federal tax on every US gallon of petrol",
+     "tone": "ink"
+    }
+   ]
+  },
+  {
+   "text": "Here is a rule of thumb you can use forever. A barrel is forty-two gallons, so every one dollar rise in crude adds about two point four cents to a gallon.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 2.4,
+     "dec": 1,
+     "suffix": "¢",
+     "caption": "per gallon for every $1 a barrel, all else equal",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "text": "So when a headline screams that oil jumped ten dollars, the crude part of your gallon rises roughly twenty-four cents. Not a dollar.",
+   "scene": [
+    {
+     "kind": "compare",
+     "title": "Oil up $10 a barrel",
+     "source": "Arithmetic: $10 / 42 gallons",
+     "prefix": "",
+     "suffix": "¢",
+     "left": {
+      "label": "What it feels like",
+      "value": 100,
+      "note": "a dollar a gallon?"
+     },
+     "right": {
+      "label": "Crude's real share",
+      "value": 24,
+      "note": "about"
+     },
+     "win": "right"
+    }
+   ]
+  },
+  {
+   "text": "But the products inside the barrel do not always move together. Look at what happened to diesel when Russia invaded Ukraine.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The barrel *splits*."
+    }
+   ]
+  },
+  {
+   "text": "Russia was a huge diesel exporter, and Europe scrambled to replace it. US diesel hit a record of about five dollars eighty a gallon, while petrol peaked near five.",
+   "scene": [
+    {
+     "kind": "compare",
+     "title": "US record weekly prices, per gallon",
+     "source": "US EIA weekly retail",
+     "prefix": "$",
+     "dec": 2,
+     "left": {
+      "label": "Petrol peak",
+      "value": 5.01,
+      "note": "regular"
+     },
+     "right": {
+      "label": "Diesel peak",
+      "value": 5.81,
+      "note": "on-highway"
+     },
+     "win": "right"
+    }
+   ]
+  },
+  {
+   "text": "Same barrel. Same crude price. But one product ran short, so its price ran away from the others.",
+   "scene": [
+    {
+     "kind": "line",
+     "title": "US average price per gallon",
+     "source": "US EIA annual averages, rounded",
+     "prefix": "$",
+     "dec": 2,
+     "x": [
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+     ],
+     "series": [
+      {
+       "name": "Diesel",
+       "values": [
+        3.06,
+        2.56,
+        3.29,
+        5.0,
+        4.21,
+        3.76
+       ]
+      },
+      {
+       "name": "Petrol",
+       "values": [
+        2.6,
+        2.17,
+        3.01,
+        3.95,
+        3.52,
+        3.3
+       ]
+      }
+     ],
+     "call": [
+      {
+       "i": 3,
+       "text": "GAP"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Seasons matter too. In summer, US petrol must evaporate less to limit smog, and that summer blend costs more to make. That is one reason prices often climb in spring.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Summer blend. *Summer* price."
+    }
+   ]
+  },
+  {
+   "text": "And geography matters. California demands its own special cleaner blend and has only a handful of refineries that make it, so one outage can spike prices across the state.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "*California*: its own blend."
+    },
+    {
+     "kind": "text",
+     "text": "Few refineries. *One* outage."
+    }
+   ]
+  },
+  {
+   "text": "So here is how to judge a pump price headline yourself, with three quick questions.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "*Three* questions."
+    }
+   ]
+  },
+  {
+   "text": "One. How much did crude actually move? Divide the dollar change by forty-two to get cents per gallon.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "One: divide by *42*."
+    }
+   ]
+  },
+  {
+   "text": "Two. Which product is it? Petrol, diesel and jet fuel each have their own supply and demand, so check whether the crack spread is moving, not just crude.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Two: *which* product?"
+    }
+   ]
+  },
+  {
+   "text": "Three. What else changed? Taxes, the season's blend, and a refinery outage near you can move the price more than oil itself.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Three: what *else* changed?"
+    }
+   ]
+  },
+  {
+   "text": "If the answers do not add up to the headline, someone is selling you a scarier story than the numbers support.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Check the *numbers*, not the *panic*."
+    }
+   ]
+  },
+  {
+   "text": "So that is one barrel. Forty-two gallons of crude in, about forty-five gallons out, and less than half of it ever becomes petrol.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 20,
+     "suffix": " gal",
+     "caption": "of petrol from one 42-gallon barrel, about",
+     "icon": "barrel",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "text": "The rest flies planes, moves trucks, paves roads, makes candles, and even helps make the aluminium in your soda can.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Planes. Trucks. Roads. *Cans*."
+    }
+   ]
+  },
+  {
+   "text": "Next time the price of oil moves, you will know exactly which part of the barrel to watch. This is education only, not financial advice.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Watch the *right part* of the barrel."
+    }
+   ]
+  },
+  {
+   "text": "Subscribe to Barrel Brief for the numbers behind the price at the pump.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Subscribe to *Barrel Brief*."
+    }
+   ]
+  }
+ ]
+}

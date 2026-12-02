@@ -134,8 +134,12 @@ def stage(channel, slug):
         cr = cr + ["Base map: Natural Earth (naturalearthdata.com) - public domain"]
     if eng in DRAWN_ENGINES and (out / "credits.txt").exists() and not _credits(out):
         desc += [DISCLOSURE_DRAWN, ""]
+    elif eng == "charts" and (out / "credits.txt").exists() and all(c.startswith("Data: ") for c in _credits(out)):
+        desc += [DISCLOSURE_DRAWN, ""]     # charts draws every frame; its credits are data sources, not footage
     else:
         desc += [DISCLOSURE, ""]
+    if prof.get("disclaimer"):             # e.g. finance channels: 'Education only. Not financial advice.'
+        desc += [prof["disclaimer"], ""]
     if cr:
         description, _dropped = _fit_credits(desc, cr)
         (dest / "credits_full.txt").write_text("Credits:\n" + "\n".join(cr) + "\n", encoding="utf-8")

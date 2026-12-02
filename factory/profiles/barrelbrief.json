@@ -4,7 +4,7 @@
  "ref": null,
  "engine": "charts",
  "kind": "existing",
- "pipeline": "work/evergreen/engine.py - ep1 render bug",
+ "pipeline": "work/evergreen/engine.py - ep1 renders OK (8.08 min, speech_fix on); upgrade to charts engine pending",
  "voice": "en-US-AndrewNeural",
  "rate": "-3%",
  "pitch": "+0Hz",
@@ -13,5 +13,7 @@
   "The Complex",
   "At Launch"
  ],
- "pace_max": 4.0
+ "pace_max": 4.0,
+ "channel_id": "UCo2KcQ10iEXAZYBFPIRBZEQ",
+ "disclaimer": "Education only. Not financial advice. Do your own research before any money decision."
 }

@@ -1,13 +1,18 @@
 {
  "channel": "hiddenmarkets",
  "slug": "cobalt-drc",
- "title": "Why One Country Mines Most Of The World's Cobalt",
- "description": "Shares rounded from USGS Mineral Commodity Summaries (DRC about three quarters of mined cobalt) and IEA critical-minerals reporting (China refines most of it). Education only, not financial advice.",
+ "title": "Why One Country Controls The Metal In Your Battery",
+ "description": "Why the DR Congo mines about three quarters of the world's cobalt, why China refines most of it, why Congo banned cobalt exports and then set quotas, and whether cobalt-free LFP batteries, Indonesia and recycling can break the grip.\n\nSources (figures rounded): USGS Mineral Commodity Summaries (mine production and reserves); IEA critical minerals reporting (refining shares); ARECOMS (Congo export ban and quotas); CMOC and Glencore annual reports (production); The New York Times investigation into Congo's cobalt mines; Amnesty International and UNICEF (artisanal mining and child labour); LME / Fastmarkets (approximate prices). Education only, not financial advice.",
  "tags": [
   "cobalt",
   "batteries",
   "critical minerals",
-  "economics"
+  "economics",
+  "congo",
+  "electric cars",
+  "china",
+  "supply chain",
+  "lfp battery"
  ],
  "thumb": {
   "text": "ONE COUNTRY",
@@ -17,19 +22,172 @@
  },
  "beats": [
   {
-   "text": "There is a metal inside almost every phone and electric car battery. And about three quarters of it comes from one single country.",
+   "text": "Imagine a country that digs up about three quarters of a metal the whole world needs. Now imagine it suddenly stops selling it.",
    "scene": [
     {
      "kind": "big",
      "big": 75,
      "suffix": "%",
-     "caption": "of mined cobalt comes from the DR Congo",
+     "caption": "of the world's mined cobalt: one country",
      "tone": "red"
     }
    ]
   },
   {
-   "text": "That country is the Democratic Republic of the Congo. Indonesia is a distant second, and every other miner is smaller still.",
+   "text": "That is exactly what happened. The Democratic Republic of the Congo banned all cobalt exports for four months, and the market went into shock.",
+   "scene": [
+    {
+     "kind": "map",
+     "region": [
+      -20,
+      -36,
+      60,
+      30
+     ],
+     "title": "Cobalt exports stopped",
+     "source": "Congo's minerals regulator",
+     "items": [
+      {
+       "country": "Democratic Republic of the Congo",
+       "color": "red",
+       "label": "EXPORT BAN"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "*Four months*. Zero exports."
+    }
+   ]
+  },
+  {
+   "text": "Within weeks, the cobalt price jumped by more than half. Traders who had been dumping the metal were suddenly scrambling to find it.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 50,
+     "prefix": "+",
+     "suffix": "%",
+     "caption": "price jump within weeks of the ban",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "text": "And the ban was not the end. Congo replaced it with strict export quotas, capping shipments at well under half of what it had been mining.",
+   "scene": [
+    {
+     "kind": "compare",
+     "title": "Congo's cobalt, thousand tonnes",
+     "source": "USGS; ARECOMS quota",
+     "dec": 0,
+     "left": {
+      "label": "Mined in a year",
+      "value": 220,
+      "note": "before the ban"
+     },
+     "right": {
+      "label": "Yearly export quota",
+      "value": 97,
+      "note": "set for the next two years"
+     },
+     "win": "right"
+    }
+   ]
+  },
+  {
+   "text": "So why would a country choke off its own biggest export? And why does one African nation hold this much power over your phone and your car?",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Why *choke* your own biggest export?"
+    }
+   ]
+  },
+  {
+   "text": "To answer that, we have to follow the cobalt from the ground, to the refinery, to the battery, and see who holds the power at each step.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Ground. *Refinery*. Battery."
+    }
+   ]
+  },
+  {
+   "text": "Start with the rock. Cobalt is rarely mined on its own. Almost all of it comes out as a by-product of copper or nickel mining.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Cobalt rides along with *copper* and *nickel*."
+    }
+   ]
+  },
+  {
+   "text": "And the richest copper and cobalt belt on Earth runs through southern Congo, around the mining city of Kolwezi, and on into Zambia.",
+   "scene": [
+    {
+     "kind": "map",
+     "region": [
+      8,
+      -22,
+      42,
+      4
+     ],
+     "title": "The Central African Copperbelt",
+     "source": "Natural Earth; USGS",
+     "items": [
+      {
+       "country": "Democratic Republic of the Congo",
+       "color": "red",
+       "label": "KOLWEZI REGION",
+       "dy": 120
+      },
+      {
+       "country": "Zambia",
+       "color": "blue",
+       "label": "ZAMBIA",
+       "dy": 70
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The ore there is unusually rich, among the highest grade cobalt deposits found anywhere, so every tonne of rock dug up pays more.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Richer *rock*. Cheaper *cobalt*."
+    }
+   ]
+  },
+  {
+   "text": "Congo also sits on more than half of the world's known cobalt reserves, so this is not a lucky streak. It is written into the map.",
+   "scene": [
+    {
+     "kind": "stack",
+     "title": "Known cobalt reserves",
+     "source": "USGS, rounded",
+     "mode": "donut",
+     "suffix": "%",
+     "parts": [
+      {
+       "label": "DR Congo",
+       "value": 55
+      },
+      {
+       "label": "Rest of the world",
+       "value": 45
+      }
+     ],
+     "hl": [
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "On the mining chart, nobody else is even close. Indonesia is a distant second, Russia third, and every other country is far smaller.",
    "scene": [
     {
      "kind": "bars",
@@ -61,34 +219,56 @@
    ]
   },
   {
-   "text": "Here is the twist. Mining is only half the story. Most of that cobalt is shipped to China to be refined.",
+   "text": "But here is the first twist. Owning the ground is not the same as owning the mines.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Owning the *ground* is not owning the *mines*."
+    }
+   ]
+  },
+  {
+   "text": "For a long time, Western companies ran most of Congo's big copper and cobalt mines. Then Chinese companies bought their way in, deal after deal.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Then came the *buyers*. Deal after *deal*."
+    }
+   ]
+  },
+  {
+   "text": "One of the biggest moments came when the American miner Freeport-McMoRan sold its giant Tenke Fungurume mine to China Molybdenum, now called CMOC.",
    "scene": [
     {
      "kind": "map",
      "region": [
-      0,
-      -15,
-      125,
-      40
+      -130,
+      -40,
+      150,
+      60
      ],
-     "title": "Where the cobalt goes",
-     "source": "IEA, simplified",
+     "title": "Tenke Fungurume changes hands",
+     "source": "Company filings",
      "items": [
       {
-       "country": "Democratic Republic of the Congo",
-       "color": "red",
-       "label": "MINED: DR CONGO",
-       "dy": 40
+       "country": "United States of America",
+       "color": "blue",
+       "label": "SELLER: FREEPORT"
       },
       {
        "country": "China",
-       "color": "blue",
-       "label": "REFINED: CHINA"
+       "color": "red",
+       "label": "BUYER: CMOC"
+      },
+      {
+       "country": "Democratic Republic of the Congo",
+       "color": "accent",
+       "label": "THE MINE"
       }
      ],
      "arcs": [
       {
-       "from": "Democratic Republic of the Congo",
+       "from": "United States of America",
        "to": "China"
       }
      ]
@@ -96,13 +276,144 @@
    ]
   },
   {
-   "text": "China refines roughly three quarters of the world's cobalt, so two countries sit at either end of one supply chain.",
+   "text": "A New York Times investigation later counted fifteen of Congo's nineteen cobalt producing mines as owned or financed by Chinese companies.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 15,
+     "suffix": " of 19",
+     "caption": "mines owned or financed by Chinese firms",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "text": "And then CMOC overtook Glencore, the Swiss commodity giant, to become the largest cobalt producer on the planet, by a wide margin.",
+   "scene": [
+    {
+     "kind": "columns",
+     "title": "Cobalt mined, thousand tonnes",
+     "source": "Company reports, rounded",
+     "items": [
+      {
+       "label": "CMOC",
+       "value": 114
+      },
+      {
+       "label": "Glencore",
+       "value": 38
+      }
+     ],
+     "hl": [
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The second twist is where the cobalt goes next. Most of it is never turned into battery chemicals inside Congo at all.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Mined *here*. Finished *elsewhere*."
+    }
+   ]
+  },
+  {
+   "text": "It is processed into a rough intermediate called cobalt hydroxide, loaded onto trucks, and driven thousands of kilometres to the coast.",
+   "scene": [
+    {
+     "kind": "map",
+     "region": [
+      5,
+      -36,
+      50,
+      4
+     ],
+     "title": "The road to the sea",
+     "source": "Natural Earth, simplified",
+     "items": [
+      {
+       "country": "Democratic Republic of the Congo",
+       "color": "red",
+       "label": "MINES",
+       "dy": -60
+      },
+      {
+       "country": "Tanzania",
+       "color": "blue",
+       "label": "DAR ES SALAAM",
+       "dy": 50
+      },
+      {
+       "country": "South Africa",
+       "color": "blue",
+       "label": "DURBAN"
+      }
+     ],
+     "arcs": [
+      {
+       "from": "Democratic Republic of the Congo",
+       "to": "Tanzania"
+      },
+      {
+       "from": "Democratic Republic of the Congo",
+       "to": "South Africa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "From ports like Dar es Salaam in Tanzania and Durban in South Africa, it is shipped across the Indian Ocean, mostly to China.",
+   "scene": [
+    {
+     "kind": "map",
+     "region": [
+      0,
+      -38,
+      130,
+      45
+     ],
+     "title": "Where the cobalt goes",
+     "source": "IEA, simplified",
+     "items": [
+      {
+       "country": "Tanzania",
+       "color": "blue"
+      },
+      {
+       "country": "South Africa",
+       "color": "blue"
+      },
+      {
+       "country": "China",
+       "color": "red",
+       "label": "REFINED: CHINA"
+      }
+     ],
+     "arcs": [
+      {
+       "from": "Tanzania",
+       "to": "China"
+      },
+      {
+       "from": "South Africa",
+       "to": "China"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "China then refines roughly three quarters of the world's cobalt, turning that rough material into the chemicals battery makers actually buy.",
    "scene": [
     {
      "kind": "stack",
      "title": "Who refines cobalt",
      "source": "IEA, rounded",
      "mode": "donut",
+     "suffix": "%",
      "parts": [
       {
        "label": "China",
@@ -112,30 +423,148 @@
        "label": "Everyone else",
        "value": 25
       }
+     ],
+     "hl": [
+      0
      ]
     }
    ]
   },
   {
-   "text": "Why does it matter? Cobalt helps keep many batteries stable and long lasting, which is why carmakers have wanted it.",
+   "text": "So the chain has two chokepoints. One country digs most of it up. Another country refines most of it.",
    "scene": [
     {
-     "kind": "text",
-     "text": "A small metal with a *big* job."
+     "kind": "compare",
+     "title": "Two chokepoints",
+     "source": "USGS; IEA, rounded",
+     "suffix": "%",
+     "left": {
+      "label": "Mined: DR Congo",
+      "value": 75,
+      "note": "share of world mining"
+     },
+     "right": {
+      "label": "Refined: China",
+      "value": 75,
+      "note": "share of world refining"
+     },
+     "win": "right"
     }
    ]
   },
   {
-   "text": "When one country supplies most of a metal, a mine closing, an export rule, or a conflict can move the price of batteries everywhere.",
+   "text": "Finland, Belgium and Canada refine some cobalt too, but next to China, together they are only a small slice.",
    "scene": [
     {
-     "kind": "text",
-     "text": "One *supplier*. A whole world of *risk*."
+     "kind": "map",
+     "region": [
+      -130,
+      -10,
+      150,
+      72
+     ],
+     "title": "Refiners outside China",
+     "source": "IEA, simplified",
+     "items": [
+      {
+       "country": "China",
+       "color": "red",
+       "label": "CHINA"
+      },
+      {
+       "country": "Finland",
+       "color": "blue"
+      },
+      {
+       "country": "Belgium",
+       "color": "blue"
+      },
+      {
+       "country": "Canada",
+       "color": "blue",
+       "label": "SMALL SLICE"
+      }
+     ]
     }
    ]
   },
   {
-   "text": "Part of Congo's cobalt comes from small, informal mines, where safety and child labour have been documented by human rights groups. Big buyers now audit their chains for exactly that reason.",
+   "text": "Why does any of this matter? Because cobalt sits in the cathode, the part of a battery that decides how much energy it can hold.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The *cathode*: where the energy lives."
+    }
+   ]
+  },
+  {
+   "text": "Phone and laptop batteries have used cobalt rich cathodes for decades, because cobalt keeps them stable while packing a lot of energy into a small space.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "*Stable*. Dense. *Small*."
+    }
+   ]
+  },
+  {
+   "text": "A phone battery needs only a few grams. But an electric car battery with a nickel, manganese and cobalt cathode can carry several kilograms.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "A phone: *grams*. A car: *kilograms*."
+    }
+   ]
+  },
+  {
+   "text": "Multiply that by millions of electric cars a year, and batteries became cobalt's biggest customer, ahead of jet engine alloys, magnets and pigments.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Batteries became cobalt's *biggest* customer."
+    }
+   ]
+  },
+  {
+   "text": "Even the name has a dark history. German miners named it after the kobold, a goblin they blamed for ore that gave off poisonous fumes.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "*Kobold*: the goblin in the mine."
+    }
+   ]
+  },
+  {
+   "text": "Now the uncomfortable part. Not all of Congo's cobalt comes from big industrial mines.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Not all of it comes from *big* mines."
+    }
+   ]
+  },
+  {
+   "text": "A smaller but real share is dug by hand by so-called artisanal miners, often with simple tools, in pits and tunnels that can collapse.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Dug by *hand*."
+    }
+   ]
+  },
+  {
+   "text": "Human rights groups like Amnesty International have documented children at these sites, and UNICEF once estimated forty thousand children worked in mines across southern Congo.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 40000,
+     "caption": "children in southern Congo's mines",
+     "tone": "red",
+     "source": "UNICEF estimate"
+    }
+   ]
+  },
+  {
+   "text": "That is why carmakers and electronics brands now audit their supply chains, and why Congo created a state company meant to be the only buyer of hand-mined cobalt.",
    "scene": [
     {
      "kind": "text",
@@ -144,20 +573,358 @@
    ]
   },
   {
-   "text": "Battery makers are responding. Newer designs use less cobalt, or none, and recycling is growing.",
+   "text": "Critics say the problem is far from solved, because hand-mined ore can still be mixed into the industrial flow before anyone checks it.",
    "scene": [
     {
      "kind": "text",
-     "text": "Less *cobalt*. More *recycling*."
+     "text": "Once *mixed*, hard to *trace*."
     }
    ]
   },
   {
-   "text": "The map of your battery starts in one country and passes through another. That is the hidden market. Subscribe to Hidden Markets for more.",
+   "text": "Concentration has another cost: wild prices. When one place supplies most of a metal, every shock there is felt everywhere.",
    "scene": [
     {
      "kind": "text",
+     "text": "One *supplier*. A whole world of *risk*."
+    }
+   ]
+  },
+  {
+   "text": "Look at the cobalt price. It soared in the electric car boom, crashed, soared again, and then collapsed to its lowest level in years.",
+   "scene": [
+    {
+     "kind": "line",
+     "title": "Cobalt price, thousand dollars per tonne",
+     "source": "LME / Fastmarkets, approximate",
+     "prefix": "$",
+     "suffix": "k",
+     "x": [
+      "2016",
+      "2018 peak",
+      "2019 low",
+      "2022 peak",
+      "2025 low",
+      "After ban"
+     ],
+     "values": [
+      23,
+      95,
+      26,
+      82,
+      22,
+      34
+     ],
+     "area": true,
+     "call": [
+      {
+       "i": 1,
+       "text": "PEAK"
+      },
+      {
+       "i": 4,
+       "text": "-73%"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "At the first peak, the price passed ninety thousand dollars a tonne, as carmakers and investors rushed to lock in supply.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 95,
+     "prefix": "$",
+     "suffix": "k",
+     "caption": "per tonne at the peak",
+     "tone": "ink"
+    }
+   ]
+  },
+  {
+   "text": "Then the market flipped. Glencore shut its Mutanda mine, which alone had supplied around a fifth of the world's cobalt, partly because prices had fallen so far.",
+   "scene": [
+    {
+     "kind": "stack",
+     "title": "One mine, one fifth of supply",
+     "source": "Glencore; Reuters, rounded",
+     "mode": "bar",
+     "suffix": "%",
+     "parts": [
+      {
+       "label": "Mutanda",
+       "value": 20
+      },
+      {
+       "label": "Rest of the world",
+       "value": 80
+      }
+     ],
+     "hl": [
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The next crash came from inside Congo itself. CMOC ramped up two huge mines, while Indonesia's new nickel plants added cobalt as a by-product.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Supply came from *two* directions at once."
+    }
+   ]
+  },
+  {
+   "text": "The world was suddenly drowning in cobalt. Prices fell by roughly three quarters from their last peak, and that pain landed hardest in Congo.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": -73,
+     "suffix": "%",
+     "caption": "from peak to low",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "text": "That is the real logic behind the ban. Congo was not trying to punish buyers. It was trying to stop selling its most valuable resource at a bargain price.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Stop selling *cheap*."
+    }
+   ]
+  },
+  {
+   "text": "In other words, the country finally played its biggest card: being the supplier the world cannot easily replace.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The supplier you *cannot* replace."
+    }
+   ]
+  },
+  {
+   "text": "But is Congo's grip really that strong? There are good reasons to think its power has limits.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "But how strong is the *grip*?"
+    }
+   ]
+  },
+  {
+   "text": "First, batteries are changing. Lithium iron phosphate batteries, known as LFP, contain no cobalt at all, and they now power a large share of new electric cars, especially in China.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "LFP batteries: *zero* cobalt."
+    }
+   ]
+  },
+  {
+   "text": "Even the batteries that still use cobalt need less of it. Newer nickel rich designs cut cobalt's share of the cathode metals from a third to a tenth.",
+   "scene": [
+    {
+     "kind": "columns",
+     "title": "Cobalt share of cathode metals",
+     "source": "NMC ratios by design",
+     "suffix": "%",
+     "items": [
+      {
+       "label": "NMC 111",
+       "value": 33
+      },
+      {
+       "label": "NMC 622",
+       "value": 20
+      },
+      {
+       "label": "NMC 811",
+       "value": 10
+      }
+     ],
+     "hl": [
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Second, Indonesia is growing fast. Its nickel industry, built largely with Chinese money, is turning out more cobalt as a by-product.",
+   "scene": [
+    {
+     "kind": "map",
+     "region": [
+      90,
+      -15,
+      130,
+      45
+     ],
+     "title": "A second supplier rises",
+     "source": "USGS, simplified",
+     "items": [
+      {
+       "country": "Indonesia",
+       "color": "red",
+       "label": "INDONESIA"
+      },
+      {
+       "country": "China",
+       "color": "blue",
+       "label": "INVESTORS"
+      }
+     ],
+     "arcs": [
+      {
+       "from": "China",
+       "to": "Indonesia"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Third, recycling. Old batteries are a rich source of cobalt, and as the first big wave of electric cars retires, more of it can be recovered instead of mined.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "The next mine is a *scrapyard*."
+    }
+   ]
+  },
+  {
+   "text": "And the West is building its own route, the Lobito railway corridor, backed by the United States and Europe, from the copper belt to Angola's Atlantic coast.",
+   "scene": [
+    {
+     "kind": "map",
+     "region": [
+      5,
+      -22,
+      42,
+      4
+     ],
+     "title": "The Lobito Corridor",
+     "source": "US and EU announcements, simplified",
+     "items": [
+      {
+       "country": "Democratic Republic of the Congo",
+       "color": "red",
+       "label": "COPPERBELT",
+       "dy": 40
+      },
+      {
+       "country": "Angola",
+       "color": "blue",
+       "label": "LOBITO PORT",
+       "dy": 110
+      }
+     ],
+     "arcs": [
+      {
+       "from": "Democratic Republic of the Congo",
+       "to": "Angola"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Still, none of these fixes is fast. Mines take years to build, refineries take years to approve, and recycling depends on batteries that are still on the road.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "None of these fixes is *fast*."
+    }
+   ]
+  },
+  {
+   "text": "So here is the likely road ahead. Congo will keep trying to turn its geology into higher prices and more processing at home.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Geology into *leverage*."
+    }
+   ]
+  },
+  {
+   "text": "China will keep its grip on refining, while carmakers keep shifting to batteries that need less cobalt, or none at all.",
+   "scene": [
+    {
+     "kind": "compare",
+     "title": "Two moves at once",
+     "source": "IEA, rounded",
+     "suffix": "%",
+     "left": {
+      "label": "China's refining share",
+      "value": 75,
+      "note": "holding its grip"
+     },
+     "right": {
+      "label": "Cobalt in NMC 811",
+      "value": 10,
+      "note": "down from a third"
+     },
+     "win": "left"
+    }
+   ]
+  },
+  {
+   "text": "And if Congo pushes too hard, it risks speeding up exactly that shift, and teaching the world to live without the metal it controls.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Push too hard, and the world *learns* to live without you."
+    }
+   ]
+  },
+  {
+   "text": "That is the hidden market inside your battery: a metal dug up in one country, refined in another, and fought over by everyone in between.",
+   "scene": [
+    {
+     "kind": "map",
+     "region": [
+      0,
+      -15,
+      125,
+      40
+     ],
+     "title": "The hidden market",
+     "source": "USGS; IEA, simplified",
+     "items": [
+      {
+       "country": "Democratic Republic of the Congo",
+       "color": "red",
+       "label": "MINED",
+       "dy": 40
+      },
+      {
+       "country": "China",
+       "color": "blue",
+       "label": "REFINED"
+      }
+     ],
+     "arcs": [
+      {
+       "from": "Democratic Republic of the Congo",
+       "to": "China"
+      }
+     ]
+    },
+    {
+     "kind": "text",
      "text": "Mined in *one* place. Refined in *another*."
+    }
+   ]
+  },
+  {
+   "text": "If you want to see which other everyday products hide a single point of failure, subscribe to Hidden Markets. The next one may surprise you.",
+   "scene": [
+    {
+     "kind": "text",
+     "text": "Subscribe to *Hidden Markets*."
     }
    ]
   }

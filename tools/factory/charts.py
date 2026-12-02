@@ -384,6 +384,7 @@ def s_race(sc, ctx, base):
 def s_stack(sc, ctx, base):
     parts = sc["parts"]
     tot = sum(float(p["value"]) for p in parts)
+    cen = float(parts[sc["hl"][0]]["value"]) if sc.get("hl") else tot     # donut centre = the highlighted share (was always 100%)
     cols = ctx.cols
     A = ctx.A
     count_events(ctx, 0.3, A * 0.7)
@@ -400,7 +401,14 @@ def s_stack(sc, ctx, base):
         for i, p in enumerate(parts):
             v = float(p["value"])
             share = v / tot
-            col = RED if i in sc.get("hl", [0 if sc.get("hl0") else -1]) else cols[i % len(cols)]
+            hl = sc.get("hl", [0 if sc.get("hl0") else -1])
+            if i in hl:
+                col = RED
+            elif sc.get("hl"):                          # highlighted part is the only red one: others take the non-red palette in order
+                rest = [c for c in cols if c != RED]
+                col = rest[sum(1 for j in range(i) if j not in hl) % len(rest)]
+            else:
+                col = cols[i % len(cols)]
             if donut:
                 a0, a1 = -90 + 360 * acc, -90 + 360 * min(acc + share, e)
                 acc += share
@@ -426,7 +434,7 @@ def s_stack(sc, ctx, base):
                 cv.text(mid, ly + 44, fmt(v * min(e, 1), sc), font(ANTON, 66), col, al, "ma")
         if donut:
             cv.ell(cx, cy, R - th, (241, 243, 246), 255)
-            cv.text(cx, cy, fmt(tot * e, sc), font(ANTON, 90), INK, 255, "mm")
+            cv.text(cx, cy, fmt(cen * e, sc), font(ANTON, 90), RED if sc.get("hl") else INK, 255, "mm")
         draw_pills(sc, ctx, cv, t)
     return frame
 
@@ -528,6 +536,16 @@ def s_map(sc, ctx, base):
             pts = [(P(x, y)[0] * 2, P(x, y)[1] * 2) for x, y in ring]
             ld.polygon(pts, fill=(196, 202, 212, 255), outline=(244, 246, 249, 255))
     base.alpha_composite(land.reduce(2))
+    head = None
+    if sc.get("title") or sc.get("source"):        # land + country fills used to paint over the title: redraw it on a soft paper band, on top
+        band = int(ctx.top)
+        head = bg_image().crop((0, 0, W, band + 50)).copy()
+        mask = Image.new("L", head.size, 0)
+        md = ImageDraw.Draw(mask)
+        for y in range(band + 50):
+            md.line((0, y, W, y), fill=int(238 * max(0.0, min(1.0, (band + 50 - y) / 60))))
+        head.putalpha(mask)
+        header(head, sc, ctx)
     items = sc.get("items", [])
     arcs = sc.get("arcs", [])
     A = ctx.A
@@ -565,6 +583,8 @@ def s_map(sc, ctx, base):
             if lab and e > 0.02:
                 px, py = P(*find(it["country"])["c"])
                 cv.pill(px, py - (80 if bubble else 0) - 14 * (1 - e) + it.get("dy", 0), lab, 36, INK, WHITE, 255 * e)
+        if head is not None:
+            cv.T.alpha_composite(head)
         draw_pills(sc, ctx, cv, t)
     return frame
 

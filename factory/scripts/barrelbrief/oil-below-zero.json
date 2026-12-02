@@ -33,12 +33,17 @@
      "caption": "a barrel of US oil, at the close",
      "tone": "red",
      "source": "CME Group",
-     "w": 1.3
+     "w": 1.0
+    },
+    {
+     "kind": "text",
+     "text": "Not to *one cent*.",
+     "w": 0.6
     },
     {
      "kind": "text",
      "text": "Below *zero*.",
-     "w": 0.7
+     "w": 0.6
     }
    ]
   },
@@ -152,12 +157,17 @@
      "caption": "world oil demand at the worst point, at least",
      "tone": "red",
      "source": "IEA estimates",
-     "w": 1.3
+     "w": 1.0
+    },
+    {
+     "kind": "text",
+     "text": "In a matter of *weeks*.",
+     "w": 0.6
     },
     {
      "kind": "text",
      "text": "Never this *fast*.",
-     "w": 0.7
+     "w": 0.6
     }
    ]
   },
@@ -199,6 +209,11 @@
    "text": "By April they made peace and agreed a record cut of nearly ten million barrels a day. But it would not start until May. Too late for what was coming.",
    "scene": [
     {
+     "kind": "text",
+     "text": "By April: *peace*.",
+     "w": 0.6
+    },
+    {
      "kind": "big",
      "big": 9.7,
      "dec": 1,
@@ -206,12 +221,12 @@
      "caption": "barrels a day: the record OPEC+ cut",
      "tone": "blue",
      "source": "OPEC",
-     "w": 1.2
+     "w": 1.0
     },
     {
      "kind": "text",
      "text": "May: *too late*.",
-     "w": 0.8
+     "w": 0.7
     }
    ]
   },
@@ -288,13 +303,18 @@
    "text": "The famous American benchmark is West Texas Intermediate, or WTI. One contract is a thousand barrels, and every month has its own contract.",
    "scene": [
     {
+     "kind": "text",
+     "text": "*WTI*: the American benchmark.",
+     "w": 0.6
+    },
+    {
      "kind": "big",
      "big": 1000,
      "caption": "barrels in one WTI futures contract",
      "icon": "barrel",
      "tone": "ink",
      "source": "CME Group",
-     "w": 1.3
+     "w": 1.0
     },
     {
      "kind": "text",
@@ -493,7 +513,12 @@
      "prefix": "$",
      "caption": "paid per contract, just to give the oil away",
      "tone": "red",
-     "w": 1.4
+     "w": 1.0
+    },
+    {
+     "kind": "text",
+     "text": "You *paid* them to take it.",
+     "w": 0.6
     }
    ]
   },
@@ -587,18 +612,23 @@
    "text": "Brent, the global benchmark traded in London, stayed above twenty-five dollars. Refineries across the world kept paying normal prices, very low ones, but above zero.",
    "scene": [
     {
+     "kind": "text",
+     "text": "*Brent*: the global benchmark.",
+     "w": 0.6
+    },
+    {
      "kind": "big",
      "big": 25,
-     "prefix": "$",
-     "caption": "Brent crude, the same day, about",
+     "prefix": "~$",
+     "caption": "Brent crude, the same day",
      "tone": "blue",
      "source": "ICE",
-     "w": 1.2
+     "w": 1.0
     },
     {
      "kind": "text",
      "text": "Low. But *not negative*.",
-     "w": 0.8
+     "w": 0.7
     }
    ]
   },
@@ -696,12 +726,17 @@
     {
      "kind": "big",
      "big": 88,
-     "prefix": "$",
+     "prefix": "~$",
      "suffix": "M",
-     "caption": "broker loss on accounts below zero, about",
+     "caption": "broker loss on accounts below zero",
      "tone": "red",
      "source": "Interactive Brokers",
-     "w": 1.3
+     "w": 1.0
+    },
+    {
+     "kind": "text",
+     "text": "Accounts in the *red*.",
+     "w": 0.6
     }
    ]
   },
@@ -770,6 +805,11 @@
   {
    "text": "Now here is the part that sounds strange. Prices below zero are not as rare as you might think. They show up whenever something cannot be stored, and cannot be switched off.",
    "scene": [
+    {
+     "kind": "text",
+     "text": "It sounds *strange*.",
+     "w": 0.6
+    },
     {
      "kind": "text",
      "text": "Below zero: *not so rare*."

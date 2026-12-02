@@ -21621,7 +21621,7 @@
  },
  "official film 0NWonDkskvo \" \"": {
   "last_short": "2026-12-02",
-  "montage_used": 7,
+  "montage_used": 8,
   "remix_ranges": [
    [
     324.04861947313253,
@@ -21646,6 +21646,10 @@
    [
     5.505496035705015,
     7.342881377309631
+   ],
+   [
+    73.60000000000001,
+    75.83999999999999
    ]
   ],
   "shot_ranges": [
@@ -21666,6 +21670,7 @@
  },
  "official film 1I5nCjycbjo \" \"": {
   "last_short": "2026-12-01",
+  "montage_exhausted": true,
   "montage_used": 3,
   "remix_exhausted": true,
   "remix_ranges": [
@@ -21835,6 +21840,7 @@
   "video_len": 88
  },
  "official film 7wAoc-L7UzU || dubai run 2024 || watch: sheikh hamdan leads record-break": {
+  "montage_exhausted": true,
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
@@ -21855,8 +21861,13 @@
  },
  "official film BTBBySHMTck : \" \"": {
   "last_short": "2026-12-02",
-  "montage_used": 8,
-  "remix_ranges": [],
+  "montage_used": 9,
+  "remix_ranges": [
+   [
+    7.798414374906613,
+    10.145319718402888
+   ]
+  ],
   "remix_reset": "2026-12-01",
   "shot_ranges": [
    [
@@ -21874,6 +21885,7 @@
   "video_len": 75
  },
  "official film BrMZsOHcLMQ sheikh hamdan fazza dubai crown prince deputy pm visit bse o": {
+  "montage_exhausted": true,
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
@@ -21882,7 +21894,7 @@
  },
  "official film C57H2NuvHzw official footage of sheikh hamdan": {
   "last_short": "2026-12-02",
-  "montage_used": 8,
+  "montage_used": 9,
   "remix_ranges": [
    [
     113.74264013395796,
@@ -21915,6 +21927,10 @@
    [
     28.10659578703719,
     30.531193844469634
+   ],
+   [
+    64.18336603025898,
+    66.15324045311763
    ]
   ],
   "video_len": 143
@@ -22017,54 +22033,14 @@
  },
  "official film GUwZ4jFrDak official footage of sheikh hamdan": {
   "last_short": "2026-12-02",
-  "montage_used": 11,
-  "remix_exhausted": true,
+  "montage_used": 12,
   "remix_ranges": [
    [
-    567.5600000000001,
-    569.36
-   ],
-   [
-    49.73615361295252,
-    51.23641450997971
-   ],
-   [
-    684.6059128850181,
-    686.1314547979466
-   ],
-   [
-    145.28743303810361,
-    147.2378917010082
-   ],
-   [
-    629.025365396376,
-    631.4583320940668
-   ],
-   [
-    554.72,
-    556.4
-   ],
-   [
-    244.29275814344416,
-    246.32813491824925
-   ],
-   [
-    35.34999738776295,
-    37.798838058418795
-   ],
-   [
-    42.5187024734051,
-    44.00957350447564
-   ],
-   [
-    585.96,
-    587.76
-   ],
-   [
-    359.24902650274447,
-    361.49754737008396
+    567.6045447408729,
+    569.3463979266962
    ]
   ],
+  "remix_reset": "2026-12-02",
   "video_len": 706
  },
  "official film H6YoEuoTQYw official footage of sheikh hamdan": {
@@ -22111,7 +22087,7 @@
  "official film K7Z17wuIxso uae president hugs indian pilot smit machchhar, who averted": {
   "fails": 1,
   "last_short": "2026-12-02",
-  "montage_used": 14,
+  "montage_used": 15,
   "remix_ranges": [
    [
     43.0786233606775,
@@ -22128,6 +22104,10 @@
    [
     17.309727167600713,
     18.734410249660698
+   ],
+   [
+    79.46996939121263,
+    81.92967319714622
    ]
   ],
   "remix_reset": "2026-12-01",
@@ -22188,7 +22168,7 @@
  },
  "official film MFmLhUDzoO4 uae honours indian captain smit machchhar for averting hijac": {
   "last_short": "2026-12-02",
-  "montage_used": 9,
+  "montage_used": 10,
   "remix_ranges": [
    [
     175.73223848378242,
@@ -22221,6 +22201,10 @@
    [
     67.61074593537994,
     69.89817672817655
+   ],
+   [
+    140.0616442964322,
+    142.55483577826436
    ]
   ],
   "shorts_made": 1,
@@ -22479,6 +22463,7 @@
   "video_len": 8
  },
  "official film clip-inf-01 official footage of sheikh hamdan": {
+  "montage_exhausted": true,
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
@@ -22630,34 +22615,14 @@
  },
  "official film fGEM_-h_64w official footage of sheikh hamdan": {
   "last_short": "2026-12-02",
-  "montage_used": 7,
-  "remix_exhausted": true,
+  "montage_used": 8,
   "remix_ranges": [
    [
-    68.43878932346112,
-    70.28224069536712
-   ],
-   [
-    101.9475266249133,
-    103.94197638264352
-   ],
-   [
-    33.58346642267459,
-    35.891131441484156
-   ],
-   [
-    58.21824077961733,
-    59.82110080158366
-   ],
-   [
-    87.0,
-    88.96
-   ],
-   [
-    91.68,
-    93.96
+    57.993493874103166,
+    59.91281905057956
    ]
   ],
+  "remix_reset": "2026-12-02",
   "shot_ranges": [
    [
     68.36,
@@ -23217,6 +23182,7 @@
  },
  "official film yqpEb67KObI watch: dubai crown prince sheikh hamdan arrives in delhi | i": {
   "last_short": "2026-12-01",
+  "montage_exhausted": true,
   "montage_used": 3,
   "remix_exhausted": true,
   "remix_ranges": [

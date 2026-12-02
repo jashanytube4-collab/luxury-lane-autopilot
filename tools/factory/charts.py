@@ -155,8 +155,6 @@ def draw_pills(sc, ctx, cv, t):
         e = out_back((t - p.get("at", 1.0)) / 0.35)
         if e > 0.02:
             cv.pill(p["x"], p["y"], p["text"], p.get("size", 44), RED if p.get("tone", "red") == "red" else BLUE, WHITE, 255 * min(e, 1), max(e, 0.1))
-    for p in sc.get("pills", []):
-        ctx.events.append((p.get("at", 1.0), "cpop"))
 
 
 # ----------------------------------------------------------------------------- icons (drawn locally)
@@ -692,6 +690,8 @@ def build_scene(sc, prof, d):
     base = bg_image().copy()
     header(base, sc, ctx)
     frame = SCENES[sc["kind"]](sc, ctx, base)
+    for p in sc.get("pills", []):                  # once per scene (was appended on EVERY frame: ~240 stacked pops = clipped burst)
+        ctx.events.append((p.get("at", 1.0), "cpop"))
     return ctx, base, frame
 
 
@@ -704,6 +704,7 @@ def render_scene(sc, prof, d, out: Path, nframes, trans=None, still_at=None):
            "-pix_fmt", "yuv420p", "-threads", "3", out]
     p = subprocess.Popen([str(c) for c in cmd], stdin=subprocess.PIPE, stderr=subprocess.PIPE)
     zmax = push_in(nframes / FPS)
+    tp = punch_at(ctx, nframes / FPS, float(prof.get("pace_max", 4.5)))
     try:
         for i in range(nframes):
             cv = Cv()
@@ -711,6 +712,8 @@ def render_scene(sc, prof, d, out: Path, nframes, trans=None, still_at=None):
             im = cv.done(base)
             if zmax > 0:                                   # slow push-in (reference: 'push-ins on charts'): picture never freezes
                 z = 1 + zmax * (i / max(nframes - 1, 1))
+                if tp is not None:                         # + one quick punch-in halfway through a long settled tail
+                    z *= 1 + PUNCH * ease((i / FPS - tp) / 0.45)
                 cx, cy = W / 2, H * PUSH_CY
                 im = im.transform((W, H), Image.AFFINE, (1 / z, 0, cx - cx / z, 0, 1 / z, cy - cy / z), Image.BILINEAR)
             p.stdin.write(im.tobytes())
@@ -726,6 +729,20 @@ def render_scene(sc, prof, d, out: Path, nframes, trans=None, still_at=None):
 
 
 PUSH_CY = 0.30                                             # zoom anchor high in frame: the title row at the top stays fully visible
+
+
+PUNCH = 0.08                                               # extra zoom of the mid-tail punch-in (same anchor: title row stays in frame)
+
+
+def punch_at(ctx, dur, pace):
+    """Chart builds finish after ~2-4 s, then the finished chart sat still for 4-5 s (cobalt-drc re-render: 17 scenes of
+    7-9.6 s, static tail > pace_max 3.5). If the settled tail (after the last build event) is longer than ~1.15x pace,
+    return the scene time (video s) of one punch-in halfway through it, so the picture changes at least every ~pace s."""
+    settle = max([e for e, _ in ctx.events] + [ctx.A]) + 0.5 - 0.3      # event times are frame times (+0.3 s offset)
+    tail = dur - settle
+    if tail <= pace * 1.15:
+        return None
+    return settle + tail / 2 - 0.2
 
 
 def push_in(dur):

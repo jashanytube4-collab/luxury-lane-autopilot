@@ -152,6 +152,12 @@ def photo_relevant(query: str, item: dict) -> bool:
     pd_ = bool(re.search(r"public domain|cc0|no known", cr, re.I)) or bool(re.search(r"(?<!\d)(1[0-8]\d\d|19[0-4]\d)(?!\d)", t))
     if not pd_ or (words and not any(w[:5] in full for w in words)):
         return False
+    # a person/place NAME in the query (2+ capitalised words in a row, e.g. 'Hawley Harvey Crippen') must be matched in
+    # full: one shared word let 'Senator Josh Hawley' stand in for 'Hawley Crippen' (QA 2026-12-03, crippen-wireless)
+    for run in re.findall(r"\b[A-Z][a-z']+(?:\s+[A-Z][a-z']+)+", query):
+        parts = [p.lower() for p in run.split() if len(p) >= 3 and p.lower() not in STOP]
+        if len(parts) >= 2 and not all(p[:5] in full for p in parts):
+            return False
     if re.search(r"maps?|chart of|plan of", full) and not re.search(r"maps?", query, re.I):
         return False
     lo, hi = ERA

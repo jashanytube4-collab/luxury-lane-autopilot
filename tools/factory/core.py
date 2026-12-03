@@ -418,13 +418,20 @@ def _sb_len(q) -> float:
 
 
 def _sb_siblings(sbq) -> list:
-    """sb:capone/ledger -> the other themes of the same library (sb:capone/court, ...), skipping folders starting with '_' (_rejected)."""
+    """sb:capone/ledger -> the other themes of the same library (sb:capone/court, ...), skipping folders starting with '_' (_rejected).
+    factory/stock/<lib>/_fallback.txt (one theme per line, in order) limits + orders them: narrow themes (an island prison, a
+    shoot-out) must never stand in for an unrelated sentence (capone QA #7: alphabetical order put 'alcatraz' first -> 12 s of
+    Alcatraz on 'nobody could prove a single cent')."""
     out = []
     for x in sbq:
         lib = x[3:].split("/")[0]
         d = Path("factory/stock") / lib
-        if d.is_dir():
-            out += [f"sb:{lib}/{p.name}" for p in sorted(d.iterdir()) if p.is_dir() and not p.name.startswith("_") and f"sb:{lib}/{p.name}" not in sbq]
+        if not d.is_dir():
+            continue
+        fb = d / "_fallback.txt"
+        names = ([ln.strip() for ln in fb.read_text(encoding="utf-8").splitlines() if ln.strip() and not ln.startswith("#")]
+                 if fb.is_file() else [p.name for p in sorted(d.iterdir()) if p.is_dir()])
+        out += [f"sb:{lib}/{n}" for n in names if not n.startswith("_") and (d / n).is_dir() and f"sb:{lib}/{n}" not in sbq]
     return list(dict.fromkeys(out))
 
 

@@ -19,6 +19,15 @@ def test_siblings_skip_rejected_and_self(tmp_path, monkeypatch):
     assert core._sb_siblings([]) == []
 
 
+def test_siblings_follow_fallback_list(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    for t in ("alcatraz", "city", "court", "ledger"):
+        (tmp_path / "factory/stock/lib" / t).mkdir(parents=True)
+    (tmp_path / "factory/stock/lib/_fallback.txt").write_text("# generic themes only" + chr(10) + "ledger" + chr(10) + "city" + chr(10) + "missing" + chr(10), encoding="utf-8")
+    assert core._sb_siblings(["sb:lib/court"]) == ["sb:lib/ledger", "sb:lib/city"]   # never the narrow 'alcatraz'
+    assert core._sb_siblings(["sb:lib/ledger"]) == ["sb:lib/city"]
+
+
 def test_sb_len_is_median_of_local_clips(tmp_path, monkeypatch):
     monkeypatch.chdir(tmp_path)
     core._SB_LEN.clear()

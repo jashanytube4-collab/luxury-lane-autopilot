@@ -207,6 +207,9 @@ def frame_check(job):
     if not probe(f, "-select_streams", "a:0", "-show_entries", "stream=codec_name", "-of", "csv=p=0"):
         raise RuntimeError("no audio stream")
     d = float(probe(f, "-show_entries", "format=duration", "-of", "csv=p=0"))
+    vd = float(probe(f, "-select_streams", "v:0", "-show_entries", "stream=duration", "-of", "csv=p=0") or d)
+    if vd < d - 1.0:                                   # capone r3 2026-12-03: 522 s of picture under 551 s of voice passed
+        raise RuntimeError(f"picture ends {d - vd:.1f}s before the sound (video {vd:.1f}s, file {d:.1f}s)")
     from PIL import Image, ImageChops, ImageStat
     fr = o / "_frames"
     shutil.rmtree(fr, ignore_errors=True)

@@ -639,6 +639,32 @@ def ass_from_words(all_words, path: Path, prof):
     path.write_text(head + "\n".join(ev), encoding="utf-8")
 
 
+def fit_shots(shots):
+    """Every shot FILE must last exactly its slot, or the picture drifts away from the voice (capone r3 2026-12-03: copied
+    fallback shots + 4.6 s Ken Burns in longer slots -> video 522 s under 551 s of audio, last 28 s without picture).
+    Short files are looped to the slot (a visible repeat, logged as WARN = that theme needs more clips), long ones trimmed."""
+    out, short = [], 0
+    for p, sd in shots:
+        p = Path(p)
+        try:
+            real = dur(p)
+        except Exception:  # noqa: BLE001
+            real = sd
+        if abs(real - sd) > 0.06:
+            fx = p.with_name(p.stem + "_fit.mp4")
+            loop = ["-stream_loop", "-1"] if real < sd else []
+            run([FF, "-y", "-loglevel", "error", *loop, "-i", p, "-t", f"{sd:.3f}", "-r", FPS, "-an", "-c:v", "libx264",
+                 "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-threads", "3", fx])
+            if real < sd:
+                short += 1
+                print(f"WARN shot {p.name} was {real:.2f}s for a {sd:.2f}s slot -> looped to fit (fix: more clips for that theme)")
+            p = fx
+        out.append((p, sd))
+    if short:
+        print(f"WARN {short} shots were too short and had to loop")
+    return out
+
+
 def pick_music(prof):
     lib = sorted((ROOT / "assets" / "music").glob("*.mp3"))
     pref = [m for m in lib if any(k.lower() in m.stem.lower() for k in prof["music"])] or lib
@@ -690,6 +716,7 @@ def build(pack_path, preview=0):
         shots, credits, events = tech.plan_shots(beats, timing, prof, work, pack.get("broll", []))
     else:
         shots, credits, events = plan_shots(beats, timing, prof, work, pack.get("broll", []))
+    shots = fit_shots(shots)
     synth_sfx(events, total, work / "sfx.wav")
     sl = work / "shots" / "list.txt"
     sl.write_text("\n".join(f"file '{Path(p).as_posix()}'" for p, _ in shots))

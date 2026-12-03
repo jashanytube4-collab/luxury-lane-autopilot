@@ -376,7 +376,7 @@ class Picker:
             if not q or q in seen:
                 continue
             seen.add(q)
-            srcs = [s for s in assets.search_clips(q, 4, ctx="*" if loose else " ".join(queries)) if len(self.win.get(s["id"], [])) < (8 if self.reuse else (5 if s["source"] == "local" else 3)) and not self.avoid.search(s["credit"])]
+            srcs = [s for s in assets.search_clips(q, 4, ctx="*" if loose else " ".join(queries)) if len(self.win.get(s["id"], [])) < (8 if self.reuse else (2 if s["source"] == "local" else 3)) and not self.avoid.search(s["credit"])]
             srcs.sort(key=lambda s: len(self.win.get(s["id"], [])))     # unused sources first = more variety
             for s in srcs[:6]:
                 loc = assets.localize(s)

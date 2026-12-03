@@ -159,6 +159,8 @@ def photo_relevant(query: str, item: dict) -> bool:
     # Ekin' commission photo through (capone QA 2026-12-03).
     for run in re.findall(r"\b[A-Z][a-z']+(?:\s+(?:[A-Z]\.|[A-Z][a-z']+))+", query):
         parts = [p.lower() for p in re.findall(r"[A-Za-z']{2,}", run) if p.lower() not in STOP and p.lower() not in NAME_TITLES]
+        if len(parts) >= 2 and "".join(parts) in re.sub(r"[\s_\-]", "", full):     # file names write it joined: 'Eliotness.jpg'
+            continue
         if len(parts) >= 2 and not all(p[:5] in full for p in parts):
             return False
         if len(parts) >= 2 and not re.search(r"\b" + r"[\w']*\W+(?:[\w.']+\W+){0,2}".join(re.escape(p[:5]) for p in parts), full):

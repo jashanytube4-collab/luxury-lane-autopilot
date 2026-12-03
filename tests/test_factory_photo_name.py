@@ -31,3 +31,8 @@ def test_middle_initial_does_not_break_the_name():
     bad = _item("Military Commission, Hon. John A. Bingham, Ohio, Gen. James A. Ekin, Gen. Thomas H. Harris, Judge Joseph Holt")
     assert not A.photo_relevant("Judge James H. Wilkerson", bad)
     assert A.photo_relevant("Frank J. Wilson", _item("Chief of U.S. Secret Service Frank J. Wilson posed at his desk"))
+
+
+def test_joined_file_name_counts():
+    assert A.photo_relevant("Eliot Ness", _item("Eliotness.jpg"))
+    assert not A.photo_relevant("Eliot Ness", _item("Loch Ness monster photo"))

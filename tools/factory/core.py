@@ -43,9 +43,19 @@ def profile(key):
 
 
 # ----------------------------------------------------------------------------- voice
+_LETTERS = ("FBI", "CIA", "IRS", "FDA", "USA", "UK", "UAE", "DNA", "AI", "CEO", "GPS", "TV", "UN", "EU", "MIT", "BBC", "CNN", "NBA", "ISS", "LED", "USB", "NYPD", "LAPD", "WHO", "EPA", "SEC", "ATM", "PhD", "HIV", "MRI", "CPU", "GDP", "IMF", "NFL")
+_LETTER_RE = re.compile(r"(?<![A-Za-z])(" + "|".join(_LETTERS) + r")(s?)(?![A-Za-z])")
+_NAME_FIX = {"Opec": "OPEC", "Nato": "NATO", "Unesco": "UNESCO", "Fifa": "FIFA", "Seti": "SETI", "Cern": "CERN"}   # read as words, not letters
+
+
 def _speakable(text):
+    """Voice text only (subtitles keep the original): letter acronyms are spelled out (F B I, F D A), word acronyms (NASA, NATO, OPEC) read as names."""
     from lane.speech_fix import speakable
-    return speakable(text)
+    t = speakable(text)
+    t = _LETTER_RE.sub(lambda m: " ".join(m.group(1).upper()) + ("'s" if m.group(2) else ""), t)
+    for a, b in _NAME_FIX.items():
+        t = re.sub(r"(?<![A-Za-z])" + a + r"(?![A-Za-z])", b, t)
+    return t
 
 
 def tts_beat(text, prof, out: Path):
@@ -252,7 +262,7 @@ def probe(src):
 def detect_crop(src, start, http):
     """Baked-in black bars (pillarbox/letterbox inside the file) -> 'crop=w:h:x:y' or None."""
     r = subprocess.run([FF, "-hide_banner", *http, "-ss", f"{start:.2f}", "-i", str(src), "-t", "2", "-vf", "cropdetect=30:2:0", "-f", "null", "-"],
-                       capture_output=True, text=True).stderr
+                       capture_output=True, text=True, encoding="utf-8", errors="replace").stderr or ""
     m = re.findall(r"crop=(\d+):(\d+):(\d+):(\d+)", r)
     return tuple(map(int, m[-1])) if m else None
 
@@ -366,7 +376,7 @@ class Picker:
             if not q or q in seen:
                 continue
             seen.add(q)
-            srcs = [s for s in assets.search_clips(q, 4, ctx="*" if loose else " ".join(queries)) if len(self.win.get(s["id"], [])) < (8 if self.reuse else 3) and not self.avoid.search(s["credit"])]
+            srcs = [s for s in assets.search_clips(q, 4, ctx="*" if loose else " ".join(queries)) if len(self.win.get(s["id"], [])) < (8 if self.reuse else (5 if s["source"] == "local" else 3)) and not self.avoid.search(s["credit"])]
             srcs.sort(key=lambda s: len(self.win.get(s["id"], [])))     # unused sources first = more variety
             for s in srcs[:6]:
                 loc = assets.localize(s)
@@ -376,7 +386,7 @@ class Picker:
                 if not w:
                     continue
                 length = ln or s.get("length") or 0
-                if h < 360 or length < d + 0.5:             # skip postage-stamp sources: upscaled mush
+                if h < 360 or length < d + (0.15 if s["source"] == "local" else 0.5):   # skip postage-stamp sources: upscaled mush
                     continue
                 for st in self._windows(s, length, d)[:2]:
                     self.win.setdefault(s["id"], []).append((st, st + d))
@@ -388,6 +398,34 @@ class Picker:
                         self.credits.append(s["credit"])
                         return True
         return False
+
+
+_SB_LEN: dict = {}
+
+
+def _sb_len(q) -> float:
+    """Median length (s) of the local library clips behind sb:<lib>/<theme> queries; 0 when the slot has none."""
+    qs = q if isinstance(q, list) else str(q or "").split("|")
+    ds = []
+    for x in (x.strip() for x in qs):
+        if not x.startswith("sb:"):
+            continue
+        d = Path("factory/stock") / x[3:]
+        if x not in _SB_LEN:
+            _SB_LEN[x] = [probe(str(f.resolve()))[2] or 0.0 for f in sorted(d.glob("*.mp4"))] if d.is_dir() else []
+        ds += [v for v in _SB_LEN[x] if v > 0]
+    return sorted(ds)[len(ds) // 2] if ds else 0.0
+
+
+def _sb_siblings(sbq) -> list:
+    """sb:capone/ledger -> the other themes of the same library (sb:capone/court, ...), skipping folders starting with '_' (_rejected)."""
+    out = []
+    for x in sbq:
+        lib = x[3:].split("/")[0]
+        d = Path("factory/stock") / lib
+        if d.is_dir():
+            out += [f"sb:{lib}/{p.name}" for p in sorted(d.iterdir()) if p.is_dir() and not p.name.startswith("_") and f"sb:{lib}/{p.name}" not in sbq]
+    return list(dict.fromkeys(out))
 
 
 def mood(text):
@@ -405,13 +443,15 @@ def plan_shots(beats, timing, prof, work: Path, broll=()):
     (work / "shots").mkdir(exist_ok=True)
     pk = Picker(prof, work, list(broll) + list(prof.get("broll", [])))
     prev, since_photo, since_flash, photo_t, t = "none", 99, 99, 0.0, 0.0
-    last_q = ""
+    last_q, last_vq = "", []
     credits = []
     total = sum(tm["dur"] for tm in timing)
     for bi, (b, tm) in enumerate(zip(beats, timing)):
         D = tm["dur"]
         vis = b.get("v") or [{"t": "photo", "q": b.get("q", "")}]
         doc_src = next((v for v in vis if v["t"] in ("card", "big", "quote", "list")), None)   # real on-screen words, kept for the document fallback
+        if not prof.get("cards"):                              # owner 2026-12-02: no black text-card screens; footage only (set "cards": true in a profile to bring them back)
+            vis = [v for v in vis if v["t"] not in ("big", "quote", "list", "card")] or [{"t": "photo", "q": b.get("q", "")}]
         if b.get("graphic"):                                   # locally drawn map / timeline / document shot leads the beat
             vis = [{"t": "graphic", "g": b["graphic"]}] + [v for v in vis if v["t"] not in ("big", "quote", "list", "card", "graphic")][:1]
         isc = lambda v: v["t"] in ("big", "quote", "list", "card", "graphic")
@@ -430,6 +470,9 @@ def plan_shots(beats, timing, prof, work: Path, broll=()):
             else:
                 span = rest / nmed
                 k = max(1, int(-(-span // CLIP_MAX)), int(round(span / CHUNK)))
+                med = _sb_len(v.get("q")) if v["t"] == "video" else 0.0
+                if med:                                        # local period clips are often 2-4 s: cut slots to fit them (else they are skipped and the theme runs dry)
+                    k = max(k, int(round(span / min(CHUNK, max(2.2, med - 0.4)))))
                 slots += [(v, span / k)] * k
         for si, (v, sd) in enumerate(slots):
             first = si == 0
@@ -460,6 +503,14 @@ def plan_shots(beats, timing, prof, work: Path, broll=()):
                 q = alts[0]
                 words = q.split()
                 qs = alts + [" ".join(words[:k]) for k in (3, 2) if len(words) > k]
+                # a person's NAME searched as VIDEO finds namesakes (a US Navy missile ship for 'Frank J. Wilson'): photo slots move on the
+                # beat's own footage queries (or the last beat's), never on a name video search
+                bvq = [x.strip() for w in vis if w["t"] == "video" for x in (w["q"] if isinstance(w.get("q"), list) else str(w.get("q") or "").split("|")) if x.strip()]
+                if bvq:
+                    last_vq = bvq
+                vqs = (bvq or last_vq) if v["t"] == "photo" else qs
+                sbq = [x for x in vqs if x.startswith("sb:")]
+                sib = _sb_siblings(sbq)
                 kind = None
                 want_photo = (v["t"] == "photo" and prev != "photo" and since_photo >= 4 and photo_t < 0.18 * max(t, 20) and bi > 0
                               and any(x[0].isupper() for x in words))
@@ -469,10 +520,12 @@ def plan_shots(beats, timing, prof, work: Path, broll=()):
                         used_photos.update((pool[0]["id"], assets._title(pool[0].get("credit", "")))); credits.append(pool[0]["credit"])
                         kenburns(pool[0]["path"], min(sd, 4.6), sp.with_name(sp.stem + "_p.mp4"), prof, bi + si, trans)
                         sp = sp.with_name(sp.stem + "_p.mp4"); kind = "photo"
-                if kind is None and v["t"] != "clip" and pk.clip(qs, sd, sp, trans):
+                if kind is None and v["t"] != "clip" and vqs and pk.clip(vqs, sd, sp, trans):
                     kind = "clip"
                 if kind is None and v["t"] == "clip":
                     cut_clip(v["path"], 0, sd, sp, prof, trans, 1.78); kind = "clip"
+                if kind is None and sib and pk.clip(sib, sd, sp, trans):   # theme ran dry: another theme of the same licensed/period library, not a hold
+                    kind = "clip"
                 if kind is None:
                     if pk.clip(pk.broll, sd, sp, trans):                    # themed b-roll keeps it moving
                         kind = "clip"
@@ -485,10 +538,19 @@ def plan_shots(beats, timing, prof, work: Path, broll=()):
                 if kind is None:                                            # era-safe broll clip again (different window), never a text card
                     pk.reuse = True
                     try:
-                        if pk.clip(pk.broll, sd, sp, trans, loose=True):
+                        if pk.clip(sbq + sib + list(pk.broll), sd, sp, trans, loose=True):   # least-used library clip again, far from its first use
                             kind = "clip"
                     finally:
                         pk.reuse = False
+                if kind is None and not prof.get("cards"):                  # rule 52: never a text/document page; photo again (reuse allowed) or the previous shot's footage
+                    pool = photo_pool(q, 1, set())
+                    if pool:
+                        sp = sp.with_name(sp.stem + "_p.mp4")
+                        kenburns(pool[0]["path"], sd, sp, prof, bi + si + 7, trans); kind = "photo"; credits.append(pool[0]["credit"])
+                    elif shots:
+                        import shutil
+                        shutil.copy(shots[-1][0], sp); kind = "clip"
+                        print("WARN no footage for beat", bi, "- repeated previous shot (fix: more clips)")
                 if kind is None:                                            # channel-style graphic shot (document page, no invented facts)
                     graphics.render(doc_fallback(b["text"], doc_src if doc_src not in vis else None, prof), prof, sd, sp); kind = "graphic"
             if kind in ("clip", "photo") and v.get("q") and not isinstance(v.get("q"), list):

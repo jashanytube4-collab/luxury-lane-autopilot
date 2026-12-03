@@ -434,6 +434,10 @@ def stock_video(query: str, n: int = 4) -> list:
 
 def search_clips(query: str, n: int = 4, sources=("wikimedia_video", "archive", "nasa_video", "stock"), ctx: str = "") -> list:
     """Cached list of cuttable moving-video sources for a query (cheapest relevance first)."""
+    if query.startswith("sb:"):                          # licensed Storyblocks clips downloaded by hand/by Rocky into factory/stock/<theme>/ (laptop render only)
+        d = Path("factory/stock") / query[3:].strip()
+        return [dict(id="sb_" + f.stem, ref=f.stem, url=str(f.resolve()), length=0, credit="", source="local")
+                for f in sorted(d.glob("*.mp4"))] if d.is_dir() else []
     if query.startswith("ia:"):                          # pinned archive.org item picked by hand in the script's broll list (US gov / Prelinger only)
         ident = query[3:].strip()
         f = _ia_files(ident)

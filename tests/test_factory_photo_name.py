@@ -18,3 +18,16 @@ def test_full_name_match_passes():
 
 def test_single_capitalised_word_keeps_old_rule():
     assert A.photo_relevant("Crippen arrest newspaper", _item("Dr Crippen arrested, front page"))
+
+
+def test_short_first_name_counts():
+    # capone QA 2026-12-03: 'Louis Capone' was shown for Al Capone
+    assert not A.photo_relevant("Al Capone", _item("Louis Capone and Emanuel Weiss"))
+    assert A.photo_relevant("Al Capone mugshot 1931", _item("Al Capone in Florida", "Miami Police Department mugshot"))
+
+
+def test_middle_initial_does_not_break_the_name():
+    # capone QA 2026-12-03: the 1865 Lincoln military commission ('Judge Joseph Holt, Gen. James A. Ekin') shown for Judge Wilkerson
+    bad = _item("Military Commission, Hon. John A. Bingham, Ohio, Gen. James A. Ekin, Gen. Thomas H. Harris, Judge Joseph Holt")
+    assert not A.photo_relevant("Judge James H. Wilkerson", bad)
+    assert A.photo_relevant("Frank J. Wilson", _item("Chief of U.S. Secret Service Frank J. Wilson posed at his desk"))

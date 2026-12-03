@@ -154,9 +154,14 @@ def photo_relevant(query: str, item: dict) -> bool:
         return False
     # a person/place NAME in the query (2+ capitalised words in a row, e.g. 'Hawley Harvey Crippen') must be matched in
     # full: one shared word let 'Senator Josh Hawley' stand in for 'Hawley Crippen' (QA 2026-12-03, crippen-wireless)
-    for run in re.findall(r"\b[A-Z][a-z']+(?:\s+[A-Z][a-z']+)+", query):
-        parts = [p.lower() for p in run.split() if len(p) >= 3 and p.lower() not in STOP]
+    # Two-letter first names and middle initials count too, and the name must appear IN ORDER (up to 2 words between): 'Al Capone'
+    # let 'Louis Capone' through and 'Judge James H. Wilkerson' (run broke at 'H.') let the 1865 'Judge Joseph Holt, Gen. James A.
+    # Ekin' commission photo through (capone QA 2026-12-03).
+    for run in re.findall(r"\b[A-Z][a-z']+(?:\s+(?:[A-Z]\.|[A-Z][a-z']+))+", query):
+        parts = [p.lower() for p in re.findall(r"[A-Za-z']{2,}", run) if p.lower() not in STOP and p.lower() not in NAME_TITLES]
         if len(parts) >= 2 and not all(p[:5] in full for p in parts):
+            return False
+        if len(parts) >= 2 and not re.search(r"\b" + r"[\w']*\W+(?:[\w.']+\W+){0,2}".join(re.escape(p[:5]) for p in parts), full):
             return False
     if re.search(r"maps?|chart of|plan of", full) and not re.search(r"maps?", query, re.I):
         return False
@@ -222,6 +227,7 @@ BAD_CLIP = re.compile(r"terra x|zdf|bilderfest|bartholomai|messter|thessaloniki 
 
                       r"gameplay|minecraft|animation test|logo|intro|outro|karaoke|lyrics|\bAI\b generated", re.I)
 STOP = set("the of and a an in on at to for with from by is was were history story true what why how real".split())
+NAME_TITLES = set("judge president chief agent senator general gen dr mr mrs sir king queen prince princess saint st captain detective special lord lady officer sheriff governor mayor".split())
 
 
 def _kw(q, k=4):

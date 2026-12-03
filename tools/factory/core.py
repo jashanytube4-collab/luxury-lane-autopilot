@@ -243,8 +243,14 @@ def still(png, d, out: Path, prof, trans=None):
 
 
 def probe(src):
-    """(w, h, duration) of a clip source, cached by url."""
-    f = assets.CACHE / ("pr_" + hashlib.md5(src.encode()).hexdigest()[:12] + ".json")
+    """(w, h, duration) of a clip source, cached by url. A local file's key also holds its size + mtime: capone QA #9 - 11 library
+    clips re-cut IN PLACE from 320x240 to 640x480 kept their stale cached 320x240 probe, so the Picker still skipped them as low-res."""
+    key = src
+    lp = Path(src)
+    if "://" not in src and lp.is_file():
+        st = lp.stat()
+        key = f"{src}|{st.st_size}|{int(st.st_mtime)}"
+    f = assets.CACHE / ("pr_" + hashlib.md5(key.encode()).hexdigest()[:12] + ".json")
     if f.exists():
         return tuple(json.loads(f.read_text()))
     try:

@@ -330,6 +330,13 @@ def _face_det():
     return _FACE[0]
 
 
+def needs_face_check(src) -> bool:
+    """frame_ok (talking-head filter) is for searched web footage. Local factory/stock libraries are hand-vetted, every clip looked at:
+    capone QA #15 (2026-12-04) - the face rule threw out 6/20 period courtroom clips (judge at the bench, witness stand) and all
+    4 prison clips, so judge/jury/prison lines fell back to Chicago street film."""
+    return (src or {}).get("source") != "local"
+
+
 def frame_ok(path):
     """Frame-level reject: talking-head / interview look = a large face (>=15% of frame height) in >=2 of 4 sampled frames (YuNet via OpenCV)."""
     try:
@@ -400,7 +407,7 @@ class Picker:
                         cut_clip(loc, st, d, out, self.prof, trans, w / max(h, 1))
                     except RuntimeError as e:
                         print("cut failed", s["id"], str(e)[-120:]); break
-                    if shot_ok(out) and frame_ok(out):
+                    if shot_ok(out) and (not needs_face_check(s) or frame_ok(out)):
                         self.credits.append(s["credit"])
                         return True
         return False

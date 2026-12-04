@@ -36,3 +36,10 @@ def test_sb_len_is_median_of_local_clips(tmp_path, monkeypatch):
     assert 2.5 < core._sb_len(["sb:lib/court"]) < 3.5
     assert core._sb_len("a normal search") == 0.0
     core._SB_LEN.clear()
+
+
+def test_local_library_clips_skip_face_filter():
+    assert core.needs_face_check({"source": "local", "id": "sb_pd1934_judge_bench"}) is False   # vetted period film: judge's face is the point
+    assert core.needs_face_check({"source": "archive", "id": "x"}) is True
+    assert core.needs_face_check({"source": "pexels"}) is True
+    assert core.needs_face_check(None) is True

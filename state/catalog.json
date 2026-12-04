@@ -3746,7 +3746,11 @@
  },
  "hamdan bin mohammed attends dubai majlis as government and business leaders align on next phase of growth": {
   "fails": 1,
-  "no_video_until": "2026-12-04"
+  "last_short": "2026-12-04",
+  "no_video_until": "2026-12-04",
+  "photo_short": true,
+  "shorts_made": 1,
+  "shot_ranges": []
  },
  "hamdan bin mohammed attends dubai metaverse assembly at the museum of the future": {
   "last_short": "2026-11-21",
@@ -13956,7 +13960,7 @@
   "shot_ranges": []
  },
  "hamdan bin mohammed reviews new metro train design rail inspection initiatives and blue line progress": {
-  "no_video_until": "2026-12-04",
+  "no_video_until": "2026-12-07",
   "video_exhausted": true
  },
  "hamdan bin mohammed reviews newly completed air taxi station near dubai international airport the first facility of its kind in the world": {
@@ -21665,6 +21669,7 @@
   "last_short": "2026-12-01",
   "montage_exhausted": true,
   "montage_used": 3,
+  "no_hamdan": true,
   "remix_exhausted": true,
   "remix_ranges": [
    [
@@ -21679,6 +21684,7 @@
     119.88
    ]
   ],
+  "video_exhausted": true,
   "video_len": 166
  },
  "official film 26laBLS02aE official footage of sheikh hamdan": {
@@ -21988,6 +21994,7 @@
  "official film DP6JQvdlJyU 40": {
   "last_short": "2026-12-01",
   "montage_used": 4,
+  "no_hamdan": true,
   "remix_exhausted": true,
   "remix_ranges": [
    [
@@ -22002,6 +22009,7 @@
     41.2
    ]
   ],
+  "video_exhausted": true,
   "video_len": 61
  },
  "official film EoswAtT6xc0 flydubai attack: 'highest degree of courage!' uae crown prin": {
@@ -22230,6 +22238,7 @@
   "last_short": "2026-12-01",
   "montage_exhausted": true,
   "montage_used": 3,
+  "no_hamdan": true,
   "remix_exhausted": true,
   "remix_ranges": [
    [
@@ -22244,6 +22253,7 @@
     21.646666666666665
    ]
   ],
+  "video_exhausted": true,
   "video_len": 60
  },
  "official film LZxSDl8DsGM hamdan bin mohammed leads first dubai run on sheikh zayed ro": {
@@ -22703,6 +22713,7 @@
   "last_short": "2026-12-01",
   "montage_exhausted": true,
   "montage_used": 2,
+  "no_hamdan": true,
   "remix_exhausted": true,
   "remix_ranges": [
    [
@@ -22711,6 +22722,7 @@
    ]
   ],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 60
  },
  "official film dfX6B6H5P1o dubai crown prince takes twins on beautiful bike ride throug": {
@@ -23001,6 +23013,7 @@
  "official film mIA1bDzd2xU dubai crown prince in india: modi meets hamdan, says ‘specia": {
   "last_short": "2026-12-01",
   "montage_used": 2,
+  "no_hamdan": true,
   "remix_exhausted": true,
   "remix_ranges": [
    [
@@ -23009,6 +23022,7 @@
    ]
   ],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 99
  },
  "official film nFMUNjItImM official footage of sheikh hamdan": {
@@ -23137,6 +23151,7 @@
   "last_short": "2026-12-01",
   "montage_exhausted": true,
   "montage_used": 2,
+  "no_hamdan": true,
   "remix_exhausted": true,
   "remix_ranges": [
    [
@@ -23145,6 +23160,7 @@
    ]
   ],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 115
  },
  "official film vhuB7ER8eHs under the directives of hamdan bin mohammed ..dubai launches": {
@@ -23399,6 +23415,7 @@
   "last_short": "2026-12-01",
   "montage_exhausted": true,
   "montage_used": 3,
+  "no_hamdan": true,
   "remix_exhausted": true,
   "remix_ranges": [
    [
@@ -23413,6 +23430,7 @@
     107.49884999999999
    ]
   ],
+  "video_exhausted": true,
   "video_len": 143
  },
  "on behalf of the uae president hamdan bin mohammed attends azerbaijan s victory day celebrations": {

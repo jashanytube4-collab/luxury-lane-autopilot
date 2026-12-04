@@ -1,0 +1,492 @@
+# Story 10 'recruits' (keepbusy 2026-12-03): Prince Hamdan shares iftar with National Service recruits (Sweihan), watches
+# Built by work/s10/build.py - edit there, not here.
+id: recruits
+title: Fazza Sat Down to Eat With Young Recruits — Then Their Families Saw This
+thumbnail:
+  text: HE ATE WITH THEM
+  tag: FAZZA x RECRUITS
+  scene: clip:un-ft-7@1.9
+  scene_crop:
+  - 0.0
+  - 0.0
+  - 0.6
+  - 0.6
+mood: epic
+commons: false
+footage: .
+ready: true
+stock_min: 0.2
+stock_min_reason: 'r12 2026-12-03: the generic recruit lines (service length, women volunteers, life in the camps) now show REAL Emirati National Service recruits from Emirates TV reports instead of foreign-looking
+  stock; Storyblocks has no local military training footage.'
+description: Prince Hamdan, Crown Prince of Dubai and the UAE's Minister of Defence, shared iftar with National Service recruits at the Sweihan Training Centre, watched the 22nd cohort show their skills
+  at Seih Hafeer while their families looked on, and met the young inventors of the Al Nokhba programme at Emirates Towers. Built from official videos of Emirates News Agency WAM, the Dubai Media Office,
+  the UAE Ministry of Defence, Emirates TV and Sharjah24, and WAM / Dubai Media Office reports. Stock footage is for atmosphere only and does not show the people named.
+tags:
+- Sheikh Hamdan
+- Fazza
+- Crown Prince of Dubai
+- Prince Hamdan
+- UAE National Service
+- National Service recruits
+- Minister of Defence UAE
+- Ramadan iftar
+- Al Nokhba
+- Emirati youth
+- UAE armed forces
+- Dubai
+sections:
+- beats:
+  - say: Why does the Crown Prince of Dubai, who is also the Minister of Defence of the whole country, keep making time for young recruits? Hold on to that question, because the answer is waiting at the
+      end.
+    show:
+    - clip:un-sk2-29
+    - clip:un-sk2-28
+    - clip:un-sk2-9
+    - clip:un-sk2-27
+    - clip:un-ft-7
+    sfx: impact
+  - say: One night, he could have eaten anywhere.
+    show:
+    - clip:un-ft-9
+    - clip:un-sj-6
+  - say: But Prince Hamdan walked into a training camp, and sat down to eat with young recruits.
+    show:
+    - clip:un-ft-1
+    - clip:un-sj-2
+    - clip:un-ft-15
+  - say: Months later, he stood in the desert to watch them prove what they had learned, while their families watched too.
+    show:
+    - clip:un-sk2-15
+    - clip:un-sk2-20
+    - clip:un-sk2-13
+    sfx: whoosh
+  - say: And in the city, he met the very best of them. Most people never see this side of Fazza.
+    show:
+    - clip:un-ft-18
+    - clip:un-ft-19
+    - clip:un-sk2-7
+    fx: flash
+  - say: This is a story about a generation of young Emiratis, students and soldiers, and a promise he keeps making to them.
+    show:
+    - clip:un-fp-1
+    - sb-352750436
+    - clip:un-em-14
+  - say: And at the end, you will hear a number about these young people that most university students can only dream of.
+    show:
+    - clip:un-em-21
+    - sb-347365958
+    sfx: impact
+  - say: To understand this story, you need to know one thing about the UAE.
+    show:
+    - clip:un-ft-4
+    - clip:un-em-6
+  - say: Every young Emirati man between eighteen and thirty is called to serve his country in uniform.
+    show:
+    - sb-353525690
+    - sb-2957104
+  - say: It lasts eleven months for high school graduates, and three years for those without a diploma.
+    show:
+    - clip:un-em-2
+    - clip:un-em-17
+    - clip:un-em-24
+    fx: flash
+  - say: Emirati women can volunteer too, and many of them do.
+    show:
+    - clip:un-ew-9
+    - clip:un-ew-10
+    sfx: impact
+  - say: They leave home, and they learn discipline, fitness and teamwork.
+    show:
+    - clip:un-ft-13
+    - clip:un-ft-8
+  - say: He is the country's Minister of Defence. These young soldiers are his responsibility.
+    show:
+    - sb-353526753
+    - clip:un-em-39
+  - say: And he takes one symbol very seriously. The flag.
+    show:
+    - sb-354131264
+  - say: At the Dubai Police Academy, Prince Hamdan raised the flag and saluted as it went up.
+    show:
+    - clip:un-fp-2
+    - clip:un-fp-3
+    - clip:un-fp-4
+  - say: For him, the flag is a symbol of unity.
+    show:
+    - sb-351847642
+    sfx: whoosh
+  - say: Seven emirates. One flag. And national service is where young men from every emirate stand under it together.
+    show:
+    - clip:un-fd-38
+    - clip:un-fd-9
+    - clip:un-fd-34
+    - clip:un-em-29
+    fx: flash
+  - say: But the moment that surprised people most did not happen on a parade ground.
+    show:
+    - clip:un-fd-37
+    - clip:un-fd-35
+  - say: It happened at a dinner table.
+    show:
+    - clip:un-ft-24
+  - say: It was the Holy Month of Ramadan.
+    show:
+    - sb-354987983
+  - say: All day, the recruits at the Sweihan Training Centre in Abu Dhabi had been fasting.
+    show:
+    - clip:un-em-7
+    - sb-354861428
+    sfx: impact
+  - say: When the sun went down, it was time for iftar, the meal that breaks the fast.
+    show:
+    - sb-11100814
+    - clip:un-sj-3
+    - clip:un-em-20
+  - say: And that evening, they had a guest.
+    show:
+    - clip:un-ft-10
+    - sb-4454456
+    fx: flash
+  - say: Rows of young men in uniform waited at long tables for the call to break the fast.
+    show:
+    - clip:un-ft-12
+    - sb-11110485
+  - say: Then Fazza sat down and ate with them.
+    show:
+    - clip:un-ft-20
+    - clip:un-ft-21
+    sfx: impact
+  - say: Imagine being far from home, in a desert training camp at sunset, and the Crown Prince of Dubai is eating at your table.
+    show:
+    - clip:un-sj-7
+    - sb-354568394
+    - clip:un-em-34
+  - say: Imagine calling your family that night.
+    show:
+    - clip:un-ft-14
+  - say: Prince Hamdan praised the recruits for their discipline and dedication, and called national service a central part of the country's defence, and wished them success.
+    show:
+    - clip:un-ft-2
+    - clip:un-ft-11
+    - clip:un-ft-3
+    - clip:un-em-37
+    - clip:un-ft-23
+  - say: There was prayer together, and later, the young men gathered in a big circle around a fire.
+    show:
+    - sb-5888016
+    - sb-349264950
+    sfx: impact
+    fx: flash
+  - say: No speech on a stage. No red carpet. Just a meal, shared.
+    show:
+    - clip:un-em-28
+    - sb-352848842
+  - say: After that sunset, the real test was still ahead.
+    show:
+    - sb-354569024
+- beats:
+  - say: At the end of their training, the twenty-second group of National Service recruits had to show what they had learned.
+    show:
+    - clip:un-sk-14
+    - clip:un-sk-13
+    - clip:un-ep-17
+  - say: The place was the Seih Hafeer training centre.
+    show:
+    - clip:un-g2-32
+    - clip:un-ep-2
+    sfx: impact
+  - say: The families of the recruits were there too, watching the young people they had said goodbye to.
+    show:
+    - clip:un-md-4
+    - clip:un-sk-19
+    - clip:un-md-14
+  - say: Prince Hamdan came as Minister of Defence.
+    show:
+    - clip:un-sk-9
+    - clip:un-md-23
+    fx: flash
+  - say: It began with the national anthem.
+    show:
+    - clip:un-g2-24
+  - say: Then the desert came alive.
+    show:
+    - sb-352154212
+  - say: Snipers in grass suits, helicopters, explosions.
+    show:
+    - clip:un-md-21
+    - clip:un-g2-20
+  - say: Soldiers clearing rooms, and moving as one team.
+    show:
+    - sb-352153879
+  - say: Parachutes opened in the sky. Prince Hamdan watched through binoculars.
+    show:
+    - clip:un-md-28
+    - clip:un-md-1
+    sfx: whoosh
+  - say: At one point, he took out his phone and filmed the show himself, just like the proud families.
+    show:
+    - clip:un-md-10
+    - clip:un-md-19
+    - clip:un-g2-22
+  - say: He walked over to the snipers.
+    show:
+    - clip:un-sk-4
+  - say: In the desert camps, their training mixes classroom lessons, hard drills, fitness, martial arts and discipline.
+    show:
+    - clip:un-g2-9
+    - clip:un-ep-6
+    - sb-11072222
+    - clip:un-ep-4
+  - say: Afterwards, Prince Hamdan praised the physical and tactical readiness the recruits had shown, and said it clearly showed the skills they had gained.
+    show:
+    - clip:un-sk-11
+    - clip:un-sk-10
+    - clip:un-g2-6
+    fx: flash
+  - say: Then the recruits marched on parade, as their families cheered and filmed.
+    show:
+    - clip:un-g2-14
+    - clip:un-g2-8
+    sfx: impact
+  - say: Fazza stood for a photo with the officers who had trained them.
+    show:
+    - clip:un-md-2
+    - clip:un-md-31
+  - say: And this was not the first time he had come to see them finish.
+    show:
+    - clip:un-md-27
+    - clip:un-gr-23
+  - say: Remember the question from the very start? Why does he keep coming back for them?
+    show:
+    - clip:un-sk-18
+    - clip:un-gr-8
+  - say: At an earlier graduation, another group of recruits was waiting for him at the same Seih Hafeer centre.
+    show:
+    - clip:un-g2-38
+    - clip:un-gr-15
+    - clip:un-gr-16
+    sfx: impact
+    fx: flash
+  - say: The flags were up along the desert road as the guests arrived.
+    show:
+    - clip:un-sk-6
+    - clip:un-gr-7
+  - say: He sat with the country's top commanders, including the Chief of Staff of the Armed Forces.
+    show:
+    - clip:un-gr-14
+    - clip:un-g2-18
+  - say: A Black Hawk came in low.
+    show:
+    - clip:un-gr-5
+    - clip:un-gr-4
+  - say: Snipers, almost invisible against the desert, showed how precisely they could hit their targets.
+    show:
+    - clip:un-gr-2
+    - clip:un-gr-10
+    - clip:un-gr-12
+    sfx: impact
+  - say: Then came the drill that made everyone watch closely.
+    show:
+    - clip:un-md-12
+    - clip:un-gr-20
+  - say: A convoy carrying a VIP comes under attack.
+    show:
+    - clip:un-g2-27
+    - clip:un-gr-18
+    - clip:un-gr-19
+  - say: The recruits had to show how to shield an important person in an attack, and get him out alive.
+    show:
+    - clip:un-gr-22
+    - clip:un-gr-24
+    - clip:un-g2-25
+    - clip:un-gr-25
+    fx: flash
+  - say: Every move had to be perfect, because in real life, there is no second chance.
+    show:
+    - clip:un-md-9
+    - clip:un-gr-9
+    sfx: impact
+  - say: Prince Hamdan watched every second of it. Then the graduates stood in perfect lines across the parade ground.
+    show:
+    - clip:un-gr-17
+    - clip:un-gr-27
+    - clip:un-gr-28
+  - say: And Prince Hamdan reviewed the parade standing up in an open military vehicle, passing in front of the ranks.
+    show:
+    - clip:un-gr-26
+    - clip:un-gr-29
+    - clip:un-gr-30
+  - say: He congratulated the graduates on finishing their training.
+    show:
+    - clip:un-gr-31
+    - clip:un-g2-35
+    sfx: whoosh
+  - say: He said the country needs a strong military to protect the nation and everything it has achieved.
+    show:
+    - clip:un-gr-21
+    - clip:un-sk-5
+    - clip:un-md-25
+    fx: flash
+  - say: And he said this about the young men in front of him.
+    show:
+    - clip:un-g2-36
+    - clip:un-ep-8
+  - say: As they become the guardians of this nation, these graduates assume a pivotal role in the country's continuous development journey.
+    show:
+    - clip:un-g2-28
+    - clip:un-g2-10
+    - clip:un-sk-23
+  - say: Guardians of this nation. Not just soldiers.
+    show:
+    - clip:un-gr-13
+    - clip:un-ep-22
+    sfx: whoosh
+  - say: He asked them to hold on to the values of loyalty and belonging.
+    show:
+    - clip:un-g2-33
+    - clip:un-sk-8
+  - say: But there was a smaller group of recruits he had also made time to meet in person.
+    show:
+    - clip:un-md-11
+    - clip:un-g2-37
+  - say: And what they had built is the most surprising part of this story.
+    show:
+    - clip:un-md-6
+    - clip:un-sk-21
+    fx: flash
+  - say: And remember that number I promised you? It belongs to them.
+    show:
+    - clip:un-md-24
+    - clip:un-g2-13
+  - say: Inside national service is a special programme called Al Nokhba. In Arabic, it means the elite.
+    show:
+    - clip:un-sk-12
+    - clip:un-g2-34
+    - clip:un-sk-1
+    sfx: impact
+  - say: Here, the best recruits do not only train their bodies. They train their minds.
+    show:
+    - clip:un-g2-31
+    - sb-347457118
+  - say: It is run by the National Service and Reserve Authority, together with the Dubai Future Foundation and Khalifa University.
+    show:
+    - clip:un-g2-5
+    - clip:un-gr-6
+    - sb-354565636
+  - say: They work on aviation, robotics, data science, space, biotechnology and even nuclear energy.
+    show:
+    - sb-347172044
+    - clip:un-md-18
+    - sb-353926275
+  - say: They learn coding, and they design and build their own machines.
+    show:
+    - sb-358132333
+    sfx: impact
+    fx: flash
+  - say: Prince Hamdan met more than one hundred of them at Emirates Towers in Dubai.
+    show:
+    - clip:un-nk-6
+    - clip:un-nk-4
+  - say: And the recruits showed Fazza what they had made.
+    show:
+    - clip:un-nk-7
+  - say: A robot called SARIM, built to cross rough desert ground.
+    show:
+    - clip:un-nk-8
+    - clip:un-nk-2
+  - say: A smart platform that watches boats along the coast and can spot suspicious movement.
+    show:
+    - sb-352648717
+    - sb-355190407
+  - say: A cooling system to keep greenhouses growing in the UAE's heat.
+    show:
+    - clip:un-md-16
+    - sb-2799272
+    - sb-4057408
+    sfx: whoosh
+  - say: Fire-resistant materials made from natural fibres.
+    show:
+    - clip:un-g2-4
+    - sb-355303147
+  - say: A satellite project.
+    show:
+    - clip:un-sk-7
+  - say: And a ventilator, a breathing machine built right here in the UAE to help hospitals in an emergency.
+    show:
+    - clip:un-md-5
+    - sb-354580717
+    fx: flash
+  - say: Now here is the number I promised you.
+    show:
+    - clip:un-sk-16
+  - say: More than two hundred recruits have graduated from Al Nokhba, in fourteen groups.
+    show:
+    - clip:un-nk-5
+    - clip:un-md-26
+  - say: And every single one of them found a job within months of finishing.
+    show:
+    - clip:un-nk-3
+    - clip:un-md-22
+    sfx: whoosh
+  - say: One hundred percent.
+    show:
+    - clip:un-sk-20
+  - say: 'Prince Hamdan told them: Our wise leadership has always prioritised investing in minds before resources.'
+    show:
+    - clip:un-g2-29
+    - clip:un-md-30
+    - clip:un-g2-23
+  - say: He called people the country's most lasting strategic asset.
+    show:
+    - clip:un-sk-2
+    - clip:un-nk-12
+  - say: And he said that giving young Emiratis future skills is a cornerstone of an economy built on knowledge.
+    show:
+    - clip:un-sk-17
+    - clip:un-md-29
+    - clip:un-sk-22
+    fx: flash
+  - say: So why does the Crown Prince keep showing up for these young people?
+    show:
+    - clip:un-nk-1
+    - clip:un-ep-18
+    sfx: impact
+  - say: At a dinner table in Ramadan. In the desert, beside their families. On a parade ground. And in a room full of young inventors.
+    show:
+    - sb-347053933
+    - clip:un-md-8
+    - clip:un-g2-15
+  - say: Here is the answer. For Fazza, national service is not only about soldiers. It is where the country finds its next engineers, pilots, scientists and machine builders.
+    show:
+    - clip:un-nk-13
+    - clip:un-ep-14
+    - clip:un-ep-15
+    - sb-9683800
+    - clip:un-ep-11
+    - sb-349023243
+  - say: Oil can run out. But a generation that knows how to build machines and towers will not.
+    show:
+    - sb-1112801
+    - clip:un-ew-3
+    - sb-347563680
+    sfx: whoosh
+    fx: flash
+  - say: The seven emirates came together under one flag. Now a new generation has to keep building it.
+    show:
+    - sb-348797750
+    - clip:un-ew-22
+    - sb-349101527
+  - say: Today, his grandson sits at the table with the young people who protect that flag.
+    show:
+    - clip:un-nk-10
+    - clip:un-gr-11
+  - say: Most people only see the luxury towers of Dubai. But this is the side of Fazza that rarely goes viral.
+    show:
+    - clip:un-nk-14
+    - sb-11019421
+  - say: Would you serve your country if you were asked? Share your answer below, and hit subscribe for the next Fazza story.
+    show:
+    - clip:un-md-20
+    - clip:un-md-17
+    - clip:un-g2-16
+    sfx: whoosh

@@ -15299,7 +15299,7 @@ sb-347446633:
   text_graphic: false
 sb-347457118:
   arab_people: true
-  desc: 'Stock: Arab student learns on a laptop'
+  desc: 'Stock: a young Arab student trains his mind, learning on a laptop'
   people: true
   tags:
   - computer
@@ -18792,13 +18792,14 @@ sb-354540780:
   text_graphic: false
 sb-354565636:
   arab_people: null
-  desc: The Museum of the Future in Dubai
+  desc: 'Stock: the Museum of the Future in Dubai (Dubai Future Foundation) with the Emirates Towers behind it'
   people: false
   tags:
+  - building
+  - city
+  - dubai
   - museum
   - route
-  - dubai
-  - city
   - start
   text_graphic: false
 sb-354565921:
@@ -18896,7 +18897,7 @@ sb-354569647:
   - train
 sb-354571730:
   arab_people: null
-  desc: The Dubai skyline at sunset with the Burj Khalifa standing tall against an orange sky.
+  desc: 'Stock: the luxury towers of Dubai and the Burj Khalifa at sunset'
   people: false
   tags:
   - buildings
@@ -19107,7 +19108,7 @@ sb-354775394:
   text_graphic: false
 sb-354776114:
   arab_people: null
-  desc: A night view of the Dubai skyline featuring illuminated skyscrapers and a construction crane.
+  desc: 'Stock: the towers of Dubai Marina lit up at night (time-lapse)'
   people: false
   tags:
   - building
@@ -19310,7 +19311,7 @@ sb-354985879:
   text_graphic: false
 sb-354987983:
   arab_people: null
-  desc: A night view of the Sheikh Zayed Grand Mosque courtyard with its illuminated arches and domes reflecting on the polished marble floor.
+  desc: 'Stock: the Sheikh Zayed Grand Mosque lit up at night, arches and domes glowing (a night in the Holy Month of Ramadan)'
   people: false
   tags:
   - arches
@@ -23419,7 +23420,7 @@ sb-355294128:
   - world
 sb-11019421:
   arab_people: null
-  desc: 'Stock: aerial view of Burj Khalifa and Dubai towers'
+  desc: 'Stock: aerial view of the Burj Khalifa and the luxury towers of Dubai'
   people: false
   tags:
   - city
@@ -26619,7 +26620,7 @@ sb-348535019:
   - uae
 sb-352325754:
   arab_people: null
-  desc: 'Stock: the UAE flag on a pole at night'
+  desc: 'Stock: the UAE flag on a pole waving at night'
   people: false
   tags:
   - flag
@@ -31371,7 +31372,7 @@ sb-354438724:
   faces: false
 sb-358132333:
   arab_people: null
-  desc: 'Stock: hands type code on a laptop, seen from above (no face)'
+  desc: 'Stock: hands type computer code on a laptop (coding), seen from above (no face)'
   people: true
   tags:
   - computer
@@ -31974,3 +31975,2545 @@ sb-348724581:
   - city
   - phone
   - talk
+clip:un-ft-7:
+  arab_people: true
+  desc: Prince Hamdan at the Iftar with National Service recruits, Sweihan Training Centre (WAM)
+  hamdan: 0.85
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+clip:un-sk-6:
+  arab_people: true
+  desc: Prince Hamdan at the National Service recruits skills displays, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-ft-9:
+  arab_people: true
+  desc: Prince Hamdan at the Iftar with National Service recruits, Sweihan Training Centre (WAM)
+  hamdan: 0.85
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+clip:un-ft-1:
+  arab_people: true
+  desc: Prince Hamdan at the Iftar with National Service recruits, Sweihan Training Centre (WAM)
+  hamdan: 0.85
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+clip:un-ft-15:
+  arab_people: true
+  desc: Prince Hamdan at the Iftar with National Service recruits, Sweihan Training Centre (WAM)
+  hamdan: 0.85
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+clip:un-ft-17:
+  arab_people: true
+  desc: Prince Hamdan at the Iftar with National Service recruits, Sweihan Training Centre (WAM)
+  hamdan: 0.85
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+clip:un-ft-18:
+  arab_people: true
+  desc: Prince Hamdan at the Iftar with National Service recruits, Sweihan Training Centre (WAM)
+  hamdan: 0.85
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+clip:un-sk-19:
+  arab_people: true
+  desc: Prince Hamdan at the National Service recruits skills displays, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-ft-19:
+  arab_people: true
+  desc: Prince Hamdan at the Iftar with National Service recruits, Sweihan Training Centre (WAM)
+  hamdan: 0.85
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+clip:un-ft-16:
+  arab_people: true
+  desc: Prince Hamdan at the Iftar with National Service recruits, Sweihan Training Centre (WAM)
+  hamdan: 0.85
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+clip:un-fp-1:
+  arab_people: true
+  desc: Prince Hamdan at the Flag raising at the Dubai Police Academy
+  hamdan: 0.85
+  people: true
+  tags:
+  - flag
+  - military
+  - soldiers
+  - uniform
+clip:un-ft-2:
+  arab_people: true
+  desc: Scene at the Iftar with National Service recruits, Sweihan Training Centre (WAM)
+  hamdan: 0.0
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+clip:un-ft-13:
+  arab_people: true
+  desc: Scene at the Iftar with National Service recruits, Sweihan Training Centre (WAM)
+  hamdan: 0.0
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+clip:un-ft-4:
+  arab_people: true
+  desc: Scene at the Iftar with National Service recruits, Sweihan Training Centre (WAM)
+  hamdan: 0.0
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+clip:un-fd-36:
+  arab_people: true
+  desc: Scene at the Flag Day at Al Shindagha (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - building
+  - flag
+  - people
+clip:un-ft-24:
+  arab_people: true
+  desc: Scene at the Iftar with National Service recruits, Sweihan Training Centre (WAM)
+  hamdan: 0.0
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+clip:un-fp-2:
+  arab_people: true
+  desc: Prince Hamdan at the Flag raising at the Dubai Police Academy
+  hamdan: 0.85
+  people: true
+  tags:
+  - flag
+  - military
+  - soldiers
+  - uniform
+clip:un-fp-3:
+  arab_people: true
+  desc: Scene at the Flag raising at the Dubai Police Academy
+  hamdan: 0.0
+  people: true
+  tags:
+  - flag
+  - military
+  - soldiers
+  - uniform
+clip:un-fp-4:
+  arab_people: true
+  desc: Scene at the Flag raising at the Dubai Police Academy
+  hamdan: 0.0
+  people: true
+  tags:
+  - flag
+  - military
+  - soldiers
+  - uniform
+clip:un-fd-38:
+  arab_people: true
+  desc: Scene at the Flag Day at Al Shindagha (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - building
+  - flag
+  - people
+clip:un-fd-9:
+  arab_people: true
+  desc: Scene at the Flag Day at Al Shindagha (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - building
+  - flag
+  - people
+clip:un-fd-34:
+  arab_people: true
+  desc: Scene at the Flag Day at Al Shindagha (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - building
+  - flag
+  - people
+clip:un-fd-37:
+  arab_people: true
+  desc: Scene at the Flag Day at Al Shindagha (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - building
+  - flag
+  - people
+clip:un-fd-35:
+  arab_people: true
+  desc: Scene at the Flag Day at Al Shindagha (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - building
+  - flag
+  - people
+clip:un-ft-3:
+  arab_people: true
+  desc: Scene at the Iftar with National Service recruits, Sweihan Training Centre (WAM)
+  hamdan: 0.0
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+clip:un-fd-19:
+  arab_people: true
+  desc: Scene at the Flag Day at Al Shindagha (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - building
+  - flag
+  - people
+clip:un-ft-10:
+  arab_people: true
+  desc: Scene at the Iftar with National Service recruits, Sweihan Training Centre (WAM)
+  hamdan: 0.0
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+clip:un-ft-12:
+  arab_people: true
+  desc: Scene at the Iftar with National Service recruits, Sweihan Training Centre (WAM)
+  hamdan: 0.0
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+clip:un-ft-20:
+  arab_people: true
+  desc: Prince Hamdan at the Iftar with National Service recruits, Sweihan Training Centre (WAM)
+  hamdan: 0.85
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+clip:un-ft-21:
+  arab_people: true
+  desc: Prince Hamdan at the Iftar with National Service recruits, Sweihan Training Centre (WAM)
+  hamdan: 0.85
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+clip:un-ft-14:
+  arab_people: true
+  desc: Scene at the Iftar with National Service recruits, Sweihan Training Centre (WAM)
+  hamdan: 0.0
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+clip:un-ft-11:
+  arab_people: true
+  desc: Prince Hamdan at the Iftar with National Service recruits, Sweihan Training Centre (WAM)
+  hamdan: 0.85
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+clip:un-ft-22:
+  arab_people: true
+  desc: Scene at the Iftar with National Service recruits, Sweihan Training Centre (WAM)
+  hamdan: 0.0
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+clip:un-ft-23:
+  arab_people: true
+  desc: Scene at the Iftar with National Service recruits, Sweihan Training Centre (WAM)
+  hamdan: 0.0
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+clip:un-ft-8:
+  arab_people: true
+  desc: Scene at the Iftar with National Service recruits, Sweihan Training Centre (WAM)
+  hamdan: 0.0
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+clip:un-md-24:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays (Ministry of Defence)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-sk-17:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-md-16:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays (Ministry of Defence)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-md-7:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays (Ministry of Defence)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-md-4:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays (Ministry of Defence)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-md-14:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays (Ministry of Defence)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-md-23:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays (Ministry of Defence)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-sk-9:
+  arab_people: true
+  desc: Prince Hamdan at the National Service recruits skills displays, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-md-18:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays (Ministry of Defence)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-sk-20:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-nk-10:
+  arab_people: true
+  desc: Prince Hamdan at the Al Nokhba programme meeting, Emirates Towers (WAM)
+  hamdan: 0.85
+  people: true
+  tags:
+  - meeting
+  - people
+  - screen
+  - young
+clip:un-md-21:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays (Ministry of Defence)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-sk-2:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-md-28:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays (Ministry of Defence)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-md-1:
+  arab_people: true
+  desc: Prince Hamdan at the National Service recruits skills displays (Ministry of Defence)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-md-27:
+  arab_people: true
+  desc: Prince Hamdan at the National Service recruits skills displays (Ministry of Defence)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-md-10:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays (Ministry of Defence)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-md-19:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays (Ministry of Defence)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-sk-4:
+  arab_people: true
+  desc: Prince Hamdan at the National Service recruits skills displays, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-nk-3:
+  arab_people: true
+  desc: Scene at the Al Nokhba programme meeting, Emirates Towers (WAM)
+  hamdan: 0.0
+  people: true
+  tags:
+  - meeting
+  - people
+  - screen
+  - young
+clip:un-sk-10:
+  arab_people: true
+  desc: Prince Hamdan at the National Service recruits skills displays, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-md-5:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays (Ministry of Defence)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-sk-1:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-md-6:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays (Ministry of Defence)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-md-31:
+  arab_people: true
+  desc: Prince Hamdan at the National Service recruits skills displays (Ministry of Defence)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-nk-14:
+  arab_people: true
+  desc: Prince Hamdan at the Al Nokhba programme meeting, Emirates Towers (WAM)
+  hamdan: 0.85
+  people: true
+  tags:
+  - meeting
+  - people
+  - screen
+  - young
+clip:un-nk-1:
+  arab_people: true
+  desc: Scene at the Al Nokhba programme meeting, Emirates Towers (WAM)
+  hamdan: 0.0
+  people: true
+  tags:
+  - meeting
+  - people
+  - screen
+  - young
+clip:un-md-30:
+  arab_people: true
+  desc: Prince Hamdan at the National Service recruits skills displays (Ministry of Defence)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-md-26:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays (Ministry of Defence)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-sk-7:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-md-22:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays (Ministry of Defence)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-md-8:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays (Ministry of Defence)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-nk-6:
+  arab_people: true
+  desc: Prince Hamdan at the Al Nokhba programme meeting, Emirates Towers (WAM)
+  hamdan: 0.85
+  people: true
+  tags:
+  - meeting
+  - people
+  - screen
+  - young
+clip:un-nk-4:
+  arab_people: true
+  desc: Prince Hamdan at the Al Nokhba programme meeting, Emirates Towers (WAM)
+  hamdan: 0.85
+  people: true
+  tags:
+  - meeting
+  - people
+  - screen
+  - young
+clip:un-sk-16:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-md-2:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays (Ministry of Defence)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-nk-8:
+  arab_people: true
+  desc: Prince Hamdan at the Al Nokhba programme meeting, Emirates Towers (WAM)
+  hamdan: 0.85
+  people: true
+  tags:
+  - meeting
+  - people
+  - screen
+  - young
+clip:un-md-25:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays (Ministry of Defence)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-sk-21:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-md-20:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays (Ministry of Defence)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-nk-7:
+  arab_people: true
+  desc: Prince Hamdan at the Al Nokhba programme meeting, Emirates Towers (WAM)
+  hamdan: 0.85
+  people: true
+  tags:
+  - meeting
+  - people
+  - screen
+  - young
+clip:un-sk-8:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-nk-5:
+  arab_people: true
+  desc: Prince Hamdan at the Al Nokhba programme meeting, Emirates Towers (WAM)
+  hamdan: 0.85
+  people: true
+  tags:
+  - meeting
+  - people
+  - screen
+  - young
+clip:un-md-11:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays (Ministry of Defence)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-md-15:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays (Ministry of Defence)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-sk-14:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-md-12:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays (Ministry of Defence)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-md-9:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays (Ministry of Defence)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-sk-15:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-sk-11:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-md-17:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays (Ministry of Defence)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-nk-13:
+  arab_people: true
+  desc: Prince Hamdan at the Al Nokhba programme meeting, Emirates Towers (WAM)
+  hamdan: 0.85
+  people: true
+  tags:
+  - meeting
+  - people
+  - screen
+  - young
+clip:un-md-13:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays (Ministry of Defence)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-md-3:
+  arab_people: true
+  desc: Prince Hamdan at the National Service recruits skills displays (Ministry of Defence)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-md-29:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays (Ministry of Defence)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-nk-2:
+  arab_people: true
+  desc: Scene at the Al Nokhba programme meeting, Emirates Towers (WAM)
+  hamdan: 0.0
+  people: true
+  tags:
+  - meeting
+  - people
+  - screen
+  - young
+clip:un-sk-23:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-nk-11:
+  arab_people: true
+  desc: Scene at the Al Nokhba programme meeting, Emirates Towers (WAM)
+  hamdan: 0.0
+  people: true
+  tags:
+  - meeting
+  - people
+  - screen
+  - young
+clip:un-nk-12:
+  arab_people: true
+  desc: Prince Hamdan at the Al Nokhba programme meeting, Emirates Towers (WAM)
+  hamdan: 0.85
+  people: true
+  tags:
+  - meeting
+  - people
+  - screen
+  - young
+sb-354131264:
+  arab_people: null
+  desc: 'Stock: the UAE flag on a flagpole waving against a blue sky'
+  people: false
+  tags:
+  - flag
+  - sky
+sb-353525690:
+  arab_people: null
+  desc: 'Stock: military boots of a soldier in camouflage step forward (legs only, no face)'
+  people: true
+  tags:
+  - military
+  - soldier
+  - uniform
+  faces: false
+sb-353526753:
+  arab_people: null
+  desc: 'Stock: soldiers in military boots march along a street at dusk (legs only, no face)'
+  people: true
+  tags:
+  - military
+  - soldiers
+  - uniform
+  faces: false
+sb-354570415:
+  arab_people: null
+  desc: 'Stock: the historic Al Shindagha waterfront in old Dubai with wind towers by the creek'
+  people: false
+  tags:
+  - creek
+  - dubai
+  - heritage
+  - old
+  - water
+sb-354994403:
+  arab_people: null
+  desc: 'Stock: the old Dubai Creek waterfront with heritage houses and a boat'
+  people: false
+  tags:
+  - boat
+  - creek
+  - dubai
+  - heritage
+  - old
+  - water
+sb-354346580:
+  arab_people: null
+  desc: 'Stock: a crescent moon in the night sky (the Holy Month of Ramadan)'
+  people: false
+  tags:
+  - night
+  - sky
+sb-347313811:
+  arab_people: null
+  desc: 'Stock: the sun goes down over desert dunes (time-lapse)'
+  people: false
+  tags:
+  - desert
+  - dunes
+  - sand
+  - sky
+  - sunset
+sb-11110485:
+  arab_people: null
+  desc: 'Stock: two Arab men in ghutras pray over a plate of dates before the meal (hands and dates, no faces)'
+  people: true
+  tags:
+  - food
+  - hands
+  - table
+  faces: false
+sb-349264950:
+  arab_people: true
+  desc: 'Stock: young men sit around a campfire in the desert at night (silhouettes)'
+  people: true
+  tags:
+  - desert
+  - fire
+  - night
+sb-353926275:
+  arab_people: null
+  desc: 'Stock: a satellite orbits the Earth in space'
+  people: false
+  tags:
+  - earth
+  - space
+sb-354580717:
+  arab_people: null
+  desc: 'Stock: the screen of a hospital ventilator, the breathing machine, close up'
+  people: false
+  tags:
+  - hospital
+  - machine
+  - screen
+sb-2799272:
+  arab_people: null
+  desc: 'Stock: inside a large modern greenhouse, rows of growing beds under glass'
+  people: false
+  tags:
+  - greenhouse
+  - plants
+sb-4057408:
+  arab_people: null
+  desc: 'Stock: rows of green plants growing inside a shaded greenhouse'
+  people: false
+  tags:
+  - greenhouse
+  - plants
+sb-11116745:
+  arab_people: null
+  desc: 'Stock: hands solder electronics on a small circuit board (no face)'
+  people: true
+  tags:
+  - electronics
+  - hands
+  faces: false
+sb-1112801:
+  arab_people: null
+  desc: 'Stock: oil pumpjacks working against a bright blue sky'
+  people: false
+  tags:
+  - machine
+  - oil
+  - sky
+sb-347365958:
+  arab_people: true
+  desc: 'Stock: a young Arab man studies at home, writing notes beside his laptop'
+  people: true
+  tags:
+  - student
+  - home
+  - laptop
+  - man
+sb-352750436:
+  arab_people: true
+  desc: 'Stock: a young Arab student works on his laptop on the steps of a college building'
+  people: true
+  tags:
+  - student
+  - building
+  - laptop
+  - man
+sb-349101527:
+  arab_people: null
+  desc: 'Stock: the Abu Dhabi skyline glows over the water at dusk'
+  people: false
+  tags:
+  - city
+  - dusk
+  - skyline
+  - water
+sb-354861428:
+  arab_people: null
+  desc: 'Stock: aerial time-lapse over Abu Dhabi city centre and the coast'
+  people: false
+  tags:
+  - aerial
+  - city
+  - dhabi
+  - skyline
+sb-354862191:
+  arab_people: null
+  desc: 'Stock: aerial view of the towers of Al Reem Island, Abu Dhabi, beside the mangroves'
+  people: false
+  tags:
+  - aerial
+  - building
+  - city
+  - water
+sb-352648717:
+  arab_people: null
+  desc: 'Stock: a military patrol boat crosses the open sea'
+  people: false
+  tags:
+  - boat
+  - sea
+  - water
+sb-355190407:
+  arab_people: null
+  desc: 'Stock: a fast white boat races across the blue sea'
+  people: false
+  tags:
+  - boat
+  - sea
+  - water
+sb-11100814:
+  arab_people: true
+  desc: 'Stock: an Arab man in a ghutra raises his hands in prayer at an iftar table before breaking the fast'
+  people: true
+  tags:
+  - food
+  - man
+  - table
+sb-352848842:
+  arab_people: null
+  desc: 'Stock: a plate of dates, the food that breaks the fast in Ramadan'
+  people: false
+  tags:
+  - dates
+  - food
+  - meal
+  - table
+sb-354568394:
+  arab_people: null
+  desc: 'Stock: a minaret in old Dubai against the setting sun, palm trees in silhouette'
+  people: false
+  tags:
+  - dubai
+  - old
+  - sunset
+sb-354569024:
+  arab_people: null
+  desc: 'Stock: the sun sets over the creek and a minaret in old Dubai'
+  people: false
+  tags:
+  - creek
+  - dubai
+  - old
+  - sunset
+  - water
+sb-354861899:
+  arab_people: null
+  desc: 'Stock: the Sheikh Zayed Grand Mosque in Abu Dhabi at sunset (time-lapse)'
+  people: false
+  tags:
+  - dhabi
+  - mosque
+  - sunset
+sb-5888016:
+  arab_people: null
+  desc: 'Stock: a mosque lit in golden light at dusk'
+  people: false
+  tags:
+  - mosque
+  - night
+  - prayer
+sb-4454456:
+  arab_people: null
+  desc: 'Stock: a lantern with a burning candle on a table at night'
+  people: false
+  tags:
+  - evening
+  - lamp
+  - night
+  - table
+sb-349023243:
+  arab_people: null
+  desc: 'Stock: robot arms move in a research laboratory (no people)'
+  people: false
+  tags:
+  - machine
+sb-351913079:
+  arab_people: null
+  desc: 'Stock: a robot arm is programmed from a laptop on a lab bench (hands only)'
+  people: true
+  tags:
+  - coding
+  - laptop
+  - machine
+  - robot
+  faces: false
+sb-3657028:
+  arab_people: null
+  desc: 'Stock: lines of computer code scroll across a screen, close up'
+  people: false
+  tags:
+  - coding
+  - screen
+sb-347172044:
+  arab_people: null
+  desc: 'Stock: a pilot at the controls in an airliner cockpit (seen from behind)'
+  people: false
+  tags:
+  - cockpit
+  - pilot
+  - plane
+clip:un-sk2-29:
+  arab_people: true
+  desc: Prince Hamdan at the National Service recruits skills displays, Seih Hafeer (TV close-ups)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-sk2-9:
+  arab_people: true
+  desc: Prince Hamdan at the National Service recruits skills displays, Seih Hafeer (TV close-ups)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-sk2-27:
+  arab_people: true
+  desc: Prince Hamdan at the National Service recruits skills displays, Seih Hafeer (TV close-ups)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-sk2-15:
+  arab_people: true
+  desc: Prince Hamdan at the National Service recruits skills displays, Seih Hafeer (TV close-ups)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-sk2-7:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays, Seih Hafeer (TV close-ups)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-sk2-28:
+  arab_people: true
+  desc: Prince Hamdan at the National Service recruits skills displays, Seih Hafeer (TV close-ups)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-sk2-13:
+  arab_people: true
+  desc: Prince Hamdan at the National Service recruits skills displays, Seih Hafeer (TV close-ups)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-sk2-20:
+  arab_people: true
+  desc: Prince Hamdan at the National Service recruits skills displays, Seih Hafeer (TV close-ups)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-g2-6:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai TV news)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - people
+  - soldiers
+clip:un-sk-12:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-g2-32:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai TV news)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - people
+  - soldiers
+clip:un-g2-5:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai TV news)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - people
+  - soldiers
+clip:un-g2-14:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai TV news)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - people
+  - soldiers
+clip:un-g2-24:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai TV news)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - people
+  - soldiers
+clip:un-gr-6:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - soldiers
+clip:un-sk-18:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-sk-13:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-gr-1:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - soldiers
+clip:un-g2-4:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai TV news)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - people
+  - soldiers
+clip:un-sk-3:
+  arab_people: true
+  desc: Prince Hamdan at the National Service recruits skills displays, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-gr-23:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - soldiers
+clip:un-g2-15:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai TV news)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - people
+  - soldiers
+clip:un-gr-8:
+  arab_people: true
+  desc: Prince Hamdan at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - soldiers
+clip:un-gr-15:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - soldiers
+clip:un-g2-16:
+  arab_people: true
+  desc: Prince Hamdan at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai TV news)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - people
+  - soldiers
+clip:un-gr-16:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - soldiers
+clip:un-gr-7:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - soldiers
+clip:un-gr-14:
+  arab_people: true
+  desc: Prince Hamdan at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - soldiers
+clip:un-g2-18:
+  arab_people: true
+  desc: Prince Hamdan at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai TV news)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - people
+  - soldiers
+clip:un-gr-5:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - soldiers
+clip:un-gr-4:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - soldiers
+clip:un-gr-2:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - soldiers
+clip:un-gr-10:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - soldiers
+clip:un-gr-12:
+  arab_people: true
+  desc: Prince Hamdan at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - soldiers
+clip:un-gr-20:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - soldiers
+clip:un-g2-27:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai TV news)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - people
+  - soldiers
+clip:un-gr-18:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - soldiers
+clip:un-gr-19:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - soldiers
+clip:un-gr-22:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - soldiers
+clip:un-gr-24:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - soldiers
+clip:un-g2-25:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai TV news)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - people
+  - soldiers
+clip:un-gr-25:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - soldiers
+clip:un-gr-9:
+  arab_people: true
+  desc: Prince Hamdan at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - soldiers
+clip:un-gr-17:
+  arab_people: true
+  desc: Prince Hamdan at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - soldiers
+clip:un-g2-26:
+  arab_people: true
+  desc: Prince Hamdan at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai TV news)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - people
+  - soldiers
+clip:un-gr-27:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - soldiers
+clip:un-gr-28:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - soldiers
+clip:un-gr-26:
+  arab_people: true
+  desc: Prince Hamdan at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - soldiers
+clip:un-gr-29:
+  arab_people: true
+  desc: Prince Hamdan at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - soldiers
+clip:un-gr-30:
+  arab_people: true
+  desc: Prince Hamdan at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - soldiers
+clip:un-gr-31:
+  arab_people: true
+  desc: Prince Hamdan at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - soldiers
+clip:un-g2-35:
+  arab_people: true
+  desc: Prince Hamdan at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai TV news)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - people
+  - soldiers
+clip:un-g2-13:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai TV news)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - people
+  - soldiers
+clip:un-gr-21:
+  arab_people: true
+  desc: Prince Hamdan at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - soldiers
+clip:un-g2-36:
+  arab_people: true
+  desc: Prince Hamdan at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai TV news)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - people
+  - soldiers
+clip:un-g2-29:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai TV news)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - people
+  - soldiers
+clip:un-g2-34:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai TV news)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - people
+  - soldiers
+clip:un-g2-31:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai TV news)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - people
+  - soldiers
+clip:un-g2-21:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai TV news)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - people
+  - soldiers
+clip:un-g2-10:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai TV news)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - people
+  - soldiers
+clip:un-g2-9:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai TV news)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - people
+  - soldiers
+clip:un-g2-38:
+  arab_people: true
+  desc: Prince Hamdan at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai TV news)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - people
+  - soldiers
+clip:un-gr-13:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - soldiers
+clip:un-g2-28:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai TV news)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - people
+  - soldiers
+clip:un-sk-5:
+  arab_people: true
+  desc: Scene at the National Service recruits skills displays, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+clip:un-g2-20:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai TV news)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - people
+  - soldiers
+clip:un-g2-33:
+  arab_people: true
+  desc: Prince Hamdan at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai TV news)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - people
+  - soldiers
+clip:un-g2-8:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai TV news)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - people
+  - soldiers
+clip:un-g2-23:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai TV news)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - people
+  - soldiers
+clip:un-g2-37:
+  arab_people: true
+  desc: Prince Hamdan at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai TV news)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - people
+  - soldiers
+clip:un-g2-22:
+  arab_people: true
+  desc: Prince Hamdan at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai TV news)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - people
+  - soldiers
+clip:un-gr-11:
+  arab_people: true
+  desc: Scene at the Graduation of the 18th National Service cohort, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - military
+  - parade
+  - soldiers
+clip:un-sk-22:
+  arab_people: true
+  desc: Prince Hamdan at the National Service recruits skills displays, Seih Hafeer (Dubai Media Office)
+  hamdan: 0.85
+  people: true
+  tags:
+  - desert
+  - military
+  - soldiers
+sb-351921976:
+  arab_people: null
+  desc: 'Stock: the calligraphy facade of the Museum of the Future in Dubai at night'
+  people: false
+  tags:
+  - building
+  - dubai
+  - night
+sb-348679233:
+  arab_people: true
+  desc: 'Stock: a young Arab man in a ghutra writes computer code at his desk'
+  people: true
+  tags:
+  - coding
+  - man
+  - screen
+sb-9683800:
+  arab_people: true
+  desc: 'Stock: a young Middle Eastern scientist in a lab coat works at a glass computer screen'
+  people: true
+  tags:
+  - man
+  - scientist
+  - screen
+sb-354573123:
+  arab_people: null
+  desc: 'Stock: the Burj Khalifa between palm trees in Downtown Dubai'
+  people: false
+  tags:
+  - dubai
+  - palm
+  - tower
+sb-347563680:
+  arab_people: null
+  desc: 'Stock: sunlight flashes off a glass skyscraper in Dubai'
+  people: false
+  tags:
+  - building
+  - dubai
+  - tower
+sb-11072222:
+  arab_people: null
+  desc: 'Stock: a desert army training camp with rows of tents (no people)'
+  people: false
+  tags:
+  - camp
+  - desert
+  - military
+sb-352154212:
+  arab_people: null
+  desc: 'Stock: drone view following soldiers moving across the desert sand (far away, no faces)'
+  people: false
+  tags:
+  - desert
+  - military
+  - soldiers
+sb-352153879:
+  arab_people: null
+  desc: 'Stock: a squad of soldiers runs across the desert together (far away, no faces)'
+  people: false
+  tags:
+  - desert
+  - military
+  - soldiers
+sb-2957104:
+  arab_people: null
+  desc: 'Stock: boots of soldiers in desert camouflage marching on a parade road (legs only, no faces)'
+  people: true
+  tags:
+  - military
+  - soldiers
+  - uniform
+  faces: false
+sb-355303147:
+  arab_people: null
+  desc: 'Stock: close-up of natural woven jute fibres, the camera moving slowly over the fabric'
+  people: false
+  tags:
+  - fibres
+  - plants
+sb-351847642:
+  arab_people: null
+  desc: 'Stock: the UAE flag waves in the wind at dusk'
+  people: false
+  tags:
+  - flag
+  - sky
+clip:un-sj-6:
+  arab_people: true
+  desc: Prince Hamdan at the Iftar with National Service recruits, Sweihan Training Centre (Sharjah24)
+  hamdan: 0.85
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+clip:un-sj-2:
+  arab_people: true
+  desc: Prince Hamdan at the Iftar with National Service recruits, Sweihan Training Centre (Sharjah24)
+  hamdan: 0.85
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+clip:un-em-14:
+  arab_people: true
+  desc: Scene at the National Service recruits at a training-centre mess hall (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+  - young
+clip:un-em-21:
+  arab_people: true
+  desc: Scene at the National Service recruits at a training-centre mess hall (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+  - young
+clip:un-em-6:
+  arab_people: true
+  desc: Scene at the National Service recruits at a training-centre mess hall (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+  - young
+clip:un-em-2:
+  arab_people: true
+  desc: Scene at the National Service recruits at a training-centre mess hall (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+  - young
+clip:un-em-17:
+  arab_people: true
+  desc: Scene at the National Service recruits at a training-centre mess hall (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+  - young
+clip:un-em-24:
+  arab_people: true
+  desc: Scene at the National Service recruits at a training-centre mess hall (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+  - young
+clip:un-ew-9:
+  arab_people: true
+  desc: Scene at the Emirati women National Service recruits in training (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - military
+  - people
+  - soldiers
+  - uniform
+  - women
+  - young
+clip:un-ew-10:
+  arab_people: true
+  desc: Scene at the Emirati women National Service recruits in training (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - military
+  - people
+  - soldiers
+  - uniform
+  - women
+  - young
+clip:un-ep-13:
+  arab_people: true
+  desc: Scene at the National Service recruits in a desert field position (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - food
+  - military
+  - people
+  - soldiers
+  - young
+clip:un-sj-3:
+  arab_people: true
+  desc: Scene at the Iftar with National Service recruits, Sweihan Training Centre (Sharjah24)
+  hamdan: 0.0
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+clip:un-em-20:
+  arab_people: true
+  desc: Scene at the National Service recruits at a training-centre mess hall (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+  - young
+clip:un-sj-7:
+  arab_people: true
+  desc: Prince Hamdan at the Iftar with National Service recruits, Sweihan Training Centre (Sharjah24)
+  hamdan: 0.85
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+clip:un-em-34:
+  arab_people: true
+  desc: Scene at the National Service recruits at a training-centre mess hall (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+  - young
+clip:un-em-28:
+  arab_people: true
+  desc: Scene at the National Service recruits at a training-centre mess hall (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+  - young
+clip:un-em-39:
+  arab_people: true
+  desc: Scene at the National Service recruits at a training-centre mess hall (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+  - young
+clip:un-em-29:
+  arab_people: true
+  desc: Scene at the National Service recruits at a training-centre mess hall (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+  - young
+clip:un-ep-24:
+  arab_people: true
+  desc: Scene at the National Service recruits in a desert field position (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - food
+  - military
+  - people
+  - soldiers
+  - young
+clip:un-ep-3:
+  arab_people: true
+  desc: Scene at the National Service recruits in a desert field position (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - food
+  - military
+  - people
+  - soldiers
+  - young
+clip:un-ep-6:
+  arab_people: true
+  desc: Scene at the National Service recruits in a desert field position (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - food
+  - military
+  - people
+  - soldiers
+  - young
+clip:un-ep-4:
+  arab_people: true
+  desc: Scene at the National Service recruits in a desert field position (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - food
+  - military
+  - people
+  - soldiers
+  - young
+clip:un-ep-21:
+  arab_people: true
+  desc: Scene at the National Service recruits in a desert field position (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - food
+  - military
+  - people
+  - soldiers
+  - young
+clip:un-ep-22:
+  arab_people: true
+  desc: Scene at the National Service recruits in a desert field position (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - food
+  - military
+  - people
+  - soldiers
+  - young
+clip:un-ep-16:
+  arab_people: true
+  desc: Scene at the National Service recruits in a desert field position (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - food
+  - military
+  - people
+  - soldiers
+  - young
+clip:un-ep-18:
+  arab_people: true
+  desc: Scene at the National Service recruits in a desert field position (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - food
+  - military
+  - people
+  - soldiers
+  - young
+clip:un-ep-14:
+  arab_people: true
+  desc: Scene at the National Service recruits in a desert field position (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - food
+  - military
+  - people
+  - soldiers
+  - young
+clip:un-ep-19:
+  arab_people: true
+  desc: Scene at the National Service recruits in a desert field position (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - food
+  - military
+  - people
+  - soldiers
+  - young
+clip:un-ep-11:
+  arab_people: true
+  desc: Scene at the National Service recruits in a desert field position (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - food
+  - military
+  - people
+  - soldiers
+  - young
+clip:un-ep-17:
+  arab_people: true
+  desc: Scene at the National Service recruits in a desert field position (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - food
+  - military
+  - people
+  - soldiers
+  - young
+clip:un-ep-2:
+  arab_people: true
+  desc: Scene at the National Service recruits in a desert field position (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - food
+  - military
+  - people
+  - soldiers
+  - young
+clip:un-ep-8:
+  arab_people: true
+  desc: Scene at the National Service recruits in a desert field position (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - food
+  - military
+  - people
+  - soldiers
+  - young
+clip:un-ep-15:
+  arab_people: true
+  desc: Scene at the National Service recruits in a desert field position (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - desert
+  - food
+  - military
+  - people
+  - soldiers
+  - young
+sb-347053933:
+  arab_people: null
+  desc: 'Stock: an iftar dinner table in Ramadan seen from above, Arabic dishes, hands take food (no faces)'
+  people: true
+  tags:
+  - dinner
+  - food
+  - hands
+  - table
+  faces: false
+clip:un-em-7:
+  arab_people: true
+  desc: Scene at the National Service recruits at a training-centre mess hall (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+  - young
+clip:un-ew-3:
+  arab_people: true
+  desc: Scene at the Emirati women National Service recruits in training (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - military
+  - people
+  - soldiers
+  - uniform
+  - women
+  - young
+clip:un-ew-21:
+  arab_people: true
+  desc: Scene at the Emirati women National Service recruits in training (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - military
+  - people
+  - soldiers
+  - uniform
+  - women
+  - young
+clip:un-ew-25:
+  arab_people: true
+  desc: Scene at the Emirati women National Service recruits in training (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - military
+  - people
+  - soldiers
+  - uniform
+  - women
+  - young
+clip:un-ew-22:
+  arab_people: true
+  desc: Scene at the Emirati women National Service recruits in training (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - military
+  - people
+  - soldiers
+  - uniform
+  - women
+  - young
+clip:un-em-36:
+  arab_people: true
+  desc: Scene at the National Service recruits at a training-centre mess hall (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+  - young
+clip:un-em-37:
+  arab_people: true
+  desc: Scene at the National Service recruits at a training-centre mess hall (Emirates TV)
+  hamdan: 0.0
+  people: true
+  tags:
+  - food
+  - military
+  - people
+  - soldiers
+  - table
+  - uniform
+  - young

@@ -16634,3 +16634,1659 @@ clips:
     crop: [0.05, 0.0, 0.89, 0.86]
     note: first-pilot story, 2.4 s, scan cut (work/s8/scan.py), logos/captions cropped, by Rocky 2026-11-30
     credit: Sharjah24 News (official YouTube channel)
+  un-ft-7:
+    match: 'recruits|minister|question|waiting'
+    yt: KeakEr9n0N8
+    parts:
+    - [19.8, 22.52]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 2.7 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-sk-6:
+    match: 'arrived|guests|desert|flags'
+    yt: aKeHWVOYuY4
+    parts:
+    - [16.98, 19.49]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 2.5 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-ft-9:
+    match: 'anywhere|eaten|night'
+    yt: KeakEr9n0N8
+    parts:
+    - [25.64, 28.28]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 2.6 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-ft-1:
+    match: 'recruits|training|walked|young'
+    yt: KeakEr9n0N8
+    parts:
+    - [0.08, 3.32]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-ft-15:
+    match: 'recruits|training|walked|young'
+    yt: KeakEr9n0N8
+    parts:
+    - [43.08, 46.32]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-ft-17:
+    match: 'families|learned|watched|desert'
+    yt: KeakEr9n0N8
+    parts:
+    - [49.88, 53.12]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-ft-18:
+    match: 'fazza|never|most|very'
+    yt: KeakEr9n0N8
+    parts:
+    - [53.28, 56.52]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-sk-19:
+    match: 'recruits|watching|families|goodbye'
+    yt: aKeHWVOYuY4
+    parts:
+    - [56.28, 58.85]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 2.6 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-ft-19:
+    match: 'fazza|never|most|very'
+    yt: KeakEr9n0N8
+    parts:
+    - [56.68, 59.92]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-ft-16:
+    match: 'never|fazza|side|most'
+    yt: KeakEr9n0N8
+    parts:
+    - [46.48, 49.72]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-fp-1:
+    match: 'generation|soldiers|emiratis|students'
+    yt: e5yQIxCBKRY
+    parts:
+    - [0.08, 2.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: recruits story, 2.6 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Police Academy flag raising (official footage, via Group Fazza on YouTube)
+  un-ft-2:
+    match: 'dedication|discipline|recruits|national'
+    yt: KeakEr9n0N8
+    parts:
+    - [3.48, 6.36]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 2.9 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-ft-13:
+    match: 'discipline|teamwork|fitness|leave'
+    yt: KeakEr9n0N8
+    parts:
+    - [36.96, 39.52]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 2.6 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-ft-4:
+    match: 'understand|story|thing|know'
+    yt: KeakEr9n0N8
+    parts:
+    - [9.32, 12.84]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 3.5 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-fd-36:
+    match: 'graduates|without|diploma|eleven'
+    yt: -oOSKG2UbgE
+    parts:
+    - [115.48, 118.68]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-ft-24:
+    match: 'happened|dinner|table'
+    yt: KeakEr9n0N8
+    parts:
+    - [73.68, 77.28]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 3.6 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-fp-2:
+    match: 'saluted|academy|raised|police'
+    yt: e5yQIxCBKRY
+    parts:
+    - [2.88, 5.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: recruits story, 2.6 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Police Academy flag raising (official footage, via Group Fazza on YouTube)
+  un-fp-3:
+    match: 'saluted|academy|raised|police'
+    yt: e5yQIxCBKRY
+    parts:
+    - [5.68, 8.12]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: recruits story, 2.4 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Police Academy flag raising (official footage, via Group Fazza on YouTube)
+  un-fp-4:
+    match: 'saluted|academy|raised|police'
+    yt: e5yQIxCBKRY
+    parts:
+    - [8.28, 10.65]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: recruits story, 2.4 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Police Academy flag raising (official footage, via Group Fazza on YouTube)
+  un-fd-38:
+    match: 'together|emirates|national|emirate'
+    yt: -oOSKG2UbgE
+    parts:
+    - [121.92, 124.76]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 2.8 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-fd-9:
+    match: 'together|emirates|national|emirate'
+    yt: -oOSKG2UbgE
+    parts:
+    - [26.76, 29.48]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 2.7 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-fd-34:
+    match: 'together|emirates|national|emirate'
+    yt: -oOSKG2UbgE
+    parts:
+    - [108.68, 111.92]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-fd-37:
+    match: 'surprised|moment|parade|ground'
+    yt: -oOSKG2UbgE
+    parts:
+    - [118.84, 121.76]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 2.9 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-fd-35:
+    match: 'surprised|moment|parade|ground'
+    yt: -oOSKG2UbgE
+    parts:
+    - [112.08, 115.32]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-ft-3:
+    match: 'dedication|discipline|recruits|national'
+    yt: KeakEr9n0N8
+    parts:
+    - [6.52, 9.16]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 2.6 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-fd-19:
+    match: 'recruits|training|fasting|sweihan'
+    yt: -oOSKG2UbgE
+    parts:
+    - [59.72, 62.56]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 2.8 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-ft-10:
+    match: 'evening|guest'
+    yt: KeakEr9n0N8
+    parts:
+    - [28.44, 30.76]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 2.3 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-ft-12:
+    match: 'uniform|waited|tables|young'
+    yt: KeakEr9n0N8
+    parts:
+    - [34.04, 36.8]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 2.8 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-ft-20:
+    match: 'fazza|down'
+    yt: KeakEr9n0N8
+    parts:
+    - [60.08, 63.32]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-ft-21:
+    match: 'fazza|down'
+    yt: KeakEr9n0N8
+    parts:
+    - [63.48, 66.72]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-ft-14:
+    match: 'calling|imagine|family|night'
+    yt: KeakEr9n0N8
+    parts:
+    - [39.68, 42.92]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-ft-11:
+    match: 'dedication|discipline|recruits|national'
+    yt: KeakEr9n0N8
+    parts:
+    - [30.92, 33.88]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 3.0 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-ft-22:
+    match: 'graduates|without|diploma|months'
+    yt: KeakEr9n0N8
+    parts:
+    - [66.88, 70.12]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-ft-23:
+    match: 'dedication|discipline|recruits|national'
+    yt: KeakEr9n0N8
+    parts:
+    - [70.28, 73.52]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-ft-8:
+    match: 'discipline|teamwork|fitness|leave'
+    yt: KeakEr9n0N8
+    parts:
+    - [22.68, 25.48]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 2.8 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-md-24:
+    match: 'remember|promised|belongs|number'
+    yt: 4txAGD68lyc
+    parts:
+    - [65.28, 68.08]
+    crop: [0.08, 0.08, 0.96, 0.96]
+    note: recruits story, 2.8 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: UAE Ministry of Defence (official YouTube channel)
+  un-sk-17:
+    match: 'cornerstone|knowledge|emiratis|economy'
+    yt: aKeHWVOYuY4
+    parts:
+    - [50.91, 53.32]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 2.4 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-md-16:
+    match: 'greenhouses|growing|cooling|system'
+    yt: 4txAGD68lyc
+    parts:
+    - [43.24, 45.76]
+    crop: [0.08, 0.08, 0.96, 0.96]
+    note: recruits story, 2.5 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: UAE Ministry of Defence (official YouTube channel)
+  un-md-7:
+    match: 'training|hafeer|centre|place'
+    yt: 4txAGD68lyc
+    parts:
+    - [16.28, 19.8]
+    crop: [0.08, 0.08, 0.96, 0.96]
+    note: recruits story, 3.5 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: UAE Ministry of Defence (official YouTube channel)
+  un-md-4:
+    match: 'recruits|watching|families|goodbye'
+    yt: 4txAGD68lyc
+    parts:
+    - [7.92, 10.16]
+    crop: [0.08, 0.08, 0.96, 0.96]
+    note: recruits story, 2.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: UAE Ministry of Defence (official YouTube channel)
+  un-md-14:
+    match: 'recruits|watching|families|goodbye'
+    yt: 4txAGD68lyc
+    parts:
+    - [37.72, 40.36]
+    crop: [0.08, 0.08, 0.96, 0.96]
+    note: recruits story, 2.6 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: UAE Ministry of Defence (official YouTube channel)
+  un-md-23:
+    match: 'minister|defence|came'
+    yt: 4txAGD68lyc
+    parts:
+    - [62.84, 65.12]
+    crop: [0.08, 0.08, 0.96, 0.96]
+    note: recruits story, 2.3 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: UAE Ministry of Defence (official YouTube channel)
+  un-sk-9:
+    match: 'minister|defence|came'
+    yt: aKeHWVOYuY4
+    parts:
+    - [25.35, 27.59]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 2.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-md-18:
+    match: 'biotechnology|robotics|aviation|science'
+    yt: 4txAGD68lyc
+    parts:
+    - [48.64, 51.16]
+    crop: [0.08, 0.08, 0.96, 0.96]
+    note: recruits story, 2.5 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: UAE Ministry of Defence (official YouTube channel)
+  un-sk-20:
+    match: 'percent|hundred'
+    yt: aKeHWVOYuY4
+    parts:
+    - [59.01, 62.25]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-nk-10:
+    match: 'grandson|protect|young|today'
+    yt: IfGTBgwVoio
+    parts:
+    - [29.56, 32.8]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-md-21:
+    match: 'helicopters|explosions|snipers|grass'
+    yt: 4txAGD68lyc
+    parts:
+    - [57.36, 60.04]
+    crop: [0.08, 0.08, 0.96, 0.96]
+    note: recruits story, 2.7 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: UAE Ministry of Defence (official YouTube channel)
+  un-sk-2:
+    match: 'strategic|lasting|country|called'
+    yt: aKeHWVOYuY4
+    parts:
+    - [3.48, 7.05]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 3.6 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-md-28:
+    match: 'parachutes|binoculars|through|watched'
+    yt: 4txAGD68lyc
+    parts:
+    - [77.68, 80.36]
+    crop: [0.08, 0.08, 0.96, 0.96]
+    note: recruits story, 2.7 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: UAE Ministry of Defence (official YouTube channel)
+  un-md-1:
+    match: 'parachutes|binoculars|through|watched'
+    yt: 4txAGD68lyc
+    parts:
+    - [0.08, 2.52]
+    crop: [0.08, 0.08, 0.96, 0.96]
+    note: recruits story, 2.4 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: UAE Ministry of Defence (official YouTube channel)
+  un-md-27:
+    match: 'finish|first|come|time'
+    yt: 4txAGD68lyc
+    parts:
+    - [74.68, 77.52]
+    crop: [0.08, 0.08, 0.96, 0.96]
+    note: recruits story, 2.8 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: UAE Ministry of Defence (official YouTube channel)
+  un-md-10:
+    match: 'families|himself|filmed|phone'
+    yt: 4txAGD68lyc
+    parts:
+    - [26.28, 28.8]
+    crop: [0.08, 0.08, 0.96, 0.96]
+    note: recruits story, 2.5 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: UAE Ministry of Defence (official YouTube channel)
+  un-md-19:
+    match: 'families|himself|filmed|phone'
+    yt: 4txAGD68lyc
+    parts:
+    - [51.32, 53.8]
+    crop: [0.08, 0.08, 0.96, 0.96]
+    note: recruits story, 2.5 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: UAE Ministry of Defence (official YouTube channel)
+  un-sk-4:
+    match: 'snipers|walked|over'
+    yt: aKeHWVOYuY4
+    parts:
+    - [10.98, 13.99]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 3.0 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-nk-3:
+    match: 'finishing|within|months|single'
+    yt: IfGTBgwVoio
+    parts:
+    - [7.44, 10.0]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 2.6 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-sk-10:
+    match: 'afterwards|readiness|tactical|recruits'
+    yt: aKeHWVOYuY4
+    parts:
+    - [27.75, 30.99]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-md-5:
+    match: 'ventilator|hospitals|breathing|emergency'
+    yt: 4txAGD68lyc
+    parts:
+    - [10.32, 13.64]
+    crop: [0.08, 0.08, 0.96, 0.96]
+    note: recruits story, 3.3 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: UAE Ministry of Defence (official YouTube channel)
+  un-sk-1:
+    match: 'programme|national|special|service'
+    yt: aKeHWVOYuY4
+    parts:
+    - [0.08, 3.32]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-md-6:
+    match: 'surprising|story|built|most'
+    yt: 4txAGD68lyc
+    parts:
+    - [13.8, 16.12]
+    crop: [0.08, 0.08, 0.96, 0.96]
+    note: recruits story, 2.3 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: UAE Ministry of Defence (official YouTube channel)
+  un-md-31:
+    match: 'officers|trained|fazza|photo'
+    yt: 4txAGD68lyc
+    parts:
+    - [86.8, 89.08]
+    crop: [0.08, 0.08, 0.96, 0.96]
+    note: recruits story, 2.3 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: UAE Ministry of Defence (official YouTube channel)
+  un-nk-14:
+    match: 'towers|luxury|rarely|fazza'
+    yt: IfGTBgwVoio
+    parts:
+    - [41.48, 45.12]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 3.6 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-nk-1:
+    match: 'showing|these|young|crown'
+    yt: IfGTBgwVoio
+    parts:
+    - [0.08, 3.88]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 3.8 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-md-30:
+    match: 'prioritised|leadership|investing|resources'
+    yt: 4txAGD68lyc
+    parts:
+    - [83.92, 86.64]
+    crop: [0.08, 0.08, 0.96, 0.96]
+    note: recruits story, 2.7 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: UAE Ministry of Defence (official YouTube channel)
+  un-md-26:
+    match: 'graduated|fourteen|recruits|hundred'
+    yt: 4txAGD68lyc
+    parts:
+    - [71.36, 74.52]
+    crop: [0.08, 0.08, 0.96, 0.96]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: UAE Ministry of Defence (official YouTube channel)
+  un-sk-7:
+    match: 'satellite|project'
+    yt: aKeHWVOYuY4
+    parts:
+    - [19.65, 22.69]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 3.0 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-md-22:
+    match: 'finishing|within|months|single'
+    yt: 4txAGD68lyc
+    parts:
+    - [60.2, 62.68]
+    crop: [0.08, 0.08, 0.96, 0.96]
+    note: recruits story, 2.5 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: UAE Ministry of Defence (official YouTube channel)
+  un-md-8:
+    match: 'inventors|families|ramadan|dinner'
+    yt: 4txAGD68lyc
+    parts:
+    - [19.96, 23.08]
+    crop: [0.08, 0.08, 0.96, 0.96]
+    note: recruits story, 3.1 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: UAE Ministry of Defence (official YouTube channel)
+  un-nk-6:
+    match: 'emirates|hundred|towers|than'
+    yt: IfGTBgwVoio
+    parts:
+    - [16.64, 20.44]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 3.8 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-nk-4:
+    match: 'emirates|hundred|towers|than'
+    yt: IfGTBgwVoio
+    parts:
+    - [10.16, 12.88]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 2.7 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-sk-16:
+    match: 'promised|number|here'
+    yt: aKeHWVOYuY4
+    parts:
+    - [47.28, 50.75]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 3.5 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-md-2:
+    match: 'officers|trained|fazza|photo'
+    yt: 4txAGD68lyc
+    parts:
+    - [2.68, 5.16]
+    crop: [0.08, 0.08, 0.96, 0.96]
+    note: recruits story, 2.5 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: UAE Ministry of Defence (official YouTube channel)
+  un-nk-8:
+    match: 'desert|called|ground|cross'
+    yt: IfGTBgwVoio
+    parts:
+    - [24.44, 26.84]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 2.4 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-md-25:
+    match: 'everything|military|achieved|country'
+    yt: 4txAGD68lyc
+    parts:
+    - [68.24, 71.2]
+    crop: [0.08, 0.08, 0.96, 0.96]
+    note: recruits story, 3.0 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: UAE Ministry of Defence (official YouTube channel)
+  un-sk-21:
+    match: 'surprising|story|built|most'
+    yt: aKeHWVOYuY4
+    parts:
+    - [62.41, 65.42]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 3.0 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-md-20:
+    match: 'subscribe|country|answer|asked'
+    yt: 4txAGD68lyc
+    parts:
+    - [53.96, 57.2]
+    crop: [0.08, 0.08, 0.96, 0.96]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: UAE Ministry of Defence (official YouTube channel)
+  un-nk-7:
+    match: 'recruits|showed|fazza|made'
+    yt: IfGTBgwVoio
+    parts:
+    - [20.6, 24.28]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 3.7 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-sk-8:
+    match: 'belonging|loyalty|values|asked'
+    yt: aKeHWVOYuY4
+    parts:
+    - [22.85, 25.19]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 2.3 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-nk-5:
+    match: 'graduated|fourteen|recruits|hundred'
+    yt: IfGTBgwVoio
+    parts:
+    - [13.04, 16.48]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 3.4 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-md-11:
+    match: 'recruits|smaller|person|group'
+    yt: 4txAGD68lyc
+    parts:
+    - [28.96, 31.52]
+    crop: [0.08, 0.08, 0.96, 0.96]
+    note: recruits story, 2.6 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: UAE Ministry of Defence (official YouTube channel)
+  un-md-15:
+    match: 'prioritised|leadership|resources|investing'
+    yt: 4txAGD68lyc
+    parts:
+    - [40.52, 43.08]
+    crop: [0.08, 0.08, 0.96, 0.96]
+    note: recruits story, 2.6 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: UAE Ministry of Defence (official YouTube channel)
+  un-sk-14:
+    match: 'recruits|training|national|learned'
+    yt: aKeHWVOYuY4
+    parts:
+    - [40.55, 44.02]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 3.5 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-md-12:
+    match: 'everyone|closely|drill|watch'
+    yt: 4txAGD68lyc
+    parts:
+    - [31.68, 34.2]
+    crop: [0.08, 0.08, 0.96, 0.96]
+    note: recruits story, 2.5 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: UAE Ministry of Defence (official YouTube channel)
+  un-md-9:
+    match: 'because|perfect|second|chance'
+    yt: 4txAGD68lyc
+    parts:
+    - [23.24, 26.12]
+    crop: [0.08, 0.08, 0.96, 0.96]
+    note: recruits story, 2.9 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: UAE Ministry of Defence (official YouTube channel)
+  un-sk-15:
+    match: 'inventors|families|ramadan|dinner'
+    yt: aKeHWVOYuY4
+    parts:
+    - [44.18, 47.12]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 2.9 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-sk-11:
+    match: 'afterwards|readiness|tactical|recruits'
+    yt: aKeHWVOYuY4
+    parts:
+    - [31.15, 33.82]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 2.7 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-md-17:
+    match: 'subscribe|country|answer|asked'
+    yt: 4txAGD68lyc
+    parts:
+    - [45.92, 48.48]
+    crop: [0.08, 0.08, 0.96, 0.96]
+    note: recruits story, 2.6 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: UAE Ministry of Defence (official YouTube channel)
+  un-nk-13:
+    match: 'scientists|engineers|soldiers|builders'
+    yt: IfGTBgwVoio
+    parts:
+    - [39.04, 41.32]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 2.3 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-md-13:
+    match: 'grandson|protect|young|today'
+    yt: 4txAGD68lyc
+    parts:
+    - [34.36, 37.56]
+    crop: [0.08, 0.08, 0.96, 0.96]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: UAE Ministry of Defence (official YouTube channel)
+  un-md-3:
+    match: 'grandson|protect|young|today'
+    yt: 4txAGD68lyc
+    parts:
+    - [5.32, 7.76]
+    crop: [0.08, 0.08, 0.96, 0.96]
+    note: recruits story, 2.4 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: UAE Ministry of Defence (official YouTube channel)
+  un-md-29:
+    match: 'cornerstone|knowledge|emiratis|economy'
+    yt: 4txAGD68lyc
+    parts:
+    - [80.52, 83.76]
+    crop: [0.08, 0.08, 0.96, 0.96]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: UAE Ministry of Defence (official YouTube channel)
+  un-nk-2:
+    match: 'desert|called|ground|cross'
+    yt: IfGTBgwVoio
+    parts:
+    - [4.04, 7.28]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-sk-23:
+    match: 'development|continuous|graduates|guardians'
+    yt: aKeHWVOYuY4
+    parts:
+    - [68.95, 72.19]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-nk-11:
+    match: 'subscribe|comments|country|never'
+    yt: IfGTBgwVoio
+    parts:
+    - [32.96, 36.12]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-nk-12:
+    match: 'strategic|lasting|country|called'
+    yt: IfGTBgwVoio
+    parts:
+    - [36.28, 38.88]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: recruits story, 2.6 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Emirates News Agency WAM (official YouTube channel)
+  un-sk2-29:
+    match: 'recruits|minister|question|waiting'
+    yt: 8u6kbRyJrOc
+    parts:
+    - [101.18, 104.12]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: recruits story, 2.9 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service skills day (official footage, via Rasgulla Reddy on YouTube)
+  un-sk2-9:
+    match: 'recruits|minister|question|waiting'
+    yt: 8u6kbRyJrOc
+    parts:
+    - [37.58, 40.82]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service skills day (official footage, via Rasgulla Reddy on YouTube)
+  un-sk2-27:
+    match: 'recruits|minister|question|waiting'
+    yt: 8u6kbRyJrOc
+    parts:
+    - [95.21, 98.09]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: recruits story, 2.9 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service skills day (official footage, via Rasgulla Reddy on YouTube)
+  un-sk2-15:
+    match: 'families|learned|watched|months'
+    yt: 8u6kbRyJrOc
+    parts:
+    - [56.61, 60.09]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: recruits story, 3.5 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service skills day (official footage, via Rasgulla Reddy on YouTube)
+  un-sk2-7:
+    match: 'fazza|never|most|very'
+    yt: 8u6kbRyJrOc
+    parts:
+    - [30.21, 34.02]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: recruits story, 3.8 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service skills day (official footage, via Rasgulla Reddy on YouTube)
+  un-sk2-28:
+    match: 'recruits|minister|question|waiting'
+    yt: 8u6kbRyJrOc
+    parts:
+    - [98.25, 101.02]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: recruits story, 2.8 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service skills day (official footage, via Rasgulla Reddy on YouTube)
+  un-sk2-13:
+    match: 'families|learned|watched|months'
+    yt: 8u6kbRyJrOc
+    parts:
+    - [50.38, 53.89]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: recruits story, 3.5 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service skills day (official footage, via Rasgulla Reddy on YouTube)
+  un-sk2-20:
+    match: 'families|learned|watched|months'
+    yt: 8u6kbRyJrOc
+    parts:
+    - [73.25, 75.55]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: recruits story, 2.3 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service skills day (official footage, via Rasgulla Reddy on YouTube)
+  un-g2-6:
+    match: 'afterwards|readiness|tactical|recruits'
+    yt: sjm2_hu4Fm8
+    parts:
+    - [16.96, 20.2]
+    crop: [0.08, 0.0, 0.84, 0.76]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service graduation (Dubai TV news, via Akhbar Al Emarat on YouTube)
+  un-sk-12:
+    match: 'programme|national|special|service'
+    yt: aKeHWVOYuY4
+    parts:
+    - [33.98, 36.59]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 2.6 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-g2-32:
+    match: 'training|centre|hafeer|place'
+    yt: sjm2_hu4Fm8
+    parts:
+    - [101.56, 105.28]
+    crop: [0.08, 0.0, 0.84, 0.76]
+    note: recruits story, 3.7 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service graduation (Dubai TV news, via Akhbar Al Emarat on YouTube)
+  un-g2-5:
+    match: 'foundation|university|authority|together'
+    yt: sjm2_hu4Fm8
+    parts:
+    - [14.12, 16.8]
+    crop: [0.08, 0.0, 0.84, 0.76]
+    note: recruits story, 2.7 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service graduation (Dubai TV news, via Akhbar Al Emarat on YouTube)
+  un-g2-14:
+    match: 'recruits|families|marched|cheered'
+    yt: sjm2_hu4Fm8
+    parts:
+    - [43.8, 47.2]
+    crop: [0.08, 0.0, 0.84, 0.76]
+    note: recruits story, 3.4 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service graduation (Dubai TV news, via Akhbar Al Emarat on YouTube)
+  un-g2-24:
+    match: 'national|anthem|began'
+    yt: sjm2_hu4Fm8
+    parts:
+    - [76.48, 79.72]
+    crop: [0.08, 0.0, 0.84, 0.76]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service graduation (Dubai TV news, via Akhbar Al Emarat on YouTube)
+  un-gr-6:
+    match: 'foundation|university|authority|together'
+    yt: zMG90qj-59g
+    parts:
+    - [14.71, 17.32]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 2.6 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-sk-18:
+    match: 'remember|question|coming|start'
+    yt: aKeHWVOYuY4
+    parts:
+    - [53.48, 56.12]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 2.6 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-sk-13:
+    match: 'recruits|training|national|learned'
+    yt: aKeHWVOYuY4
+    parts:
+    - [36.75, 40.39]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 3.6 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-gr-1:
+    match: x
+    yt: zMG90qj-59g
+    parts:
+    - [0.08, 3.32]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-g2-4:
+    match: 'materials|resistant|natural|fibres'
+    yt: sjm2_hu4Fm8
+    parts:
+    - [10.28, 13.96]
+    crop: [0.08, 0.0, 0.84, 0.76]
+    note: recruits story, 3.7 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service graduation (Dubai TV news, via Akhbar Al Emarat on YouTube)
+  un-sk-3:
+    match: x
+    yt: aKeHWVOYuY4
+    parts:
+    - [7.21, 10.82]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 3.6 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-gr-23:
+    match: 'finish|first|come|time'
+    yt: zMG90qj-59g
+    parts:
+    - [68.85, 71.35]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 2.5 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-g2-15:
+    match: 'inventors|families|ramadan|dinner'
+    yt: sjm2_hu4Fm8
+    parts:
+    - [47.36, 50.6]
+    crop: [0.08, 0.0, 0.84, 0.76]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service graduation (Dubai TV news, via Akhbar Al Emarat on YouTube)
+  un-gr-8:
+    match: 'remember|question|coming|start'
+    yt: zMG90qj-59g
+    parts:
+    - [21.35, 25.09]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 3.7 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-gr-15:
+    match: 'graduation|recruits|another|earlier'
+    yt: zMG90qj-59g
+    parts:
+    - [45.68, 48.15]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 2.5 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-g2-16:
+    match: 'subscribe|country|answer|asked'
+    yt: sjm2_hu4Fm8
+    parts:
+    - [50.76, 54.0]
+    crop: [0.08, 0.0, 0.84, 0.76]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service graduation (Dubai TV news, via Akhbar Al Emarat on YouTube)
+  un-gr-16:
+    match: 'graduation|recruits|another|earlier'
+    yt: zMG90qj-59g
+    parts:
+    - [48.31, 50.75]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 2.4 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-gr-7:
+    match: 'arrived|guests|desert|flags'
+    yt: zMG90qj-59g
+    parts:
+    - [17.48, 21.19]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 3.7 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-gr-14:
+    match: 'commanders|including|country|forces'
+    yt: zMG90qj-59g
+    parts:
+    - [42.51, 45.52]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 3.0 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-g2-18:
+    match: 'commanders|including|country|forces'
+    yt: sjm2_hu4Fm8
+    parts:
+    - [57.56, 60.8]
+    crop: [0.08, 0.0, 0.84, 0.76]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service graduation (Dubai TV news, via Akhbar Al Emarat on YouTube)
+  un-gr-5:
+    match: 'black|hawk|came'
+    yt: zMG90qj-59g
+    parts:
+    - [12.01, 14.55]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 2.5 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-gr-4:
+    match: 'black|hawk|came'
+    yt: zMG90qj-59g
+    parts:
+    - [9.61, 11.85]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 2.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-gr-2:
+    match: 'invisible|precisely|snipers|against'
+    yt: zMG90qj-59g
+    parts:
+    - [3.48, 6.72]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-gr-10:
+    match: 'invisible|precisely|snipers|against'
+    yt: zMG90qj-59g
+    parts:
+    - [29.05, 32.29]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-gr-12:
+    match: 'invisible|precisely|snipers|against'
+    yt: zMG90qj-59g
+    parts:
+    - [35.48, 38.59]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 3.1 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-gr-20:
+    match: 'everyone|closely|drill|watch'
+    yt: zMG90qj-59g
+    parts:
+    - [61.11, 63.59]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 2.5 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-g2-27:
+    match: 'carrying|attack|convoy|comes'
+    yt: sjm2_hu4Fm8
+    parts:
+    - [85.88, 88.24]
+    crop: [0.08, 0.0, 0.84, 0.76]
+    note: recruits story, 2.4 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service graduation (Dubai TV news, via Akhbar Al Emarat on YouTube)
+  un-gr-18:
+    match: 'carrying|attack|convoy|comes'
+    yt: zMG90qj-59g
+    parts:
+    - [54.28, 57.85]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 3.6 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-gr-19:
+    match: 'carrying|attack|convoy|comes'
+    yt: zMG90qj-59g
+    parts:
+    - [58.01, 60.95]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 2.9 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-gr-22:
+    match: 'important|recruits|shield|person'
+    yt: zMG90qj-59g
+    parts:
+    - [66.28, 68.69]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 2.4 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-gr-24:
+    match: 'important|recruits|shield|person'
+    yt: zMG90qj-59g
+    parts:
+    - [71.51, 74.89]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 3.4 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-g2-25:
+    match: 'important|recruits|shield|person'
+    yt: sjm2_hu4Fm8
+    parts:
+    - [79.88, 82.32]
+    crop: [0.08, 0.0, 0.84, 0.76]
+    note: recruits story, 2.4 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service graduation (Dubai TV news, via Akhbar Al Emarat on YouTube)
+  un-gr-25:
+    match: 'important|recruits|shield|person'
+    yt: zMG90qj-59g
+    parts:
+    - [75.05, 78.29]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-gr-9:
+    match: 'because|perfect|second|chance'
+    yt: zMG90qj-59g
+    parts:
+    - [25.25, 28.89]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 3.6 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-gr-17:
+    match: 'graduates|perfect|watched|second'
+    yt: zMG90qj-59g
+    parts:
+    - [50.91, 54.12]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-g2-26:
+    match: x
+    yt: sjm2_hu4Fm8
+    parts:
+    - [82.48, 85.72]
+    crop: [0.08, 0.0, 0.84, 0.76]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service graduation (Dubai TV news, via Akhbar Al Emarat on YouTube)
+  un-gr-27:
+    match: 'graduates|perfect|watched|second'
+    yt: zMG90qj-59g
+    parts:
+    - [81.08, 84.32]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-gr-28:
+    match: 'graduates|perfect|watched|second'
+    yt: zMG90qj-59g
+    parts:
+    - [84.48, 86.79]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 2.3 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-gr-26:
+    match: 'reviewed|standing|military|passing'
+    yt: zMG90qj-59g
+    parts:
+    - [78.45, 80.92]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 2.5 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-gr-29:
+    match: 'reviewed|standing|military|passing'
+    yt: zMG90qj-59g
+    parts:
+    - [86.95, 90.19]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-gr-30:
+    match: 'reviewed|standing|military|passing'
+    yt: zMG90qj-59g
+    parts:
+    - [90.35, 93.59]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-gr-31:
+    match: 'congratulated|finishing|graduates|training'
+    yt: zMG90qj-59g
+    parts:
+    - [93.75, 96.99]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-g2-35:
+    match: 'congratulated|finishing|graduates|training'
+    yt: sjm2_hu4Fm8
+    parts:
+    - [111.56, 114.8]
+    crop: [0.08, 0.0, 0.84, 0.76]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service graduation (Dubai TV news, via Akhbar Al Emarat on YouTube)
+  un-g2-13:
+    match: 'remember|promised|belongs|number'
+    yt: sjm2_hu4Fm8
+    parts:
+    - [40.36, 43.64]
+    crop: [0.08, 0.0, 0.84, 0.76]
+    note: recruits story, 3.3 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service graduation (Dubai TV news, via Akhbar Al Emarat on YouTube)
+  un-gr-21:
+    match: 'everything|military|achieved|country'
+    yt: zMG90qj-59g
+    parts:
+    - [63.75, 66.12]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 2.4 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-g2-36:
+    match: 'front|young|said'
+    yt: sjm2_hu4Fm8
+    parts:
+    - [114.96, 118.2]
+    crop: [0.08, 0.0, 0.84, 0.76]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service graduation (Dubai TV news, via Akhbar Al Emarat on YouTube)
+  un-g2-29:
+    match: 'prioritised|leadership|investing|resources'
+    yt: sjm2_hu4Fm8
+    parts:
+    - [91.8, 94.44]
+    crop: [0.08, 0.0, 0.84, 0.76]
+    note: recruits story, 2.6 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service graduation (Dubai TV news, via Akhbar Al Emarat on YouTube)
+  un-g2-34:
+    match: 'programme|national|special|service'
+    yt: sjm2_hu4Fm8
+    parts:
+    - [108.48, 111.4]
+    crop: [0.08, 0.0, 0.84, 0.76]
+    note: recruits story, 2.9 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service graduation (Dubai TV news, via Akhbar Al Emarat on YouTube)
+  un-g2-31:
+    match: 'recruits|bodies|minds|train'
+    yt: sjm2_hu4Fm8
+    parts:
+    - [98.0, 101.4]
+    crop: [0.08, 0.0, 0.84, 0.76]
+    note: recruits story, 3.4 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service graduation (Dubai TV news, via Akhbar Al Emarat on YouTube)
+  un-g2-21:
+    match: x
+    yt: sjm2_hu4Fm8
+    parts:
+    - [66.6, 69.84]
+    crop: [0.08, 0.0, 0.84, 0.76]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service graduation (Dubai TV news, via Akhbar Al Emarat on YouTube)
+  un-g2-10:
+    match: 'development|continuous|graduates|guardians'
+    yt: sjm2_hu4Fm8
+    parts:
+    - [30.16, 33.4]
+    crop: [0.08, 0.0, 0.84, 0.76]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service graduation (Dubai TV news, via Akhbar Al Emarat on YouTube)
+  un-g2-9:
+    match: 'discipline|classroom|training|fitness'
+    yt: sjm2_hu4Fm8
+    parts:
+    - [26.16, 30.0]
+    crop: [0.08, 0.0, 0.84, 0.76]
+    note: recruits story, 3.8 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service graduation (Dubai TV news, via Akhbar Al Emarat on YouTube)
+  un-g2-38:
+    match: 'graduation|recruits|another|earlier'
+    yt: sjm2_hu4Fm8
+    parts:
+    - [121.76, 124.68]
+    crop: [0.08, 0.0, 0.84, 0.76]
+    note: recruits story, 2.9 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service graduation (Dubai TV news, via Akhbar Al Emarat on YouTube)
+  un-gr-13:
+    match: 'guardians|soldiers|nation'
+    yt: zMG90qj-59g
+    parts:
+    - [38.75, 42.35]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 3.6 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-g2-28:
+    match: 'development|continuous|graduates|guardians'
+    yt: sjm2_hu4Fm8
+    parts:
+    - [88.4, 91.64]
+    crop: [0.08, 0.0, 0.84, 0.76]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service graduation (Dubai TV news, via Akhbar Al Emarat on YouTube)
+  un-sk-5:
+    match: 'everything|military|achieved|country'
+    yt: aKeHWVOYuY4
+    parts:
+    - [14.15, 16.82]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 2.7 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-g2-20:
+    match: 'helicopters|explosions|snipers|grass'
+    yt: sjm2_hu4Fm8
+    parts:
+    - [63.88, 66.44]
+    crop: [0.08, 0.0, 0.84, 0.76]
+    note: recruits story, 2.6 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service graduation (Dubai TV news, via Akhbar Al Emarat on YouTube)
+  un-g2-33:
+    match: 'belonging|loyalty|values|asked'
+    yt: sjm2_hu4Fm8
+    parts:
+    - [105.44, 108.32]
+    crop: [0.08, 0.0, 0.84, 0.76]
+    note: recruits story, 2.9 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service graduation (Dubai TV news, via Akhbar Al Emarat on YouTube)
+  un-g2-8:
+    match: 'recruits|families|marched|cheered'
+    yt: sjm2_hu4Fm8
+    parts:
+    - [22.76, 26.0]
+    crop: [0.08, 0.0, 0.84, 0.76]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service graduation (Dubai TV news, via Akhbar Al Emarat on YouTube)
+  un-g2-23:
+    match: 'prioritised|leadership|investing|resources'
+    yt: sjm2_hu4Fm8
+    parts:
+    - [73.08, 76.32]
+    crop: [0.08, 0.0, 0.84, 0.76]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service graduation (Dubai TV news, via Akhbar Al Emarat on YouTube)
+  un-g2-37:
+    match: 'recruits|smaller|person|group'
+    yt: sjm2_hu4Fm8
+    parts:
+    - [118.36, 121.6]
+    crop: [0.08, 0.0, 0.84, 0.76]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service graduation (Dubai TV news, via Akhbar Al Emarat on YouTube)
+  un-g2-22:
+    match: 'families|himself|filmed|phone'
+    yt: sjm2_hu4Fm8
+    parts:
+    - [70.0, 72.92]
+    crop: [0.08, 0.0, 0.84, 0.76]
+    note: recruits story, 2.9 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service graduation (Dubai TV news, via Akhbar Al Emarat on YouTube)
+  un-gr-11:
+    match: 'grandson|protect|young|today'
+    yt: zMG90qj-59g
+    parts:
+    - [32.45, 35.32]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 2.9 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-sk-22:
+    match: 'cornerstone|knowledge|emiratis|economy'
+    yt: aKeHWVOYuY4
+    parts:
+    - [65.58, 68.79]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Dubai Media Office (official YouTube channel)
+  un-sj-6:
+    match: 'anywhere|eaten|night'
+    yt: o9ApmOfyMxg
+    parts:
+    - [19.44, 22.96]
+    crop: [0.08, 0.1, 0.86, 0.88]
+    note: recruits story, 3.5 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Iftar with National Service recruits (Sharjah24, official YouTube channel)
+  un-sj-2:
+    match: 'recruits|training|walked|young'
+    yt: o9ApmOfyMxg
+    parts:
+    - [2.64, 4.88]
+    crop: [0.08, 0.1, 0.86, 0.88]
+    note: recruits story, 2.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Iftar with National Service recruits (Sharjah24, official YouTube channel)
+  un-em-14:
+    match: 'generation|soldiers|emiratis|students'
+    yt: EmL_5O-AlHM
+    parts:
+    - [43.48, 46.6]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: recruits story, 3.1 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-em-21:
+    match: 'university|students|number|these'
+    yt: EmL_5O-AlHM
+    parts:
+    - [67.12, 70.84]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: recruits story, 3.7 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-em-6:
+    match: 'understand|story|thing|know'
+    yt: EmL_5O-AlHM
+    parts:
+    - [16.04, 19.28]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-em-2:
+    match: 'graduates|diploma|without|months'
+    yt: EmL_5O-AlHM
+    parts:
+    - [2.68, 5.92]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-em-17:
+    match: 'graduates|diploma|without|months'
+    yt: EmL_5O-AlHM
+    parts:
+    - [53.56, 56.8]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-em-24:
+    match: 'graduates|diploma|without|months'
+    yt: EmL_5O-AlHM
+    parts:
+    - [77.8, 80.72]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: recruits story, 2.9 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-ew-9:
+    match: 'volunteer|emirati|women|many'
+    yt: mumPZAlY4Js
+    parts:
+    - [36.61, 39.39]
+    crop: [0.04, 0.16, 0.96, 0.85]
+    note: recruits story, 2.8 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-ew-10:
+    match: 'volunteer|emirati|women|many'
+    yt: mumPZAlY4Js
+    parts:
+    - [39.55, 41.99]
+    crop: [0.04, 0.16, 0.96, 0.85]
+    note: recruits story, 2.4 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-ep-13:
+    match: 'responsibility|soldiers|minister|defence'
+    yt: CBFnbfkCriw
+    parts:
+    - [50.36, 53.6]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-sj-3:
+    match: 'breaks|iftar|time|down'
+    yt: o9ApmOfyMxg
+    parts:
+    - [11.0, 13.28]
+    crop: [0.08, 0.1, 0.86, 0.88]
+    note: recruits story, 2.3 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Iftar with National Service recruits (Sharjah24, official YouTube channel)
+  un-em-20:
+    match: 'breaks|iftar|time|down'
+    yt: EmL_5O-AlHM
+    parts:
+    - [64.0, 66.96]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: recruits story, 3.0 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-sj-7:
+    match: 'training|imagine|desert|sunset'
+    yt: o9ApmOfyMxg
+    parts:
+    - [23.12, 26.4]
+    crop: [0.08, 0.1, 0.86, 0.88]
+    note: recruits story, 3.3 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: Iftar with National Service recruits (Sharjah24, official YouTube channel)
+  un-em-34:
+    match: 'training|imagine|desert|sunset'
+    yt: EmL_5O-AlHM
+    parts:
+    - [110.32, 113.56]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-em-28:
+    match: 'speech|carpet|shared|stage'
+    yt: EmL_5O-AlHM
+    parts:
+    - [90.76, 94.0]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-em-39:
+    match: 'responsibility|soldiers|minister|country'
+    yt: EmL_5O-AlHM
+    parts:
+    - [153.12, 156.36]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-em-29:
+    match: 'together|emirates|national|emirate'
+    yt: EmL_5O-AlHM
+    parts:
+    - [94.16, 97.4]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-ep-24:
+    match: 'recruits|national|training|learned'
+    yt: CBFnbfkCriw
+    parts:
+    - [87.04, 90.28]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-ep-3:
+    match: 'training|hafeer|centre|place'
+    yt: CBFnbfkCriw
+    parts:
+    - [6.72, 9.96]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-ep-6:
+    match: 'discipline|classroom|training|fitness'
+    yt: CBFnbfkCriw
+    parts:
+    - [17.16, 19.76]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: recruits story, 2.6 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-ep-4:
+    match: 'discipline|classroom|training|fitness'
+    yt: CBFnbfkCriw
+    parts:
+    - [10.12, 13.36]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-ep-21:
+    match: 'young|front|said'
+    yt: CBFnbfkCriw
+    parts:
+    - [77.32, 80.4]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: recruits story, 3.1 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-ep-22:
+    match: 'guardians|soldiers|nation'
+    yt: CBFnbfkCriw
+    parts:
+    - [80.56, 84.4]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: recruits story, 3.8 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-ep-16:
+    match: 'programme|national|special|service'
+    yt: CBFnbfkCriw
+    parts:
+    - [60.56, 63.8]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-ep-18:
+    match: 'showing|these|young|crown'
+    yt: CBFnbfkCriw
+    parts:
+    - [67.92, 71.16]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-ep-14:
+    match: 'scientists|engineers|soldiers|builders'
+    yt: CBFnbfkCriw
+    parts:
+    - [53.76, 57.0]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-ep-19:
+    match: 'scientists|engineers|soldiers|national'
+    yt: CBFnbfkCriw
+    parts:
+    - [71.32, 74.56]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-ep-11:
+    match: 'scientists|engineers|soldiers|builders'
+    yt: CBFnbfkCriw
+    parts:
+    - [33.24, 36.48]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-ep-17:
+    match: 'recruits|training|national|learned'
+    yt: CBFnbfkCriw
+    parts:
+    - [63.96, 67.76]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: recruits story, 3.8 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-ep-2:
+    match: 'training|centre|hafeer|place'
+    yt: CBFnbfkCriw
+    parts:
+    - [3.88, 6.56]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: recruits story, 2.7 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-ep-8:
+    match: 'front|young|said'
+    yt: CBFnbfkCriw
+    parts:
+    - [23.32, 26.08]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: recruits story, 2.8 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-ep-15:
+    match: 'scientists|engineers|soldiers|builders'
+    yt: CBFnbfkCriw
+    parts:
+    - [57.16, 60.4]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-em-7:
+    match: 'recruits|training|fasting|sweihan'
+    yt: EmL_5O-AlHM
+    parts:
+    - [19.44, 22.44]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: recruits story, 3.0 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-ew-3:
+    match: 'generation|machines|towers|knows'
+    yt: mumPZAlY4Js
+    parts:
+    - [6.95, 10.19]
+    crop: [0.04, 0.16, 0.96, 0.85]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-ew-21:
+    match: 'generation|building|together|emirates'
+    yt: mumPZAlY4Js
+    parts:
+    - [76.65, 79.62]
+    crop: [0.04, 0.16, 0.96, 0.85]
+    note: recruits story, 3.0 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-ew-25:
+    match: 'generation|emirates|together|building'
+    yt: mumPZAlY4Js
+    parts:
+    - [77.45, 79.55]
+    crop: [0.04, 0.16, 0.96, 0.85]
+    note: recruits story, 2.1 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-ew-22:
+    match: 'generation|together|emirates|building'
+    yt: mumPZAlY4Js
+    parts:
+    - [79.78, 83.52]
+    crop: [0.04, 0.16, 0.96, 0.85]
+    note: recruits story, 3.7 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-em-36:
+    match: 'dedication|discipline|recruits|national'
+    yt: EmL_5O-AlHM
+    parts:
+    - [130.2, 132.6]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  un-em-37:
+    match: 'dedication|discipline|recruits|national'
+    yt: EmL_5O-AlHM
+    parts:
+    - [133.6, 136.84]
+    crop: [0.1, 0.17, 0.83, 0.9]
+    note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
+    credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)

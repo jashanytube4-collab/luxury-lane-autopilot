@@ -106,3 +106,26 @@ def test_flex_plays_short_local_clip_at_its_own_length(tmp_path, monkeypatch):
     assert not pk.clip(["q"], 4.2, tmp_path / "x.mp4", "cut", dmin=core.FLEX_MIN)
     pk, cuts = _flex_picker(tmp_path, monkeypatch, 9.0)              # long clip: full slot
     assert pk.clip(["sb:lib/court"], 4.2, tmp_path / "x.mp4", "cut", dmin=core.FLEX_MIN) == 4.2
+
+
+def test_unused_clip_of_second_query_beats_second_use_of_first(tmp_path, monkeypatch):
+    """capone QA #23: a 'cash|ledger' slot re-used a cash clip (2nd window) while ledger clips were still unused -> ~35 repeats.
+    Now every query's UNUSED local clips come first; a 2nd use only when all of them are used."""
+    monkeypatch.chdir(tmp_path)
+    lib = {"sb:lib/cash": [dict(id="cash1", url="c", credit="", source="local", length=20.0)],
+           "sb:lib/ledger": [dict(id="led1", url="l", credit="", source="local", length=20.0)]}
+    monkeypatch.setattr(core.assets, "search_clips", lambda q, n=4, ctx="": lib.get(q, []))
+    monkeypatch.setattr(core.assets, "localize", lambda s: s["id"] + ".mp4")
+    monkeypatch.setattr(core, "probe", lambda p: (640, 480, 20.0))
+    used = []
+    monkeypatch.setattr(core, "cut_clip", lambda loc, st, d, out, *a: used.append(loc))
+    monkeypatch.setattr(core, "shot_ok", lambda p: True)
+    monkeypatch.setattr(core, "frame_ok", lambda p: True)
+    pk = core.Picker.__new__(core.Picker)
+    pk.win, pk.reuse, pk.credits, pk.prof = {}, False, [], {}
+    import re
+    pk.avoid = re.compile(r"(?!x)x")
+    q = ["sb:lib/cash", "sb:lib/ledger"]
+    for _ in range(3):
+        assert pk.clip(q, 4.0, tmp_path / "x.mp4", "cut")
+    assert used == ["cash1.mp4", "led1.mp4", "cash1.mp4"]

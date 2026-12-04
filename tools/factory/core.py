@@ -396,13 +396,34 @@ class Picker:
         """Cut one shot of d s; returns the seconds used (truthy) or 0. dmin (flex): a hand-vetted LOCAL library clip shorter than d
         but >= dmin plays at its own length and the caller gives the rest of the slot to the next shot (capone QA #21, 2026-12-04:
         slots cut to the shortest period clips = 214 shots for 126 clips -> ~40 clips shown twice)."""
+        # two passes (capone QA #23, 2026-12-04): first every query's UNUSED local clips, only then a 2nd use (oldest first use first);
+        # before, a 'cash|ledger' slot re-used a cash clip while ledger clips were still unused -> ~35 clips shown twice
+        found = {}                                     # one search per query for both passes (web searches are not repeated)
+        for second in ((None,) if self.reuse else (False, True)):
+            got = self._clip(queries, d, out, trans, loose, dmin, second, found)
+            if got:
+                return got
+        return 0
+
+    def _clip(self, queries, d, out, trans, loose, dmin, second, found):
+        """second None = reuse mode (up to 8 windows); False = unused local clips + web clips; True = 2nd use of local clips only."""
         seen = set()
         for q in queries:
             if not q or q in seen:
                 continue
             seen.add(q)
-            srcs = [s for s in assets.search_clips(q, 4, ctx="*" if loose else " ".join(queries)) if len(self.win.get(s["id"], [])) < (8 if self.reuse else (2 if s["source"] == "local" else 3)) and not self.avoid.search(s["credit"])]
-            srcs.sort(key=lambda s: len(self.win.get(s["id"], [])))     # unused sources first = more variety
+            if q not in found:
+                found[q] = assets.search_clips(q, 4, ctx="*" if loose else " ".join(queries))
+            n = lambda s: len(self.win.get(s["id"], []))
+            if second is None:
+                keep = lambda s: n(s) < 8
+            elif second:
+                keep = lambda s: s["source"] == "local" and n(s) == 1
+            else:
+                keep = lambda s: n(s) < (1 if s["source"] == "local" else 3)
+            srcs = [s for s in found[q] if keep(s) and not self.avoid.search(s["credit"])]
+            last = getattr(self, "last", {})
+            srcs.sort(key=lambda s: (len(self.win.get(s["id"], [])), last.get(s["id"], -99)))   # unused first, then the longest-ago use
             # local hand-vetted libraries: try EVERY clip (cheap, cached probe); the first 6 least-used were often all shorter than the
             # slot -> theme looked dry -> street fallback on judge/jury beats (capone QA #16, 2026-12-04)
             for s in (srcs if srcs and all(x["source"] == "local" for x in srcs) else srcs[:6]):

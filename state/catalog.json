@@ -22737,6 +22737,7 @@
   "last_short": "2026-12-02",
   "montage_exhausted": true,
   "montage_used": 3,
+  "no_hamdan": true,
   "remix_exhausted": true,
   "remix_ranges": [
    [
@@ -22751,12 +22752,14 @@
     43.459999999999994
    ]
   ],
+  "video_exhausted": true,
   "video_len": 58
  },
  "official film egJ-2TN1h8A official footage of sheikh hamdan": {
   "last_short": "2026-12-02",
   "montage_exhausted": true,
   "montage_used": 5,
+  "no_hamdan": true,
   "remix_exhausted": true,
   "remix_ranges": [
    [
@@ -22775,6 +22778,7 @@
     40.86
    ]
   ],
+  "video_exhausted": true,
   "video_len": 57
  },
  "official film eoBysvS3RtY dubai crown prince sheikh hamdan arrives in india | welcomed": {
@@ -22943,7 +22947,7 @@
   "video_len": 55
  },
  "official film kxry15MvurA sheikh hamdan fazza dubai crown prince meets icc president j": {
-  "last_short": "2026-12-02",
+  "last_short": "2026-12-05",
   "montage_used": 6,
   "remix_exhausted": true,
   "remix_ranges": [
@@ -22961,6 +22965,21 @@
    ]
   ],
   "remix_reset": "2026-12-01",
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    7.52,
+    9.296666666666667
+   ],
+   [
+    24.88666666666667,
+    26.596666666666664
+   ],
+   [
+    42.15333333333333,
+    43.93000000000001
+   ]
+  ],
   "video_len": 66
  },
  "official film l4bzl4gKFfg co-pilot stabs captain aboard israel-bound flight fz1073, pl": {
@@ -23047,6 +23066,7 @@
    ]
   ],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 35
  },
  "official film o-8lfWUz9DA flydubai hero captain smit in tears in emotional video call": {
@@ -23286,6 +23306,7 @@
   "last_short": "2026-12-02",
   "montage_exhausted": true,
   "montage_used": 5,
+  "no_hamdan": true,
   "remix_exhausted": true,
   "remix_ranges": [
    [
@@ -23304,6 +23325,7 @@
     31.344766666666665
    ]
   ],
+  "video_exhausted": true,
   "video_len": 75
  },
  "official film xt5G1OW70F8 flydubai pilot smit machchhar recovering in uae hospital, in": {

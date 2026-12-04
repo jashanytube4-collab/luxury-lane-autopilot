@@ -381,7 +381,14 @@ class Picker:
         lo, hi = (0.0, max(length - d, 0)) if length < 60 else (length * 0.06, max(length * 0.94 - d, length * 0.06))
         cand = [lo + (hi - lo) * i / 11 for i in range(12)]
         rng.shuffle(cand)
-        return [c for c in cand if all(c + d + 2 < u0 or c > u1 + 2 for u0, u1 in used)]
+        free = [c for c in cand if all(c + d + 2 < u0 or c > u1 + 2 for u0, u1 in used)]
+        if free or self.reuse or src.get("source") != "local" or len(used) != 1:
+            return free
+        # a short hand-vetted library clip has room for ONE window: allow its 2nd use (the per-video cap) only far from the 1st, so a
+        # dry court/prison theme repeats a real courtroom ~45 s later instead of printing presses on the judge lines (capone QA #18)
+        return cand if getattr(self, "k", 0) - getattr(self, "last", {}).get(src["id"], -99) >= self.REPEAT_GAP else []
+
+    REPEAT_GAP = 15   # successful shots between the two uses of one local clip
 
     def clip(self, queries, d, out: Path, trans, loose=False):
         seen = set()
@@ -411,6 +418,8 @@ class Picker:
                         print("cut failed", s["id"], str(e)[-120:]); break
                     if shot_ok(out) and (not needs_face_check(s) or frame_ok(out)):
                         self.credits.append(s["credit"])
+                        self.k = getattr(self, "k", 0) + 1
+                        self.last = getattr(self, "last", {}); self.last[s["id"]] = self.k
                         return True
         return False
 

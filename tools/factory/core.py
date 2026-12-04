@@ -391,7 +391,9 @@ class Picker:
             seen.add(q)
             srcs = [s for s in assets.search_clips(q, 4, ctx="*" if loose else " ".join(queries)) if len(self.win.get(s["id"], [])) < (8 if self.reuse else (2 if s["source"] == "local" else 3)) and not self.avoid.search(s["credit"])]
             srcs.sort(key=lambda s: len(self.win.get(s["id"], [])))     # unused sources first = more variety
-            for s in srcs[:6]:
+            # local hand-vetted libraries: try EVERY clip (cheap, cached probe); the first 6 least-used were often all shorter than the
+            # slot -> theme looked dry -> street fallback on judge/jury beats (capone QA #16, 2026-12-04)
+            for s in (srcs if srcs and all(x["source"] == "local" for x in srcs) else srcs[:6]):
                 loc = assets.localize(s)
                 if not loc:
                     continue
@@ -417,7 +419,8 @@ _SB_LEN: dict = {}
 
 
 def _sb_len(q) -> float:
-    """Median length (s) of the local library clips behind sb:<lib>/<theme> queries; 0 when the slot has none."""
+    """Slot length (s) for local library clips behind sb:<lib>/<theme> queries: the 35th-percentile clip length, so ~2/3 of the clips
+    fit a slot (the median left half the 2.6-3.6 s period court clips unusable, capone QA #16); 0 when the slot has none."""
     qs = q if isinstance(q, list) else str(q or "").split("|")
     ds = []
     for x in (x.strip() for x in qs):
@@ -427,7 +430,7 @@ def _sb_len(q) -> float:
         if x not in _SB_LEN:
             _SB_LEN[x] = [probe(str(f.resolve()))[2] or 0.0 for f in sorted(d.glob("*.mp4"))] if d.is_dir() else []
         ds += [v for v in _SB_LEN[x] if v > 0]
-    return sorted(ds)[len(ds) // 2] if ds else 0.0
+    return sorted(ds)[int(len(ds) * 0.35)] if ds else 0.0
 
 
 def _sb_siblings(sbq) -> list:

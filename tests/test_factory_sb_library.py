@@ -28,12 +28,13 @@ def test_siblings_follow_fallback_list(tmp_path, monkeypatch):
     assert core._sb_siblings(["sb:lib/ledger"]) == ["sb:lib/city"]
 
 
-def test_sb_len_is_median_of_local_clips(tmp_path, monkeypatch):
+def test_sb_len_fits_most_local_clips(tmp_path, monkeypatch):
     monkeypatch.chdir(tmp_path)
     core._SB_LEN.clear()
-    for i, s in enumerate((2, 3, 9)):
+    for i, s in enumerate((2, 3, 3, 5, 9, 10)):
         _clip(tmp_path / "factory/stock/lib/court" / f"c{i}.mp4", s)
-    assert 2.5 < core._sb_len(["sb:lib/court"]) < 3.5
+    v = core._sb_len(["sb:lib/court"])
+    assert 2.5 < v < 3.5                              # 35th percentile: 5/6 clips fit (median 5 s would leave half unusable)
     assert core._sb_len("a normal search") == 0.0
     core._SB_LEN.clear()
 
@@ -43,3 +44,18 @@ def test_local_library_clips_skip_face_filter():
     assert core.needs_face_check({"source": "archive", "id": "x"}) is True
     assert core.needs_face_check({"source": "pexels"}) is True
     assert core.needs_face_check(None) is True
+
+
+def test_picker_tries_every_local_clip(tmp_path, monkeypatch):
+    """capone QA #16: 6 least-used court clips were all too short -> the 14 others were never tried -> Chicago streets on the judge."""
+    monkeypatch.chdir(tmp_path)
+    srcs = [dict(id=f"sb_c{i}", url=f"c{i}", credit="", source="local", length=0) for i in range(10)]
+    tried = []
+    monkeypatch.setattr(core.assets, "search_clips", lambda q, n=4, ctx="": srcs)
+    monkeypatch.setattr(core.assets, "localize", lambda s: tried.append(s["id"]) or None)
+    pk = core.Picker.__new__(core.Picker)
+    pk.win, pk.reuse, pk.credits = {}, False, []
+    import re
+    pk.avoid = re.compile(r"(?!x)x")
+    assert pk.clip(["sb:lib/court"], 4.0, tmp_path / "x.mp4", "cut") is False
+    assert len(tried) == 10

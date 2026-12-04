@@ -57,7 +57,7 @@ def test_picker_tries_every_local_clip(tmp_path, monkeypatch):
     pk.win, pk.reuse, pk.credits = {}, False, []
     import re
     pk.avoid = re.compile(r"(?!x)x")
-    assert pk.clip(["sb:lib/court"], 4.0, tmp_path / "x.mp4", "cut") is False
+    assert not pk.clip(["sb:lib/court"], 4.0, tmp_path / "x.mp4", "cut")
     assert len(tried) == 10
 
 
@@ -74,3 +74,35 @@ def test_short_local_clip_second_use_only_far_away():
     assert pk._windows(web, 3.0, 2.8) == []                       # web sources keep unique windows
     pk.win["c"].append((0.1, 2.9))
     assert pk._windows(local, 3.0, 2.8) == []                     # never a 3rd window
+
+
+def _flex_picker(tmp_path, monkeypatch, length, source="local"):
+    monkeypatch.chdir(tmp_path)
+    src = dict(id="sb_c", url="c", credit="", source=source, length=length)
+    cuts = []
+    monkeypatch.setattr(core.assets, "search_clips", lambda q, n=4, ctx="": [src])
+    monkeypatch.setattr(core.assets, "localize", lambda s: "c.mp4")
+    monkeypatch.setattr(core, "probe", lambda p: (640, 480, length))
+    monkeypatch.setattr(core, "cut_clip", lambda loc, st, d, out, *a: cuts.append(d))
+    monkeypatch.setattr(core, "shot_ok", lambda p: True)
+    monkeypatch.setattr(core, "frame_ok", lambda p: True)
+    pk = core.Picker.__new__(core.Picker)
+    pk.win, pk.reuse, pk.credits, pk.prof = {}, False, [], {}
+    import re
+    pk.avoid = re.compile(r"(?!x)x")
+    return pk, cuts
+
+
+def test_flex_plays_short_local_clip_at_its_own_length(tmp_path, monkeypatch):
+    """capone QA #21: slots cut to the shortest period clips = 214 shots for 126 clips -> ~40 repeats. Flex: a 3.0 s local clip
+    fills a 4.2 s slot with 2.85 s (the caller gives the rest to the next shot); without flex it is skipped; web clips never flex."""
+    pk, cuts = _flex_picker(tmp_path, monkeypatch, 3.0)
+    assert not pk.clip(["sb:lib/court"], 4.2, tmp_path / "x.mp4", "cut")
+    got = pk.clip(["sb:lib/court"], 4.2, tmp_path / "x.mp4", "cut", dmin=core.FLEX_MIN)
+    assert abs(got - 2.85) < 1e-6 and abs(cuts[-1] - 2.85) < 1e-6
+    pk, cuts = _flex_picker(tmp_path, monkeypatch, 2.0)              # shorter than FLEX_MIN: still skipped
+    assert not pk.clip(["sb:lib/court"], 4.2, tmp_path / "x.mp4", "cut", dmin=core.FLEX_MIN)
+    pk, cuts = _flex_picker(tmp_path, monkeypatch, 3.0, source="pexels")
+    assert not pk.clip(["q"], 4.2, tmp_path / "x.mp4", "cut", dmin=core.FLEX_MIN)
+    pk, cuts = _flex_picker(tmp_path, monkeypatch, 9.0)              # long clip: full slot
+    assert pk.clip(["sb:lib/court"], 4.2, tmp_path / "x.mp4", "cut", dmin=core.FLEX_MIN) == 4.2

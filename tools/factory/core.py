@@ -143,6 +143,7 @@ def _wrap(d, text, font, maxw):
 TENSE = re.compile(r"\b(war|death|dead|killed|kill|massacre|betray\w*|murder\w*|fire|burn\w*|blood\w*|siege|attack\w*|collaps\w*|fell|crash\w*|execut\w*|doomed|never|disaster|explo\w*)\b", re.I)
 REVEAL = re.compile(r"\b(then|until|suddenly|but|truth|secret|discovered|finally|revealed|instead|except)\b", re.I)
 CARD_MAX, CLIP_MAX, CHUNK = 2.6, 5.8, 4.2
+FLEX_MIN = 2.2      # shortest natural-length local library shot (Picker.clip dmin)
 IA_UA = "VideoFactory/1.0 (documentary tool; honest client)"
 
 
@@ -390,7 +391,10 @@ class Picker:
 
     REPEAT_GAP = 15   # successful shots between the two uses of one local clip
 
-    def clip(self, queries, d, out: Path, trans, loose=False):
+    def clip(self, queries, d, out: Path, trans, loose=False, dmin=None):
+        """Cut one shot of d s; returns the seconds used (truthy) or 0. dmin (flex): a hand-vetted LOCAL library clip shorter than d
+        but >= dmin plays at its own length and the caller gives the rest of the slot to the next shot (capone QA #21, 2026-12-04:
+        slots cut to the shortest period clips = 214 shots for 126 clips -> ~40 clips shown twice)."""
         seen = set()
         for q in queries:
             if not q or q in seen:
@@ -408,20 +412,21 @@ class Picker:
                 if not w:
                     continue
                 length = ln or s.get("length") or 0
-                if h < 360 or length < d + (0.15 if s["source"] == "local" else 0.5):   # skip postage-stamp sources: upscaled mush
+                dd = min(d, length - 0.15) if (dmin and s["source"] == "local") else d
+                if h < 360 or dd < (dmin or 0) or length < dd + (0.15 if s["source"] == "local" else 0.5):   # skip postage-stamp sources: upscaled mush
                     continue
-                for st in self._windows(s, length, d)[:2]:
-                    self.win.setdefault(s["id"], []).append((st, st + d))
+                for st in self._windows(s, length, dd)[:2]:
+                    self.win.setdefault(s["id"], []).append((st, st + dd))
                     try:
-                        cut_clip(loc, st, d, out, self.prof, trans, w / max(h, 1))
+                        cut_clip(loc, st, dd, out, self.prof, trans, w / max(h, 1))
                     except RuntimeError as e:
                         print("cut failed", s["id"], str(e)[-120:]); break
                     if shot_ok(out) and (not needs_face_check(s) or frame_ok(out)):
                         self.credits.append(s["credit"])
                         self.k = getattr(self, "k", 0) + 1
                         self.last = getattr(self, "last", {}); self.last[s["id"]] = self.k
-                        return True
-        return False
+                        return dd
+        return 0
 
 
 _SB_LEN: dict = {}
@@ -502,11 +507,14 @@ def plan_shots(beats, timing, prof, work: Path, broll=()):
             else:
                 span = rest / nmed
                 k = max(1, int(-(-span // CLIP_MAX)), int(round(span / CHUNK)))
-                med = _sb_len(v.get("q")) if v["t"] == "video" else 0.0
-                if med:                                        # local period clips are often 2-4 s: cut slots to fit them (else they are skipped and the theme runs dry)
-                    k = max(k, int(round(span / min(CHUNK, max(2.2, med - 0.4)))))
                 slots += [(v, span / k)] * k
-        for si, (v, sd) in enumerate(slots):
+        si = -1
+        while si + 1 < len(slots):
+            si += 1
+            v, sd = slots[si]
+            # flex (local period libraries): any slot but the beat's last may come out shorter (a 2.6 s courtroom clip plays whole);
+            # the rest of its time goes to the next slot, so every clip plays at its natural length and fewer shots need fewer clips
+            flex = FLEX_MIN if (v["t"] == "video" and si + 1 < len(slots) and slots[si + 1][0]["t"] == "video" and sd > FLEX_MIN + 0.3) else None
             first = si == 0
             trans = "cut"
             if first and bi > 0:
@@ -552,12 +560,19 @@ def plan_shots(beats, timing, prof, work: Path, broll=()):
                         used_photos.update((pool[0]["id"], assets._title(pool[0].get("credit", "")))); credits.append(pool[0]["credit"])
                         kenburns(pool[0]["path"], min(sd, 4.6), sp.with_name(sp.stem + "_p.mp4"), prof, bi + si, trans)
                         sp = sp.with_name(sp.stem + "_p.mp4"); kind = "photo"
-                if kind is None and v["t"] != "clip" and vqs and pk.clip(vqs, sd, sp, trans):
+                got = pk.clip(vqs, sd, sp, trans, dmin=flex) if (kind is None and v["t"] != "clip" and vqs) else 0
+                if got:
                     kind = "clip"
                 if kind is None and v["t"] == "clip":
                     cut_clip(v["path"], 0, sd, sp, prof, trans, 1.78); kind = "clip"
-                if kind is None and sib and pk.clip(sib, sd, sp, trans):   # theme ran dry: another theme of the same licensed/period library, not a hold
-                    kind = "clip"
+                if kind is None and sib:                                    # theme ran dry: another theme of the same licensed/period library, not a hold
+                    got = pk.clip(sib, sd, sp, trans, dmin=flex)
+                    kind = "clip" if got else None
+                if got and got < sd - 0.01:                                 # flex shot shorter than its slot: the rest goes to the next slot
+                    v2, sd2 = slots[si + 1]
+                    rest_t = sd2 + sd - got
+                    slots[si + 1:si + 2] = [(v2, rest_t)] if rest_t <= CLIP_MAX else [(v2, rest_t / 2)] * 2
+                    sd = got
                 if kind is None:
                     if pk.clip(pk.broll, sd, sp, trans):                    # themed b-roll keeps it moving
                         kind = "clip"

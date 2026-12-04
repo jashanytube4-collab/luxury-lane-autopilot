@@ -3746,7 +3746,11 @@
  },
  "hamdan bin mohammed attends dubai majlis as government and business leaders align on next phase of growth": {
   "fails": 1,
-  "no_video_until": "2026-12-04"
+  "last_short": "2026-12-04",
+  "no_video_until": "2026-12-04",
+  "photo_short": true,
+  "shorts_made": 1,
+  "shot_ranges": []
  },
  "hamdan bin mohammed attends dubai metaverse assembly at the museum of the future": {
   "last_short": "2026-11-21",

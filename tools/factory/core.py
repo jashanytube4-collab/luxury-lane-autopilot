@@ -144,6 +144,7 @@ TENSE = re.compile(r"\b(war|death|dead|killed|kill|massacre|betray\w*|murder\w*|
 REVEAL = re.compile(r"\b(then|until|suddenly|but|truth|secret|discovered|finally|revealed|instead|except)\b", re.I)
 CARD_MAX, CLIP_MAX, CHUNK = 2.6, 5.8, 4.2
 FLEX_MIN = 2.2      # shortest natural-length local library shot (Picker.clip dmin)
+ARCHIVE_CHUNK = 5.2  # target shot length for local period-library (sb:) slots
 IA_UA = "VideoFactory/1.0 (documentary tool; honest client)"
 
 
@@ -506,7 +507,10 @@ def plan_shots(beats, timing, prof, work: Path, broll=()):
                 slots.append((v, dd(v)))
             else:
                 span = rest / nmed
-                k = max(1, int(-(-span // CLIP_MAX)), int(round(span / CHUNK)))
+                # local period libraries: ~5 s archive shots (capone QA #22: 4.2 s slots = 143 shots for 126 clips -> the busy court/ledger
+                # themes ran out and ~35 clips were shown twice); flex still plays a shorter clip whole
+                ch = ARCHIVE_CHUNK if (v["t"] == "video" and _sb_len(v.get("q"))) else CHUNK
+                k = max(1, int(-(-span // CLIP_MAX)), int(round(span / ch)))
                 slots += [(v, span / k)] * k
         si = -1
         while si + 1 < len(slots):

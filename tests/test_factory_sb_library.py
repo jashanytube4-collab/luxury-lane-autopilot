@@ -129,3 +129,15 @@ def test_unused_clip_of_second_query_beats_second_use_of_first(tmp_path, monkeyp
     for _ in range(3):
         assert pk.clip(q, 4.0, tmp_path / "x.mp4", "cut")
     assert used == ["cash1.mp4", "led1.mp4", "cash1.mp4"]
+
+
+def test_local_credit_from_credits_file(tmp_path, monkeypatch):
+    """CC BY-SA library films must carry their credit line into credits.txt (Lustig Albert-Kahn films, 2026-12-05)."""
+    from tools.factory import assets
+    monkeypatch.chdir(tmp_path)
+    lib = tmp_path / "factory/stock/lib"
+    _clip(lib / "city" / "ak_street.mp4", 1)
+    _clip(lib / "city" / "sb123.mp4", 1)
+    (lib / "CREDITS.txt").write_text("ak_|Albert-Kahn - CC BY-SA 4.0 - Wikimedia Commons\n", encoding="utf-8")
+    got = {c["ref"]: c["credit"] for c in assets.search_clips("sb:lib/city")}
+    assert got == {"ak_street": "Albert-Kahn - CC BY-SA 4.0 - Wikimedia Commons", "sb123": ""}

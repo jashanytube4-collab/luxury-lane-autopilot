@@ -440,11 +440,23 @@ def stock_video(query: str, n: int = 4) -> list:
     return out[:n]
 
 
+def local_credit(f: Path) -> str:
+    """Credit line for a hand-vetted local library clip: CREDITS.txt in the theme folder, then the library root, lines
+    '<file-name prefix>|<credit>' (first matching prefix wins). CC BY / CC BY-SA films need this line in the description."""
+    for c in (f.parent / "CREDITS.txt", f.parent.parent / "CREDITS.txt"):
+        if c.exists():
+            for line in c.read_text(encoding="utf-8").splitlines():
+                pre, _, cred = line.partition("|")
+                if cred.strip() and pre.strip() and f.stem.startswith(pre.strip()):
+                    return cred.strip()
+    return ""
+
+
 def search_clips(query: str, n: int = 4, sources=("wikimedia_video", "archive", "nasa_video", "stock"), ctx: str = "") -> list:
     """Cached list of cuttable moving-video sources for a query (cheapest relevance first)."""
     if query.startswith("sb:"):                          # licensed Storyblocks clips downloaded by hand/by Rocky into factory/stock/<theme>/ (laptop render only)
         d = Path("factory/stock") / query[3:].strip()
-        return [dict(id="sb_" + f.stem, ref=f.stem, url=str(f.resolve()), length=0, credit="", source="local")
+        return [dict(id="sb_" + f.stem, ref=f.stem, url=str(f.resolve()), length=0, credit=local_credit(f), source="local")
                 for f in sorted(d.glob("*.mp4"))] if d.is_dir() else []
     if query.startswith("ia:"):                          # pinned archive.org item picked by hand in the script's broll list (US gov / Prelinger only)
         ident = query[3:].strip()

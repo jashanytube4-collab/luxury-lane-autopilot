@@ -376,6 +376,9 @@ class Picker:
         self.avoid = re.compile("|".join(prof.get("avoid", [])) or r"(?!x)x", re.I)
         self.n = 0
         self.reuse = False
+        self.log = work / "shots" / "sources.txt"   # shot file -> library/web clip id + window, for per-second QA (capone QA #31)
+        self.log.parent.mkdir(parents=True, exist_ok=True)
+        self.log.write_text("", encoding="utf-8")
 
     def _windows(self, src, length, d):
         used = [] if self.reuse else self.win.get(src["id"], [])
@@ -447,6 +450,9 @@ class Picker:
                         self.credits.append(s["credit"])
                         self.k = getattr(self, "k", 0) + 1
                         self.last = getattr(self, "last", {}); self.last[s["id"]] = self.k
+                        if getattr(self, "log", None):
+                          with open(self.log, "a", encoding="utf-8") as f:
+                            f.write(f"{Path(out).name}\t{s['id']}\t{st:.1f}-{st + dd:.1f}\t{'2nd' if second else 'reuse' if second is None else '1st'}\t{q}\n")
                         return dd
         return 0
 

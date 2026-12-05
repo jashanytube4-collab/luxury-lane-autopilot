@@ -260,6 +260,7 @@ RULES = [
     (24, "maximum drama", ["drama", "open loop", "editing cues"], "heuristic: short lines, questions, cliffhangers, cues"),
     (25, "where to find people footage", [], "PROCESS: sourcing is done at tagging/library time; gate only requires real clips"),
     (26, "topic-only trigger runs all rules", [], "PROCESS: render entry refuses without a valid gate stamp"),
+    (27, "never two Storyblocks clips back to back (rule 53d)", ["stock back to back"], ""),
 ]
 
 
@@ -589,6 +590,13 @@ def run_gate(path: Path, use_voice: bool = True) -> tuple[list[str], list[str], 
             elif a.startswith("sb-") and b.startswith("sb-") and 0 <= gap < 12 and dist < 32:
                 fails.append(f"[repeat: stock looks alike {dist:.0f}] {b} @{fmt(ub['t0'])} ~ {a} @{fmt(ua['t0'])} "
                              f"(same kind of picture within seconds)")
+    # 4e. rule 53d (owner 2026-12-05): never two Storyblocks clips back to back - a real clip between every stock clip
+    prev = None
+    for sh_ in shots:
+        if prev is not None and sh_["tok"] != prev["tok"] and sh_["tok"].startswith("sb-") and prev["tok"].startswith("sb-"):
+            fails.append(f"[stock back to back] {sh_['tok']} @{fmt(sh_['t0'])} right after {prev['tok']} -> put a real clip "
+                         f"between {ref(sh_)}")
+        prev = sh_
     # 4d. thumbnail scene tokens must exist (render 40407164763: 'clip:ig-falcon-blue' unknown -> no thumbnail)
     scene = str((s.get("thumbnail") or {}).get("scene", "") or "")
     for part in [x for x in scene.split("|") if x]:

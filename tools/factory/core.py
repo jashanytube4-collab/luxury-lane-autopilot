@@ -868,18 +868,22 @@ def build(pack_path, preview=0):
     out = work / ("preview.mp4" if preview else "final.mp4")
     fonts = FONTS.as_posix().replace(":", r"\:")
     vf = f"subtitles='{ass.as_posix().replace(':', chr(92) + ':')}':fontsdir='{fonts}'"
-    cmd = [FF, "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", sl, "-i", work / "voice.wav"]
-    cmd += ["-i", work / "sfx.wav"]
+    # AUDIO IS MIXED FIRST, ALONE, to a PCM file (owner 2026-12-05: voice cut mid-sentence. Cause found: mixing inside the same
+    # ffmpeg run as the slow video filters starved the audio graph -> 16 silent holes (10.4 s, up to 1.3 s each) in the AAC of
+    # capone-ledger. A separate audio-only mix has no holes; the video run then just reads the finished mix.)
+    mix = work / "mix.wav"
     if music:
-        cmd += ["-stream_loop", "-1", "-i", music]
-        af = ("[1:a]asplit=3[v][sc1][sc2];[3:a]volume=0.55[m];[m][sc1]sidechaincompress=threshold=0.03:ratio=9:attack=15:release=450[d];"
-              "[2:a]volume=0.9[x];[x][sc2]sidechaincompress=threshold=0.06:ratio=3:attack=10:release=250[dx];"
+        af = ("[0:a]asplit=3[v][sc1][sc2];[2:a]volume=0.55[m];[m][sc1]sidechaincompress=threshold=0.03:ratio=9:attack=15:release=450[d];"
+              "[1:a]volume=0.9[x];[x][sc2]sidechaincompress=threshold=0.06:ratio=3:attack=10:release=250[dx];"
               "[v][d][dx]amix=inputs=3:duration=first:normalize=0,alimiter=limit=0.95[a]")
-        cmd += ["-filter_complex", f"[0:v]{vf}[vv];{af}", "-map", "[vv]", "-map", "[a]"]
+        acmd = [FF, "-y", "-loglevel", "error", "-i", work / "voice.wav", "-i", work / "sfx.wav", "-stream_loop", "-1", "-i", music]
     else:
-        af = ("[1:a]asplit=2[v][sc];[2:a]volume=0.9[x];[x][sc]sidechaincompress=threshold=0.06:ratio=3:attack=10:release=250[dx];"
+        af = ("[0:a]asplit=2[v][sc];[1:a]volume=0.9[x];[x][sc]sidechaincompress=threshold=0.06:ratio=3:attack=10:release=250[dx];"
               "[v][dx]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]")
-        cmd += ["-filter_complex", f"[0:v]{vf}[vv];{af}", "-map", "[vv]", "-map", "[a]"]
+        acmd = [FF, "-y", "-loglevel", "error", "-i", work / "voice.wav", "-i", work / "sfx.wav"]
+    run(acmd + ["-filter_complex", af, "-map", "[a]", "-t", f"{total:.3f}", "-ar", "48000", "-c:a", "pcm_s16le", mix])
+    cmd = [FF, "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", sl, "-i", mix,
+           "-filter_complex", f"[0:v]{vf}[vv]", "-map", "[vv]", "-map", "1:a"]
     cmd += ["-t", f"{total:.3f}", "-r", FPS, "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p",
             "-threads", "6", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out]
     run(cmd)

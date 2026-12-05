@@ -195,6 +195,15 @@ def is_empty_dark(im):
     return sum(h[60:]) / max(1, sum(h)) < 0.003
 
 
+def audio_holes(f):
+    """Silent holes in the AAC track (packet timestamp jumps). capone-ledger 2026-12-05: 16 holes = 10.4 s of voice cut mid-sentence,
+    while duration/black/frozen checks all passed. Returns [(second, hole_length)] for holes > 0.05 s."""
+    out = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a:0", "-show_entries", "packet=pts_time", "-of", "csv=p=0", str(f)],
+                         capture_output=True, text=True, timeout=300).stdout
+    ts = [float(x.strip().strip(",")) for x in out.split() if x.strip().strip(",")]
+    return [(a, round(b - a - 1024 / 48000, 3)) for a, b in zip(ts, ts[1:]) if b - a - 1024 / 48000 > 0.05]
+
+
 def frame_check(job):
     """1920x1080, audio present, sampled frames (every 3 s) not black and not frozen. Writes CHECKED.txt; raises with the reason."""
     o = out_dir(job)
@@ -210,6 +219,9 @@ def frame_check(job):
     vd = float(probe(f, "-select_streams", "v:0", "-show_entries", "stream=duration", "-of", "csv=p=0") or d)
     if vd < d - 1.0:                                   # capone r3 2026-12-03: 522 s of picture under 551 s of voice passed
         raise RuntimeError(f"picture ends {d - vd:.1f}s before the sound (video {vd:.1f}s, file {d:.1f}s)")
+    holes = audio_holes(f)
+    if holes:
+        raise RuntimeError(f"{len(holes)} silent holes in the voice track ({sum(h for _, h in holes):.1f} s, first at {holes[0][0]:.0f}s) - voice cuts mid-sentence")
     from PIL import Image, ImageChops, ImageStat
     fr = o / "_frames"
     shutil.rmtree(fr, ignore_errors=True)

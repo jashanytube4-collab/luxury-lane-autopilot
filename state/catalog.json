@@ -21744,6 +21744,7 @@
  },
  "official film 5fI4mIRmpWY uae deputy pm meets captain smit machchhar in hospital follo": {
   "last_short": "2026-12-03",
+  "no_hamdan": true,
   "shorts_made": 2,
   "shot_ranges": [
    [
@@ -21791,6 +21792,7 @@
     109.7328
    ]
   ],
+  "video_exhausted": true,
   "video_len": 112
  },
  "official film 6ds_EzLnWeU :": {
@@ -22256,6 +22258,7 @@
     21.08
    ]
   ],
+  "video_exhausted": true,
   "video_len": 85
  },
  "official film LOchfe1o2NE official footage of sheikh hamdan": {
@@ -23048,7 +23051,7 @@
   "video_len": 353
  },
  "official film lfv5BeKJ8J4 official footage of sheikh hamdan": {
-  "last_short": "2026-12-03",
+  "last_short": "2026-12-06",
   "montage_used": 12,
   "remix_exhausted": true,
   "remix_ranges": [
@@ -23074,6 +23077,7 @@
    ]
   ],
   "remix_reset": "2026-12-01",
+  "shorts_made": 1,
   "shot_ranges": [
    [
     20.48,
@@ -23082,6 +23086,18 @@
    [
     5.24,
     8.480000000000002
+   ],
+   [
+    36.5,
+    38.99
+   ],
+   [
+    49.86,
+    51.95
+   ],
+   [
+    54.379999999999995,
+    56.43000000000001
    ]
   ],
   "video_len": 61

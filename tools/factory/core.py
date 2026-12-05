@@ -391,7 +391,13 @@ class Picker:
             return free
         # a short hand-vetted library clip has room for ONE window: allow its 2nd use (the per-video cap) only far from the 1st, so a
         # dry court/prison theme repeats a real courtroom ~45 s later instead of printing presses on the judge lines (capone QA #18)
-        return cand if getattr(self, "k", 0) - getattr(self, "last", {}).get(src["id"], -99) >= self.REPEAT_GAP else []
+        if getattr(self, "k", 0) - getattr(self, "last", {}).get(src["id"], -99) < self.REPEAT_GAP:
+            return []
+        # Lustig QA #1 (2026-12-06): the shuffled grid is seeded by the clip id, so the 2nd use started at the SAME in-point as the
+        # 1st (40 of 118 shots = exact repeats). The 2nd window must not overlap the 1st (other half of the clip, farthest first);
+        # a clip shorter than 2 shots has no such window -> [] -> the picker moves on to a different clip.
+        u0, u1 = used[0]
+        return sorted((c for c in cand if c + d <= u0 + 0.2 or c >= u1 - 0.2), key=lambda c: -abs(c - u0))
 
     REPEAT_GAP = 15   # successful shots between the two uses of one local clip
 

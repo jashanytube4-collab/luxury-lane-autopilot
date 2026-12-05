@@ -62,18 +62,20 @@ def test_picker_tries_every_local_clip(tmp_path, monkeypatch):
 
 
 def test_short_local_clip_second_use_only_far_away():
-    """capone QA #18: a 3 s court clip has room for one window -> its allowed 2nd use never happened -> presses on the judge lines.
-    Now a 2nd (overlapping) window is allowed for a local clip, but only REPEAT_GAP shots after its 1st use; web clips never."""
+    """capone QA #18 allowed an overlapping 2nd window of a short local clip; Lustig QA #1 (2026-12-06) found those 2nd uses started at
+    the SAME in-point (exact repeats). Now: a 2nd window only REPEAT_GAP shots later AND never overlapping the 1st; web clips never."""
     pk = core.Picker.__new__(core.Picker)
-    pk.reuse, pk.k, pk.last = False, 3, {"c": 1}
-    pk.win = {"c": [(0.0, 2.8)], "w": [(0.0, 2.8)]}
-    local, web = dict(id="c", source="local"), dict(id="w", source="pexels")
-    assert pk._windows(local, 3.0, 2.8) == []                     # 2 shots later: no repeat
+    pk.reuse, pk.k, pk.last = False, 3, {"c": 1, "l": 1}
+    pk.win = {"c": [(0.0, 2.8)], "w": [(0.0, 2.8)], "l": [(1.0, 3.8)]}
+    local, web, long_ = dict(id="c", source="local"), dict(id="w", source="pexels"), dict(id="l", source="local")
+    assert pk._windows(long_, 8.0, 2.8) == []                     # 2 shots later: no repeat
     pk.k = 1 + core.Picker.REPEAT_GAP
-    assert pk._windows(local, 3.0, 2.8)                           # far away: one repeat allowed
+    assert pk._windows(local, 3.0, 2.8) == []                     # far away, but a 3 s clip has no 2nd distinct window
+    w = pk._windows(long_, 8.0, 2.8)
+    assert w and all(st >= 3.6 or st + 2.8 <= 1.2 for st in w)    # far away + long clip: only non-overlapping windows
     assert pk._windows(web, 3.0, 2.8) == []                       # web sources keep unique windows
-    pk.win["c"].append((0.1, 2.9))
-    assert pk._windows(local, 3.0, 2.8) == []                     # never a 3rd window
+    pk.win["l"].append((5.0, 7.8))
+    assert pk._windows(long_, 8.0, 2.8) == []                     # never a 3rd window
 
 
 def _flex_picker(tmp_path, monkeypatch, length, source="local"):

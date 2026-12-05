@@ -10,7 +10,8 @@
  "sources": [
   "Smithsonian Magazine and National Archives (NARA) history notes on Charles Ponzi; US v. Ponzi (1920) federal mail fraud case; Boston Post series July 1920 (LoC / Boston Public Library holdings).",
   "Wikipedia 'Charles Ponzi' / 'International reply coupon' / 'Securities Exchange Company': IRC created by the Universal Postal Union 1906; Ponzi founded the Securities Exchange Company Dec 1919; promised 50% in 45 days; Clarence Barron (Barron's) calculated about 160 million coupons would be needed vs about 27,000 in circulation; Hanover Trust Bank collapse; federal arrest Aug 1920; 5-year federal sentence; deported to Italy 1934; died Rio de Janeiro 1949.",
-  "Hedged in script: total taken ('about $15 million'), number of investors ('tens of thousands'), exact dates, Ponzi's death in poverty. No victim faces. Footage/photos: LoC and Wikimedia Commons PD photos of Boston 1920, archive.org 1920s Boston/street/bank films."
+  "Hedged in script: total taken ('about $15 million'), number of investors ('tens of thousands'), exact dates, Ponzi's death in poverty. No victim faces. Footage/photos: LoC and Wikimedia Commons PD photos of Boston 1920, archive.org 1920s Boston/street/bank films.",
+  "Expansion 2026-12-05 (keepbusy): Boston Post 1921 Pulitzer Prize for Public Service (Ponzi exposure; pulitzer.org); William McMasters' insolvency story and the Montreal record (Zarossi bank, cheque forgery) per Smithsonian / Wikipedia 'Charles Ponzi'; coupon idea from a letter from Spain (Ponzi's own account); coffee and doughnuts for the crowds (Boston reports July 1920); Hanover Trust controlling interest; William F. Miller '520 Percent Miller' Franklin Syndicate Brooklyn 1899 (10%/week); Madoff ~$65 billion paper losses (US DOJ). Hedged: '$2.50' = Ponzi's own claim ('later said')."
  ],
  "beats": [
   {
@@ -100,6 +101,44 @@
    ]
   },
   {
+   "text": "Ponzi was not new to trouble. He came to America from Italy as a young man, and later said he stepped off the ship with just two dollars and fifty cents.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Italian immigrants arriving ship 1900s",
+     "alt": "Ellis Island immigrants"
+    },
+    {
+     "t": "big",
+     "big": "$2.50",
+     "small": "in his pocket"
+    }
+   ]
+  },
+  {
+   "text": "In Montreal, he worked at a small bank that paid unusually high interest to Italian immigrants. The bank collapsed. And Ponzi went to prison for forging a cheque.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Montreal 1900s street",
+     "alt": "Montreal early 1900s"
+    },
+    {
+     "t": "card",
+     "text": "MONTREAL"
+    }
+   ]
+  },
+  {
+   "text": "Remember that bank. Because years later, in Boston, he would build almost the same thing, only much bigger.",
+   "v": [
+    {
+     "t": "card",
+     "text": "REMEMBER THIS BANK"
+    }
+   ]
+  },
+  {
    "text": "Autopsy of a con. Step one. The idea.",
    "v": [
     {
@@ -119,6 +158,20 @@
     {
      "t": "card",
      "text": "THE REPLY COUPON"
+    }
+   ]
+  },
+  {
+   "text": "Ponzi found the coupon by chance. A business letter from Spain arrived with one of them inside.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "international reply coupon",
+     "alt": "1920s letter envelope stamps"
+    },
+    {
+     "t": "card",
+     "text": "A LETTER FROM SPAIN"
     }
    ]
   },
@@ -390,6 +443,34 @@
    ]
   },
   {
+   "text": "When the lines grew, his staff handed out coffee and doughnuts to the people waiting on the pavement. The scam even had good service.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Boston 1920 crowd",
+     "alt": "1920s crowd waiting line"
+    },
+    {
+     "t": "card",
+     "text": "COFFEE AND DOUGHNUTS"
+    }
+   ]
+  },
+  {
+   "text": "He even bought control of a bank, Hanover Trust, so the money would sit in a place he controlled.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Hanover Trust Bank Boston",
+     "alt": "1920s bank interior"
+    },
+    {
+     "t": "card",
+     "text": "HE BUYS A BANK"
+    }
+   ]
+  },
+  {
    "text": "But there is no profit machine. The money paying the old investors comes from the new ones.",
    "v": [
     {
@@ -545,6 +626,48 @@
    ]
   },
   {
+   "text": "Then a man who knew him from the inside spoke up. William McMasters, his own former publicity agent, wrote in the Post that Ponzi was hopelessly in debt.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Boston Post 1920",
+     "alt": "1920 newspaper front page"
+    },
+    {
+     "t": "card",
+     "text": "THE INSIDER TALKS"
+    }
+   ]
+  },
+  {
+   "text": "Days later, the paper dug up his past. A police file from Montreal. The financial genius of Boston had been in prison before.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Charles Ponzi mugshot",
+     "alt": "Charles Ponzi police photo"
+    },
+    {
+     "t": "card",
+     "text": "THE MONTREAL FILE"
+    }
+   ]
+  },
+  {
+   "text": "For this investigation, the Boston Post later won the Pulitzer Prize.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Pulitzer Prize medal",
+     "alt": "Pulitzer Prize gold medal"
+    },
+    {
+     "t": "card",
+     "text": "PULITZER PRIZE"
+    }
+   ]
+  },
+  {
    "text": "Step five. The collapse.",
    "v": [
     {
@@ -673,6 +796,35 @@
     {
      "t": "card",
      "text": "A STORY, NOT A PLAN"
+    }
+   ]
+  },
+  {
+   "text": "He was not even the first. In Brooklyn, about twenty years earlier, a young bookkeeper named William Miller promised his investors ten percent every week. The newspapers called him 520 Percent Miller.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "William F. Miller Franklin Syndicate",
+     "alt": "Brooklyn 1899 street"
+    },
+    {
+     "t": "card",
+     "text": "\"520 PERCENT MILLER\""
+    }
+   ]
+  },
+  {
+   "text": "And almost ninety years after Ponzi, Bernard Madoff ran the biggest one ever found, with paper losses of about sixty five billion dollars. Same engine. Bigger numbers.",
+   "v": [
+    {
+     "t": "photo",
+     "q": "Bernard Madoff",
+     "alt": "Wall Street New York"
+    },
+    {
+     "t": "big",
+     "big": "$65 BILLION",
+     "small": "on paper"
     }
    ]
   },

@@ -244,6 +244,34 @@ def still(png, d, out: Path, prof, trans=None):
          "-crf", "20", "-pix_fmt", "yuv420p", "-threads", "3", out])
 
 
+ONE_PICTURE_BITS = 40   # dHash bits (of 256) that differ between the clip's 15% and 85% frames; below = one fixed picture
+
+
+def one_picture(loc, length) -> bool:
+    """True when a LOCAL clip is one fixed picture (static camera, the same background from start to end): any 2nd window of it
+    reads as a repeat even when the windows do not overlap. Lustig QA #2 (2026-12-06): Crillon truck door / truck street / pen nib
+    were each shown twice from different windows and still looked like the same shot (dHash 24 / 37 / 28 bits; moving street,
+    crowd and pan clips are 45-150). Calibrated on factory/stock/lustig (work/keepbusy/tq/static_probe2.py). Cached by size+mtime."""
+    lp = Path(loc)
+    if not lp.is_file() or not length:
+        return False
+    st = lp.stat()
+    f = assets.CACHE / ("op_" + hashlib.md5(f"{loc}|{st.st_size}|{int(st.st_mtime)}".encode()).hexdigest()[:12] + ".json")
+    if f.exists():
+        return json.loads(f.read_text()) < ONE_PICTURE_BITS
+    hs = []
+    for t in (length * 0.15, length * 0.85):
+        r = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{t:.2f}", "-i", str(loc), "-frames:v", "1", "-vf",
+                            "scale=17:16,format=gray", "-f", "rawvideo", "-"], capture_output=True)
+        if len(r.stdout) != 17 * 16:
+            return False
+        px = list(r.stdout)
+        hs.append([px[y * 17 + x + 1] > px[y * 17 + x] for y in range(16) for x in range(16)])
+    bits = sum(a != b for a, b in zip(*hs))
+    f.write_text(json.dumps(bits))
+    return bits < ONE_PICTURE_BITS
+
+
 def probe(src):
     """(w, h, duration) of a clip source, cached by url. A local file's key also holds its size + mtime: capone QA #9 - 11 library
     clips re-cut IN PLACE from 320x240 to 640x480 kept their stale cached 320x240 probe, so the Picker still skipped them as low-res."""
@@ -445,6 +473,8 @@ class Picker:
                 length = ln or s.get("length") or 0
                 dd = min(d, length - 0.15) if (dmin and s["source"] == "local") else d
                 if h < 360 or dd < (dmin or 0) or length < dd + (0.15 if s["source"] == "local" else 0.5):   # skip postage-stamp sources: upscaled mush
+                    continue
+                if second and one_picture(loc, length):   # Lustig QA #2: a static shot's 2nd window still reads as the same shot
                     continue
                 for st in self._windows(s, length, dd)[:2]:
                     self.win.setdefault(s["id"], []).append((st, st + dd))

@@ -243,7 +243,11 @@ def frame_check(job):
         raise RuntimeError(f"{black}/{n} sampled frames are black")
     if n > 1 and same / (n - 1) > 0.25:
         raise RuntimeError(f"{same}/{n - 1} sampled frame pairs frozen/identical")
-    (o / "CHECKED.txt").write_text(f"{now()} ok {d:.1f}s {n} frames sampled, black {black}, frozen {same}\n")
+    from tools.factory.perfect import check as perfect_check   # whole-file detectors (owner 2026-12-06: no error at all)
+    bad = perfect_check(f)
+    if bad:
+        raise RuntimeError("perfect-gate: " + "; ".join(bad[:5]))
+    (o / "CHECKED.txt").write_text(f"{now()} ok {d:.1f}s {n} frames sampled, black {black}, frozen {same}, perfect-gate ok\n")
     log(job, f"frame check ok ({d:.0f}s, black {black}/{n}, frozen {same})")
 
 

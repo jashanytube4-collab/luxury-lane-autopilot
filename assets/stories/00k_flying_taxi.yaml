@@ -1,0 +1,459 @@
+# Story 11 'flying taxi' (keepbusy 2026-12-04): Prince Hamdan launches the first public flight of a self-flying air
+# Built by work/s11/build.py - edit there, not here.
+id: flying_taxi
+title: Fazza Pressed One Button — And an Empty Taxi Flew Over Dubai
+thumbnail:
+  text: NO PILOT
+  tag: FAZZA x AIR TAXI
+  scene: clip:at-dt-18@1.4
+mood: epic
+commons: false
+footage: .
+ready: true
+stock_min: 0.15
+stock_min_reason: 'r21 2026-12-05 owner rule 53(d): mostly real footage, Storyblocks only at relevant places and fewer, never two stock clips back to back. The non-Hamdan subjects here are REAL official
+  films of the events themselves (the 2017 Volocopter flight, the Joby desert and DWC flights, the Skyports/RTA station, Archer at the Airshow); stock only shows what no real film has (radar, crowds at
+  DXB, money trouble, building sites).'
+description: 'Prince Hamdan, Crown Prince of Dubai, pressed the button that launched the first public flight of a self-flying air taxi over Dubai. Then the dream went quiet. This is how the flying taxi
+  came back: the first air taxi station near Dubai International Airport, Joby''s piloted flight from the Margham desert to Al Maktoum International Airport, and his visit to the station. Built from official
+  videos of the Dubai Media Office, Emirates News Agency WAM, Sharjah24, Dubai TV, Aletihad, Joby Aviation, Archer Aviation and The National, and Dubai Media Office / RTA reports. Stock footage is for atmosphere
+  only and does not show the people named.'
+tags:
+- Sheikh Hamdan
+- Fazza
+- Crown Prince of Dubai
+- Prince Hamdan
+- Dubai air taxi
+- flying taxi
+- Joby Aviation
+- Volocopter
+- vertiport
+- Dubai airport
+- future of Dubai
+- Dubai
+sections:
+- beats:
+  - say: The world has been promised flying taxis for longer than most of us have been alive. Dubai says it will actually fly them. Why has nobody ridden one yet? The answer is at the end.
+    show:
+    - clip:at-dt-53
+    - clip:at-dt-18
+    - clip:at-dt-50
+    - clip:at-dt-20
+    - clip:at-dt-4
+    - clip:at-dt-60
+    sfx: impact
+  - say: One evening in Dubai, Prince Hamdan walked up to a strange white machine with eighteen small rotors on a ring above its cabin.
+    show:
+    - clip:at-dt-12
+    - clip:at-dt-63
+    - clip:at-dt-6
+    - clip:at-dt-14
+  - say: There was no pilot inside. No passenger. Nobody on board at all.
+    show:
+    - clip:at-dt-15
+    - clip:at-dt-21
+    sfx: impact
+  - say: Everyone watched him press one button.
+    show:
+    - clip:at-dt-30
+  - say: And the empty taxi lifted into the sky, all by itself.
+    show:
+    - clip:at-dt-59
+    - clip:at-dt-52
+    fx: flash
+  - say: People called it a world first. Cameras from everywhere filmed it.
+    show:
+    - clip:at-dt-64
+    - clip:at-dt-65
+  - say: Then the dream went quiet.
+    show:
+    - clip:at-dt-37
+  - say: This is what happened next, and how he brought the flying taxi back.
+    show:
+    - clip:at-dt-3
+    - clip:at-dt-51
+  - say: Let us go back to that evening, at a beach park in Dubai.
+    show:
+    - clip:at-dt-26
+    - clip:at-dt-55
+    sfx: impact
+  - say: Before the flight, he walked up and looked inside the cabin.
+    show:
+    - clip:at-dt-7
+    - clip:at-dt-32
+  - say: The makers, a German company called Volocopter, explained how it worked.
+    show:
+    - clip:at-dt-5
+    - clip:at-dt-36
+  - say: Officials walked him along the panels, and he stopped to ask questions.
+    show:
+    - clip:at-dt-19
+    - clip:at-dt-48
+  - say: Then, slowly, the sun sank behind the Burj Khalifa.
+    show:
+    - clip:at-dt-62
+    - clip:at-dt-31
+    fx: flash
+  - say: Prince Hamdan stepped to a small table, and pressed the button that sent the taxi up.
+    show:
+    - clip:at-dt-28
+    - clip:at-dt-61
+    sfx: whoosh
+  - say: Nobody on that terrace knew for sure what would happen next.
+    show:
+    - clip:at-dt-8
+    - clip:at-dt-43
+  - say: The taxi rose, turned, and flew over the park for a few minutes.
+    show:
+    - clip:at-dt-10
+    - clip:at-dt-34
+  - say: Everyone on the terrace watched it.
+    show:
+    - clip:at-dt-11
+  - say: Then it came back down and landed by itself, right where it started.
+    show:
+    - clip:at-dt-57
+    - clip:at-dt-58
+  - say: It was the first public flight of a self-flying air taxi anywhere in the world.
+    show:
+    - clip:at-dt-56
+    - clip:at-dt-44
+    - clip:at-dt-45
+    sfx: impact
+  - say: Everyone expected paying passengers to follow soon after.
+    show:
+    - sb-7066877
+    fx: flash
+  - say: But a machine that flies is one thing.
+    show:
+    - clip:at-dt-27
+    - clip:at-dt-22
+  - say: Proving that it is safe enough to carry a family over a city of millions is something else.
+    show:
+    - sb-11019953
+    - clip:at-dt-47
+  - say: An air taxi needs rules, radar to watch every aircraft, landing stations, chargers, trained crews, and a plan for every metre of the sky.
+    show:
+    - sb-352441548
+    - clip:at-dt-16
+    - sb-10826896
+  - say: And later, the German company that built that very first aircraft ran into serious money trouble, and had to be sold.
+    show:
+    - clip:at-dt-9
+    - sb-348627777
+    - clip:at-dt-49
+    sfx: whoosh
+  - say: Around the world, people stuck in city traffic decided the flying taxi was a promise that would never come true.
+    show:
+    - clip:at-dt-35
+    - sb-347157470
+    - clip:at-dt-17
+    fx: flash
+  - say: So what did Dubai do? Remember that question from the start.
+    show:
+    - clip:at-dt-38
+    - clip:at-dt-33
+  - say: It did not give up on the idea. It went back to the paper, and changed the plan.
+    show:
+    - sb-354101470
+    - clip:at-dt-46
+    sfx: impact
+- beats:
+  - say: This time, the plan started on the ground, with cranes on a building site.
+    show:
+    - sb-355339135
+  - say: Prince Hamdan gave the green light for Dubai's first air taxi station, right next to Dubai International Airport.
+    show:
+    - clip:at-jd-16
+    - clip:at-gl-2
+    - clip:at-gl-3
+  - say: He met the three partners behind the project in front of the models of the station.
+    show:
+    - clip:at-gl-4
+    - clip:at-gl-5
+    fx: flash
+  - say: Why there? Because that is where millions of passengers land every year, tired, with their bags, facing the city traffic before they even reach their hotel.
+    show:
+    - clip:at-ja-15
+    - sb-121607
+    - clip:at-jw-6
+    - sb-354991995
+    sfx: impact
+  - say: The Roads and Transport Authority. Skyports, which designs landing stations for air taxis. And Joby Aviation, the American maker of the aircraft.
+    show:
+    - clip:at-sd-2
+    - clip:at-jd-2
+    - clip:at-jw-2
+    - clip:at-ws-4
+    - clip:at-jw-9
+  - say: He touched the screens, looked at the station model, and shook hands with the teams who would build it.
+    show:
+    - clip:at-gl-12
+    - clip:at-gl-7
+    - clip:at-gl-10
+  - say: The aircraft is very different from that first white machine. It has wings, like a small plane.
+    show:
+    - clip:at-jw-1
+    - clip:at-jf-3
+    - clip:at-ws-1
+    sfx: whoosh
+    fx: flash
+  - say: A pilot and four passengers.
+    show:
+    - clip:at-ja-49
+  - say: It can fly at up to three hundred and twenty one kilometres an hour.
+    show:
+    - clip:at-jr-3
+    - clip:at-jr-4
+  - say: And the trip from Dubai International Airport to Palm Jumeirah is planned to take about twelve minutes.
+    show:
+    - clip:at-st-12
+    - sb-349101812
+  - say: The first plan includes four stations around the city, from the airport to the Palm.
+    show:
+    - clip:at-nt-1
+    - sb-346683210
+    sfx: whoosh
+  - say: And together they are designed for forty two thousand landings a year, right next to one of the busiest airports in the world.
+    show:
+    - clip:at-sd-8
+    - sb-357141440
+    - clip:at-jd-7
+  - say: But a plan on a screen means nothing at all until the aircraft flies in Dubai, not on a test field far away in America. And that is where the answer begins.
+    show:
+    - clip:at-ja-7
+    - clip:at-jw-4
+    - clip:at-jd-26
+    - clip:at-jd-3
+    fx: flash
+  - say: So the next test happened far from the city, in the desert of Margham.
+    show:
+    - clip:at-jw-7
+    - sb-347425353
+    sfx: impact
+  - say: Out there, no towers, no crowds. Just sand, a landing pad, and a team checking every number.
+    show:
+    - clip:at-ja-3
+    - clip:at-jf-5
+    - clip:at-jd-12
+  - say: A Joby air taxi lifted off the pad and hovered.
+    show:
+    - clip:at-jd-18
+    - clip:at-jd-29
+  - say: It was the first test flight of its kind in the whole region.
+    show:
+    - clip:at-jd-9
+    - clip:at-ja-33
+  - say: Prince Hamdan announced it himself, calling it a major step for Dubai.
+    show:
+    - clip:at-gl-13
+    - clip:at-ja-37
+    sfx: impact
+    fx: flash
+  - say: This aircraft goes up like a helicopter, then tilts its rotors and flies like a plane.
+    show:
+    - clip:at-ja-11
+    - clip:at-jd-28
+  - say: It runs on six electric rotors, and Joby says it is far quieter than a helicopter.
+    show:
+    - clip:at-st-32
+    - clip:at-gl-16
+    - clip:at-jd-19
+  - say: Then it landed back on the pad.
+    show:
+    - clip:at-jf-9
+  - say: Then came a bigger test.
+    show:
+    - clip:at-st-23
+    sfx: impact
+  - say: This time a pilot was on board, and it went much further.
+    show:
+    - clip:at-jf-1
+    - clip:at-jf-8
+  - say: It flew from the desert all the way to Al Maktoum International Airport.
+    show:
+    - clip:at-jf-6
+    - clip:at-jf-10
+  - say: The trip took seventeen minutes.
+    show:
+    - clip:at-jf-11
+    fx: flash
+  - say: For the first time, a Dubai air taxi had flown a real route, from one place to another, like a real taxi, but high above the busy roads.
+    show:
+    - clip:at-jw-5
+    - clip:at-jf-13
+    - clip:at-jf-14
+    - clip:at-jf-16
+  - say: Now it needed a home.
+    show:
+    - clip:at-st-15
+    sfx: whoosh
+  - say: Near Dubai International Airport, a new building was rising.
+    show:
+    - clip:at-st-1
+    - clip:at-st-2
+  - say: Prince Hamdan came to see it with Sheikh Ahmed bin Saeed, the head of Emirates.
+    show:
+    - clip:at-st-4
+    - clip:at-st-5
+  - say: Dubai says it is the world's first station built only for air taxis.
+    show:
+    - clip:at-st-3
+    - clip:at-ja-22
+  - say: Its name is DXV.
+    show:
+    - clip:at-jd-11
+  - say: Four floors, on three thousand one hundred square metres.
+    show:
+    - clip:at-jd-4
+    - clip:at-gl-11
+    fx: flash
+  - say: There is a two-level car park, and two pads on the roof for the aircraft.
+    show:
+    - clip:at-nt-2
+    - clip:at-jd-21
+    - clip:at-jf-17
+    sfx: whoosh
+  - say: Inside, the team showed him the whole journey of a passenger, step by step.
+    show:
+    - clip:at-st-9
+    - clip:at-st-10
+  - say: You plan your trip in an app on your phone, and drive to the station near the airport.
+    show:
+    - clip:at-st-6
+    - sb-347229995
+  - say: You check in, pass a security check, and get a short briefing.
+    show:
+    - clip:at-st-7
+    - sb-338926
+  - say: Then you walk onto the roof and board.
+    show:
+    - clip:at-sd-3
+    - clip:at-st-28
+    sfx: whoosh
+  - say: He saw the charging equipment for the aircraft, and the firefighters' gear waiting in its lockers.
+    show:
+    - clip:at-st-16
+    - clip:at-sd-7
+    fx: flash
+  - say: He walked through the cool passenger areas, and a room full of screens.
+    show:
+    - clip:at-st-25
+    - clip:at-gl-14
+    - clip:at-sd-5
+  - say: When it is running, the station is built to serve around one hundred and seventy thousand passengers a year. That is more than four hundred people every single day.
+    show:
+    - clip:at-st-14
+    - sb-355182568
+    - clip:at-ja-27
+    - clip:at-jw-15
+  - say: Imagine landing at DXB after a long flight. Instead of a long ride through traffic, you go to a station right next door, and about twelve minutes later you are at the Palm.
+    show:
+    - sb-353349959
+    - clip:at-st-13
+    - sb-354766477
+    - clip:at-nt-3
+    - clip:at-nt-4
+    sfx: whoosh
+  - say: Then he went up to the roof, where a Joby aircraft was waiting on the pad, painted with the words Dubai air taxi.
+    show:
+    - clip:at-st-29
+    - clip:at-st-21
+    - clip:at-sd-1
+    fx: flash
+  - say: He walked around it as the team explained what comes next.
+    show:
+    - clip:at-sd-6
+    - clip:at-jr-2
+    sfx: whoosh
+  - say: 'Prince Hamdan said: the future of mobility starts from Dubai.'
+    show:
+    - clip:at-st-31
+    - clip:at-st-33
+  - say: And he called the city a global laboratory, where new ideas are tested and put to work.
+    show:
+    - clip:at-jr-1
+    - clip:at-st-26
+    - clip:at-jd-8
+  - say: And this city is not betting on only one company, or only one kind of aircraft.
+    show:
+    - clip:at-jf-15
+    - sb-349101634
+  - say: Prince Hamdan has also stepped up to Archer's Midnight, another American air taxi.
+    show:
+    - clip:at-jd-32
+    - clip:at-ar-1
+    - clip:at-ak-1
+    sfx: whoosh
+    fx: flash
+  - say: He listened carefully to its founder, Adam Goldstein, and then looked inside the cabin.
+    show:
+    - clip:at-jd-14
+    - clip:at-ar-2
+    - clip:at-ak-2
+  - say: Like the Joby aircraft, it is built to carry a pilot and four passengers.
+    show:
+    - clip:at-ar-3
+    - clip:at-ak-9
+  - say: Different makers, different designs, one goal. Taxis in the sky above the city.
+    show:
+    - clip:at-st-18
+    - sb-348578014
+  - say: So, back to the question from the beginning. Why has nobody in this city ridden a flying taxi yet?
+    show:
+    - clip:at-jd-17
+    - sb-354571730
+    sfx: whoosh
+  - say: The answer?
+    show:
+    - clip:at-ja-19
+  - say: The first time, the world saw a flying machine, but there was nothing around it, like an empty desert. No station, no route, no rules.
+    show:
+    - clip:at-st-17
+    - sb-349101732
+    - clip:at-jd-34
+    - clip:at-jf-2
+    fx: flash
+  - say: This time, Dubai built the whole system first. Station, route, tests, pilots.
+    show:
+    - clip:at-jw-3
+    - clip:at-jf-4
+    - clip:at-jw-12
+  - say: The first time, it took one button to make history. This time, it took a whole city.
+    show:
+    - clip:at-jw-11
+    - sb-354766312
+    - clip:at-gl-6
+    sfx: whoosh
+  - say: The aircraft has flown in the desert, and on a real route to an airport. The station is built, right beside DXB.
+    show:
+    - clip:at-jf-7
+    - clip:at-jd-23
+    - clip:at-ja-30
+    - sb-121600
+  - say: The only thing missing now is the passengers. People like you.
+    show:
+    - clip:at-jw-8
+    - sb-355182578
+    fx: flash
+  - say: Nobody has announced a date we can promise you. But when the doors open, the first ride from the airport to the Palm should take about twelve minutes.
+    show:
+    - clip:at-st-19
+    - sb-11020074
+    - clip:at-jw-17
+  - say: The empty taxi that took off over the beach park was only the beginning.
+    show:
+    - clip:at-jw-16
+    - clip:at-ja-45
+    sfx: whoosh
+  - say: Most people only see the luxury of Dubai. But this is the side of Fazza that keeps building the future, one test at a time.
+    show:
+    - clip:at-jw-14
+    - sb-353853744
+    - clip:at-st-24
+  - say: Would you be brave enough to take one of the first flights over the city? Tell me in the comments, and subscribe for the next Fazza story.
+    show:
+    - clip:at-sd-4
+    - sb-348464992
+    - clip:at-st-27
+    fx: flash

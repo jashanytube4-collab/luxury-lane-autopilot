@@ -18290,3 +18290,3355 @@ clips:
     crop: [0.1, 0.17, 0.83, 0.9]
     note: recruits story, 3.2 s, scan cut (work/s10/scan.py), logos/captions cropped, by Rocky 2026-12-03
     credit: National Service recruits (Emirates TV / Emarat TV, official YouTube channel)
+  at-dt-53:
+    match: 'promised|actually|ridden|longer'
+    yt: xSiY4MbnJX0
+    parts:
+    - [171.28, 174.68]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.4 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-18:
+    match: 'promised|actually|ridden|longer'
+    yt: xSiY4MbnJX0
+    parts:
+    - [56.76, 59.6]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 2.8 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-50:
+    match: 'promised|actually|ridden|longer'
+    yt: xSiY4MbnJX0
+    parts:
+    - [160.92, 164.16]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-4:
+    match: 'promised|actually|ridden|longer'
+    yt: xSiY4MbnJX0
+    parts:
+    - [10.28, 13.52]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-12:
+    match: 'eighteen|machine|strange|evening'
+    yt: xSiY4MbnJX0
+    parts:
+    - [37.0, 39.28]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 2.3 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-16:
+    match: 'stations|chargers|aircraft|landing'
+    yt: xSiY4MbnJX0
+    parts:
+    - [49.64, 53.04]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.4 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-6:
+    match: 'eighteen|machine|strange|evening'
+    yt: xSiY4MbnJX0
+    parts:
+    - [17.24, 20.48]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-14:
+    match: 'eighteen|machine|strange|evening'
+    yt: xSiY4MbnJX0
+    parts:
+    - [42.84, 46.08]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-13:
+    match: 'passenger|inside|nobody|pilot'
+    yt: xSiY4MbnJX0
+    parts:
+    - [39.44, 42.68]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-30:
+    match: 'everyone|watched|button|press'
+    yt: xSiY4MbnJX0
+    parts:
+    - [94.36, 97.44]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.1 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-60:
+    match: 'promised|actually|ridden|longer'
+    yt: xSiY4MbnJX0
+    parts:
+    - [194.4, 197.64]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-59:
+    match: 'itself|lifted|empty|taxi'
+    yt: xSiY4MbnJX0
+    parts:
+    - [191.0, 194.24]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-64:
+    match: 'everywhere|cameras|called|filmed'
+    yt: xSiY4MbnJX0
+    parts:
+    - [208.28, 211.52]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-65:
+    match: 'everywhere|cameras|called|filmed'
+    yt: xSiY4MbnJX0
+    parts:
+    - [211.68, 214.32]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 2.6 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-37:
+    match: 'quiet|dream|went'
+    yt: xSiY4MbnJX0
+    parts:
+    - [117.44, 120.52]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.1 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-29:
+    match: 'aircraft|company|trouble|serious'
+    yt: xSiY4MbnJX0
+    parts:
+    - [90.96, 94.2]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-22:
+    match: 'machine|flies|thing'
+    yt: xSiY4MbnJX0
+    parts:
+    - [69.96, 73.2]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-62:
+    match: 'khalifa|behind|slowly|sank'
+    yt: xSiY4MbnJX0
+    parts:
+    - [201.4, 204.64]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-55:
+    match: 'evening|beach|back|park'
+    yt: xSiY4MbnJX0
+    parts:
+    - [178.4, 181.56]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-15:
+    match: 'passenger|inside|nobody|pilot'
+    yt: xSiY4MbnJX0
+    parts:
+    - [46.24, 49.48]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-32:
+    match: 'walked|before|flight|inside'
+    yt: xSiY4MbnJX0
+    parts:
+    - [101.52, 104.32]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 2.8 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-33:
+    match: 'question|remember|start'
+    yt: xSiY4MbnJX0
+    parts:
+    - [104.48, 107.72]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-54:
+    match: 'another|traffic|decided|promise'
+    yt: xSiY4MbnJX0
+    parts:
+    - [174.84, 178.24]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.4 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-5:
+    match: 'volocopter|explained|company|worked'
+    yt: xSiY4MbnJX0
+    parts:
+    - [13.68, 17.08]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.4 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-36:
+    match: 'volocopter|explained|company|worked'
+    yt: xSiY4MbnJX0
+    parts:
+    - [114.32, 117.28]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.0 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-19:
+    match: 'officials|questions|stopped|walked'
+    yt: xSiY4MbnJX0
+    parts:
+    - [59.76, 63.0]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-20:
+    match: 'promised|actually|ridden|longer'
+    yt: xSiY4MbnJX0
+    parts:
+    - [63.16, 66.4]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-21:
+    match: 'passenger|inside|nobody|pilot'
+    yt: xSiY4MbnJX0
+    parts:
+    - [66.56, 69.8]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-51:
+    match: 'happened|brought|flying|next'
+    yt: xSiY4MbnJX0
+    parts:
+    - [164.32, 167.72]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.4 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-49:
+    match: 'aircraft|trouble|serious|company'
+    yt: xSiY4MbnJX0
+    parts:
+    - [157.08, 160.76]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.7 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-31:
+    match: 'khalifa|behind|slowly|sank'
+    yt: xSiY4MbnJX0
+    parts:
+    - [97.6, 101.36]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.8 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-28:
+    match: 'pressed|stepped|button|small'
+    yt: xSiY4MbnJX0
+    parts:
+    - [88.28, 90.8]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 2.5 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-61:
+    match: 'pressed|stepped|button|small'
+    yt: xSiY4MbnJX0
+    parts:
+    - [197.8, 201.24]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.4 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-56:
+    match: 'anywhere|flying|flight|public'
+    yt: xSiY4MbnJX0
+    parts:
+    - [181.72, 184.04]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 2.3 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-63:
+    match: 'eighteen|machine|strange|evening'
+    yt: xSiY4MbnJX0
+    parts:
+    - [204.8, 208.12]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.3 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-52:
+    match: 'itself|lifted|empty|taxi'
+    yt: xSiY4MbnJX0
+    parts:
+    - [167.88, 171.12]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-34:
+    match: 'minutes|turned|flew|over'
+    yt: xSiY4MbnJX0
+    parts:
+    - [107.88, 110.92]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.0 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-39:
+    match: 'everything|computer|nobody|steer'
+    yt: xSiY4MbnJX0
+    parts:
+    - [124.08, 126.96]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 2.9 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-35:
+    match: 'promise|decided|traffic|around'
+    yt: xSiY4MbnJX0
+    parts:
+    - [111.08, 114.16]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.1 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-27:
+    match: 'machine|flies|thing'
+    yt: xSiY4MbnJX0
+    parts:
+    - [85.6, 88.12]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 2.5 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-24:
+    match: 'following|officials|aircraft|terrace'
+    yt: xSiY4MbnJX0
+    parts:
+    - [77.24, 79.76]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 2.5 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-25:
+    match: 'following|officials|aircraft|terrace'
+    yt: xSiY4MbnJX0
+    parts:
+    - [79.92, 82.76]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 2.8 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-57:
+    match: 'started|landed|itself|right'
+    yt: xSiY4MbnJX0
+    parts:
+    - [184.2, 187.44]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-58:
+    match: 'started|landed|itself|right'
+    yt: xSiY4MbnJX0
+    parts:
+    - [187.6, 190.84]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-44:
+    match: 'anywhere|flying|flight|public'
+    yt: xSiY4MbnJX0
+    parts:
+    - [140.2, 142.64]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 2.4 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-45:
+    match: 'anywhere|flying|flight|public'
+    yt: xSiY4MbnJX0
+    parts:
+    - [142.8, 146.04]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-11:
+    match: 'everyone|terrace|watched'
+    yt: xSiY4MbnJX0
+    parts:
+    - [33.6, 36.84]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-43:
+    match: 'terrace|nobody|happen|next'
+    yt: xSiY4MbnJX0
+    parts:
+    - [137.68, 140.04]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 2.4 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-3:
+    match: 'happened|brought|flying|next'
+    yt: xSiY4MbnJX0
+    parts:
+    - [6.88, 10.12]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-47:
+    match: 'something|millions|proving|enough'
+    yt: xSiY4MbnJX0
+    parts:
+    - [149.6, 152.96]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.4 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-26:
+    match: 'evening|beach|back|park'
+    yt: xSiY4MbnJX0
+    parts:
+    - [82.92, 85.44]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 2.5 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-8:
+    match: 'terrace|nobody|happen|next'
+    yt: xSiY4MbnJX0
+    parts:
+    - [24.04, 27.28]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-7:
+    match: 'walked|before|flight|inside'
+    yt: xSiY4MbnJX0
+    parts:
+    - [20.64, 23.88]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-9:
+    match: 'aircraft|trouble|serious|company'
+    yt: xSiY4MbnJX0
+    parts:
+    - [27.44, 30.04]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 2.6 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-17:
+    match: 'promise|decided|traffic|around'
+    yt: xSiY4MbnJX0
+    parts:
+    - [53.2, 56.6]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.4 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-23:
+    match: 'passenger|inside|nobody|pilot'
+    yt: xSiY4MbnJX0
+    parts:
+    - [73.36, 77.08]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.7 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-48:
+    match: 'officials|questions|stopped|walked'
+    yt: xSiY4MbnJX0
+    parts:
+    - [153.12, 156.92]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.8 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-10:
+    match: 'minutes|turned|flew|over'
+    yt: xSiY4MbnJX0
+    parts:
+    - [30.2, 33.44]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-38:
+    match: 'question|remember|start'
+    yt: xSiY4MbnJX0
+    parts:
+    - [120.68, 123.92]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-dt-46:
+    match: 'changed|paper|plan|back'
+    yt: xSiY4MbnJX0
+    parts:
+    - [146.2, 149.44]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-jw-3:
+    match: 'station|system|pilots|built'
+    yt: wJ2du4vL0DA
+    parts:
+    - [5.02, 7.82]
+    crop: [0.08, 0.14, 0.86, 0.92]
+    note: flying taxi story, 2.8 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby air taxi test flight (Aletihad, official YouTube channel)
+  at-gl-2:
+    match: 'international|airport|station|light'
+    yt: 9qpDFHviACg
+    parts:
+    - [30.24, 33.48]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Air taxi station launch (Dubai TV news, official footage)
+  at-gl-3:
+    match: 'international|airport|station|light'
+    yt: 9qpDFHviACg
+    parts:
+    - [33.64, 36.88]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Air taxi station launch (Dubai TV news, official footage)
+  at-gl-4:
+    match: 'partners|project|station|behind'
+    yt: 9qpDFHviACg
+    parts:
+    - [37.04, 40.4]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: flying taxi story, 3.4 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Air taxi station launch (Dubai TV news, official footage)
+  at-gl-5:
+    match: 'partners|project|station|behind'
+    yt: 9qpDFHviACg
+    parts:
+    - [40.56, 43.8]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Air taxi station launch (Dubai TV news, official footage)
+  at-jw-6:
+    match: 'passengers|millions|because|traffic'
+    yt: wJ2du4vL0DA
+    parts:
+    - [14.62, 17.46]
+    crop: [0.08, 0.14, 0.86, 0.92]
+    note: flying taxi story, 2.8 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby air taxi test flight (Aletihad, official YouTube channel)
+  at-sd-2:
+    match: 'transport|authority|american|stations'
+    yt: Cpt8CGUz-3A
+    parts:
+    - [8.85, 11.45]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 2.6 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-st-13:
+    match: 'instead|through|station|traffic'
+    yt: 6hALXgBxo0o
+    parts:
+    - [41.4, 44.64]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Emirates News Agency WAM (official YouTube channel)
+  at-st-17:
+    match: 'machine|station|nothing|desert'
+    yt: 6hALXgBxo0o
+    parts:
+    - [54.44, 57.68]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Emirates News Agency WAM (official YouTube channel)
+  at-gl-12:
+    match: 'station|screens|touched|looked'
+    yt: 9qpDFHviACg
+    parts:
+    - [61.92, 64.92]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: flying taxi story, 3.0 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Air taxi station launch (Dubai TV news, official footage)
+  at-gl-7:
+    match: 'station|screens|touched|looked'
+    yt: 9qpDFHviACg
+    parts:
+    - [46.84, 49.36]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: flying taxi story, 2.5 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Air taxi station launch (Dubai TV news, official footage)
+  at-gl-10:
+    match: 'station|screens|touched|looked'
+    yt: 9qpDFHviACg
+    parts:
+    - [55.48, 59.08]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: flying taxi story, 3.6 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Air taxi station launch (Dubai TV news, official footage)
+  at-jf-18:
+    match: 'beginning|question|nobody|ridden'
+    yt: 5SZGO-Ergrw
+    parts:
+    - [70.21, 73.74]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.5 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jw-8:
+    match: 'passengers|missing|thing|like'
+    yt: wJ2du4vL0DA
+    parts:
+    - [21.58, 24.22]
+    crop: [0.08, 0.14, 0.86, 0.92]
+    note: flying taxi story, 2.6 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby air taxi test flight (Aletihad, official YouTube channel)
+  at-jr-3:
+    match: 'kilometres|hundred|twenty|three'
+    yt: v0PFTJVvLg0
+    parts:
+    - [125.31, 128.55]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jr-4:
+    match: 'kilometres|hundred|twenty|three'
+    yt: v0PFTJVvLg0
+    parts:
+    - [128.71, 131.35]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 2.6 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-gl-13:
+    match: 'announced|himself|calling|major'
+    yt: 9qpDFHviACg
+    parts:
+    - [65.08, 68.28]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Air taxi station launch (Dubai TV news, official footage)
+  at-st-12:
+    match: 'international|jumeirah|planned|airport'
+    yt: 6hALXgBxo0o
+    parts:
+    - [38.0, 41.24]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Emirates News Agency WAM (official YouTube channel)
+  at-nt-1:
+    match: 'stations|includes|airport|around'
+    yt: xv9ki-JlQbA
+    parts:
+    - [33.6, 36.84]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: The National (official YouTube channel)
+  at-gl-11:
+    match: 'thousand|hundred|floors|square'
+    yt: 9qpDFHviACg
+    parts:
+    - [59.24, 61.76]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: flying taxi story, 2.5 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Air taxi station launch (Dubai TV news, official footage)
+  at-jw-7:
+    match: 'happened|margham|desert|city'
+    yt: wJ2du4vL0DA
+    parts:
+    - [17.62, 21.42]
+    crop: [0.08, 0.14, 0.86, 0.92]
+    note: flying taxi story, 3.8 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby air taxi test flight (Aletihad, official YouTube channel)
+  at-sd-8:
+    match: 'airports|landings|together|designed'
+    yt: Cpt8CGUz-3A
+    parts:
+    - [51.38, 54.69]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.3 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-jf-5:
+    match: 'checking|landing|towers|number'
+    yt: 5SZGO-Ergrw
+    parts:
+    - [15.76, 19.0]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-sd-4:
+    match: 'subscribe|comments|flights|enough'
+    yt: Cpt8CGUz-3A
+    parts:
+    - [29.65, 33.05]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.4 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-gl-6:
+    match: 'history|button|whole|first'
+    yt: 9qpDFHviACg
+    parts:
+    - [43.96, 46.68]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: flying taxi story, 2.7 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Air taxi station launch (Dubai TV news, official footage)
+  at-jr-1:
+    match: 'laboratory|global|tested|called'
+    yt: v0PFTJVvLg0
+    parts:
+    - [30.24, 33.02]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 2.8 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-st-32:
+    match: 'helicopter|electric|quieter|rotors'
+    yt: 6hALXgBxo0o
+    parts:
+    - [104.24, 107.04]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: flying taxi story, 2.8 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Emirates News Agency WAM (official YouTube channel)
+  at-st-26:
+    match: 'laboratory|global|tested|called'
+    yt: 6hALXgBxo0o
+    parts:
+    - [84.0, 87.36]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: flying taxi story, 3.4 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Emirates News Agency WAM (official YouTube channel)
+  at-jw-2:
+    match: 'transport|authority|american|stations'
+    yt: wJ2du4vL0DA
+    parts:
+    - [2.52, 4.86]
+    crop: [0.08, 0.14, 0.86, 0.92]
+    note: flying taxi story, 2.3 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby air taxi test flight (Aletihad, official YouTube channel)
+  at-st-15:
+    match: 'needed|home'
+    yt: 6hALXgBxo0o
+    parts:
+    - [48.16, 50.88]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: flying taxi story, 2.7 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Emirates News Agency WAM (official YouTube channel)
+  at-jw-1:
+    match: 'different|aircraft|machine|small'
+    yt: wJ2du4vL0DA
+    parts:
+    - [0.08, 2.36]
+    crop: [0.08, 0.14, 0.86, 0.92]
+    note: flying taxi story, 2.3 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby air taxi test flight (Aletihad, official YouTube channel)
+  at-jf-1:
+    match: 'further|pilot|board|much'
+    yt: 5SZGO-Ergrw
+    parts:
+    - [3.5, 6.55]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.0 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jf-8:
+    match: 'further|pilot|board|much'
+    yt: 5SZGO-Ergrw
+    parts:
+    - [36.87, 39.5]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 2.6 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jf-6:
+    match: 'international|airport|maktoum|desert'
+    yt: 5SZGO-Ergrw
+    parts:
+    - [19.16, 22.4]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jf-10:
+    match: 'international|airport|maktoum|desert'
+    yt: 5SZGO-Ergrw
+    parts:
+    - [42.87, 46.11]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jf-11:
+    match: 'seventeen|minutes|took|trip'
+    yt: 5SZGO-Ergrw
+    parts:
+    - [46.27, 49.51]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jf-13:
+    match: 'another|flown|route|above'
+    yt: 5SZGO-Ergrw
+    parts:
+    - [53.07, 56.31]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jf-14:
+    match: 'another|flown|route|above'
+    yt: 5SZGO-Ergrw
+    parts:
+    - [56.47, 59.71]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jf-16:
+    match: 'another|flown|route|above'
+    yt: 5SZGO-Ergrw
+    parts:
+    - [63.39, 66.65]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.3 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-gl-14:
+    match: 'passenger|through|screens|walked'
+    yt: 9qpDFHviACg
+    parts:
+    - [68.44, 70.68]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: flying taxi story, 2.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Air taxi station launch (Dubai TV news, official footage)
+  at-st-1:
+    match: 'international|building|airport|rising'
+    yt: 6hALXgBxo0o
+    parts:
+    - [0.08, 3.0]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: flying taxi story, 2.9 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Emirates News Agency WAM (official YouTube channel)
+  at-st-2:
+    match: 'international|building|airport|rising'
+    yt: 6hALXgBxo0o
+    parts:
+    - [3.16, 6.4]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Emirates News Agency WAM (official YouTube channel)
+  at-st-4:
+    match: 'emirates|sheikh|saeed|ahmed'
+    yt: 6hALXgBxo0o
+    parts:
+    - [10.24, 13.48]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Emirates News Agency WAM (official YouTube channel)
+  at-st-5:
+    match: 'emirates|sheikh|saeed|ahmed'
+    yt: 6hALXgBxo0o
+    parts:
+    - [13.64, 16.88]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Emirates News Agency WAM (official YouTube channel)
+  at-jf-17:
+    match: 'aircraft|level|pads|roof'
+    yt: 5SZGO-Ergrw
+    parts:
+    - [66.81, 70.05]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jf-15:
+    match: 'aircraft|company|betting|kind'
+    yt: 5SZGO-Ergrw
+    parts:
+    - [59.87, 63.23]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.4 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-sd-7:
+    match: 'firefighters|equipment|aircraft|charging'
+    yt: Cpt8CGUz-3A
+    parts:
+    - [47.71, 51.22]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.5 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-nt-2:
+    match: 'aircraft|level|pads|roof'
+    yt: xv9ki-JlQbA
+    parts:
+    - [59.2, 61.56]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 2.4 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: The National (official YouTube channel)
+  at-jw-11:
+    match: 'history|button|whole|first'
+    yt: wJ2du4vL0DA
+    parts:
+    - [30.98, 33.36]
+    crop: [0.08, 0.14, 0.86, 0.92]
+    note: flying taxi story, 2.4 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby air taxi test flight (Aletihad, official YouTube channel)
+  at-sd-6:
+    match: 'explained|walked|around|comes'
+    yt: Cpt8CGUz-3A
+    parts:
+    - [35.95, 38.59]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 2.6 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-st-9:
+    match: 'passenger|journey|showed|inside'
+    yt: 6hALXgBxo0o
+    parts:
+    - [27.28, 30.52]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Emirates News Agency WAM (official YouTube channel)
+  at-st-10:
+    match: 'passenger|journey|showed|inside'
+    yt: 6hALXgBxo0o
+    parts:
+    - [30.68, 33.92]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Emirates News Agency WAM (official YouTube channel)
+  at-st-6:
+    match: 'airport|station|phone|drive'
+    yt: 6hALXgBxo0o
+    parts:
+    - [17.04, 20.84]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: flying taxi story, 3.8 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Emirates News Agency WAM (official YouTube channel)
+  at-st-7:
+    match: 'briefing|security|check|short'
+    yt: 6hALXgBxo0o
+    parts:
+    - [21.0, 23.72]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: flying taxi story, 2.7 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Emirates News Agency WAM (official YouTube channel)
+  at-st-28:
+    match: 'board|walk|roof|onto'
+    yt: 6hALXgBxo0o
+    parts:
+    - [91.16, 93.88]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: flying taxi story, 2.7 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Emirates News Agency WAM (official YouTube channel)
+  at-st-16:
+    match: 'firefighters|equipment|aircraft|charging'
+    yt: 6hALXgBxo0o
+    parts:
+    - [51.04, 54.28]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Emirates News Agency WAM (official YouTube channel)
+  at-sd-3:
+    match: 'board|walk|roof|onto'
+    yt: Cpt8CGUz-3A
+    parts:
+    - [15.21, 17.75]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 2.5 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-st-25:
+    match: 'passenger|through|screens|walked'
+    yt: 6hALXgBxo0o
+    parts:
+    - [81.4, 83.84]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: flying taxi story, 2.4 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Emirates News Agency WAM (official YouTube channel)
+  at-sd-5:
+    match: 'passenger|through|screens|walked'
+    yt: Cpt8CGUz-3A
+    parts:
+    - [33.21, 35.79]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 2.6 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-jw-14:
+    match: 'building|luxury|future|fazza'
+    yt: wJ2du4vL0DA
+    parts:
+    - [39.98, 43.72]
+    crop: [0.08, 0.14, 0.86, 0.92]
+    note: flying taxi story, 3.7 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby air taxi test flight (Aletihad, official YouTube channel)
+  at-jw-10:
+    match: 'beginning|question|flying|ridden'
+    yt: wJ2du4vL0DA
+    parts:
+    - [27.58, 30.82]
+    crop: [0.08, 0.14, 0.86, 0.92]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby air taxi test flight (Aletihad, official YouTube channel)
+  at-st-22:
+    match: 'through|landing|minutes|instead'
+    yt: 6hALXgBxo0o
+    parts:
+    - [71.2, 74.44]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Emirates News Agency WAM (official YouTube channel)
+  at-nt-3:
+    match: 'instead|through|station|traffic'
+    yt: xv9ki-JlQbA
+    parts:
+    - [68.16, 71.4]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: The National (official YouTube channel)
+  at-nt-4:
+    match: 'instead|through|station|traffic'
+    yt: xv9ki-JlQbA
+    parts:
+    - [71.56, 74.8]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: The National (official YouTube channel)
+  at-st-29:
+    match: 'aircraft|painted|waiting|words'
+    yt: 6hALXgBxo0o
+    parts:
+    - [94.04, 97.28]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Emirates News Agency WAM (official YouTube channel)
+  at-st-30:
+    match: 'aircraft|painted|waiting|words'
+    yt: 6hALXgBxo0o
+    parts:
+    - [97.44, 100.68]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Emirates News Agency WAM (official YouTube channel)
+  at-sd-1:
+    match: 'aircraft|painted|waiting|words'
+    yt: Cpt8CGUz-3A
+    parts:
+    - [0.08, 2.89]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 2.8 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Dubai Media Office (official YouTube channel)
+  at-st-21:
+    match: 'aircraft|painted|waiting|words'
+    yt: 6hALXgBxo0o
+    parts:
+    - [67.8, 71.04]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Emirates News Agency WAM (official YouTube channel)
+  at-st-31:
+    match: 'mobility|starts|future|said'
+    yt: 6hALXgBxo0o
+    parts:
+    - [100.84, 104.08]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Emirates News Agency WAM (official YouTube channel)
+  at-st-33:
+    match: 'mobility|starts|future|said'
+    yt: 6hALXgBxo0o
+    parts:
+    - [107.2, 110.44]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Emirates News Agency WAM (official YouTube channel)
+  at-st-8:
+    match: 'laboratory|tested|global|called'
+    yt: 6hALXgBxo0o
+    parts:
+    - [23.88, 27.12]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Emirates News Agency WAM (official YouTube channel)
+  at-gl-16:
+    match: 'helicopter|electric|quieter|rotors'
+    yt: 9qpDFHviACg
+    parts:
+    - [74.24, 77.56]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: flying taxi story, 3.3 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Air taxi station launch (Dubai TV news, official footage)
+  at-st-20:
+    match: 'aircraft|nothing|begins|screen'
+    yt: 6hALXgBxo0o
+    parts:
+    - [64.64, 67.64]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: flying taxi story, 3.0 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Emirates News Agency WAM (official YouTube channel)
+  at-ar-1:
+    match: 'midnight|american|another|stepped'
+    yt: LulnZTXfDFo
+    parts:
+    - [13.68, 16.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Archer Aviation (official YouTube channel)
+  at-jf-2:
+    match: 'machine|station|nothing|desert'
+    yt: 5SZGO-Ergrw
+    parts:
+    - [6.71, 9.39]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 2.7 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-ar-2:
+    match: 'carefully|goldstein|listened|founder'
+    yt: LulnZTXfDFo
+    parts:
+    - [17.08, 19.44]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 2.4 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Archer Aviation (official YouTube channel)
+  at-ar-3:
+    match: 'passengers|aircraft|pilot|built'
+    yt: LulnZTXfDFo
+    parts:
+    - [19.6, 22.84]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Archer Aviation (official YouTube channel)
+  at-st-18:
+    match: 'different|designs|makers|above'
+    yt: 6hALXgBxo0o
+    parts:
+    - [57.84, 61.08]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Emirates News Agency WAM (official YouTube channel)
+  at-jw-9:
+    match: 'transport|authority|american|stations'
+    yt: wJ2du4vL0DA
+    parts:
+    - [24.38, 27.42]
+    crop: [0.08, 0.14, 0.86, 0.92]
+    note: flying taxi story, 3.0 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby air taxi test flight (Aletihad, official YouTube channel)
+  at-jr-2:
+    match: 'explained|walked|around|comes'
+    yt: v0PFTJVvLg0
+    parts:
+    - [33.18, 36.29]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.1 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jw-16:
+    match: 'beginning|empty|beach|only'
+    yt: wJ2du4vL0DA
+    parts:
+    - [47.08, 49.4]
+    crop: [0.08, 0.14, 0.86, 0.92]
+    note: flying taxi story, 2.3 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby air taxi test flight (Aletihad, official YouTube channel)
+  at-st-14:
+    match: 'passengers|thousand|hundred|station'
+    yt: 6hALXgBxo0o
+    parts:
+    - [44.8, 48.0]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Emirates News Agency WAM (official YouTube channel)
+  at-jw-15:
+    match: 'passengers|thousand|hundred|station'
+    yt: wJ2du4vL0DA
+    parts:
+    - [43.88, 46.92]
+    crop: [0.08, 0.14, 0.86, 0.92]
+    note: flying taxi story, 3.0 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby air taxi test flight (Aletihad, official YouTube channel)
+  at-jw-13:
+    match: 'station|first|world|built'
+    yt: wJ2du4vL0DA
+    parts:
+    - [36.72, 39.82]
+    crop: [0.08, 0.14, 0.86, 0.92]
+    note: flying taxi story, 3.1 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby air taxi test flight (Aletihad, official YouTube channel)
+  at-jw-12:
+    match: 'station|system|pilots|built'
+    yt: wJ2du4vL0DA
+    parts:
+    - [33.52, 36.56]
+    crop: [0.08, 0.14, 0.86, 0.92]
+    note: flying taxi story, 3.0 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby air taxi test flight (Aletihad, official YouTube channel)
+  at-jf-3:
+    match: 'different|aircraft|machine|small'
+    yt: 5SZGO-Ergrw
+    parts:
+    - [9.55, 12.85]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.3 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jf-4:
+    match: 'station|system|pilots|built'
+    yt: 5SZGO-Ergrw
+    parts:
+    - [13.01, 15.6]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 2.6 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jf-7:
+    match: 'aircraft|airport|station|desert'
+    yt: 5SZGO-Ergrw
+    parts:
+    - [33.11, 36.71]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.6 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jf-9:
+    match: 'landed|back'
+    yt: 5SZGO-Ergrw
+    parts:
+    - [39.66, 42.71]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.1 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jw-4:
+    match: 'aircraft|america|nothing|answer'
+    yt: wJ2du4vL0DA
+    parts:
+    - [7.98, 11.06]
+    crop: [0.08, 0.14, 0.86, 0.92]
+    note: flying taxi story, 3.1 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby air taxi test flight (Aletihad, official YouTube channel)
+  at-jw-17:
+    match: 'announced|promise|airport|minutes'
+    yt: wJ2du4vL0DA
+    parts:
+    - [49.56, 52.8]
+    crop: [0.08, 0.14, 0.86, 0.92]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby air taxi test flight (Aletihad, official YouTube channel)
+  at-jw-5:
+    match: 'another|flown|route|above'
+    yt: wJ2du4vL0DA
+    parts:
+    - [11.22, 14.46]
+    crop: [0.08, 0.14, 0.86, 0.92]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby air taxi test flight (Aletihad, official YouTube channel)
+  at-gl-15:
+    match: 'station|system|pilots|whole'
+    yt: 9qpDFHviACg
+    parts:
+    - [70.84, 74.08]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Air taxi station launch (Dubai TV news, official footage)
+  at-st-24:
+    match: 'building|luxury|future|fazza'
+    yt: 6hALXgBxo0o
+    parts:
+    - [78.0, 81.24]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Emirates News Agency WAM (official YouTube channel)
+  at-st-23:
+    match: 'bigger|came|test'
+    yt: 6hALXgBxo0o
+    parts:
+    - [74.6, 77.84]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Emirates News Agency WAM (official YouTube channel)
+  at-st-19:
+    match: 'announced|promise|airport|minutes'
+    yt: 6hALXgBxo0o
+    parts:
+    - [61.24, 64.48]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Emirates News Agency WAM (official YouTube channel)
+  at-st-3:
+    match: 'station|built|taxis|first'
+    yt: 6hALXgBxo0o
+    parts:
+    - [6.56, 10.08]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: flying taxi story, 3.5 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Emirates News Agency WAM (official YouTube channel)
+  at-st-27:
+    match: 'subscribe|comments|flights|enough'
+    yt: 6hALXgBxo0o
+    parts:
+    - [87.52, 91.0]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: flying taxi story, 3.5 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Emirates News Agency WAM (official YouTube channel)
+  at-ws-4:
+    match: 'transport|authority|american|stations'
+    yt: oBhSB4hNTEI
+    parts:
+    - [32.2, 35.44]
+    crop: [0.07, 0.12, 0.83, 0.88]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Air taxi agreement signing (Sharjah24, official YouTube channel)
+  at-ws-1:
+    match: 'different|aircraft|machine|small'
+    yt: oBhSB4hNTEI
+    parts:
+    - [16.4, 20.0]
+    crop: [0.07, 0.12, 0.83, 0.88]
+    note: flying taxi story, 3.6 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Air taxi agreement signing (Sharjah24, official YouTube channel)
+  at-ak-8:
+    match: 'american|midnight|stepped|another'
+    yt: kohD2iA8HbA
+    parts:
+    - [31.4, 34.84]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.4 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Archer Aviation (official YouTube channel)
+  at-ak-2:
+    match: 'carefully|goldstein|listened|founder'
+    yt: kohD2iA8HbA
+    parts:
+    - [2.68, 5.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 2.8 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Archer Aviation (official YouTube channel)
+  at-ak-9:
+    match: 'passengers|aircraft|pilot|built'
+    yt: kohD2iA8HbA
+    parts:
+    - [53.48, 56.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Archer Aviation (official YouTube channel)
+  at-jd-17:
+    match: 'beginning|question|ridden|flying'
+    yt: ypljIob6hz0
+    parts:
+    - [57.95, 61.29]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.3 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-ja-45:
+    match: 'beginning|empty|beach|only'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [705.56, 708.8]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-ja-3:
+    match: 'checking|landing|towers|number'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [20.48, 23.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jd-18:
+    match: 'hovered|lifted|joby|taxi'
+    yt: ypljIob6hz0
+    parts:
+    - [61.45, 64.69]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jd-8:
+    match: 'laboratory|global|tested|called'
+    yt: ypljIob6hz0
+    parts:
+    - [22.48, 24.89]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 2.4 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jd-34:
+    match: 'machine|station|nothing|desert'
+    yt: ypljIob6hz0
+    parts:
+    - [112.08, 115.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jd-23:
+    match: 'aircraft|airport|station|desert'
+    yt: ypljIob6hz0
+    parts:
+    - [77.98, 81.22]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-ja-11:
+    match: 'helicopter|aircraft|rotors|flies'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [54.33, 57.57]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-ja-19:
+    match: 'answer'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [152.93, 156.17]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-ja-7:
+    match: 'aircraft|america|nothing|answer'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [33.93, 37.17]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jd-19:
+    match: 'helicopter|electric|quieter|rotors'
+    yt: ypljIob6hz0
+    parts:
+    - [64.85, 68.09]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jd-9:
+    match: 'flight|region|whole|first'
+    yt: ypljIob6hz0
+    parts:
+    - [25.05, 27.95]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 2.9 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-ja-22:
+    match: 'station|built|taxis|first'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [163.13, 166.37]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jd-4:
+    match: 'thousand|hundred|floors|square'
+    yt: ypljIob6hz0
+    parts:
+    - [9.75, 12.99]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-ja-27:
+    match: 'passengers|thousand|hundred|station'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [214.13, 217.37]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-ja-49:
+    match: 'passengers|pilot|four'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [719.16, 722.4]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jd-26:
+    match: 'aircraft|america|nothing|answer'
+    yt: ypljIob6hz0
+    parts:
+    - [87.25, 90.49]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-ja-37:
+    match: 'announced|himself|calling|major'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [535.09, 538.33]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jd-2:
+    match: 'transport|authority|american|stations'
+    yt: ypljIob6hz0
+    parts:
+    - [2.95, 6.19]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jd-32:
+    match: 'midnight|american|another|stepped'
+    yt: ypljIob6hz0
+    parts:
+    - [105.88, 108.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 2.6 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jd-15:
+    match: 'station|nothing|machine|flying'
+    yt: ypljIob6hz0
+    parts:
+    - [51.15, 54.39]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-ja-30:
+    match: 'aircraft|airport|station|desert'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [335.77, 339.01]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jd-3:
+    match: 'aircraft|america|nothing|answer'
+    yt: ypljIob6hz0
+    parts:
+    - [6.35, 9.59]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-ja-15:
+    match: 'passengers|millions|because|traffic'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [115.53, 118.77]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jd-28:
+    match: 'helicopter|aircraft|rotors|flies'
+    yt: ypljIob6hz0
+    parts:
+    - [93.25, 96.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.7 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jd-12:
+    match: 'checking|landing|towers|number'
+    yt: ypljIob6hz0
+    parts:
+    - [35.38, 38.89]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.5 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jd-11:
+    match: 'name'
+    yt: ypljIob6hz0
+    parts:
+    - [31.51, 35.22]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.7 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jd-21:
+    match: 'aircraft|level|pads|roof'
+    yt: ypljIob6hz0
+    parts:
+    - [71.18, 74.42]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jd-14:
+    match: 'carefully|goldstein|listened|founder'
+    yt: ypljIob6hz0
+    parts:
+    - [41.61, 44.02]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 2.4 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-ja-33:
+    match: 'flight|region|whole|first'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [366.37, 369.61]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jd-7:
+    match: 'airports|landings|together|designed'
+    yt: ypljIob6hz0
+    parts:
+    - [19.95, 22.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 2.4 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jd-16:
+    match: 'international|airport|station|light'
+    yt: ypljIob6hz0
+    parts:
+    - [54.55, 57.79]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 3.2 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-jd-29:
+    match: 'hovered|lifted|joby|taxi'
+    yt: ypljIob6hz0
+    parts:
+    - [97.08, 99.39]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 2.3 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Joby Aviation (official YouTube channel)
+  at-ak-1:
+    match: 'midnight|american|another|stepped'
+    yt: kohD2iA8HbA
+    parts:
+    - [0.08, 2.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: flying taxi story, 2.4 s, scan cut (work/s11/scan.py), logos/captions cropped, by Rocky 2026-12-04
+    credit: Archer Aviation (official YouTube channel)
+  pt-sz-19:
+    match: 'generals|marched|started|writing'
+    yt: H4m7H7sXwX4
+    parts:
+    - [61.88, 64.2]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 2.3 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-22:
+    match: 'generals|marched|started|writing'
+    yt: H4m7H7sXwX4
+    parts:
+    - [71.16, 74.4]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-25:
+    match: 'generals|marched|started|writing'
+    yt: H4m7H7sXwX4
+    parts:
+    - [81.36, 83.8]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 2.4 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-31:
+    match: 'generals|marched|started|writing'
+    yt: H4m7H7sXwX4
+    parts:
+    - [99.0, 101.6]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 2.6 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-md-19:
+    match: 'generals|marched|started|writing'
+    yt: JMrotPJ1FYc
+    parts:
+    - [81.19, 84.43]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Military City visit (official event footage, via Group Fazza on YouTube)
+  pt-sz-41:
+    match: 'generals|marched|started|writing'
+    yt: H4m7H7sXwX4
+    parts:
+    - [130.56, 133.8]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-md-4:
+    match: 'minister|defence|country|crown'
+    yt: JMrotPJ1FYc
+    parts:
+    - [12.69, 15.93]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Military City visit (official event footage, via Group Fazza on YouTube)
+  pt-md-7:
+    match: 'minister|defence|country|crown'
+    yt: JMrotPJ1FYc
+    parts:
+    - [21.7, 24.91]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Military City visit (official event footage, via Group Fazza on YouTube)
+  pt-sz-302:
+    match: 'minister|defence|country|crown'
+    yt: H4m7H7sXwX4
+    parts:
+    - [991.2, 993.8]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 2.6 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-mz-4:
+    match: 'inspects|soldiers|desert|sunset'
+    yt: IvO30cAG5qQ
+    parts:
+    - [10.24, 13.44]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  pt-mz-6:
+    match: 'inspects|soldiers|desert|sunset'
+    yt: IvO30cAG5qQ
+    parts:
+    - [16.32, 19.0]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 2.7 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  pt-md-14:
+    match: 'questions|armoured|officers|trucks'
+    yt: JMrotPJ1FYc
+    parts:
+    - [56.57, 59.81]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Military City visit (official event footage, via Group Fazza on YouTube)
+  pt-md-9:
+    match: 'questions|armoured|officers|trucks'
+    yt: JMrotPJ1FYc
+    parts:
+    - [28.47, 31.71]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Military City visit (official event footage, via Group Fazza on YouTube)
+  pt-md-11:
+    match: 'questions|armoured|officers|trucks'
+    yt: JMrotPJ1FYc
+    parts:
+    - [34.65, 37.89]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Military City visit (official event footage, via Group Fazza on YouTube)
+  pt-sz-145:
+    match: 'thousands|nights|verse|speak'
+    yt: H4m7H7sXwX4
+    parts:
+    - [469.72, 473.36]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.6 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-a2-121:
+    match: 'thousands|nights|verse|speak'
+    yt: zp1FdTMJul4
+    parts:
+    - [403.36, 406.6]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-a2-91:
+    match: 'thousands|nights|verse|speak'
+    yt: zp1FdTMJul4
+    parts:
+    - [304.12, 306.84]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: soldier poet story, 2.7 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-mz-2:
+    match: 'another|writes|fazza|does'
+    yt: IvO30cAG5qQ
+    parts:
+    - [3.44, 6.68]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  pt-a2-43:
+    match: 'another|writes|fazza|does'
+    yt: zp1FdTMJul4
+    parts:
+    - [142.6, 146.24]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: soldier poet story, 3.6 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-a2-105:
+    match: 'another|writes|fazza|does'
+    yt: zp1FdTMJul4
+    parts:
+    - [348.92, 351.8]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: soldier poet story, 2.9 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-sz-117:
+    match: 'watching|because|soldier|ground'
+    yt: H4m7H7sXwX4
+    parts:
+    - [380.76, 383.16]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 2.4 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-154:
+    match: 'watching|because|soldier|ground'
+    yt: H4m7H7sXwX4
+    parts:
+    - [499.68, 502.92]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-329:
+    match: 'watching|because|soldier|ground'
+    yt: H4m7H7sXwX4
+    parts:
+    - [1078.36, 1081.6]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-141:
+    match: 'watching|because|soldier|ground'
+    yt: H4m7H7sXwX4
+    parts:
+    - [456.12, 459.36]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-267:
+    match: 'sandhurst|officers|academy|british'
+    yt: H4m7H7sXwX4
+    parts:
+    - [874.4, 877.64]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-3:
+    match: 'sandhurst|officers|academy|british'
+    yt: H4m7H7sXwX4
+    parts:
+    - [7.96, 11.2]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-md-8:
+    match: 'sandhurst|officers|academy|british'
+    yt: JMrotPJ1FYc
+    parts:
+    - [25.07, 28.31]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Military City visit (official event footage, via Group Fazza on YouTube)
+  pt-sz-311:
+    match: 'sunrise|drills|before|rifles'
+    yt: H4m7H7sXwX4
+    parts:
+    - [1018.48, 1021.72]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-52:
+    match: 'sunrise|drills|before|rifles'
+    yt: H4m7H7sXwX4
+    parts:
+    - [166.76, 170.0]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-163:
+    match: 'sunrise|drills|before|rifles'
+    yt: H4m7H7sXwX4
+    parts:
+    - [528.96, 532.8]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.8 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-376:
+    match: 'sunrise|drills|before|rifles'
+    yt: H4m7H7sXwX4
+    parts:
+    - [1233.28, 1236.52]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-14:
+    match: 'generations|training|because|royals'
+    yt: H4m7H7sXwX4
+    parts:
+    - [44.88, 48.12]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-mz-5:
+    match: 'generations|training|because|royals'
+    yt: IvO30cAG5qQ
+    parts:
+    - [13.6, 16.16]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 2.6 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  pt-sz-181:
+    match: 'generations|training|because|royals'
+    yt: H4m7H7sXwX4
+    parts:
+    - [590.36, 593.6]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-188:
+    match: 'academy|words|motto|serve'
+    yt: H4m7H7sXwX4
+    parts:
+    - [611.88, 615.12]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sw-1:
+    match: 'academy|words|motto|serve'
+    yt: pVsjt4n8IWc
+    parts:
+    - [0.08, 2.32]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 2.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sz-266:
+    match: 'academy|words|motto|serve'
+    yt: H4m7H7sXwX4
+    parts:
+    - [871.0, 874.24]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-362:
+    match: 'officer|soldier|himself|cadets'
+    yt: H4m7H7sXwX4
+    parts:
+    - [1186.16, 1189.4]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-5:
+    match: 'officer|soldier|himself|cadets'
+    yt: H4m7H7sXwX4
+    parts:
+    - [14.76, 18.0]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-370:
+    match: 'officer|soldier|himself|cadets'
+    yt: H4m7H7sXwX4
+    parts:
+    - [1213.36, 1216.6]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-83:
+    match: 'graduated|officer|through|went'
+    yt: H4m7H7sXwX4
+    parts:
+    - [272.12, 275.36]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-md-17:
+    match: 'graduated|officer|through|went'
+    yt: JMrotPJ1FYc
+    parts:
+    - [73.99, 77.73]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.7 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Military City visit (official event footage, via Group Fazza on YouTube)
+  pt-sz-361:
+    match: 'sandhurst|mohammed|trained|british'
+    yt: H4m7H7sXwX4
+    parts:
+    - [1182.76, 1186.0]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-8:
+    match: 'sandhurst|mohammed|trained|british'
+    yt: H4m7H7sXwX4
+    parts:
+    - [24.96, 28.2]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-101:
+    match: 'sandhurst|mohammed|trained|british'
+    yt: H4m7H7sXwX4
+    parts:
+    - [329.36, 332.12]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 2.8 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-72:
+    match: 'sandhurst|mohammed|trained|british'
+    yt: H4m7H7sXwX4
+    parts:
+    - [233.76, 237.0]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-233:
+    match: 'stranger|ground|family|parade'
+    yt: H4m7H7sXwX4
+    parts:
+    - [762.56, 764.84]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 2.3 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-253:
+    match: 'stranger|ground|family|parade'
+    yt: H4m7H7sXwX4
+    parts:
+    - [827.36, 830.6]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-54:
+    match: 'stranger|ground|family|parade'
+    yt: H4m7H7sXwX4
+    parts:
+    - [173.56, 176.8]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-180:
+    match: 'later|years|came|back'
+    yt: H4m7H7sXwX4
+    parts:
+    - [586.96, 590.2]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-10:
+    match: 'officers|welcome|honour|cadet'
+    yt: H4m7H7sXwX4
+    parts:
+    - [31.92, 35.16]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-43:
+    match: 'officers|welcome|honour|cadet'
+    yt: H4m7H7sXwX4
+    parts:
+    - [137.36, 140.6]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-277:
+    match: 'officers|welcome|honour|cadet'
+    yt: H4m7H7sXwX4
+    parts:
+    - [907.68, 910.92]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-md-15:
+    match: 'officers|welcome|honour|cadet'
+    yt: JMrotPJ1FYc
+    parts:
+    - [66.77, 70.19]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.4 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Military City visit (official event footage, via Group Fazza on YouTube)
+  pt-sz-100:
+    match: 'building|emirates|founding|academy'
+    yt: H4m7H7sXwX4
+    parts:
+    - [326.08, 329.2]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.1 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-124:
+    match: 'building|emirates|founding|academy'
+    yt: H4m7H7sXwX4
+    parts:
+    - [402.32, 404.8]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 2.5 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-273:
+    match: 'building|emirates|founding|academy'
+    yt: H4m7H7sXwX4
+    parts:
+    - [893.88, 897.4]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.5 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-11:
+    match: 'building|emirates|founding|academy'
+    yt: H4m7H7sXwX4
+    parts:
+    - [35.32, 37.76]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 2.4 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-121:
+    match: 'commanders|corridors|stopped|plaque'
+    yt: H4m7H7sXwX4
+    parts:
+    - [392.92, 395.84]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 2.9 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-113:
+    match: 'commanders|corridors|stopped|plaque'
+    yt: H4m7H7sXwX4
+    parts:
+    - [367.96, 371.04]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.1 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-344:
+    match: 'emirates|training|inside|cadets'
+    yt: H4m7H7sXwX4
+    parts:
+    - [1125.96, 1129.2]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-248:
+    match: 'emirates|training|inside|cadets'
+    yt: H4m7H7sXwX4
+    parts:
+    - [811.4, 815.04]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.6 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-59:
+    match: 'history|emirati|academy|woman'
+    yt: H4m7H7sXwX4
+    parts:
+    - [190.16, 193.56]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.4 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-md-13:
+    match: 'history|emirati|academy|woman'
+    yt: JMrotPJ1FYc
+    parts:
+    - [41.45, 43.86]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 2.4 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Military City visit (official event footage, via Group Fazza on YouTube)
+  pt-sz-46:
+    match: 'history|emirati|academy|woman'
+    yt: H4m7H7sXwX4
+    parts:
+    - [147.56, 150.8]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-98:
+    match: 'officers|trained|showed|cadets'
+    yt: H4m7H7sXwX4
+    parts:
+    - [319.28, 322.52]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-mz-8:
+    match: 'officers|trained|showed|cadets'
+    yt: IvO30cAG5qQ
+    parts:
+    - [22.88, 25.84]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.0 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  pt-sz-340:
+    match: 'officers|trained|showed|cadets'
+    yt: H4m7H7sXwX4
+    parts:
+    - [1112.08, 1115.32]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-21:
+    match: 'celebrated|hundredth|birthday|academy'
+    yt: H4m7H7sXwX4
+    parts:
+    - [67.76, 71.0]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-381:
+    match: 'celebrated|hundredth|birthday|academy'
+    yt: H4m7H7sXwX4
+    parts:
+    - [1250.88, 1253.28]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 2.4 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-385:
+    match: 'celebrated|hundredth|birthday|academy'
+    yt: H4m7H7sXwX4
+    parts:
+    - [1263.64, 1267.32]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.7 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-382:
+    match: 'evening|orders|former|cadet'
+    yt: H4m7H7sXwX4
+    parts:
+    - [1253.44, 1256.68]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-386:
+    match: 'evening|orders|former|cadet'
+    yt: H4m7H7sXwX4
+    parts:
+    - [1267.48, 1270.72]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-280:
+    match: 'soldiers|soldier|became|charge'
+    yt: H4m7H7sXwX4
+    parts:
+    - [917.88, 921.12]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-333:
+    match: 'soldiers|soldier|became|charge'
+    yt: H4m7H7sXwX4
+    parts:
+    - [1089.2, 1091.52]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 2.3 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-49:
+    match: 'soldiers|soldier|became|charge'
+    yt: H4m7H7sXwX4
+    parts:
+    - [157.56, 160.8]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-4:
+    match: 'emirates|minister|defence|united'
+    yt: H4m7H7sXwX4
+    parts:
+    - [11.36, 14.6]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-73:
+    match: 'emirates|minister|defence|united'
+    yt: H4m7H7sXwX4
+    parts:
+    - [237.16, 240.4]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-352:
+    match: 'emirates|minister|defence|united'
+    yt: H4m7H7sXwX4
+    parts:
+    - [1153.16, 1156.4]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-245:
+    match: 'country|force|ready|navy'
+    yt: H4m7H7sXwX4
+    parts:
+    - [801.52, 804.44]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 2.9 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-278:
+    match: 'country|force|ready|navy'
+    yt: H4m7H7sXwX4
+    parts:
+    - [911.08, 914.32]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-13:
+    match: 'country|force|ready|navy'
+    yt: H4m7H7sXwX4
+    parts:
+    - [41.32, 44.72]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.4 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-md-1:
+    match: 'military|between|guards|carpet'
+    yt: JMrotPJ1FYc
+    parts:
+    - [3.48, 6.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Military City visit (official event footage, via Group Fazza on YouTube)
+  pt-md-5:
+    match: 'military|between|guards|carpet'
+    yt: JMrotPJ1FYc
+    parts:
+    - [16.09, 18.54]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 2.4 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Military City visit (official event footage, via Group Fazza on YouTube)
+  pt-md-10:
+    match: 'military|between|guards|carpet'
+    yt: JMrotPJ1FYc
+    parts:
+    - [31.87, 34.49]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 2.6 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Military City visit (official event footage, via Group Fazza on YouTube)
+  pt-sz-111:
+    match: 'machines|vehicles|armoured|officers'
+    yt: H4m7H7sXwX4
+    parts:
+    - [361.96, 365.2]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-97:
+    match: 'machines|vehicles|armoured|officers'
+    yt: H4m7H7sXwX4
+    parts:
+    - [315.88, 319.12]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-203:
+    match: 'machines|vehicles|armoured|officers'
+    yt: H4m7H7sXwX4
+    parts:
+    - [662.8, 666.04]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-115:
+    match: 'questions|listened|trained|pointed'
+    yt: H4m7H7sXwX4
+    parts:
+    - [373.96, 377.2]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-227:
+    match: 'questions|listened|trained|pointed'
+    yt: H4m7H7sXwX4
+    parts:
+    - [742.2, 745.4]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-74:
+    match: 'officers|reserve|command|forces'
+    yt: H4m7H7sXwX4
+    parts:
+    - [240.56, 243.8]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-mz-7:
+    match: 'officers|reserve|command|forces'
+    yt: IvO30cAG5qQ
+    parts:
+    - [19.16, 22.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.6 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  pt-md-6:
+    match: 'officers|reserve|command|forces'
+    yt: JMrotPJ1FYc
+    parts:
+    - [18.7, 21.54]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 2.8 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Military City visit (official event footage, via Group Fazza on YouTube)
+  pt-sz-190:
+    match: 'visitors|signed|tanks|small'
+    yt: H4m7H7sXwX4
+    parts:
+    - [618.36, 621.6]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-mz-9:
+    match: 'visitors|signed|tanks|small'
+    yt: IvO30cAG5qQ
+    parts:
+    - [26.0, 29.24]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  pt-sz-9:
+    match: 'looks|steel|half|life'
+    yt: H4m7H7sXwX4
+    parts:
+    - [28.36, 31.76]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.4 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-sz-95:
+    match: 'looks|steel|half|life'
+    yt: H4m7H7sXwX4
+    parts:
+    - [308.96, 312.2]
+    crop: [0.135, 0.14, 0.865, 0.87]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Zayed Building opening at Sandhurst (official event footage, via Trend here on YouTube)
+  pt-ph-20:
+    match: 'different|because|nights|walks'
+    yt: pvd3i7jsXlU
+    parts:
+    - [71.48, 74.56]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.1 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-ph-53:
+    match: 'different|because|nights|walks'
+    yt: pvd3i7jsXlU
+    parts:
+    - [178.92, 182.16]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-pb-45:
+    match: 'different|because|nights|walks'
+    yt: 0xxd9L6qpCo
+    parts:
+    - [149.28, 152.52]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-a1-22:
+    match: 'microphone|covered|uniform|flowers'
+    yt: NVMc1vC-AJE
+    parts:
+    - [85.48, 88.72]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-hc-19:
+    match: 'microphone|covered|uniform|flowers'
+    yt: WTotNYegM-0
+    parts:
+    - [61.84, 65.6]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.8 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Elbeit poets' evening at the Sharjah Book Fair (Elbeit, official YouTube channel)
+  pt-ph-11:
+    match: 'microphone|covered|uniform|flowers'
+    yt: pvd3i7jsXlU
+    parts:
+    - [34.08, 37.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-a1-36:
+    match: 'microphone|covered|uniform|flowers'
+    yt: NVMc1vC-AJE
+    parts:
+    - [133.0, 136.24]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-a1-17:
+    match: 'thousands|evening|recite|reason'
+    yt: NVMc1vC-AJE
+    parts:
+    - [68.56, 71.16]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: soldier poet story, 2.6 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-a1-106:
+    match: 'thousands|evening|recite|reason'
+    yt: NVMc1vC-AJE
+    parts:
+    - [362.96, 366.2]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-a1-5:
+    match: 'thousands|evening|recite|reason'
+    yt: NVMc1vC-AJE
+    parts:
+    - [29.12, 32.32]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-ph-63:
+    match: 'hundreds|everyday|bedouin|desert'
+    yt: pvd3i7jsXlU
+    parts:
+    - [212.92, 216.16]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-ph-7:
+    match: 'hundreds|everyday|bedouin|desert'
+    yt: pvd3i7jsXlU
+    parts:
+    - [20.48, 23.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-a1-93:
+    match: 'hundreds|everyday|bedouin|desert'
+    yt: NVMc1vC-AJE
+    parts:
+    - [320.68, 323.92]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-po-29:
+    match: 'hundreds|everyday|bedouin|desert'
+    yt: WdqcKgj0LdI
+    parts:
+    - [92.72, 95.96]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-a1-224:
+    match: 'speech|points|closes|quiet'
+    yt: NVMc1vC-AJE
+    parts:
+    - [756.68, 760.04]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: soldier poet story, 3.4 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-a3-43:
+    match: 'speech|points|closes|quiet'
+    yt: TU971yWJlQY
+    parts:
+    - [137.44, 140.36]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: soldier poet story, 2.9 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-a1-66:
+    match: 'speech|points|closes|quiet'
+    yt: NVMc1vC-AJE
+    parts:
+    - [232.12, 235.36]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-a1-78:
+    match: 'answers|whole|lands|room'
+    yt: NVMc1vC-AJE
+    parts:
+    - [271.48, 274.72]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-pf-9:
+    match: 'answers|whole|lands|room'
+    yt: iu3TsxVPAtw
+    parts:
+    - [50.2, 52.68]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 2.5 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-a3-48:
+    match: 'recited|lights|orange|stages'
+    yt: TU971yWJlQY
+    parts:
+    - [154.68, 157.92]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-po-16:
+    match: 'recited|lights|orange|stages'
+    yt: WdqcKgj0LdI
+    parts:
+    - [50.2, 53.44]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-a1-133:
+    match: 'recited|lights|orange|stages'
+    yt: NVMc1vC-AJE
+    parts:
+    - [451.32, 454.56]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-pb-1:
+    match: 'recited|lights|orange|stages'
+    yt: 0xxd9L6qpCo
+    parts:
+    - [0.08, 3.32]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-hc-13:
+    match: 'evening|sharjah|listen|poets'
+    yt: WTotNYegM-0
+    parts:
+    - [42.6, 45.2]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 2.6 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Elbeit poets' evening at the Sharjah Book Fair (Elbeit, official YouTube channel)
+  pt-a1-172:
+    match: 'evening|sharjah|listen|poets'
+    yt: NVMc1vC-AJE
+    parts:
+    - [583.32, 586.56]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-hc-1:
+    match: 'evening|sharjah|listen|poets'
+    yt: WTotNYegM-0
+    parts:
+    - [3.48, 6.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Elbeit poets' evening at the Sharjah Book Fair (Elbeit, official YouTube channel)
+  pt-ph-88:
+    match: 'evening|sharjah|listen|poets'
+    yt: pvd3i7jsXlU
+    parts:
+    - [299.32, 302.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.0 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-ph-70:
+    match: 'millions|shares|online|films'
+    yt: pvd3i7jsXlU
+    parts:
+    - [237.72, 240.96]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-pf-19:
+    match: 'millions|shares|online|films'
+    yt: iu3TsxVPAtw
+    parts:
+    - [82.16, 85.4]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-a1-25:
+    match: 'millions|shares|online|films'
+    yt: NVMc1vC-AJE
+    parts:
+    - [95.68, 98.32]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: soldier poet story, 2.6 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-a3-79:
+    match: 'second|comes|where|name'
+    yt: TU971yWJlQY
+    parts:
+    - [260.04, 263.28]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-ph-64:
+    match: 'second|comes|where|name'
+    yt: pvd3i7jsXlU
+    parts:
+    - [216.32, 219.96]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.6 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-a3-58:
+    match: 'publishes|rushes|arabic|means'
+    yt: TU971yWJlQY
+    parts:
+    - [188.6, 191.84]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-ph-69:
+    match: 'publishes|rushes|arabic|means'
+    yt: pvd3i7jsXlU
+    parts:
+    - [234.32, 237.56]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-pb-5:
+    match: 'publishes|rushes|arabic|means'
+    yt: 0xxd9L6qpCo
+    parts:
+    - [13.68, 16.92]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-po-100:
+    match: 'soldier|write|does'
+    yt: WdqcKgj0LdI
+    parts:
+    - [331.24, 334.48]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-ph-5:
+    match: 'desert|horses|poems|some'
+    yt: pvd3i7jsXlU
+    parts:
+    - [13.68, 16.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-po-19:
+    match: 'desert|horses|poems|some'
+    yt: WdqcKgj0LdI
+    parts:
+    - [59.52, 62.76]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-ph-66:
+    match: 'kilometres|endurance|champion|hundred'
+    yt: pvd3i7jsXlU
+    parts:
+    - [223.52, 226.76]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-ph-82:
+    match: 'kilometres|endurance|champion|hundred'
+    yt: pvd3i7jsXlU
+    parts:
+    - [278.64, 281.88]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-ph-83:
+    match: 'kilometres|endurance|champion|hundred'
+    yt: pvd3i7jsXlU
+    parts:
+    - [282.04, 285.28]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-pb-14:
+    match: 'ridden|desert|across|since'
+    yt: 0xxd9L6qpCo
+    parts:
+    - [44.28, 47.52]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-pf-16:
+    match: 'ridden|desert|across|since'
+    yt: iu3TsxVPAtw
+    parts:
+    - [71.96, 75.2]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-pb-22:
+    match: 'endurance|matters|rider|tired'
+    yt: 0xxd9L6qpCo
+    parts:
+    - [70.96, 74.2]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-ph-58:
+    match: 'endurance|matters|rider|tired'
+    yt: pvd3i7jsXlU
+    parts:
+    - [195.92, 199.16]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-a1-161:
+    match: 'endurance|matters|rider|tired'
+    yt: NVMc1vC-AJE
+    parts:
+    - [545.4, 549.08]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: soldier poet story, 3.7 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-a1-67:
+    match: 'endurance|matters|rider|tired'
+    yt: NVMc1vC-AJE
+    parts:
+    - [235.52, 238.76]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-po-22:
+    match: 'endurance|matters|rider|tired'
+    yt: WdqcKgj0LdI
+    parts:
+    - [69.72, 72.96]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-a3-144:
+    match: 'microphone|recites|finish|riders'
+    yt: TU971yWJlQY
+    parts:
+    - [476.84, 480.08]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-ph-2:
+    match: 'microphone|recites|finish|riders'
+    yt: pvd3i7jsXlU
+    parts:
+    - [3.48, 6.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-ph-44:
+    match: 'microphone|recites|finish|riders'
+    yt: pvd3i7jsXlU
+    parts:
+    - [150.52, 153.76]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-ph-74:
+    match: 'microphone|recites|finish|riders'
+    yt: pvd3i7jsXlU
+    parts:
+    - [251.76, 255.0]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-a1-222:
+    match: 'sandhurst|founding|soldiers|country'
+    yt: NVMc1vC-AJE
+    parts:
+    - [749.88, 753.12]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-pf-20:
+    match: 'sandhurst|founding|soldiers|country'
+    yt: iu3TsxVPAtw
+    parts:
+    - [85.56, 88.8]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-pf-15:
+    match: 'sandhurst|founding|soldiers|country'
+    yt: iu3TsxVPAtw
+    parts:
+    - [68.56, 71.8]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-pf-17:
+    match: 'sandhurst|founding|soldiers|country'
+    yt: iu3TsxVPAtw
+    parts:
+    - [75.36, 78.6]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-ph-48:
+    match: 'family|poems|some'
+    yt: pvd3i7jsXlU
+    parts:
+    - [163.56, 166.76]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-ph-99:
+    match: 'family|poems|some'
+    yt: pvd3i7jsXlU
+    parts:
+    - [336.8, 340.04]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-hc-12:
+    match: 'suddenly|brother|thirty|attack'
+    yt: WTotNYegM-0
+    parts:
+    - [39.92, 42.44]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 2.5 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Elbeit poets' evening at the Sharjah Book Fair (Elbeit, official YouTube channel)
+  pt-pb-29:
+    match: 'suddenly|brother|thirty|attack'
+    yt: 0xxd9L6qpCo
+    parts:
+    - [95.28, 98.52]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-pf-5:
+    match: 'suddenly|brother|thirty|attack'
+    yt: iu3TsxVPAtw
+    parts:
+    - [23.48, 26.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-a3-127:
+    match: 'brother|called|wrote|poem'
+    yt: TU971yWJlQY
+    parts:
+    - [422.84, 426.08]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-a1-119:
+    match: 'brother|called|wrote|poem'
+    yt: NVMc1vC-AJE
+    parts:
+    - [406.56, 409.32]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: soldier poet story, 2.8 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-pf-25:
+    match: 'front|hides|feels|falls'
+    yt: iu3TsxVPAtw
+    parts:
+    - [102.84, 106.08]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-ph-8:
+    match: 'front|hides|feels|falls'
+    yt: pvd3i7jsXlU
+    parts:
+    - [23.88, 27.12]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-ph-19:
+    match: 'front|hides|feels|falls'
+    yt: pvd3i7jsXlU
+    parts:
+    - [68.08, 71.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-pf-4:
+    match: 'brother|bought|never|says'
+    yt: iu3TsxVPAtw
+    parts:
+    - [20.48, 23.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 2.8 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-po-28:
+    match: 'brother|bought|never|says'
+    yt: WdqcKgj0LdI
+    parts:
+    - [89.32, 92.56]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-pb-13:
+    match: 'brother|grieves|later|most'
+    yt: 0xxd9L6qpCo
+    parts:
+    - [40.88, 44.12]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-po-70:
+    match: 'brother|grieves|later|most'
+    yt: WdqcKgj0LdI
+    parts:
+    - [228.96, 232.2]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-ph-57:
+    match: 'soldier|writes|giving|orders'
+    yt: pvd3i7jsXlU
+    parts:
+    - [192.52, 195.76]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-a3-8:
+    match: 'soldier|writes|giving|orders'
+    yt: TU971yWJlQY
+    parts:
+    - [23.52, 27.04]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: soldier poet story, 3.5 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  pt-sp-14:
+    match: 'beginning|ground|parade|back'
+    yt: S59JrhdxiD0
+    parts:
+    - [43.15, 46.35]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  pt-sw-7:
+    match: 'beginning|ground|parade|back'
+    yt: pVsjt4n8IWc
+    parts:
+    - [19.32, 22.56]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sp-20:
+    match: 'building|marched|academy|morning'
+    yt: S59JrhdxiD0
+    parts:
+    - [62.68, 65.49]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 2.8 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  pt-sw-33:
+    match: 'building|marched|academy|morning'
+    yt: pVsjt4n8IWc
+    parts:
+    - [107.12, 110.36]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sp-16:
+    match: 'building|marched|academy|morning'
+    yt: S59JrhdxiD0
+    parts:
+    - [49.91, 53.15]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  pt-sp-3:
+    match: 'brother|maktoum|stands|sheikh'
+    yt: S59JrhdxiD0
+    parts:
+    - [9.35, 12.22]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 2.9 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  pt-sw-41:
+    match: 'brother|maktoum|stands|sheikh'
+    yt: pVsjt4n8IWc
+    parts:
+    - [133.2, 136.44]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sw-3:
+    match: 'uncles|come|long'
+    yt: pVsjt4n8IWc
+    parts:
+    - [5.88, 8.96]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 3.1 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sw-47:
+    match: 'uncles|come|long'
+    yt: pVsjt4n8IWc
+    parts:
+    - [153.12, 156.36]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sw-5:
+    match: 'watch|cadet|come'
+    yt: pVsjt4n8IWc
+    parts:
+    - [12.52, 15.76]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sp-21:
+    match: 'watch|cadet|come'
+    yt: S59JrhdxiD0
+    parts:
+    - [65.65, 68.22]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 2.6 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  pt-sp-22:
+    match: 'grandfather|mohammed|brother|carries'
+    yt: S59JrhdxiD0
+    parts:
+    - [68.38, 71.62]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  pt-sw-39:
+    match: 'grandfather|mohammed|brother|carries'
+    yt: pVsjt4n8IWc
+    parts:
+    - [126.84, 130.08]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sw-25:
+    match: 'grandfather|mohammed|brother|carries'
+    yt: pVsjt4n8IWc
+    parts:
+    - [80.12, 83.36]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sw-12:
+    match: 'international|overseas|morning|honour'
+    yt: pVsjt4n8IWc
+    parts:
+    - [36.72, 39.96]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sw-45:
+    match: 'international|overseas|morning|honour'
+    yt: pVsjt4n8IWc
+    parts:
+    - [146.32, 149.56]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sw-36:
+    match: 'international|overseas|morning|honour'
+    yt: pVsjt4n8IWc
+    parts:
+    - [116.64, 119.88]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sp-17:
+    match: 'sandhurst|overseas|stands|others'
+    yt: S59JrhdxiD0
+    parts:
+    - [53.31, 55.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 2.4 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  pt-sw-34:
+    match: 'sandhurst|overseas|stands|others'
+    yt: pVsjt4n8IWc
+    parts:
+    - [110.52, 113.08]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 2.6 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sw-35:
+    match: 'sandhurst|overseas|stands|others'
+    yt: pVsjt4n8IWc
+    parts:
+    - [113.24, 116.48]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sp-13:
+    match: 'sandhurst|overseas|stands|others'
+    yt: S59JrhdxiD0
+    parts:
+    - [40.18, 42.99]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 2.8 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  pt-sw-26:
+    match: 'sandhurst|overseas|stands|others'
+    yt: pVsjt4n8IWc
+    parts:
+    - [83.52, 86.76]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sw-46:
+    match: 'emiratis|before|three|ever'
+    yt: pVsjt4n8IWc
+    parts:
+    - [149.72, 152.96]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sp-23:
+    match: 'emiratis|before|three|ever'
+    yt: S59JrhdxiD0
+    parts:
+    - [71.78, 74.65]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 2.9 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  pt-sw-29:
+    match: 'overseas|finished|brother|marched'
+    yt: pVsjt4n8IWc
+    parts:
+    - [93.72, 97.4]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 3.7 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sp-19:
+    match: 'overseas|finished|brother|marched'
+    yt: S59JrhdxiD0
+    parts:
+    - [59.28, 62.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  pt-sw-37:
+    match: 'overseas|finished|brother|marched'
+    yt: pVsjt4n8IWc
+    parts:
+    - [120.04, 123.28]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sw-31:
+    match: 'overseas|finished|brother|marched'
+    yt: pVsjt4n8IWc
+    parts:
+    - [101.32, 104.56]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sp-27:
+    match: 'officer|family|beside|parade'
+    yt: S59JrhdxiD0
+    parts:
+    - [84.18, 87.42]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  pt-sw-10:
+    match: 'officer|family|beside|parade'
+    yt: pVsjt4n8IWc
+    parts:
+    - [29.92, 33.16]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sw-52:
+    match: 'officer|family|beside|parade'
+    yt: pVsjt4n8IWc
+    parts:
+    - [169.64, 172.68]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 3.0 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sw-53:
+    match: 'grandfather|mohammed|officer|sheikh'
+    yt: pVsjt4n8IWc
+    parts:
+    - [172.84, 176.32]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 3.5 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sw-13:
+    match: 'grandfather|mohammed|officer|sheikh'
+    yt: pVsjt4n8IWc
+    parts:
+    - [40.12, 43.36]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sw-43:
+    match: 'soldier|poems|need'
+    yt: pVsjt4n8IWc
+    parts:
+    - [140.0, 142.76]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 2.8 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sw-14:
+    match: 'soldier|poems|need'
+    yt: pVsjt4n8IWc
+    parts:
+    - [43.52, 46.76]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sw-17:
+    match: 'straight|allowed|because|uniform'
+    yt: pVsjt4n8IWc
+    parts:
+    - [53.72, 56.96]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sw-42:
+    match: 'straight|allowed|because|uniform'
+    yt: pVsjt4n8IWc
+    parts:
+    - [136.6, 139.84]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sw-27:
+    match: 'straight|allowed|because|uniform'
+    yt: pVsjt4n8IWc
+    parts:
+    - [86.92, 90.16]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sp-6:
+    match: 'remember|brother|finish|story'
+    yt: S59JrhdxiD0
+    parts:
+    - [18.35, 21.22]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 2.9 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  pt-sp-5:
+    match: 'remember|brother|finish|story'
+    yt: S59JrhdxiD0
+    parts:
+    - [14.95, 18.19]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  pt-sw-9:
+    match: 'sandhurst|officer|family|losses'
+    yt: pVsjt4n8IWc
+    parts:
+    - [26.52, 29.76]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sp-26:
+    match: 'sandhurst|officer|family|losses'
+    yt: S59JrhdxiD0
+    parts:
+    - [80.78, 84.02]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  pt-sw-40:
+    match: 'sandhurst|officer|family|losses'
+    yt: pVsjt4n8IWc
+    parts:
+    - [130.24, 133.04]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 2.8 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sp-24:
+    match: 'somewhere|remember|writing|uniform'
+    yt: S59JrhdxiD0
+    parts:
+    - [74.81, 77.22]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 2.4 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  pt-sw-20:
+    match: 'somewhere|remember|writing|uniform'
+    yt: pVsjt4n8IWc
+    parts:
+    - [63.92, 66.88]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 3.0 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sw-18:
+    match: 'somewhere|remember|writing|uniform'
+    yt: pVsjt4n8IWc
+    parts:
+    - [57.12, 60.36]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sp-7:
+    match: 'thousands|something|quieter|reading'
+    yt: S59JrhdxiD0
+    parts:
+    - [21.38, 23.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 2.5 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  pt-sp-12:
+    match: 'thousands|something|quieter|reading'
+    yt: S59JrhdxiD0
+    parts:
+    - [37.08, 40.02]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 2.9 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  pt-sw-23:
+    match: 'thousands|something|quieter|reading'
+    yt: pVsjt4n8IWc
+    parts:
+    - [73.08, 76.2]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 3.1 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sw-48:
+    match: 'thousands|something|quieter|reading'
+    yt: pVsjt4n8IWc
+    parts:
+    - [156.52, 159.08]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 2.6 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sp-25:
+    match: 'subscribe|explain|reaches|should'
+    yt: S59JrhdxiD0
+    parts:
+    - [77.38, 80.62]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  pt-sw-8:
+    match: 'subscribe|explain|reaches|should'
+    yt: pVsjt4n8IWc
+    parts:
+    - [22.72, 26.36]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 3.6 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)
+  pt-sw-4:
+    match: 'subscribe|explain|reaches|should'
+    yt: pVsjt4n8IWc
+    parts:
+    - [9.12, 12.36]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: soldier poet story, 3.2 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Emirates News Agency WAM (official YouTube channel)

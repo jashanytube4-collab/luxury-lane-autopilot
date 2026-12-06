@@ -1,0 +1,435 @@
+# Story 12 'soldier poet' (keepbusy 2026-12-06, owner rule 53c topic): Sandhurst cadet -> UAE Defence Minister -> Nabati
+# Built by work/s12/build.py - edit there, not here.
+id: soldier_poet
+title: He Trained at Britain's Toughest Military Academy. Then He Became a Poet.
+thumbnail:
+  text: SOLDIER POET
+  tag: FAZZA
+  scene: clip:pt-a1-93@1.0
+mood: epic
+commons: false
+footage: .
+ready: true
+stock_min: 0.15
+stock_min_reason: 'owner rule 53(d) 2026-12-05: mostly real footage, Storyblocks only at relevant places and fewer, never two stock clips back to back. Every chapter has real official films of the events
+  themselves (Sandhurst, the defence visits, his poetry evenings, the Sovereign''s Parade); stock only shows what no real film has (cadet training, desert, writing, grief).'
+description: Prince Hamdan, Crown Prince of Dubai and the UAE's Minister of Defence, trained at the Royal Military Academy Sandhurst. He came back to open a building named after Sheikh Zayed, leads the
+  country's defence, and on other nights recites Nabati poetry to packed halls under the name Fazza. Then his late brother's son won Sandhurst's International Sword of Honour with Hamdan in the stands.
+  Built from official videos of Sheikh Hamdan's YouTube channel, the Dubai Media Office, Emirates News Agency WAM and Elbeit, official event footage re-uploaded on YouTube (credited below), and reports
+  by The National, Gulf News and Khaleej Times. Stock footage is for atmosphere only and does not show the people named.
+tags:
+- Sheikh Hamdan
+- Fazza
+- Crown Prince of Dubai
+- Prince Hamdan
+- Fazza poems
+- Nabati poetry
+- Sandhurst
+- Sword of Honour
+- UAE Minister of Defence
+- Sheikh Hamdan poetry
+- Arabic poetry
+- Dubai
+sections:
+- beats:
+  - say: Kings, princes and generals have marched across one parade ground in England. Most of them leave it to spend their lives giving orders. One of them went home and started writing poems. Why would
+      a soldier do that? Stay until the end.
+    show:
+    - clip:pt-sz-19
+    - clip:pt-sz-22
+    - clip:pt-sz-25
+    - clip:pt-sz-31
+    - clip:pt-sz-41
+    - clip:pt-sz-83
+    - clip:pt-sz-233
+    sfx: impact
+  - say: Today he is the Crown Prince of Dubai, and the Minister of Defence of the whole country.
+    show:
+    - clip:pt-md-4
+    - clip:pt-sz-168
+    - clip:pt-md-7
+  - say: He inspects soldiers in the desert at sunset.
+    show:
+    - clip:pt-mz-4
+    - clip:pt-mz-6
+    sfx: impact
+  - say: He walks past tanks and armoured trucks, and asks the officers hard questions.
+    show:
+    - clip:pt-md-9
+    - clip:pt-sz-151
+    - clip:pt-md-11
+  - say: But on other nights, thousands of people fill a hall just to hear him speak in verse.
+    show:
+    - clip:pt-sz-254
+    - clip:pt-a2-121
+    - clip:pt-a2-91
+    fx: flash
+  - say: And when he writes his poems in Arabic, he does not use his own name. He uses another one. Fazza.
+    show:
+    - clip:pt-a2-43
+    - sb-347329622
+  - say: Keep that parade ground in mind. I will tell you why it matters at the end.
+    show:
+    - clip:pt-mz-2
+    - clip:pt-sz-95
+    sfx: impact
+  - say: The academy is called Sandhurst. It is where the British Army turns young men and women into officers.
+    show:
+    - clip:pt-sz-296
+    - sb-346823177
+  - say: The days start before sunrise. Boots, rifles, drills, mud and rain. Cadets learn to march, to shoot, to lead, and to keep going when they are tired.
+    show:
+    - clip:pt-sz-248
+    - sb-347620406
+    - clip:pt-sz-163
+  - say: Young royals from across the Gulf have been sent here for generations, because the training is known to be hard, and fair.
+    show:
+    - clip:pt-sz-141
+    - clip:pt-sz-253
+    - clip:pt-sz-344
+    sfx: whoosh
+    fx: flash
+  - say: The academy's motto is only three words long, and every officer learns it. Serve to lead.
+    show:
+    - clip:pt-sz-259
+    - sb-353747940
+  - say: Cadets are taught that an officer eats last, sleeps last, and never asks a soldier to do what he would not do himself.
+    show:
+    - clip:pt-sz-216
+    - sb-11128882
+    - clip:pt-mz-10
+  - say: Prince Hamdan went through it, and graduated as an officer.
+    show:
+    - clip:pt-sz-47
+    - clip:pt-sz-8
+    sfx: impact
+  - say: He was not the first in his family to train at a British army school. His father, Sheikh Mohammed, trained at one too, a school that is now part of Sandhurst.
+    show:
+    - clip:pt-sz-9
+    - sb-354541179
+    - clip:pt-sz-103
+  - say: So for this family, the parade ground is not a stranger's place. It is almost a second home.
+    show:
+    - clip:pt-sz-13
+    - sb-9066409
+    fx: flash
+  - say: Years later, he came back.
+    show:
+    - clip:pt-sz-49
+    sfx: whoosh
+  - say: This time he did not come as a cadet. He came as a guest of honour, and the officers lined up to welcome him.
+    show:
+    - clip:pt-sz-10
+    - clip:pt-sz-43
+    - clip:pt-sz-279
+  - say: He was there to open a new building at the academy, named after Sheikh Zayed, the founding father of the United Arab Emirates.
+    show:
+    - clip:pt-sz-100
+    - clip:pt-sz-329
+    - clip:pt-sz-124
+    - clip:pt-sz-362
+  - say: He walked the corridors, stopped at the plaque, and shook hands with the commanders.
+    show:
+    - clip:pt-sz-121
+    - clip:pt-sz-113
+    sfx: impact
+  - say: Inside, he met the young cadets from the Emirates who were training there, far from home.
+    show:
+    - clip:pt-sz-99
+    - clip:pt-sz-72
+    fx: flash
+  - say: Six of them. And one of them made history. She was the first Emirati woman to join the academy.
+    show:
+    - clip:pt-sz-55
+    - clip:pt-sz-59
+    - clip:pt-md-3
+  - say: The officers showed him, on a military map, how the cadets are trained, room by room, field by field.
+    show:
+    - clip:pt-sz-145
+    - sb-352635949
+  - say: And at night, the academy celebrated its two hundredth birthday, with a formal dinner in black tie.
+    show:
+    - clip:pt-sz-385
+    - sb-352475298
+    sfx: impact
+  - say: For one evening, the former cadet sat with the people who once gave him orders.
+    show:
+    - clip:pt-sz-301
+    - clip:pt-sz-382
+    - clip:pt-sz-386
+  - say: Back home, the soldier became the man in charge of the army.
+    show:
+    - sb-352747924
+    fx: flash
+  - say: Prince Hamdan is the Deputy Prime Minister and the Minister of Defence of the United Arab Emirates.
+    show:
+    - clip:pt-md-15
+    - clip:pt-md-19
+    - clip:pt-md-17
+  - say: His job is to keep the country's army, navy and air force ready, every day of the year.
+    show:
+    - sb-349134902
+    - clip:pt-md-12
+    - sb-352412475
+    sfx: impact
+  - say: On a visit to Zayed Military City in Abu Dhabi, he walked down a red carpet between rows of guards.
+    show:
+    - clip:pt-md-1
+    - clip:pt-md-8
+    - clip:pt-md-14
+  - say: The officers showed him their machines. Armoured trucks, heavy launch vehicles, and a robot built to handle bombs.
+    show:
+    - clip:pt-sz-273
+    - sb-3611049
+  - say: He listened, pointed, and asked questions, the way he was trained to.
+    show:
+    - clip:pt-sz-370
+    - clip:pt-sz-115
+    sfx: whoosh
+    fx: flash
+  - say: At the reserve forces command, he walked along the line as the sun went down, and shook the officers' hands.
+    show:
+    - clip:pt-mz-3
+    - clip:pt-mz-7
+    - clip:pt-mz-5
+  - say: Then he sat at a small table in front of the tanks and signed the visitors' book.
+    show:
+    - clip:pt-mz-8
+    - clip:pt-mz-9
+  - say: It looks like the life of a man made of steel. But is that the whole man?
+    show:
+    - clip:pt-sz-347
+    - sb-358304373
+- beats:
+  - say: On other nights, the same man walks onto a very different stage.
+    show:
+    - clip:pt-a1-17
+    - clip:pt-pf-3
+    sfx: whoosh
+  - say: No uniform. No guards in rows. Just a microphone, a stand covered in flowers, and a hall so full that the crowd seems to have no end.
+    show:
+    - clip:pt-a1-161
+    - sb-346926813
+    - clip:pt-hc-19
+    fx: flash
+  - say: This is a poetry evening in Al Ain. Thousands of people came for one reason. To hear him recite.
+    show:
+    - clip:pt-a1-106
+    - clip:pt-a1-5
+    - clip:pt-ph-58
+  - say: The poetry he writes is called Nabati. It is the poetry of the Gulf, spoken in the everyday Arabic of the desert, passed down from the Bedouin for hundreds of years.
+    show:
+    - clip:pt-pf-6
+    - sb-352936484
+    - clip:pt-a1-93
+    - sb-347583637
+    sfx: impact
+  - say: He does not read it like a speech. He lifts his hand, he points, he closes his eyes, and the hall goes quiet.
+    show:
+    - clip:pt-a3-61
+    - clip:pt-hc-25
+    - clip:pt-a1-141
+    fx: flash
+  - say: When a line lands, the whole room answers him.
+    show:
+    - clip:pt-a1-173
+    - clip:pt-hc-18
+    sfx: impact
+  - say: And this was not one night. He has recited on other stages too, under orange lights and under blue ones.
+    show:
+    - clip:pt-po-16
+    - clip:pt-pb-1
+    - clip:pt-po-102
+  - say: He also goes to listen to other poets. At the book fair in Sharjah, a whole evening of poets was held, and he came to hear them.
+    show:
+    - clip:pt-pb-21
+    - sb-352319018
+    - clip:pt-hc-13
+  - say: He also shares his poems online, as short films that millions of people watch on their phones.
+    show:
+    - clip:pt-a1-224
+    - sb-348699121
+    sfx: whoosh
+    fx: flash
+  - say: And this is where the second name comes in.
+    show:
+    - clip:pt-a3-152
+    - clip:pt-pb-44
+  - say: He publishes his poems as Fazza. In Arabic, the name means the one who rushes to help.
+    show:
+    - clip:pt-ph-77
+    - clip:pt-a3-116
+    - clip:pt-a3-97
+  - say: So what does a soldier write about?
+    show:
+    - clip:pt-a1-28
+  - say: Some of his poems are about the desert and about horses.
+    show:
+    - sb-353711100
+    sfx: whoosh
+  - say: Prince Hamdan is a world champion in endurance riding, a race that can last a hundred and sixty kilometres in one day.
+    show:
+    - clip:pt-ph-82
+    - clip:pt-ph-83
+    - clip:pt-a1-36
+  - say: He has ridden in races across the desert since he was young.
+    show:
+    - clip:pt-ph-69
+    - clip:pt-ph-97
+    fx: flash
+  - say: In endurance, the horse matters as much as the rider. Vets check the horse at every stage, and if it is too tired, the team is out.
+    show:
+    - clip:pt-ph-70
+    - sb-354384938
+    - clip:pt-ph-64
+  - say: In one of his own poem films, a young boy stands at the finish of a race and recites into a microphone, while the riders come in.
+    show:
+    - clip:pt-ph-2
+    - clip:pt-pb-23
+    - clip:pt-ph-44
+    - clip:pt-ph-74
+    sfx: whoosh
+  - say: Some of his poems are about his country, and about the founding father, Sheikh Zayed. One of his films is full of soldiers, flags, and the parade ground at Sandhurst.
+    show:
+    - clip:pt-pf-20
+    - clip:pt-po-48
+    - clip:pt-pf-15
+    - clip:pt-pf-19
+    - clip:pt-pf-17
+    - clip:pt-pf-12
+  - say: And some of his poems are about family.
+    show:
+    - clip:pt-ph-48
+    - clip:pt-ph-99
+    sfx: whoosh
+    fx: flash
+  - say: His older brother died suddenly of a heart attack. He was only thirty three.
+    show:
+    - clip:pt-pb-33
+    - clip:pt-a3-48
+    - clip:pt-ph-66
+  - say: Prince Hamdan wrote a poem for him, called My Brother.
+    show:
+    - clip:pt-a1-119
+    - clip:pt-a1-47
+    - clip:pt-pb-7
+  - say: In it, he says that in front of people he hides what he feels, and that when he is alone, he falls apart.
+    show:
+    - clip:pt-ph-52
+    - clip:pt-pf-9
+    - clip:pt-po-36
+  - say: He says a brother is a bond that can never be bought or sold.
+    show:
+    - clip:pt-pb-29
+    - clip:pt-a1-23
+    sfx: whoosh
+  - say: Later, he said he grieves for that brother most of all.
+    show:
+    - clip:pt-po-88
+    - clip:pt-ph-53
+  - say: That is what a soldier writes about, when nobody is giving orders.
+    show:
+    - clip:pt-a3-133
+    - clip:pt-a3-141
+    fx: flash
+- beats:
+  - say: Remember that parade ground from the beginning? We are going back there now.
+    show:
+    - clip:pt-sw-25
+    - clip:pt-sp-21
+  - say: On a grey, cold morning, the cadets marched out in front of the old academy building for their final parade.
+    show:
+    - clip:pt-sw-43
+    - clip:pt-sw-13
+    - clip:pt-sp-11
+    - clip:pt-sp-15
+  - say: In the stands sat Prince Hamdan, next to his brother, Sheikh Maktoum.
+    show:
+    - clip:pt-sp-3
+    - clip:pt-sw-41
+    sfx: impact
+  - say: His uncles had come a long way to see this.
+    show:
+    - clip:pt-sw-3
+    - clip:pt-sp-2
+  - say: They had come to watch one cadet.
+    show:
+    - clip:pt-sw-12
+    - clip:pt-sw-11
+  - say: He carries his grandfather's name, Mohammed. And he is the son of the brother who died.
+    show:
+    - clip:pt-sw-54
+    - clip:pt-sp-22
+    - clip:pt-sw-39
+  - say: That morning, he was given the International Sword of Honour, the prize for the best cadet from overseas.
+    show:
+    - clip:pt-sp-8
+    - clip:pt-sw-45
+    - clip:pt-sw-27
+    - clip:pt-sw-36
+    fx: flash
+  - say: Sandhurst gives this sword to one overseas cadet in each class, the one who stands above all the others.
+    show:
+    - clip:pt-sp-17
+    - clip:pt-sw-26
+    - clip:pt-sw-34
+    sfx: whoosh
+  - say: Only three Emiratis had ever won it before him.
+    show:
+    - clip:pt-sw-46
+    - clip:pt-sp-23
+  - say: The son of the brother from that poem had marched across the same parade ground his uncle once crossed, and finished first of all the overseas cadets.
+    show:
+    - clip:pt-sw-29
+    - clip:pt-sp-19
+    - clip:pt-sp-4
+    - clip:pt-sw-23
+  - say: After the parade, Prince Hamdan stood beside him for the family photo. The officer in the middle, and the poet next to him.
+    show:
+    - clip:pt-sp-27
+    - clip:pt-sw-52
+    - clip:pt-sw-21
+    sfx: impact
+  - say: And later, the young officer handed his sword to his grandfather, Sheikh Mohammed.
+    show:
+    - clip:pt-sp-7
+    - clip:pt-sw-53
+    - clip:pt-sw-28
+    fx: flash
+  - say: So why would a soldier need poems?
+    show:
+    - clip:pt-sp-24
+    - clip:pt-sw-44
+  - say: Because a uniform teaches you to stand straight and hide what you feel. A poem is the one place where you are allowed to say it.
+    show:
+    - clip:pt-sw-24
+    - sb-7576149
+    - clip:pt-sw-42
+  - say: One poem to remember his brother. One sword to finish the story.
+    show:
+    - clip:pt-sp-6
+    - clip:pt-sp-14
+    sfx: impact
+  - say: Sandhurst made him an officer. His family, and his losses, made him Fazza.
+    show:
+    - clip:pt-sw-16
+    - clip:pt-sp-26
+    - clip:pt-sw-40
+  - say: So the next time you see him on a horse, or in a uniform, remember that somewhere, he is also writing.
+    show:
+    - clip:pt-sw-51
+    - clip:pt-sp-5
+    - clip:pt-sw-7
+  - say: Dubai is famous for its luxury. Yet what thousands of people fill a hall to hear is something quieter. A man reading his own poems.
+    show:
+    - sb-349101840
+    - clip:pt-sw-8
+    - clip:pt-sp-9
+    fx: flash
+  - say: Which of his poems should I explain in the next video? Write its name below, and subscribe so the next Fazza story reaches you.
+    show:
+    - clip:pt-sw-31
+    - clip:pt-sw-47
+    - clip:pt-sw-19
+    - clip:pt-sp-25
+    sfx: impact

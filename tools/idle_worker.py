@@ -56,6 +56,11 @@ def _packs_fair(jobs: list) -> list:
 
 
 def main() -> int:
+    try:
+        from tools import codex_watchdog
+        codex_watchdog.check()   # owner 2026-12-07: Codex must never stay stopped
+    except Exception:
+        pass
     jobs = _queue()
     known = {(j.get("channel"), j.get("slug")) for j in jobs if isinstance(j, dict)}
     # 2026-12-02: two orphaned jobs (state github/local from runs that died on 21-22 Nov) filled both slots, so 22 packs

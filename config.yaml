@@ -55,6 +55,10 @@ short:
                                      # give one Short per 45 s of video, from time ranges no Short used yet; false = never
   moment_voice_share: 0.0            # of the "moment" Shorts, this share also gets a short TRUE voice-over (facts file / article only)
   fallback_voice_share: 1.0          # montage / re-cut fallback Shorts: always get a true voice-over (reused-content safety)
+  long_share: 0.25                   # EXP-D 2026-12-07: share of narrated Shorts that are ~25-33 s stories (long_min/max_seconds); check 7 d vs 12-17 s
+  long_min_seconds: 25
+  long_max_seconds: 33
+  long_min_narration: 20
   moment_share: 0.30                 # share of Shorts that are 12-17 s music-only "moments" of him (what the
                                      # most-viewed Fazza Shorts are); the rest are narrated stories
 

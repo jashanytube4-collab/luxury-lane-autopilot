@@ -180,6 +180,15 @@ class Studio:
         work = self.work / f"short_{_slug(key)}_{seed % 10000}"
         video = self.video(key, ev)
         items, cuts, portrait = [], [], False
+        cfg = self.cfg
+        long_share = float(cfg["short"].get("long_share", 0.0))   # EXP-D (owner 2026-12-07): ~30 s story Shorts
+        if long_share and random.Random(seed + 7).random() < long_share:
+            import copy
+            cfg = copy.deepcopy(self.cfg)
+            cfg["short"].update(min_seconds=int(cfg["short"].get("long_min_seconds", 25)),
+                                max_seconds=int(cfg["short"].get("long_max_seconds", 33)),
+                                min_narration_seconds=int(cfg["short"].get("long_min_narration", 20)))
+            u["long_short"] = True
         if video:
             info = probe(video)
             u["video_len"] = round(info["duration"])
@@ -204,17 +213,17 @@ class Studio:
             return None
         brief, text = self.article_text(ev)
         plan = self.brain.plan_short(items, title=ev["title"], date=ev.get("date", ""), brief=brief, article=text,
-                                     target=self._short_target(seed), recent=recent, height_gt_width=portrait,
-                                     facts=self.facts(None, 3, rng))
+                                     target=random.Random(seed).uniform(cfg["short"]["min_seconds"] + 0.3, cfg["short"]["max_seconds"] - 1.2),
+                                     recent=recent, height_gt_width=portrait, facts=self.facts(None, 3, rng))
         if not plan["suitable"]:
             if not any(it["kind"] == "video" for it in items):
                 u["rejected"] = {"score": plan["score"], "reason": plan.get("reject_reason", "")}
             else:
                 u["video_exhausted"] = True
             return None
-        self._fill_with_him(plan, items, video, work, self.cfg["short"]["max_seconds"])
+        self._fill_with_him(plan, items, video, work, cfg["short"]["max_seconds"])
         out = work / "short.mp4"
-        res = produce(video if any(s["kind"] == "video" for s in plan["shots"]) else None, plan, self.cfg, work, out,
+        res = produce(video if any(s["kind"] == "video" for s in plan["shots"]) else None, plan, cfg, work, out,
                       seed, shorten=self.brain.shorten, cuts=cuts, lengthen=self.brain.lengthen)
         ranges = [[s["start"], s["end"]] for s in plan["shots"] if s["kind"] == "video"]
         unit = f"{key}|{'v' if ranges else 'p'}{len(u.get('shot_ranges', []))}"

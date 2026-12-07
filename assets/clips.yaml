@@ -22818,3 +22818,2251 @@ clips:
     crop: [0.03, 0.03, 0.97, 0.97]
     note: soldier poet story, 2.4 s, scan cut (work/s12/scan.py), logos/captions cropped, by Rocky 2026-12-06
     credit: Sheikh Hamdan's official YouTube channel (@halmaktoum)
+  hp-hb-25:
+    match: 'thousand|official|hundred|dollars'
+    yt: hwbKKvKQVkw
+    parts:
+    - [99.48, 102.96]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.5 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hb-2:
+    match: 'thousand|official|hundred|dollars'
+    yt: hwbKKvKQVkw
+    parts:
+    - [23.48, 26.84]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.4 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hb-26:
+    match: 'thousand|concrete|dollars|hundred'
+    yt: hwbKKvKQVkw
+    parts:
+    - [103.12, 106.36]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hb-36:
+    match: 'thousand|official|hundred|dollars'
+    yt: hwbKKvKQVkw
+    parts:
+    - [134.88, 137.56]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 2.7 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hb-28:
+    match: 'thousand|concrete|dollars|hundred'
+    yt: hwbKKvKQVkw
+    parts:
+    - [109.92, 113.16]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hb-44:
+    match: 'thousand|concrete|dollars|hundred'
+    yt: hwbKKvKQVkw
+    parts:
+    - [160.96, 164.2]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hj-18:
+    match: 'thousand|official|hundred|dollars'
+    yt: Jk0dekYbnmQ
+    parts:
+    - [256.88, 260.12]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hb-31:
+    match: 'carries|sheikh|crown|prize'
+    yt: hwbKKvKQVkw
+    parts:
+    - [120.12, 123.36]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hj-12:
+    match: 'carries|sheikh|crown|prize'
+    yt: Jk0dekYbnmQ
+    parts:
+    - [77.08, 80.32]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hb-71:
+    match: 'carries|sheikh|crown|prize'
+    yt: hwbKKvKQVkw
+    parts:
+    - [249.2, 252.44]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hb-37:
+    match: 'photography|newspapers|richest|short'
+    yt: hwbKKvKQVkw
+    parts:
+    - [137.72, 140.96]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hb-42:
+    match: 'photography|newspapers|richest|short'
+    yt: hwbKKvKQVkw
+    parts:
+    - [154.96, 158.2]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hj-14:
+    match: 'trophies|earlier|himself|winners'
+    yt: Jk0dekYbnmQ
+    parts:
+    - [83.88, 86.84]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.0 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hj-20:
+    match: 'trophies|earlier|himself|winners'
+    yt: Jk0dekYbnmQ
+    parts:
+    - [263.68, 266.92]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hb-48:
+    match: 'trophies|earlier|himself|winners'
+    yt: hwbKKvKQVkw
+    parts:
+    - [174.04, 177.28]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hb-51:
+    match: 'photographers|europe|shook|asia'
+    yt: hwbKKvKQVkw
+    parts:
+    - [184.24, 187.48]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hb-55:
+    match: 'thousand|official|dollars|hundred'
+    yt: hwbKKvKQVkw
+    parts:
+    - [196.6, 199.84]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hb-59:
+    match: 'photographers|europe|shook|asia'
+    yt: hwbKKvKQVkw
+    parts:
+    - [210.2, 213.44]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hb-69:
+    match: 'photographers|europe|shook|asia'
+    yt: hwbKKvKQVkw
+    parts:
+    - [242.4, 245.64]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hb-64:
+    match: 'photographer|professional|biggest|season'
+    yt: hwbKKvKQVkw
+    parts:
+    - [226.32, 229.56]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-aw-55:
+    match: 'question|second|answer|first'
+    yt: aw1gvNf_uNk
+    parts:
+    - [763.68, 766.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-hj-13:
+    match: 'photographer|professional|biggest|season'
+    yt: Jk0dekYbnmQ
+    parts:
+    - [80.48, 83.72]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hb-72:
+    match: 'patronage|created|almost|season'
+    yt: hwbKKvKQVkw
+    parts:
+    - [252.6, 255.92]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.3 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hj-16:
+    match: 'photography|newspapers|richest|prize'
+    yt: Jk0dekYbnmQ
+    parts:
+    - [250.08, 253.32]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hb-66:
+    match: 'patronage|created|almost|season'
+    yt: hwbKKvKQVkw
+    parts:
+    - [233.12, 236.36]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hj-22:
+    match: 'photographers|europe|shook|asia'
+    yt: Jk0dekYbnmQ
+    parts:
+    - [270.48, 273.72]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hj-3:
+    match: 'another|season|power|idea'
+    yt: Jk0dekYbnmQ
+    parts:
+    - [6.88, 10.12]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-aw-96:
+    match: 'pictures|villages|cities|anyway'
+    yt: aw1gvNf_uNk
+    parts:
+    - [902.25, 905.49]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-hb-3:
+    match: 'kilometres|thousands|picture|already'
+    yt: hwbKKvKQVkw
+    parts:
+    - [27.0, 30.6]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.6 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-jm-203:
+    match: 'dollars|million|bigger|almost'
+    yt: jmM5NSYR5l4
+    parts:
+    - [4575.2, 4577.48]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 2.3 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-jm-116:
+    match: 'million|dollars|almost|bigger'
+    yt: jmM5NSYR5l4
+    parts:
+    - [1701.48, 1704.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-aw-39:
+    match: 'question|second|answer|first'
+    yt: aw1gvNf_uNk
+    parts:
+    - [520.48, 523.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-hj-6:
+    match: 'thousand|dollars|hundred|award'
+    yt: Jk0dekYbnmQ
+    parts:
+    - [16.48, 19.92]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.4 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hb-14:
+    match: 'photography|newspapers|richest|world'
+    yt: hwbKKvKQVkw
+    parts:
+    - [63.84, 67.08]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-aw-104:
+    match: 'subscribe|stories|answer|walked'
+    yt: aw1gvNf_uNk
+    parts:
+    - [928.71, 931.95]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-jm-158:
+    match: 'years|than|hard|earn'
+    yt: jmM5NSYR5l4
+    parts:
+    - [1842.6, 1845.84]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-jm-9:
+    match: 'another|season|power|idea'
+    yt: jmM5NSYR5l4
+    parts:
+    - [27.28, 30.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-jm-180:
+    match: 'another|season|power|idea'
+    yt: jmM5NSYR5l4
+    parts:
+    - [4497.08, 4500.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-aw-145:
+    match: 'nothing|palaces|photos|almost'
+    yt: aw1gvNf_uNk
+    parts:
+    - [3607.08, 3610.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-jm-216:
+    match: 'remember|whole|works|story'
+    yt: jmM5NSYR5l4
+    parts:
+    - [4618.44, 4621.68]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-hb-13:
+    match: 'family|season|simple|idea'
+    yt: hwbKKvKQVkw
+    parts:
+    - [60.44, 63.68]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-aw-126:
+    match: 'want|pinu|does|next'
+    yt: aw1gvNf_uNk
+    parts:
+    - [1172.55, 1175.55]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.0 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-jm-153:
+    match: 'simple|season|family|idea'
+    yt: jmM5NSYR5l4
+    parts:
+    - [1825.64, 1828.88]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-jm-19:
+    match: 'officially|thousand|hundred|dollars'
+    yt: jmM5NSYR5l4
+    parts:
+    - [61.28, 64.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-aw-131:
+    match: 'camera|reason|photo|drone'
+    yt: aw1gvNf_uNk
+    parts:
+    - [1240.08, 1243.49]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.4 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-23:
+    match: 'friends|mizanur|rahman|name'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [71.52, 74.28]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 2.8 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-22:
+    match: 'friends|mizanur|rahman|name'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [69.0, 71.36]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 2.4 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-110:
+    match: 'bangladesh|working|behind|bank'
+    yt: RUCEuCAYFic
+    parts:
+    - [3046.88, 3050.12]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-27:
+    match: 'nothing|above|open|only'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [83.2, 86.4]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-18:
+    match: 'problem|camera|costs|money'
+    yt: RUCEuCAYFic
+    parts:
+    - [1727.88, 1731.12]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-19:
+    match: 'mizanur|friends|rahman|pinu'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [61.36, 63.64]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 2.3 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-122:
+    match: 'changed|came|fire|life'
+    yt: RUCEuCAYFic
+    parts:
+    - [3417.28, 3420.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-101:
+    match: 'something|hobby|never|most'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [321.48, 324.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.0 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-3:
+    match: 'thousands|sleeping|sunsets|perfect'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [14.08, 17.4]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.3 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-41:
+    match: 'morning|flames|gone'
+    yt: RUCEuCAYFic
+    parts:
+    - [2146.68, 2149.76]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.1 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-113:
+    match: 'backpack|pattern|crowded|becomes'
+    yt: RUCEuCAYFic
+    parts:
+    - [3057.08, 3059.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 2.8 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-81:
+    match: 'backpack|crowded|pattern|becomes'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [254.96, 258.24]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.3 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-117:
+    match: 'pictures|coming|danger|keeps'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [374.36, 376.96]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 2.6 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-87:
+    match: 'korail|called|place|keeps'
+    yt: RUCEuCAYFic
+    parts:
+    - [2299.68, 2302.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-77:
+    match: 'backpack|crowded|pattern|becomes'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [241.88, 245.12]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-3:
+    match: 'something|hobby|never|most'
+    yt: RUCEuCAYFic
+    parts:
+    - [1676.88, 1680.12]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-26:
+    match: 'photographed|ground|again'
+    yt: RUCEuCAYFic
+    parts:
+    - [1755.08, 1758.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-114:
+    match: 'camera|picks|goes'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [365.04, 368.28]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-112:
+    match: 'picture|under|named|same'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [359.12, 362.36]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-64:
+    match: 'photographs|project|leaves|behind'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [200.68, 203.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-102:
+    match: 'assignment|borrowed|feeling|someone'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [324.68, 327.84]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-49:
+    match: 'photographer|professional|photography|passion'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [151.68, 154.56]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 2.9 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-33:
+    match: 'photographs|project|behind|leaves'
+    yt: RUCEuCAYFic
+    parts:
+    - [1778.88, 1782.12]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-88:
+    match: 'assignment|borrowed|feeling|someone'
+    yt: RUCEuCAYFic
+    parts:
+    - [2303.08, 2306.64]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.6 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-120:
+    match: 'professional|nothing|simple|fancy'
+    yt: RUCEuCAYFic
+    parts:
+    - [3411.04, 3413.48]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 2.4 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-31:
+    match: 'photographs|project|behind|leaves'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [96.16, 98.4]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 2.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-60:
+    match: 'professional|nothing|simple|fancy'
+    yt: RUCEuCAYFic
+    parts:
+    - [2208.32, 2211.56]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-50:
+    match: 'photographer|professional|photography|passion'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [154.72, 158.12]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.4 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-29:
+    match: 'something|never|hobby|most'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [89.08, 92.48]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.4 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-121:
+    match: 'family|asleep|five|side'
+    yt: RUCEuCAYFic
+    parts:
+    - [3413.64, 3417.12]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.5 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-117:
+    match: 'photographers|really|planet|enough'
+    yt: RUCEuCAYFic
+    parts:
+    - [3234.64, 3238.48]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.8 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-114:
+    match: 'camera|asked|bank|loan'
+    yt: RUCEuCAYFic
+    parts:
+    - [3225.08, 3228.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-27:
+    match: 'pictures|coming|danger|keeps'
+    yt: RUCEuCAYFic
+    parts:
+    - [1758.48, 1761.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-90:
+    match: 'constant|korail|danger|happen'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [284.08, 287.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-17:
+    match: 'camera|asked|loan|bank'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [54.4, 57.8]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.4 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-62:
+    match: 'professional|nothing|simple|canon'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [193.88, 197.12]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-22:
+    match: 'photography|closed|office|never'
+    yt: RUCEuCAYFic
+    parts:
+    - [1741.48, 1744.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-10:
+    match: 'nothing|above|open|only'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [34.36, 37.6]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-6:
+    match: 'question|answer|said|hold'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [22.88, 25.68]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 2.8 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-82:
+    match: 'straight|screen|little|looked'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [258.4, 260.96]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 2.6 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-111:
+    match: 'assignment|borrowed|feeling|sponsor'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [355.72, 358.96]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-32:
+    match: 'bangladesh|working|behind|days'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [98.56, 101.8]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-116:
+    match: 'asleep|family|five|side'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [371.8, 374.2]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 2.4 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-89:
+    match: 'problem|camera|money|costs'
+    yt: RUCEuCAYFic
+    parts:
+    - [2306.8, 2310.04]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-32:
+    match: 'assignment|borrowed|feeling|sponsor'
+    yt: RUCEuCAYFic
+    parts:
+    - [1775.48, 1778.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-25:
+    match: 'standing|concrete|inside|lying'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [77.0, 80.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.5 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-59:
+    match: 'picture|named|under|same'
+    yt: RUCEuCAYFic
+    parts:
+    - [2204.92, 2208.16]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-9:
+    match: 'country|outside|nobody|name'
+    yt: RUCEuCAYFic
+    parts:
+    - [1697.28, 1700.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-119:
+    match: 'camera|asked|loan|bank'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [380.72, 383.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-99:
+    match: 'something|never|hobby|most'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [314.68, 317.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-8:
+    match: 'photography|office|closed|never'
+    yt: RUCEuCAYFic
+    parts:
+    - [1693.88, 1697.12]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-82:
+    match: 'pressed|second|button|frame'
+    yt: RUCEuCAYFic
+    parts:
+    - [2282.68, 2285.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-77:
+    match: 'settlements|bangladesh|informal|capital'
+    yt: RUCEuCAYFic
+    parts:
+    - [2265.68, 2268.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-93:
+    match: 'professional|nothing|simple|canon'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [294.28, 297.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-83:
+    match: 'photographer|professional|photography|passion'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [261.12, 264.2]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.1 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-1:
+    match: 'camera|picks|goes'
+    yt: RUCEuCAYFic
+    parts:
+    - [1670.08, 1673.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-5:
+    match: 'friends|mizanur|rahman|pinu'
+    yt: RUCEuCAYFic
+    parts:
+    - [1683.68, 1686.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-12:
+    match: 'question|answer|pinu|hold'
+    yt: RUCEuCAYFic
+    parts:
+    - [1707.48, 1710.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-115:
+    match: 'photographers|beautiful|mountains|places'
+    yt: RUCEuCAYFic
+    parts:
+    - [3228.48, 3231.08]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 2.6 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-cq-21:
+    match: 'ceremony|picture|lights|full'
+    yt: CQxX1jEsWuA
+    parts:
+    - [1686.16, 1689.4]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-cq-7:
+    match: 'ceremony|picture|lights|full'
+    yt: CQxX1jEsWuA
+    parts:
+    - [149.64, 152.88]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-cf-33:
+    match: 'ceremony|picture|lights|hall'
+    yt: cAD3hCqDilw
+    parts:
+    - [300.08, 303.32]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-cq-74:
+    match: 'forgotten|because|stories|small'
+    yt: CQxX1jEsWuA
+    parts:
+    - [2795.04, 2798.28]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-hv-18:
+    match: 'behind|stands|prize|think'
+    yt: v2lKdeksbuM
+    parts:
+    - [188.16, 191.4]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-cf-31:
+    match: 'photographer|veronique|viguerie|french'
+    yt: cAD3hCqDilw
+    parts:
+    - [228.44, 231.72]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.3 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-cf-30:
+    match: 'subscribe|stories|walked|answer'
+    yt: cAD3hCqDilw
+    parts:
+    - [224.96, 228.28]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.3 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-cf-20:
+    match: 'countries|waiting|winners|names'
+    yt: cAD3hCqDilw
+    parts:
+    - [172.84, 176.08]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-cf-22:
+    match: 'children|started|nobody|stand'
+    yt: cAD3hCqDilw
+    parts:
+    - [179.24, 182.48]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-hv-5:
+    match: 'thousand|official|hundred|dollars'
+    yt: v2lKdeksbuM
+    parts:
+    - [13.4, 16.64]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hv-26:
+    match: 'bangladesh|country|winner|looked'
+    yt: v2lKdeksbuM
+    parts:
+    - [214.64, 217.88]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-cq-26:
+    match: 'earlier|winners|seasons|himself'
+    yt: CQxX1jEsWuA
+    parts:
+    - [1702.44, 1705.68]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-cf-29:
+    match: 'photographer|category|emirati|family'
+    yt: cAD3hCqDilw
+    parts:
+    - [221.64, 224.8]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-cf-24:
+    match: 'tomorrow|never|haven|dies'
+    yt: cAD3hCqDilw
+    parts:
+    - [205.52, 208.52]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.0 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-cf-32:
+    match: 'subscribe|stories|walked|answer'
+    yt: cAD3hCqDilw
+    parts:
+    - [231.88, 234.44]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 2.6 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-cf-25:
+    match: 'fifteenth|screen|around|family'
+    yt: cAD3hCqDilw
+    parts:
+    - [208.68, 211.92]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-cf-8:
+    match: 'officer|honour|handed|trophy'
+    yt: cAD3hCqDilw
+    parts:
+    - [30.24, 33.2]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.0 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-cq-57:
+    match: 'sleepers|picture|screen|giant'
+    yt: CQxX1jEsWuA
+    parts:
+    - [2738.04, 2741.28]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-cq-59:
+    match: 'sleepers|picture|screen|words'
+    yt: CQxX1jEsWuA
+    parts:
+    - [2744.84, 2748.08]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-cq-61:
+    match: 'sleepers|picture|screen|words'
+    yt: CQxX1jEsWuA
+    parts:
+    - [2751.64, 2754.88]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-hv-30:
+    match: 'cameras|someone|flashed|trophy'
+    yt: v2lKdeksbuM
+    parts:
+    - [228.24, 231.48]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-cq-62:
+    match: 'banker|walks|dhaka|stage'
+    yt: CQxX1jEsWuA
+    parts:
+    - [2755.04, 2758.28]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-cf-38:
+    match: 'sleepers|picture|screen|giant'
+    yt: cAD3hCqDilw
+    parts:
+    - [316.36, 319.6]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-hv-11:
+    match: 'kazuyoshi|japanese|receives|nomachi'
+    yt: v2lKdeksbuM
+    parts:
+    - [164.36, 167.6]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-cq-63:
+    match: 'officer|honour|handed|trophy'
+    yt: CQxX1jEsWuA
+    parts:
+    - [2758.44, 2761.68]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-cf-39:
+    match: 'officer|honour|nephew|handed'
+    yt: cAD3hCqDilw
+    parts:
+    - [319.76, 322.6]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 2.8 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-hv-12:
+    match: 'carried|himself|still|night'
+    yt: v2lKdeksbuM
+    parts:
+    - [167.76, 171.0]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-cf-27:
+    match: 'himself|carried|night|stage'
+    yt: cAD3hCqDilw
+    parts:
+    - [215.48, 218.72]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-hv-2:
+    match: 'forgotten|because|stories|small'
+    yt: v2lKdeksbuM
+    parts:
+    - [3.48, 6.72]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-cf-18:
+    match: 'pictures|villages|cities|anyway'
+    yt: cAD3hCqDilw
+    parts:
+    - [167.04, 169.92]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 2.9 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-cf-17:
+    match: 'nothing|palaces|photos|almost'
+    yt: cAD3hCqDilw
+    parts:
+    - [163.48, 166.88]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.4 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-cq-27:
+    match: 'family|talked|money|first'
+    yt: CQxX1jEsWuA
+    parts:
+    - [1705.84, 1709.08]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-cq-105:
+    match: 'fifteenth|screen|around|family'
+    yt: CQxX1jEsWuA
+    parts:
+    - [2899.76, 2902.88]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.1 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-cq-9:
+    match: 'thousand|dollars|hundred|camera'
+    yt: CQxX1jEsWuA
+    parts:
+    - [156.44, 159.68]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-cq-66:
+    match: 'thousand|dollars|hundred|camera'
+    yt: CQxX1jEsWuA
+    parts:
+    - [2768.08, 2771.32]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-hv-33:
+    match: 'carried|himself|still|night'
+    yt: v2lKdeksbuM
+    parts:
+    - [238.44, 241.92]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.5 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-cq-34:
+    match: 'most|miss|part|here'
+    yt: CQxX1jEsWuA
+    parts:
+    - [1728.0, 1731.52]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.5 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-hv-28:
+    match: 'exactly|family|season|still'
+    yt: v2lKdeksbuM
+    parts:
+    - [221.44, 224.68]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-cf-28:
+    match: 'sleepers|picture|screen|giant'
+    yt: cAD3hCqDilw
+    parts:
+    - [218.88, 221.48]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 2.6 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-cf-4:
+    match: 'tomorrow|haven|never|dies'
+    yt: cAD3hCqDilw
+    parts:
+    - [18.56, 21.56]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.0 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-cq-98:
+    match: 'thousand|official|hundred|dollars'
+    yt: CQxX1jEsWuA
+    parts:
+    - [2876.44, 2879.68]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-hv-1:
+    match: 'ceremony|picture|lights|full'
+    yt: v2lKdeksbuM
+    parts:
+    - [0.08, 3.32]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-cq-103:
+    match: 'countries|winners|waiting|names'
+    yt: CQxX1jEsWuA
+    parts:
+    - [2893.08, 2896.32]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-cq-42:
+    match: 'earlier|winners|seasons|himself'
+    yt: CQxX1jEsWuA
+    parts:
+    - [2457.04, 2460.28]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-cf-26:
+    match: 'kazuyoshi|japanese|receives|nomachi'
+    yt: cAD3hCqDilw
+    parts:
+    - [212.08, 215.32]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-cq-77:
+    match: 'tomorrow|never|haven|dies'
+    yt: CQxX1jEsWuA
+    parts:
+    - [2804.84, 2808.08]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-cq-29:
+    match: 'family|talked|money|first'
+    yt: CQxX1jEsWuA
+    parts:
+    - [1711.92, 1715.16]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-cq-8:
+    match: 'exactly|season|family|other'
+    yt: CQxX1jEsWuA
+    parts:
+    - [153.04, 156.28]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-cq-11:
+    match: 'bangladesh|country|winner|looked'
+    yt: CQxX1jEsWuA
+    parts:
+    - [163.24, 166.48]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-cq-97:
+    match: 'stands|behind|prize|think'
+    yt: CQxX1jEsWuA
+    parts:
+    - [2873.04, 2876.28]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-cq-68:
+    match: 'fifteenth|screen|around|family'
+    yt: CQxX1jEsWuA
+    parts:
+    - [2775.4, 2778.64]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-cf-13:
+    match: 'forgotten|because|stories|small'
+    yt: cAD3hCqDilw
+    parts:
+    - [124.4, 128.08]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.7 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-hv-24:
+    match: 'earlier|winners|seasons|himself'
+    yt: v2lKdeksbuM
+    parts:
+    - [208.56, 211.8]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-cq-22:
+    match: 'earlier|winners|himself|seasons'
+    yt: CQxX1jEsWuA
+    parts:
+    - [1689.56, 1692.8]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-hv-14:
+    match: 'subscribe|stories|walked|answer'
+    yt: v2lKdeksbuM
+    parts:
+    - [174.56, 177.8]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hv-22:
+    match: 'cameras|someone|flashed|trophy'
+    yt: v2lKdeksbuM
+    parts:
+    - [201.76, 205.0]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hv-17:
+    match: 'cameras|someone|flashed|trophy'
+    yt: v2lKdeksbuM
+    parts:
+    - [184.76, 188.0]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-cq-35:
+    match: 'flashed|someone|cameras|moment'
+    yt: CQxX1jEsWuA
+    parts:
+    - [1731.68, 1734.92]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-cf-34:
+    match: 'villages|pictures|anyway|cities'
+    yt: cAD3hCqDilw
+    parts:
+    - [303.48, 306.72]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-cq-49:
+    match: 'villages|pictures|anyway|cities'
+    yt: CQxX1jEsWuA
+    parts:
+    - [2710.28, 2713.52]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-cq-48:
+    match: 'behind|stands|prize|think'
+    yt: CQxX1jEsWuA
+    parts:
+    - [2706.88, 2710.12]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-cq-56:
+    match: 'stands|behind|prize|think'
+    yt: CQxX1jEsWuA
+    parts:
+    - [2734.08, 2737.88]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.8 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-hv-4:
+    match: 'bangladesh|country|winner|looked'
+    yt: v2lKdeksbuM
+    parts:
+    - [10.0, 13.24]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-cf-9:
+    match: 'photographer|category|emirati|family'
+    yt: cAD3hCqDilw
+    parts:
+    - [33.36, 36.92]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.6 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-cq-102:
+    match: 'exactly|family|season|still'
+    yt: CQxX1jEsWuA
+    parts:
+    - [2889.68, 2892.92]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-hv-21:
+    match: 'nothing|palaces|photos|almost'
+    yt: v2lKdeksbuM
+    parts:
+    - [198.36, 201.6]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-cq-40:
+    match: 'sleepers|picture|screen|giant'
+    yt: CQxX1jEsWuA
+    parts:
+    - [2450.24, 2453.48]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-cf-21:
+    match: 'contribution|photography|workshops|children'
+    yt: cAD3hCqDilw
+    parts:
+    - [176.24, 179.08]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 2.8 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-cq-28:
+    match: 'children|started|nobody|stand'
+    yt: CQxX1jEsWuA
+    parts:
+    - [1709.24, 1711.76]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 2.5 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-cq-15:
+    match: 'children|cameras|borrow|camera'
+    yt: CQxX1jEsWuA
+    parts:
+    - [1666.88, 1670.12]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-cf-37:
+    match: 'official|thousand|hundred|dollars'
+    yt: cAD3hCqDilw
+    parts:
+    - [313.32, 316.2]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 2.9 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-cq-67:
+    match: 'children|started|nobody|those'
+    yt: CQxX1jEsWuA
+    parts:
+    - [2771.48, 2775.24]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.8 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-cq-13:
+    match: 'banker|walks|dhaka|stage'
+    yt: CQxX1jEsWuA
+    parts:
+    - [1660.08, 1663.32]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-cq-104:
+    match: 'countries|winners|waiting|names'
+    yt: CQxX1jEsWuA
+    parts:
+    - [2896.48, 2899.6]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.1 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-hv-19:
+    match: 'children|started|nobody|stand'
+    yt: v2lKdeksbuM
+    parts:
+    - [191.56, 194.8]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-cq-16:
+    match: 'exactly|family|season|still'
+    yt: CQxX1jEsWuA
+    parts:
+    - [1670.28, 1673.24]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.0 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-cf-41:
+    match: 'most|part|here|miss'
+    yt: cAD3hCqDilw
+    parts:
+    - [326.16, 329.4]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-cq-82:
+    match: 'children|cameras|borrow|camera'
+    yt: CQxX1jEsWuA
+    parts:
+    - [2822.04, 2825.28]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-cf-19:
+    match: 'picture|carried|camera|bought'
+    yt: cAD3hCqDilw
+    parts:
+    - [170.08, 172.68]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 2.6 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-hv-13:
+    match: 'concrete|thousand|official|hundred'
+    yt: v2lKdeksbuM
+    parts:
+    - [171.16, 174.4]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hv-31:
+    match: 'bangladesh|country|winner|looked'
+    yt: v2lKdeksbuM
+    parts:
+    - [231.64, 234.88]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hv-25:
+    match: 'officer|honour|handed|trophy'
+    yt: v2lKdeksbuM
+    parts:
+    - [211.96, 214.48]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 2.5 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-cq-14:
+    match: 'subscribe|stories|walked|answer'
+    yt: CQxX1jEsWuA
+    parts:
+    - [1663.48, 1666.72]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-cf-14:
+    match: 'dream|words|said'
+    yt: cAD3hCqDilw
+    parts:
+    - [128.24, 130.84]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 2.6 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-hb-128:
+    match: 'thousand|official|hundred|dollars'
+    yt: hwbKKvKQVkw
+    parts:
+    - [109.92, 113.16]
+    crop: [0.125, 0.08, 0.925, 0.613]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hb-142:
+    match: 'thousand|official|hundred|dollars'
+    yt: hwbKKvKQVkw
+    parts:
+    - [154.96, 158.2]
+    crop: [0.2, 0.08, 1.0, 0.613]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hb-137:
+    match: 'thousand|official|hundred|dollars'
+    yt: hwbKKvKQVkw
+    parts:
+    - [137.72, 140.96]
+    crop: [0.038, 0.08, 0.737, 0.546]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hb-131:
+    match: 'carries|sheikh|crown|prize'
+    yt: hwbKKvKQVkw
+    parts:
+    - [120.12, 123.36]
+    crop: [0.038, 0.08, 0.737, 0.546]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hb-148:
+    match: 'concrete|official|thousand|hundred'
+    yt: hwbKKvKQVkw
+    parts:
+    - [174.04, 177.28]
+    crop: [0.15, 0.08, 0.95, 0.613]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-jm-11:
+    match: 'trophies|earlier|winners|seasons'
+    yt: jmM5NSYR5l4
+    parts:
+    - [34.08, 37.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-hb-159:
+    match: 'trophies|earlier|winners|seasons'
+    yt: hwbKKvKQVkw
+    parts:
+    - [210.2, 213.44]
+    crop: [0.075, 0.08, 0.875, 0.613]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hj-114:
+    match: 'trophies|earlier|winners|seasons'
+    yt: Jk0dekYbnmQ
+    parts:
+    - [83.88, 86.84]
+    crop: [0.1, 0.08, 0.9, 0.613]
+    note: photo prize story, 3.0 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-jm-133:
+    match: 'photographers|europe|shook|asia'
+    yt: jmM5NSYR5l4
+    parts:
+    - [1758.48, 1761.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-hb-144:
+    match: 'photographers|europe|shook|asia'
+    yt: hwbKKvKQVkw
+    parts:
+    - [160.96, 164.2]
+    crop: [0.05, 0.08, 0.85, 0.613]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-jm-113:
+    match: 'photographer|professional|biggest|season'
+    yt: jmM5NSYR5l4
+    parts:
+    - [1690.96, 1694.2]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-jm-174:
+    match: 'photographer|professional|biggest|season'
+    yt: jmM5NSYR5l4
+    parts:
+    - [1896.6, 1899.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.3 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-jm-191:
+    match: 'remember|whole|works|story'
+    yt: jmM5NSYR5l4
+    parts:
+    - [4534.48, 4537.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-jm-213:
+    match: 'patronage|created|almost|season'
+    yt: jmM5NSYR5l4
+    parts:
+    - [4608.24, 4611.48]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-jm-102:
+    match: 'patronage|created|almost|season'
+    yt: jmM5NSYR5l4
+    parts:
+    - [1653.76, 1657.0]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-jm-219:
+    match: 'thousand|hundred|dollars|ninety'
+    yt: jmM5NSYR5l4
+    parts:
+    - [4628.64, 4631.88]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-jm-169:
+    match: 'dollars|million|bigger|almost'
+    yt: jmM5NSYR5l4
+    parts:
+    - [1880.0, 1883.24]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-hb-16:
+    match: 'dollars|million|bigger|almost'
+    yt: hwbKKvKQVkw
+    parts:
+    - [71.04, 73.28]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 2.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-jm-197:
+    match: 'officially|thousand|hundred|dollars'
+    yt: jmM5NSYR5l4
+    parts:
+    - [4553.88, 4557.48]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.6 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-jm-185:
+    match: 'officially|thousand|hundred|dollars'
+    yt: jmM5NSYR5l4
+    parts:
+    - [4514.08, 4517.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-hb-21:
+    match: 'photographers|pictures|world|wait'
+    yt: hwbKKvKQVkw
+    parts:
+    - [86.44, 89.96]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.5 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-jm-303:
+    match: 'handful|months|called|travel'
+    yt: jmM5NSYR5l4
+    parts:
+    - [6.88, 13.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 6.6 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-jm-107:
+    match: 'family|season|simple|idea'
+    yt: jmM5NSYR5l4
+    parts:
+    - [1670.56, 1673.8]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-jm-128:
+    match: 'kilometres|thousands|picture|already'
+    yt: jmM5NSYR5l4
+    parts:
+    - [1742.28, 1745.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-hj-11:
+    match: 'kilometres|thousands|picture|already'
+    yt: Jk0dekYbnmQ
+    parts:
+    - [73.68, 76.92]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-jm-142:
+    match: 'kilometres|thousands|picture|already'
+    yt: jmM5NSYR5l4
+    parts:
+    - [1788.72, 1791.96]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-13:
+    match: 'friends|mizanur|rahman|pinu'
+    yt: RUCEuCAYFic
+    parts:
+    - [1710.88, 1714.12]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-57:
+    match: 'pictures|waiting|walking|taking'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [177.72, 180.12]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 2.4 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-414:
+    match: 'photographers|planet|really|enough'
+    yt: RUCEuCAYFic
+    parts:
+    - [3225.08, 3231.08]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 6.0 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-55:
+    match: 'above|only'
+    yt: RUCEuCAYFic
+    parts:
+    - [2192.24, 2195.48]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-97:
+    match: 'constant|korail|danger|happen'
+    yt: RUCEuCAYFic
+    parts:
+    - [2332.52, 2336.28]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.8 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-118:
+    match: 'photographed|ground|again'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [377.12, 380.56]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.4 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-2:
+    match: 'question|answer|said|hold'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [11.6, 13.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 2.3 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-78:
+    match: 'photographs|project|leaves|behind'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [245.28, 248.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-317:
+    match: 'getting|working|respect|before'
+    yt: RUCEuCAYFic
+    parts:
+    - [1724.48, 1731.12]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 6.6 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-113:
+    match: 'changed|came|fire|life'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [362.52, 364.88]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 2.4 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-16:
+    match: 'straight|watched|screen|little'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [51.8, 54.24]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 2.4 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-116:
+    match: 'photographers|really|planet|enough'
+    yt: RUCEuCAYFic
+    parts:
+    - [3231.24, 3234.48]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-119:
+    match: 'saw'
+    yt: RUCEuCAYFic
+    parts:
+    - [3407.64, 3410.88]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-53:
+    match: 'photographers|mountains|beautiful|places'
+    yt: RUCEuCAYFic
+    parts:
+    - [2185.44, 2188.68]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-94:
+    match: 'standing|concrete|inside|lying'
+    yt: RUCEuCAYFic
+    parts:
+    - [2322.92, 2325.76]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 2.8 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-409:
+    match: 'happened|together|square|height'
+    yt: RUCEuCAYFic
+    parts:
+    - [3043.48, 3050.12]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 6.6 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-80:
+    match: 'pressed|second|button|frame'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [251.36, 254.8]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.4 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-5:
+    match: 'bangladesh|working|behind|desk'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [20.04, 22.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 2.7 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-35:
+    match: 'pictures|waiting|walking|taking'
+    yt: RUCEuCAYFic
+    parts:
+    - [1785.68, 1788.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-aw-164:
+    match: 'photographer|category|emirati|family'
+    yt: aw1gvNf_uNk
+    parts:
+    - [3671.68, 3674.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-hv-32:
+    match: 'photographer|veronique|viguerie|french'
+    yt: v2lKdeksbuM
+    parts:
+    - [235.04, 238.28]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-cf-6:
+    match: 'kazuyoshi|japanese|receives|nomachi'
+    yt: cAD3hCqDilw
+    parts:
+    - [24.2, 27.44]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-aw-115:
+    match: 'sleepers|picture|screen|giant'
+    yt: aw1gvNf_uNk
+    parts:
+    - [1086.25, 1089.49]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-aw-76:
+    match: 'carried|himself|still|night'
+    yt: aw1gvNf_uNk
+    parts:
+    - [835.08, 838.35]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.3 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-cq-41:
+    match: 'thousand|official|hundred|dollars'
+    yt: CQxX1jEsWuA
+    parts:
+    - [2453.64, 2456.88]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-cf-23:
+    match: 'most|part|here|miss'
+    yt: cAD3hCqDilw
+    parts:
+    - [203.08, 205.36]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 2.3 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-aw-167:
+    match: 'exactly|season|family|still'
+    yt: aw1gvNf_uNk
+    parts:
+    - [3681.88, 3685.12]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-aw-110:
+    match: 'pictures|villages|cities|anyway'
+    yt: aw1gvNf_uNk
+    parts:
+    - [948.48, 951.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-cq-314:
+    match: 'fastest|tallest|picture|richest'
+    yt: CQxX1jEsWuA
+    parts:
+    - [1663.48, 1670.12]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 6.6 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-aw-11:
+    match: 'want|pinu|does|next'
+    yt: aw1gvNf_uNk
+    parts:
+    - [303.15, 306.19]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.0 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-aw-150:
+    match: 'dream|words|said'
+    yt: aw1gvNf_uNk
+    parts:
+    - [3623.71, 3626.95]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-cf-320:
+    match: 'contribution|photography|workshops|children'
+    yt: cAD3hCqDilw
+    parts:
+    - [172.84, 179.08]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 6.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-aw-90:
+    match: 'children|started|nobody|stand'
+    yt: aw1gvNf_uNk
+    parts:
+    - [882.65, 885.19]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 2.5 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-aw-118:
+    match: 'children|started|nobody|stand'
+    yt: aw1gvNf_uNk
+    parts:
+    - [1096.45, 1098.79]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 2.3 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-cq-364:
+    match: 'carried|picture|bought|camera'
+    yt: CQxX1jEsWuA
+    parts:
+    - [2761.84, 2767.92]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 6.1 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-aw-82:
+    match: 'subscribe|stories|walked|answer'
+    yt: aw1gvNf_uNk
+    parts:
+    - [855.45, 858.69]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-jm-17:
+    match: 'photography|newspapers|richest|world'
+    yt: jmM5NSYR5l4
+    parts:
+    - [54.48, 57.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-aw-20:
+    match: 'carried|picture|camera|bought'
+    yt: aw1gvNf_uNk
+    parts:
+    - [333.55, 336.79]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-hb-29:
+    match: 'photography|newspapers|richest|prize'
+    yt: hwbKKvKQVkw
+    parts:
+    - [113.32, 116.56]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hb-164:
+    match: 'photography|newspapers|richest|prize'
+    yt: hwbKKvKQVkw
+    parts:
+    - [226.32, 229.56]
+    crop: [0.15, 0.08, 0.95, 0.613]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-hv-15:
+    match: 'carried|picture|camera|bought'
+    yt: v2lKdeksbuM
+    parts:
+    - [177.96, 181.2]
+    crop: [0.0, 0.08, 1.0, 0.745]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Dubai Media Office (official YouTube channel)
+  hp-ot-9:
+    match: 'camera|taking|place|keeps'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [31.92, 34.2]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 2.3 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-51:
+    match: 'camera|taking|place|keeps'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [158.28, 161.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-7:
+    match: 'photographs|project|behind|leaves'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [25.84, 29.08]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-31:
+    match: 'photographs|project|behind|leaves'
+    yt: RUCEuCAYFic
+    parts:
+    - [1772.08, 1775.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-29:
+    match: 'means|think'
+    yt: RUCEuCAYFic
+    parts:
+    - [1765.28, 1768.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-25:
+    match: 'respect|tells|story'
+    yt: RUCEuCAYFic
+    parts:
+    - [1751.68, 1754.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-14:
+    match: 'assignment|borrowed|feeling|someone'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [46.48, 49.2]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 2.7 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-12:
+    match: 'morning|flames|gone'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [40.4, 43.84]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.4 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-43:
+    match: 'straight|watched|screen|little'
+    yt: RUCEuCAYFic
+    parts:
+    - [2153.32, 2156.56]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-cq-400:
+    match: 'inside|asleep|family|home'
+    yt: CQxX1jEsWuA
+    parts:
+    - [2741.6, 2751.4]
+    crop: [0.22, 0.167, 0.67, 0.617]
+    note: photo prize story, 9.8 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-ru-44:
+    match: 'nothing|above|only|roof'
+    yt: RUCEuCAYFic
+    parts:
+    - [2156.72, 2159.96]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-45:
+    match: 'nothing|above|only|roof'
+    yt: RUCEuCAYFic
+    parts:
+    - [2160.12, 2162.88]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 2.8 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-49:
+    match: 'thousands|sleeping|sunsets|perfect'
+    yt: RUCEuCAYFic
+    parts:
+    - [2171.96, 2175.08]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.1 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-4:
+    match: 'question|answer|said|hold'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [17.56, 19.88]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 2.3 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-6:
+    match: 'problem|camera|money|costs'
+    yt: RUCEuCAYFic
+    parts:
+    - [1687.08, 1690.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-4:
+    match: 'professional|nothing|simple|canon'
+    yt: RUCEuCAYFic
+    parts:
+    - [1680.28, 1683.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-30:
+    match: 'country|outside|nobody|name'
+    yt: RUCEuCAYFic
+    parts:
+    - [1768.68, 1771.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-56:
+    match: 'photographers|beautiful|mountains|places'
+    yt: RUCEuCAYFic
+    parts:
+    - [2195.64, 2197.96]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 2.3 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-21:
+    match: 'photographers|mountains|beautiful|places'
+    yt: RUCEuCAYFic
+    parts:
+    - [1738.08, 1741.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-34:
+    match: 'respect|tells|story'
+    yt: RUCEuCAYFic
+    parts:
+    - [1782.28, 1785.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ru-46:
+    match: 'above|only|open'
+    yt: RUCEuCAYFic
+    parts:
+    - [2163.04, 2165.28]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 2.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-cq-83:
+    match: 'behind|stands|think|prize'
+    yt: CQxX1jEsWuA
+    parts:
+    - [2825.44, 2828.68]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-ru-17:
+    match: 'photographers|mountains|beautiful|places'
+    yt: RUCEuCAYFic
+    parts:
+    - [1724.48, 1727.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-cq-32:
+    match: 'behind|stands|prize|think'
+    yt: CQxX1jEsWuA
+    parts:
+    - [1721.6, 1724.84]
+    crop: [0.0, 0.07, 0.93, 1.0]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: Sama Dubai (official YouTube channel)
+  hp-ru-11:
+    match: 'something|hobby|never|most'
+    yt: RUCEuCAYFic
+    parts:
+    - [1704.08, 1707.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)
+  hp-ot-63:
+    match: 'assignment|borrowed|feeling|sponsor'
+    yt: OtwNGt_Xn0I
+    parts:
+    - [197.28, 200.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: photo prize story, 3.2 s, scan cut (work/s13/scan.py), logos/captions cropped, by Rocky 2026-12-06
+    credit: HIPA - Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (official YouTube channel)

@@ -1,0 +1,456 @@
+# Story 13 'HIPA photo prize' (keepbusy 2026-12-06, rule 53 topic): the world's richest photo prize carries Fazza's name;
+# Built by work/s13/build.py - edit there, not here.
+id: photo_prize
+title: He Took a Bank Loan to Buy a Camera. Then Fazza's Prize Paid Him $200,000.
+thumbnail:
+  text: $200,000 PHOTO
+  tag: FAZZA
+  scene: clip:hp-hv-22@1.0
+mood: elegant
+commons: false
+footage: .
+ready: true
+stock_min: 0.15
+stock_min_reason: 'owner rule 53(d) 2026-12-05: mostly real footage, Storyblocks only at relevant places and fewer, never two stock clips back to back. Every chapter has real official HIPA / Dubai Media
+  films (the awards nights, Hamdan handing trophies, the grand-prize screen); stock only shows what no official film has (Dhaka from the air, the burnt homes, a drone, a camera, a bank loan).'
+description: 'The Hamdan bin Mohammed bin Rashid Al Maktoum International Photography Award (HIPA) carries the name of Prince Hamdan, the Crown Prince of Dubai, and gives away one million dollars every
+  season. This season, with the theme Family, the 200,000-dollar Grand Prize went to Mizanur ''Pinu'' Rahman, a banker from Bangladesh who bought his first camera with a bank loan, for ''Under the Same
+  Sky'': a drone photo of a family of five asleep inside the walls of their burnt home in Korail, Dhaka. Built from official videos of HIPA, the Dubai Media Office and Sama Dubai (credited below), and reports
+  by The National, Gulf News and Digital Camera World. Stock footage is for atmosphere only and does not show the people or places named.'
+tags:
+- Sheikh Hamdan
+- Fazza
+- Crown Prince of Dubai
+- Prince Hamdan
+- HIPA
+- HIPA award
+- photography award
+- Under the Same Sky
+- Pinu Rahman
+- Bangladesh photographer
+- Dubai
+- photography
+sections:
+- beats:
+  - say: A family of five sleeps inside walls with no roof. A photo of them won an official prize of two hundred thousand dollars. Who took it, and why is a prize this big tied to Dubai's Crown Prince?
+      Stay until the end.
+    show:
+    - clip:hp-hb-128
+    - clip:hp-hb-25
+    - clip:hp-hb-2
+    - clip:hp-hb-142
+    - clip:hp-hb-137
+    - clip:hp-hj-18
+    - clip:hp-hb-36
+    sfx: impact
+  - say: The prize carries the name of Sheikh Hamdan, the Crown Prince of Dubai.
+    show:
+    - clip:hp-hb-131
+    - clip:hp-hb-71
+  - say: Its short name is HIPA. Newspapers call it the richest photography prize in the world.
+    show:
+    - clip:hp-hb-29
+    - clip:hp-hj-16
+    - clip:hp-hb-164
+    sfx: impact
+  - say: In earlier seasons, he walked onto the stage himself and handed the winners their trophies.
+    show:
+    - clip:hp-hj-114
+    - clip:hp-jm-11
+    - clip:hp-hb-159
+  - say: Photographers from Asia, from Europe and from the Gulf. One by one, they shook his hand.
+    show:
+    - clip:hp-jm-133
+    - clip:hp-hb-144
+    - clip:hp-hj-22
+    fx: flash
+  - say: But this season, the biggest prize went to a man who is not a professional photographer.
+    show:
+    - clip:hp-jm-113
+    - clip:hp-jm-174
+    sfx: whoosh
+  - say: He works in a bank. Remember that bank. It is the key to the whole story.
+    show:
+    - clip:hp-jm-216
+    - clip:hp-jm-191
+  - say: HIPA was created under the patronage of Prince Hamdan, and it has grown almost every season since.
+    show:
+    - clip:hp-hb-72
+    - clip:hp-jm-213
+    - clip:hp-jm-102
+  - say: In its early days, the total prize money was about three hundred and ninety thousand dollars.
+    show:
+    - clip:hp-jm-219
+    - sb-354420914
+    sfx: impact
+  - say: Today the pot is one million dollars. That is almost three times bigger.
+    show:
+    - clip:hp-jm-169
+    - clip:hp-jm-203
+    - clip:hp-hb-16
+    fx: flash
+  - say: The top award, the Grand Prize, is officially worth two hundred thousand dollars on its own.
+    show:
+    - clip:hp-jm-19
+    - clip:hp-jm-197
+    - clip:hp-jm-185
+  - say: That is more than many people earn in ten years of hard work.
+    show:
+    - sb-4854206
+  - say: Each season has one big idea. One season it was hope. Another season it was power.
+    show:
+    - clip:hp-jm-9
+    - clip:hp-hj-3
+    - clip:hp-jm-180
+    sfx: impact
+  - say: Photographers from all over the world send in their best pictures and wait.
+    show:
+    - clip:hp-hb-21
+    - sb-347302883
+  - say: Some of them spend months on a single image. Some travel to the edge of the map. Only a handful will ever hear their name called in Dubai.
+    show:
+    - clip:hp-jm-303
+    - sb-10776864
+  - say: This season, the idea was simple. Family.
+    show:
+    - clip:hp-hb-13
+    - clip:hp-jm-107
+    sfx: whoosh
+    fx: flash
+  - say: Thousands of kilometres from Dubai, one man already had the right picture. He just did not know it yet.
+    show:
+    - clip:hp-hb-3
+    - clip:hp-jm-128
+    - clip:hp-hj-11
+    - clip:hp-jm-142
+- beats:
+  - say: His name is Mizanur Rahman. Friends call him Pinu.
+    show:
+    - clip:hp-ru-13
+    - clip:hp-ru-5
+  - say: He is from Bangladesh, and on working days he sits behind a desk at a bank.
+    show:
+    - sb-352704086
+    - clip:hp-ot-5
+  - say: Photography was never his job. It was what he did when the office closed.
+    show:
+    - clip:hp-ru-8
+    - sb-354002573
+    sfx: whoosh
+  - say: There was one problem. A good camera costs money, and he did not have it.
+    show:
+    - clip:hp-ru-6
+    - sb-348383491
+  - say: So he did something most people would never do for a hobby.
+    show:
+    - clip:hp-ru-3
+    - clip:hp-ru-11
+  - say: He asked his own bank for a loan, just to buy a camera.
+    show:
+    - clip:hp-ot-17
+    - clip:hp-ot-119
+    fx: flash
+  - say: It was a simple entry-level Canon. Nothing fancy. Nothing a professional would brag about.
+    show:
+    - clip:hp-ot-62
+    - clip:hp-ot-93
+    - clip:hp-ru-4
+  - say: Then he spent his days off walking, waiting and taking pictures.
+    show:
+    - clip:hp-ot-57
+    - clip:hp-ru-35
+    sfx: impact
+  - say: Later he added a small drone, the kind that folds up and fits in a backpack. From the sky, a crowded street becomes a pattern.
+    show:
+    - sb-352369355
+    - clip:hp-ot-81
+    - clip:hp-ot-77
+  - say: For a long time, nobody outside his own country knew his name.
+    show:
+    - clip:hp-ru-9
+    - clip:hp-ru-30
+  - say: He says it himself. I'm not a professional photographer. I'm a banker with a passion for photography.
+    show:
+    - clip:hp-ot-50
+    - clip:hp-ot-49
+    - clip:hp-ot-83
+  - say: Is that really enough to beat the best photographers on the planet?
+    show:
+    - clip:hp-ru-117
+    - clip:hp-ru-116
+    sfx: impact
+    fx: flash
+  - say: His camera keeps taking him back to one place.
+    show:
+    - clip:hp-ot-9
+    - clip:hp-ot-51
+  - say: Korail is a huge informal settlement of homes and tin roofs in Dhaka.
+    show:
+    - sb-11117361
+  - say: He has photographed it again and again, from the ground and from the air.
+    show:
+    - clip:hp-ot-118
+    - clip:hp-ru-26
+  - say: Homes there are built close together, wall against wall, roof against roof.
+    show:
+    - sb-11119003
+    sfx: impact
+  - say: And one danger keeps coming back into his pictures.
+    show:
+    - clip:hp-ot-117
+    - clip:hp-ru-27
+  - say: Fire. In a place like that, fires happen again and again.
+    show:
+    - sb-10752652
+  - say: Pinu made it his project. Every year, he photographs what the fire leaves behind.
+    show:
+    - clip:hp-ot-7
+    - clip:hp-ru-31
+    - clip:hp-ru-33
+    fx: flash
+  - say: Burnt walls. Black ash. People trying to start again.
+    show:
+    - sb-347063420
+    sfx: impact
+  - say: 'Most photographers chase beautiful places: mountains, ice and open sea.'
+    show:
+    - clip:hp-ru-53
+    - clip:hp-ru-17
+    - clip:hp-ru-21
+  - say: But he kept returning to those crowded roofs by the lake.
+    show:
+    - sb-11117222
+  - say: Think about what that means.
+    show:
+    - clip:hp-ru-29
+  - say: Early in the morning, after a long working week, he is already up.
+    show:
+    - sb-3443119
+  - say: He picks up his camera and goes out.
+    show:
+    - clip:hp-ot-114
+    - clip:hp-ru-1
+    sfx: whoosh
+  - say: He stands in the smoke of other people's loss.
+    show:
+    - sb-355324236
+  - say: And he tells their story with respect.
+    show:
+    - clip:hp-ru-25
+    - clip:hp-ru-34
+    fx: flash
+  - say: No sponsor. No assignment. Just a banker with a borrowed camera, and a feeling that someone should see this.
+    show:
+    - clip:hp-ot-63
+    - clip:hp-ru-32
+    - clip:hp-ot-111
+  - say: One night, a huge fire destroyed about fifteen hundred homes in Korail.
+    show:
+    - sb-347325118
+  - say: By morning, the flames were gone.
+    show:
+    - clip:hp-ru-41
+    sfx: impact
+  - say: At dawn, Pinu was already there, a drone control in his hands.
+    show:
+    - sb-11080100
+  - say: He flew it straight up and watched the little screen.
+    show:
+    - clip:hp-ot-16
+    - clip:hp-ru-43
+  - say: At first, it showed only grey ash and broken walls.
+    show:
+    - sb-347439399
+  - say: Then he saw them. A family of five. Asleep. Side by side, inside what had been their home.
+    show:
+    - clip:hp-cq-400
+    fx: flash
+  - say: The walls were still standing. The roof was gone.
+    show:
+    - sb-353373873
+    sfx: whoosh
+  - say: Above them, only sky.
+    show:
+    - clip:hp-ru-55
+  - say: He pressed the button and took the picture. One frame. One quiet second.
+    show:
+    - sb-355063619
+  - say: He named the picture Under the Same Sky.
+    show:
+    - clip:hp-ot-112
+  - say: So why would a jury choose a sleeping family over thousands of perfect sunsets?
+    show:
+    - clip:hp-ot-3
+    - clip:hp-ru-49
+  - say: Hold on to that question. The answer is in what Pinu said.
+    show:
+    - clip:hp-ot-4
+    - clip:hp-ot-6
+    - clip:hp-ot-2
+    sfx: impact
+- beats:
+  - say: Now picture the ceremony hall in Dubai. The lights go down and every seat is full.
+    show:
+    - clip:hp-hv-1
+    - clip:hp-cq-21
+    - clip:hp-cq-7
+    fx: flash
+  - say: This was the fifteenth season of the prize, and the whole show was built around one word on the screen. Family.
+    show:
+    - clip:hp-cf-25
+    - clip:hp-cq-68
+    - clip:hp-cq-105
+  - say: Winners from many countries are waiting for their names.
+    show:
+    - clip:hp-cq-103
+    - clip:hp-cq-104
+    sfx: whoosh
+  - say: An Emirati photographer, Hamid Obaid Al Ali, takes first place in the Family category.
+    show:
+    - clip:hp-cf-9
+    - clip:hp-cf-29
+    - clip:hp-aw-164
+  - say: A French photographer, Veronique de Viguerie, is named Photographer of the Year.
+    show:
+    - clip:hp-hv-32
+    - clip:hp-cf-31
+  - say: A Japanese master, Kazuyoshi Nomachi, receives a special award for his life's work.
+    show:
+    - clip:hp-hv-11
+    - clip:hp-cf-26
+    - clip:hp-cf-6
+  - say: Then the giant screen shows one last picture. The burnt walls. The five sleepers. And two words above them. Grand Prize.
+    show:
+    - clip:hp-cq-40
+    - clip:hp-aw-115
+    - clip:hp-cf-28
+    - clip:hp-cf-38
+    sfx: whoosh
+    fx: flash
+  - say: The banker from Dhaka walks onto the stage.
+    show:
+    - clip:hp-cq-13
+    - clip:hp-cq-62
+  - say: The trophy is handed to him by Prince Hamdan's young nephew, the same young officer who once won the Sword of Honour.
+    show:
+    - clip:hp-cf-8
+    - clip:hp-cq-63
+    - clip:hp-hv-25
+  - say: Prince Hamdan himself was not on the stage that night. But the prize in Pinu's hands still carried his name.
+    show:
+    - clip:hp-hv-12
+    - clip:hp-aw-76
+    - clip:hp-hv-33
+    sfx: impact
+  - say: 'Pinu looked at the crowd and said: I''m the first Grand Prize winner from Bangladesh, so this award isn''t just for me. It''s a win for the country of Bangladesh.'
+    show:
+    - clip:hp-cq-11
+    - clip:hp-hv-31
+    - clip:hp-hv-26
+    - clip:hp-hv-4
+  - say: A camera bought with a bank loan had just earned two hundred thousand dollars, the official Grand Prize.
+    show:
+    - clip:hp-cq-41
+    - clip:hp-cq-98
+    - clip:hp-hv-5
+    fx: flash
+  - say: But here is the part most people miss.
+    show:
+    - clip:hp-cf-41
+    - clip:hp-cf-23
+    sfx: whoosh
+  - say: Pinu did not talk about money first. He talked about the family.
+    show:
+    - clip:hp-cq-27
+    - clip:hp-cq-29
+  - say: 'He said: they haven''t lost their hope. Tomorrow never dies.'
+    show:
+    - clip:hp-cf-24
+    - clip:hp-cq-77
+  - say: That is the real reason the photo won. Not the drone. Not the camera. The hope.
+    show:
+    - clip:hp-aw-131
+    - sb-352228624
+  - say: A family that lost its roof still had each other. And that was exactly the theme of the season.
+    show:
+    - clip:hp-cq-16
+    - clip:hp-cq-102
+    - clip:hp-hv-28
+  - say: Think about who stands behind a prize like this.
+    show:
+    - clip:hp-hv-18
+    - clip:hp-cq-32
+    sfx: impact
+    fx: flash
+  - say: A crown prince who lives in palaces puts his name on photos of people who have almost nothing.
+    show:
+    - clip:hp-cf-17
+    - clip:hp-hv-21
+    - clip:hp-aw-145
+  - say: In earlier seasons, he stood on that stage and shook the winners' hands himself.
+    show:
+    - clip:hp-hv-24
+    - clip:hp-cq-26
+    - clip:hp-cq-42
+  - say: He would hold the heavy trophy for a moment, then pass it over, and stand back while the cameras flashed for someone else.
+    show:
+    - clip:hp-hv-22
+    - clip:hp-hv-17
+    - clip:hp-hv-30
+  - say: Some of them came from villages and cities he will never visit. Their pictures came to him anyway.
+    show:
+    - clip:hp-aw-110
+    - clip:hp-cf-18
+    - clip:hp-aw-96
+    sfx: impact
+  - say: Dubai is famous for its tallest towers and its fastest cars. Yet its richest prize in this story went to a picture of a burnt home.
+    show:
+    - clip:hp-cq-314
+    - sb-11019421
+  - say: And what does Pinu want to do next?
+    show:
+    - clip:hp-aw-11
+    - clip:hp-aw-126
+    fx: flash
+  - say: He has a dream, and he said it in his own words.
+    show:
+    - clip:hp-aw-150
+    - clip:hp-cf-14
+    sfx: whoosh
+  - say: If I can make a contribution to build a school, or provide some workshops for children to learn about photography, that is my dream.
+    show:
+    - clip:hp-cf-320
+    - sb-352713120
+  - say: So the man who once had to borrow money for a camera now wants to put cameras in children's hands.
+    show:
+    - clip:hp-cq-82
+    - sb-352806686
+  - say: Could one of those children stand on that same stage one day? Nobody knows. But that is how it started for him too.
+    show:
+    - clip:hp-cf-22
+    - clip:hp-hv-19
+    - clip:hp-aw-90
+    - clip:hp-cq-28
+    - clip:hp-aw-118
+  - say: Now we can answer the question from the very first second.
+    show:
+    - clip:hp-aw-55
+    - clip:hp-aw-39
+    sfx: whoosh
+  - say: The prize is big because the stories it finds are big, even when the people in them are small and forgotten.
+    show:
+    - clip:hp-cf-13
+    - clip:hp-cq-74
+    - clip:hp-hv-2
+    fx: flash
+  - say: A loan bought the camera. A fire gave him the picture. And a prize with Fazza's name carried it to the whole world.
+    show:
+    - clip:hp-aw-20
+    - sb-7258716
+    - clip:hp-hv-15
+  - say: Would you have taken that photo, or put the drone away and walked on? Write your answer below, and subscribe for more true stories about Fazza.
+    show:
+    - clip:hp-cf-32
+    - clip:hp-aw-82
+    - clip:hp-cf-30
+    - clip:hp-hv-14

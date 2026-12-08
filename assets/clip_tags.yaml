@@ -14514,7 +14514,7 @@ sb-11111525:
   text_graphic: false
 sb-11113070:
   arab_people: true
-  desc: A man, woman and child in traditional dress.
+  desc: 'Stock: a Gulf family at home, father in a white kandura and ghutra, mother in a black abaya, their small son in a kandura'
   people: true
   tags:
   - child
@@ -20085,7 +20085,7 @@ sb-59411:
   text_graphic: false
 sb-6235864:
   arab_people: true
-  desc: A woman in white holding flowers.
+  desc: 'Stock: a Muslim bride in her white wedding gown and head-cover walks in with her bouquet'
   people: true
   tags:
   - bushes
@@ -33008,7 +33008,7 @@ sb-2799272:
   - plants
 sb-4057408:
   arab_people: null
-  desc: 'Stock: rows of green plants growing inside a shaded greenhouse'
+  desc: 'Stock: rows of fruit trees in a shaded farm plot'
   people: false
   tags:
   - greenhouse
@@ -43630,3 +43630,2205 @@ clip:hp-ot-63:
   - night
   - people
   - photo
+sb-7066943:
+  arab_people: null
+  desc: 'Stock: gargoor fish traps stacked on a beach beside wooden dhows in the Gulf'
+  people: false
+  tags:
+  - beach
+  - boat
+  - fish
+  - sea
+sb-359066810:
+  arab_people: null
+  desc: 'Stock: fishing nets with floats piled inside a fishing boat'
+  people: false
+  tags:
+  - boat
+  - fish
+  - net
+  - sea
+sb-352609829:
+  arab_people: null
+  desc: 'Stock: a wedding ring slides onto a bride''s henna-painted hand, close up'
+  people: true
+  tags:
+  - hand
+  - marriage
+  - ring
+  - wedding
+  faces: false
+sb-10964794:
+  arab_people: null
+  desc: 'Stock: a bride''s henna-painted hand rests on a sofa, close up'
+  people: true
+  tags:
+  - hand
+  - marriage
+  - wedding
+  faces: false
+clip:dw-bw-1:
+  arab_people: true
+  desc: Prince Hamdan greets the grooms at a national group wedding of young Emiratis in old Dubai
+  hamdan: 0.85
+  people: true
+  tags:
+  - groom
+  - people
+  - wedding
+clip:dw-cb-11:
+  arab_people: true
+  desc: Prince Hamdan listens at the 'Connecting Bridges' discussions
+  hamdan: 0.85
+  people: true
+  tags:
+  - meeting
+  - people
+  - table
+  - talk
+clip:dw-kh-16:
+  arab_people: true
+  desc: Prince Hamdan visits new citizens' homes in Al Khawaneej
+  hamdan: 0.85
+  people: true
+  tags:
+  - family
+  - home
+  - house
+  - people
+clip:dw-kh-9:
+  arab_people: true
+  desc: Prince Hamdan visits new citizens' homes in Al Khawaneej
+  hamdan: 0.85
+  people: true
+  tags:
+  - family
+  - home
+  - house
+  - people
+clip:dw-kh-17:
+  arab_people: true
+  desc: Prince Hamdan visits new citizens' homes in Al Khawaneej
+  hamdan: 0.85
+  people: true
+  tags:
+  - family
+  - home
+  - house
+  - people
+clip:dw-cb-2:
+  arab_people: true
+  desc: Prince Hamdan listens at the 'Connecting Bridges' discussions
+  hamdan: 0.85
+  people: true
+  tags:
+  - meeting
+  - people
+  - table
+  - talk
+clip:dw-kh-10:
+  arab_people: true
+  desc: Prince Hamdan visits new citizens' homes in Al Khawaneej
+  hamdan: 0.85
+  people: true
+  tags:
+  - family
+  - home
+  - house
+  - people
+clip:dw-kh-6:
+  arab_people: true
+  desc: Prince Hamdan visits new citizens' homes in Al Khawaneej
+  hamdan: 0.85
+  people: true
+  tags:
+  - family
+  - home
+  - house
+  - people
+clip:dw-kh-13:
+  arab_people: true
+  desc: Prince Hamdan visits new citizens' homes in Al Khawaneej
+  hamdan: 0.85
+  people: true
+  tags:
+  - family
+  - home
+  - house
+  - people
+clip:dw-bw-3:
+  arab_people: true
+  desc: Prince Hamdan greets the grooms at a national group wedding of young Emiratis in old Dubai
+  hamdan: 0.85
+  people: true
+  tags:
+  - groom
+  - people
+  - wedding
+clip:dw-bw-6:
+  arab_people: true
+  desc: Prince Hamdan greets the grooms at a national group wedding of young Emiratis in old Dubai
+  hamdan: 0.85
+  people: true
+  tags:
+  - groom
+  - people
+  - wedding
+clip:dw-kh-8:
+  arab_people: true
+  desc: Prince Hamdan visits new citizens' homes in Al Khawaneej
+  hamdan: 0.85
+  people: true
+  tags:
+  - family
+  - home
+  - house
+  - people
+clip:dw-kh-11:
+  arab_people: true
+  desc: Prince Hamdan visits new citizens' homes in Al Khawaneej
+  hamdan: 0.85
+  people: true
+  tags:
+  - family
+  - home
+  - house
+  - people
+clip:dw-cb-7:
+  arab_people: true
+  desc: Officials and guests at the 'Connecting Bridges' discussions in Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - meeting
+  - people
+  - table
+  - talk
+clip:dw-kh-2:
+  arab_people: true
+  desc: New citizens' homes in Al Khawaneej, Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - family
+  - home
+  - house
+  - people
+clip:dw-kh-7:
+  arab_people: true
+  desc: New citizens' homes in Al Khawaneej, Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - family
+  - home
+  - house
+  - people
+clip:dw-cb-5:
+  arab_people: true
+  desc: Officials and guests at the 'Connecting Bridges' discussions in Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - meeting
+  - people
+  - table
+  - talk
+clip:dw-bw-2:
+  arab_people: true
+  desc: Grooms and guests at a national group wedding of young Emiratis in old Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - groom
+  - people
+  - wedding
+clip:dw-bw-5:
+  arab_people: true
+  desc: Grooms and guests at a national group wedding of young Emiratis in old Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - groom
+  - people
+  - wedding
+clip:dw-kh-12:
+  arab_people: true
+  desc: New citizens' homes in Al Khawaneej, Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - family
+  - home
+  - house
+  - people
+clip:dw-cb-6:
+  arab_people: true
+  desc: Officials and guests at the 'Connecting Bridges' discussions in Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - meeting
+  - people
+  - table
+  - talk
+clip:dw-cb-1:
+  arab_people: true
+  desc: Officials and guests at the 'Connecting Bridges' discussions in Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - meeting
+  - people
+  - table
+  - talk
+clip:dw-cb-9:
+  arab_people: true
+  desc: Prince Hamdan listens at the 'Connecting Bridges' discussions
+  hamdan: 0.85
+  people: true
+  tags:
+  - meeting
+  - people
+  - table
+  - talk
+clip:dw-cb-10:
+  arab_people: true
+  desc: Officials and guests at the 'Connecting Bridges' discussions in Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - meeting
+  - people
+  - table
+  - talk
+clip:dw-cd-9:
+  arab_people: true
+  desc: 'From the ''Dubai Weddings'' programme film: halls, families and babies'
+  hamdan: 0.0
+  people: true
+  tags:
+  - baby
+  - family
+  - home
+  - wedding
+clip:dw-bw-4:
+  arab_people: true
+  desc: Grooms and guests at a national group wedding of young Emiratis in old Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - groom
+  - people
+  - wedding
+clip:dw-cd-6:
+  arab_people: true
+  desc: 'From the ''Dubai Weddings'' programme film: halls, families and babies'
+  hamdan: 0.0
+  people: true
+  tags:
+  - baby
+  - family
+  - home
+  - wedding
+clip:dw-kh-1:
+  arab_people: true
+  desc: New citizens' homes in Al Khawaneej, Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - family
+  - home
+  - house
+  - people
+clip:dw-cd-3:
+  arab_people: true
+  desc: 'From the ''Dubai Weddings'' programme film: halls, families and babies'
+  hamdan: 0.0
+  people: true
+  tags:
+  - baby
+  - family
+  - home
+  - wedding
+clip:dw-kh-14:
+  arab_people: true
+  desc: New citizens' homes in Al Khawaneej, Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - family
+  - home
+  - house
+  - people
+clip:dw-cd-7:
+  arab_people: true
+  desc: 'From the ''Dubai Weddings'' programme film: halls, families and babies'
+  hamdan: 0.0
+  people: true
+  tags:
+  - baby
+  - family
+  - home
+  - wedding
+clip:dw-cb-3:
+  arab_people: true
+  desc: Officials and guests at the 'Connecting Bridges' discussions in Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - meeting
+  - people
+  - table
+  - talk
+clip:dw-cb-4:
+  arab_people: true
+  desc: Officials and guests at the 'Connecting Bridges' discussions in Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - meeting
+  - people
+  - table
+  - talk
+clip:dw-cd-2:
+  arab_people: true
+  desc: 'From the ''Dubai Weddings'' programme film: halls, families and babies'
+  hamdan: 0.0
+  people: true
+  tags:
+  - baby
+  - family
+  - home
+  - wedding
+clip:dw-cd-11:
+  arab_people: true
+  desc: 'From the ''Dubai Weddings'' programme film: halls, families and babies'
+  hamdan: 0.0
+  people: true
+  tags:
+  - baby
+  - family
+  - home
+  - wedding
+clip:dw-cd-1:
+  arab_people: true
+  desc: 'From the ''Dubai Weddings'' programme film: halls, families and babies'
+  hamdan: 0.0
+  people: true
+  tags:
+  - baby
+  - family
+  - home
+  - wedding
+clip:dw-cb-8:
+  arab_people: true
+  desc: Officials and guests at the 'Connecting Bridges' discussions in Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - meeting
+  - people
+  - table
+  - talk
+clip:dw-cd-8:
+  arab_people: true
+  desc: 'From the ''Dubai Weddings'' programme film: halls, families and babies'
+  hamdan: 0.0
+  people: true
+  tags:
+  - baby
+  - family
+  - home
+  - wedding
+clip:dw-kh-5:
+  arab_people: true
+  desc: New citizens' homes in Al Khawaneej, Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - family
+  - home
+  - house
+  - people
+clip:dw-kh-4:
+  arab_people: true
+  desc: Prince Hamdan visits new citizens' homes in Al Khawaneej
+  hamdan: 0.85
+  people: true
+  tags:
+  - family
+  - home
+  - house
+  - people
+clip:dw-kh-15:
+  arab_people: true
+  desc: New citizens' homes in Al Khawaneej, Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - family
+  - home
+  - house
+  - people
+clip:dw-kh-18:
+  arab_people: true
+  desc: New citizens' homes in Al Khawaneej, Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - family
+  - home
+  - house
+  - people
+clip:dw-kh-3:
+  arab_people: true
+  desc: New citizens' homes in Al Khawaneej, Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - family
+  - home
+  - house
+  - people
+clip:dw-hc-12:
+  arab_people: true
+  desc: Officials at the Dubai Housing Centre, where citizens apply for homes
+  hamdan: 0.0
+  people: true
+  tags:
+  - home
+  - house
+  - office
+  - people
+clip:dw-sm-6:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-hc-5:
+  arab_people: true
+  desc: Officials at the Dubai Housing Centre, where citizens apply for homes
+  hamdan: 0.0
+  people: true
+  tags:
+  - home
+  - house
+  - office
+  - people
+clip:dw-sn-63:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-20:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-64:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sm-13:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sm-16:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sm-8:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-hc-13:
+  arab_people: true
+  desc: Officials at the Dubai Housing Centre, where citizens apply for homes
+  hamdan: 0.0
+  people: true
+  tags:
+  - home
+  - house
+  - office
+  - people
+clip:dw-sn-49:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-33:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-18:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sm-18:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-15:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-41:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sm-14:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-17:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-82:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-103:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sm-31:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-3:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-60:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-2:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sm-3:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-9:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sm-42:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sm-17:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sm-24:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sm-47:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-58:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-61:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sm-15:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-37:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-bo-11:
+  arab_people: true
+  desc: Grooms, drums and dancers at a national group wedding of young Emiratis in old Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - dance
+  - drum
+  - groom
+  - people
+  - wedding
+clip:dw-sm-7:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sm-53:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sm-52:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-45:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sm-45:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-47:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sm-50:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-97:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sm-51:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sm-44:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-90:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-68:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-hc-2:
+  arab_people: true
+  desc: Prince Hamdan visits the Dubai Housing Centre
+  hamdan: 0.85
+  people: true
+  tags:
+  - home
+  - house
+  - office
+  - people
+clip:dw-sn-54:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-hc-3:
+  arab_people: true
+  desc: Prince Hamdan visits the Dubai Housing Centre
+  hamdan: 0.85
+  people: true
+  tags:
+  - home
+  - house
+  - office
+  - people
+clip:dw-hc-9:
+  arab_people: true
+  desc: Prince Hamdan visits the Dubai Housing Centre
+  hamdan: 0.85
+  people: true
+  tags:
+  - home
+  - house
+  - office
+  - people
+clip:dw-sn-57:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-hc-8:
+  arab_people: true
+  desc: Prince Hamdan visits the Dubai Housing Centre
+  hamdan: 0.85
+  people: true
+  tags:
+  - home
+  - house
+  - office
+  - people
+clip:dw-hc-11:
+  arab_people: true
+  desc: Prince Hamdan visits the Dubai Housing Centre
+  hamdan: 0.85
+  people: true
+  tags:
+  - home
+  - house
+  - office
+  - people
+clip:dw-sm-32:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-hc-10:
+  arab_people: true
+  desc: Prince Hamdan visits the Dubai Housing Centre
+  hamdan: 0.85
+  people: true
+  tags:
+  - home
+  - house
+  - office
+  - people
+clip:dw-sn-87:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-hc-4:
+  arab_people: true
+  desc: Prince Hamdan visits the Dubai Housing Centre
+  hamdan: 0.85
+  people: true
+  tags:
+  - home
+  - house
+  - office
+  - people
+clip:dw-sm-29:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-43:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sm-12:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-59:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-52:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sm-19:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-66:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-56:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-77:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sm-20:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-11:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sm-33:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sm-25:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sm-5:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-12:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sm-4:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sm-9:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-95:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-42:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-74:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sm-26:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-32:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-bo-7:
+  arab_people: true
+  desc: Grooms, drums and dancers at a national group wedding of young Emiratis in old Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - dance
+  - drum
+  - groom
+  - people
+  - wedding
+clip:dw-hc-1:
+  arab_people: true
+  desc: Officials at the Dubai Housing Centre, where citizens apply for homes
+  hamdan: 0.0
+  people: true
+  tags:
+  - home
+  - house
+  - office
+  - people
+clip:dw-sn-21:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sm-22:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-27:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-25:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-91:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-86:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-hc-16:
+  arab_people: true
+  desc: Officials at the Dubai Housing Centre, where citizens apply for homes
+  hamdan: 0.0
+  people: true
+  tags:
+  - home
+  - house
+  - office
+  - people
+clip:dw-hc-14:
+  arab_people: true
+  desc: Prince Hamdan visits the Dubai Housing Centre
+  hamdan: 0.85
+  people: true
+  tags:
+  - home
+  - house
+  - office
+  - people
+clip:dw-sn-26:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-29:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sm-21:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-hc-7:
+  arab_people: true
+  desc: Officials at the Dubai Housing Centre, where citizens apply for homes
+  hamdan: 0.0
+  people: true
+  tags:
+  - home
+  - house
+  - office
+  - people
+clip:dw-sn-5:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-38:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-bo-8:
+  arab_people: true
+  desc: Prince Hamdan arrives at a national group wedding of young Emiratis in old Dubai
+  hamdan: 0.85
+  people: true
+  tags:
+  - dance
+  - drum
+  - groom
+  - people
+  - wedding
+clip:dw-sm-30:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-bo-9:
+  arab_people: true
+  desc: Prince Hamdan arrives at a national group wedding of young Emiratis in old Dubai
+  hamdan: 0.85
+  people: true
+  tags:
+  - dance
+  - drum
+  - groom
+  - people
+  - wedding
+clip:dw-sn-101:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-sn-16:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-bo-2:
+  arab_people: true
+  desc: Grooms, drums and dancers at a national group wedding of young Emiratis in old Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - dance
+  - drum
+  - groom
+  - people
+  - wedding
+clip:dw-bo-4:
+  arab_people: true
+  desc: Grooms, drums and dancers at a national group wedding of young Emiratis in old Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - dance
+  - drum
+  - groom
+  - people
+  - wedding
+clip:dw-bo-1:
+  arab_people: true
+  desc: Grooms, drums and dancers at a national group wedding of young Emiratis in old Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - dance
+  - drum
+  - groom
+  - people
+  - wedding
+clip:dw-bo-6:
+  arab_people: true
+  desc: Grooms, drums and dancers at a national group wedding of young Emiratis in old Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - dance
+  - drum
+  - groom
+  - people
+  - wedding
+clip:dw-bo-5:
+  arab_people: true
+  desc: Grooms, drums and dancers at a national group wedding of young Emiratis in old Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - dance
+  - drum
+  - groom
+  - people
+  - wedding
+clip:dw-sn-92:
+  arab_people: true
+  desc: 'Sama Dubai on the ''Dubai Weddings'' programme: wedding halls, guests and courses'
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - people
+  - wedding
+clip:dw-bo-10:
+  arab_people: true
+  desc: Grooms, drums and dancers at a national group wedding of young Emiratis in old Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - dance
+  - drum
+  - groom
+  - people
+  - wedding
+clip:dw-bo-12:
+  arab_people: true
+  desc: Grooms, drums and dancers at a national group wedding of young Emiratis in old Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - dance
+  - drum
+  - groom
+  - people
+  - wedding
+clip:dw-hc-15:
+  arab_people: true
+  desc: Officials at the Dubai Housing Centre, where citizens apply for homes
+  hamdan: 0.0
+  people: true
+  tags:
+  - home
+  - house
+  - office
+  - people
+clip:dw-bo-3:
+  arab_people: true
+  desc: Grooms, drums and dancers at a national group wedding of young Emiratis in old Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - dance
+  - drum
+  - groom
+  - people
+  - wedding
+clip:dw-hc-6:
+  arab_people: true
+  desc: Officials at the Dubai Housing Centre, where citizens apply for homes
+  hamdan: 0.0
+  people: true
+  tags:
+  - home
+  - house
+  - office
+  - people
+clip:dw-tk-4:
+  arab_people: true
+  desc: Prince Hamdan visits the Thukher senior citizens' club
+  hamdan: 0.85
+  people: true
+  tags:
+  - old
+  - people
+clip:dw-kd-13:
+  arab_people: true
+  desc: Young people at the Knowledge and Human Development Authority
+  hamdan: 0.0
+  people: true
+  tags:
+  - people
+  - school
+  - young
+clip:dw-kd-8:
+  arab_people: true
+  desc: Prince Hamdan meets young Emiratis at the Knowledge and Human Development Authority
+  hamdan: 0.85
+  people: true
+  tags:
+  - people
+  - school
+  - young
+clip:dw-kd-9:
+  arab_people: true
+  desc: Prince Hamdan meets young Emiratis at the Knowledge and Human Development Authority
+  hamdan: 0.85
+  people: true
+  tags:
+  - people
+  - school
+  - young
+clip:dw-fs-2:
+  arab_people: true
+  desc: 'A farmers'' souq in Dubai: local produce and farmers'
+  hamdan: 0.0
+  people: true
+  tags:
+  - food
+  - market
+  - people
+clip:dw-tk-15:
+  arab_people: true
+  desc: Senior Emiratis at the Thukher club
+  hamdan: 0.0
+  people: true
+  tags:
+  - old
+  - people
+clip:dw-fs-9:
+  arab_people: true
+  desc: Prince Hamdan visits a farmers' souq
+  hamdan: 0.85
+  people: true
+  tags:
+  - food
+  - market
+  - people
+clip:dw-tk-10:
+  arab_people: true
+  desc: Senior Emiratis at the Thukher club
+  hamdan: 0.0
+  people: true
+  tags:
+  - old
+  - people
+clip:dw-fs-13:
+  arab_people: true
+  desc: 'A farmers'' souq in Dubai: local produce and farmers'
+  hamdan: 0.0
+  people: true
+  tags:
+  - food
+  - market
+  - people
+clip:dw-kd-1:
+  arab_people: true
+  desc: Young people at the Knowledge and Human Development Authority
+  hamdan: 0.0
+  people: true
+  tags:
+  - people
+  - school
+  - young
+clip:dw-tk-11:
+  arab_people: true
+  desc: Senior Emiratis at the Thukher club
+  hamdan: 0.0
+  people: true
+  tags:
+  - old
+  - people
+clip:dw-kd-12:
+  arab_people: true
+  desc: Young people at the Knowledge and Human Development Authority
+  hamdan: 0.0
+  people: true
+  tags:
+  - people
+  - school
+  - young
+clip:dw-fs-3:
+  arab_people: true
+  desc: 'A farmers'' souq in Dubai: local produce and farmers'
+  hamdan: 0.0
+  people: true
+  tags:
+  - food
+  - market
+  - people
+clip:dw-fs-5:
+  arab_people: true
+  desc: Prince Hamdan visits a farmers' souq
+  hamdan: 0.85
+  people: true
+  tags:
+  - food
+  - market
+  - people
+clip:dw-fs-10:
+  arab_people: true
+  desc: 'A farmers'' souq in Dubai: local produce and farmers'
+  hamdan: 0.0
+  people: true
+  tags:
+  - food
+  - market
+  - people
+clip:dw-fs-4:
+  arab_people: true
+  desc: Prince Hamdan visits a farmers' souq
+  hamdan: 0.85
+  people: true
+  tags:
+  - food
+  - market
+  - people
+clip:dw-fs-12:
+  arab_people: true
+  desc: 'A farmers'' souq in Dubai: local produce and farmers'
+  hamdan: 0.0
+  people: true
+  tags:
+  - food
+  - market
+  - people
+clip:dw-tk-5:
+  arab_people: true
+  desc: Senior Emiratis at the Thukher club
+  hamdan: 0.0
+  people: true
+  tags:
+  - old
+  - people
+clip:dw-kd-5:
+  arab_people: true
+  desc: Prince Hamdan meets young Emiratis at the Knowledge and Human Development Authority
+  hamdan: 0.85
+  people: true
+  tags:
+  - people
+  - school
+  - young
+clip:dw-fj-7:
+  arab_people: true
+  desc: Young Emirati volunteers of Ferjan Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - people
+  - young
+clip:dw-tk-1:
+  arab_people: true
+  desc: Senior Emiratis at the Thukher club
+  hamdan: 0.0
+  people: true
+  tags:
+  - old
+  - people
+clip:dw-kd-7:
+  arab_people: true
+  desc: Prince Hamdan meets young Emiratis at the Knowledge and Human Development Authority
+  hamdan: 0.85
+  people: true
+  tags:
+  - people
+  - school
+  - young
+clip:dw-fj-3:
+  arab_people: true
+  desc: Young Emirati volunteers of Ferjan Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - people
+  - young
+clip:dw-kd-3:
+  arab_people: true
+  desc: Young people at the Knowledge and Human Development Authority
+  hamdan: 0.0
+  people: true
+  tags:
+  - people
+  - school
+  - young
+clip:dw-kd-6:
+  arab_people: true
+  desc: Prince Hamdan meets young Emiratis at the Knowledge and Human Development Authority
+  hamdan: 0.85
+  people: true
+  tags:
+  - people
+  - school
+  - young
+clip:dw-kd-14:
+  arab_people: true
+  desc: Prince Hamdan meets young Emiratis at the Knowledge and Human Development Authority
+  hamdan: 0.85
+  people: true
+  tags:
+  - people
+  - school
+  - young
+clip:dw-fs-15:
+  arab_people: true
+  desc: Prince Hamdan visits a farmers' souq
+  hamdan: 0.85
+  people: true
+  tags:
+  - food
+  - market
+  - people
+clip:dw-tk-19:
+  arab_people: true
+  desc: Senior Emiratis at the Thukher club
+  hamdan: 0.0
+  people: true
+  tags:
+  - old
+  - people
+clip:dw-tk-20:
+  arab_people: true
+  desc: Prince Hamdan visits the Thukher senior citizens' club
+  hamdan: 0.85
+  people: true
+  tags:
+  - old
+  - people
+clip:dw-tk-18:
+  arab_people: true
+  desc: Prince Hamdan visits the Thukher senior citizens' club
+  hamdan: 0.85
+  people: true
+  tags:
+  - old
+  - people
+clip:dw-fj-6:
+  arab_people: true
+  desc: Prince Hamdan meets the Ferjan Dubai volunteers
+  hamdan: 0.85
+  people: true
+  tags:
+  - people
+  - young
+clip:dw-tk-17:
+  arab_people: true
+  desc: Senior Emiratis at the Thukher club
+  hamdan: 0.0
+  people: true
+  tags:
+  - old
+  - people
+clip:dw-kd-11:
+  arab_people: true
+  desc: Prince Hamdan meets young Emiratis at the Knowledge and Human Development Authority
+  hamdan: 0.85
+  people: true
+  tags:
+  - people
+  - school
+  - young
+clip:dw-tk-25:
+  arab_people: true
+  desc: Senior Emiratis at the Thukher club
+  hamdan: 0.0
+  people: true
+  tags:
+  - old
+  - people
+clip:dw-tk-13:
+  arab_people: true
+  desc: Senior Emiratis at the Thukher club
+  hamdan: 0.0
+  people: true
+  tags:
+  - old
+  - people
+clip:dw-fs-16:
+  arab_people: true
+  desc: Prince Hamdan visits a farmers' souq
+  hamdan: 0.85
+  people: true
+  tags:
+  - food
+  - market
+  - people
+clip:dw-tk-16:
+  arab_people: true
+  desc: Senior Emiratis at the Thukher club
+  hamdan: 0.0
+  people: true
+  tags:
+  - old
+  - people
+clip:dw-fs-7:
+  arab_people: true
+  desc: Prince Hamdan visits a farmers' souq
+  hamdan: 0.85
+  people: true
+  tags:
+  - food
+  - market
+  - people
+clip:dw-tk-9:
+  arab_people: true
+  desc: Senior Emiratis at the Thukher club
+  hamdan: 0.0
+  people: true
+  tags:
+  - old
+  - people
+clip:dw-fs-8:
+  arab_people: true
+  desc: Prince Hamdan visits a farmers' souq
+  hamdan: 0.85
+  people: true
+  tags:
+  - food
+  - market
+  - people
+clip:dw-kd-10:
+  arab_people: true
+  desc: Young people at the Knowledge and Human Development Authority
+  hamdan: 0.0
+  people: true
+  tags:
+  - people
+  - school
+  - young
+clip:dw-tk-14:
+  arab_people: true
+  desc: Prince Hamdan visits the Thukher senior citizens' club
+  hamdan: 0.85
+  people: true
+  tags:
+  - old
+  - people
+clip:dw-fj-1:
+  arab_people: true
+  desc: Young Emirati volunteers of Ferjan Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - people
+  - young
+clip:dw-kd-2:
+  arab_people: true
+  desc: Young people at the Knowledge and Human Development Authority
+  hamdan: 0.0
+  people: true
+  tags:
+  - people
+  - school
+  - young
+clip:dw-fj-2:
+  arab_people: true
+  desc: Young Emirati volunteers of Ferjan Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - people
+  - young
+clip:dw-fs-6:
+  arab_people: true
+  desc: 'A farmers'' souq in Dubai: local produce and farmers'
+  hamdan: 0.0
+  people: true
+  tags:
+  - food
+  - market
+  - people
+clip:dw-fj-4:
+  arab_people: true
+  desc: Prince Hamdan meets the Ferjan Dubai volunteers
+  hamdan: 0.85
+  people: true
+  tags:
+  - people
+  - young
+clip:dw-tk-24:
+  arab_people: true
+  desc: Prince Hamdan visits the Thukher senior citizens' club
+  hamdan: 0.85
+  people: true
+  tags:
+  - old
+  - people
+clip:dw-fs-17:
+  arab_people: true
+  desc: Prince Hamdan visits a farmers' souq
+  hamdan: 0.85
+  people: true
+  tags:
+  - food
+  - market
+  - people
+clip:dw-fj-5:
+  arab_people: true
+  desc: Young Emirati volunteers of Ferjan Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - people
+  - young
+sb-10915502:
+  arab_people: true
+  desc: 'Stock: a house key held up in a man''s hand, a smiling Middle Eastern couple behind it'
+  people: true
+  tags:
+  - home
+  - house
+  - wife
+sb-10947837:
+  arab_people: true
+  desc: 'Stock: a family around an iftar dinner table at home, seen from above'
+  people: true
+  tags:
+  - dinner
+  - family
+  - food
+  - home
+  - table
+sb-347758780:
+  arab_people: true
+  desc: 'Stock: a Muslim family with their daughter on a sofa, talking with a family counsellor'
+  people: true
+  tags:
+  - child
+  - daughter
+  - family
+  - sofa
+sb-346674059:
+  arab_people: true
+  desc: 'Stock: a Muslim family hugs in their kitchen, mother in a hijab, father and daughter'
+  people: true
+  tags:
+  - child
+  - daughter
+  - family
+  - father
+  - home
+  - kitchen
+  - mother
+sb-2501356:
+  arab_people: true
+  desc: 'Stock: a father kisses his newborn baby girl'
+  people: true
+  tags:
+  - baby
+  - child
+  - family
+  - father
+sb-354775973:
+  arab_people: null
+  desc: 'Stock: aerial of a Dubai neighbourhood of family villas and homes'
+  people: false
+  tags:
+  - aerial
+  - city
+  - home
+  - house
+  - villa
+sb-347759160:
+  arab_people: true
+  desc: 'Stock: a Muslim family with their young daughter on a sofa, a counsellor listens'
+  people: true
+  tags:
+  - child
+  - daughter
+  - family
+  - father
+  - mother
+  - sofa
+clip:dw-fs-1:
+  arab_people: true
+  desc: 'A farmers'' souq in Dubai: local produce and farmers'
+  hamdan: 0.0
+  people: true
+  tags:
+  - food
+  - market
+  - people
+clip:dw-wh-3:
+  arab_people: true
+  desc: A group wedding of young Emiratis organised by the Community Development Authority in Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - groom
+  - hall
+  - people
+  - wedding
+clip:dw-wg-1:
+  arab_people: true
+  desc: A group wedding of young Emiratis organised by the Community Development Authority in Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - groom
+  - hall
+  - people
+  - wedding
+clip:dw-wg-3:
+  arab_people: true
+  desc: A group wedding of young Emiratis organised by the Community Development Authority in Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - groom
+  - hall
+  - people
+  - wedding
+clip:dw-wg-10:
+  arab_people: true
+  desc: A group wedding of young Emiratis organised by the Community Development Authority in Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - groom
+  - hall
+  - people
+  - wedding
+clip:dw-wg-7:
+  arab_people: true
+  desc: A group wedding of young Emiratis organised by the Community Development Authority in Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - groom
+  - hall
+  - people
+  - wedding
+clip:dw-wh-1:
+  arab_people: true
+  desc: A group wedding of young Emiratis organised by the Community Development Authority in Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - groom
+  - hall
+  - people
+  - wedding
+clip:dw-wg-15:
+  arab_people: true
+  desc: A group wedding of young Emiratis organised by the Community Development Authority in Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - groom
+  - hall
+  - people
+  - wedding
+clip:dw-wg-8:
+  arab_people: true
+  desc: A group wedding of young Emiratis organised by the Community Development Authority in Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - groom
+  - hall
+  - people
+  - wedding
+clip:dw-wh-2:
+  arab_people: true
+  desc: A group wedding of young Emiratis organised by the Community Development Authority in Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - groom
+  - hall
+  - people
+  - wedding
+clip:dw-wg-12:
+  arab_people: true
+  desc: A group wedding of young Emiratis organised by the Community Development Authority in Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - groom
+  - hall
+  - people
+  - wedding
+clip:dw-wg-13:
+  arab_people: true
+  desc: A group wedding of young Emiratis organised by the Community Development Authority in Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - groom
+  - hall
+  - people
+  - wedding
+clip:dw-wg-9:
+  arab_people: true
+  desc: A group wedding of young Emiratis organised by the Community Development Authority in Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - groom
+  - hall
+  - people
+  - wedding
+clip:dw-wg-4:
+  arab_people: true
+  desc: A group wedding of young Emiratis organised by the Community Development Authority in Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - groom
+  - hall
+  - people
+  - wedding
+clip:dw-wg-11:
+  arab_people: true
+  desc: A group wedding of young Emiratis organised by the Community Development Authority in Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - groom
+  - hall
+  - people
+  - wedding
+clip:dw-wg-5:
+  arab_people: true
+  desc: A group wedding of young Emiratis organised by the Community Development Authority in Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - groom
+  - hall
+  - people
+  - wedding
+clip:dw-wg-6:
+  arab_people: true
+  desc: A group wedding of young Emiratis organised by the Community Development Authority in Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - groom
+  - hall
+  - people
+  - wedding
+clip:dw-wh-4:
+  arab_people: true
+  desc: A group wedding of young Emiratis organised by the Community Development Authority in Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - groom
+  - hall
+  - people
+  - wedding
+clip:dw-wg-14:
+  arab_people: true
+  desc: A group wedding of young Emiratis organised by the Community Development Authority in Dubai
+  hamdan: 0.0
+  people: true
+  tags:
+  - groom
+  - hall
+  - people
+  - wedding
+sb-354994437:
+  arab_people: null
+  desc: 'Stock: the mud-brick front of a traditional Emirati home in old Dubai'
+  people: false
+  tags:
+  - heritage
+  - home
+  - house

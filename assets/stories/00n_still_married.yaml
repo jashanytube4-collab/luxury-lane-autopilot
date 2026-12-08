@@ -1,0 +1,489 @@
+# Story 14 '99.6% still married' (keepbusy 2026-12-07, rule 53 world-hook topic): a family programme chaired by Dubai's
+# Built by work/s14/build.py - edit there, not here.
+id: still_married
+title: 99.6% Never Divorced. The Wedding Plan Behind Dubai's Crown Prince
+thumbnail:
+  text: 99.6% STILL MARRIED
+  tag: FAZZA
+  scene: clip:dw-bw-1@1.0
+mood: elegant
+commons: false
+footage: .
+ready: true
+stock_min: 0.1
+stock_min_reason: 'owner rule 53(d) 2026-12-05: mostly real footage, Storyblocks only at relevant places and fewer, never two stock clips back to back. Every chapter has real official films (Dubai Media
+  Office: Hamdan at a group wedding, citizens'' homes, the Housing Centre, a seniors'' club, a farmers'' souq; Sama Dubai + CDA: the Dubai Weddings halls and courses); stock only shows what no official
+  film has (rings, a newborn, fish traps, a desert camp).'
+description: Dubai Weddings, part of the Sheikha Hind bint Maktoum Family Programme named after the mother of Prince Hamdan, the Crown Prince of Dubai, has helped about 1,500 Emirati couples marry. A report
+  to the Higher Committee for Development and Citizens Affairs, chaired by Hamdan, puts its 'marriage continuity rate' at 99.6% - the committee's own figure; the method is not published and the programme
+  is young. Built from official videos of the Dubai Media Office, Sama Dubai and the Community Development Authority (credited below), and reports by Emarat Al Youm, Al Bayan, Gulf News and Khaleej Times.
+  The group-wedding footage shows a national group wedding in old Dubai, not the programme itself. Stock footage is for atmosphere only and does not show the people named.
+tags:
+- Sheikh Hamdan
+- Fazza
+- Crown Prince of Dubai
+- Prince Hamdan
+- Dubai Weddings
+- Sheikha Hind
+- Emirati wedding
+- divorce
+- marriage
+- Dubai
+- UAE family
+- group wedding
+sections:
+- beats:
+  - say: Around the world, marriages break every day. But one programme tied to Dubai's Crown Prince says almost none of its couples split. Ninety-nine point six percent are still married. Is that real?
+      What is the catch? Stay until the end.
+    show:
+    - clip:dw-bw-1
+    - clip:dw-kh-16
+    - clip:dw-kh-9
+    - clip:dw-kh-17
+    - clip:dw-cb-2
+    - clip:dw-kh-13
+    - clip:dw-kh-10
+    - clip:dw-kh-6
+    sfx: impact
+  - say: These are young Emirati grooms on the biggest day of their lives.
+    show:
+    - clip:dw-bw-3
+    - clip:dw-bo-8
+    sfx: whoosh
+  - say: And the man shaking their hands is Sheikh Hamdan, the Crown Prince of Dubai.
+    show:
+    - clip:dw-bw-6
+    - clip:dw-kh-8
+  - say: Fans know him as Fazza.
+    show:
+    - clip:dw-kh-11
+  - say: He came to this group wedding in old Dubai with his brother, Sheikh Maktoum, to greet the young grooms in person.
+    show:
+    - clip:dw-bo-9
+    - clip:dw-bo-1
+    - clip:dw-bo-5
+  - say: One handshake at a time.
+    show:
+    - clip:dw-bw-2
+    sfx: whoosh
+    fx: flash
+  - say: It is a different picture from the royal weddings people imagine. No fairy tale. Just young men in brown cloaks, a handshake, and a new life about to begin.
+    show:
+    - clip:dw-bo-10
+    - clip:dw-cd-7
+    - clip:dw-wh-2
+    - clip:dw-bo-12
+    - clip:dw-bo-3
+  - say: And it is personal for him. He did not have a quiet wedding himself. He married on the same occasion as two of his brothers, Maktoum and Ahmed.
+    show:
+    - clip:dw-bw-5
+    - clip:dw-wh-1
+    - clip:dw-bo-6
+    - clip:dw-wh-3
+  - say: One big joint celebration for the family.
+    show:
+    - clip:dw-bo-2
+    - clip:dw-bo-4
+    sfx: impact
+  - say: That wedding was not part of the programme in this story. But Hamdan chairs the committee that watches it closely.
+    show:
+    - clip:dw-bo-7
+    - clip:dw-cb-7
+    - clip:dw-cb-11
+  - say: So how do you build a marriage that lasts? Dubai thinks it has found a way. And part of the answer may surprise you.
+    show:
+    - clip:dw-wh-4
+    - sb-352598984
+    - clip:dw-cd-2
+    fx: flash
+  - say: If you like true stories like this, tap like now. It helps more people find them.
+    show:
+    - clip:dw-cd-6
+    - clip:dw-cb-5
+    - clip:dw-cb-1
+  - say: Recently, Hamdan sat down with one of the most important committees in Dubai.
+    show:
+    - clip:dw-cb-9
+    - clip:dw-cb-10
+    sfx: impact
+  - say: Its name is long. The Higher Committee for Development and Citizens Affairs.
+    show:
+    - clip:dw-kh-5
+    - clip:dw-bw-4
+  - say: Its job is simple to explain. It looks after the daily lives of Emirati families in Dubai.
+    show:
+    - clip:dw-kh-7
+    - clip:dw-cd-8
+    - sb-11113070
+  - say: Homes. Jobs. Neighbourhoods. And marriage.
+    show:
+    - clip:dw-kh-1
+    - clip:dw-cd-3
+    fx: flash
+  - say: Most people never hear about meetings like this. They happen behind closed doors, with long reports and longer tables.
+    show:
+    - clip:dw-cb-6
+    - clip:dw-kh-2
+    - clip:dw-cb-3
+    - clip:dw-cb-4
+    sfx: impact
+  - say: On the table that day was a report about a programme called Dubai Weddings.
+    show:
+    - sb-6235864
+  - say: It is part of a bigger family programme. And that programme carries a very personal name.
+    show:
+    - clip:dw-cd-1
+    - sb-10947837
+  - say: It is named after Sheikha Hind bint Maktoum. She is Hamdan's mother.
+    show:
+    - clip:dw-kh-14
+    - clip:dw-kh-4
+    sfx: whoosh
+  - say: So this is not just another government scheme. It carries the name of the Crown Prince's own mother.
+    show:
+    - clip:dw-cb-8
+    - clip:dw-cd-11
+    - clip:dw-kh-15
+  - say: And the numbers in that report were hard to believe.
+    show:
+    - clip:dw-kh-12
+    - clip:dw-cd-9
+    fx: flash
+- beats:
+  - say: Since it began, the programme has helped about fifteen hundred Emirati couples start a family.
+    show:
+    - sb-347759160
+    - clip:dw-sm-6
+  - say: Fifteen hundred weddings. Fifteen hundred new homes.
+    show:
+    - sb-354775973
+    sfx: whoosh
+  - say: By the latest count, four hundred and seventy two babies had been born into those families.
+    show:
+    - clip:dw-sn-56
+    - sb-2501356
+  - say: Think about that. Nearly five hundred children who might not be here without a wedding plan.
+    show:
+    - clip:dw-wg-7
+    - sb-346714911
+  - say: And the programme is growing fast.
+    show:
+    - clip:dw-sn-20
+  - say: When it began, it was one new idea among many. Now it is becoming the normal way to get married in Dubai.
+    show:
+    - clip:dw-sn-101
+    - clip:dw-sn-25
+    - clip:dw-wg-13
+  - say: Today, almost half of all Emirati weddings in Dubai go through it. Forty eight percent.
+    show:
+    - clip:dw-sm-18
+    - clip:dw-wg-10
+    sfx: impact
+    fx: flash
+  - say: Then came the number that made headlines.
+    show:
+    - clip:dw-wg-5
+  - say: The committee says its marriage continuity rate is ninety-nine point six percent.
+    show:
+    - clip:dw-wg-15
+    - clip:dw-sn-32
+    - sb-2859623
+  - say: Not ninety percent. Ninety-nine point six.
+    show:
+    - clip:dw-sm-26
+    - clip:dw-wg-12
+  - say: In plain words, almost every couple is still together.
+    show:
+    - clip:dw-sn-68
+    - clip:dw-sn-9
+    sfx: impact
+  - say: Out of about fifteen hundred families, that would leave only a handful who split.
+    show:
+    - clip:dw-sn-27
+    - clip:dw-sn-54
+  - say: So what does Dubai do for these couples that others do not?
+    show:
+    - clip:dw-sn-57
+    - clip:dw-sn-87
+  - say: It starts with the wedding itself.
+    show:
+    - sb-10964794
+    fx: flash
+  - say: In the Gulf, weddings can be huge. Hundreds of guests. Big halls. Big bills.
+    show:
+    - clip:dw-sn-60
+    - sb-352806685
+  - say: The programme's own film says the goal is to encourage marriage and ease that burden.
+    show:
+    - clip:dw-sn-95
+    - clip:dw-sn-16
+    sfx: whoosh
+  - say: So couples can hold their wedding in official halls. Al Barsha. Al Twar. Al Lisaili. And Hatta, in the mountains.
+    show:
+    - clip:dw-sn-61
+    - clip:dw-sm-15
+    - clip:dw-wg-9
+    - clip:dw-sn-37
+  - say: But the hall is the easy part.
+    show:
+    - sb-10523802
+  - say: Before the big day, couples are offered a course called Start It Right.
+    show:
+    - clip:dw-sm-53
+    - clip:dw-wg-1
+  - say: It prepares them for married life. Talking. Problems. Family.
+    show:
+    - sb-346674059
+    sfx: whoosh
+  - say: More than two and a half thousand people have taken it.
+    show:
+    - clip:dw-sn-5
+    - clip:dw-sm-50
+    fx: flash
+  - say: Then there is money. Hundreds of people have joined classes on planning a family budget.
+    show:
+    - sb-347365958
+    - clip:dw-sn-97
+  - say: There are workshops on how to build your first home.
+    show:
+    - sb-10915502
+  - say: And there is family counselling, for when things get hard.
+    show:
+    - clip:dw-sn-90
+    - sb-347758780
+  - say: Then comes the biggest question for any young couple. Where will we live?
+    show:
+    - clip:dw-hc-7
+    - clip:dw-hc-2
+    sfx: impact
+  - say: Couples get guidance on housing too. And housing is something Hamdan cares about personally.
+    show:
+    - clip:dw-hc-16
+    - clip:dw-hc-3
+    - clip:dw-hc-5
+  - say: He has walked through new homes built for Emirati families and visited the centre that handles their applications.
+    show:
+    - clip:dw-hc-12
+    - clip:dw-hc-9
+    - clip:dw-hc-8
+  - say: When he launched a plan for fifteen thousand eight hundred homes for citizens, he said the goal was not only houses.
+    show:
+    - clip:dw-hc-11
+    - clip:dw-sn-38
+    - clip:dw-hc-10
+    fx: flash
+  - say: He said it was about building a social system that ensures family stability.
+    show:
+    - clip:dw-hc-4
+    - clip:dw-sn-15
+    sfx: impact
+  - say: Family stability. Those two words explain this whole programme.
+    show:
+    - clip:dw-sn-2
+    - clip:dw-sm-20
+  - say: Even the application is simple. Couples apply on an app, right from their phone.
+    show:
+    - clip:dw-sm-12
+    - sb-347410062
+  - say: Have you ever seen a country teach couples how to stay married before they even say yes?
+    show:
+    - clip:dw-sn-59
+    - sb-354891141
+  - say: Now, here is the catch. And it matters.
+    show:
+    - clip:dw-hc-1
+    - clip:dw-sn-43
+    sfx: impact
+  - say: Ninety-nine point six percent is the committee's own figure.
+    show:
+    - clip:dw-sm-30
+    - clip:dw-wg-11
+    fx: flash
+  - say: They have not published how they measured it.
+    show:
+    - clip:dw-sn-12
+  - say: And the programme is still young. It is only a few seasons old.
+    show:
+    - clip:dw-sm-17
+    - clip:dw-sn-11
+  - say: Most of these couples have been married for a short time.
+    show:
+    - clip:dw-sn-42
+  - say: So it is too early to call it a miracle.
+    show:
+    - clip:dw-sn-21
+  - say: Even Dubai seems to know this. A follow-up initiative called Nuwat Dubai supports newlyweds for five years, with special attention to the first two.
+    show:
+    - clip:dw-hc-13
+    - clip:dw-wg-6
+    - clip:dw-sm-8
+    - clip:dw-sm-4
+    - clip:dw-sn-64
+    sfx: impact
+  - say: That tells you where the real test is.
+    show:
+    - clip:dw-sn-45
+  - say: But there is a bigger trend behind it.
+    show:
+    - clip:dw-sn-17
+  - say: In four years, the divorce rate among Emiratis in Dubai fell by about thirty five percent, according to an official study.
+    show:
+    - clip:dw-hc-6
+    - clip:dw-sn-29
+    - clip:dw-sn-66
+    fx: flash
+  - say: Marriages between Emiratis went up sharply in the same time.
+    show:
+    - sb-352609829
+    sfx: impact
+  - say: So something is changing. The question is how much of it this programme can claim.
+    show:
+    - clip:dw-wg-4
+    - clip:dw-sn-47
+  - say: Tell me in the comments. Do you trust a number like ninety-nine point six percent?
+    show:
+    - clip:dw-sn-77
+    - sb-354636279
+  - say: Now, back to that name. Sheikha Hind.
+    show:
+    - clip:dw-wg-3
+    - clip:dw-sn-49
+  - say: She is rarely seen on camera. Yet her name is on a programme that has touched thousands of families.
+    show:
+    - clip:dw-sm-21
+    - sb-347436114
+    sfx: impact
+  - say: The people who run it say her guidance shaped it.
+    show:
+    - clip:dw-wg-8
+    - clip:dw-hc-14
+    fx: flash
+  - say: And the families seem to agree. The family programme reports a happiness rate of ninety-nine point five percent among the people it helps.
+    show:
+    - clip:dw-sm-47
+    - clip:dw-wg-14
+    - clip:dw-sn-41
+    - clip:dw-sn-63
+  - say: Again, that is their own survey. But it is a striking number.
+    show:
+    - clip:dw-sm-13
+    - clip:dw-sn-58
+    sfx: whoosh
+- beats:
+  - say: But the wedding report was only one part of that meeting.
+    show:
+    - clip:dw-tk-17
+    - clip:dw-fj-1
+  - say: Hamdan also approved four new projects for Emirati families. Each one is small. Together, they say a lot.
+    show:
+    - clip:dw-kd-5
+    - clip:dw-kd-6
+    - clip:dw-kd-12
+  - say: The first is called Al Hakeem. It means the wise one.
+    show:
+    - clip:dw-tk-25
+    - clip:dw-tk-15
+  - say: Retired Emiratis can share their experience online and advise younger people.
+    show:
+    - clip:dw-tk-10
+    - sb-348571898
+    - clip:dw-kd-1
+    sfx: whoosh
+    fx: flash
+  - say: Decades of knowledge, not wasted at home.
+    show:
+    - clip:dw-fs-2
+    - clip:dw-tk-11
+  - say: The second is called Dubai Harvest.
+    show:
+    - clip:dw-fj-6
+  - say: About twenty one thousand square metres, split into nineteen plots for farmers and home producers.
+    show:
+    - clip:dw-fs-3
+    - clip:dw-fs-7
+    - clip:dw-fs-16
+  - say: Hamdan has walked these kinds of stalls before. He stops. He listens to the farmers.
+    show:
+    - clip:dw-fs-5
+    - clip:dw-fs-10
+    - clip:dw-fs-4
+    sfx: whoosh
+  - say: The third is a set of family camps. One in the desert.
+    show:
+    - sb-349264950
+    - clip:dw-fj-2
+  - say: One by the sea. One inside a traditional Emirati home.
+    show:
+    - clip:dw-tk-20
+    - sb-354994437
+  - say: And the fourth is for the fishermen. Their old meeting places, the majlis, will be upgraded.
+    show:
+    - clip:dw-tk-16
+    - clip:dw-fj-7
+    - clip:dw-fs-13
+    fx: flash
+  - say: Fishing itself, boats and all, will be treated as a traditional craft.
+    show:
+    - clip:dw-kd-9
+    - sb-7066943
+    sfx: whoosh
+  - say: The same report said the number of Emiratis working in Dubai's private sector grew by more than three hundred and fifty percent in four years.
+    show:
+    - clip:dw-kd-7
+    - clip:dw-fj-3
+    - clip:dw-kd-3
+  - say: Jobs, homes, and now marriages. It is all one plan.
+    show:
+    - sb-10491210
+  - say: So, is Dubai's ninety-nine point six percent real?
+    show:
+    - clip:dw-fj-4
+    - clip:dw-fs-15
+  - say: The honest answer is that it is too soon to know for sure.
+    show:
+    - clip:dw-fs-1
+    - clip:dw-tk-19
+    sfx: whoosh
+  - say: But the idea behind it is clear.
+    show:
+    - clip:dw-kd-14
+    fx: flash
+  - say: A wedding lasts one night. A marriage has to last a lifetime.
+    show:
+    - sb-1713718
+  - say: Dubai is trying to stay with its couples long after the party ends.
+    show:
+    - clip:dw-kd-11
+    - clip:dw-kd-8
+  - say: A hall. A course. A budget. A home. Someone to call when it gets hard.
+    show:
+    - clip:dw-tk-1
+    - sb-352775704
+    - clip:dw-kd-13
+  - say: And above it all, a programme in the name of the Crown Prince's mother.
+    show:
+    - clip:dw-fs-6
+    - clip:dw-kd-10
+    sfx: impact
+  - say: Maybe that is the real secret. Not the money. The attention.
+    show:
+    - clip:dw-fs-8
+    - clip:dw-tk-13
+  - say: Because a number in a report is easy to print. A family that is still together twenty years later is the real result.
+    show:
+    - clip:dw-tk-14
+    - clip:dw-tk-5
+    - clip:dw-tk-4
+    - clip:dw-fj-5
+  - say: If this programme still shows these numbers in ten years, the world will have to take notice.
+    show:
+    - clip:dw-fs-12
+    - clip:dw-tk-18
+    fx: flash
+  - say: Would you join a programme like this before your wedding? Write yes or no below, and subscribe for more true stories about Fazza.
+    show:
+    - clip:dw-tk-24
+    - clip:dw-fs-17
+    - clip:dw-kd-2
+    - clip:dw-fs-9
+    sfx: impact

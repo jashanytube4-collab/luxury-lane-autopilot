@@ -22192,7 +22192,7 @@
   "video_len": 108
  },
  "official film GUwZ4jFrDak official footage of sheikh hamdan": {
-  "last_short": "2026-12-06",
+  "last_short": "2026-12-09",
   "montage_used": 18,
   "remix_ranges": [
    [
@@ -22225,7 +22225,7 @@
    ]
   ],
   "remix_reset": "2026-12-02",
-  "shorts_made": 1,
+  "shorts_made": 2,
   "shot_ranges": [
    [
     35.199999999999996,
@@ -22242,6 +22242,18 @@
    [
     626.04,
     632.52
+   ],
+   [
+    42.42,
+    44.190000000000005
+   ],
+   [
+    145.3,
+    147.30999999999997
+   ],
+   [
+    684.58,
+    686.63
    ]
   ],
   "video_len": 706
@@ -23191,6 +23203,7 @@
   "last_short": "2026-12-06",
   "montage_exhausted": true,
   "montage_used": 12,
+  "no_hamdan": true,
   "remix_exhausted": true,
   "remix_ranges": [
    [
@@ -23238,6 +23251,7 @@
     56.43000000000001
    ]
   ],
+  "video_exhausted": true,
   "video_len": 61
  },
  "official film mIA1bDzd2xU dubai crown prince in india: modi meets hamdan, says ‘specia": {

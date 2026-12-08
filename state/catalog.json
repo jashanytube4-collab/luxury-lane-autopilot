@@ -21661,8 +21661,8 @@
   "video_len": 681
  },
  "official film 0NWonDkskvo \" \"": {
-  "last_short": "2026-12-06",
-  "montage_used": 14,
+  "last_short": "2026-12-09",
+  "montage_used": 15,
   "remix_ranges": [
    [
     4.971630536790862,
@@ -21679,6 +21679,10 @@
    [
     73.60000000000001,
     75.83999999999999
+   ],
+   [
+    34.72,
+    36.52
    ]
   ],
   "remix_reset": "2026-12-02",
@@ -22008,8 +22012,8 @@
   "video_len": 64
  },
  "official film C57H2NuvHzw official footage of sheikh hamdan": {
-  "last_short": "2026-12-07",
-  "montage_used": 16,
+  "last_short": "2026-12-09",
+  "montage_used": 17,
   "remix_ranges": [
    [
     63.88270475622452,
@@ -22030,6 +22034,10 @@
    [
     57.317016099373554,
     59.18268183263114
+   ],
+   [
+    103.33983675254136,
+    105.91767804910639
    ]
   ],
   "remix_reset": "2026-12-02",
@@ -22193,7 +22201,7 @@
  },
  "official film GUwZ4jFrDak official footage of sheikh hamdan": {
   "last_short": "2026-12-09",
-  "montage_used": 18,
+  "montage_used": 19,
   "remix_ranges": [
    [
     567.6045447408729,
@@ -22222,6 +22230,10 @@
    [
     359.8075664140626,
     361.65797889208585
+   ],
+   [
+    585.96,
+    587.76
    ]
   ],
   "remix_reset": "2026-12-02",
@@ -22421,7 +22433,7 @@
  },
  "official film MFmLhUDzoO4 uae honours indian captain smit machchhar for averting hijac": {
   "last_short": "2026-12-09",
-  "montage_used": 20,
+  "montage_used": 21,
   "remix_ranges": [
    [
     175.73223848378242,
@@ -22482,6 +22494,10 @@
    [
     107.55074783134125,
     109.85272605252247
+   ],
+   [
+    18.368923127601626,
+    20.911131395454625
    ]
   ],
   "shorts_made": 3,
@@ -23305,8 +23321,8 @@
   "video_len": 641
  },
  "official film qi3G9vWoOmM \" \"": {
-  "last_short": "2026-12-07",
-  "montage_used": 20,
+  "last_short": "2026-12-09",
+  "montage_used": 21,
   "remix_ranges": [
    [
     63.741311776100865,
@@ -23327,6 +23343,10 @@
    [
     53.84004137826777,
     56.43815798299909
+   ],
+   [
+    102.43726458739472,
+    104.81374105893414
    ]
   ],
   "remix_reset": "2026-12-02",
@@ -23603,8 +23623,9 @@
   "video_len": 41
  },
  "official film yUdnxULJOEU official footage of sheikh hamdan": {
-  "last_short": "2026-12-06",
-  "montage_used": 14,
+  "last_short": "2026-12-09",
+  "long_short": true,
+  "montage_used": 15,
   "remix_ranges": [
    [
     333.5983900965539,
@@ -23645,6 +23666,10 @@
    [
     128.67439427539247,
     130.8181739475475
+   ],
+   [
+    252.799732725832,
+    254.74740210603917
    ]
   ],
   "shorts_made": 1,

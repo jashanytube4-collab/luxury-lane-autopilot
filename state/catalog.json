@@ -22015,7 +22015,7 @@
  },
  "official film C57H2NuvHzw official footage of sheikh hamdan": {
   "last_short": "2026-12-09",
-  "montage_used": 17,
+  "montage_used": 18,
   "remix_ranges": [
    [
     63.88270475622452,
@@ -22064,6 +22064,10 @@
    [
     27.720000000000002,
     30.56
+   ],
+   [
+    120.4,
+    123.44
    ]
   ],
   "video_len": 143
@@ -22203,6 +22207,7 @@
  },
  "official film GUwZ4jFrDak official footage of sheikh hamdan": {
   "last_short": "2026-12-09",
+  "montage_exhausted": true,
   "montage_used": 19,
   "remix_ranges": [
    [
@@ -22435,7 +22440,7 @@
  },
  "official film MFmLhUDzoO4 uae honours indian captain smit machchhar for averting hijac": {
   "last_short": "2026-12-09",
-  "montage_used": 21,
+  "montage_used": 22,
   "remix_ranges": [
    [
     175.73223848378242,
@@ -22547,6 +22552,10 @@
    [
     179.56,
     191.58
+   ],
+   [
+    120.62,
+    125.62
    ]
   ],
   "video_len": 220
@@ -23005,8 +23014,8 @@
   "video_len": 172
  },
  "official film fGEM_-h_64w official footage of sheikh hamdan": {
-  "last_short": "2026-12-03",
-  "montage_used": 13,
+  "last_short": "2026-12-09",
+  "montage_used": 14,
   "remix_exhausted": true,
   "remix_ranges": [
    [
@@ -23039,6 +23048,10 @@
    [
     68.36,
     70.64
+   ],
+   [
+    91.68,
+    93.96
    ]
   ],
   "video_exhausted": true,
@@ -23300,8 +23313,8 @@
   "video_len": 279
  },
  "official film nyVZE1Gms4Y \"cricket royal meet: jay shah x sheikh hamdan x indian icons": {
-  "last_short": "2026-12-02",
-  "montage_used": 4,
+  "last_short": "2026-12-09",
+  "montage_used": 5,
   "remix_exhausted": true,
   "remix_ranges": [
    [
@@ -23314,6 +23327,12 @@
    ]
   ],
   "remix_reset": "2026-12-01",
+  "shot_ranges": [
+   [
+    22.37333333333333,
+    23.12666666666667
+   ]
+  ],
   "video_exhausted": true,
   "video_len": 35
  },
@@ -23324,7 +23343,7 @@
  },
  "official film qi3G9vWoOmM \" \"": {
   "last_short": "2026-12-09",
-  "montage_used": 21,
+  "montage_used": 22,
   "remix_ranges": [
    [
     63.741311776100865,
@@ -23385,6 +23404,10 @@
    [
     102.4,
     104.88
+   ],
+   [
+    34.36,
+    36.760000000000005
    ]
   ],
   "video_len": 201
@@ -23720,8 +23743,8 @@
   "video_len": 444
  },
  "official film yeorow1zzyk \" 2024\"": {
-  "last_short": "2026-12-03",
-  "montage_used": 11,
+  "last_short": "2026-12-09",
+  "montage_used": 12,
   "remix_exhausted": true,
   "remix_ranges": [
    [
@@ -23750,6 +23773,10 @@
    [
     23.62,
     26.21333333333333
+   ],
+   [
+    40.919999999999995,
+    44.44666666666667
    ]
   ],
   "video_exhausted": true,

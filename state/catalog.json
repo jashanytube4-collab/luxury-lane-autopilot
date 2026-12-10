@@ -3702,6 +3702,7 @@
  "hamdan bin mohammed attends dubai future week 2026": {
   "fails": 1,
   "last_short": "2026-11-20",
+  "long_short": true,
   "shorts_made": 1,
   "shot_ranges": [
    [
@@ -3766,10 +3767,11 @@
  "hamdan bin mohammed attends dubai majlis as government and business leaders align on next phase of growth": {
   "fails": 1,
   "last_short": "2026-12-04",
-  "no_video_until": "2026-12-10",
+  "no_video_until": "2026-12-13",
   "photo_short": true,
   "shorts_made": 1,
-  "shot_ranges": []
+  "shot_ranges": [],
+  "video_exhausted": true
  },
  "hamdan bin mohammed attends dubai metaverse assembly at the museum of the future": {
   "last_short": "2026-11-21",
@@ -13992,7 +13994,8 @@
   "shot_ranges": []
  },
  "hamdan bin mohammed reviews new metro train design rail inspection initiatives and blue line progress": {
-  "no_video_until": "2026-12-10",
+  "long_short": true,
+  "no_video_until": "2026-12-13",
   "video_exhausted": true
  },
  "hamdan bin mohammed reviews newly completed air taxi station near dubai international airport the first facility of its kind in the world": {

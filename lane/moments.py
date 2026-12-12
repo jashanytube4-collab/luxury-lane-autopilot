@@ -102,7 +102,8 @@ def news_title(event_title: str) -> str:
     return t if len(t) <= 72 else t[:70].rsplit(" ", 1)[0] + "…"
 
 
-def moment_title(event_title: str, recent: list[str], rng: random.Random, fresh_news: bool = False) -> str:
+def moment_title(event_title: str, recent: list[str], rng: random.Random, fresh_news: bool = False,
+                 descriptive_share: float = 0.0) -> str:
     """A poetic one-line title in the style of this channel's own best Shorts; not used in the last 4 days.
     For a fresh human moment from the news (last 3 days), the news headline itself: breaking-news Shorts of
     this channel (e.g. the flydubai pilot visit, 52K) outperform."""
@@ -110,6 +111,11 @@ def moment_title(event_title: str, recent: list[str], rng: random.Random, fresh_
         line = news_title(event_title)
         if line.lower() not in " ".join(r.lower() for r in recent[-60:]):
             return f"{line} {rng.choice(['🤍', '👑', '🇦🇪', '❤️'])} {rng.choice(SHORT_TAGS)}"[:100]
+    # E6 (2026-12-12): 'Prince Hamdan + real action' titles beat quote titles (avg ~6.6K vs ~5.8K, best 10K+)
+    if descriptive_share and event_title.isascii() and 15 <= len(event_title) and rng.random() < descriptive_share:
+        line = news_title(event_title).replace("Sheikh Hamdan", "Prince Hamdan", 1)
+        if line.startswith("Prince Hamdan") and line.lower() not in " ".join(r.lower() for r in recent[-60:]):
+            return f"{line} {rng.choice(['🤍', '👑', '🇦🇪', '❤️'])}"[:100]
     from .quotes import fan_lines
     pool = POETIC + [x for x in fan_lines() if len(x) <= 70]
     seen = " ".join(r.lower() for r in recent[-120:])

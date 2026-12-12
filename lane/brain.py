@@ -89,8 +89,16 @@ Write a {target:.0f}-second Short for Fazza's fans. The script must be {lo}-{hi}
 - mood: epic (grand), modern (sleek), arabian (heritage, desert, horses, poetry), elegant (warm, family, people).
 - description: two short sentences. tags: 8-12 search tags. emphasis: 2-5 words from the script.
 
-Hooks and titles used recently: do NOT reuse their wording or structure:
+{style_note}Hooks and titles used recently: do NOT reuse their wording or structure:
 {recent}"""
+
+QUESTION_NOTE = """STYLE TEST (curiosity question, like the fan hit "She's Leaving Sheikh Hamdan?!"): the title is a short
+question or tension line about a REAL, verifiable thing in this clip (e.g. "Why Did Prince Hamdan Stop Everything? 😳").
+It must start with "Prince Hamdan" / "Fazza" or contain it, max 60 characters. The script opens on the tension, then
+answers it with the TRUE facts of the moment. Never invent drama, a scandal, a quarrel or a departure; anything not
+confirmed is called a rumour or left out. The answer must satisfy the title.
+
+"""
 
 CHAPTER_PROMPT = """Write chapter {num} of a documentary for Fazza's fans. Episode theme: "{angle}".
 This chapter tells one real moment: "{title}" ({date}).
@@ -348,7 +356,8 @@ class Brain:
 
     # ---- Shorts -----------------------------------------------------------------------------------------
     def plan_short(self, items: list[dict], *, title: str, date: str, brief: str, article: str, target: float,
-                   recent: list[str], height_gt_width: bool, facts: list[str] | None = None) -> dict:
+                   recent: list[str], height_gt_width: bool, facts: list[str] | None = None,
+                   question: bool = False) -> dict:
         """items: [{"kind": "video", "start", "end", "b64", "focus"} | {"kind": "photo", "path", "b64", "focus"}],
         all already checked to show Prince Hamdan. One AI call writes and scores the Short."""
         if len(items) < 3:
@@ -360,6 +369,7 @@ class Brain:
         parts = [{"type": "text", "text": SHORT_PLAN.format(
             title=title, date=date, article=article[:1800] or brief or "(none)", labels=labels, target=target, lo=lo,
             hi=hi, facts="; ".join(facts or []) or "(none)",
+            style_note=QUESTION_NOTE if question else "",
             recent="\n".join(f"- {r}" for r in recent[-30:]) or "- (none yet)")}]
         for i, it in enumerate(items):
             parts += [{"type": "text", "text": f"Item {i + 1}:"}, _img(it["b64"])]

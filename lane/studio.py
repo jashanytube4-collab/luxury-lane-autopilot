@@ -212,7 +212,10 @@ class Studio:
             u["video_exhausted"] = True
             return None
         brief, text = self.article_text(ev)
-        plan = self.brain.plan_short(items, title=ev["title"], date=ev.get("date", ""), brief=brief, article=text,
+        question = random.Random(seed + 11).random() < float(cfg["short"].get("question_share", 0.0))
+        if question:
+            u["exp"] = "E8-question"   # logged in rocky/experiments.md; read 12-15
+        plan = self.brain.plan_short(items, question=question, title=ev["title"], date=ev.get("date", ""), brief=brief, article=text,
                                      target=random.Random(seed).uniform(cfg["short"]["min_seconds"] + 0.3, cfg["short"]["max_seconds"] - 1.2),
                                      recent=recent, height_gt_width=portrait, facts=self.facts(None, 3, rng))
         if not plan["suitable"]:
@@ -289,7 +292,8 @@ class Studio:
         script = self._voiceover(ev, rng, duration, self._wants_voice(rng))
         res = produce_moment(video, shots, self.cfg, work, out, seed, duration, caption, script, self.brain.shorten)
         fresh = (ev.get("date") or "")[:10] >= (datetime.now(timezone.utc).date() - timedelta(days=3)).isoformat()
-        title = moment_title(ev.get("title", ""), recent_titles, rng, fresh_news=fresh)
+        title = moment_title(ev.get("title", ""), recent_titles, rng, fresh_news=fresh,
+                             descriptive_share=float(self.cfg["short"].get("descriptive_title_share", 0.0)))
         plan = {"title": title, "description": moment_description(ev, rng), "tags": moment_tags(ev),
                 "hook_text": caption, "shots": shots}
         voiced = res.voice_engine != "none"

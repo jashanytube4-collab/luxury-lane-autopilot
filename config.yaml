@@ -56,6 +56,8 @@ short:
   moment_voice_share: 0.0            # of the "moment" Shorts, this share also gets a short TRUE voice-over (facts file / article only)
   fallback_voice_share: 1.0          # montage / re-cut fallback Shorts: always get a true voice-over (reused-content safety)
   long_share: 0.25                   # EXP-D 2026-12-07: share of narrated Shorts that are ~25-33 s stories (long_min/max_seconds); check 7 d vs 12-17 s
+  descriptive_title_share: 0.7       # E6 2026-12-12: moment Shorts use 'Prince Hamdan <real action>' titles instead of quotes (check 12-15)
+  question_share: 0.2                # E8 2026-12-12 (rule 53): curiosity-question narrated Shorts, true facts only (check 12-15)
   long_min_seconds: 25
   long_max_seconds: 33
   long_min_narration: 20

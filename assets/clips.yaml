@@ -26858,3 +26858,1557 @@ clips:
     crop: [0.0, 0.07, 0.93, 1.0]
     note: still married story, 3.8 s, scan cut (work/s14/scan.py), logos/captions cropped, by Rocky 2026-12-08
     credit: Community Development Authority Dubai (official YouTube channel)
+  fd-ib-1:
+    match: 'generations|something|children|handed'
+    ig: '18118098692100364'
+    parts:
+    - [4.08, 7.02]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-en-37:
+    match: 'generations|something|children|handed'
+    yt: FCH9FzE_vD8
+    parts:
+    - [119.98, 122.66]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 2.7 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-im-10:
+    match: 'generations|something|children|before'
+    ig: '18104892722039451'
+    parts:
+    - [28.4, 31.96]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-en-43:
+    match: 'generations|something|children|handed'
+    yt: FCH9FzE_vD8
+    parts:
+    - [152.58, 155.82]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.2 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-im-9:
+    match: 'generations|something|children|before'
+    ig: '18104892722039451'
+    parts:
+    - [25.48, 28.24]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-en-25:
+    match: 'generations|something|children|handed'
+    yt: FCH9FzE_vD8
+    parts:
+    - [80.06, 83.54]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.5 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-en-23:
+    match: 'falconer|father|sheikh|rider'
+    yt: FCH9FzE_vD8
+    parts:
+    - [73.42, 76.66]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.2 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-en-38:
+    match: 'falconer|father|sheikh|rider'
+    yt: FCH9FzE_vD8
+    parts:
+    - [122.82, 126.38]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.6 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-ia-1:
+    match: 'stands|beside|trough|camel'
+    ig: '18118098692100364'
+    parts:
+    - [2.05, 4.0]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-id-1:
+    match: 'videos|trough|stands|beside'
+    ig: '18118098692100364'
+    parts:
+    - [7.08, 10.32]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-id-2:
+    match: 'camels|drink|does|step'
+    ig: '18118098692100364'
+    parts:
+    - [10.48, 13.72]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-ir-3:
+    match: 'another|beside|video|right'
+    ig: '18106640728979406'
+    parts:
+    - [6.4, 9.64]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-en-27:
+    match: 'camels|robots|rides'
+    yt: FCH9FzE_vD8
+    parts:
+    - [86.14, 89.42]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.3 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-ir-1:
+    match: 'children|camels|stage|crowd'
+    ig: '18106640728979406'
+    parts:
+    - [0.08, 3.32]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-ir-4:
+    match: 'children|camels|stage|crowd'
+    ig: '18106640728979406'
+    parts:
+    - [9.8, 12.18]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-ir-2:
+    match: 'mohammed|caption|rashid|camel'
+    ig: '18106640728979406'
+    parts:
+    - [3.48, 6.24]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-en-3:
+    match: 'forgotten|never'
+    yt: FCH9FzE_vD8
+    parts:
+    - [7.62, 11.46]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.8 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-en-35:
+    match: 'mohammed|smallest|private|blurred'
+    yt: FCH9FzE_vD8
+    parts:
+    - [113.18, 116.42]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.2 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-im-25:
+    match: 'surprising|changed'
+    ig: '18104892722039451'
+    parts:
+    - [76.24, 79.8]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-iz-2:
+    match: 'children|showing|camels|father'
+    ig: '17855212056601377'
+    parts:
+    - [3.48, 6.72]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-im-1:
+    match: 'learned|desert|father|raised'
+    ig: '18104892722039451'
+    parts:
+    - [2.08, 4.48]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-en-28:
+    match: 'mohammed|eighteen|father|desert'
+    yt: FCH9FzE_vD8
+    parts:
+    - [89.58, 92.82]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.2 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-en-22:
+    match: 'endurance|mohammed|champion|hardest'
+    yt: FCH9FzE_vD8
+    parts:
+    - [70.74, 73.26]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 2.5 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-en-15:
+    match: 'everything|transport|families|desert'
+    yt: FCH9FzE_vD8
+    parts:
+    - [47.82, 51.34]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.5 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-iz-7:
+    match: 'everything|transport|families|desert'
+    ig: '17855212056601377'
+    parts:
+    - [20.48, 23.72]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-en-7:
+    match: 'another|posted|beside|right'
+    yt: FCH9FzE_vD8
+    parts:
+    - [22.26, 25.5]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.2 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-en-20:
+    match: 'outside|almost|nobody|brings'
+    yt: FCH9FzE_vD8
+    parts:
+    - [63.74, 67.18]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.4 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-en-42:
+    match: 'camels|robots|rides'
+    yt: FCH9FzE_vD8
+    parts:
+    - [135.18, 137.92]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 2.7 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-en-18:
+    match: 'control|driving|owners|remote'
+    yt: FCH9FzE_vD8
+    parts:
+    - [57.78, 60.18]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 2.4 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-en-19:
+    match: 'control|driving|owners|remote'
+    yt: FCH9FzE_vD8
+    parts:
+    - [60.34, 63.58]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.2 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-iz-4:
+    match: 'children|lesson|camel|track'
+    ig: '17855212056601377'
+    parts:
+    - [10.28, 13.52]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-en-36:
+    match: 'jockeys|camel|kilos|three'
+    yt: FCH9FzE_vD8
+    parts:
+    - [116.58, 119.82]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.2 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-if-1:
+    match: 'watching|trainer|shared|stands'
+    ig: '18175476631429974'
+    parts:
+    - [0.08, 3.32]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-if-2:
+    match: 'watching|trainer|falcon|beside'
+    ig: '18175476631429974'
+    parts:
+    - [3.48, 6.72]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-if-3:
+    match: 'caption|season|father|rashid'
+    ig: '18175476631429974'
+    parts:
+    - [6.88, 10.12]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-ig-1:
+    match: 'caption|season|father|rashid'
+    ig: '18175476631429974'
+    parts:
+    - [15.28, 18.52]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-en-30:
+    match: 'distance|minutes|seconds|yamamah'
+    yt: FCH9FzE_vD8
+    parts:
+    - [96.34, 99.58]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.2 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-if-4:
+    match: 'training|hunting|falcon|season'
+    ig: '18175476631429974'
+    parts:
+    - [10.28, 13.52]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-if-5:
+    match: 'training|hunting|falcon|season'
+    ig: '18175476631429974'
+    parts:
+    - [20.68, 24.14]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-en-5:
+    match: 'childhood|camping|humairi|ghamran'
+    yt: FCH9FzE_vD8
+    parts:
+    - [15.38, 18.62]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.2 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-en-11:
+    match: 'endurance|mohammed|champion|hardest'
+    yt: FCH9FzE_vD8
+    parts:
+    - [34.58, 37.82]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.2 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-im-14:
+    match: 'mohammed|smallest|blurred|private'
+    ig: '18104892722039451'
+    parts:
+    - [43.2, 46.76]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-en-4:
+    match: 'mohammed|question|remember|answer'
+    yt: FCH9FzE_vD8
+    parts:
+    - [11.62, 15.22]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.6 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-im-17:
+    match: 'endurance|mohammed|champion|hardest'
+    ig: '18104892722039451'
+    parts:
+    - [53.52, 56.24]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-en-1:
+    match: 'mohammed|eighteen|father|desert'
+    yt: FCH9FzE_vD8
+    parts:
+    - [0.58, 3.82]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.2 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-en-32:
+    match: 'childhood|camping|humairi|ghamran'
+    yt: FCH9FzE_vD8
+    parts:
+    - [103.14, 106.18]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.0 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-iz-1:
+    match: 'gazelles|animals|sudden|nights'
+    ig: '17855212056601377'
+    parts:
+    - [0.08, 3.32]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-iz-5:
+    match: 'gazelles|animals|nights|wolves'
+    ig: '17855212056601377'
+    parts:
+    - [13.68, 16.92]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-im-18:
+    match: 'younger|number|photos|shared'
+    ig: '18104892722039451'
+    parts:
+    - [56.4, 58.96]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-en-33:
+    match: 'learned|desert|father|raised'
+    yt: FCH9FzE_vD8
+    parts:
+    - [106.34, 109.58]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.2 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-iz-3:
+    match: 'manaseer|hunting|desert|father'
+    ig: '17855212056601377'
+    parts:
+    - [6.88, 10.12]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-en-39:
+    match: 'distance|minutes|seconds|yamamah'
+    yt: FCH9FzE_vD8
+    parts:
+    - [126.54, 128.78]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 2.2 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-en-29:
+    match: 'thing|same|sons'
+    yt: FCH9FzE_vD8
+    parts:
+    - [92.98, 96.18]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.2 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-iz-6:
+    match: 'classroom|teacher|desert|palace'
+    ig: '17855212056601377'
+    parts:
+    - [17.08, 20.32]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-en-13:
+    match: 'gazelles|animals|nights|wolves'
+    yt: FCH9FzE_vD8
+    parts:
+    - [41.02, 44.26]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.2 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-im-19:
+    match: 'endurance|mohammed|champion|hardest'
+    ig: '18104892722039451'
+    parts:
+    - [59.12, 62.36]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-en-9:
+    match: 'caption|season|father|rashid'
+    yt: FCH9FzE_vD8
+    parts:
+    - [28.5, 31.02]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 2.5 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-im-22:
+    match: 'thing|same|sons'
+    ig: '18104892722039451'
+    parts:
+    - [67.8, 70.44]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-im-3:
+    match: 'distance|minutes|yamamah|seconds'
+    ig: '18104892722039451'
+    parts:
+    - [7.56, 10.32]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-en-10:
+    match: 'outside|almost|nobody|brings'
+    yt: FCH9FzE_vD8
+    parts:
+    - [31.18, 34.42]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.2 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-im-16:
+    match: 'ghamran|humairi|camping|desert'
+    ig: '18104892722039451'
+    parts:
+    - [49.8, 53.36]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-im-24:
+    match: 'mohammed|question|remember|rashid'
+    ig: '18104892722039451'
+    parts:
+    - [73.44, 76.08]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-en-24:
+    match: 'camping|humairi|ghamran|desert'
+    yt: FCH9FzE_vD8
+    parts:
+    - [76.82, 79.9]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.1 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-en-21:
+    match: 'distance|minutes|seconds|yamamah'
+    yt: FCH9FzE_vD8
+    parts:
+    - [67.34, 70.58]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.2 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-en-14:
+    match: 'children|someone|raising|invent'
+    yt: FCH9FzE_vD8
+    parts:
+    - [44.42, 47.66]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.2 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-en-31:
+    match: 'endurance|mohammed|watching|father'
+    yt: FCH9FzE_vD8
+    parts:
+    - [99.74, 102.98]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.2 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-en-16:
+    match: 'stories|family|helps|find'
+    yt: FCH9FzE_vD8
+    parts:
+    - [51.5, 54.94]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.4 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-im-4:
+    match: 'younger|beside|number|shared'
+    ig: '18104892722039451'
+    parts:
+    - [10.48, 13.72]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-im-2:
+    match: 'younger|number|photos|shared'
+    ig: '18104892722039451'
+    parts:
+    - [4.64, 7.4]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-en-26:
+    match: 'something|thousands|question|families'
+    yt: FCH9FzE_vD8
+    parts:
+    - [83.7, 85.98]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 2.3 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-im-5:
+    match: 'younger|beside|number|shared'
+    ig: '18104892722039451'
+    parts:
+    - [13.88, 16.8]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-im-12:
+    match: 'memories|words|under|wrote'
+    ig: '18104892722039451'
+    parts:
+    - [35.68, 39.24]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-im-6:
+    match: 'memories|words|under|wrote'
+    ig: '18104892722039451'
+    parts:
+    - [16.96, 19.64]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-en-8:
+    match: 'mohammed|eighteen|father|desert'
+    yt: FCH9FzE_vD8
+    parts:
+    - [25.66, 28.34]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 2.7 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-en-17:
+    match: 'kilometres|endurance|hundred|checked'
+    yt: FCH9FzE_vD8
+    parts:
+    - [55.1, 57.62]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 2.5 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-en-34:
+    match: 'thousands|something|question|families'
+    yt: FCH9FzE_vD8
+    parts:
+    - [109.74, 113.02]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.3 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-im-20:
+    match: 'distance|minutes|seconds|yamamah'
+    ig: '18104892722039451'
+    parts:
+    - [62.52, 64.8]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-im-15:
+    match: 'manaseer|hunting|desert|father'
+    ig: '18104892722039451'
+    parts:
+    - [46.92, 49.64]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-im-23:
+    match: 'champion|proudest|called|became'
+    ig: '18104892722039451'
+    parts:
+    - [70.6, 73.28]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-en-44:
+    match: 'endurance|mohammed|watching|father'
+    yt: FCH9FzE_vD8
+    parts:
+    - [155.98, 159.72]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.7 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-en-12:
+    match: 'mohammed|question|remember|answer'
+    yt: FCH9FzE_vD8
+    parts:
+    - [37.98, 40.86]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 2.9 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-en-40:
+    match: 'endurance|watching|mohammed|father'
+    yt: FCH9FzE_vD8
+    parts:
+    - [128.94, 132.18]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.2 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fd-im-26:
+    match: 'something|thousands|question|families'
+    ig: '18104892722039451'
+    parts:
+    - [79.96, 83.7]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-im-13:
+    match: 'stories|family|helps|like'
+    ig: '18104892722039451'
+    parts:
+    - [39.4, 43.04]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-gc-32:
+    match: 'turned|camp'
+    yt: o-Nk673-jXg
+    parts:
+    - [132.24, 134.6]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 2.4 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Akhbar Al Emarat (official YouTube channel)
+  fd-gc-10:
+    match: 'ghamran|desert|called|after'
+    yt: o-Nk673-jXg
+    parts:
+    - [69.08, 71.64]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 2.6 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Akhbar Al Emarat (official YouTube channel)
+  fd-gc-25:
+    match: 'ghamran|called|desert|after'
+    yt: o-Nk673-jXg
+    parts:
+    - [111.84, 114.44]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 2.6 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Akhbar Al Emarat (official YouTube channel)
+  fd-gc-21:
+    match: 'laughing|pictures|bending|father'
+    yt: o-Nk673-jXg
+    parts:
+    - [100.44, 102.8]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 2.4 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Akhbar Al Emarat (official YouTube channel)
+  fd-ie-4:
+    match: 'patronage|together|fathers|desert'
+    ig: '18426448819098880'
+    parts:
+    - [10.28, 13.52]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-gc-4:
+    match: 'patronage|together|fathers|desert'
+    yt: o-Nk673-jXg
+    parts:
+    - [53.44, 56.32]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 2.9 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Akhbar Al Emarat (official YouTube channel)
+  fd-gc-2:
+    match: 'children|twelve|tents|years'
+    yt: o-Nk673-jXg
+    parts:
+    - [47.72, 50.6]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 2.9 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Akhbar Al Emarat (official YouTube channel)
+  fd-gc-19:
+    match: 'children|twelve|years|sleep'
+    yt: o-Nk673-jXg
+    parts:
+    - [94.88, 97.44]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 2.6 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Akhbar Al Emarat (official YouTube channel)
+  fd-gc-7:
+    match: 'children|twelve|tents|years'
+    yt: o-Nk673-jXg
+    parts:
+    - [61.64, 64.0]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 2.4 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Akhbar Al Emarat (official YouTube channel)
+  fd-gc-24:
+    match: 'children|twelve|tents|years'
+    yt: o-Nk673-jXg
+    parts:
+    - [108.36, 111.68]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 3.3 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Akhbar Al Emarat (official YouTube channel)
+  fd-gc-23:
+    match: 'falcons|first|hold|very'
+    yt: o-Nk673-jXg
+    parts:
+    - [105.52, 108.2]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 2.7 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Akhbar Al Emarat (official YouTube channel)
+  fd-gc-27:
+    match: 'falcons|first|hold|very'
+    yt: o-Nk673-jXg
+    parts:
+    - [117.32, 120.6]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 3.3 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Akhbar Al Emarat (official YouTube channel)
+  fd-ie-10:
+    match: 'footsteps|ancestors|families|invited'
+    ig: '18426448819098880'
+    parts:
+    - [30.68, 33.92]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-ie-8:
+    match: 'children|saying|again|past'
+    ig: '18426448819098880'
+    parts:
+    - [23.88, 27.12]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-gc-12:
+    match: 'experience|footsteps|character|ancestors'
+    yt: o-Nk673-jXg
+    parts:
+    - [74.36, 76.6]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 2.2 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Akhbar Al Emarat (official YouTube channel)
+  fd-gc-17:
+    match: 'laughing|pictures|bending|father'
+    yt: o-Nk673-jXg
+    parts:
+    - [89.0, 92.04]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 3.0 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Akhbar Al Emarat (official YouTube channel)
+  fd-gc-3:
+    match: 'laughing|pictures|bending|father'
+    yt: o-Nk673-jXg
+    parts:
+    - [50.76, 53.28]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 2.5 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Akhbar Al Emarat (official YouTube channel)
+  fd-gc-26:
+    match: 'laughing|pictures|bending|father'
+    yt: o-Nk673-jXg
+    parts:
+    - [114.6, 117.16]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 2.6 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Akhbar Al Emarat (official YouTube channel)
+  fd-gc-16:
+    match: 'phones|hands|feet|sand'
+    yt: o-Nk673-jXg
+    parts:
+    - [85.48, 88.84]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 3.4 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Akhbar Al Emarat (official YouTube channel)
+  fd-ie-2:
+    match: 'children|saying|again|tell'
+    ig: '18426448819098880'
+    parts:
+    - [3.48, 6.72]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-gc-13:
+    match: 'himself|alone|crown|camp'
+    yt: o-Nk673-jXg
+    parts:
+    - [76.76, 79.28]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 2.5 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Akhbar Al Emarat (official YouTube channel)
+  fd-ie-20:
+    match: 'generation|children|learning|desert'
+    ig: '18426448819098880'
+    parts:
+    - [64.68, 67.92]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-gc-29:
+    match: 'special|shaikha|brought|guests'
+    yt: o-Nk673-jXg
+    parts:
+    - [123.32, 126.36]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 3.0 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Akhbar Al Emarat (official YouTube channel)
+  fd-ie-14:
+    match: 'afterwards|attended|ghamran|shaikha'
+    ig: '18426448819098880'
+    parts:
+    - [44.28, 47.52]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-ie-12:
+    match: 'special|shaikha|brought|guests'
+    ig: '18426448819098880'
+    parts:
+    - [37.48, 40.72]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-ie-23:
+    match: 'practised|inherited|identity|values'
+    ig: '18426448819098880'
+    parts:
+    - [74.88, 78.12]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-gc-31:
+    match: 'practised|inherited|identity|values'
+    yt: o-Nk673-jXg
+    parts:
+    - [129.08, 132.08]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 3.0 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Akhbar Al Emarat (official YouTube channel)
+  fd-gc-8:
+    match: 'pictures|laughing|bending|across'
+    yt: o-Nk673-jXg
+    parts:
+    - [64.16, 66.48]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 2.3 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Akhbar Al Emarat (official YouTube channel)
+  fd-gc-22:
+    match: 'explains|story|whole|wrote'
+    yt: o-Nk673-jXg
+    parts:
+    - [102.96, 105.36]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 2.4 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Akhbar Al Emarat (official YouTube channel)
+  fd-ie-11:
+    match: 'grandfather|comments|father|teach'
+    ig: '18426448819098880'
+    parts:
+    - [34.08, 37.32]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-ie-3:
+    match: 'explains|story|wrote|whole'
+    ig: '18426448819098880'
+    parts:
+    - [6.88, 10.12]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-gc-11:
+    match: 'matters|falcon|field|camel'
+    yt: o-Nk673-jXg
+    parts:
+    - [71.8, 74.2]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 2.4 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Akhbar Al Emarat (official YouTube channel)
+  fd-gc-28:
+    match: 'matters|falcon|field|camel'
+    yt: o-Nk673-jXg
+    parts:
+    - [120.76, 123.16]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 2.4 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Akhbar Al Emarat (official YouTube channel)
+  fd-ie-13:
+    match: 'subscribe|stories|family|screen'
+    ig: '18426448819098880'
+    parts:
+    - [40.88, 44.12]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-io-3:
+    match: 'driverless|children|towers|clouds'
+    ig: '17898925506243062'
+    parts:
+    - [6.88, 10.12]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-iy-1:
+    match: 'driverless|children|trains|clouds'
+    ig: '18055330262554774'
+    parts:
+    - [0.08, 3.32]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-io-7:
+    match: 'afterwards|attended|ghamran|shaikha'
+    ig: '17898925506243062'
+    parts:
+    - [20.48, 23.72]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-gc-6:
+    match: 'question|answer|before|camel'
+    yt: o-Nk673-jXg
+    parts:
+    - [59.04, 61.48]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 2.4 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Akhbar Al Emarat (official YouTube channel)
+  fd-gc-5:
+    match: 'grandfather|teacher|little|desert'
+    yt: o-Nk673-jXg
+    parts:
+    - [56.48, 58.88]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 2.4 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Akhbar Al Emarat (official YouTube channel)
+  fd-ie-21:
+    match: 'ghamran|forgot|father|camped'
+    ig: '18426448819098880'
+    parts:
+    - [68.08, 71.32]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-gc-30:
+    match: 'matters|falcon|field|camel'
+    yt: o-Nk673-jXg
+    parts:
+    - [126.52, 128.92]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 2.4 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Akhbar Al Emarat (official YouTube channel)
+  fd-gc-20:
+    match: 'grandfather|comments|father|teach'
+    yt: o-Nk673-jXg
+    parts:
+    - [97.6, 100.28]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 2.7 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Akhbar Al Emarat (official YouTube channel)
+  fd-gc-14:
+    match: 'experience|footsteps|character|ancestors'
+    yt: o-Nk673-jXg
+    parts:
+    - [79.44, 81.96]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 2.5 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Akhbar Al Emarat (official YouTube channel)
+  fd-ie-17:
+    match: 'shaikha|special|brought|rashid'
+    ig: '18426448819098880'
+    parts:
+    - [54.48, 57.72]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-ip-3:
+    match: 'airplane|looking|window|towers'
+    ig: '18360319510080491'
+    parts:
+    - [6.88, 10.12]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-ie-26:
+    match: 'airplane|looking|towers|window'
+    ig: '18426448819098880'
+    parts:
+    - [85.08, 88.32]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-iy-2:
+    match: 'generation|children|learning|falcon'
+    ig: '18055330262554774'
+    parts:
+    - [3.48, 6.72]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-ip-4:
+    match: 'grandfather|words|these'
+    ig: '18360319510080491'
+    parts:
+    - [10.28, 13.52]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-gc-9:
+    match: 'palaces|enough|strong|lesson'
+    yt: o-Nk673-jXg
+    parts:
+    - [66.64, 68.92]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 2.3 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Akhbar Al Emarat (official YouTube channel)
+  fd-ie-28:
+    match: 'generation|children|learning|desert'
+    ig: '18426448819098880'
+    parts:
+    - [91.88, 95.12]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-gc-15:
+    match: 'grandfather|comments|father|teach'
+    yt: o-Nk673-jXg
+    parts:
+    - [82.12, 85.32]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 3.2 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Akhbar Al Emarat (official YouTube channel)
+  fd-ie-15:
+    match: 'question|answer|before|phone'
+    ig: '18426448819098880'
+    parts:
+    - [47.68, 50.92]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-ie-30:
+    match: 'subscribe|stories|family|screen'
+    ig: '18426448819098880'
+    parts:
+    - [98.68, 101.92]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08
+    credit: Sheikh Hamdan's Instagram (@faz3)
+  fd-en-340:
+    match: 'endurance|watching|mohammed|sheikh'
+    yt: FCH9FzE_vD8
+    parts:
+    - [128.94, 135.02]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 6.1 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+  fs-im-10:
+    match: 'generations|something|children|handed'
+    ig: '18104892722039451'
+    parts:
+    - [28.4, 31.96]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.8
+  fs-im-9:
+    match: 'generations|something|children|handed'
+    ig: '18104892722039451'
+    parts:
+    - [25.48, 28.24]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.8
+  fs-id-1:
+    match: 'beside|stands|trough|video'
+    ig: '18118098692100364'
+    parts:
+    - [7.08, 10.32]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.8
+  fs-id-2:
+    match: 'watches|camels|drink|close'
+    ig: '18118098692100364'
+    parts:
+    - [10.48, 13.72]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.8
+  fs-im-26:
+    match: 'classroom|teacher|desert|palace'
+    ig: '18104892722039451'
+    parts:
+    - [79.96, 83.7]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.8
+  fs-iz-2:
+    match: 'another|beside|video|right'
+    ig: '17855212056601377'
+    parts:
+    - [3.48, 6.72]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.75x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.75
+  fs-im-15:
+    match: 'proudest|champion|became|called'
+    ig: '18104892722039451'
+    parts:
+    - [46.92, 49.64]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.75x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.75
+  fs-im-1:
+    match: 'something|thousands|question|families'
+    ig: '18104892722039451'
+    parts:
+    - [2.08, 4.48]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.8
+  fs-en-7:
+    match: 'camels|emaar|fares|calls'
+    yt: FCH9FzE_vD8
+    parts:
+    - [22.26, 25.5]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.2 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+    speed: 0.8
+  fs-en-15:
+    match: 'everything|transport|families|desert'
+    yt: FCH9FzE_vD8
+    parts:
+    - [47.82, 51.34]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.5 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+    speed: 0.8
+  fs-im-13:
+    match: 'children|raising|someone|invent'
+    ig: '18104892722039451'
+    parts:
+    - [39.4, 43.04]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.75x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.75
+  fs-iz-7:
+    match: 'children|lesson|camel|track'
+    ig: '17855212056601377'
+    parts:
+    - [20.48, 23.72]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.8
+  fs-iz-4:
+    match: 'children|lesson|camel|track'
+    ig: '17855212056601377'
+    parts:
+    - [10.28, 13.52]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.75x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.75
+  fs-if-1:
+    match: 'watching|trainer|falcon|beside'
+    ig: '18175476631429974'
+    parts:
+    - [0.08, 3.32]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.8
+  fs-if-4:
+    match: 'training|hunting|falcon|season'
+    ig: '18175476631429974'
+    parts:
+    - [10.28, 13.52]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.8
+  fs-im-24:
+    match: 'kilometres|endurance|hundred|checked'
+    ig: '18104892722039451'
+    parts:
+    - [73.44, 76.08]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.8
+  fs-im-18:
+    match: 'younger|beside|number|shared'
+    ig: '18104892722039451'
+    parts:
+    - [56.4, 58.96]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.8
+  fs-iz-1:
+    match: 'gazelles|animals|nights|wolves'
+    ig: '17855212056601377'
+    parts:
+    - [0.08, 3.32]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.75x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.75
+  fs-iz-3:
+    match: 'manaseer|hunting|taking|father'
+    ig: '17855212056601377'
+    parts:
+    - [6.88, 10.12]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.75x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.75
+  fs-en-14:
+    match: 'childhood|camping|humairi|ghamran'
+    yt: FCH9FzE_vD8
+    parts:
+    - [44.42, 47.66]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 3.2 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+    speed: 0.8
+  fs-im-22:
+    match: 'thing|same|sons'
+    ig: '18104892722039451'
+    parts:
+    - [67.8, 70.44]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.8
+  fs-im-25:
+    match: 'mohammed|question|remember|answer'
+    ig: '18104892722039451'
+    parts:
+    - [76.24, 79.8]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.8
+  fs-im-16:
+    match: 'camping|humairi|ghamran|desert'
+    ig: '18104892722039451'
+    parts:
+    - [49.8, 53.36]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.8
+  fs-im-4:
+    match: 'younger|shared|beside|number'
+    ig: '18104892722039451'
+    parts:
+    - [10.48, 13.72]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.8
+  fs-im-2:
+    match: 'younger|beside|number|shared'
+    ig: '18104892722039451'
+    parts:
+    - [4.64, 7.4]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.8
+  fs-im-5:
+    match: 'younger|shared|beside|number'
+    ig: '18104892722039451'
+    parts:
+    - [13.88, 16.8]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.8
+  fs-im-12:
+    match: 'memories|never|words|under'
+    ig: '18104892722039451'
+    parts:
+    - [35.68, 39.24]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.75x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.75
+  fs-im-6:
+    match: 'memories|never|words|under'
+    ig: '18104892722039451'
+    parts:
+    - [16.96, 19.64]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.8
+  fs-im-17:
+    match: 'stories|family|helps|find'
+    ig: '18104892722039451'
+    parts:
+    - [53.52, 56.24]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.8
+  fs-im-3:
+    match: 'something|thousands|question|families'
+    ig: '18104892722039451'
+    parts:
+    - [7.56, 10.32]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.75x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.75
+  fs-im-23:
+    match: 'proudest|champion|became|called'
+    ig: '18104892722039451'
+    parts:
+    - [70.6, 73.28]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.8
+  fs-en-340:
+    match: 'endurance|mohammed|watching|father'
+    yt: FCH9FzE_vD8
+    parts:
+    - [128.94, 135.02]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: desert school story, 6.1 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Sheikh Mohammed bin Rashid's official YouTube channel (@HHSMohammedBinRashid)
+    speed: 0.8
+  fs-im-14:
+    match: 'children|raising|someone|invent'
+    ig: '18104892722039451'
+    parts:
+    - [43.2, 46.76]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.75x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.75
+  fs-gc-32:
+    match: 'turned|camp'
+    yt: o-Nk673-jXg
+    parts:
+    - [132.24, 134.6]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 2.4 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Akhbar Al Emarat (official YouTube channel)
+    speed: 0.8
+  fs-gc-19:
+    match: 'children|twelve|tents|years'
+    yt: o-Nk673-jXg
+    parts:
+    - [94.88, 97.44]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 2.6 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Akhbar Al Emarat (official YouTube channel)
+    speed: 0.8
+  fs-ie-10:
+    match: 'experience|footsteps|character|ancestors'
+    ig: '18426448819098880'
+    parts:
+    - [30.68, 33.92]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.8
+  fs-ie-17:
+    match: 'children|saying|again|tell'
+    ig: '18426448819098880'
+    parts:
+    - [54.48, 57.72]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.75x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.75
+  fs-ie-15:
+    match: 'question|answer|before|camel'
+    ig: '18426448819098880'
+    parts:
+    - [47.68, 50.92]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.75x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.75
+  fs-ie-8:
+    match: 'subscribe|stories|screen|family'
+    ig: '18426448819098880'
+    parts:
+    - [23.88, 27.12]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.75x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.75
+  fs-ie-14:
+    match: 'afterwards|attended|shaikha|ghamran'
+    ig: '18426448819098880'
+    parts:
+    - [44.28, 47.52]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.75x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.75
+  fs-ie-20:
+    match: 'himself|crown|alone|came'
+    ig: '18426448819098880'
+    parts:
+    - [64.68, 67.92]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.8
+  fs-gc-8:
+    match: 'palaces|desert|enough|memory'
+    yt: o-Nk673-jXg
+    parts:
+    - [64.16, 66.48]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 2.3 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Akhbar Al Emarat (official YouTube channel)
+    speed: 0.8
+  fs-ie-11:
+    match: 'children|saying|again|read'
+    ig: '18426448819098880'
+    parts:
+    - [34.08, 37.32]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.75x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.75
+  fs-gc-28:
+    match: 'matters|falcon|field|camel'
+    yt: o-Nk673-jXg
+    parts:
+    - [120.76, 123.16]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 2.4 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Akhbar Al Emarat (official YouTube channel)
+    speed: 0.8
+  fs-io-7:
+    match: 'surprising|changing|fastest|cities'
+    ig: '17898925506243062'
+    parts:
+    - [20.48, 23.72]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.75x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.75
+  fs-io-3:
+    match: 'driverless|children|trains|clouds'
+    ig: '17898925506243062'
+    parts:
+    - [6.88, 10.12]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.75x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.75
+  fs-ie-23:
+    match: 'grandfather|teacher|desert|taken'
+    ig: '18426448819098880'
+    parts:
+    - [74.88, 78.12]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.75x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.75
+  fs-ie-21:
+    match: 'himself|ghamran|father|forgot'
+    ig: '18426448819098880'
+    parts:
+    - [68.08, 71.32]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.8
+  fs-ie-13:
+    match: 'grandfather|words|these'
+    ig: '18426448819098880'
+    parts:
+    - [40.88, 44.12]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.8
+  fs-ie-12:
+    match: 'generation|learning|children|desert'
+    ig: '18426448819098880'
+    parts:
+    - [37.48, 40.72]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.75x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.75
+  fs-gc-20:
+    match: 'generation|learning|children|falcon'
+    yt: o-Nk673-jXg
+    parts:
+    - [97.6, 100.28]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 2.7 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Akhbar Al Emarat (official YouTube channel)
+    speed: 0.8
+  fs-ip-3:
+    match: 'airplane|looking|shared|window'
+    ig: '18360319510080491'
+    parts:
+    - [6.88, 10.12]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.75x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.75
+  fs-ie-26:
+    match: 'airplane|looking|window|towers'
+    ig: '18426448819098880'
+    parts:
+    - [85.08, 88.32]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.75x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.75
+  fs-ip-4:
+    match: 'grandfather|screen|words|these'
+    ig: '18360319510080491'
+    parts:
+    - [10.28, 13.52]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.75x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.75
+  fs-ie-3:
+    match: 'afterwards|attended|ghamran|shaikha'
+    ig: '18426448819098880'
+    parts:
+    - [6.88, 10.12]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.8
+  fs-ie-28:
+    match: 'afterwards|attended|ghamran|shaikha'
+    ig: '18426448819098880'
+    parts:
+    - [91.88, 95.12]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.75x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.75
+  fs-ie-30:
+    match: 'subscribe|stories|screen|family'
+    ig: '18426448819098880'
+    parts:
+    - [98.68, 101.92]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.8
+  fs-ia-1:
+    match: 'beside|stands|trough|video'
+    ig: '18118098692100364'
+    parts:
+    - [2.05, 4.0]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.9x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.9
+  fs-gc-25:
+    match: 'ghamran|desert|called|after'
+    yt: o-Nk673-jXg
+    parts:
+    - [111.84, 114.44]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 2.6 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Akhbar Al Emarat (official YouTube channel)
+    speed: 0.8
+  fs-gc-9:
+    match: 'palaces|desert|enough|memory'
+    yt: o-Nk673-jXg
+    parts:
+    - [66.64, 68.92]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 2.3 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08, slow motion 0.85x (low-motion shot)
+    credit: Akhbar Al Emarat (official YouTube channel)
+    speed: 0.85
+  fs-gc-13:
+    match: 'himself|crown|alone|came'
+    yt: o-Nk673-jXg
+    parts:
+    - [76.76, 79.28]
+    crop: [0.0, 0.13, 0.87, 1.0]
+    note: desert school story, 2.5 s, scan cut (work/s15/scan.py), logos/captions cropped, by Rocky 2026-12-08, slow motion 0.85x (low-motion shot)
+    credit: Akhbar Al Emarat (official YouTube channel)
+    speed: 0.85
+  fs-ir-2:
+    match: 'mohammed|caption|rashid|camel'
+    ig: '18106640728979406'
+    parts:
+    - [3.48, 6.24]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.8x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.8
+  fs-ir-1:
+    match: 'children|camels|stage|crowd'
+    ig: '18106640728979406'
+    parts:
+    - [0.08, 3.32]
+    note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.9x (low-motion shot)
+    credit: Sheikh Hamdan's Instagram (@faz3)
+    speed: 0.9

@@ -48,6 +48,8 @@ def cut(cid: str, spec: dict) -> Path:
         return out
     src = source(spec["yt"])
     vf = []
+    if spec.get("speed"):   # gentle slow motion (e.g. 0.8) - only for low-motion shots, where repeated frames stay invisible
+        vf.append(f"setpts=PTS/{float(spec['speed']):.3f}")
     if spec.get("crop"):
         x0, y0, x1, y1 = spec["crop"]
         vf.append(f"crop=trunc(iw*{x1 - x0:.4f}/2)*2:trunc(ih*{y1 - y0:.4f}/2)*2:iw*{x0:.4f}:ih*{y0:.4f}")

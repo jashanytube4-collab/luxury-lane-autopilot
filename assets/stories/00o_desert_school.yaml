@@ -1,0 +1,414 @@
+# Story 15 'A Camel Before a Phone' (keepbusy 2026-12-08, rule 53 Hamdan-heavy, fresh footage): how Dubai's Crown Prince hands
+# Built by work/s15/build.py - edit there, not here.
+id: desert_school
+title: 'A Camel Before a Phone: The Desert School of Dubai''s Crown Prince'
+thumbnail:
+  text: CAMEL BEFORE PHONE
+  tag: FAZZA
+  scene: clip:fd-ib-1@1.5
+mood: elegant
+commons: false
+footage: .
+ready: true
+stock_min: 0.1
+stock_min_reason: 'owner rule 53(d) 2026-12-05: mostly real footage, Storyblocks only at relevant places and fewer, never two stock clips back to back. Most shots are Sheikh Hamdan''s own Instagram videos
+  (camels, falcons, his old riding photos, his reciting) and two official films (Sheikh Mohammed bin Rashid: the endurance cup; Akhbar Al Emarat: Ghamran Camp); stock only shows what no official film has
+  (camel race aerials for the robot-jockey lines, a farm camel, falcons in flight, desert sunsets).'
+description: 'Why does Dubai''s Crown Prince, Sheikh Hamdan (Fazza), share videos of children with camels and falcons? A family way of teaching that goes back three generations: in his book My Story, Sheikh
+  Mohammed bin Rashid wrote that his father taught him the desert as a boy; Hamdan became the endurance world champion; and Ghamran Camp, a winter father-and-son camp in the Dubai desert under Hamdan''s
+  patronage, is named after the man he camped with as a child. Built from Sheikh Hamdan''s own Instagram videos (@faz3) and official films of Sheikh Mohammed bin Rashid''s channel and Akhbar Al Emarat (credited
+  below), with facts from Gulf News, The National, Khaleej Times and Al Bayan. The children in his videos are not identified beyond his own captions. Stock footage is for atmosphere only and does not show
+  the people named.'
+tags:
+- Sheikh Hamdan
+- Fazza
+- Crown Prince of Dubai
+- Prince Hamdan
+- Sheikh Mohammed bin Rashid
+- camel
+- falconry
+- Ghamran Camp
+- Emirati heritage
+- Dubai desert
+- endurance riding
+- UAE family
+sections:
+- beats:
+  - say: Many children today get a phone before they can even read. In the family of Dubai's Crown Prince, the children are also handed something much older. A camel. Why? The answer goes back three generations.
+      Stay until the end.
+    show:
+    - clip:fd-ib-1
+    - clip:fd-en-37
+    - clip:fs-im-10
+    - clip:pt-pf-25
+    - clip:fd-en-43
+    - clip:fs-im-9
+    - clip:fd-en-25
+    sfx: impact
+  - say: This is Sheikh Hamdan, the Crown Prince of Dubai. Fans call him Fazza. A rider, a falconer, a poet, and a father of four.
+    show:
+    - clip:fd-en-23
+    - clip:pt-pf-27
+    - clip:fd-en-38
+    - clip:pt-a1-78
+    sfx: whoosh
+  - say: In one video, he stands at a camel trough, a young boy beside him.
+    show:
+    - clip:fs-ia-1
+    - clip:fs-id-1
+  - say: The camels lean in to drink. The boy does not step back. He watches, up close.
+    show:
+    - clip:fs-id-2
+    - sb-354989788
+    sfx: whoosh
+    fx: flash
+  - say: In another video, two boys sit on one camel, a grown-up rider right beside them.
+    show:
+    - clip:fd-ir-3
+    - clip:fs-iz-2
+  - say: No crowd, no stage. Just children, camels and sand.
+    show:
+    - clip:fs-ir-1
+    - clip:fd-ir-4
+  - say: 'His caption: camel ride with Rashid and Mohammed, the names of his own two sons.'
+    show:
+    - clip:fs-ir-2
+    - sb-353016318
+    sfx: impact
+  - say: So why would a royal father, with a whole city to help run, spend his free hours showing children the ways of camels?
+    show:
+    - clip:pt-pb-13
+    - sb-354571885
+    - clip:pt-pb-45
+  - say: If you like true family stories like this, tap like now. It helps more people find them.
+    show:
+    - clip:fd-en-16
+    - clip:fs-im-17
+    fx: flash
+  - say: He calls his camels by name, like Emaar and Fares, and they come when he calls them.
+    show:
+    - sb-7066790
+    - clip:fs-en-7
+    sfx: whoosh
+  - say: 'For Gulf families, the camel was once everything: transport, milk, and a way across the desert.'
+    show:
+    - sb-354566860
+    - clip:fs-en-15
+  - say: Today, camel racing is still one of the biggest sports in the Emirates.
+    show:
+    - sb-11023554
+  - say: But then the sport of his ancestors changed, in one very surprising way.
+    show:
+    - clip:pt-a1-133
+    - clip:pt-a1-61
+    sfx: impact
+  - say: Once, light young boys rode as jockeys. Then the UAE banned it.
+    show:
+    - sb-7721934
+  - say: Who rides the camels now? Robots.
+    show:
+    - clip:fd-en-42
+    - clip:fd-en-27
+    fx: flash
+  - say: Tiny robot jockeys, only two or three kilos, sit on the camel's back.
+    show:
+    - clip:fd-en-36
+    - sb-11024273
+  - say: The owners steer them by remote control from cars driving next to the track.
+    show:
+    - clip:fd-en-18
+    - clip:fd-en-19
+    sfx: impact
+  - say: So when children ride a camel down that track, it is not a race. It is a lesson.
+    show:
+    - clip:fs-iz-4
+    - clip:fs-iz-7
+  - say: In his family, the camel is only the first teacher.
+    show:
+    - clip:pt-pb-22
+    - clip:pt-pb-38
+  - say: The second teacher has wings. The falcon.
+    show:
+    - sb-354326482
+  - say: Hamdan also shared a video from a wide green field. A falcon trainer stands on the grass. A small boy stands beside him, watching every move.
+    show:
+    - clip:ig-falcon-indoor-c
+    - sb-2401113
+    - clip:fs-if-1
+    - clip:fd-if-2
+    sfx: impact
+  - say: 'The caption said: Bu Rashid and Rashid, the start of the season. Bu Rashid means Rashid''s father. That is him.'
+    show:
+    - clip:fd-if-3
+    - clip:fd-ig-1
+    - clip:pt-a1-31
+    fx: flash
+  - say: The season means falcon season, when training and hunting begin again.
+    show:
+    - clip:fs-if-4
+    - clip:fd-if-5
+    sfx: impact
+  - say: Falconry is so old in the Gulf that UNESCO lists it as living heritage of the world, and the UAE helped put it there.
+    show:
+    - clip:ig-falcon-car-b
+    - sb-353710591
+  - say: Its most famous bird, the peregrine falcon, is the fastest animal on Earth. In a dive, it can go faster than three hundred kilometres an hour.
+    show:
+    - clip:ig-falcon-sunset-b
+    - sb-354132869
+  - say: 'A falcon can''t be forced. It chooses to return. The lesson of the falcon: patience, calm hands, respect.'
+    show:
+    - clip:ig-falcon-white-e
+    - sb-354989810
+    sfx: whoosh
+    fx: flash
+  - say: But he did not invent this way of raising children. Someone did it to him first.
+    show:
+    - clip:pt-a1-222
+    - clip:fs-im-14
+  - say: Remember the question from the start? The answer begins with his father, Sheikh Mohammed bin Rashid, the Ruler of Dubai.
+    show:
+    - clip:fd-en-4
+    - clip:fd-en-12
+    - clip:fs-im-25
+  - say: In his own book, My Story, Sheikh Mohammed wrote that before he turned eighteen, his father taught him how to live in the desert.
+    show:
+    - clip:fd-en-1
+    - clip:fd-en-28
+    - clip:fd-en-8
+    sfx: impact
+  - say: How to deal with its animals, gazelles and wolves. Its cold nights. Its sudden moods.
+    show:
+    - clip:fs-iz-1
+    - clip:fd-en-13
+    - clip:fd-iz-5
+  - say: And when he was only seven or eight, his father began taking him to a man of the desert, from the Manaseer tribe, to learn hunting.
+    show:
+    - sb-349264866
+    - clip:fs-iz-3
+    fx: flash
+  - say: There, he learned to train falcons, and to heal a hurt bird.
+    show:
+    - sb-353710604
+    sfx: whoosh
+  - say: No palace classroom. Just a boy, an old desert teacher, and the open sand.
+    show:
+    - clip:fd-iz-6
+    - clip:fs-im-26
+  - say: Sheikh Mohammed grew up to become a world champion rider in endurance, one of the hardest horse races there is.
+    show:
+    - clip:fd-im-19
+    - clip:pt-ph-26
+    - clip:fd-en-22
+  - say: And then he did the same thing with his own sons.
+    show:
+    - clip:fs-im-22
+    - clip:fd-en-29
+    sfx: impact
+  - say: Which brings us to Hamdan, and to a name almost nobody outside Dubai knows.
+    show:
+    - clip:pt-a1-217
+    - clip:fd-en-10
+    - clip:fd-en-20
+  - say: When Hamdan was a little boy, he went camping in the desert with a man called Ghamran Al Humairi.
+    show:
+    - clip:fs-im-16
+    - clip:fd-en-24
+    fx: flash
+  - say: He has never forgotten it.
+    show:
+    - clip:fd-en-3
+  - say: 'In his own words: in my childhood, I went on a camping trip with Ghamran Al Humairi, and its details are still alive in my memory.'
+    show:
+    - clip:fd-en-5
+    - clip:fd-en-32
+    - clip:fs-en-14
+    sfx: impact
+  - say: Hamdan has shared old photos from his younger years. A young rider in a race vest with a number on his chest. A horse beside him.
+    show:
+    - clip:fs-im-18
+    - clip:fd-im-4
+    - clip:fs-im-2
+    - clip:fd-im-5
+  - say: He wrote just four words under them. Some memories never fade.
+    show:
+    - clip:fs-im-12
+    - clip:fs-im-6
+    sfx: impact
+  - say: That boy kept riding.
+    show:
+    - clip:pt-ph-20
+    fx: flash
+  - say: In endurance racing, riders cover up to one hundred and sixty kilometres in a single day, across sand and hills, and every horse is checked by vets along the way.
+    show:
+    - clip:pt-ph-85
+    - clip:pt-ph-63
+    - clip:fd-en-17
+    - clip:pt-ph-5
+    - clip:fs-im-24
+  - say: In France, Hamdan rode that full distance on a mare called Yamamah. He led from the start to the finish line, in eight hours, eight minutes and twenty-eight seconds.
+    show:
+    - clip:pt-ph-54
+    - clip:fd-en-21
+    - clip:fd-im-20
+    - clip:pt-ph-57
+    - clip:fd-en-30
+    - clip:fd-en-39
+    sfx: whoosh
+  - say: He became the world champion. He called it the proudest day of his life.
+    show:
+    - clip:fs-im-23
+    - clip:fs-im-15
+  - say: Back home in Dubai, he also won his father's own endurance cup, and Sheikh Mohammed was there, watching his own son win.
+    show:
+    - clip:fd-en-31
+    - clip:fd-en-44
+    - clip:fs-en-340
+    sfx: whoosh
+    fx: flash
+  - say: The father who learned in the desert had raised a son who won in it.
+    show:
+    - clip:fd-en-33
+    - clip:pt-ph-84
+  - say: So what did he do with that memory of Ghamran? Something that would touch thousands of other families, and it holds the answer to our question.
+    show:
+    - clip:pt-pb-30
+    - clip:fs-im-1
+    - clip:fd-en-26
+    - clip:fs-im-3
+- beats:
+  - say: He turned it into a camp.
+    show:
+    - clip:fs-gc-32
+    sfx: impact
+  - say: It is called Ghamran Camp, after the man who took him into the desert.
+    show:
+    - clip:fd-gc-10
+    - clip:fs-gc-25
+  - say: It is a winter camp in the Dubai desert, under Hamdan's patronage, and it is made for fathers and their sons together.
+    show:
+    - clip:fd-ie-4
+    - sb-358164875
+    - clip:fd-gc-4
+  - say: Children from six to twelve years old come with their dads. They sleep in tents. They cook the old way. They plant trees in the sand.
+    show:
+    - clip:fd-gc-2
+    - clip:fs-gc-19
+    - clip:fd-gc-7
+    - clip:fd-gc-24
+    fx: flash
+  - say: And they hold falcons, some of them for the very first time.
+    show:
+    - clip:fd-gc-23
+    - clip:fd-gc-27
+    sfx: impact
+  - say: Hamdan invited families to join with a short message. Let's camp in the Dubai desert in the footsteps of our ancestors, and learn as they learned. An experience, he said, that builds character.
+    show:
+    - clip:fs-ie-10
+    - sb-353855776
+    - clip:fd-gc-12
+    - clip:pt-po-8
+    - clip:fd-gc-14
+  - say: Look at the faces in these pictures. A boy laughing as he runs across the sand. A father bending down to show his son how to dig.
+    show:
+    - clip:fd-gc-17
+    - clip:fd-gc-3
+    - clip:fd-gc-26
+    - clip:fd-gc-21
+    sfx: impact
+  - say: No phones in their hands. Just sand on their feet.
+    show:
+    - clip:fd-gc-16
+    - sb-2166786
+    fx: flash
+  - say: And then one day, the Crown Prince came to the camp himself. But he did not come alone.
+    show:
+    - clip:fs-ie-20
+    - clip:fs-gc-13
+  - say: He brought two special guests. His twins, Rashid and Shaikha.
+    show:
+    - clip:fd-ie-12
+    - clip:fd-gc-29
+    sfx: whoosh
+  - say: 'Afterwards he wrote: today I attended part of Ghamran Camp in the Dubai desert, with Rashid and Shaikha.'
+    show:
+    - clip:fs-ie-28
+    - clip:fs-ie-3
+  - say: And then, like the poet he is, he wrote the line that explains this whole story.
+    show:
+    - clip:fd-gc-22
+    - clip:pt-po-28
+  - say: 'His words: the identity that is lived is the identity that stays. And the values that are practised are the values that are inherited.'
+    show:
+    - clip:pt-po-55
+    - clip:fd-gc-31
+    - clip:pt-po-37
+    - clip:pt-po-19
+    sfx: impact
+  - say: Read that again. He is not saying tell your children about the past. He is saying let them live it.
+    show:
+    - clip:fd-ie-2
+    - clip:fs-ie-17
+    fx: flash
+  - say: That is why the camel ride matters. That is why the falcon field matters.
+    show:
+    - clip:fd-gc-30
+    - clip:fd-gc-11
+    - clip:fs-gc-28
+    sfx: impact
+  - say: For a man who runs one of the fastest changing cities on Earth, it is a surprising choice.
+    show:
+    - clip:fs-io-7
+    - sb-353304385
+  - say: Dubai has driverless trains and towers above the clouds. But on his days off, its Crown Prince takes his children back to the sand.
+    show:
+    - clip:fs-io-3
+    - sb-1319599
+    - clip:fd-iy-1
+  - say: So what is the answer to our question? Why a camel before a phone?
+    show:
+    - clip:fd-gc-6
+    - clip:fs-ie-15
+    sfx: whoosh
+  - say: Because in this family, every generation learns from the desert first.
+    show:
+    - sb-347313811
+    fx: flash
+  - say: A grandfather, taken to a desert teacher as a boy.
+    show:
+    - clip:fs-ie-23
+  - say: A father, Fazza himself, who camped with Ghamran, and never forgot it.
+    show:
+    - clip:fs-ie-21
+    - clip:pt-po-22
+  - say: 'And now a new generation. His own children: on a camel, in a falcon field, at a desert camp, learning from the same sand.'
+    show:
+    - clip:pt-po-98
+    - sb-347654429
+    - clip:fs-gc-20
+    sfx: whoosh
+  - say: Hamdan once shared a short film that says it all. A little boy at an airplane window, looking down at the towers of Dubai.
+    show:
+    - clip:pt-po-7
+    - clip:fd-ip-3
+    - clip:fs-ie-26
+  - say: And these words. This is what my grandfather did. So what did your grandfather do?
+    show:
+    - clip:fs-ie-13
+    - clip:fd-ip-4
+    sfx: whoosh
+    fx: flash
+  - say: Maybe that is the real lesson. Not money. Not palaces. A memory of the desert, strong enough to pass on.
+    show:
+    - clip:fs-gc-8
+    - sb-352361591
+    - clip:fs-gc-9
+  - say: 'Tell me in the comments: what did your father or grandfather teach you that you will pass on?'
+    show:
+    - clip:fd-gc-15
+    - clip:fd-ie-11
+  - say: For more true stories about Fazza and his family, subscribe, and watch the next video on your screen.
+    show:
+    - clip:fs-ie-30
+    - clip:fs-ie-8
+    sfx: impact

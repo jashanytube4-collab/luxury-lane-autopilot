@@ -83,6 +83,8 @@ def canon(w: str) -> str:
         return CANON[w]
     if w.endswith("s") and w[:-1] in CANON:
         return CANON[w[:-1]]
+    if w.endswith("ies") and len(w) > 5:          # families -> family, babies -> baby (was 'familie', never matched)
+        return canon(w[:-3] + "y")
     return w[:-1] if w.endswith("s") and len(w) > 4 else w
 
 
@@ -239,7 +241,7 @@ RULES = [
     (3, "opens on moving Hamdan, hook, Hamdan first", ["first 30 s", "[lint] photo", "open loop"], "'strongest hook' = open-loop question in sentence 1; Hamdan-first-in-comparisons not checked"),
     (4, "no charts/cards/pops, one CTA at end, Dubai Media Office logo", ["no self-made", "config", "CTA", "[lint] call-to-action"], "logo is burned in by the renderer; checked in the post-render watcher only"),
     (5, "facts true, rumours labelled, family never invented", ["money figure", "person mentioned"], "APPROX: truth cannot be checked by code; every money figure must sit next to a report/estimate/rumour label; facts were sourced at writing time"),
-    (6, "fresh script, 1320+ words, thumbnail", ["script not fresh", "words", "thumbnail", "[lint] script", "[lint] no thumbnail"], "thumbnail pixels are built/checked by the thumbnail step, not here"),
+    (6, "fresh script, 1320+ words, thumbnail", ["script not fresh", "[words]", "[thumbnail", "[lint] script", "[lint] no thumbnail"], "thumbnail pixels are built/checked by the thumbnail step, not here"),
     (7, "music Kevin MacLeod only, licences", ["music"], "APPROX: only assets/music (Kevin MacLeod) is ever used by the renderer; stock licences = Storyblocks vetted list"),
     (8, "preview to Telegram automatically, publish only on yes", [], "enforced by tools/render_watch.py + publish workflow (not part of the storyboard)"),
     (9, "non-Hamdan footage mostly Storyblocks", ["footage rule 9"], ""),
@@ -659,7 +661,7 @@ def run_gate(path: Path, use_voice: bool = True) -> tuple[list[str], list[str], 
         cred = str((CLIPS.get(tok[5:]) or {}).get("credit", "")) if tok.startswith("clip:") else ""
         if OTHER_STORY.search(cred) and not OTHER_STORY_TOPIC.search(" ".join(x["say"] for x in shots)):
             fails.append(f"[clip belongs to another story ({cred[:50]}), off-topic here] {ref(sh_)}")
-        if tg.get("not_hamdan") and not re.search(r"\b(president|mohamed bin zayed|sheikh mohamed)\b", sh_["say"], re.I):
+        if tg.get("not_hamdan") and not re.search(r"\b(president|mohamed bin zayed|sheikh moham?med|mohammed bin rashid)\b", sh_["say"], re.I):
             fails.append(f"[clip shows someone else ({tg.get('desc', '')[:60]}), the line is not about them] {ref(sh_)}")
         # faces: false = looked at by eye, only legs/silhouettes/tiny aerial figures, nobody's look can be judged
         if tok.startswith("sb-") and tg.get("people") and tg.get("arab_people") is not True and tg.get("faces") is not False:

@@ -206,7 +206,10 @@ class Hamdan:
 
     def _post(self, path: str, body: dict, referer: str = "/en/media-gallery"):
         if not self._warm:
-            self.s.get(BASE + referer, timeout=30)
+            try:   # run 48953267334: a redirect loop here escaped as TooManyRedirects and killed the whole autopilot
+                self.s.get(BASE + referer, timeout=30)
+            except requests.RequestException as e:
+                raise SourceError(f"hamdan.ae {referer} warm-up failed: {e}") from e
             self._warm = True
         hdr = {"Content-Type": "application/json", "Referer": BASE + referer, "Origin": BASE}
         last = None

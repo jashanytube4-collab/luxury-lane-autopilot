@@ -46,6 +46,24 @@ def pack_posts(pack: Path = PACK) -> list[tuple[datetime, Path]]:
     return sorted(out)
 
 
+PUBLIC_PER_DAY = 3   # owner 2026-12-13: 2-3 Luxury posts a day (the pack has 5): morning, midday, evening
+
+
+def per_day(posts: list[tuple[datetime, Path]], cap: int = PUBLIC_PER_DAY) -> list[tuple[datetime, Path]]:
+    """At most `cap` posts per day, spread over the day (first, middle, last of that day's pack posts)."""
+    days: dict = {}
+    for t, img in sorted(posts):
+        days.setdefault(t.date(), []).append((t, img))
+    out = []
+    for items in days.values():
+        if len(items) <= cap:
+            out += items
+            continue
+        idx = sorted({round(k * (len(items) - 1) / (cap - 1)) for k in range(cap)}) if cap > 1 else [0]
+        out += [items[k] for k in idx]
+    return sorted(out)
+
+
 def load_done() -> set[str]:
     try:
         return set(json.loads(DONE_FILE.read_text(encoding="utf-8")))
@@ -179,7 +197,7 @@ def main() -> None:
     done = load_done()
     now = datetime.now()
     window = lambda t: now + timedelta(minutes=30) < t < now + timedelta(days=args.days)  # noqa: E731
-    todo = [(t, img, False) for t, img in pack_posts() if img.name not in done and window(t)]
+    todo = [(t, img, False) for t, img in per_day(pack_posts()) if img.name not in done and window(t)]
     todo += [(t, img, True) for t, img in pack_posts(MEMBERS_PACK) if img.name not in done and window(t)]
     todo.sort()
     if args.test or args.dry:

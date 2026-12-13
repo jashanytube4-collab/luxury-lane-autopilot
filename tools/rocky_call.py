@@ -403,8 +403,9 @@ def _status_loop() -> None:
     global STATUS
     while True:
         try:
-            from tools.rocky_status import snapshot
-            STATUS = snapshot()
+            import importlib
+            import tools.rocky_status as rs
+            STATUS = importlib.reload(rs).snapshot()      # edits to the Status code go live without restarting the call server
         except Exception as e:  # noqa: BLE001
             STATUS = {"error": f"{type(e).__name__}: {e}"}
         time.sleep(30)

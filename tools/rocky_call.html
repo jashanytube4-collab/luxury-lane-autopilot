@@ -51,6 +51,28 @@
   .track { height:12px; } .fill { box-shadow:0 0 8px rgba(48,164,108,.35); }  .fill.ind { background:repeating-linear-gradient(45deg,#2f8f5f 0 12px,#30a46c 12px 24px); background-size:34px 34px; animation:slide 1s linear infinite; }
   @keyframes slide { to { background-position:34px 0; } }
   .fill { height:100%; background:var(--green); transition:width .6s; } .fill.fail { background:var(--red); } .fill.run { background:#4aa3ff; } .fill.ok { background:var(--green); }
+  .focus { background:linear-gradient(135deg,#2a2210,#1a1d24); border:1px solid #5a4510; border-radius:12px; padding:10px 12px; margin:4px 0 8px; }
+  .focus b { color:var(--gold); font-size:15px; } .focus div { font-size:13px; color:var(--text); margin-top:3px; }
+  .card { background:var(--card); border-radius:12px; padding:10px 12px; margin:8px 0; }
+  .card h4 { margin:0 0 6px; font-size:14px; color:var(--gold); display:flex; justify-content:space-between; }
+  .big { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; }
+  .big div { background:#12151b; border-radius:9px; padding:7px 4px; text-align:center; }
+  .big b { display:block; font-size:22px; } .big span { font-size:11px; color:var(--muted); }
+  .g { color:var(--green); } .r { color:var(--red); } .a { color:#e0a526; }
+  .chart { display:flex; align-items:flex-end; gap:4px; height:70px; margin-top:6px; position:relative; }
+  .chart .c { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:flex-end; height:100%; }
+  .chart .c i { width:100%; border-radius:4px 4px 0 0; background:#4aa3ff; min-height:2px; }
+  .chart .c i.low { background:var(--red); } .chart .c i.ok { background:var(--green); }
+  .chart .c em { font-size:9px; color:var(--muted); font-style:normal; margin-top:2px; white-space:nowrap; }
+  .goal { position:absolute; left:0; right:0; border-top:2px dashed #e0a526; }
+  .goal span { position:absolute; right:0; top:2px; font-size:10px; color:#e0a526; }
+  .ch { display:flex; align-items:center; gap:7px; margin:4px 0; font-size:13px; }
+  .ch .dot { width:9px; height:9px; border-radius:50%; flex:none; } .dot.green { background:var(--green); } .dot.amber { background:#e0a526; } .dot.red { background:var(--red); }
+  .ch .nm { width:118px; flex:none; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .ch .track { flex:1; margin:0; height:8px; }
+  .ex { display:flex; justify-content:space-between; font-size:13px; margin:4px 0; } .ex b { width:22px; text-align:center; }
+  .blk { font-size:13px; border-left:3px solid var(--red); padding:4px 8px; margin:4px 0; background:#1f1418; border-radius:6px; }
+  #more { width:100%; margin-top:10px; background:#1a1d24; color:var(--gold); border:1px solid #2b2f38; border-radius:10px; padding:9px; font-size:14px; }
 </style>
 </head>
 <body>
@@ -200,11 +222,47 @@ function barHtml(key, pct, state) {
   const from = lastPct[key] ?? 0; lastPct[key] = pct ?? 100;
   return `<div class="track"><div class="fill ${state} ${pct == null ? "ind" : ""}" data-to="${pct == null ? 100 : pct}" style="width:${pct == null ? 100 : from}%"></div></div>`;
 }
+let showMore = false;
+function afterDash() {
+  const m = $("more"); if (m) m.onclick = () => { showMore = !showMore; loadDash(); };
+  document.querySelectorAll("#dashBody .fill[data-to]").forEach(el => requestAnimationFrame(() => requestAnimationFrame(() => { el.style.width = el.dataset.to + "%"; })));
+}
+function tile(val, goal, label, good) {
+  return `<div><b class="${good ? "g" : "r"}">${esc(val)}<small style="font-size:12px;color:var(--muted)">${goal ? "/" + esc(goal) : ""}</small></b><span>${esc(label)}</span></div>`;
+}
+function boardHtml(b, d) {
+  if (!b || b.error) return `<p class="muted">${esc(b ? b.error : "Loading…")}</p>`;
+  const t = b.today;
+  let h = `<div class="focus"><b>🎯 ${esc(b.focus)}</b><div>${esc(b.target)}</div><div class="muted">Live ${esc(d.time)} Dubai</div></div>`;
+  h += `<div class="card"><h4><span>Luxury Lane today</span><span>${esc(t.d)}</span></h4><div class="big">` +
+       tile(t.shorts, t.shorts_goal, "Shorts", t.shorts >= 0.8 * t.shorts_goal) + tile(t.toon, t.toon_goal, "Animated", t.toon >= 5) +
+       tile(t.long ? "YES" : "NO", "", "Long video", t.long) + tile(t.posts, t.posts_goal, "Posts", t.posts >= 2) + `</div>`;
+  const mx = Math.max(t.shorts_goal, ...b.week.map(w => w.shorts));
+  h += `<div class="chart">${b.week.map(w => `<div class="c"><i class="${w.shorts >= 0.8 * t.shorts_goal ? "ok" : w.shorts < 10 ? "low" : ""}" style="height:${Math.max(3, 100 * w.shorts / mx)}%"></i><em>${esc(w.d.split(" ")[0])} ${w.shorts}${w.long ? "▶" : ""}</em></div>`).join("")}
+       <div class="goal" style="bottom:${100 * t.shorts_goal / mx}%"><span>goal ${t.shorts_goal}</span></div></div>
+       <div class="muted" style="margin-top:14px">Shorts per day, last 7 days · ▶ = long video out</div></div>`;
+  if (b.rev.length) {
+    const rm = Math.max(b.rev_goal, ...b.rev.map(r => r.rs)), last = b.rev[b.rev.length - 1].rs;
+    h += `<div class="card"><h4><span>Money per day (long videos)</span><span class="${last >= b.rev_goal ? "g" : "r"}">Rs${last} / Rs${b.rev_goal}</span></h4><div class="chart">${b.rev.map(r => `<div class="c"><i class="${r.rs >= b.rev_goal ? "ok" : ""}" style="height:${Math.max(3, 100 * r.rs / rm)}%"></i><em>${esc(r.d.slice(3))}</em></div>`).join("")}
+         <div class="goal" style="bottom:${100 * b.rev_goal / rm}%"><span>Rs${b.rev_goal} goal</span></div></div></div>`;
+  }
+  h += `<div class="card"><h4><span>16 channels (Project Correction)</span><span>${Math.round(b.channels.reduce((a, c) => a + c.pct, 0) / Math.max(1, b.channels.length))}%</span></h4>` +
+       b.channels.map(c => `<div class="ch"><span class="dot ${c.dot}"></span><span class="nm">${esc(c.name)}</span>${barHtml("ch" + c.name, c.pct, c.dot === "green" ? "ok" : c.dot === "amber" ? "run" : "fail")}<span style="width:32px;text-align:right">${c.pct}%</span></div>`).join("") + `</div>`;
+  if (b.experiments.length) h += `<div class="card"><h4><span>Experiments running</span><span>check</span></h4>` +
+       b.experiments.map(e => `<div class="ex"><span>${esc(e.name)}</span><span><b class="${e.trend === "up" ? "g" : e.trend === "down" ? "r" : "a"}">${e.trend === "up" ? "▲" : e.trend === "down" ? "▼" : "…"}</b>${esc(e.check)}</span></div>`).join("") + `</div>`;
+  if (b.blockers.length) h += `<div class="card"><h4><span>⛔ Needs you</span><span>${b.blockers.length}</span></h4>${b.blockers.map(x => `<div class="blk">${esc(x)}</div>`).join("")}</div>`;
+  return h;
+}
 async function loadDash() {
   try {
     const d = await (await fetch("status", {cache:"no-store"})).json();
     if (d.loading || d.error) { $("dashBody").innerHTML = "<p>" + esc(d.error || "Loading…") + "</p>"; return; }
-    let h = `<div class="muted">Live · ${esc(d.time)} Dubai · RAM free ${(d.ram_free_mb/1024).toFixed(1)} GB</div>`;
+    let h = "";
+    if (d.board) {     // older call server (no board yet): show the detailed view straight away
+      h = boardHtml(d.board, d) + `<button id="more">${showMore ? "▲ Hide details" : "▼ More details (jobs, projects, notes)"}</button>`;
+      if (!showMore) { $("dashBody").innerHTML = h; afterDash(); return; }
+    }
+    h += `<div class="muted" style="margin-top:10px">Live · ${esc(d.time)} Dubai · RAM free ${(d.ram_free_mb/1024).toFixed(1)} GB</div>`;
     h += `<h3>⚡ Working right now (${d.now.length})</h3>`;
     for (const t of d.now) h += `<div class="w ${cls(t.who)}"><span class="chip">${esc(t.who)}</span> ${esc(t.title)}<div class="track"><div class="fill ind run" style="width:100%"></div></div>${t.detail ? `<div class="muted">${esc(t.detail)}</div>` : ""}</div>`;
     const by = s => d.jobs.filter(j => j.state === s), nW = by("working").length;
@@ -220,7 +278,7 @@ async function loadDash() {
       h += "</div>";
     }
     if (d.helpers.length) h += `<div class="muted" style="margin-top:12px">Quiet helpers: ${esc(d.helpers.join(" · "))}</div>`;
-    $("dashBody").innerHTML = h;
+    $("dashBody").innerHTML = h; afterDash();
     document.querySelectorAll("#dashBody .fill[data-to]").forEach(el => requestAnimationFrame(() => requestAnimationFrame(() => { el.style.width = el.dataset.to + "%"; })));
     document.querySelectorAll("#dashBody [data-k]").forEach(el => el.onclick = () => { const k = el.dataset.k; open.has(k) ? open.delete(k) : open.add(k); loadDash(); });
     document.querySelectorAll("#dashBody .i").forEach(el => el.onclick = () => { const k = el.dataset.i; infoOpen.has(k) ? infoOpen.delete(k) : infoOpen.add(k); loadDash(); });

@@ -157,7 +157,7 @@ def bars() -> list[dict]:
         elif st.startswith("done"):
             out.append(bar("Luxury long tonight (robotaxi)", 80, f"checks done, final look + publish. {left}", "run"))
         else:
-            out.append(bar("Luxury long tonight (robotaxi)", 45, f"round {len(chains)} running. {left}", "run"))
+            out.append(bar("Luxury long tonight (robotaxi)", 45, f"round {Path(chains[-1]).stem.split('_')[-1] if chains else '?'} running. {left}", "run"))
     except Exception:  # noqa: BLE001
         pass
     # 2) Shorts of the latest planned day
@@ -459,6 +459,37 @@ def now_cards(workers: list[dict], proj_lux_note: str, claims: dict) -> list[dic
     return out
 
 
+def board(projs: list[dict]) -> dict:
+    """One-screen Status (owner 2026-12-13): numbers for bars/charts, no prose. Hand-kept parts come from
+    rocky/status_notes.json: 'focus', 'target', 'experiments' [{name, check, trend: up|down|?}], 'blockers' [text]."""
+    notes = _json(ROOT / "rocky" / "status_notes.json", {})
+    today = datetime.now(DUBAI).date()
+    days = []
+    for off in range(-6, 1):
+        d = today + timedelta(days=off)
+        sl = _day_slots(d)
+        t = _tally(sl) if sl else {"short_done": 0, "toon_done": 0, "long": False, "post_done": 0, "missed": 0}
+        days.append({"d": d.strftime("%a %d"), "shorts": t["short_done"], "toon": t["toon_done"], "long": bool(t["long"]),
+                     "posts": t["post_done"], "missed": t["missed"]})
+    rev = []
+    try:
+        import csv
+        rows = [r for r in csv.reader((ROOT / "rocky" / "metrics.csv").open(encoding="utf-8")) if r and re.match(r"\d{4}-", r[0])]
+        vals = sorted(float(r[2]) for r in rows[-30:] if float(r[2]) > 0)
+        med = vals[len(vals) // 2] if vals else 0
+        rows = [r for r in rows if 0 < float(r[2]) <= 3 * med]     # 0 = failed read, x3 = lifetime totals read by mistake
+        rev = [{"d": r[0][5:], "rs": round(float(r[2]) / 7)} for r in rows[-14:]]
+    except Exception:  # noqa: BLE001
+        pass
+    pc = next((p for p in projs if p["id"] == "pc"), {"items": []})
+    chans = [{"name": i["name"], "pct": i["pct"] or 0,
+              "dot": "green" if (i["pct"] or 0) >= 80 else "amber" if (i["pct"] or 0) >= 25 else "red"} for i in pc["items"]]
+    focus = notes.get("focus") or next((j["name"] for j in notes.get("jobs", []) if j["name"].startswith("FOCUS")), "")
+    return {"focus": focus.replace("FOCUS NOW: ", "").split(". ")[0][:110], "target": notes.get("target", "")[:120],
+            "today": dict(days[-1], shorts_goal=28, toon_goal="5-7", posts_goal=3), "week": days, "rev": rev, "rev_goal": 1500,
+            "channels": chans, "experiments": notes.get("experiments", [])[:5], "blockers": notes.get("blockers", [])[:3]}
+
+
 def snapshot() -> dict:
     free, total = free_ram_mb()
     procs = processes()
@@ -475,6 +506,10 @@ def snapshot() -> dict:
             jb["pct"] = lux_live["pct"]
             jb["eta"] = lux_live["note"]
     s["jobs"] = jobs
+    try:
+        s["board"] = board(s["projects"])
+    except Exception as e:  # noqa: BLE001
+        s["board"] = {"error": f"{type(e).__name__}: {e}"}
     return s
 
 

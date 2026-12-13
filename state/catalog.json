@@ -3235,6 +3235,7 @@
  },
  "hamdan bin mohammed attends annual meeting of global future leaders 2026 in dubai": {
   "long": "2026-10-30",
+  "long_short": true,
   "video_exhausted": true
  },
  "hamdan bin mohammed attends camel race at al marmoom": {
@@ -4566,9 +4567,9 @@
   "video_exhausted": true
  },
  "hamdan bin mohammed attends hct graduation": {
-  "last_short": "2026-12-13",
+  "last_short": "2026-12-09",
   "long": "2026-10-31",
-  "montage_used": 70,
+  "montage_used": 69,
   "remix_exhausted": true,
   "remix_ranges": [
    [
@@ -4742,10 +4743,6 @@
    [
     161.61333333333332,
     164.42666666666665
-   ],
-   [
-    173.36,
-    176.24
    ]
   ],
   "video_exhausted": true,
@@ -12213,8 +12210,8 @@
   "video_len": 279
  },
  "hamdan bin mohammed opens cityscape global 2018": {
-  "last_short": "2026-12-13",
-  "montage_used": 58,
+  "last_short": "2026-12-09",
+  "montage_used": 57,
   "remix_exhausted": true,
   "remix_ranges": [
    [
@@ -12396,10 +12393,6 @@
    [
     342.88,
     345.2
-   ],
-   [
-    56.239999999999995,
-    59.0
    ]
   ],
   "video_exhausted": true,
@@ -15402,7 +15395,7 @@
  },
  "hamdan bin mohammed visits 46th edition of gitex global 2026": {
   "long_short": true,
-  "toon": true,
+  "toon_fails": 2,
   "video_exhausted": true
  },
  "hamdan bin mohammed visits abu dhabi international hunting and equestrian exhibition 2026": {
@@ -22979,8 +22972,8 @@
   "video_len": 172
  },
  "official film fGEM_-h_64w official footage of sheikh hamdan": {
-  "last_short": "2026-12-13",
-  "montage_used": 15,
+  "last_short": "2026-12-09",
+  "montage_used": 14,
   "remix_exhausted": true,
   "remix_ranges": [
    [
@@ -23017,10 +23010,6 @@
    [
     91.68,
     93.96
-   ],
-   [
-    100.64,
-    103.96
    ]
   ],
   "video_exhausted": true,
@@ -23624,9 +23613,9 @@
   "video_len": 41
  },
  "official film yUdnxULJOEU official footage of sheikh hamdan": {
-  "last_short": "2026-12-13",
+  "last_short": "2026-12-12",
   "long_short": true,
-  "montage_used": 17,
+  "montage_used": 16,
   "remix_ranges": [
    [
     333.5983900965539,
@@ -23734,10 +23723,6 @@
    [
     406.92,
     410.44
-   ],
-   [
-    100.80000000000001,
-    105.28
    ]
   ],
   "video_exhausted": true,
@@ -24281,6 +24266,7 @@
  },
  "uae president offers condolences to emir of qatar on passing of sheikh hamad bin khalifa al thani": {
   "long": "2026-10-20",
+  "long_short": true,
   "video_exhausted": true
  },
  "uae president receives crown prince of dubai and first deputy ruler of dubai": {},

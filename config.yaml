@@ -62,6 +62,7 @@ short:
   long_share: 0.25                   # EXP-D 2026-12-07: share of narrated Shorts that are ~25-33 s stories (long_min/max_seconds); check 7 d vs 12-17 s
   descriptive_title_share: 0.7       # E6 2026-12-12: moment Shorts use 'Prince Hamdan <real action>' titles instead of quotes (check 12-15)
   question_share: 0.2                # E8 2026-12-12 (rule 53): curiosity-question narrated Shorts, true facts only (check 12-15)
+  montage_retitle_share: 0.5         # E10 2026-12-13: voiced montage/remix Shorts titled from their narration ('Prince Hamdan/Fazza + concrete') vs fan line; read upload+48h by title
   long_min_seconds: 25
   long_max_seconds: 33
   long_min_narration: 20

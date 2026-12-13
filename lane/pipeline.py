@@ -696,6 +696,15 @@ class Runner:
                     continue
                 log.info("Short title repeated a recent one (%s) -> new title: %s", p["title"][:60], fresh)
                 p["title"] = fresh
+            elif (key in (MONTAGE, REMIX) and p.get("script")
+                  and random.Random(seed + 7).random() < float(self.cfg["short"].get("montage_retitle_share", 0))):
+                # E10 2026-12-13: voiced montage Shorts get a concrete 'Prince Hamdan/Fazza + what the voice says'
+                # title instead of a fan line (E6 data: descriptive titles ~6.6K vs quote titles ~2.5K avg views).
+                # Read by title: montage/remix titles starting 'Prince Hamdan'/'Fazza' vs the rest.
+                fresh = self._fresh_title(p, tries=2)
+                if fresh:
+                    log.info("E10 montage title: %s (was %s)", fresh, p["title"][:60])
+                    p["title"] = fresh
             hashtags = " ".join(self.cfg["youtube"].get("base_hashtags", []))
             credit = credit_line(item["music"])
             made_by = "Narration and edit" if (not moment or item.get("voiced")) else "Edit"

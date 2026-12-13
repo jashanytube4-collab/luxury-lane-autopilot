@@ -16,7 +16,7 @@ source:
 
 schedule:
   timezone: Asia/Dubai
-  shorts_per_day: 31
+  shorts_per_day: 28
   first_post_between: ["06:00", "06:45"]   # first Short of the day lands randomly in this window (local time)
   gap_minutes: [38, 55]                    # random gap between Shorts (30 a day fill the whole 24 hours)
   one_per_hour: false                      # with 30 a day some hours get two; never closer than 38 minutes
@@ -47,7 +47,11 @@ short:
   max_seconds: 17
   min_narration_seconds: 8          # a narrated Short talks at least this long (owner rule); a shorter script is lengthened, never dropped
   fps: 30
-  cooldown_days: 1                   # 2026-12-13 owner: old clips OK, fast cuts, new angle each time (was 3)
+  toon_enabled: true                 # 2026-12-13 E9: animated cartoon Shorts (lane/toon.py), no footage needed
+  toon_share: 0.22                   # share of Short slots tried as animated first (falls back to footage Shorts)
+  toon_max_per_day: 7
+  toon_min_per_day: 5                # guaranteed animated Shorts per day (rule: 20-23 normal + 5-7 animated)
+  cooldown_days: 1                  # 2026-12-13 owner: old clips OK, fast cuts, new angle each time (was 3)
   moment_min_piece: 1.6              # moment Shorts: quick cuts of him from 2.5 s (older Shorts used the long moments)
   moment_max_pieces: 8               # at most 5 cuts per Short (always at least 12 s, only him)
   recycle_after_days: 7              # 2026-12-13 owner: reuse old footage in fresh voiced cuts (was 60; footage supply dead)

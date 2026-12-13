@@ -40,7 +40,9 @@ log = logging.getLogger("lane.pipeline")
 
 RUN_BUDGET_MIN = 320       # stop starting new videos after this many minutes (GitHub's job limit is 360)
 REMIX = "<remix>"           # pseudo event key: old footage re-cut into short new pieces (Studio.make_montage remix=True)
+TOON = "<toon>"                  # pseudo event key: animated cartoon Short (lane/toon.py), needs no footage
 MONTAGE = "<montage>"       # pseudo event key: the montage fallback after the real candidates (Studio.make_montage)
+TOON_CREDIT = "Original animation. Facts: official news of H.H. Sheikh Hamdan bin Mohammed (hamdan.ae)."
 SOURCE_CREDIT = "Footage and photos: official media of H.H. Sheikh Hamdan bin Mohammed (hamdan.ae)."
 
 
@@ -213,6 +215,20 @@ class Runner:
                     n += 1.0 if self.usage.get(k, {}).get("shorts_made", 0) >= 1 else 0.5
             return int(n)
 
+        if not self.state.cursors.get("photo_block_healed"):
+            # one-time repair (2026-12-13): photo stories were marked "he is not in it" when their photos simply
+            # could not be downloaded on GitHub. They are looked at again once their photos are in the library.
+            healed = 0
+            for k, ev in self.events.items():
+                u = self.usage.get(k)
+                if u and u.get("no_hamdan") and not ev.get("video") and len(ev.get("photos", [])) >= 3 \
+                        and not u.get("shorts_made"):
+                    u.pop("no_hamdan")
+                    healed += 1
+            self.state.cursors["photo_block_healed"] = today.isoformat()
+            if healed:
+                self.report.note(f"{healed} photo stories came back (they were dropped only because the website "
+                                 "refused the download)")
         base = int(sc.get("cooldown_days", 3))
         rest, have = base, supply(base)
         while have < need and rest > 1:
@@ -556,7 +572,24 @@ class Runner:
     def _recent_titles(self) -> list[str]:
         return self.state.cursors.get("recent_titles", [])[-300:]
 
+    def _toon_ok(self, plan: dict) -> bool:
+        from . import toon
+        tc = toon.settings(self.cfg)
+        return bool(tc["enabled"]) and TOON not in self._dry and self._toon_today(plan) < int(tc["max_per_day"])
+
     def fill_short(self, day, slot: dict, plan: dict) -> bool:
+        from . import toon
+        tc = toon.settings(self.cfg)
+        # daily quota (owner 2026-12-13: 20-23 normal + 5-7 animated): the chance rises as unfilled slots run out,
+        # so at least short.toon_min_per_day animated Shorts are made whenever stories exist
+        need = int(self.cfg["short"].get("toon_min_per_day", 0)) - self._toon_today(plan)
+        left = sum(1 for s in plan.get("slots", []) if s.get("status") == "open") or 1
+        p_toon = max(float(tc["share"]), min(1.0, need / left)) if need > 0 else float(tc["share"])
+        if self._toon_ok(plan) and random.random() < p_toon:
+            done = self._fill_short(day, slot, plan, False, toon_short=True)
+            if done is not None:
+                return done
+            self._dry.add(TOON)
         first = random.random() < min(0.4, float(self.cfg["short"].get("moment_share", 0.25)))   # >=60% narrated
         # a moment Short when possible; a narrated one only if no footage of him is left for a moment today
         for moment in ([True, False] if first else [False]):
@@ -566,19 +599,34 @@ class Runner:
             if done is not None:
                 return done
             self._dry.add(moment)
-        # last resort so a day never runs empty: old footage re-cut as short new pieces from many videos
-        done = self._fill_short(day, slot, plan, True, remix=True)
-        if done is not None:
-            return done
+        # old footage re-cut as short new pieces from many videos
+        if REMIX not in self._dry:
+            done = self._fill_short(day, slot, plan, True, remix=True)
+            if done is not None:
+                return done
+            self._dry.add(REMIX)         # one empty scan of the library per run is enough (it cost 3 min a slot)
+        # last resort so a day never runs empty (2026-12-13: 0 of 31 Shorts, footage dry): an animated Short needs
+        # no footage at all, only a true story (bank + official articles), up to short.toon_max_per_day a day
+        if self._toon_ok(plan):
+            done = self._fill_short(day, slot, plan, False, toon_short=True)
+            if done is not None:
+                return done
+            self._dry.add(TOON)
         self.report.problem("No usable material left for Shorts today")
         return False
 
+    @staticmethod
+    def _toon_today(plan: dict) -> int:
+        return sum(1 for s in (plan or {}).get("slots", []) if s.get("kind") == "toon")
+
     def _fill_short(self, day, slot: dict, plan: dict, moment: bool, members: bool = False,
-                    remix: bool = False) -> bool | None:
+                    remix: bool = False, toon_short: bool = False) -> bool | None:
         at = datetime.fromisoformat(slot["at"])
         tries, started = 0, time.time()
         keys = [] if remix else self.studio.short_candidates(self.events, self.usage, day.isoformat())[:12]
-        if remix:
+        if toon_short:
+            keys = [TOON, TOON]
+        elif remix:
             keys = [REMIX, REMIX]
         elif moment and self.cfg["short"].get("deep_cut") is not False:
             keys = keys + [MONTAGE]          # fallback when no single event can give a moment (see Studio.make_montage)
@@ -590,13 +638,16 @@ class Runner:
                 self.report.note("Run time budget reached; remaining slots are filled by the next run")
                 return False
             ev = self.events.get(key, {})
-            if moment and key not in (MONTAGE, REMIX) and not ev.get("video"):
+            if moment and key not in (MONTAGE, REMIX, TOON) and not ev.get("video"):
                 continue
             seed = random.randint(1, 10**9)
             tries += 1
             t0 = time.time()
             try:
-                if key in (MONTAGE, REMIX):
+                if key == TOON:
+                    item = self.studio.make_toon(self.events, self.usage, self.state.cursors, self._recent_titles(),
+                                                 seed, day.isoformat())
+                elif key in (MONTAGE, REMIX):
                     item = self.studio.make_montage(self.events, self.usage, self._recent_titles(), seed,
                                                     remix=key == REMIX)
                 elif moment:
@@ -606,8 +657,8 @@ class Runner:
             except AIUnavailable:
                 raise
             except Exception as e:  # noqa: BLE001 — one bad event never stops the day
-                if key in (MONTAGE, REMIX):
-                    self.report.note(f"Montage fallback failed: {str(e)[:150]}")
+                if key in (MONTAGE, REMIX, TOON):
+                    self.report.note(f"{'Animated' if key == TOON else 'Montage'} fallback failed: {str(e)[:150]}")
                     continue
                 u = self.usage.setdefault(key, {})
                 u["fails"] = u.get("fails", 0) + 1
@@ -629,7 +680,9 @@ class Runner:
             made_by = "Narration and edit" if (not moment or item.get("voiced")) else "Edit"
             if members:
                 p["description"] = f"🔒 Fazza Fam exclusive — for members of The Luxury Lane 💛\n\n{p['description']}"
-            desc = (f"{p['description']}\n\n{SOURCE_CREDIT}\n{made_by}: {self.cfg['channel']['name']}.\n"
+            source = TOON_CREDIT if key == TOON else SOURCE_CREDIT      # a cartoon shows no official footage
+            made_by = "Animation, narration and edit" if key == TOON else made_by
+            desc = (f"{p['description']}\n\n{source}\n{made_by}: {self.cfg['channel']['name']}.\n"
                     + (f"{credit}\n" if credit else "") + f"\n{hashtags}")
             try:
                 vid = self._upload(item["path"], title=p["title"], description=desc,
@@ -644,7 +697,11 @@ class Runner:
             if members and not self.args.dry_run:
                 self.state.cursors.setdefault("members_shorts", []).append(
                     {"id": vid, "day": day.isoformat(), "title": p["title"]})
-            u = self.usage.setdefault(key, {}) if key not in (MONTAGE, REMIX) else {}
+            u = self.usage.setdefault(key, {}) if key not in (MONTAGE, REMIX, TOON) else {}
+            if key == TOON and not self.args.dry_run:
+                self.state.cursors.setdefault("toon_used", {})[item["toon_id"]] = day.isoformat()
+                if item.get("event") and item["event"] in self.events:
+                    self.usage.setdefault(item["event"], {})["toon"] = True
             if not self.args.dry_run:
                 for k2, rngs in item.get("sources", {}).items():     # a montage: every source video remembers its range
                     u2 = self.usage.setdefault(k2, {})
@@ -662,8 +719,8 @@ class Runner:
                 titles = self.state.cursors.setdefault("recent_titles", [])
                 titles.append(p["title"])
                 del titles[:-300]
-            slot.update(status="scheduled", video_id=vid, title=p["title"], event=key if key not in (MONTAGE, REMIX) else "montage",
-                        kind=("narrated" if not moment else "remix" if key == REMIX else "montage" if key == MONTAGE else "moment"),
+            slot.update(status="scheduled", video_id=vid, title=p["title"], event=key if key not in (MONTAGE, REMIX, TOON) else "montage",
+                        kind=("toon" if key == TOON else "narrated" if not moment else "remix" if key == REMIX else "montage" if key == MONTAGE else "moment"),
                         voiced=bool(not moment or item.get("voiced")))
             self.state.save_day(day.isoformat(), plan)
             self.state.checkpoint(f"short {vid} for {slot['at']}")

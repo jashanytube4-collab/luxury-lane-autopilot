@@ -10245,6 +10245,9 @@
   "video_exhausted": true,
   "video_len": 15
  },
+ "hamdan bin mohammed meets with chairman of maersk": {
+  "toon_fails": 1
+ },
  "hamdan bin mohammed meets with chief ai officers of government entitie": {
   "post_photos": [
    1
@@ -17508,6 +17511,7 @@
  },
  "hamdan bin mohammed visits jebel ali shooting club at ja the resort in dubai": {
   "long_short": true,
+  "toon_fails": 1,
   "video_exhausted": true
  },
  "hamdan bin mohammed visits joint aviation command": {
@@ -24283,7 +24287,8 @@
   "last_short": "2026-12-07",
   "photo_short": true,
   "shorts_made": 1,
-  "shot_ranges": []
+  "shot_ranges": [],
+  "toon_fails": 2
  },
  "uae president attends graduation ceremony at zayed ii military college in al ain": {
   "long": "2026-11-02",

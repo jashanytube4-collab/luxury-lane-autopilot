@@ -2292,6 +2292,7 @@
   "last_short": "2026-10-07",
   "long": "2026-11-02",
   "montage_exhausted": true,
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -2299,6 +2300,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 77
  },
  "hamdan bin mohammed arrives in tashkent commencing official visit to uzbekistan": {
@@ -7545,6 +7547,7 @@
   "long": "2026-10-15",
   "montage_exhausted": true,
   "montage_used": 2,
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -7557,6 +7560,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 31
  },
  "hamdan bin mohammed meets with india s external affairs minister": {
@@ -7564,6 +7568,7 @@
   "long": "2026-10-14",
   "montage_exhausted": true,
   "montage_used": 2,
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -7576,6 +7581,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 38
  },
  "hamdan bin mohammed meets with india s minister of commerce and industry": {
@@ -15894,7 +15900,7 @@
   "video_exhausted": true
  },
  "mohammed bin rashid attends 29th dubai world cup": {
-  "last_short": "2026-11-27",
+  "last_short": "2026-12-15",
   "long": "2026-10-28",
   "montage_exhausted": true,
   "montage_used": 5,
@@ -15912,8 +15918,17 @@
    ]
   ],
   "remix_reset": "2026-11-24",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    14.553333333333333,
+    16.363333333333333
+   ],
+   [
+    75.48666666666666,
+    78.03
+   ]
+  ],
   "video_len": 85
  },
  "mohammed bin rashid attends al marmoum heritage festival closing races": {
@@ -17918,10 +17933,12 @@
  },
  "official film wSZx-cBwTn0 why the military is creating artificial reefs to protect u.s": {
   "montage_exhausted": true,
+  "no_hamdan": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 327
  },
  "official film wVmO5LbwaO0 take a ride with me! fasza's son rashid boldly walking a hor": {

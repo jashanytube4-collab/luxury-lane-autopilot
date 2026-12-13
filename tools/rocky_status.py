@@ -28,7 +28,7 @@ FRIENDLY = {
 
 def _read(p: Path, default=""):
     try:
-        return p.read_text(encoding="utf-8", errors="replace")
+        return p.read_text(encoding="utf-8-sig", errors="replace")
     except OSError:
         return default
 
@@ -273,7 +273,8 @@ def channel_items() -> list[dict]:
         checked = bool(st["test_video"])
         sent = k in sent_manual or k in sent_tg
         pct = n.get("pct", min(85, pre + 15 * rendered + 15 * checked + 10 * sent))   # honest estimate by Rocky; nothing is approved yet
-        steps = f"{'✓' if rendered else '·'}render {'✓' if checked else '·'}checked {'✓' if sent else '·'}sent to you ✗approved"
+        vids = [p.parts[-2] for p in sorted((ROOT / "factory" / "out" / k).glob("*/final.mp4"), key=lambda q: q.stat().st_mtime, reverse=True) if not p.parts[-2].startswith("_")][:3]
+        steps = "old renders (all rejected): " + (", ".join(vids) or "none")
         out.append(_item(ch["name"], pct, (n.get("note", "") + " — " if n.get("note") else "") + steps, eta=n.get("eta", "")))
     return out
 
@@ -356,6 +357,13 @@ def snapshot() -> dict:
     s["now"] = now_cards(s["workers"], lux.get("note", ""), s["claims"])
     s["helpers"] = sorted({w["what"] for w in s["workers"] if w["who"] == "Laptop"} - {c["title"] for c in s["now"]})
     s["queued"] = queued(s["issues"])
+    jobs = _json(ROOT / "rocky" / "status_notes.json", {}).get("jobs", [])
+    lux_live = next((i for p in s["projects"] if p["id"] == "lux" for i in p["items"] if i["name"].startswith("Tonight")), None)
+    for jb in jobs:
+        if jb["name"].startswith("Tonight") and lux_live:
+            jb["pct"] = lux_live["pct"]
+            jb["eta"] = lux_live["note"]
+    s["jobs"] = jobs
     return s
 
 
@@ -368,5 +376,7 @@ def _snapshot(free, total, procs) -> dict:
 
 if __name__ == "__main__":
     print(json.dumps(snapshot(), indent=1, ensure_ascii=False)[:6000])
+
+
 
 

@@ -41,6 +41,7 @@
   .w.cl { border-color:#d4a017; } .w.gp { border-color:#10a37f; } .w.lp { border-color:#5b8def; } .w.iss { border-color:var(--red); }
   .bar { margin:9px 0; } .bt { display:flex; justify-content:space-between; font-size:14px; }
   .track { height:14px; background:#262a33; border-radius:7px; overflow:hidden; margin:3px 0; }
+  .job { border-left-color:#4aa3ff; margin:7px 0; } .job.blocked { border-color:var(--red); } .job.waiting { border-color:#888; }
   .proj { background:var(--card); border-radius:12px; padding:10px 12px; margin:10px 0; }
   .ph { display:flex; justify-content:space-between; font-size:16px; } .ph span { color:var(--gold); font-weight:700; }
   .it { margin:8px 0 2px; padding-left:8px; border-left:2px solid #2b2f38; font-size:13px; }
@@ -206,6 +207,10 @@ async function loadDash() {
     let h = `<div class="muted">Live · ${esc(d.time)} Dubai · RAM free ${(d.ram_free_mb/1024).toFixed(1)} GB</div>`;
     h += `<h3>⚡ Working right now (${d.now.length})</h3>`;
     for (const t of d.now) h += `<div class="w ${cls(t.who)}"><span class="chip">${esc(t.who)}</span> ${esc(t.title)}<div class="track"><div class="fill ind run" style="width:100%"></div></div>${t.detail ? `<div class="muted">${esc(t.detail)}</div>` : ""}</div>`;
+    const by = s => d.jobs.filter(j => j.state === s), nW = by("working").length;
+    h += `<h3>🎯 Useful jobs: ${nW} running · ${by("waiting").length} waiting for results · ${by("blocked").length} blocked</h3>`;
+    const badge = {working:"▶ running", waiting:"⏳ waiting", blocked:"⛔ needs you", queued:"… queued"};
+    d.jobs.forEach((j, n) => { h += `<div class="it job ${j.state}"><div class="bt"><span><span class="chip">${esc(j.who)}</span> ${esc(j.name)}</span><span>${j.pct == null ? "" : j.pct + "%"}</span></div>${j.pct == null ? "" : barHtml("job" + n, j.pct, j.state === "blocked" ? "fail" : j.state === "working" ? "ok" : "run")}<div class="muted">${badge[j.state] || j.state} · ⏱ ${esc(j.eta)}</div></div>`; });
     for (const p of d.projects) {
       const pc = Math.round(p.pct);
       h += `<div class="proj"><div class="ph" data-k="${p.id}"><b>${esc(p.title)}</b><span>${pc}%</span></div>${barHtml(p.id, pc, pc >= 80 ? "ok" : pc >= 35 ? "run" : "fail")}
@@ -214,7 +219,6 @@ async function loadDash() {
       if (open.has(p.id)) for (const it of p.items) h += `<div class="it"><div class="bt"><span>${esc(it.name)}</span><span>${it.pct == null ? "…" : it.pct + "%"}</span></div>${barHtml(p.id + it.name, it.pct, it.state)}<div class="muted">${esc(it.note)}${it.eta ? " · ⏱ " + esc(it.eta) : ""}</div></div>`;
       h += "</div>";
     }
-    if (d.issues.length) h += "<h3>⚠ Needs attention</h3>" + d.issues.map(i => `<div class="w iss">${esc(i.evidence)}</div>`).join("");
     if (d.helpers.length) h += `<div class="muted" style="margin-top:12px">Quiet helpers: ${esc(d.helpers.join(" · "))}</div>`;
     $("dashBody").innerHTML = h;
     document.querySelectorAll("#dashBody .fill[data-to]").forEach(el => requestAnimationFrame(() => requestAnimationFrame(() => { el.style.width = el.dataset.to + "%"; })));
@@ -240,4 +244,5 @@ $("end").onclick = () => {
 </script>
 </body>
 </html>
+
 

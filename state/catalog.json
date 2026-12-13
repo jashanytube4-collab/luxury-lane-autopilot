@@ -2530,6 +2530,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 65
  },
  "hamdan bin mohammed attends closing ceremony of 3rd dubai future accelerators program": {
@@ -3448,6 +3449,7 @@
     51.63
    ]
   ],
+  "video_exhausted": true,
   "video_len": 61
  },
  "hamdan bin mohammed attends graduation ceremony of 34th joint command and staff course": {
@@ -3890,6 +3892,7 @@
     45.03000000000001
    ]
   ],
+  "video_exhausted": true,
   "video_len": 55
  },
  "hamdan bin mohammed attends opening of 49th world economic forum": {
@@ -4506,6 +4509,7 @@
   "recycled": "2026-12-13",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 60
  },
  "hamdan bin mohammed chairs dubai executive council s meeting": {
@@ -5199,6 +5203,7 @@
   "recycled": "2026-12-13",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 56
  },
  "hamdan bin mohammed honors mbr creative sports award winners": {
@@ -9612,6 +9617,7 @@
     51.910000000000004
    ]
   ],
+  "video_exhausted": true,
   "video_len": 76
  },
  "hamdan bin mohammed receives speaker of kyrgyz parliament": {
@@ -10963,6 +10969,7 @@
     78.663333
    ]
   ],
+  "video_exhausted": true,
   "video_len": 79
  },
  "hamdan bin mohammed visits adihex 2025": {
@@ -10992,6 +10999,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 66
  },
  "hamdan bin mohammed visits al salam palace museum in kuwait": {
@@ -12111,6 +12119,7 @@
   "remix_reset": "2026-11-24",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 58
  },
  "hamdan bin mohammed visits exhibition that tells story of uae s participation in world expos": {
@@ -16000,6 +16009,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 26
  },
  "official film 1I5nCjycbjo \" \"": {
@@ -17393,6 +17403,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 45
  },
  "official film hCEhlGIG8QA \" \" \" \"": {
@@ -17521,7 +17532,7 @@
   "video_len": 55
  },
  "official film kxry15MvurA sheikh hamdan fazza dubai crown prince meets icc president j": {
-  "last_short": "2026-12-05",
+  "last_short": "2026-12-15",
   "montage_exhausted": true,
   "montage_used": 6,
   "recut": true,
@@ -17542,8 +17553,21 @@
    ]
   ],
   "remix_reset": "2026-12-01",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    7.52,
+    9.296666666666667
+   ],
+   [
+    24.88666666666667,
+    26.596666666666664
+   ],
+   [
+    42.15333333333333,
+    43.93000000000001
+   ]
+  ],
   "video_len": 66
  },
  "official film l4bzl4gKFfg co-pilot stabs captain aboard israel-bound flight fz1073, pl": {
@@ -17662,6 +17686,7 @@
     28.946666666666665
    ]
   ],
+  "video_exhausted": true,
   "video_len": 35
  },
  "official film o-8lfWUz9DA flydubai hero captain smit in tears in emotional video call": {

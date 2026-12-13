@@ -10367,7 +10367,8 @@
   "video_exhausted": true
  },
  "hamdan bin mohammed reviews strategic plans of dubai civil defense": {
-  "last_short": "2026-11-25",
+  "exp": "E8-question",
+  "last_short": "2026-12-16",
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 15,
@@ -10405,8 +10406,17 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    27.986666666666668,
+    29.696666666666665
+   ],
+   [
+    61.38666666666666,
+    63.03000000000001
+   ]
+  ],
   "video_len": 68
  },
  "hamdan bin mohammed reviews the latest technologies and energy solutions at wetex 2019": {

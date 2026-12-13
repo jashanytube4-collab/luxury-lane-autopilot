@@ -2273,6 +2273,7 @@
   "long": "2026-10-11",
   "montage_exhausted": true,
   "montage_used": 3,
+  "photo_exhausted": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [
@@ -2288,6 +2289,7 @@
     28.1082
    ]
   ],
+  "video_exhausted": true,
   "video_len": 43
  },
  "hamdan bin mohammed approves package of strategic initiatives aimed at strengthening the family s role as the foundation of society": {
@@ -3408,6 +3410,7 @@
   "long": "2026-10-28",
   "montage_exhausted": true,
   "montage_used": 4,
+  "photo_exhausted": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [
@@ -3421,6 +3424,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
+  "video_exhausted": true,
   "video_len": 62
  },
  "hamdan bin mohammed attends graduation ceremony for ministry of defence personnel completing the future leaders and young leaders empowerment programmes": {
@@ -5840,7 +5844,7 @@
   "video_len": 105
  },
  "hamdan bin mohammed inaugurates dubai ai campus cluster at the difc innovation hub": {
-  "last_short": "2026-11-21",
+  "last_short": "2026-12-15",
   "long": "2026-10-30",
   "montage_exhausted": true,
   "montage_used": 8,
@@ -5866,8 +5870,21 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    6.6866666666666665,
+    9.463333333333333
+   ],
+   [
+    35.12,
+    36.96333333333334
+   ],
+   [
+    28.753333333333337,
+    30.863333333333333
+   ]
+  ],
   "video_len": 60
  },
  "hamdan bin mohammed inaugurates dubai fitness challenge": {
@@ -16335,10 +16352,12 @@
  },
  "official film 59Q9L_U9ALA saving coral reefs in dubai": {
   "montage_exhausted": true,
+  "no_hamdan": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 239
  },
  "official film 5fI4mIRmpWY uae deputy pm meets captain smit machchhar in hospital follo": {
@@ -18189,8 +18208,10 @@
  },
  "official film wWHRkFaH7UI hamdan bin mohammed visits uae ministry of defence, reviews": {
   "last_short": "2026-12-02",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 3,
+  "no_hamdan": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [
@@ -18206,6 +18227,7 @@
     69.0
    ]
   ],
+  "video_exhausted": true,
   "video_len": 71
  },
  "official film wb-B3LWNXxE \" \"": {
@@ -18428,8 +18450,10 @@
  },
  "official film yeorow1zzyk \" 2024\"": {
   "last_short": "2026-12-09",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 13,
+  "no_hamdan": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [
@@ -18469,6 +18493,7 @@
     48.74666666666667
    ]
   ],
+  "video_exhausted": true,
   "video_len": 53
  },
  "official film yqpEb67KObI watch: dubai crown prince sheikh hamdan arrives in delhi | i": {

@@ -3235,7 +3235,6 @@
  },
  "hamdan bin mohammed attends annual meeting of global future leaders 2026 in dubai": {
   "long": "2026-10-30",
-  "long_short": true,
   "video_exhausted": true
  },
  "hamdan bin mohammed attends camel race at al marmoom": {
@@ -10948,6 +10947,7 @@
   "video_exhausted": true
  },
  "hamdan bin mohammed meets with president and ceo of the world economic forum": {
+  "long_short": true,
   "video_exhausted": true
  },
  "hamdan bin mohammed meets with the armenian defence minister on the sidelines of the dubai airshow": {
@@ -15394,7 +15394,6 @@
  },
  "hamdan bin mohammed visits 46th edition of gitex global 2026": {
   "long_short": true,
-  "toon_fails": 1,
   "video_exhausted": true
  },
  "hamdan bin mohammed visits abu dhabi international hunting and equestrian exhibition 2026": {

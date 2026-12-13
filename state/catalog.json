@@ -10284,13 +10284,30 @@
  },
  "hamdan bin mohammed senior officials partake in car free day initiative": {},
  "hamdan bin mohammed shares iftar with national service recruits in abu dhabi": {
-  "last_short": "2026-10-14",
+  "last_short": "2026-12-15",
   "long": "2026-10-14",
   "no_video_until": "2026-11-18",
   "recut": true,
   "recycled": "2026-12-13",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    41.58,
+    43.59
+   ],
+   [
+    43.98,
+    48.379999999999995
+   ],
+   [
+    50.089999999999996,
+    54.489999999999995
+   ],
+   [
+    56.199999999999996,
+    60.599999999999994
+   ]
+  ],
   "video_len": 77
  },
  "hamdan bin mohammed strikes gold in france": {
@@ -12705,6 +12722,7 @@
   "long": "2026-10-23",
   "montage_exhausted": true,
   "montage_used": 2,
+  "photo_exhausted": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [
@@ -12714,6 +12732,7 @@
    ]
   ],
   "remix_reset": "2026-11-24",
+  "video_exhausted": true,
   "video_len": 33
  },
  "hamdan bin mohammed visits security and service departments and meets with personnel on duty during eid": {},

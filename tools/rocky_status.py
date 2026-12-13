@@ -210,9 +210,52 @@ def experiments_text() -> list[str]:
     return [l[:170] for l in ls[-6:]] + [i[:200] for i in ideas]
 
 
+def tasks(workers: list[dict], barlist: list[dict], claims: dict) -> list[dict]:
+    """One card per thing running right now, with its own progress bar (pct None = working, no honest % available)."""
+    by = {b["name"]: b for b in barlist}
+    lux = next((b for b in barlist if b["name"].startswith("Luxury long")), None)
+    sent = len(_json(ROOT / "work" / "send_candidates_done.json", {}))
+    out = []
+    for w in workers:
+        who, what, note = w["who"], w["what"], w["note"]
+        if "keepbusy" in what:
+            out.append({"who": who, "title": "Luxury long video tonight (robotaxi): checks, fixes, upload",
+                        "pct": lux["pct"] if lux else None, "detail": (lux or {}).get("note", note), "state": (lux or {}).get("state", "run")})
+        elif who.startswith("GPT"):
+            t = claims.get("CODEX", "")
+            out.append({"who": who, "title": "16 channels: " + (t[:110] or "footage / render / quality checks"), "pct": None,
+                        "detail": "working (no honest % for footage work)", "state": "run"})
+        elif "Telegram" in what and "Sending" in what:
+            out.append({"who": who, "title": "Sending channel videos to your Telegram", "pct": 100 * sent / 11, "detail": f"{sent} of 11 sent", "state": "run"})
+        elif "render" in what.lower():
+            out.append({"who": who, "title": what, "pct": None, "detail": note, "state": "run"})
+        elif "tagging" in what:
+            out.append({"who": who, "title": "Tagging footage seconds (more Shorts supply)", "pct": None, "detail": "runs when RAM is free", "state": "run"})
+        elif "Comment" in what:
+            out.append({"who": who, "title": "Replying to comments (members first)", "pct": None, "detail": "always on", "state": "ok"})
+        elif "News" in what:
+            out.append({"who": who, "title": "Collecting news for Shorts/stories", "pct": None, "detail": "", "state": "run"})
+    return out
+
+
+def queued(issues: list[dict]) -> list[str]:
+    q = [i["evidence"][:140] + "  →  " + i["proposed_fix"][:90] for i in issues]
+    ls = [l for l in _read(ROOT / "rocky" / "notes.md").splitlines() if "NEXT" in l or "HANDOFF" in l]
+    if ls:
+        q.append("Notes: " + ls[-1][-260:])
+    return q
+
+
 def snapshot() -> dict:
     free, total = free_ram_mb()
     procs = processes()
+    s = _snapshot(free, total, procs)
+    s["tasks"] = tasks(s["workers"], s["bars"], s["claims"])
+    s["queued"] = queued(s["issues"])
+    return s
+
+
+def _snapshot(free, total, procs) -> dict:
     return {"time": datetime.now(DUBAI).strftime("%H:%M"), "ram_free_mb": free, "ram_total_mb": total,
             "workers": classify(procs), "bars": bars(), "claims": team_open(), "notes": notes_tail(4),
             "experiments": experiments_text(), "issues": [i for i in _json(ROOT / "rocky" / "mind" / "issues.json", {}).get("issues", [])

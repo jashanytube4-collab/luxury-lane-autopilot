@@ -41,6 +41,8 @@
   .w.cl { border-color:#d4a017; } .w.gp { border-color:#10a37f; } .w.lp { border-color:#5b8def; } .w.iss { border-color:var(--red); }
   .bar { margin:9px 0; } .bt { display:flex; justify-content:space-between; font-size:14px; }
   .track { height:14px; background:#262a33; border-radius:7px; overflow:hidden; margin:3px 0; }
+  .fill.ind { background:repeating-linear-gradient(45deg,#2f8f5f 0 12px,#30a46c 12px 24px); background-size:34px 34px; animation:slide 1s linear infinite; }
+  @keyframes slide { to { background-position:34px 0; } }
   .fill { height:100%; background:var(--green); transition:width .6s; } .fill.fail { background:var(--red); } .fill.run { background:#4aa3ff; } .fill.ok { background:var(--green); }
 </style>
 </head>
@@ -79,7 +81,10 @@ function setLangLabel() { $("lang").textContent = lang === "hi-IN" ? "हिं�
 setLangLabel();
 $("lang").onclick = () => { lang = lang === "hi-IN" ? "en-IN" : "hi-IN"; localStorage.setItem("rockyLang", lang); setLangLabel(); if (rec) rec.abort(); };
 
-function bubble(cls, text) { const d = document.createElement("div"); d.className = cls; d.textContent = text; log.appendChild(d); log.scrollTop = log.scrollHeight; return d; }
+// Chat is saved on the phone, so minimising / reloading the page never wipes the messages.
+function saveLog() { try { localStorage.setItem("rockyChat", JSON.stringify([...log.children].filter(e => !e.classList.contains("live")).slice(-80).map(e => [e.className, e.textContent]))); } catch (e) {} }
+function bubble(cls, text) { const d = document.createElement("div"); d.className = cls; d.textContent = text; log.appendChild(d); log.scrollTop = log.scrollHeight; saveLog(); return d; }
+try { for (const [c, t] of JSON.parse(localStorage.getItem("rockyChat") || "[]")) { const d = document.createElement("div"); d.className = c.replace(" live", ""); d.textContent = t; log.appendChild(d); } log.scrollTop = log.scrollHeight; } catch (e) {}
 function state(s, text) { orb.className = s; orb.textContent = {listening:"Listening", speaking:"Speaking", thinking:"Thinking", "":"Start"}[s] ?? "Start"; statusEl.textContent = text || ""; }
 
 fetch("settings").then(r => r.json()).then(s => {
@@ -163,7 +168,7 @@ async function pollJob(id, from) {
         if (ev.status === "working" && !playing && !audioQueue.length) state("thinking", "Rocky is checking…");
         if (ev.say) {
           if (!rockyBubble) rockyBubble = bubble("rocky", ev.say); else rockyBubble.textContent += " " + ev.say;
-          log.scrollTop = log.scrollHeight; audioQueue.push({text: ev.say, audio: ev.audio}); playNext();
+          log.scrollTop = log.scrollHeight; saveLog(); audioQueue.push({text: ev.say, audio: ev.audio}); playNext();
         }
       }
       from = d.next; localStorage.setItem("rockyJob", JSON.stringify({id, from}));
@@ -187,9 +192,12 @@ async function loadDash() {
   try {
     const d = await (await fetch("status", {cache:"no-store"})).json();
     if (d.loading || d.error) { $("dashBody").innerHTML = "<p>" + esc(d.error || "Loading…") + "</p>"; return; }
-    let h = `<p class="muted">Updated ${esc(d.time)} Dubai · laptop RAM free ${d.ram_free_mb} / ${d.ram_total_mb} MB</p><h3>Working now</h3>`;
-    for (const w of d.workers) h += `<div class="w ${w.who.startsWith("Claude") ? "cl" : w.who.startsWith("GPT") ? "gp" : "lp"}"><b>${esc(w.who)}</b> · ${esc(w.what)}<div class="muted">${esc(w.note)}</div></div>`;
-    h += "<h3>Progress</h3>";
+    const cls = w => w.startsWith("Claude") ? "cl" : w.startsWith("GPT") ? "gp" : "lp";
+    let h = `<p class="muted">Updated ${esc(d.time)} Dubai · laptop RAM free ${d.ram_free_mb} / ${d.ram_total_mb} MB</p>`;
+    h += `<h3>${d.tasks.length} tasks running at the same time</h3>`;
+    for (const t of d.tasks) h += `<div class="w ${cls(t.who)}"><div class="bt"><b>${esc(t.who)}</b><span>${t.pct == null ? "working" : t.pct + "%"}</span></div>${esc(t.title)}<div class="track"><div class="fill ${t.state} ${t.pct == null ? "ind" : ""}" style="width:${t.pct == null ? 100 : t.pct}%"></div></div><div class="muted">${esc(t.detail)}</div></div>`;
+    h += "<h3>Next in queue / unresolved</h3>" + (d.queued.length ? d.queued.map(q => `<div class="muted">• ${esc(q)}</div>`).join("") : "<p class='muted'>nothing queued</p>");
+    h += "<h3>Targets (progress)</h3>";
     for (const b of d.bars) h += `<div class="bar"><div class="bt">${esc(b.name)} <span>${b.pct}%</span></div><div class="track"><div class="fill ${b.state}" style="width:${b.pct}%"></div></div><div class="muted">${esc(b.note)}</div></div>`;
     h += "<h3>Problems I am fixing</h3>" + (d.issues.length ? d.issues.map(i => `<div class="w iss">${esc(i.evidence)}<div class="muted">fix: ${esc(i.proposed_fix)}</div></div>`).join("") : "<p class='muted'>none flagged</p>");
     h += "<h3>Experiments / ideas</h3>" + d.experiments.map(e => `<div class="muted">• ${esc(e)}</div>`).join("");

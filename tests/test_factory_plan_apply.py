@@ -47,3 +47,27 @@ def test_clip_note_sets_start_and_is_clamped_to_clip_length(tmp_path):
     assert plan_apply.convert(plan, timing, {}, tmp_path, _fit)[0][0]["scene"][0]["start"] == 2.0
     scene = plan_apply.convert(plan, timing, {}, tmp_path, _fit, lambda f: 5.0)[0][0]["scene"][0]
     assert scene["start"] == 0.85 and scene["label"] == ""
+
+
+def test_cam_from_key_and_fallback_swap(tmp_path):
+    plan = {"beats": [{"i": 0, "text": "a b c d", "shots": [
+        {"id": "0a", "dur": 4.0, "kind": "map", "cam": "dive", "cam_from": {"lat": 22, "lon": 48, "span": 140},
+         "scene": {"view": {"lat": 26, "lon": 56, "span": 6}, "movers": [{"pts": [[1, 2], [3, 4]]}], "big": {"text": "1 IN 5"}},
+         "needs": ["movers"], "fallback": {"arrows": [{"pts": [[1, 2], [3, 4]]}]}}]}]}
+    timing = [{"i": 0, "duration": 3.65, "words": [0] * 4}]
+    sc = plan_apply.convert(plan, timing, {}, tmp_path, _fit)[0][0]["scene"][0]
+    assert sc["camera_from"] == {"lat": 22, "lon": 48, "span": 140} and "movers" in sc and "arrows" not in sc
+    sc = plan_apply.convert(plan, timing, {}, tmp_path, _fit, without=("movers",))[0][0]["scene"][0]
+    assert "movers" not in sc and sc["arrows"] and sc["big"]["text"] == "1 IN 5"
+
+
+def test_pack_paths_for_versioned_slugs(tmp_path):
+    d = tmp_path / "factory" / "scripts" / "frontlineatlas"
+    d.mkdir(parents=True)
+    assert plan_apply.pack_paths("frontlineatlas", "hormuz", tmp_path) == (d / "hormuz.json", d / "hormuz-v2.json")
+    base, out = plan_apply.pack_paths("frontlineatlas", "hormuz-v3", tmp_path)
+    assert (base, out) == (d / "hormuz.json", d / "hormuz-v3.json")
+    (d / "hormuz-v2.json").write_text("{}")
+    assert plan_apply.pack_paths("frontlineatlas", "hormuz-v3", tmp_path)[0] == d / "hormuz-v2.json"
+    (d / "hormuz-v3.json").write_text("{}")
+    assert plan_apply.pack_paths("frontlineatlas", "hormuz-v3", tmp_path)[0] == d / "hormuz-v3.json"

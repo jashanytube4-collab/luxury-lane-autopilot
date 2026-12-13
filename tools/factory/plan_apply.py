@@ -1,11 +1,15 @@
 """Turn a Fable shot plan (factory/plans/<channel>/<slug>.yaml) into a renderable maps script pack.
 
-python -m tools.factory.plan_apply <plan.yaml> [--timing narration-timing.json] [--request stock_request.yaml] [--beats N] [--write]
+python -m tools.factory.plan_apply <plan.yaml> [--timing narration-timing.json] [--request stock_request.yaml] [--beats N]
+                                   [--without kind,kind] [--write]
 
 Each plan shot becomes one scene of its beat: footage -> {"clip", "start", "label", "w", "cut_sfx"}, map -> the plan scene plus a
-"camera_from" so the camera moves for the whole shot. Prints a preflight: footage files still missing and shots outside 3-5.5 s.
-Without --write nothing is saved. With --write the pack goes to factory/scripts/<channel>/<slug>-v2.json, and only if no footage
-is missing inside the chosen beats (a pack with holes must never reach the renderer)."""
+"camera_from" so the camera moves for the whole shot (a shot key `cam_from: {lat, lon, span}` is used as is, e.g. a globe dive).
+--without lists scene kinds maps.py does not implement yet: those keys are dropped and the shot's `fallback` scene is merged in,
+so a pack never relies on a key the renderer would silently ignore. Prints a preflight: footage files still missing, shots outside
+3-5.5 s and the scene kinds the pack still needs from the engine. Without --write nothing is saved. With --write the pack goes to
+factory/scripts/<channel>/<slug>-v2.json (or <slug>.json when the slug already ends in -vN), and only if no footage is missing
+inside the chosen beats (a pack with holes must never reach the renderer)."""
 import json
 import math
 import re
@@ -80,7 +84,33 @@ def beat_seconds(plan, timing):
     return out
 
 
-def convert(plan, timing=None, files=None, root=ROOT, fit=None, length=None):
+ENGINE_KINDS = ("movers", "pulse", "icons", "grid", "chart", "diagram")
+
+
+def pack_paths(channel, slug, root=ROOT):
+    """(base pack to copy metadata from, output pack). A slug that already ends in -vN writes <slug>.json and reads its base
+    from the first existing of <slug>.json, <stem>-v2.json, <stem>.json (stem = slug without -vN)."""
+    d = Path(root) / "factory" / "scripts" / channel
+    m = re.match(r"^(.*)-v(\d+)$", slug)
+    if not m:
+        return d / f"{slug}.json", d / f"{slug}-v2.json"
+    stem = m.group(1)
+    for cand in (d / f"{slug}.json", d / f"{stem}-v2.json", d / f"{stem}.json"):
+        if cand.exists():
+            return cand, d / f"{slug}.json"
+    return d / f"{stem}.json", d / f"{slug}.json"
+
+
+def scene_for(shot, without=()):
+    """The map scene as it must render: kinds in `without` are dropped and the shot's fallback takes their place."""
+    sc = dict(shot["scene"])
+    if without and any(k in sc for k in without):
+        sc = {k: v for k, v in sc.items() if k not in without}
+        sc.update(shot.get("fallback") or {})
+    return sc
+
+
+def convert(plan, timing=None, files=None, root=ROOT, fit=None, length=None, without=()):
     files = files or {}
     beats, missing, cadence = [], [], []
     for b, secs in zip(plan["beats"], beat_seconds(plan, timing)):
@@ -104,8 +134,8 @@ def convert(plan, timing=None, files=None, root=ROOT, fit=None, length=None):
                 sc = {"clip": str(Path(root) / path) if path else "", "start": round(start, 2), "label": label,
                       "credit": "Storyblocks", "cut_sfx": cut or ["whoosh"]}
             else:
-                sc = dict(s["scene"])
-                sc["camera_from"] = camera_from(sc["view"], s.get("cam", ""), bool(sc.get("panel")), fit)
+                sc = scene_for(s, without)
+                sc["camera_from"] = dict(s["cam_from"]) if s.get("cam_from") else camera_from(sc["view"], s.get("cam", ""), bool(sc.get("panel")), fit)
             sc["w"] = round(w, 3)
             scenes.append(sc)
         beat = {"text": b["text"], "scene": scenes}
@@ -121,12 +151,15 @@ def main(argv):
     plan = yaml.safe_load(plan_path.read_text(encoding="utf-8"))
     timing = json.loads(Path(opt["--timing"]).read_text(encoding="utf-8")) if "--timing" in opt else None
     from .core import probe
-    beats, missing, cadence = convert(plan, timing, stock_files(opt.get("--request")), length=lambda f: probe(f)[2])
+    without = tuple(k for k in opt.get("--without", "").split(",") if k)
+    beats, missing, cadence = convert(plan, timing, stock_files(opt.get("--request")), length=lambda f: probe(f)[2], without=without)
     n = int(opt.get("--beats", 0)) or len(beats)
     ids = {s["id"] for b in plan["beats"][:n] for s in b["shots"]}
     missing = [m for m in missing if m[0] in ids]
     cadence = [c for c in cadence if c[0] in ids]
-    print(f"{plan['channel']}/{plan['slug']}: {n} beats, {len(ids)} shots, footage missing {len(missing)}, outside 3-5.5 s {len(cadence)}")
+    needs = sorted({k for b in beats[:n] for sc in b["scene"] for k in ENGINE_KINDS if sc.get(k)})
+    print(f"{plan['channel']}/{plan['slug']}: {n} beats, {len(ids)} shots, footage missing {len(missing)}, outside 3-5.5 s {len(cadence)}, "
+          f"engine kinds used: {', '.join(needs) or 'none'}" + (f" (fallbacks applied for {', '.join(without)})" if without else ""))
     for sid, what in missing:
         print(f"  MISSING {sid}: {what}")
     for sid, secs in cadence:
@@ -135,11 +168,11 @@ def main(argv):
         if missing:
             print("NOT written: footage missing")
             return 1
-        base = json.loads((ROOT / "factory" / "scripts" / plan["channel"] / f"{plan['slug']}.json").read_text(encoding="utf-8"))
-        base.update(slug=f"{plan['slug']}-v2", title=plan["title"], beats=beats[:n])
-        out = ROOT / "factory" / "scripts" / plan["channel"] / f"{plan['slug']}-v2.json"
+        base_path, out = pack_paths(plan["channel"], plan["slug"])
+        base = json.loads(base_path.read_text(encoding="utf-8"))
+        base.update(slug=out.stem, title=plan["title"], beats=beats[:n])
         out.write_text(json.dumps(base, ensure_ascii=False, indent=1), encoding="utf-8")
-        print(f"written {out}")
+        print(f"written {out} (metadata from {base_path.name})")
     return 0
 
 

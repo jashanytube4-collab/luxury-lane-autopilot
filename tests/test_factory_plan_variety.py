@@ -1,0 +1,64 @@
+from tools.factory import plan_variety
+
+
+def _shot(sid, dur, scene, cam, **kw):
+    s = {"id": sid, "dur": dur, "kind": "map", "scene": scene, "cam": cam, "sfx": "ping"}
+    s.update(kw)
+    return s
+
+
+def _plan(shots, words=8):
+    return {"channel": "frontlineatlas", "slug": "t", "beats": [{"i": 0, "text": " ".join(["w"] * words), "shots": shots}]}
+
+
+HZ = {"lat": 26.57, "lon": 56.25}
+V = {"lat": 26.5, "lon": 56.4, "span": 3.0}
+
+
+def test_rich_plan_passes():
+    shots = [
+        _shot("0a", 4.0, {"view": V, "fill": [{"c": "Iran"}], "ruler": [{"a": [1, 2], "b": [3, 4]}]}, "dive onto the strait",
+              cam_from={"lat": 22, "lon": 48, "span": 140}),
+        _shot("0b", 4.0, {"view": V, "movers": [{"pts": [[1, 2], [3, 4]]}], "big": {"text": "1 IN 5"}}, "push in"),
+        _shot("0c", 4.0, {"view": dict(V, span=6), "arrows": [{"pts": [[1, 2], [3, 4]]}], "pulse": [dict(HZ)]}, "pull back"),
+    ]
+    timing = [{"i": 0, "duration": 11.65, "words": [0] * 8}]
+    rows, faults = plan_variety.check(_plan(shots), timing)
+    assert [r["cam"] for r in rows] == ["fly", "push", "pull"]
+    assert "globe" in rows[0]["types"] and rows[1]["content"] == {"movers", "counter"}
+    assert faults == []
+
+
+def test_thin_plan_fails_on_every_rule():
+    shots = [
+        _shot("0a", 4.0, {"view": V, "arrows": [{"pts": [[1, 2], [3, 4]]}]}, "slow drift"),
+        _shot("0b", 4.0, {"view": V, "arrows": [{"pts": [[1, 2], [3, 4]]}]}, "drift"),
+        _shot("0c", 4.0, {"view": V, "chips": [{"text": "ONLY LABELS"}]}, "drift", sfx=""),
+        _shot("0d", 4.0, {"view": V, "card": {"items": ["a"]}}, "pull"),
+    ]
+    timing = [{"i": 0, "duration": 15.65, "words": [0] * 8}]
+    rows, faults = plan_variety.check(_plan(shots), timing)
+    codes = {c for c, _, _ in faults}
+    assert {"HOOK", "SAME_MOVE", "ALIKE", "BARE", "NO_SFX", "WORD_ONLY", "THIN_10S"} <= codes
+    assert ("ALIKE", "0a>0b", "same look: ['route'] on a view that barely changed") in faults
+
+
+def test_fallback_mode_judges_what_will_render():
+    shots = [
+        _shot("0a", 4.0, {"view": V, "big": {"text": "20M"}, "movers": [{"pts": [[1, 2], [3, 4]]}]}, "push",
+              needs=["movers"], fallback={"arrows": [{"pts": [[1, 2], [3, 4]]}]}),
+    ]
+    rows, _ = plan_variety.check(_plan(shots), None, without=("movers",))
+    assert rows[0]["content"] == {"counter", "route"}
+    rows, _ = plan_variety.check(_plan(shots), None)
+    assert rows[0]["content"] == {"counter", "movers"}
+
+
+def test_continuation_and_distant_views_are_not_alike():
+    a = _shot("0a", 4.0, {"view": V, "front": [{"pts": [[1, 2], [3, 4]]}]}, "drift")
+    b = _shot("0b", 4.0, {"view": dict(V, span=1.2), "front": [{"pts": [[1, 2], [3, 4]]}]}, "push", continuation=True)
+    c = _shot("0c", 4.0, {"view": {"fit": ["Iran"]}, "front": [{"pts": [[1, 2], [3, 4]]}], "pins": [dict(HZ, name="x")]}, "pull")
+    _, faults = plan_variety.check(_plan([a, b, c]), None)
+    assert not [f for f in faults if f[0] == "ALIKE"]
+    assert plan_variety.views_close(V, dict(V, span=1.2)) is False
+    assert plan_variety.views_close(V, dict(V, lat=26.9)) is True

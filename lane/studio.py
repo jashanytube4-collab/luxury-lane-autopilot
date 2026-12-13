@@ -200,6 +200,7 @@ class Studio:
                                 max_seconds=int(cfg["short"].get("long_max_seconds", 33)),
                                 min_narration_seconds=int(cfg["short"].get("long_min_narration", 20)))
             u["long_short"] = True
+        exps = ["EXP-D-long"] if cfg is not self.cfg else []
         if video:
             info = probe(video)
             u["video_len"] = round(info["duration"])
@@ -236,6 +237,7 @@ class Studio:
         question = random.Random(seed + 11).random() < float(cfg["short"].get("question_share", 0.0))
         if question:
             u["exp"] = "E8-question"   # logged in rocky/experiments.md; read 12-15
+            exps.append("E8-question")
         plan = self.brain.plan_short(items, question=question, title=ev["title"], date=ev.get("date", ""), brief=brief, article=text,
                                      target=random.Random(seed).uniform(cfg["short"]["min_seconds"] + 0.3, cfg["short"]["max_seconds"] - 1.2),
                                      recent=recent, height_gt_width=portrait, facts=self.facts(None, 3, rng))
@@ -252,7 +254,7 @@ class Studio:
         ranges = [[s["start"], s["end"]] for s in plan["shots"] if s["kind"] == "video"]
         unit = f"{key}|{'v' if ranges else 'p'}{len(u.get('shot_ranges', []))}"
         return {"path": res.path, "plan": plan, "unit": unit, "ranges": ranges, "music": res.music, "work": work,
-                "photo_only": not ranges}
+                "photo_only": not ranges, "exp": exps}
 
     def _voiceover(self, ev: dict, rng: random.Random, duration: float, voiced: bool) -> str:
         """True spoken commentary for a footage-only Short (facts from fazza_facts.yaml and the official article only)."""

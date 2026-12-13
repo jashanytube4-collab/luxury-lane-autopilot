@@ -732,6 +732,7 @@ class Runner:
                 if fresh:
                     log.info("E10 montage title: %s (was %s)", fresh, p["title"][:60])
                     p["title"] = fresh
+                    item.setdefault("exp", []).append("E10-title")
             hashtags = " ".join(self.cfg["youtube"].get("base_hashtags", []))
             credit = credit_line(item["music"])
             made_by = "Narration and edit" if (not moment or item.get("voiced")) else "Edit"
@@ -779,6 +780,14 @@ class Runner:
             slot.update(status="scheduled", video_id=vid, title=p["title"], event=key if key not in (MONTAGE, REMIX, TOON) else "montage",
                         kind=("toon" if key == TOON else "narrated" if not moment else "remix" if key == REMIX else "montage" if key == MONTAGE else "moment"),
                         voiced=bool(not moment or item.get("voiced")))
+            try:                    # per-video length + experiment tags, so experiments can be read per Short
+                from pathlib import Path as _Path
+                from .media import probe as _probe
+                slot["seconds"] = round(float(_probe(_Path(item["path"]))["duration"]), 1)
+            except Exception:       # noqa: BLE001 - a missing number never stops an upload
+                pass
+            if item.get("exp"):
+                slot["exp"] = sorted(set(item["exp"]))
             self.state.save_day(day.isoformat(), plan)
             self.state.checkpoint(f"short {vid} for {slot['at']}")
             self.made += 1

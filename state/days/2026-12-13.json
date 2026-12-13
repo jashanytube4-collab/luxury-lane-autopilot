@@ -87,8 +87,11 @@
   },
   {
    "at": "2026-12-13T18:27:37+04:00",
-   "status": "open",
-   "type": "long"
+   "minutes": 8.4,
+   "status": "scheduled",
+   "title": "A Taxi With Nobody at the Wheel Picked Up Fazza — After America's Robotaxi Quit",
+   "type": "long",
+   "video_id": "tByrLvKAgR4"
   },
   {
    "at": "2026-12-13T18:51:54+04:00",
@@ -125,33 +128,24 @@
   },
   {
    "at": "2026-12-13T21:40:04+04:00",
-   "event": "montage",
-   "kind": "toon",
+   "event": "adopted",
    "status": "scheduled",
-   "title": "Dubai's Prince Jumps Out Of Planes And Dives The Deep",
    "type": "short",
-   "video_id": "jFWQvdNA7WQ",
-   "voiced": true
+   "video_id": "jFWQvdNA7WQ"
   },
   {
    "at": "2026-12-13T22:28:07+04:00",
-   "event": "montage",
-   "kind": "toon",
+   "event": "adopted",
    "status": "scheduled",
-   "title": "The Prince Who Won World Gold On Horseback",
    "type": "short",
-   "video_id": "az7Wg3MrZCE",
-   "voiced": true
+   "video_id": "az7Wg3MrZCE"
   },
   {
    "at": "2026-12-13T23:17:34+04:00",
-   "event": "montage",
-   "kind": "toon",
+   "event": "adopted",
    "status": "scheduled",
-   "title": "Prince Hamdan's Plan To Put Dubai Offices On Five Continents",
    "type": "short",
-   "video_id": "f_CqB8ufOOE",
-   "voiced": true
+   "video_id": "f_CqB8ufOOE"
   },
   {
    "at": "2026-12-14T00:00:12+04:00",

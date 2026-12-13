@@ -3769,7 +3769,7 @@
  "hamdan bin mohammed attends dubai majlis as government and business leaders align on next phase of growth": {
   "fails": 1,
   "last_short": "2026-12-04",
-  "no_video_until": "2026-12-13",
+  "no_video_until": "2026-12-16",
   "photo_short": true,
   "shorts_made": 1,
   "shot_ranges": [],
@@ -6300,6 +6300,7 @@
  },
  "hamdan bin mohammed chairs the executive council meeting and approves major public projects in dubai worth over aed11 billion": {
   "long_short": true,
+  "no_hamdan": true,
   "video_exhausted": true,
   "video_len": 39
  },
@@ -6687,6 +6688,7 @@
  "hamdan bin mohammed directs government entities to intensify efforts to support private sector growth": {
   "long": "2026-10-09",
   "long_short": true,
+  "no_hamdan": true,
   "video_exhausted": true
  },
  "hamdan bin mohammed directs launch of second edition of dubai mallathon": {
@@ -7716,6 +7718,7 @@
  "hamdan bin mohammed honours winners of inaugural dubai it award": {
   "last_short": "2026-11-20",
   "long_short": true,
+  "no_hamdan": true,
   "shorts_made": 1,
   "shot_ranges": [
    [
@@ -8748,6 +8751,7 @@
  "hamdan bin mohammed launches create ai agents championship to inspire transformative ideas for global good": {
   "long": "2026-10-30",
   "long_short": true,
+  "no_hamdan": true,
   "video_exhausted": true,
   "video_len": 52
  },
@@ -13997,7 +14001,7 @@
  },
  "hamdan bin mohammed reviews new metro train design rail inspection initiatives and blue line progress": {
   "long_short": true,
-  "no_video_until": "2026-12-13",
+  "no_video_until": "2026-12-16",
   "video_exhausted": true
  },
  "hamdan bin mohammed reviews newly completed air taxi station near dubai international airport the first facility of its kind in the world": {
@@ -15485,6 +15489,7 @@
  },
  "hamdan bin mohammed visits 46th edition of gitex global 2026": {
   "long_short": true,
+  "no_hamdan": true,
   "video_exhausted": true
  },
  "hamdan bin mohammed visits abu dhabi international hunting and equestrian exhibition 2026": {
@@ -16846,6 +16851,7 @@
  },
  "hamdan bin mohammed visits dubai founders hq and reviews its first year achievements": {
   "long_short": true,
+  "no_hamdan": true,
   "video_exhausted": true
  },
  "hamdan bin mohammed visits dubai government hr department": {
@@ -17592,10 +17598,12 @@
  },
  "hamdan bin mohammed visits jebel ali shooting club at ja the resort in dubai": {
   "long_short": true,
+  "no_hamdan": true,
   "video_exhausted": true
  },
  "hamdan bin mohammed visits joint aviation command": {
   "long_short": true,
+  "no_hamdan": true,
   "video_exhausted": true
  },
  "hamdan bin mohammed visits katara international hunting and falcons exhibition in qatar": {

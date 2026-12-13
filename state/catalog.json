@@ -11070,13 +11070,23 @@
  },
  "hamdan bin mohammed visits aster pharmacy s distribution centre in dubai": {
   "fails": 1,
-  "last_short": "2026-10-05",
+  "last_short": "2026-12-14",
   "long": "2026-10-14",
+  "long_short": true,
   "no_video_until": "2026-11-18",
   "recut": true,
   "recycled": "2026-12-13",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    10.219999999999999,
+    12.663333333333334
+   ],
+   [
+    39.88666666666666,
+    41.86333333333334
+   ]
+  ],
   "video_len": 60
  },
  "hamdan bin mohammed visits bombay stock exchange and rings opening bell": {

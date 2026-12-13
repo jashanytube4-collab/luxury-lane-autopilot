@@ -9537,7 +9537,8 @@
  },
  "hamdan bin mohammed receives ramadan well wishers": {
   "fails": 1,
-  "last_short": "2026-11-25",
+  "last_short": "2026-12-14",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 9,
   "recut": true,
@@ -9562,8 +9563,17 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    7.08,
+    9.19
+   ],
+   [
+    49.42,
+    51.910000000000004
+   ]
+  ],
   "video_len": 76
  },
  "hamdan bin mohammed receives speaker of kyrgyz parliament": {

@@ -1,3 +1,7 @@
+import pytest
+
+pytest.importorskip("playwright")  # the autopilot runner has no browser tools
+
 from datetime import datetime
 from pathlib import Path
 

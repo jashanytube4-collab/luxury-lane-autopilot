@@ -155,8 +155,13 @@
   },
   {
    "at": "2026-12-14T00:00:12+04:00",
-   "status": "open",
-   "type": "short"
+   "event": "montage",
+   "kind": "toon",
+   "status": "scheduled",
+   "title": "The Dubai Prince Who Trained At Sandhurst",
+   "type": "short",
+   "video_id": "aA7Hp0EMBO0",
+   "voiced": true
   },
   {
    "at": "2026-12-14T00:54:12+04:00",

@@ -3409,7 +3409,7 @@
  },
  "hamdan bin mohammed attends graduation ceremony of 13th cohort of national defence college": {
   "fails": 1,
-  "last_short": "2026-11-21",
+  "last_short": "2026-12-14",
   "long": "2026-10-06",
   "montage_exhausted": true,
   "montage_used": 6,
@@ -3431,8 +3431,21 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    22.520000000000003,
+    25.296666666666663
+   ],
+   [
+    45.42,
+    48.19666666666667
+   ],
+   [
+    49.92,
+    51.63
+   ]
+  ],
   "video_len": 61
  },
  "hamdan bin mohammed attends graduation ceremony of 34th joint command and staff course": {
@@ -13841,7 +13854,10 @@
   "video_len": 57
  },
  "ig:dubaimediaoffice:18076938170253729": {
+  "long_short": true,
+  "photo_exhausted": true,
   "recycled": "2026-12-13",
+  "video_exhausted": true,
   "video_len": 61
  },
  "ig:dubaimediaoffice:18110051591066880": {
@@ -14026,6 +14042,7 @@
   "video_len": 65
  },
  "ig:dubaimediaoffice:18445505212189984": {
+  "fails": 1,
   "recycled": "2026-12-13",
   "video_len": 42
  },
@@ -16417,10 +16434,12 @@
  },
  "official film H6YoEuoTQYw official footage of sheikh hamdan": {
   "montage_exhausted": true,
+  "no_hamdan": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 64
  },
  "official film I39um_hlFM8 sheikh hamdan finds dubai-based pakistani delivery rider aft": {

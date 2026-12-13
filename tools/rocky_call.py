@@ -253,6 +253,12 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         if not self._allowed():
             return
+        if self.path.startswith("/status"):
+            return self._json(STATUS)
+        if self.path.startswith("/poll"):
+            from urllib.parse import urlparse, parse_qs
+            q = parse_qs(urlparse(self.path).query)
+            return self._json(poll_job(q.get("job", [""])[0], int(q.get("from", ["0"])[0])))
         if self.path.startswith("/settings"):
             body = json.dumps({"voices": list(VOICES), "voice": _settings().get("voice", DEFAULT_VOICE)}).encode()
             ctype = "application/json"
@@ -288,50 +294,120 @@ class Handler(BaseHTTPRequestHandler):
             return
         text = (data.get("text") or "").strip()
         log.info("owner: %s", text)
+        job = start_job(text, _settings().get("voice", DEFAULT_VOICE))
+        body = json.dumps({"job": job["id"]}).encode()
         self.send_response(200)
-        self.send_header("Content-Type", "text/event-stream; charset=utf-8")
-        self.send_header("Cache-Control", "no-store")
-        self.send_header("X-Accel-Buffering", "no")
-        self.send_header("Connection", "close")
+        self.send_header("Content-Type", "application/json")
+        self.send_header("Content-Length", str(len(body)))
         self.end_headers()
-        self.close_connection = True
+        self.wfile.write(body)
 
-        def send(obj: dict) -> None:
-            self.wfile.write(f"data: {json.dumps(obj, ensure_ascii=False)}\n\n".encode())
-            self.wfile.flush()
+    def _json(self, obj: dict) -> None:
+        body = json.dumps(obj, ensure_ascii=False).encode()
+        self.send_response(200)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Length", str(len(body)))
+        self.send_header("Cache-Control", "no-store")
+        self.end_headers()
+        self.wfile.write(body)
 
-        voice = _settings().get("voice", DEFAULT_VOICE)
-        out: queue.Queue = queue.Queue()
-        threading.Thread(target=BRAIN.turn, args=(text, out), daemon=True).start()
-        buf, said = "", []
+
+# ---- jobs: the answer is produced and KEPT on the laptop, so the page can be minimised/closed and still get it --------
+JOBS: dict[str, dict] = {}
+JOBS_LOCK = threading.Lock()
+TG_AFTER = 40          # seconds without the phone asking for the answer -> also send it on Telegram (text + voice)
+
+
+def tg_send(text: str, audio_b64: str | None = None) -> None:
+    try:
+        import requests
+        tok = (HOME / "telegram_token.txt").read_text(encoding="utf-8").strip()
+        chat = json.loads((HOME / "telegram_owner.json").read_text(encoding="utf-8")).get("id")
+        requests.post(f"https://api.telegram.org/bot{tok}/sendMessage", data={"chat_id": chat, "text": "Rocky: " + text[:3800]}, timeout=30)
+        if audio_b64:
+            requests.post(f"https://api.telegram.org/bot{tok}/sendAudio", data={"chat_id": chat, "title": "Rocky"},
+                          files={"audio": ("rocky.mp3", base64.b64decode(audio_b64), "audio/mpeg")}, timeout=60)
+    except Exception as e:  # noqa: BLE001
+        log.warning("telegram fallback failed: %s", e)
+
+
+def run_job(job: dict, text: str, voice: str) -> None:
+    out: queue.Queue = queue.Queue()
+    threading.Thread(target=BRAIN.turn, args=(text, out), daemon=True).start()
+    buf, said = "", []
+
+    def emit(obj: dict) -> None:
+        with JOBS_LOCK:
+            job["events"].append(obj)
+
+    while True:
         try:
-            while True:
-                try:
-                    kind, val = out.get(timeout=15)
-                except queue.Empty:                      # still working: keep the phone's connection alive
-                    self.wfile.write(b": ping" + b"\n\n")
-                    self.wfile.flush()
-                    continue
-                if kind == "tool":
-                    send({"status": "working"})
-                    continue
-                if kind == "text":
-                    buf += val
-                    parts = SENTENCE_END.split(buf)
-                    for sentence in parts[:-1]:
-                        if clean(sentence):
-                            said.append(sentence)
-                            send({"say": clean(sentence), "audio": tts(sentence, voice)})
-                    buf = parts[-1]
-                    continue
-                if clean(buf):
-                    said.append(buf)
-                    send({"say": clean(buf), "audio": tts(buf, voice)})
-                send({"done": True})
-                log.info("rocky: %s", " ".join(clean(s) for s in said)[:500])
-                return
-        except (BrokenPipeError, ConnectionResetError):
-            log.info("phone hung up during the answer")
+            kind, val = out.get(timeout=15)
+        except queue.Empty:
+            continue
+        if kind == "tool":
+            emit({"status": "working"})
+        elif kind == "text":
+            buf += val
+            parts = SENTENCE_END.split(buf)
+            for sentence in parts[:-1]:
+                if clean(sentence):
+                    said.append(clean(sentence))
+                    emit({"say": clean(sentence), "audio": tts(sentence, voice)})
+            buf = parts[-1]
+        else:
+            if clean(buf):
+                said.append(clean(buf))
+                emit({"say": clean(buf), "audio": tts(buf, voice)})
+            emit({"done": True})
+            job["done"] = time.time()
+            log.info("rocky: %s", " ".join(said)[:500])
+            break
+    time.sleep(TG_AFTER)                     # phone still watching? then it has the answer already
+    if time.time() - job["last_poll"] > TG_AFTER and said:
+        full = " ".join(said)
+        log.info("phone not listening: answer also sent on Telegram")
+        tg_send(full, tts(full[:1500], voice))
+
+
+def start_job(text: str, voice: str) -> dict:
+    job = {"id": str(int(time.time() * 1000)), "events": [], "done": 0, "last_poll": time.time()}
+    with JOBS_LOCK:
+        for k in [k for k, j in JOBS.items() if j["done"] and time.time() - j["done"] > 7200]:
+            del JOBS[k]
+        JOBS[job["id"]] = job
+    threading.Thread(target=run_job, args=(job, text, voice), daemon=True).start()
+    return job
+
+
+def poll_job(jid: str, start: int, wait: float = 20.0) -> dict:
+    job = JOBS.get(jid)
+    if not job:
+        return {"events": [], "next": start, "done": True, "gone": True}
+    end = time.time() + wait
+    while time.time() < end:
+        job["last_poll"] = time.time()
+        if len(job["events"]) > start or job["done"]:
+            break
+        time.sleep(0.4)
+    job["last_poll"] = time.time()
+    ev = job["events"][start:]
+    return {"events": ev, "next": start + len(ev), "done": bool(job["done"]) and start + len(ev) >= len(job["events"])}
+
+
+# ---- status snapshot, refreshed in the background so the button answers at once ---------------------------------------
+STATUS: dict = {"loading": True}
+
+
+def _status_loop() -> None:
+    global STATUS
+    while True:
+        try:
+            from tools.rocky_status import snapshot
+            STATUS = snapshot()
+        except Exception as e:  # noqa: BLE001
+            STATUS = {"error": f"{type(e).__name__}: {e}"}
+        time.sleep(30)
 
 
 def _settings() -> dict:
@@ -353,6 +429,7 @@ def main() -> None:
         log.info("Rocky Call is already running")
         return
     log.info("Rocky Call listening on 127.0.0.1:%d for %s", PORT, OWNER)
+    threading.Thread(target=_status_loop, daemon=True).start()
     srv.serve_forever()
 
 

@@ -31,13 +31,24 @@
   .row { display:flex; gap:8px; justify-content:center; }
   .row button { background:var(--card); color:var(--text); border:1px solid #2b2f38; border-radius:10px; padding:10px 14px; font-size:15px; }
   #end { color:#fff; background:var(--red); border-color:var(--red); }
-  .hide { display:none; }
+  .hide { display:none !important; }
+  #dash { position:fixed; inset:0; background:var(--bg); overflow-y:auto; padding:14px; z-index:10; max-width:560px; margin:0 auto; }
+  #dash .dh { display:flex; justify-content:space-between; align-items:center; margin-bottom:6px; font-size:18px; }
+  #dash .dh button { background:var(--red); color:#fff; border:none; border-radius:10px; padding:8px 14px; }
+  #dash h3 { margin:14px 0 6px; font-size:15px; color:var(--gold); }
+  .muted { color:var(--muted); font-size:13px; line-height:1.35; }
+  .w { background:var(--card); border-left:4px solid #555; border-radius:8px; padding:7px 10px; margin:5px 0; font-size:14px; }
+  .w.cl { border-color:#d4a017; } .w.gp { border-color:#10a37f; } .w.lp { border-color:#5b8def; } .w.iss { border-color:var(--red); }
+  .bar { margin:9px 0; } .bt { display:flex; justify-content:space-between; font-size:14px; }
+  .track { height:14px; background:#262a33; border-radius:7px; overflow:hidden; margin:3px 0; }
+  .fill { height:100%; background:var(--green); transition:width .6s; } .fill.fail { background:var(--red); } .fill.run { background:#4aa3ff; } .fill.ok { background:var(--green); }
 </style>
 </head>
 <body>
 <main>
   <header>
     <h1>Rocky <span>Call</span></h1>
+    <button id="dashBtn" style="background:var(--gold);color:#111;border:none;border-radius:10px;padding:8px 12px;font-weight:700;font-size:14px">📊 Status</button>
     <select id="voice" aria-label="Rocky's voice"></select>
   </header>
   <div id="log"></div>
@@ -53,6 +64,10 @@
     <button id="fresh">New chat</button>
   </div>
 </main>
+<div id="dash" class="hide">
+  <div class="dh"><b>Rocky Status</b><button id="dashClose">Close</button></div>
+  <div id="dashBody"></div>
+</div>
 <script>
 const $ = (id) => document.getElementById(id);
 const log = $("log"), statusEl = $("status"), orb = $("orb");
@@ -125,32 +140,65 @@ $("typeform").onsubmit = (e) => {
   bubble("me", t); ask(t);
 };
 
+// The answer is made and KEPT on the laptop (job). This page only polls for it, so minimising the app or locking the
+// phone never loses the answer: when you come back it is fetched at once (and the laptop also sends it on Telegram).
+let pollToken = 0;
 async function ask(text) {
   busy = true; serverDone = false; state("thinking", "Rocky is thinking…");
-  let rockyBubble = null;
   try {
     const res = await fetch("turn", {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({text})});
-    const reader = res.body.getReader(); const dec = new TextDecoder(); let buf = "";
-    while (true) {
-      const {value, done} = await reader.read(); if (done) break;
-      buf += dec.decode(value, {stream:true});
-      let i;
-      while ((i = buf.indexOf("\n\n")) >= 0) {
-        const line = buf.slice(0, i).replace(/^data: /, ""); buf = buf.slice(i + 2);
-        if (!line.trim() || line.startsWith(":")) continue;     // keep-alive ping while Rocky works
-        const ev = JSON.parse(line);
+    const j = await res.json();
+    localStorage.setItem("rockyJob", JSON.stringify({id:j.job, from:0}));
+    await pollJob(j.job, 0);
+  } catch (e) { bubble("rocky", "I lost the connection to the laptop. I keep working; open this page again for the answer."); serverDone = true; playNext(); }
+}
+async function pollJob(id, from) {
+  const my = ++pollToken; busy = true; serverDone = false; let rockyBubble = null, fails = 0;
+  while (my === pollToken) {
+    try {
+      const r = await fetch("poll?job=" + id + "&from=" + from, {cache:"no-store"});
+      const d = await r.json(); fails = 0;
+      if (d.gone) { localStorage.removeItem("rockyJob"); break; }
+      for (const ev of d.events) {
         if (ev.status === "working" && !playing && !audioQueue.length) state("thinking", "Rocky is checking…");
         if (ev.say) {
           if (!rockyBubble) rockyBubble = bubble("rocky", ev.say); else rockyBubble.textContent += " " + ev.say;
-          log.scrollTop = log.scrollHeight;
-          audioQueue.push({text: ev.say, audio: ev.audio}); playNext();
+          log.scrollTop = log.scrollHeight; audioQueue.push({text: ev.say, audio: ev.audio}); playNext();
         }
-        if (ev.done) serverDone = true;
       }
-    }
-  } catch (e) { bubble("rocky", "I lost the connection to the laptop. Is it on and online?"); }
-  serverDone = true; playNext();
+      from = d.next; localStorage.setItem("rockyJob", JSON.stringify({id, from}));
+      if (d.done) { localStorage.removeItem("rockyJob"); break; }
+    } catch (e) { if (++fails > 3) await new Promise(r => setTimeout(r, 3000)); }   // phone asleep / network blip: keep trying
+  }
+  if (my === pollToken) { serverDone = true; playNext(); }
 }
+function resumeJob() {
+  const s = localStorage.getItem("rockyJob"); if (!s) return;
+  try { const j = JSON.parse(s); pollJob(j.id, j.from); } catch (e) {}
+}
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") { resumeJob(); if (!$("dash").classList.contains("hide")) loadDash(); } });
+window.addEventListener("online", resumeJob);
+resumeJob();
+
+// ---- Status / mission control -------------------------------------------------------------------------------------
+let dashTimer = null;
+function esc(s) { return String(s ?? "").replace(/[&<>]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[c])); }
+async function loadDash() {
+  try {
+    const d = await (await fetch("status", {cache:"no-store"})).json();
+    if (d.loading || d.error) { $("dashBody").innerHTML = "<p>" + esc(d.error || "Loading…") + "</p>"; return; }
+    let h = `<p class="muted">Updated ${esc(d.time)} Dubai · laptop RAM free ${d.ram_free_mb} / ${d.ram_total_mb} MB</p><h3>Working now</h3>`;
+    for (const w of d.workers) h += `<div class="w ${w.who.startsWith("Claude") ? "cl" : w.who.startsWith("GPT") ? "gp" : "lp"}"><b>${esc(w.who)}</b> · ${esc(w.what)}<div class="muted">${esc(w.note)}</div></div>`;
+    h += "<h3>Progress</h3>";
+    for (const b of d.bars) h += `<div class="bar"><div class="bt">${esc(b.name)} <span>${b.pct}%</span></div><div class="track"><div class="fill ${b.state}" style="width:${b.pct}%"></div></div><div class="muted">${esc(b.note)}</div></div>`;
+    h += "<h3>Problems I am fixing</h3>" + (d.issues.length ? d.issues.map(i => `<div class="w iss">${esc(i.evidence)}<div class="muted">fix: ${esc(i.proposed_fix)}</div></div>`).join("") : "<p class='muted'>none flagged</p>");
+    h += "<h3>Experiments / ideas</h3>" + d.experiments.map(e => `<div class="muted">• ${esc(e)}</div>`).join("");
+    h += "<h3>Latest notes (next steps)</h3>" + d.notes.map(e => `<div class="muted">• ${esc(e)}</div>`).join("");
+    $("dashBody").innerHTML = h;
+  } catch (e) { $("dashBody").innerHTML = "<p>Laptop not reachable.</p>"; }
+}
+$("dashBtn").onclick = () => { $("dash").classList.remove("hide"); loadDash(); dashTimer = setInterval(loadDash, 8000); };
+$("dashClose").onclick = () => { $("dash").classList.add("hide"); clearInterval(dashTimer); };
 
 orb.onclick = () => {
   if (!inCall) { inCall = true; $("end").classList.remove("hide"); keepAwake(); bubble("rocky", "Haan boliye, main sun raha hoon."); listen(); return; }

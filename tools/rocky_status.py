@@ -1,0 +1,224 @@
+﻿"""Live 'mission control' snapshot for the Rocky Call page (button "Status"): who is working on what (Claude / GPT-Codex /
+laptop), progress bars in %, queue, experiments. Cheap file reads + one process listing; never starts or stops anything.
+Used by tools/rocky_call.py (GET /status). Test: python -m tools.rocky_status"""
+from __future__ import annotations
+
+import ctypes
+import json
+import re
+import subprocess
+import sys
+import time
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+NOWIN = getattr(subprocess, "CREATE_NO_WINDOW", 0)
+DUBAI = timezone(timedelta(hours=4))
+LONG_DEADLINE_IST = (18, 39)          # tonight's Luxury long slot (IST), updated by Rocky in rocky/status_extra.json
+
+FRIENDLY = {
+    "tag_seconds": "Footage tagging (local AI, helps Shorts supply)", "news_prep": "News prep (story research)",
+    "comment_replier": "Comment replies (members first)", "idle_worker": "Idle worker (spare-time jobs)",
+    "rocky_call": "Rocky Call server (this page)", "rocky_telegram": "Rocky Telegram bot", "rocky_mind": "Rocky Mind scan",
+    "send_candidates_tg": "Sending 16-channel videos to Telegram", "daily_metrics": "Daily numbers",
+    "compare_videos": "Video comparison", "post_helper": "Posts scheduler", "queue": "Factory render queue",
+}
+
+
+def _read(p: Path, default=""):
+    try:
+        return p.read_text(encoding="utf-8", errors="replace")
+    except OSError:
+        return default
+
+
+def _json(p: Path, default):
+    try:
+        return json.loads(_read(p) or "null") or default
+    except (json.JSONDecodeError, ValueError):
+        return default
+
+
+def free_ram_mb() -> tuple[int, int]:
+    class MS(ctypes.Structure):
+        _fields_ = [("l", ctypes.c_ulong), ("load", ctypes.c_ulong), ("tp", ctypes.c_ulonglong), ("ap", ctypes.c_ulonglong),
+                    ("tv", ctypes.c_ulonglong), ("av", ctypes.c_ulonglong), ("tpf", ctypes.c_ulonglong),
+                    ("apf", ctypes.c_ulonglong), ("e", ctypes.c_ulonglong)]
+    m = MS()
+    m.l = ctypes.sizeof(MS)
+    ctypes.windll.kernel32.GlobalMemoryStatusEx(ctypes.byref(m))
+    return int(m.ap / 2**20), int(m.tp / 2**20)
+
+
+def processes() -> list[tuple[str, str]]:
+    try:
+        w = subprocess.run(["wmic", "process", "where",
+                            "name='claude.exe' or name='codex.exe' or name='ffmpeg.exe' or name='python.exe' or name='llama-server.exe'",
+                            "get", "name,commandline", "/format:csv"], capture_output=True, text=True, encoding="utf-8",
+                           errors="replace", timeout=40, creationflags=NOWIN).stdout
+    except Exception:  # noqa: BLE001
+        return []
+    out = []
+    for l in w.splitlines():
+        if "," in l and not l.startswith("Node,"):
+            cmd, _, name = l.split(",", 1)[1].rpartition(",")
+            if name.strip().lower().endswith(".exe"):
+                out.append((name.strip().lower(), cmd))
+    return out
+
+
+def team_open() -> dict[str, str]:
+    """Open claim per agent from rocky/TEAM.md (last CLAIM that has no DONE after it)."""
+    last: dict[str, tuple[int, str, int]] = {}
+    for i, line in enumerate(_read(ROOT / "rocky" / "TEAM.md").splitlines()):
+        m = re.search(r"\b(CODEX|CLAUDE)(?:-\w+)?\b.*?\b(CLAIM|DONE)\b", line)
+        if not m:
+            continue
+        ag = m.group(1)
+        c = last.setdefault(ag, (-1, "", -1))
+        if m.group(2) == "CLAIM":
+            last[ag] = (i, line.strip(), c[2])
+        else:
+            last[ag] = (c[0], c[1], i)
+    return {a: re.sub(r"^.*?CLAIM:?\s*", "", t)[:200] for a, (ci, t, di) in last.items() if ci > di}
+
+
+def notes_tail(n: int = 4) -> list[str]:
+    ls = [l.strip() for l in _read(ROOT / "rocky" / "notes.md").splitlines() if l.strip()]
+    return [l[:230] for l in ls[-n:]]
+
+
+def classify(procs) -> list[dict]:
+    claims = team_open()
+    handoff = next((l for l in reversed(notes_tail(12)) if "HANDOFF" in l or "keepbusy" in l), "")
+    rows, ff = [], 0
+    for name, cmd in procs:
+        c = cmd.lower()
+        if name == "claude.exe":
+            if "--remote-control" in c:
+                rows.append(("Claude", "Rocky app (phone remote)", "idle until you message"))
+            elif "stream-json" in c:
+                rows.append(("Claude", "Rocky Call brain (answers you)", "answers questions"))
+            elif "keepbusy" in c:
+                rows.append(("Claude", "Always-On worker (keepbusy)", handoff[:160] or "continues unfinished jobs"))
+            else:
+                rows.append(("Claude", "Claude session", ""))
+        elif name == "codex.exe":
+            if " exec" in c:
+                rows.append(("GPT (Codex)", "Factory channels worker", claims.get("CODEX", "between jobs")))
+        elif name == "ffmpeg.exe":
+            ff += 1
+        elif name == "llama-server.exe":
+            rows.append(("Laptop", "Local AI model (clip tagging / comments)", "uses ~3 GB RAM"))
+        elif name == "python.exe":
+            if not cmd.strip():
+                continue
+            m = re.search(r"-m\s+(?:tools\.|lane\.)?([\w.]+)", cmd)
+            mod = (m.group(1) if m else (Path(cmd.split('"')[1]).name if '"' in cmd else "python")).split(".")[-1]
+            if mod in ("rocky_status", "python", "exe"):
+                continue
+            rows.append(("Laptop", FRIENDLY.get(mod, mod), ""))
+    if ff:
+        rows.append(("Laptop", f"Video render / frame check ({ff} ffmpeg)", "rendering"))
+    seen, out = set(), []
+    for who, what, note in rows:                       # collapse duplicates (venv launcher + real python)
+        k = (who, what)
+        if k in seen:
+            continue
+        seen.add(k)
+        out.append({"who": who, "what": what, "note": note})
+    return out
+
+
+def bar(name, pct, note="", state="run"):
+    return {"name": name, "pct": max(0, min(100, int(pct))), "note": note, "state": state}
+
+
+def bars() -> list[dict]:
+    now = datetime.now(DUBAI)
+    out = []
+    # 1) tonight's Luxury long
+    try:
+        extra = _json(ROOT / "rocky" / "status_extra.json", {})
+        chains = sorted((ROOT / "work" / extra.get("long_work", "s16")).glob("chain_r*.state"), key=lambda p: p.stat().st_mtime)
+        story = extra.get("long_story", "00p_robotaxi")
+        ready = bool(re.search(r"^ready:\s*true", _read(ROOT / "assets" / "stories" / f"{story}.yaml"), re.M))
+        st = _read(chains[-1]).strip() if chains else ""
+        slot = now.replace(hour=LONG_DEADLINE_IST[0], minute=LONG_DEADLINE_IST[1], second=0) - timedelta(hours=1.5)  # IST -> Dubai
+        hrs = (slot - now).total_seconds() / 3600
+        left = f"slot {LONG_DEADLINE_IST[0]}:{LONG_DEADLINE_IST[1]} IST, " + (f"{hrs:.1f} h left" if hrs > 0 else "slot time passed")
+        if ready:
+            out.append(bar("Luxury long tonight (robotaxi)", 95, "ready, waiting for upload " + left, "ok"))
+        elif st.startswith("failed"):
+            out.append(bar("Luxury long tonight (robotaxi)", 55, f"last check failed ({st}); fixing then re-run. {left}", "fail"))
+        elif st.startswith("done"):
+            out.append(bar("Luxury long tonight (robotaxi)", 80, f"checks done, final look + publish. {left}", "run"))
+        else:
+            out.append(bar("Luxury long tonight (robotaxi)", 45, f"round {len(chains)} running. {left}", "run"))
+    except Exception:  # noqa: BLE001
+        pass
+    # 2) Shorts of the latest planned day
+    try:
+        sys.path.insert(0, str(ROOT))
+        from tools.rocky_mind import slot_stats, channel_week_counts, parse_experiments
+        days = sorted((ROOT / "state" / "days").glob("*.json"))
+        if days:
+            s = slot_stats(_json(days[-1], {}))
+            pl = max(1, s["planned"])
+            out.append(bar(f"Shorts {days[-1].stem}", 100 * s["scheduled"] / pl,
+                           f"{s['scheduled']} scheduled / {s['planned']} planned, missed {s['missed']}",
+                           "ok" if s["missed"] == 0 else "fail"))
+        q = _json(ROOT / "factory" / "queue.json", [])
+        cnt = channel_week_counts(q, now)
+        reg = _json(ROOT / "factory" / "registry.json", [])
+        names = {r["key"]: r["name"] for r in reg}
+        for k, n in sorted(cnt.items(), key=lambda kv: kv[1]):
+            out.append(bar(f"{names.get(k, k)} (week, target 2)", 50 * n, f"{n} video(s) finished in 7 days", "ok" if n >= 2 else "run"))
+        ex = parse_experiments(_read(ROOT / "rocky" / "experiments.md"), now.date())
+        due = [e["id"] for e in ex if e["due"]]
+        out.append(bar("Experiments read on time", 100 * (len(ex) - len(due)) / max(1, len(ex)),
+                       f"{len(ex)} open, {len(due)} due: {', '.join(due[:6])}", "ok" if not due else "fail"))
+    except Exception as e:  # noqa: BLE001
+        out.append(bar("status internals", 0, f"{type(e).__name__}: {e}"[:120], "fail"))
+    # 3) story stock
+    try:
+        cur = _json(ROOT / "state" / "cursors.json", {})
+        used = set(cur.get("stories_done", [])) | set(cur.get("stories_blocked", []))
+        n = 0
+        for p in (ROOT / "assets" / "stories").glob("*.yaml"):
+            t = _read(p)
+            m = re.search(r"^id:\s*(\S+)", t, re.M)
+            if re.search(r"^ready:\s*true", t, re.M) and not (m and m.group(1).strip("'\"") in used):
+                n += 1
+        out.append(bar("Written Luxury stories ahead (need 5)", 20 * n, f"{n} ready", "ok" if n >= 5 else "fail"))
+    except Exception:  # noqa: BLE001
+        pass
+    # 4) factory finished videos
+    try:
+        fin = {p.parts[-3] for p in (ROOT / "factory" / "out").glob("*/*/final.mp4") if not p.parts[-2].startswith("_")}
+        ok = len(list((ROOT / "factory" / "upload_ok").glob("*.txt")))
+        out.append(bar("16 channels: perfect video approved", 0, f"{len(fin)} channels have a finished render, {ok} uploaded; none approved by you yet", "run"))
+    except Exception:  # noqa: BLE001
+        pass
+    return out
+
+
+def experiments_text() -> list[str]:
+    ls = [l for l in _read(ROOT / "rocky" / "experiments.md").splitlines() if re.match(r"^(E\d+|\d{4}-\d\d-\d\d .*(EXP|FACTORY|DSF)|DSF|FACTORY)", l) and "pending" in l]
+    ideas = [l.strip() for l in _read(ROOT / "rocky" / "notes.md").splitlines() if "DAILY IDEA" in l][-2:]
+    return [l[:170] for l in ls[-6:]] + [i[:200] for i in ideas]
+
+
+def snapshot() -> dict:
+    free, total = free_ram_mb()
+    procs = processes()
+    return {"time": datetime.now(DUBAI).strftime("%H:%M"), "ram_free_mb": free, "ram_total_mb": total,
+            "workers": classify(procs), "bars": bars(), "claims": team_open(), "notes": notes_tail(4),
+            "experiments": experiments_text(), "issues": [i for i in _json(ROOT / "rocky" / "mind" / "issues.json", {}).get("issues", [])
+                                                         if i.get("severity") == "high"][:6]}
+
+
+if __name__ == "__main__":
+    print(json.dumps(snapshot(), indent=1, ensure_ascii=False)[:6000])
+

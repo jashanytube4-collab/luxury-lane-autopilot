@@ -6523,6 +6523,7 @@
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 5,
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -6539,6 +6540,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 60
  },
  "hamdan bin mohammed launches new phase of dubai s happiness agenda": {
@@ -7734,7 +7736,7 @@
   "video_len": 60
  },
  "hamdan bin mohammed meets with local dignitaries and senior officials at za abeel majlis": {
-  "last_short": "2026-11-24",
+  "last_short": "2026-12-14",
   "long": "2026-10-20",
   "montage_exhausted": true,
   "montage_used": 7,
@@ -7756,8 +7758,21 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    11.953333333333331,
+    13.996666666666666
+   ],
+   [
+    15.153333333333332,
+    19.196666666666665
+   ],
+   [
+    21.58666666666667,
+    23.896666666666665
+   ]
+  ],
   "video_len": 58
  },
  "hamdan bin mohammed meets with members of the business and trading community": {

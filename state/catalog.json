@@ -3973,11 +3973,14 @@
  "hamdan bin mohammed attends sardinia endurance race": {},
  "hamdan bin mohammed attends second day of dubai games 2025": {
   "fails": 1,
+  "long_short": true,
   "montage_exhausted": true,
+  "no_hamdan": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-11-20",
+  "video_exhausted": true,
   "video_len": 42
  },
  "hamdan bin mohammed attends signing of agreement between rta and cruise to operate self driving taxis and ride hailing services in dubai": {
@@ -5716,6 +5719,8 @@
   "long": "2026-10-13"
  },
  "hamdan bin mohammed inaugurates biggest edition of idex in abu dhabi": {
+  "exp": "E8-question",
+  "fails": 1,
   "last_short": "2026-11-21",
   "long": "2026-10-23",
   "montage_exhausted": true,
@@ -10656,10 +10661,12 @@
   "last_short": "2026-10-08",
   "long": "2026-10-31",
   "no_video_until": "2026-11-18",
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-13",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 41
  },
  "hamdan bin mohammed uae is keen to develop camel racing sport": {},
@@ -15649,8 +15656,10 @@
   "toon": true
  },
  "khaled bin mohamed bin zayed hamdan bin mohammed bin rashid attend world governments summit 2025": {
-  "last_short": "2026-11-27",
+  "exp": "E8-question",
+  "last_short": "2026-12-15",
   "long": "2026-10-25",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 7,
   "recut": true,
@@ -15671,8 +15680,21 @@
    ]
   ],
   "remix_reset": "2026-11-24",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    7.22,
+    8.896666666666667
+   ],
+   [
+    25.486666666666668,
+    27.196666666666665
+   ],
+   [
+    52.25333333333333,
+    56.496667
+   ]
+  ],
   "video_len": 57
  },
  "khaled bin mohamed bin zayed hamdan bin mohammed bin rashid tour natural history museum abu dhabi in saadiyat cultural district": {

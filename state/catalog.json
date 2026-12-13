@@ -13742,7 +13742,24 @@
   "video_len": 38
  },
  "ig:dubaimediaoffice:17984230449065624": {
+  "last_short": "2026-12-14",
+  "long_short": true,
   "recycled": "2026-12-13",
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    50.65333333333333,
+    52.36333333333334
+   ],
+   [
+    5.6866666666666665,
+    8.396666666666667
+   ],
+   [
+    39.88666666666666,
+    41.86333333333334
+   ]
+  ],
   "video_len": 60
  },
  "ig:dubaimediaoffice:17987254074053166": {
@@ -16466,10 +16483,12 @@
  },
  "official film Ljy-Ppvg-bM :": {
   "montage_exhausted": true,
+  "no_hamdan": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 109
  },
  "official film MFmLhUDzoO4 uae honours indian captain smit machchhar for averting hijac": {

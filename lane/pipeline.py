@@ -26,6 +26,7 @@ from .brain import AIUnavailable, Brain
 from .config import WORK_DIR, load_config, load_secrets
 from .hamdan import Hamdan, Library, SourceError, load_events, save_events
 from .instagram import Instagram, sync as sync_instagram
+from .moments import similar_title
 from .report import RunReport, setup_logging
 from .posts import make_post
 from .quotes import harvest as harvest_quotes
@@ -55,12 +56,9 @@ _FILLER = {"the", "a", "an", "of", "and", "in", "at", "to", "his", "prince", "ha
 
 
 def _similar(a: str, b: str) -> bool:
-    """Two titles say the same thing (e.g. 'Prince Hamdan Brings Warmth' vs 'THE HUMAN SIDE | Fazza Brings Warmth')."""
-    wa = set(re.findall(r"[a-z]+", a.lower())) - _FILLER
-    wb = set(re.findall(r"[a-z]+", b.lower())) - _FILLER
-    if not wa or not wb:
-        return a.strip().lower() == b.strip().lower()
-    return len(wa & wb) / min(len(wa), len(wb)) >= 0.6
+    """Two titles say the same thing (e.g. 'Prince Hamdan Brings Warmth' vs 'THE HUMAN SIDE | Fazza Brings Warmth').
+    Same rule as moments.similar_title, so the title picker and this repeat guard never disagree."""
+    return similar_title(a, b)
 
 
 def _tags(base: list[str], extra: list[str], key: str) -> list[str]:
@@ -572,6 +570,25 @@ class Runner:
     def _recent_titles(self) -> list[str]:
         return self.state.cursors.get("recent_titles", [])[-300:]
 
+    def _fresh_title(self, p: dict, tries: int = 3) -> str:
+        """A made Short whose title repeats a recent one keeps its video and gets a new, non-repeating title
+        (written from its own script). Empty string = give up (the caller then drops the Short as before)."""
+        recent = self._recent_titles()[-120:]
+        script = p.get("script") or ""
+        if not script or not hasattr(self.brain, "retitle"):
+            return ""
+        for _ in range(tries):
+            try:
+                t = self.brain.retitle(script, recent)
+            except AIUnavailable:
+                raise
+            except Exception as e:  # noqa: BLE001
+                log.info("retitle failed: %s", str(e)[:120])
+                return ""
+            if 12 <= len(t) <= 90 and not any(_similar(t, r) for r in recent):
+                return t
+        return ""
+
     def _toon_ok(self, plan: dict) -> bool:
         from . import toon
         tc = toon.settings(self.cfg)
@@ -672,9 +689,13 @@ class Runner:
                 continue
             p = item["plan"]
             if not moment and any(_similar(p["title"], t) for t in self._recent_titles()[-120:]):
-                self.report.note(f"Skipped a Short whose title repeats a recent one: {p['title']}")
-                shutil.rmtree(item["work"], ignore_errors=True)
-                continue
+                fresh = self._fresh_title(p)
+                if not fresh:
+                    self.report.note(f"Skipped a Short whose title repeats a recent one: {p['title']}")
+                    shutil.rmtree(item["work"], ignore_errors=True)
+                    continue
+                log.info("Short title repeated a recent one (%s) -> new title: %s", p["title"][:60], fresh)
+                p["title"] = fresh
             hashtags = " ".join(self.cfg["youtube"].get("base_hashtags", []))
             credit = credit_line(item["music"])
             made_by = "Narration and edit" if (not moment or item.get("voiced")) else "Edit"

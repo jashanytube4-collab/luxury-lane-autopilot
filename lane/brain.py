@@ -445,6 +445,21 @@ class Brain:
             return script
         return out if words * 0.8 <= _words(out) <= words + 10 else script
 
+    def retitle(self, script: str, avoid: list[str]) -> str:
+        """A fresh YouTube title for an already-made Short whose first title repeated a recent one.
+        Built only from the Short's own narration, so it stays true to the video."""
+        prompt = (
+            "Write ONE YouTube Shorts title for this narrated Short about Prince Hamdan (Fazza).\n"
+            "Rules: begins with \"Prince Hamdan\" or \"Fazza\", then a CONCRETE thing from the narration (an action, "
+            "a place, a person, a number) plus emotion or curiosity. Max 60 characters, one emoji, no hashtags, "
+            "no years or dates, nothing that the narration does not say. Bad (too vague): \"His heart belongs to "
+            "Dubai\", \"Respect cannot be bought\".\n"
+            "Do NOT reuse the wording of these recent titles:\n" + "\n".join(f"- {t}" for t in avoid[-25:]) +
+            f"\n\nNarration:\n\"\"\"{script[:1200]}\"\"\"\n\nReply with the title only.")
+        out = clean(self.llm.chat([{"type": "text", "text": prompt}], schema=None, max_tokens=60,
+                                  temperature=0.9)).strip().strip('"').replace("#", "")
+        return out.splitlines()[0][:90] if out else ""
+
     def shorten(self, script: str, words: int) -> str:
         prompt = (f"Rewrite this narration in at most {words} words. Keep the opening hook, keep every fact exactly "
                   f"as stated (add none), keep the ending, same voice. Reply with the narration only.\n\n"

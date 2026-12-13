@@ -102,6 +102,20 @@ def news_title(event_title: str) -> str:
     return t if len(t) <= 72 else t[:70].rsplit(" ", 1)[0] + "…"
 
 
+_TITLE_FILLER = {"the", "a", "an", "of", "and", "in", "at", "to", "his", "prince", "hamdan", "sheikh", "fazza", "s",
+                 "with"}
+
+
+def similar_title(a: str, b: str) -> bool:
+    """Two titles say the same thing (shared by moment_title and the pipeline's repeat guard)."""
+    a, b = re.sub(r"#\w+", " ", a), re.sub(r"#\w+", " ", b)        # hashtags are the same on every Short
+    wa = set(re.findall(r"[a-z]+", a.lower())) - _TITLE_FILLER
+    wb = set(re.findall(r"[a-z]+", b.lower())) - _TITLE_FILLER
+    if not wa or not wb:
+        return a.strip().lower() == b.strip().lower()
+    return len(wa & wb) / min(len(wa), len(wb)) >= 0.6
+
+
 def moment_title(event_title: str, recent: list[str], rng: random.Random, fresh_news: bool = False,
                  descriptive_share: float = 0.0) -> str:
     """A poetic one-line title in the style of this channel's own best Shorts; not used in the last 4 days.
@@ -119,7 +133,10 @@ def moment_title(event_title: str, recent: list[str], rng: random.Random, fresh_
     from .quotes import fan_lines
     pool = POETIC + [x for x in fan_lines() if len(x) <= 70]
     seen = " ".join(r.lower() for r in recent[-120:])
-    fresh = [x for x in pool if x.lower().rstrip(".") not in seen] or pool
+    fresh = [x for x in pool if x.lower().rstrip(".") not in seen]
+    # the pipeline drops a Short whose title is *similar* to a recent one (word overlap), so pick only lines
+    # that pass the same check; otherwise finished Shorts were rendered and then thrown away (2026-12-13 run)
+    fresh = [x for x in fresh if not any(similar_title(x, r) for r in recent[-120:])] or fresh or pool
     line = rng.choice(fresh)
     emoji = rng.choice(["", "", " 👑", " ✨", " 🤍", " ❤️"])
     return f"{line}{emoji} {rng.choice(SHORT_TAGS)}"[:100]

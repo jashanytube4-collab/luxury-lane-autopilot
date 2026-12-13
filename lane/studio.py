@@ -405,7 +405,7 @@ class Studio:
         title = moment_title("", recent_titles, rng)
         voiced = res.voice_engine != "none"
         plan = {"title": title, "description": moment_description({}, rng), "tags": moment_tags({}),
-                "hook_text": caption, "shots": shots}
+                "hook_text": caption, "shots": shots, "script": script or ""}
         sources = {k: [[r["a"], r["b"]]] for k, _, r in picked}
         unit = f"montage|{'+'.join(sorted(_slug(k) for k in sources))}|{len(usage.get('_montages', []))}"
         return {"path": res.path, "plan": plan, "unit": unit, "ranges": [], "music": res.music, "work": work,

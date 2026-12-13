@@ -9505,13 +9505,22 @@
   "video_len": 76
  },
  "hamdan bin mohammed receives hazza bin zayed in dubai": {
-  "last_short": "2026-10-08",
+  "last_short": "2026-12-15",
   "long": "2026-11-02",
   "no_video_until": "2026-11-18",
   "recut": true,
   "recycled": "2026-12-13",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    41.92,
+    45.963333000000006
+   ],
+   [
+    16.453333333333337,
+    18.13
+   ]
+  ],
   "video_len": 46
  },
  "hamdan bin mohammed receives head of chechen republic": {

@@ -45,6 +45,13 @@ def free_ram_mb() -> tuple[int, int]:
         _fields_ = [("l", ctypes.c_ulong), ("load", ctypes.c_ulong), ("tp", ctypes.c_ulonglong), ("ap", ctypes.c_ulonglong),
                     ("tv", ctypes.c_ulonglong), ("av", ctypes.c_ulonglong), ("tpf", ctypes.c_ulonglong),
                     ("apf", ctypes.c_ulonglong), ("e", ctypes.c_ulonglong)]
+    if not hasattr(ctypes, "windll"):     # the autopilot's self-test runs on Linux (GitHub): no laptop RAM to read there
+        try:
+            info = dict(l.split(":", 1) for l in Path("/proc/meminfo").read_text().splitlines() if ":" in l)
+            kb = lambda k: int(info[k].split()[0])  # noqa: E731
+            return kb("MemAvailable") // 1024, kb("MemTotal") // 1024
+        except (OSError, KeyError, ValueError):
+            return 0, 0
     m = MS()
     m.l = ctypes.sizeof(MS)
     ctypes.windll.kernel32.GlobalMemoryStatusEx(ctypes.byref(m))

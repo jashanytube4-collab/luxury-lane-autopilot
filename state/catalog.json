@@ -6805,6 +6805,7 @@
   "long": "2026-10-16",
   "montage_exhausted": true,
   "montage_used": 2,
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -6817,6 +6818,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 27
  },
  "hamdan bin mohammed meets director generals and executives of dubai government entities": {
@@ -10816,8 +10818,9 @@
   "video_exhausted": true
  },
  "hamdan bin mohammed visits abu dhabi international hunting and equestrian exhibition 2026": {
+  "exp": "E8-question",
   "fails": 1,
-  "last_short": "2026-11-25",
+  "last_short": "2026-12-14",
   "long": "2026-10-28",
   "montage_exhausted": true,
   "montage_used": 10,
@@ -10848,8 +10851,29 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    16.186666666666667,
+    19.296666666666663
+   ],
+   [
+    36.92,
+    38.830000000000005
+   ],
+   [
+    41.85333333333333,
+    43.93000000000001
+   ],
+   [
+    65.95333333333333,
+    68.09666666666666
+   ],
+   [
+    75.18666666666667,
+    78.663333
+   ]
+  ],
   "video_len": 79
  },
  "hamdan bin mohammed visits adihex 2025": {
@@ -13720,7 +13744,9 @@
  },
  "ig:dubaimediaoffice:17879245644689188": {
   "long": "2026-11-02",
+  "no_hamdan": true,
   "recycled": "2026-12-13",
+  "video_exhausted": true,
   "video_len": 27
  },
  "ig:dubaimediaoffice:17908831533331802": {

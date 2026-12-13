@@ -9888,6 +9888,9 @@
   "video_exhausted": true,
   "video_len": 99
  },
+ "hamdan bin mohammed meets qatari prime minister and bahraini national security advisor": {
+  "toon_fails": 1
+ },
  "hamdan bin mohammed meets students of dubai schools": {
   "fails": 1,
   "last_short": "2026-11-28",
@@ -24305,7 +24308,8 @@
  },
  "uae president receives prime minister of qatar": {
   "long_short": true,
-  "no_hamdan": true
+  "no_hamdan": true,
+  "toon": true
  },
  "uae president receives sheikh hamdan bin mohammed": {
   "post_photos": [

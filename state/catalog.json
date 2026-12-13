@@ -13874,7 +13874,9 @@
  },
  "ig:dubaimediaoffice:18115077451992161": {
   "long": "2026-11-02",
+  "photo_exhausted": true,
   "recycled": "2026-12-13",
+  "video_exhausted": true,
   "video_len": 85
  },
  "ig:dubaimediaoffice:18125521951935782": {
@@ -13901,12 +13903,38 @@
   "video_len": 122
  },
  "ig:dubaimediaoffice:18133213366644785": {
-  "last_short": "2026-10-24",
+  "last_short": "2026-12-14",
   "long": "2026-10-30",
+  "long_short": true,
   "recut": true,
   "recycled": "2026-12-13",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    28.580000000000002,
+    31.15
+   ],
+   [
+    101.06,
+    103.07
+   ],
+   [
+    103.46,
+    105.55
+   ],
+   [
+    253.94,
+    255.58999999999997
+   ],
+   [
+    264.38000000000005,
+    265.99
+   ],
+   [
+    285.38000000000005,
+    287.03
+   ]
+  ],
   "video_len": 328
  },
  "ig:dubaimediaoffice:18134849212629565": {
@@ -16694,7 +16722,9 @@
   "video_len": 85
  },
  "official film TTidoMuILjM 2026-2027": {
+  "photo_exhausted": true,
   "recycled": "2026-12-13",
+  "video_exhausted": true,
   "video_len": 85
  },
  "official film WFahD-cr5s8 official footage of sheikh hamdan": {

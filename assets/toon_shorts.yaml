@@ -57,3 +57,123 @@ shorts:
       Dubai is a small city with a very big plan. Prince Hamdan launched Dubai Global, a plan for fifty trade offices across the world.
       The offices cover five continents. The goal is simple, to bring the world's business to Dubai.
       What do you think? Tell us in the comments.
+  # 2026-12-13 restock (keepbusy): 12 more, facts only from assets/fazza_facts.yaml
+  - id: fazza_30x30
+    title: Prince Hamdan's 30-Day Challenge For A Whole City
+    hook: 30 MINUTES. 30 DAYS.
+    description: How Dubai's Crown Prince got a whole city moving.
+    tags: [fazza, prince hamdan, dubai fitness challenge, 30x30, dubai]
+    script: >-
+      Prince Hamdan once asked an entire city to move. He launched the Dubai Fitness Challenge, known as the 30 by 30.
+      The idea is simple: 30 minutes of activity every day, for 30 days.
+      Running, cycling, any sport that gets people moving counts.
+      Could you do 30 minutes for 30 days? Tell us below.
+  - id: fazza_highway_run
+    title: The Day Dubai's Famous Highway Turns Into A Running Track
+    hook: NO CARS ON THIS ROAD
+    description: Sheikh Zayed Road becomes a giant track for the Dubai Run and Dubai Ride.
+    tags: [fazza, prince hamdan, dubai run, dubai ride, sheikh zayed road]
+    script: >-
+      Sheikh Zayed Road is Dubai's famous highway, lined with towers. But for the Dubai Fitness Challenge, the cars disappear.
+      The road turns into a giant running track for the Dubai Run.
+      Then it becomes a cycling track for the Dubai Ride, with thousands of riders.
+      Prince Hamdan's fitness challenge made it happen. Would you run it? Tell us in the comments.
+  - id: fazza_photo_award
+    title: Prince Hamdan Created A Photography Prize For The World
+    hook: HIS OTHER PASSION
+    description: The international photography award founded by Dubai's Crown Prince.
+    tags: [fazza, prince hamdan, photography, photography award, dubai]
+    script: >-
+      Prince Hamdan loves photography. So he founded a photography award with his own name, the Hamdan International Photography Award.
+      Photographers from all over the world send in their best pictures.
+      The winners are celebrated in Dubai. On his own Instagram he shares photos of animals, sport and adventures too.
+      Would you enter your best photo? Tell us below.
+  - id: fazza_children_names
+    title: The Names Prince Hamdan Chose For His Children
+    hook: EVERY NAME HAS A STORY
+    description: How Prince Hamdan honoured his parents in his children's names.
+    tags: [fazza, prince hamdan, family, children, dubai]
+    script: >-
+      Prince Hamdan chose his children's names with care. His son Mohammed is named after his father, Sheikh Mohammed, the Ruler of Dubai.
+      His daughter Hind is named after his mother, Sheikha Hind. His twins are called Rashid and Shaikha.
+      Two of the names honour the people who raised him. Which name do you like most? Tell us below.
+  - id: fazza_three_weddings
+    title: Three Royal Brothers Who Shared One Wedding Celebration
+    hook: THREE WEDDINGS. ONE NIGHT.
+    description: Prince Hamdan's royal wedding, celebrated together with two of his brothers.
+    tags: [fazza, prince hamdan, royal wedding, maktoum, dubai]
+    script: >-
+      Prince Hamdan did not celebrate his royal wedding alone. It was held together with two of his brothers, Maktoum and Ahmed.
+      Three royal celebrations took place at Dubai World Trade Centre.
+      He had married Sheikha Shaikha bint Saeed Al Maktoum. Imagine three royal weddings under one roof.
+      Would you share your big day? Tell us below.
+  - id: fazza_defence_minister
+    title: Prince Hamdan Took Over A Job His Father Held
+    hook: FROM CADET TO MINISTER
+    description: Dubai's Crown Prince became the UAE's Minister of Defence.
+    tags: [fazza, prince hamdan, minister of defence, uae, sandhurst]
+    script: >-
+      Prince Hamdan now holds a job his father held before him. He became the UAE's Minister of Defence, taking over from Sheikh Mohammed himself.
+      He also became Deputy Prime Minister of the country.
+      Long before that, he trained as an officer cadet at Sandhurst in the United Kingdom.
+      What do you think about this? Tell us in the comments.
+  - id: fazza_council_first
+    title: Before He Was Crown Prince, He Already Led Dubai's Council
+    hook: HE LED BEFORE THE CROWN
+    description: Prince Hamdan chaired the Dubai Executive Council before he became Crown Prince.
+    tags: [fazza, prince hamdan, dubai executive council, crown prince, dubai]
+    script: >-
+      Prince Hamdan was leading before he wore the title Crown Prince. He first became Chairman of the Dubai Executive Council, which steers the city's government.
+      Only later was he named Crown Prince of Dubai.
+      Today the council he chairs approves big plans for the city, from roads to new projects.
+      Did you know this about him? Tell us below.
+  - id: fazza_classrooms
+    title: Prince Hamdan's Classrooms From Dubai To London
+    hook: WHERE HE STUDIED
+    description: The schools of Dubai's Crown Prince.
+    tags: [fazza, prince hamdan, education, london school of economics, sandhurst]
+    script: >-
+      Prince Hamdan's school days started in Dubai, at Rashid School for Boys.
+      Then he trained at the Royal Military Academy Sandhurst in the United Kingdom.
+      He also studied at the London School of Economics, and back home at the Dubai School of Government.
+      Which of these schools would you pick? Tell us in the comments.
+  - id: fazza_ascot
+    title: Prince Hamdan At Royal Ascot, Where Horses Rule
+    hook: A ROYAL DAY AT THE RACES
+    description: Prince Hamdan's link with Royal Ascot and Godolphin racing.
+    tags: [fazza, prince hamdan, royal ascot, godolphin, horse racing]
+    script: >-
+      Royal Ascot in England is one of the most famous horse racing meetings in the world.
+      Prince Hamdan is regularly seen there, among the crowds in their finest outfits.
+      He is closely linked with Godolphin racing, the racing team of Dubai. Horses run deep in his family.
+      Which race would you watch with him? Tell us below.
+  - id: fazza_followers
+    title: Why 17 Million People Follow Prince Hamdan
+    hook: 17 MILLION FOLLOWERS
+    description: What Dubai's Crown Prince shares with his Instagram followers.
+    tags: [fazza, prince hamdan, instagram, followers, dubai]
+    script: >-
+      More than 17 million people follow Prince Hamdan on Instagram. What do they see?
+      Animals, poetry, sport, photography and adventures.
+      One post shows him in the sea off Fujairah, the next jumping from a plane as a skydiver.
+      That mix is why so many people follow him. Do you follow him too? Tell us below.
+  - id: fazza_four_roles
+    title: The Four Big Roles Prince Hamdan Holds At Once
+    hook: ONE MAN. FOUR ROLES.
+    description: Crown Prince, council chairman, Deputy Prime Minister and Minister of Defence.
+    tags: [fazza, prince hamdan, crown prince, deputy prime minister, minister of defence]
+    script: >-
+      How many jobs can one man hold? Prince Hamdan holds four big ones.
+      He is the Crown Prince of Dubai. He chairs the Dubai Executive Council that steers the city's government.
+      For the whole country, he is Deputy Prime Minister. And he is also the UAE's Minister of Defence.
+      Which role do you think is the hardest? Tell us in the comments.
+  - id: fazza_mother_hind
+    title: Prince Hamdan's Mother And The Daughter Named After Her
+    hook: A NAME FROM HIS MOTHER
+    description: Sheikha Hind bint Maktoum and Prince Hamdan's daughter Hind.
+    tags: [fazza, prince hamdan, sheikha hind, family, dubai]
+    script: >-
+      Prince Hamdan's mother is Sheikha Hind bint Maktoum bin Juma Al Maktoum.
+      His father is Sheikh Mohammed, the Ruler of Dubai. When Prince Hamdan's own daughter was born, he gave her a special name.
+      He named her Hind, after his mother. A family name passed on with love.
+      What do you think? Tell us in the comments.

@@ -21,6 +21,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 37
  },
  "crown prince attends al falasi s wedding": {
@@ -398,6 +399,7 @@
     45.63
    ]
   ],
+  "video_exhausted": true,
   "video_len": 62
  },
  "dubai crown prince hands over hamdan bin mohammed program for smart government flag to dubai police": {
@@ -5931,6 +5933,7 @@
     30.863333333333333
    ]
   ],
+  "video_exhausted": true,
   "video_len": 60
  },
  "hamdan bin mohammed inaugurates dubai fitness challenge": {
@@ -8140,7 +8143,7 @@
   "video_len": 63
  },
  "hamdan bin mohammed meets with top performing school and university graduates": {
-  "last_short": "2026-11-25",
+  "last_short": "2026-12-16",
   "long": "2026-10-17",
   "montage_exhausted": true,
   "montage_used": 17,
@@ -8178,8 +8181,21 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    7.453333333333333,
+    9.096666666666668
+   ],
+   [
+    13.62,
+    15.73
+   ],
+   [
+    36.35333333333333,
+    39.56333333333334
+   ]
+  ],
   "video_len": 63
  },
  "hamdan bin mohammed meets with uae diplomatic mission in india commends ministry of foreign affairs efforts": {
@@ -10331,6 +10347,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 84
  },
  "hamdan bin mohammed reviews progress of key initiatives under dubai s education 33 strategy": {
@@ -10728,6 +10745,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 70
  },
  "hamdan bin mohammed tours dubai airshow 2025": {
@@ -12562,6 +12580,7 @@
     34.550000000000004
    ]
   ],
+  "video_exhausted": true,
   "video_len": 39
  },
  "hamdan bin mohammed visits hms mirdif hospital and barraquer eye hospital underscoring the role of private healthcare in community service": {
@@ -13408,6 +13427,7 @@
   "remix_reset": "2026-11-24",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 34
  },
  "hamdan bin mohammed wgs 2022 reflects mohammed bin rashid s vision": {
@@ -15462,7 +15482,9 @@
  },
  "ig:faz3:17977596494617750": {
   "long": "2026-10-31",
-  "recycled": "2026-12-13"
+  "recycled": "2026-12-13",
+  "video_exhausted": true,
+  "video_len": 48
  },
  "ig:faz3:17980436306441695": {
   "no_hamdan": true,
@@ -15619,7 +15641,9 @@
  },
  "ig:faz3:18078859945409245": {
   "long": "2026-11-02",
-  "recycled": "2026-12-13"
+  "recycled": "2026-12-13",
+  "video_exhausted": true,
+  "video_len": 90
  },
  "ig:faz3:18095594779160670": {
   "long": "2026-11-03",
@@ -16441,6 +16465,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 675
  },
  "official film 2m4Im6TZd-A religious, focused: machchhar family shares captain smit’s j": {
@@ -18307,6 +18332,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 76
  },
  "official film wSZx-cBwTn0 why the military is creating artificial reefs to protect u.s": {
@@ -18741,6 +18767,7 @@
     36.67000000000001
    ]
   ],
+  "video_exhausted": true,
   "video_len": 39
  },
  "president receives hamdan and maktoum bin mohammed": {

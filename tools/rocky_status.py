@@ -278,6 +278,54 @@ def channel_items() -> list[dict]:
         out.append(_item(ch["name"], pct, (n.get("note", "") + " — " if n.get("note") else "") + steps, eta=n.get("eta", "")))
     return out
 
+def luxury_schedule() -> dict:
+    """Today / tomorrow / day after + weekly picture from state/days (planned by the autopilot)."""
+    today = datetime.now(DUBAI).date()
+    ok = ("scheduled", "published", "done")
+
+    def day(d):
+        p = ROOT / "state" / "days" / f"{d.isoformat()}.json"
+        if not p.exists():
+            return None
+        c = {"shorts": 0, "shorts_ok": 0, "missed": 0, "toon": 0, "long": 0, "long_ok": 0, "post": 0, "post_ok": 0}
+        for s in _json(p, {}).get("slots", []):
+            t, st = s.get("type"), s.get("status")
+            if t == "short":
+                c["shorts"] += 1
+                c["shorts_ok"] += st in ok
+                c["missed"] += st == "missed"
+                c["toon"] += (s.get("kind") == "toon" or s.get("type") == "toon") and st in ok
+            elif t == "long":
+                c["long"] += 1
+                c["long_ok"] += st in ok
+            elif t == "post":
+                c["post"] += 1
+                c["post_ok"] += st in ok
+        return c
+
+    items = []
+    names = ["Today", "Tomorrow", "Day after"]
+    for n, off in zip(names, range(3)):
+        c = day(today + timedelta(days=off))
+        if c is None:
+            items.append(_item(f"{n}: not planned yet", 0, "autopilot plans the day at its next run", "run", "next run"))
+            continue
+        sh = max(1, c["shorts"])
+        items.append(_item(f"{n}: Shorts", 100 * c["shorts_ok"] / sh, f"{c['shorts_ok']} of {c['shorts'] or 30} scheduled, {c['missed']} missed, {c['toon']} animated",
+                           "ok" if c["shorts_ok"] >= 0.8 * sh else "fail"))
+        items.append(_item(f"{n}: long video", 100 * c["long_ok"] / max(1, c["long"]) if c["long"] else 0,
+                           "scheduled" if c["long_ok"] else "NOT scheduled yet", "ok" if c["long_ok"] else "fail"))
+        if c["post"]:
+            items.append(_item(f"{n}: Posts", 100 * c["post_ok"] / c["post"], f"{c['post_ok']} of {c['post']}"))
+    w = [day(today - timedelta(days=i)) for i in range(7)]
+    w = [x for x in w if x]
+    sh, shok = sum(x["shorts"] for x in w), sum(x["shorts_ok"] for x in w)
+    lg, lgok = len(w), sum(1 for x in w if x["long_ok"])
+    items.append(_item("This week: Shorts", 100 * shok / max(1, sh), f"{shok} scheduled of {sh} planned in last 7 days", "ok" if shok >= 0.8 * sh else "fail"))
+    items.append(_item("This week: long videos", 100 * lgok / max(1, lg), f"{lgok} of {lg} days had a long video", "ok" if lgok >= lg - 1 else "fail"))
+    return {"id": "sched", "title": "Luxury Lane — schedule (Shorts 30/day, long, animated, posts)",
+            "pct": sum(i["pct"] or 0 for i in items) / max(1, len(items)), "eta": "updates after every autopilot run (about every 3 h)",
+            "items": items, "info": "Read from the autopilot's daily plan. Shorts = scheduled out of 30. Animated = cartoon Shorts that need no footage. 'NOT scheduled yet' for a long video means no ready story reached the autopilot."}
 
 def projects() -> list[dict]:
     now = datetime.now(DUBAI)
@@ -308,6 +356,7 @@ def projects() -> list[dict]:
     lux_pct = sum(i["pct"] or 0 for i in items[1:]) / max(1, len(items) - 1)
     L.append({"id": "lux", "title": "Operation 1 Lakh — Luxury Lane", "pct": lux_pct, "eta": "Rs1 lakh/month = long-term; daily steps below", "items": items,
               "info": "Goal: Rs1 lakh/month from Luxury Lane. The big bar is the average of the daily building blocks below (tonight's long video, Shorts, story stock, experiments). Money today shows how far revenue is from the first target."})
+    L.append(luxury_schedule())
     ch = channel_items()
     L.append({"id": "pc", "title": "Project Correction — 16 channels", "pct": sum(c["pct"] or 0 for c in ch) / max(1, len(ch)),
               "eta": "1 perfect video each, shown to you first", "items": ch,
@@ -376,6 +425,7 @@ def _snapshot(free, total, procs) -> dict:
 
 if __name__ == "__main__":
     print(json.dumps(snapshot(), indent=1, ensure_ascii=False)[:6000])
+
 
 
 

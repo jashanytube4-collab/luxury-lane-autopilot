@@ -163,7 +163,8 @@ class Studio:
                 continue
             if ev.get("video") and not u.get("video_exhausted"):
                 vids.append(k)
-            elif len(ev.get("photos", [])) >= 3 and not u.get("photo_short") and u.get("no_photo_until", "") <= now:
+            elif (len(ev.get("photos", [])) >= 3 and not u.get("photo_short") and u.get("no_photo_until", "") <= now
+                  and not self.photos_exhausted(ev, u)):
                 pics.append(k)
         key = lambda k: (events[k].get("date") or "0000", k)  # noqa: E731
         vids.sort(key=key, reverse=True)
@@ -175,6 +176,13 @@ class Studio:
                                        and NEWS_HOOK.search(events[k].get("title", ""))),))
         rest = [k for k in vids + pics if k not in fresh]
         return fresh + rest
+
+    @staticmethod
+    def photos_exhausted(ev: dict, u: dict) -> bool:
+        """Fewer than 3 photos show him: a photo story can never give a Short (photos and the face check never change).
+        A photo-only event with video_exhausted got that flag from the same check before photo_exhausted existed
+        (2026-12-13: 58 such events were re-tried in every run and filled the first 12 candidate places)."""
+        return bool(u.get("photo_exhausted") or (u.get("video_exhausted") and not ev.get("video")))
 
     def make_short(self, key: str, ev: dict, usage: dict, recent: list[str], seed: int) -> dict | None:
         """Returns {"path", "plan", "unit", "ranges", "music", ...} or None if this event gave nothing usable."""
@@ -214,11 +222,15 @@ class Studio:
                 u["no_photo_until"] = (datetime.now(timezone.utc) + timedelta(days=2)).date().isoformat()
                 return None
             u["no_hamdan" if not photos else "video_exhausted"] = True
+            if photos:
+                u["photo_exhausted"] = True
             return None
         for p, s in photos[: (2 if items else 5)]:
             items.append({"kind": "photo", "path": str(p), "focus": s.cx, "b64": image_b64(p)})
         if len(items) < 3:
             u["video_exhausted"] = True
+            if len(photos) < 3:
+                u["photo_exhausted"] = True
             return None
         brief, text = self.article_text(ev)
         question = random.Random(seed + 11).random() < float(cfg["short"].get("question_share", 0.0))
@@ -297,9 +309,13 @@ class Studio:
         if sum(r["b"] - r["a"] for r in runs) < lo:      # not enough of him left in this video for a full moment
             u["video_exhausted"] = True
             return None
+        recut = bool(u.get("recut"))     # recycled footage (its older Shorts' ranges were freed): never the old cut again
+        if recut:
+            runs = recut_runs(runs, rng, float(sc.get("moment_min_piece", 4.0)))
         want = round(rng.uniform(lo, hi), 2)              # a different length every time (never a robotic 16.0 s)
         picked: list[dict] = []
-        for r in sorted(runs, key=lambda r: -r["size"] * min(r["b"] - r["a"], 12.0)):
+        jitter = {id(r): (rng.uniform(0.3, 1.0) if recut else 1.0) for r in runs}
+        for r in sorted(runs, key=lambda r: -r["size"] * min(r["b"] - r["a"], 12.0) * jitter[id(r)]):
             if sum(x["b"] - x["a"] for x in picked) >= want or len(picked) == max_pieces:
                 break
             if all(r["a"] >= x["b"] + 1 or r["b"] <= x["a"] - 1 for x in picked):
@@ -314,7 +330,10 @@ class Studio:
         work = self.work / f"moment_{_slug(key)}_{seed % 10000}"
         out = work / "short.mp4"
         caption = moment_caption(ev.get("title", ""), rng)
-        script = self._voiceover(ev, rng, duration, self._wants_voice(rng))
+        wants = recut or self._wants_voice(rng)        # re-used footage always carries a fresh true voice-over
+        script = self._voiceover(ev, rng, duration, wants)
+        if recut and not script:
+            return None      # no true voice-over text available: no silent re-cut of old footage
         res = produce_moment(video, shots, self.cfg, work, out, seed, duration, caption, script, self.brain.shorten)
         fresh = (ev.get("date") or "")[:10] >= (datetime.now(timezone.utc).date() - timedelta(days=3)).isoformat()
         title = moment_title(ev.get("title", ""), recent_titles, rng, fresh_news=fresh,
@@ -515,6 +534,20 @@ class Studio:
         result = produce_episode(theme=topic["angle"], chapters_in=chapters, package=package, cfg=self.cfg, work=work,
                                  seed=seed, hero=hero, reserve=reserve)
         return result, [k for _, k, *_ in chosen] + [k for _, k, *_ in scored[chapters_wanted:]]
+
+
+def recut_runs(runs: list[dict], rng: random.Random, min_piece: float) -> list[dict]:
+    """Recycled footage: every moment is trimmed to a random inner piece (min_piece s and up), so a re-cut never
+    repeats an earlier Short's exact cut (new start, new length, new order) even though the same scenes of him may be used again."""
+    out = []
+    for r in runs:
+        span = r["b"] - r["a"]
+        if span < min_piece:
+            continue
+        length = rng.uniform(max(min_piece, 0.6 * span), span) if span > min_piece + 0.2 else span   # 60-100% of it
+        a = r["a"] + rng.uniform(0, span - length)
+        out.append({**r, "a": round(a, 3), "b": round(a + length, 3)})
+    return out
 
 
 def _mood(topic_id: str) -> str:

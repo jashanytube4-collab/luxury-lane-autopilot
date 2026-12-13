@@ -97,6 +97,7 @@ class Runner:
         self.channel_uploads: list[dict] | None = None   # what is already on the channel (duplicate guard)
         self.made = 0
         self._dry: set[bool] = set()     # kinds of Short that found no fresh footage earlier in this run
+        self._tried: dict[bool, set] = {}  # events each kind (moment / narrated) already tried this run
 
     @property
     def usage(self) -> dict:
@@ -206,11 +207,14 @@ class Runner:
         today = datetime.now(timezone.utc).date()
 
         def supply(rest: int) -> int:
-            # footage that already gave a Short counts fully; untried footage about half (≈54% turn out to show him)
+            # footage that already gave a Short counts fully; untried footage about half (≈54% turn out to show him).
+            # Only footage that is NOT used up counts: an event whose video is exhausted is still a candidate for its
+            # photos, but gives no footage (2026-12-13: 231 counted, 0 real, so the recycling below never started)
             n = 0.0
             for k in self.studio.short_candidates(self.events, self.usage, today.isoformat(), rest):
-                if self.events[k].get("video"):
-                    n += 1.0 if self.usage.get(k, {}).get("shorts_made", 0) >= 1 else 0.5
+                u = self.usage.get(k, {})
+                if self.events[k].get("video") and not u.get("video_exhausted"):
+                    n += 1.0 if u.get("shorts_made", 0) >= 1 else 0.5
             return int(n)
 
         if not self.state.cursors.get("photo_block_healed"):
@@ -247,15 +251,25 @@ class Runner:
                 if not u or not ev.get("video") or u.get("rejected") or u.get("no_hamdan") or u.get("fails", 0) >= 2:
                     continue
                 used_up = u.get("video_exhausted") or u.get("shorts_made", 0) >= self.studio.event_cap(u)
-                if used_up and u.get("shorts_made", 0) >= 1 and u.get("last_short", "9999") <= cutoff:
+                if not used_up or u.get("recycled", "0000") > cutoff:
+                    continue
+                if u.get("shorts_made", 0) >= 1 and u.get("last_short", "9999") <= cutoff:
+                    # its Shorts went out long ago: the same scenes may come back, always re-cut (Studio.recut_runs:
+                    # new start/length/order) with a fresh true voice-over
                     u.pop("video_exhausted", None)
-                    u["shot_ranges"], u["shorts_made"], u["recycled"] = [], 0, today.isoformat()
+                    u["shot_ranges"], u["shorts_made"], u["recycled"], u["recut"] = [], 0, today.isoformat(), True
+                    back += 1
+                elif not u.get("shorts_made") and u.get("video_exhausted"):
+                    # never gave a Short: it was judged under older, stricter rules (moment pieces from 4 s, at most
+                    # 3 cuts). It gets one fresh look per window with the current rules; its used ranges stay.
+                    u.pop("video_exhausted", None)
+                    u["recycled"] = today.isoformat()
                     back += 1
             if back:
                 self.state.save()
                 have = supply(rest)
-                self.report.note(f"{back} older footage event(s) came back for fresh Shorts "
-                                 f"(their Shorts went out {window}+ days ago)")
+                self.report.note(f"{back} older footage event(s) came back for fresh re-cut Shorts "
+                                 f"(rested {window}+ days; old Shorts re-cut with a new voice-over, never-used ones re-checked)")
         if have < need and sc.get("deep_cut") is None:
             # Instagram (or any new source) is not keeping up: long official videos are cut deeper, one Short per
             # 45 s of video, always from time ranges no earlier Short used (state: shot_ranges), him clearly in frame
@@ -615,7 +629,8 @@ class Runner:
             done = self._fill_short(day, slot, plan, moment)
             if done is not None:
                 return done
-            self._dry.add(moment)
+            if not self._more_left(day, moment):
+                self._dry.add(moment)    # dry only when no untried candidate is left (was: after 12 misses)
         # old footage re-cut as short new pieces from many videos
         if REMIX not in self._dry:
             done = self._fill_short(day, slot, plan, True, remix=True)
@@ -632,6 +647,12 @@ class Runner:
         self.report.problem("No usable material left for Shorts today")
         return False
 
+    def _more_left(self, day, moment: bool) -> bool:
+        tried = self._tried.get(bool(moment), set())
+        return any(k not in tried and (not moment or (self.events[k].get("video")
+                                                      and not self.usage.get(k, {}).get("video_exhausted")))
+                   for k in self.studio.short_candidates(self.events, self.usage, day.isoformat()))
+
     @staticmethod
     def _toon_today(plan: dict) -> int:
         return sum(1 for s in (plan or {}).get("slots", []) if s.get("kind") == "toon")
@@ -640,12 +661,16 @@ class Runner:
                     remix: bool = False, toon_short: bool = False) -> bool | None:
         at = datetime.fromisoformat(slot["at"])
         tries, started = 0, time.time()
-        keys = [] if remix else self.studio.short_candidates(self.events, self.usage, day.isoformat())[:12]
+        tried = self._tried.setdefault(bool(moment), set())
+        keys = [] if remix or toon_short else [
+            k for k in self.studio.short_candidates(self.events, self.usage, day.isoformat())
+            if k not in tried and (not moment or (self.events[k].get("video")
+                                                  and not self.usage.get(k, {}).get("video_exhausted")))][:12]
         if toon_short:
             keys = [TOON, TOON]
         elif remix:
             keys = [REMIX, REMIX]
-        elif moment and self.cfg["short"].get("deep_cut") is not False:
+        elif moment and self.cfg["short"].get("deep_cut") is not False and MONTAGE not in self._dry:
             keys = keys + [MONTAGE]          # fallback when no single event can give a moment (see Studio.make_montage)
         for key in keys:
             if time.time() - started > 20 * 60:     # rejected events are remembered, so the next slot goes on from here
@@ -655,8 +680,8 @@ class Runner:
                 self.report.note("Run time budget reached; remaining slots are filled by the next run")
                 return False
             ev = self.events.get(key, {})
-            if moment and key not in (MONTAGE, REMIX, TOON) and not ev.get("video"):
-                continue
+            if key not in (MONTAGE, REMIX, TOON):
+                tried.add(key)       # one try per event and kind per run: the next slot goes on with new events
             seed = random.randint(1, 10**9)
             tries += 1
             t0 = time.time()
@@ -686,6 +711,8 @@ class Runner:
             log.info("short try %d (%s): %s in %.0fs — %s", tries, "moment" if moment else "narrated",
                      "made" if item else "nothing", time.time() - t0, ev.get("title", "")[:60])
             if item is None:
+                if key == MONTAGE:
+                    self._dry.add(MONTAGE)   # one empty montage scan per run (it costs 1-3 min), single events go on
                 continue
             p = item["plan"]
             if not moment and any(_similar(p["title"], t) for t in self._recent_titles()[-120:]):

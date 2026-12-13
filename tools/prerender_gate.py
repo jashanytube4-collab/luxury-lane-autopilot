@@ -145,7 +145,7 @@ def library_names() -> set[str] | None:
             break
         try:
             token = subprocess.run([str(gh), "auth", "token"], capture_output=True, text=True, timeout=30).stdout.strip()
-        except OSError:
+        except (OSError, subprocess.TimeoutExpired):   # a slow bundled gh.exe must not crash the gate: try the next gh
             continue
     if not token:
         return None

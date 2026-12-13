@@ -28412,3 +28412,2135 @@ clips:
     note: 16:9 band of his vertical Instagram video (work/s15/igprep.py), every second checked 2026-12-08, slow motion 0.9x (low-motion shot)
     credit: Sheikh Hamdan's Instagram (@faz3)
     speed: 0.9
+  rs-cr-2:
+    match: 'surprise|billions|morning|climbed'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [9.01, 11.52]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.5 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.8x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.8
+  rx-co-10:
+    match: 'surprise|billions|morning|climbed'
+    yt: 7yX1FwQnAjI
+    parts:
+    - [46.6, 48.92]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.3 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rs-cr-4:
+    match: 'surprise|billions|morning|climbed'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [14.45, 17.05]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.85x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.85
+  rs-co-12:
+    match: 'surprise|billions|morning|climbed'
+    yt: 7yX1FwQnAjI
+    parts:
+    - [52.48, 55.04]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.85x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.85
+  rs-cr-23:
+    match: 'surprise|billions|morning|climbed'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [72.35, 75.32]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 3.0 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.8x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.8
+  rs-co-8:
+    match: 'surprise|billions|morning|climbed'
+    yt: 7yX1FwQnAjI
+    parts:
+    - [39.8, 43.04]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.85x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.85
+  rx-co-3:
+    match: 'surprise|billions|morning|climbed'
+    yt: 7yX1FwQnAjI
+    parts:
+    - [23.76, 26.08]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.3 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rs-cs-16:
+    match: 'questions|officials|strange|listens'
+    yt: 5HZyGsW8bgk
+    parts:
+    - [43.44, 46.0]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.75x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.75
+  rx-fr-1:
+    match: 'sheikh|fazza|crown|know'
+    yt: a8OPtVeR3C0
+    parts:
+    - [6.68, 9.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-fr-2:
+    match: 'questions|officials|strange|listens'
+    yt: a8OPtVeR3C0
+    parts:
+    - [10.08, 13.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rs-cs-13:
+    match: 'engineer|another|stayed|behind'
+    yt: 5HZyGsW8bgk
+    parts:
+    - [34.92, 38.24]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 3.3 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.75x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.75
+  rx-fr-3:
+    match: 'officials|sensors|around|walk'
+    yt: a8OPtVeR3C0
+    parts:
+    - [13.48, 16.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rs-fr-4:
+    match: 'opens|back|door|gets'
+    yt: a8OPtVeR3C0
+    parts:
+    - [16.88, 19.94]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.1 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.85x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.85
+  rx-fr-12:
+    match: 'chauffeur|motorcade|driver|nobody'
+    yt: a8OPtVeR3C0
+    parts:
+    - [43.8, 47.04]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rs-fr-13:
+    match: 'chauffeur|motorcade|driver|nobody'
+    yt: a8OPtVeR3C0
+    parts:
+    - [47.2, 50.44]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.85x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.85
+  rx-fr-9:
+    match: 'governments|leaders|waiting|drives'
+    yt: a8OPtVeR3C0
+    parts:
+    - [33.38, 36.84]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.5 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-fr-10:
+    match: 'governments|leaders|waiting|drives'
+    yt: a8OPtVeR3C0
+    parts:
+    - [37.0, 40.24]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-fr-11:
+    match: 'governments|leaders|waiting|drives'
+    yt: a8OPtVeR3C0
+    parts:
+    - [40.4, 43.64]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-fr-8:
+    match: 'driverless|american|first|wrong'
+    yt: a8OPtVeR3C0
+    parts:
+    - [29.98, 33.22]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-fr-14:
+    match: 'driverless|american|first|wrong'
+    yt: a8OPtVeR3C0
+    parts:
+    - [50.6, 53.84]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-cs-10:
+    match: 'sheikh|fazza|crown|know'
+    yt: 5HZyGsW8bgk
+    parts:
+    - [26.12, 29.36]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-fr-15:
+    match: 'stories|future|like|true'
+    yt: a8OPtVeR3C0
+    parts:
+    - [54.0, 57.24]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-fr-16:
+    match: 'stories|future|like|true'
+    yt: a8OPtVeR3C0
+    parts:
+    - [57.4, 60.5]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.1 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rs-cs-1:
+    match: 'american|morning|company|bosses'
+    yt: 5HZyGsW8bgk
+    parts:
+    - [0.08, 3.44]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 3.4 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.85x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.85
+  rx-cs-2:
+    match: 'american|company|morning|before'
+    yt: 5HZyGsW8bgk
+    parts:
+    - [3.6, 6.84]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rs-cs-3:
+    match: 'belonged|biggest|america|general'
+    yt: 5HZyGsW8bgk
+    parts:
+    - [7.0, 9.82]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.8 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.8x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.8
+  rs-cs-5:
+    match: 'belonged|biggest|america|general'
+    yt: 5HZyGsW8bgk
+    parts:
+    - [12.4, 15.08]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.7 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.75x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.75
+  rs-cs-7:
+    match: 'driverless|america|promise|outside'
+    yt: 5HZyGsW8bgk
+    parts:
+    - [17.72, 20.96]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.75x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.75
+  rs-cs-8:
+    match: 'everyone|masks|those|table'
+    yt: 5HZyGsW8bgk
+    parts:
+    - [21.12, 23.44]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.3 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.8x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.8
+  rx-cs-18:
+    match: 'authority|transport|watched|signed'
+    yt: 5HZyGsW8bgk
+    parts:
+    - [49.44, 52.28]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.8 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rs-cs-21:
+    match: 'authority|americans|mattar|signed'
+    yt: 5HZyGsW8bgk
+    parts:
+    - [58.02, 60.52]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.5 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.85x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.85
+  rs-cs-19:
+    match: 'authority|americans|mattar|signed'
+    yt: 5HZyGsW8bgk
+    parts:
+    - [52.44, 55.3]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.9 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.85x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.85
+  rx-cs-20:
+    match: 'authority|americans|cruise|mattar'
+    yt: 5HZyGsW8bgk
+    parts:
+    - [55.46, 57.86]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.4 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rs-cs-22:
+    match: 'driverless|outside|america|cruise'
+    yt: 5HZyGsW8bgk
+    parts:
+    - [60.68, 64.0]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 3.3 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.8x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.8
+  rs-cs-23:
+    match: 'authority|transport|watched|signed'
+    yt: 5HZyGsW8bgk
+    parts:
+    - [64.16, 66.44]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.3 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.85x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.85
+  rx-cs-25:
+    match: 'thousand|decade|number|small'
+    yt: 5HZyGsW8bgk
+    parts:
+    - [69.32, 71.72]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.4 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-cs-28:
+    match: 'thousand|number|decade|first'
+    yt: 5HZyGsW8bgk
+    parts:
+    - [77.82, 81.06]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-co-1:
+    match: 'surprise|billions|morning|climbed'
+    yt: 7yX1FwQnAjI
+    parts:
+    - [16.96, 20.2]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-co-2:
+    match: 'wanted|origin|future|cruise'
+    yt: 7yX1FwQnAjI
+    parts:
+    - [20.36, 23.6]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-co-6:
+    match: 'steering|facing|pedals|wheels'
+    yt: 7yX1FwQnAjI
+    parts:
+    - [33.28, 36.52]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rs-co-5:
+    match: 'wanted|origin|future|cruise'
+    yt: 7yX1FwQnAjI
+    parts:
+    - [29.64, 33.12]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 3.5 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.85x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.85
+  rx-co-11:
+    match: 'inside|looked|around|floor'
+    yt: 7yX1FwQnAjI
+    parts:
+    - [49.08, 52.32]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-co-9:
+    match: 'inside|looked|around|floor'
+    yt: 7yX1FwQnAjI
+    parts:
+    - [43.2, 46.44]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-cr-1:
+    match: 'streets|arrived|meznah|called'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [6.21, 8.85]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-cr-13:
+    match: 'engineer|behind|safety|wheel'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [40.95, 44.19]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-cr-16:
+    match: 'engineer|explains|cruise|beside'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [50.95, 54.19]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-cr-19:
+    match: 'called|meznah'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [60.48, 64.09]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 3.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rs-cr-3:
+    match: 'service|showed|board|first'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [11.68, 14.29]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.85x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.85
+  rs-cr-5:
+    match: 'service|showed|board|first'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [17.21, 19.85]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.8x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.8
+  rs-cr-6:
+    match: 'other|phone|city|book'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [20.01, 22.72]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.7 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.8x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.8
+  rs-cr-8:
+    match: 'look|time'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [25.55, 28.19]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.8x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.8
+  rx-cr-10:
+    match: 'look|time'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [31.05, 33.72]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.7 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-cs-24:
+    match: 'arrived|screen|spot|says'
+    yt: 5HZyGsW8bgk
+    parts:
+    - [66.6, 69.16]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-cr-9:
+    match: 'engineer|explains|cruise|takes'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [28.35, 30.89]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.5 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-cr-11:
+    match: 'engineer|explains|cruise|takes'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [33.88, 36.99]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 3.1 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-cr-12:
+    match: 'engineer|behind|safety|wheel'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [37.15, 40.79]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 3.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rs-co-7:
+    match: 'streets|arrived|meznah|called'
+    yt: 7yX1FwQnAjI
+    parts:
+    - [36.68, 39.64]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 3.0 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.85x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.85
+  rx-cr-15:
+    match: 'steering|khalifa|itself|wheel'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [47.55, 50.79]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-cr-14:
+    match: 'steering|khalifa|skyline|itself'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [44.35, 47.39]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 3.0 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-cr-17:
+    match: 'steering|khalifa|itself|wheel'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [54.35, 56.92]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rs-cr-21:
+    match: 'smiling|arrived|screen|steps'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [66.98, 69.49]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.5 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.75x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.75
+  rx-cr-7:
+    match: 'authority|americans|cruise|mattar'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [22.88, 25.39]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.5 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-cr-22:
+    match: 'smiling|arrived|screen|steps'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [69.65, 72.19]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.5 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-cr-18:
+    match: 'driverless|something|america|looked'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [57.08, 60.32]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rs-cs-6:
+    match: 'electric|streets|arrived|white'
+    yt: 5HZyGsW8bgk
+    parts:
+    - [15.24, 17.56]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.3 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.75x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.75
+  rx-cr-20:
+    match: 'driverless|something|america|looked'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [64.25, 66.82]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rd-19:
+    match: 'question|whether|machine|drive'
+    yt: RdxQ2f5aZ3Q
+    parts:
+    - [77.6, 80.84]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Roads and Transport Authority film of the Dubai World Congress for Self-Driving Transport (via Group Fazza on YouTube)
+  rx-rd-1:
+    match: 'driver|cruise|driven|threw'
+    yt: RdxQ2f5aZ3Q
+    parts:
+    - [5.52, 8.84]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.3 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Roads and Transport Authority film of the Dubai World Congress for Self-Driving Transport (via Group Fazza on YouTube)
+  rx-rd-11:
+    match: 'reputation|survived|hospital|company'
+    yt: RdxQ2f5aZ3Q
+    parts:
+    - [48.52, 52.0]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.5 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Roads and Transport Authority film of the Dubai World Congress for Self-Driving Transport (via Group Fazza on YouTube)
+  rx-rd-23:
+    match: 'passengers|partner|driver|crown'
+    yt: RdxQ2f5aZ3Q
+    parts:
+    - [89.52, 92.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Roads and Transport Authority film of the Dubai World Congress for Self-Driving Transport (via Group Fazza on YouTube)
+  rx-nb-3:
+    match: 'dragged|braked|cruise|metres'
+    yt: NbKDQG_aUBI
+    parts:
+    - [114.04, 116.88]
+    crop: [0.1, 0.0, 0.9, 0.8]
+    note: robotaxi story, 2.8 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Roads and Transport Authority Dubai (official YouTube channel)
+  rx-rd-6:
+    match: 'companies|authority|chinese|weride'
+    yt: RdxQ2f5aZ3Q
+    parts:
+    - [20.6, 23.84]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Roads and Transport Authority film of the Dubai World Congress for Self-Driving Transport (via Group Fazza on YouTube)
+  rx-rd-13:
+    match: 'agreement|transport|authority|signed'
+    yt: RdxQ2f5aZ3Q
+    parts:
+    - [56.12, 59.96]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.8 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Roads and Transport Authority film of the Dubai World Congress for Self-Driving Transport (via Group Fazza on YouTube)
+  rx-rd-24:
+    match: 'driverless|california|suspended|permit'
+    yt: RdxQ2f5aZ3Q
+    parts:
+    - [92.88, 95.44]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 2.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Roads and Transport Authority film of the Dubai World Congress for Self-Driving Transport (via Group Fazza on YouTube)
+  rx-rd-9:
+    match: 'robotaxi|decision|business|industry'
+    yt: RdxQ2f5aZ3Q
+    parts:
+    - [30.16, 32.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 2.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Roads and Transport Authority film of the Dubai World Congress for Self-Driving Transport (via Group Fazza on YouTube)
+  rx-nb-1:
+    match: 'service|active|roads|eight'
+    yt: NbKDQG_aUBI
+    parts:
+    - [49.56, 51.84]
+    crop: [0.1, 0.0, 0.9, 0.8]
+    note: robotaxi story, 2.3 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Roads and Transport Authority Dubai (official YouTube channel)
+  rx-rd-20:
+    match: 'altogether|robotaxis|american|remember'
+    yt: RdxQ2f5aZ3Q
+    parts:
+    - [81.0, 83.44]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 2.4 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Roads and Transport Authority film of the Dubai World Congress for Self-Driving Transport (via Group Fazza on YouTube)
+  rx-rd-10:
+    match: 'already|dollars|reports|billion'
+    yt: RdxQ2f5aZ3Q
+    parts:
+    - [44.68, 48.36]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.7 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Roads and Transport Authority film of the Dubai World Congress for Self-Driving Transport (via Group Fazza on YouTube)
+  rx-rd-21:
+    match: 'partner|looking|went|wait'
+    yt: RdxQ2f5aZ3Q
+    parts:
+    - [83.6, 86.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 2.7 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Roads and Transport Authority film of the Dubai World Congress for Self-Driving Transport (via Group Fazza on YouTube)
+  rx-nb-6:
+    match: 'meanwhile|american|alphabet|growing'
+    yt: NbKDQG_aUBI
+    parts:
+    - [122.6, 125.84]
+    crop: [0.1, 0.0, 0.9, 0.8]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Roads and Transport Authority Dubai (official YouTube channel)
+  rx-nb-2:
+    match: 'nobody|opened|today|never'
+    yt: NbKDQG_aUBI
+    parts:
+    - [68.0, 71.24]
+    crop: [0.1, 0.0, 0.9, 0.8]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Roads and Transport Authority Dubai (official YouTube channel)
+  rx-rd-8:
+    match: 'american|thousand|partner|paper'
+    yt: RdxQ2f5aZ3Q
+    parts:
+    - [26.92, 30.0]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.1 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Roads and Transport Authority film of the Dubai World Congress for Self-Driving Transport (via Group Fazza on YouTube)
+  rx-rd-16:
+    match: 'industry|business|robotaxi|decision'
+    yt: RdxQ2f5aZ3Q
+    parts:
+    - [66.92, 70.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Roads and Transport Authority film of the Dubai World Congress for Self-Driving Transport (via Group Fazza on YouTube)
+  rx-rd-18:
+    match: 'comments|nobody|wheel|tell'
+    yt: RdxQ2f5aZ3Q
+    parts:
+    - [74.56, 77.44]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 2.9 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Roads and Transport Authority film of the Dubai World Congress for Self-Driving Transport (via Group Fazza on YouTube)
+  rx-rd-7:
+    match: 'someone|america|answer|other'
+    yt: RdxQ2f5aZ3Q
+    parts:
+    - [24.0, 26.76]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 2.8 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Roads and Transport Authority film of the Dubai World Congress for Self-Driving Transport (via Group Fazza on YouTube)
+  rx-rd-12:
+    match: 'reputation|survived|hospital|company'
+    yt: RdxQ2f5aZ3Q
+    parts:
+    - [52.16, 55.96]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.8 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Roads and Transport Authority film of the Dubai World Congress for Self-Driving Transport (via Group Fazza on YouTube)
+  rx-rd-14:
+    match: 'driverless|official|morning|service'
+    yt: RdxQ2f5aZ3Q
+    parts:
+    - [60.12, 63.36]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Roads and Transport Authority film of the Dubai World Congress for Self-Driving Transport (via Group Fazza on YouTube)
+  rx-rd-2:
+    match: 'partner|looking|went|wait'
+    yt: RdxQ2f5aZ3Q
+    parts:
+    - [9.0, 11.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 2.3 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Roads and Transport Authority film of the Dubai World Congress for Self-Driving Transport (via Group Fazza on YouTube)
+  rx-rd-3:
+    match: 'transport|congress|driving|opening'
+    yt: RdxQ2f5aZ3Q
+    parts:
+    - [11.48, 14.48]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.0 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Roads and Transport Authority film of the Dubai World Congress for Self-Driving Transport (via Group Fazza on YouTube)
+  rx-rd-17:
+    match: 'transport|congress|driving|opening'
+    yt: RdxQ2f5aZ3Q
+    parts:
+    - [70.68, 74.4]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.7 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Roads and Transport Authority film of the Dubai World Congress for Self-Driving Transport (via Group Fazza on YouTube)
+  rx-rd-5:
+    match: 'transport|congress|driving|opening'
+    yt: RdxQ2f5aZ3Q
+    parts:
+    - [17.12, 20.44]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.3 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Roads and Transport Authority film of the Dubai World Congress for Self-Driving Transport (via Group Fazza on YouTube)
+  rx-rd-4:
+    match: 'transport|congress|driving|opening'
+    yt: RdxQ2f5aZ3Q
+    parts:
+    - [14.64, 16.96]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 2.3 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Roads and Transport Authority film of the Dubai World Congress for Self-Driving Transport (via Group Fazza on YouTube)
+  rx-rd-15:
+    match: 'transport|congress|driving|opening'
+    yt: RdxQ2f5aZ3Q
+    parts:
+    - [63.52, 66.76]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Roads and Transport Authority film of the Dubai World Congress for Self-Driving Transport (via Group Fazza on YouTube)
+  rx-rt-12:
+    match: 'comments|nobody|wheel|tell'
+    yt: IQBfkYXfo7c
+    parts:
+    - [37.4, 41.0]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-65:
+    match: 'transport|authority|robotaxis|hundred'
+    yt: IQBfkYXfo7c
+    parts:
+    - [207.96, 211.8]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.8 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-94:
+    match: 'kilometres|robotaxi|million|service'
+    yt: IQBfkYXfo7c
+    parts:
+    - [305.4, 308.64]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-89:
+    match: 'dragged|braked|cruise|metres'
+    yt: IQBfkYXfo7c
+    parts:
+    - [289.48, 292.72]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-37:
+    match: 'service|active|forty|eight'
+    yt: IQBfkYXfo7c
+    parts:
+    - [118.6, 121.16]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 2.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-3:
+    match: 'million|nobody|rides|given'
+    yt: IQBfkYXfo7c
+    parts:
+    - [7.44, 10.56]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.1 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-42:
+    match: 'selected|through|nobody|parts'
+    yt: IQBfkYXfo7c
+    parts:
+    - [134.76, 138.0]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-20:
+    match: 'kilometres|passenger|thousand|thirteen'
+    yt: IQBfkYXfo7c
+    parts:
+    - [62.48, 65.72]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-27:
+    match: 'companies|chinese|weride|joined'
+    yt: IQBfkYXfo7c
+    parts:
+    - [87.04, 90.28]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-96:
+    match: 'thousand|control|science|outside'
+    yt: IQBfkYXfo7c
+    parts:
+    - [312.0, 315.24]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-98:
+    match: 'satisfied|authority|percent|ninety'
+    yt: IQBfkYXfo7c
+    parts:
+    - [318.8, 322.04]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-101:
+    match: 'outside|control|science|centre'
+    yt: IQBfkYXfo7c
+    parts:
+    - [328.96, 332.2]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-33:
+    match: 'altogether|robotaxis|remember|american'
+    yt: IQBfkYXfo7c
+    parts:
+    - [105.16, 107.6]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 2.4 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-74:
+    match: 'service|active|roads|eight'
+    yt: IQBfkYXfo7c
+    parts:
+    - [238.84, 242.6]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.8 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-91:
+    match: 'answer|honest|really|start'
+    yt: IQBfkYXfo7c
+    parts:
+    - [296.28, 299.16]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 2.9 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-69:
+    match: 'companies|chinese|weride|joined'
+    yt: IQBfkYXfo7c
+    parts:
+    - [222.16, 224.72]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 2.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-43:
+    match: 'testing|opened|centre|these'
+    yt: IQBfkYXfo7c
+    parts:
+    - [138.16, 141.4]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-97:
+    match: 'looking|partner|wait|went'
+    yt: IQBfkYXfo7c
+    parts:
+    - [315.4, 318.64]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-fr-6:
+    match: 'generation|watching|robotaxi|sensors'
+    yt: a8OPtVeR3C0
+    parts:
+    - [23.18, 26.42]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rs-fr-7:
+    match: 'generation|watching|robotaxi|sensors'
+    yt: a8OPtVeR3C0
+    parts:
+    - [26.58, 29.82]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.85x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.85
+  rs-fr-5:
+    match: 'generation|watching|robotaxi|sensors'
+    yt: a8OPtVeR3C0
+    parts:
+    - [20.1, 23.02]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 2.9 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.85x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.85
+  rx-rt-19:
+    match: 'driverless|official|morning|service'
+    yt: IQBfkYXfo7c
+    parts:
+    - [59.52, 62.32]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 2.8 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-107:
+    match: 'honest|answer|badly|first'
+    yt: IQBfkYXfo7c
+    parts:
+    - [348.44, 351.68]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-17:
+    match: 'driverless|official|opening|service'
+    yt: IQBfkYXfo7c
+    parts:
+    - [53.88, 56.6]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 2.7 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-32:
+    match: 'driverless|official|morning|service'
+    yt: IQBfkYXfo7c
+    parts:
+    - [102.28, 105.0]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 2.7 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-4:
+    match: 'answer|honest|money|first'
+    yt: IQBfkYXfo7c
+    parts:
+    - [10.72, 13.96]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-25:
+    match: 'millions|honest|answer|fifty'
+    yt: IQBfkYXfo7c
+    parts:
+    - [79.84, 83.48]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-38:
+    match: 'official|driving|decade|should'
+    yt: IQBfkYXfo7c
+    parts:
+    - [121.32, 124.56]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-31:
+    match: 'official|driving|decade|should'
+    yt: IQBfkYXfo7c
+    parts:
+    - [99.52, 102.12]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 2.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-14:
+    match: 'testing|opened|centre|these'
+    yt: IQBfkYXfo7c
+    parts:
+    - [44.56, 47.8]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-40:
+    match: 'government|economic|expects|dirhams'
+    yt: IQBfkYXfo7c
+    parts:
+    - [128.12, 131.84]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.7 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-41:
+    match: 'government|economic|expects|dirhams'
+    yt: IQBfkYXfo7c
+    parts:
+    - [132.0, 134.6]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 2.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-70:
+    match: 'authority|satisfied|percent|ninety'
+    yt: IQBfkYXfo7c
+    parts:
+    - [224.88, 228.16]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.3 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-102:
+    match: 'kilometres|passenger|thirteen|thousand'
+    yt: IQBfkYXfo7c
+    parts:
+    - [332.36, 335.84]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.5 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-108:
+    match: 'percent|getting|around|forty'
+    yt: IQBfkYXfo7c
+    parts:
+    - [351.84, 354.4]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 2.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-39:
+    match: 'selected|through|nobody|front'
+    yt: IQBfkYXfo7c
+    parts:
+    - [124.72, 127.96]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-93:
+    match: 'opened|nobody|train|never'
+    yt: IQBfkYXfo7c
+    parts:
+    - [302.6, 305.24]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 2.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-7:
+    match: 'driverless|transport|authority|through'
+    yt: IQBfkYXfo7c
+    parts:
+    - [20.4, 23.64]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-8:
+    match: 'driverless|transport|authority|through'
+    yt: IQBfkYXfo7c
+    parts:
+    - [23.8, 27.6]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.8 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-15:
+    match: 'driverless|transport|authority|through'
+    yt: IQBfkYXfo7c
+    parts:
+    - [47.96, 50.92]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.0 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-46:
+    match: 'boardroom|project|coming|depot'
+    yt: IQBfkYXfo7c
+    parts:
+    - [147.12, 149.72]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 2.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-73:
+    match: 'someone|america|answer|other'
+    yt: IQBfkYXfo7c
+    parts:
+    - [234.84, 238.68]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.8 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-49:
+    match: 'boardroom|project|coming|train'
+    yt: IQBfkYXfo7c
+    parts:
+    - [156.0, 158.56]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 2.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-53:
+    match: 'driver|before|first|never'
+    yt: IQBfkYXfo7c
+    parts:
+    - [169.76, 172.64]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 2.9 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-56:
+    match: 'answer|really|honest|start'
+    yt: IQBfkYXfo7c
+    parts:
+    - [178.6, 182.24]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-5:
+    match: 'kilometres|passenger|thousand|thirteen'
+    yt: IQBfkYXfo7c
+    parts:
+    - [14.12, 17.52]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.4 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-54:
+    match: 'themselves|person|trains|drive'
+    yt: IQBfkYXfo7c
+    parts:
+    - [172.8, 175.04]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 2.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-58:
+    match: 'themselves|person|trains|drive'
+    yt: IQBfkYXfo7c
+    parts:
+    - [185.84, 189.08]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-109:
+    match: 'percent|across|forty|says'
+    yt: IQBfkYXfo7c
+    parts:
+    - [354.56, 357.8]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-85:
+    match: 'together|complete|report|around'
+    yt: IQBfkYXfo7c
+    parts:
+    - [275.6, 278.96]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.4 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-113:
+    match: 'nobody|opened|train|never'
+    yt: IQBfkYXfo7c
+    parts:
+    - [368.04, 370.68]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 2.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-13:
+    match: 'percent|across|forty|city'
+    yt: IQBfkYXfo7c
+    parts:
+    - [41.16, 44.4]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-82:
+    match: 'dragged|braked|metres|cruise'
+    yt: IQBfkYXfo7c
+    parts:
+    - [265.76, 269.0]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-52:
+    match: 'carriages|through|walked|depot'
+    yt: IQBfkYXfo7c
+    parts:
+    - [165.84, 169.6]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.8 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-55:
+    match: 'carriages|through|walked|depot'
+    yt: IQBfkYXfo7c
+    parts:
+    - [175.2, 178.44]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-57:
+    match: 'carriages|through|walked|depot'
+    yt: IQBfkYXfo7c
+    parts:
+    - [182.4, 185.68]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.3 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-84:
+    match: 'question|whether|machine|drive'
+    yt: IQBfkYXfo7c
+    parts:
+    - [272.2, 275.44]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-87:
+    match: 'percent|across|forty|trip'
+    yt: IQBfkYXfo7c
+    parts:
+    - [282.52, 285.36]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 2.8 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-47:
+    match: 'question|machine|whether|never'
+    yt: IQBfkYXfo7c
+    parts:
+    - [149.88, 152.68]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 2.8 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-103:
+    match: 'transport|sensors|walked|chiefs'
+    yt: IQBfkYXfo7c
+    parts:
+    - [336.0, 339.24]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-106:
+    match: 'transport|sensors|walked|chiefs'
+    yt: IQBfkYXfo7c
+    parts:
+    - [344.6, 348.28]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.7 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-104:
+    match: 'transport|sensors|walked|chiefs'
+    yt: IQBfkYXfo7c
+    parts:
+    - [339.4, 341.88]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 2.5 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-44:
+    match: 'authority|transport|robotaxis|hundred'
+    yt: IQBfkYXfo7c
+    parts:
+    - [141.56, 144.24]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 2.7 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-90:
+    match: 'robotaxi|thousand|coming|times'
+    yt: IQBfkYXfo7c
+    parts:
+    - [292.88, 296.12]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-36:
+    match: 'business|robotaxi|industry|decision'
+    yt: IQBfkYXfo7c
+    parts:
+    - [114.8, 118.44]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-92:
+    match: 'million|nobody|wheel|given'
+    yt: IQBfkYXfo7c
+    parts:
+    - [299.32, 302.44]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.1 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-95:
+    match: 'question|whether|machine|front'
+    yt: IQBfkYXfo7c
+    parts:
+    - [308.8, 311.84]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.0 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-100:
+    match: 'really|answer|honest|start'
+    yt: IQBfkYXfo7c
+    parts:
+    - [325.56, 328.8]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-22:
+    match: 'service|active|roads|eight'
+    yt: IQBfkYXfo7c
+    parts:
+    - [69.28, 72.84]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-86:
+    match: 'companies|authority|chinese|weride'
+    yt: IQBfkYXfo7c
+    parts:
+    - [279.12, 282.36]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-24:
+    match: 'robotaxi|thousand|coming|years'
+    yt: IQBfkYXfo7c
+    parts:
+    - [76.4, 79.68]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.3 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-63:
+    match: 'authority|transport|robotaxis|hundred'
+    yt: IQBfkYXfo7c
+    parts:
+    - [201.64, 205.12]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.5 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-67:
+    match: 'satisfied|authority|percent|ninety'
+    yt: IQBfkYXfo7c
+    parts:
+    - [215.36, 218.6]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-68:
+    match: 'generation|watching|robotaxi|sensors'
+    yt: IQBfkYXfo7c
+    parts:
+    - [218.76, 222.0]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-66:
+    match: 'companies|authority|chinese|weride'
+    yt: IQBfkYXfo7c
+    parts:
+    - [211.96, 215.2]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-16:
+    match: 'together|complete|around|fifty'
+    yt: IQBfkYXfo7c
+    parts:
+    - [51.08, 53.72]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 2.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-35:
+    match: 'kilometres|passenger|thirteen|thousand'
+    yt: IQBfkYXfo7c
+    parts:
+    - [111.4, 114.64]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-45:
+    match: 'driverless|official|opening|morning'
+    yt: IQBfkYXfo7c
+    parts:
+    - [144.4, 146.96]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 2.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-21:
+    match: 'companies|authority|chinese|joined'
+    yt: IQBfkYXfo7c
+    parts:
+    - [65.88, 69.12]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-59:
+    match: 'companies|authority|chinese|joined'
+    yt: IQBfkYXfo7c
+    parts:
+    - [189.24, 192.48]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-88:
+    match: 'robotaxi|decision|business|industry'
+    yt: IQBfkYXfo7c
+    parts:
+    - [285.52, 289.32]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.8 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-23:
+    match: 'selected|through|nobody|front'
+    yt: IQBfkYXfo7c
+    parts:
+    - [73.0, 76.24]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-99:
+    match: 'satisfied|percent|ninety|riders'
+    yt: IQBfkYXfo7c
+    parts:
+    - [322.2, 325.4]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-26:
+    match: 'million|nobody|given|wheel'
+    yt: IQBfkYXfo7c
+    parts:
+    - [83.64, 86.88]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-81:
+    match: 'satisfied|percent|ninety|riders'
+    yt: IQBfkYXfo7c
+    parts:
+    - [262.36, 265.6]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-71:
+    match: 'service|active|forty|roads'
+    yt: IQBfkYXfo7c
+    parts:
+    - [228.32, 231.28]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.0 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-72:
+    match: 'testing|centre|opened|these'
+    yt: IQBfkYXfo7c
+    parts:
+    - [231.44, 234.68]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-51:
+    match: 'complete|together|around|fifty'
+    yt: IQBfkYXfo7c
+    parts:
+    - [162.12, 165.68]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-11:
+    match: 'altogether|robotaxis|remember|american'
+    yt: IQBfkYXfo7c
+    parts:
+    - [34.0, 37.24]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-34:
+    match: 'agreement|transport|authority|signed'
+    yt: IQBfkYXfo7c
+    parts:
+    - [107.76, 111.24]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.5 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-62:
+    match: 'millions|fifty|trips|still'
+    yt: IQBfkYXfo7c
+    parts:
+    - [198.84, 201.48]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 2.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-83:
+    match: 'altogether|robotaxis|remember|american'
+    yt: IQBfkYXfo7c
+    parts:
+    - [269.16, 272.04]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 2.9 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-10:
+    match: 'altogether|robotaxis|american|remember'
+    yt: IQBfkYXfo7c
+    parts:
+    - [30.6, 33.84]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-112:
+    match: 'together|complete|around|report'
+    yt: IQBfkYXfo7c
+    parts:
+    - [364.64, 367.88]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-18:
+    match: 'driverless|official|service|morning'
+    yt: IQBfkYXfo7c
+    parts:
+    - [56.76, 59.36]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 2.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-2:
+    match: 'transport|robotaxis|authority|hundred'
+    yt: IQBfkYXfo7c
+    parts:
+    - [3.48, 7.28]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.8 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-77:
+    match: 'testing|opened|centre|these'
+    yt: IQBfkYXfo7c
+    parts:
+    - [249.56, 253.28]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.7 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-60:
+    match: 'passengers|partner|driver|crown'
+    yt: IQBfkYXfo7c
+    parts:
+    - [192.64, 195.8]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-105:
+    match: 'really|answer|honest|start'
+    yt: IQBfkYXfo7c
+    parts:
+    - [342.04, 344.44]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 2.4 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-78:
+    match: 'comments|nobody|wheel|tell'
+    yt: IQBfkYXfo7c
+    parts:
+    - [253.44, 256.12]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 2.7 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-79:
+    match: 'comments|nobody|wheel|tell'
+    yt: IQBfkYXfo7c
+    parts:
+    - [256.28, 258.8]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 2.5 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-110:
+    match: 'subscribe|fazza|miss|next'
+    yt: IQBfkYXfo7c
+    parts:
+    - [357.96, 361.52]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-111:
+    match: 'subscribe|fazza|miss|next'
+    yt: IQBfkYXfo7c
+    parts:
+    - [361.68, 364.48]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 2.8 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-wf-1:
+    match: 'billions|climbed|morning|driver'
+    yt: 82VQADVjLCM
+    parts:
+    - [6.12, 9.36]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Emirates News Agency WAM (official YouTube channel)
+  rx-wf-4:
+    match: 'billions|climbed|morning|driver'
+    yt: 82VQADVjLCM
+    parts:
+    - [16.32, 19.4]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: robotaxi story, 3.1 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Emirates News Agency WAM (official YouTube channel)
+  rx-wf-15:
+    match: 'officials|sensors|around|walk'
+    yt: 82VQADVjLCM
+    parts:
+    - [3.44, 5.96]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: robotaxi story, 2.5 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Emirates News Agency WAM (official YouTube channel)
+  rx-wf-12:
+    match: 'motorcade|chauffeur|nobody|driver'
+    yt: 82VQADVjLCM
+    parts:
+    - [43.24, 46.48]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Emirates News Agency WAM (official YouTube channel)
+  rx-wf-3:
+    match: 'opens|gets|door|back'
+    yt: 82VQADVjLCM
+    parts:
+    - [12.92, 16.16]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Emirates News Agency WAM (official YouTube channel)
+  rx-wf-13:
+    match: 'chauffeur|motorcade|driver|nobody'
+    yt: 82VQADVjLCM
+    parts:
+    - [46.64, 49.88]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Emirates News Agency WAM (official YouTube channel)
+  rx-wf-11:
+    match: 'governments|waiting|leaders|drives'
+    yt: 82VQADVjLCM
+    parts:
+    - [39.84, 43.08]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Emirates News Agency WAM (official YouTube channel)
+  rx-wf-14:
+    match: 'stories|future|helps|like'
+    yt: 82VQADVjLCM
+    parts:
+    - [50.04, 53.28]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Emirates News Agency WAM (official YouTube channel)
+  rx-rd-22:
+    match: 'answer|honest|money|first'
+    yt: RdxQ2f5aZ3Q
+    parts:
+    - [86.48, 89.36]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 2.9 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Roads and Transport Authority film of the Dubai World Congress for Self-Driving Transport (via Group Fazza on YouTube)
+  rx-rt-9:
+    match: 'service|active|forty|eight'
+    yt: IQBfkYXfo7c
+    parts:
+    - [27.76, 30.44]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 2.7 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-rt-75:
+    match: 'nobody|opened|never|today'
+    yt: IQBfkYXfo7c
+    parts:
+    - [242.76, 246.0]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rs-fr-1:
+    match: 'sheikh|crown|fazza|fans'
+    yt: a8OPtVeR3C0
+    parts:
+    - [6.68, 9.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.9x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.9
+  rs-wf-2:
+    match: 'sheikh|crown|fazza|fans'
+    yt: 82VQADVjLCM
+    parts:
+    - [9.52, 12.76]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.9x (low-motion shot)
+    credit: Emirates News Agency WAM (official YouTube channel)
+    speed: 0.9
+  rs-fr-2:
+    match: 'officials|sensors|around|roof'
+    yt: a8OPtVeR3C0
+    parts:
+    - [10.08, 13.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.9x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.9
+  rs-fr-12:
+    match: 'motorcade|chauffeur|nobody|driver'
+    yt: a8OPtVeR3C0
+    parts:
+    - [43.8, 47.04]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.9x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.9
+  rx-wf-5:
+    match: 'generation|watching|robotaxi|sensors'
+    yt: 82VQADVjLCM
+    parts:
+    - [19.56, 22.48]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: robotaxi story, 2.9 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Emirates News Agency WAM (official YouTube channel)
+  rx-wf-10:
+    match: 'american|planned|first|story'
+    yt: 82VQADVjLCM
+    parts:
+    - [36.44, 39.68]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Emirates News Agency WAM (official YouTube channel)
+  rx-wf-16:
+    match: 'stories|future|like|true'
+    yt: 82VQADVjLCM
+    parts:
+    - [55.8, 58.3]
+    crop: [0.06, 0.065, 0.94, 0.935]
+    note: robotaxi story, 2.5 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Emirates News Agency WAM (official YouTube channel)
+  rs-cs-2:
+    match: 'american|morning|company|bosses'
+    yt: 5HZyGsW8bgk
+    parts:
+    - [3.6, 6.84]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.9x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.9
+  rs-cs-20:
+    match: 'authority|americans|mattar|signed'
+    yt: 5HZyGsW8bgk
+    parts:
+    - [55.46, 57.86]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.4 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.9x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.9
+  rs-cs-25:
+    match: 'thousand|number|decade|first'
+    yt: 5HZyGsW8bgk
+    parts:
+    - [69.32, 71.72]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.4 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.9x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.9
+  rs-co-13:
+    match: 'steering|wheels|pedals|facing'
+    yt: 7yX1FwQnAjI
+    parts:
+    - [5.0, 8.5]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 3.5 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.9x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.9
+  rs-co-14:
+    match: 'steering|wheels|pedals|facing'
+    yt: 7yX1FwQnAjI
+    parts:
+    - [8.7, 11.7]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 3.0 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.85x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.85
+  rs-co-6:
+    match: 'inside|looked|around'
+    yt: 7yX1FwQnAjI
+    parts:
+    - [33.28, 36.52]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.9x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.9
+  rs-cr-7:
+    match: 'streets|arrived|meznah|called'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [22.88, 25.39]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.5 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.9x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.9
+  rs-cr-24:
+    match: 'streets|arrived|meznah|called'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [4.58, 6.15]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 1.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.65x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.65
+  rs-cr-10:
+    match: 'look|time'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [31.05, 33.72]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.7 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.9x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.9
+  rs-cr-14:
+    match: 'steering|khalifa|itself|wheel'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [44.35, 47.39]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 3.0 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.9x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.9
+  rs-cr-19:
+    match: 'something|america|looked|dream'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [60.48, 64.09]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 3.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.9x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.9
+  rs-cr-20:
+    match: 'something|america|looked|dream'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [64.25, 66.82]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.9x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.9
+  rx-rt-80:
+    match: 'kilometres|passenger|thirteen|thousand'
+    yt: IQBfkYXfo7c
+    parts:
+    - [258.96, 262.2]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rx-wt-7:
+    match: 'american|thousand|partner|paper'
+    yt: WQ0HOLpSBMI
+    parts:
+    - [80.24, 83.48]
+    crop: [0.13, 0.0, 0.85, 0.72]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai TV (Dubai Media Incorporated, official YouTube channel)
+  rx-wt-11:
+    match: 'american|thousand|partner|paper'
+    yt: WQ0HOLpSBMI
+    parts:
+    - [94.4, 97.88]
+    crop: [0.13, 0.0, 0.85, 0.72]
+    note: robotaxi story, 3.5 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai TV (Dubai Media Incorporated, official YouTube channel)
+  rx-wt-12:
+    match: 'million|nobody|given|wheel'
+    yt: WQ0HOLpSBMI
+    parts:
+    - [98.04, 100.48]
+    crop: [0.13, 0.0, 0.85, 0.72]
+    note: robotaxi story, 2.4 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai TV (Dubai Media Incorporated, official YouTube channel)
+  rx-rt-48:
+    match: 'million|nobody|wheel|given'
+    yt: IQBfkYXfo7c
+    parts:
+    - [152.84, 155.84]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.0 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rs-fr-6:
+    match: 'generation|watching|robotaxi|sensors'
+    yt: a8OPtVeR3C0
+    parts:
+    - [23.18, 26.42]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.9x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.9
+  rx-wt-3:
+    match: 'really|answer|honest|start'
+    yt: WQ0HOLpSBMI
+    parts:
+    - [22.6, 24.84]
+    crop: [0.13, 0.0, 0.85, 0.72]
+    note: robotaxi story, 2.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai TV (Dubai Media Incorporated, official YouTube channel)
+  rx-wt-6:
+    match: 'driverless|official|morning|opening'
+    yt: WQ0HOLpSBMI
+    parts:
+    - [30.56, 33.12]
+    crop: [0.13, 0.0, 0.85, 0.72]
+    note: robotaxi story, 2.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai TV (Dubai Media Incorporated, official YouTube channel)
+  rx-wt-1:
+    match: 'boardroom|project|coming|depot'
+    yt: WQ0HOLpSBMI
+    parts:
+    - [16.28, 19.96]
+    crop: [0.13, 0.0, 0.85, 0.72]
+    note: robotaxi story, 3.7 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai TV (Dubai Media Incorporated, official YouTube channel)
+  rx-wt-2:
+    match: 'boardroom|project|coming|depot'
+    yt: WQ0HOLpSBMI
+    parts:
+    - [20.12, 22.44]
+    crop: [0.13, 0.0, 0.85, 0.72]
+    note: robotaxi story, 2.3 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai TV (Dubai Media Incorporated, official YouTube channel)
+  rx-wt-4:
+    match: 'really|answer|honest|start'
+    yt: WQ0HOLpSBMI
+    parts:
+    - [25.0, 27.72]
+    crop: [0.13, 0.0, 0.85, 0.72]
+    note: robotaxi story, 2.7 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai TV (Dubai Media Incorporated, official YouTube channel)
+  rx-wt-13:
+    match: 'testing|centre|opened|these'
+    yt: WQ0HOLpSBMI
+    parts:
+    - [100.64, 103.88]
+    crop: [0.13, 0.0, 0.85, 0.72]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai TV (Dubai Media Incorporated, official YouTube channel)
+  rx-wt-5:
+    match: 'comments|nobody|wheel|tell'
+    yt: WQ0HOLpSBMI
+    parts:
+    - [27.88, 30.4]
+    crop: [0.13, 0.0, 0.85, 0.72]
+    note: robotaxi story, 2.5 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai TV (Dubai Media Incorporated, official YouTube channel)
+  rx-wt-8:
+    match: 'altogether|robotaxis|american|remember'
+    yt: WQ0HOLpSBMI
+    parts:
+    - [83.64, 87.48]
+    crop: [0.13, 0.0, 0.85, 0.72]
+    note: robotaxi story, 3.8 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai TV (Dubai Media Incorporated, official YouTube channel)
+  rx-wt-10:
+    match: 'altogether|robotaxis|american|remember'
+    yt: WQ0HOLpSBMI
+    parts:
+    - [91.0, 94.24]
+    crop: [0.13, 0.0, 0.85, 0.72]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai TV (Dubai Media Incorporated, official YouTube channel)
+  rx-wt-9:
+    match: 'comments|nobody|wheel|tell'
+    yt: WQ0HOLpSBMI
+    parts:
+    - [87.64, 90.84]
+    crop: [0.13, 0.0, 0.85, 0.72]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai TV (Dubai Media Incorporated, official YouTube channel)
+  rx-rt-76:
+    match: 'percent|across|forty|cost'
+    yt: IQBfkYXfo7c
+    parts:
+    - [246.16, 249.4]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rs-rd-11:
+    match: 'investigators|underneath|trapped|driver'
+    yt: RdxQ2f5aZ3Q
+    parts:
+    - [48.52, 52.0]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.5 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.8x (low-motion shot)
+    credit: Roads and Transport Authority film of the Dubai World Congress for Self-Driving Transport (via Group Fazza on YouTube)
+    speed: 0.8
+  rs-rd-9:
+    match: 'industry|business|robotaxi|decision'
+    yt: RdxQ2f5aZ3Q
+    parts:
+    - [30.16, 32.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 2.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.74x (low-motion shot)
+    credit: Roads and Transport Authority film of the Dubai World Congress for Self-Driving Transport (via Group Fazza on YouTube)
+    speed: 0.74
+  rs-nb-6:
+    match: 'meanwhile|american|alphabet|company'
+    yt: NbKDQG_aUBI
+    parts:
+    - [122.6, 125.84]
+    crop: [0.1, 0.0, 0.9, 0.8]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.9x (low-motion shot)
+    credit: Roads and Transport Authority Dubai (official YouTube channel)
+    speed: 0.9
+  rs-rd-7:
+    match: 'someone|america|answer|other'
+    yt: RdxQ2f5aZ3Q
+    parts:
+    - [24.0, 26.76]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 2.8 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.82x (low-motion shot)
+    credit: Roads and Transport Authority film of the Dubai World Congress for Self-Driving Transport (via Group Fazza on YouTube)
+    speed: 0.82
+  rs-rt-94:
+    match: 'kilometres|robotaxi|already|service'
+    yt: IQBfkYXfo7c
+    parts:
+    - [305.4, 308.64]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.85x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.85
+  rx-rt-28:
+    match: 'driverless|official|morning|service'
+    yt: IQBfkYXfo7c
+    parts:
+    - [90.44, 94.16]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.7 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12
+    credit: Dubai Media Office (official YouTube channel)
+  rs-rt-90:
+    match: 'thousand|robotaxi|coming|years'
+    yt: IQBfkYXfo7c
+    parts:
+    - [292.88, 296.12]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.78x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.78
+  rs-wt-6:
+    match: 'complete|together|report|across'
+    yt: WQ0HOLpSBMI
+    parts:
+    - [30.56, 33.12]
+    crop: [0.13, 0.0, 0.85, 0.72]
+    note: robotaxi story, 2.6 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.9x (low-motion shot)
+    credit: Dubai TV (Dubai Media Incorporated, official YouTube channel)
+    speed: 0.9
+  rs-rt-20:
+    match: 'millions|answer|honest|still'
+    yt: IQBfkYXfo7c
+    parts:
+    - [62.48, 65.72]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.65x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.65
+  rs-fr-8:
+    match: 'driverless|american|first|wrong'
+    yt: a8OPtVeR3C0
+    parts:
+    - [29.98, 33.22]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.88x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.88
+  rs-fr-14:
+    match: 'driverless|american|first|wrong'
+    yt: a8OPtVeR3C0
+    parts:
+    - [50.6, 53.84]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.88x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.88
+  rs-cr-9:
+    match: 'engineer|explains|cruise|takes'
+    yt: lAJ-B_oVyt4
+    parts:
+    - [28.35, 30.89]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 2.5 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.85x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.85
+  rs-rt-48:
+    match: 'nobody|opened|today|never'
+    yt: IQBfkYXfo7c
+    parts:
+    - [152.84, 155.84]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: robotaxi story, 3.0 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.92x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.92
+  rv-co-13:
+    match: 'steering|facing|pedals|wheel'
+    yt: 7yX1FwQnAjI
+    parts:
+    - [5.0, 8.5]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 3.5 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.8x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.8
+  rv-co-14:
+    match: 'steering|facing|pedals|wheel'
+    yt: 7yX1FwQnAjI
+    parts:
+    - [8.7, 11.7]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 3.0 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.75x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.75
+  rv-co-6:
+    match: 'looked|inside|around'
+    yt: 7yX1FwQnAjI
+    parts:
+    - [33.28, 36.52]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robotaxi story, 3.2 s, scan cut (work/s16/scan.py), logos/captions cropped, by Rocky 2026-12-12, slow motion 0.8x (low-motion shot)
+    credit: Dubai Media Office (official YouTube channel)
+    speed: 0.8

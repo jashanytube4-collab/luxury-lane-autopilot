@@ -1,0 +1,418 @@
+# Story 16 'A Taxi With Nobody at the Wheel' (keepbusy 2026-12-12, world hook + Hamdan scene): Hamdan's ride in Dubai's
+# Built by work/s16/build.py - edit there, not here.
+id: robotaxi
+title: A Taxi With Nobody at the Wheel Picked Up Fazza — After America's Robotaxi Quit
+thumbnail:
+  text: NO DRIVER
+  tag: FAZZA
+  scene: clip:rs-co-8@1.5
+mood: elegant
+commons: false
+footage: .
+ready: true
+stock_min: 0.15
+stock_min_reason: 'owner rule 53(d) 2026-12-05: mostly real footage, Storyblocks only at relevant places and fewer, never two stock clips back to back. Every Dubai beat has official film (Dubai Media Office:
+  Hamdan''s driverless taxi ride, the RTA-Cruise signing, the Origin, the Cruise test ride, the RTA self-driving show; RTA: the self-driving congress); stock (15%, the floor) only shows what no official
+  film can: the US crash story (San Francisco, police, GM), China, money figures, the metro facts, traffic.'
+description: Dubai's Crown Prince, Sheikh Hamdan (Fazza), rode Dubai's first official driverless taxi - a Baidu Apollo Go RT6 - to the World Governments Summit. Before that, he watched Dubai's RTA sign
+  with Cruise, General Motors' robotaxi company, which later stopped its robotaxi business after a crash in San Francisco. Facts from the Dubai Media Office, WAM, the RTA, Khaleej Times, Gulf News, The
+  National, Fortune and TechCrunch; fleet numbers are the RTA's latest published update. Built from official videos of the Dubai Media Office and the RTA (credited below). Stock footage of San Francisco
+  and Detroit is for atmosphere only and does not show the actual incident or cars named.
+tags:
+- Sheikh Hamdan
+- Fazza
+- Crown Prince of Dubai
+- Prince Hamdan
+- robotaxi
+- driverless taxi
+- self-driving car
+- Dubai RTA
+- Baidu Apollo Go
+- Cruise
+- Dubai
+- World Governments Summit
+sections:
+- beats:
+  - say: Around the world, the race for cars with no driver is worth billions. And one morning, Dubai's Crown Prince climbed into a taxi with nobody at the wheel. Did the plan behind it really work? The
+      answer is at the end, and it may surprise you.
+    show:
+    - clip:rs-cr-2
+    - clip:rx-co-10
+    - clip:rs-cr-4
+    - clip:rs-co-8
+    - clip:rs-co-12
+    - clip:rs-cr-23
+    - clip:rx-co-1
+    - clip:rx-co-3
+    sfx: impact
+  - say: This is Sheikh Hamdan, the Crown Prince of Dubai. Fans know him as Fazza.
+    show:
+    - clip:rs-fr-1
+    - clip:rs-wf-2
+    sfx: whoosh
+  - say: Officials walk him around a grey car with sensors on its roof.
+    show:
+    - clip:rx-wf-15
+    - clip:rx-fr-3
+  - say: Then he opens the back door, and gets in.
+    show:
+    - clip:rs-fr-4
+  - say: No motorcade. No chauffeur. Nobody in the driver's seat.
+    show:
+    - clip:rs-fr-12
+    - clip:rx-wf-12
+    fx: flash
+  - say: The car pulls away on its own, and drives the Crown Prince to the World Governments Summit, where leaders from around the world are waiting.
+    show:
+    - clip:rx-fr-9
+    - clip:rx-fr-10
+    - clip:rx-fr-11
+    sfx: whoosh
+  - say: This was not his first driverless ride. The first one was American, and it went wrong.
+    show:
+    - clip:rs-fr-8
+    - clip:rs-fr-14
+  - say: If you like true stories about Dubai's future, tap like now.
+    show:
+    - clip:rx-fr-15
+    - clip:rx-wf-16
+    - clip:rx-fr-16
+  - say: Long before that morning, Hamdan sat down with the bosses of an American company called Cruise.
+    show:
+    - clip:rs-cs-1
+    - clip:rs-cs-2
+    sfx: impact
+  - say: Cruise belonged to General Motors, one of the biggest car makers in America, and one of the oldest.
+    show:
+    - clip:rs-cs-3
+    - sb-348595531
+    - clip:rs-cs-5
+  - say: He watched as Dubai's transport authority signed the deal with Cruise.
+    show:
+    - clip:rx-cs-18
+    - clip:rs-cs-23
+    fx: flash
+  - say: Mattar Al Tayer, head of Dubai's roads authority, signed for Dubai. Cruise's lawyer signed for the Americans.
+    show:
+    - clip:rs-cs-19
+    - clip:rs-cs-20
+    - clip:rs-cs-21
+    sfx: whoosh
+  - say: Dubai would become the first city outside America to run Cruise's driverless cars. It was a big promise.
+    show:
+    - clip:rs-cs-7
+    - sb-354765497
+  - say: A small number of cars first. Then, by the end of the decade, up to four thousand of them.
+    show:
+    - clip:rs-cs-25
+    - sb-358886088
+    - clip:rx-cs-28
+    sfx: whoosh
+  - say: Then he was shown the car Cruise wanted to build for the future. It was called the Origin.
+    show:
+    - clip:rx-co-2
+    - clip:rs-co-5
+  - say: No steering wheel. No pedals. Just seats facing each other.
+    show:
+    - clip:rv-co-14
+    - clip:rv-co-13
+    fx: flash
+  - say: Hamdan sat inside and looked around.
+    show:
+    - clip:rv-co-6
+    sfx: impact
+  - say: Next, the test cars arrived on Dubai's streets. Each one had a name. This one was called Meznah.
+    show:
+    - clip:rx-cr-1
+    - clip:rs-cr-7
+    - clip:rs-co-7
+    - clip:rs-cr-24
+  - say: On a big board, the team showed Hamdan the map of the first service area.
+    show:
+    - clip:rs-cr-3
+    - clip:rs-cr-5
+  - say: You book the ride on a phone app, just like any other taxi in the city.
+    show:
+    - clip:rs-cr-6
+    - sb-354500173
+    sfx: whoosh
+  - say: And this time, Hamdan did not just look. He got in.
+    show:
+    - clip:rs-cr-8
+    - clip:rs-cr-10
+  - say: He takes his seat. A Cruise engineer explains how the car sees the road.
+    show:
+    - clip:rx-cr-11
+    - clip:rs-cr-9
+  - say: For safety, an engineer sat behind the wheel, hands off.
+    show:
+    - clip:rx-cr-12
+    - clip:rx-cr-13
+    fx: flash
+  - say: The steering wheel turns by itself, past the flags, with the Burj Khalifa far away.
+    show:
+    - clip:rx-cr-15
+    - clip:rs-cr-14
+    - clip:rx-cr-17
+    sfx: whoosh
+  - say: 'The screen says: we''ve arrived. He steps out, smiling.'
+    show:
+    - clip:rs-cr-21
+    - clip:rx-cr-22
+  - say: Dubai's dream looked ready. But in America, something went badly wrong.
+    show:
+    - clip:rs-cr-19
+    - clip:rs-cr-20
+- beats:
+  - say: In San Francisco, a woman was crossing the street at night.
+    show:
+    - sb-359294239
+    sfx: impact
+  - say: A car driven by a human hit her, and threw her into the path of a Cruise car with no driver.
+    show:
+    - clip:rx-rd-1
+    - sb-352931042
+  - say: The Cruise car braked. But then it tried to pull over, and dragged her about six metres.
+    show:
+    - clip:rx-nb-3
+    - clip:rx-rt-89
+    fx: flash
+  - say: She was taken to hospital, badly hurt, and survived. But the company's reputation did not.
+    show:
+    - sb-1379219
+    - clip:rx-rd-12
+    sfx: whoosh
+  - say: Investigators asked why the car had moved again with a person trapped underneath it. There was no driver inside to see her.
+    show:
+    - sb-353510896
+    - clip:rs-rd-11
+  - say: California suspended Cruise's permit to run driverless cars.
+    show:
+    - clip:rx-rd-24
+    - sb-6956185
+    sfx: whoosh
+  - say: Then General Motors made a decision that shocked the whole industry. It would stop paying for Cruise's robotaxi business. Just like that, the money was gone.
+    show:
+    - clip:rx-rd-16
+    - sb-348552886
+    - clip:rs-rd-9
+  - say: Reports say it had already spent more than ten billion dollars on Cruise.
+    show:
+    - clip:rx-rd-10
+    - sb-349244237
+    fx: flash
+  - say: Meanwhile its rival Waymo, owned by Google's parent company Alphabet, kept growing in American cities.
+    show:
+    - clip:rs-nb-6
+    - sb-347621182
+    sfx: impact
+  - say: Dubai's American partner was out of the race. Four thousand cars, only on paper.
+    show:
+    - clip:rx-wt-7
+    - clip:rx-rd-8
+    - clip:rx-wt-11
+  - say: So what would Dubai do now? Wait for America? Or find someone else? Stay with me, the answer came from the other side of the world.
+    show:
+    - clip:rs-rd-7
+    - clip:rx-rt-73
+    - sb-11174487
+  - say: Dubai did not wait. It went looking for a new partner.
+    show:
+    - clip:rx-rd-2
+    - clip:rx-rd-21
+    sfx: whoosh
+  - say: Dubai even holds its own world congress for self-driving transport. Hamdan came to its opening, and walked the hall, stand by stand.
+    show:
+    - clip:rx-rd-3
+    - clip:rx-rd-17
+    - clip:rx-rd-5
+    - clip:rx-rd-4
+    - clip:rx-rd-15
+    fx: flash
+  - say: This time, Dubai turned east, to China. There, Baidu's robotaxi service, Apollo Go, had already driven more than one hundred and fifty million kilometres.
+    show:
+    - sb-349258927
+    - clip:rs-rt-94
+    - sb-352476063
+  - say: It had given more than ten million rides with nobody at the wheel.
+    show:
+    - clip:rx-rt-26
+    - clip:rx-wt-12
+    sfx: impact
+  - say: Dubai's transport authority signed with Baidu. From that first agreement to real cars on Dubai's roads took about ten months.
+    show:
+    - clip:rx-rt-34
+    - sb-351961214
+    - clip:rx-rd-13
+  - say: Baidu also built a control centre at Dubai Science Park, two thousand square metres in size. Its first one outside China.
+    show:
+    - sb-353911846
+    - clip:rx-rt-96
+    - sb-349008794
+    fx: flash
+  - say: 'Two more Chinese companies joined the race in Dubai: WeRide, and Pony.ai. Both now work with Dubai''s roads authority.'
+    show:
+    - clip:rx-rd-6
+    - sb-354264013
+    - clip:rx-rt-86
+    sfx: whoosh
+  - say: And through the Uber app, people in selected parts of the city can now call a car with nobody in the front.
+    show:
+    - clip:rx-rt-23
+    - sb-354619470
+  - say: Its new taxi, the RT6, is Baidu's sixth-generation robotaxi, with more than forty sensors watching the road.
+    show:
+    - clip:rs-fr-6
+    - clip:rs-fr-7
+    - clip:rx-wf-5
+    sfx: whoosh
+  - say: So the morning the Crown Prince rode one to the summit was not a test ride. It was the official opening of Dubai's driverless taxi service.
+    show:
+    - clip:rx-rt-19
+    - clip:rx-rt-32
+    - clip:rx-rd-14
+    - clip:rx-rt-28
+    fx: flash
+  - say: We will get to the honest answer soon. But first, why does Dubai want this so badly? Money, time and lives.
+    show:
+    - clip:rx-rd-22
+    - sb-347061481
+    - clip:rx-rt-4
+    sfx: whoosh
+  - say: Dubai's official plan says that by the end of this decade, one in every four trips in the city should be self-driving. That is a huge goal.
+    show:
+    - sb-354701690
+    - clip:rx-rt-38
+    - sb-354774626
+  - say: The government expects that to bring around twenty-two billion dirhams a year in economic returns.
+    show:
+    - clip:rx-rt-40
+    - sb-352806694
+    - clip:rx-rt-41
+    sfx: whoosh
+  - say: The plan says a trip across the city would cost forty-four percent less.
+    show:
+    - sb-351922549
+    - clip:rx-rt-13
+    fx: flash
+  - say: Pollution from transport would drop by twelve percent, and so would accidents.
+    show:
+    - sb-11025615
+  - say: Hamdan has sat through the transport authority's plans for driverless taxis, buses and trains, slide by slide.
+    show:
+    - clip:rx-rt-7
+    - clip:rx-rt-8
+    - clip:rx-rt-15
+    sfx: impact
+  - say: That is why Hamdan keeps coming back to this project, from the boardroom to the train depot.
+    show:
+    - clip:rx-wt-1
+    - clip:rx-rt-46
+    - clip:rx-wt-2
+  - say: And Dubai has done this once before. Its metro has never had a driver, not even on its first day.
+    show:
+    - sb-2505819
+    - clip:rx-rt-53
+    - sb-2044894
+  - say: Not one train on the Red Line or the Green Line has a person in the cab. The trains drive themselves.
+    show:
+    - clip:rx-rt-54
+    - sb-354569591
+    - clip:rx-rt-58
+    sfx: whoosh
+    fx: flash
+  - say: Guinness World Records once named it the longest driverless metro network in the world.
+    show:
+    - sb-353057105
+  - say: When it opened, many people said they would never ride a train with nobody at the front. Today, it is how the city goes to work.
+    show:
+    - clip:rs-rt-48
+    - sb-2672937
+    - clip:rx-nb-2
+  - say: At the depot, Hamdan walked through one of the new carriages, end to end.
+    show:
+    - clip:rx-rt-52
+    - clip:rx-rt-55
+    - clip:rx-rt-57
+    sfx: impact
+  - say: So the question in Dubai was never whether a machine can drive. The question is how fast it can drive you to your own front door.
+    show:
+    - clip:rx-rd-19
+    - sb-353195876
+    - clip:rx-rt-84
+  - say: At the show, the transport chiefs walked him past a test car with a big box of sensors on its roof.
+    show:
+    - clip:rx-rt-103
+    - clip:rx-rt-106
+    - clip:rx-rt-104
+    fx: flash
+  - say: Baidu says it wants more than one thousand of its cars in Dubai in the coming years. That is about seven times the whole robotaxi fleet Dubai has today. A very big jump.
+    show:
+    - sb-11084661
+    - clip:rs-rt-90
+    - sb-353304385
+    sfx: whoosh
+  - say: So, did the plan really work? Here is the honest answer from the start.
+    show:
+    - clip:rx-wt-3
+    - clip:rx-wt-4
+    - clip:rx-rt-100
+  - say: In its latest update, Dubai's transport authority said the city has one hundred and forty-four robotaxis.
+    show:
+    - clip:rx-rt-2
+    - sb-348578014
+    sfx: whoosh
+  - say: Only forty-eight of them are in active service on the roads.
+    show:
+    - clip:rx-rt-22
+    - clip:rx-nb-1
+    fx: flash
+  - say: Together, they complete around fifty trips a day across the city, the report says.
+    show:
+    - sb-353854672
+    - clip:rs-wt-6
+  - say: That is about two rides an hour, across the whole city.
+    show:
+    - sb-351943274
+    sfx: impact
+  - say: In total, they have driven more than four million kilometres, but at that point they had carried only seven thousand six hundred and thirteen passenger trips.
+    show:
+    - clip:rx-rt-35
+    - sb-354340843
+    - clip:rx-rt-102
+  - say: The riders like it. Ninety-seven percent say they are satisfied, the authority says.
+    show:
+    - sb-352509915
+    - clip:rx-rt-98
+  - say: And Dubai has opened a new testing centre, to get more of these cars ready for its roads.
+    show:
+    - sb-359204810
+    - clip:rx-wt-13
+    sfx: whoosh
+  - say: 'But fifty trips a day, in a city of millions. That is the honest answer: one trip in four is still a long road away.'
+    show:
+    - sb-349101850
+    - clip:rs-rt-20
+    fx: flash
+  - say: 'Now remember where this started: a deal with an American company that later quit robotaxis altogether.'
+    show:
+    - clip:rx-rd-20
+    - clip:rx-wt-10
+    - clip:rx-wt-8
+    sfx: whoosh
+  - say: Dubai lost its partner, and still put cars with no driver on its roads. With its own Crown Prince as one of the first passengers.
+    show:
+    - clip:rx-rd-23
+    - sb-354994104
+    - clip:rx-rt-60
+  - say: Would you get into a taxi with nobody at the wheel? Yes or no? Tell us in the comments.
+    show:
+    - clip:rx-rt-78
+    - clip:rx-wt-5
+    - clip:rx-wt-9
+    sfx: whoosh
+  - say: And subscribe, so you don't miss what Fazza does next.
+    show:
+    - clip:rx-rt-110
+    - clip:rx-rt-111
+    fx: flash

@@ -118,8 +118,13 @@
   },
   {
    "at": "2026-12-13T20:11:48+04:00",
-   "status": "open",
-   "type": "short"
+   "event": "montage",
+   "kind": "toon",
+   "status": "scheduled",
+   "title": "The Prince Who Won World Gold On Horseback",
+   "type": "short",
+   "video_id": "_ZQ7L4xG91o",
+   "voiced": true
   },
   {
    "at": "2026-12-13T20:54:13+04:00",

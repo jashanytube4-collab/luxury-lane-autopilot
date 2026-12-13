@@ -13829,7 +13829,10 @@
   "video_len": 85
  },
  "ig:dubaimediaoffice:18125521951935782": {
+  "exp": "E8-question",
+  "fails": 1,
   "last_short": "2026-11-18",
+  "long_short": true,
   "recut": true,
   "recycled": "2026-12-13",
   "shorts_made": 0,
@@ -13902,11 +13905,24 @@
  },
  "ig:dubaimediaoffice:18646769758028622": {
   "fails": 1,
-  "last_short": "2026-11-08",
+  "last_short": "2026-12-14",
   "recut": true,
   "recycled": "2026-12-13",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    18.220000000000002,
+    20.46333333333333
+   ],
+   [
+    20.853333333333335,
+    23.63
+   ],
+   [
+    31.38666666666667,
+    33.09666666666667
+   ]
+  ],
   "video_len": 64
  },
  "ig:faz3:17841490177024724": {
@@ -16573,7 +16589,9 @@
   "video_len": 211
  },
  "official film O2eX48Bqvb4 official footage of sheikh hamdan": {
+  "photo_exhausted": true,
   "recycled": "2026-12-13",
+  "video_exhausted": true,
   "video_len": 21
  },
  "official film Olsmzj2q5qo official footage of sheikh hamdan": {

@@ -134,6 +134,7 @@
   }
  ],
  "news_done": {},
+ "photo_block_healed": "2026-12-13",
  "posted_units": [
   "ll0fe32cf60a",
   "ll1d999c4e01",
@@ -1472,7 +1473,6 @@
   }
  ],
  "recent_hooks": [
-  "STILL SO HUMBLE | Royal by birth. Humble by choice. #youtubeshorts #youtube #fazza",
   "LEADING WITHOUT SAYING A WORD | A crown prince who still walks with his people. ✨ #youtubeshorts #ytshorts",
   "SIMPLE. STRONG. FAZZA. | One city, one prince, endless possibilities. 🤍 #youtube #youtubeshorts",
   "WATCH HOW HE CARRIES HIMSELF | Leadership is not a position. It is an action. 👑 #youtubeshorts #youtube",
@@ -1531,10 +1531,10 @@
   "THE MOST LOVED PRINCE | Proud father. Proud son. Proud Emirati. 🤍 #youtube #youtubeshorts",
   "LEADING WITHOUT SAYING A WORD | Kind words, strong actions. ❤️ #youtubeshorts #youtube",
   "THIS IS WHY MILLIONS LOVE HIM | The best leaders are the best listeners. #fazza #youtubeshorts #youtube",
-  "THE MAN BEHIND THE TITLE | Not every prince wins hearts. This one did. 👑 #youtubeshorts #youtube"
+  "THE MAN BEHIND THE TITLE | Not every prince wins hearts. This one did. 👑 #youtubeshorts #youtube",
+  "ON TOP OF THE WORLD | The Day Prince Hamdan Waved The Flag From Burj Khalifa"
  ],
  "recent_titles": [
-  "A poet's heart in a leader's world. 🤍 #youtube #youtubeshorts",
   "A horseman's discipline. A poet's soul. ✨ #youtube #youtubeshorts",
   "Greatness with a gentle smile. ❤️ #youtubeshorts #ytshorts",
   "When Fazza believes in something, the world follows. ✨ #youtubeshorts #youtube #fazza",
@@ -1833,12 +1833,13 @@
   "Proud father. Proud son. Proud Emirati. 🤍 #youtube #youtubeshorts",
   "Kind words, strong actions. ❤️ #youtubeshorts #youtube",
   "The best leaders are the best listeners. #fazza #youtubeshorts #youtube",
-  "Not every prince wins hearts. This one did. 👑 #youtubeshorts #youtube"
+  "Not every prince wins hearts. This one did. 👑 #youtubeshorts #youtube",
+  "The Day Prince Hamdan Waved The Flag From Burj Khalifa"
  ],
  "shorts_supply": {
   "date": "2026-12-13",
-  "days": 7.5,
-  "events": 232
+  "days": 8.2,
+  "events": 231
  },
  "stories_done": [
   "flydubai-hero",
@@ -1877,6 +1878,9 @@
   "still_married",
   "desert_school"
  ],
+ "toon_used": {
+  "fazza_burj": "2026-12-13"
+ },
  "topics_used": {
   "horseman": "2026-10-12",
   "poet": "2026-10-13"

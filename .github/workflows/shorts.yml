@@ -56,6 +56,14 @@ jobs:
           python-version: "3.11"
           cache: pip
 
+      - name: Free disk space
+        # Runs died twice at ~1 h with 'runner received a shutdown signal' (2026-12-13) = usually disk or memory
+        # exhaustion; these preinstalled toolchains are never used here and free ~25 GB.
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost || true
+          sudo fallocate -l 6G /swapfile2 && sudo chmod 600 /swapfile2 && sudo mkswap /swapfile2 && sudo swapon /swapfile2 || true
+          df -h / ; free -m
+
       - name: System packages
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
 
@@ -99,6 +107,8 @@ jobs:
           if [ "$DRY_RUN" = "true" ]; then ARGS="--dry-run"; fi
           if [ -n "$MAX_VIDEOS" ]; then ARGS="$ARGS -n $MAX_VIDEOS"; fi
           if [ "$TEST_EPISODE" = "true" ] && [ "$DRY_RUN" = "true" ]; then ARGS="$ARGS --force-episode"; fi
+          # resource log every 3 min, so a killed run shows whether disk or memory ran out
+          ( while true; do echo "RES $(date -u +%H:%M) disk=$(df -h / | awk 'NR==2{print $4}') free_mb=$(free -m | awk 'NR==2{print $7}') swap_used=$(free -m | awk 'NR==3{print $3}') work=$(du -sh work 2>/dev/null | cut -f1)"; sleep 180; done ) &
           python -m lane.pipeline $ARGS
 
       - name: Attach test videos

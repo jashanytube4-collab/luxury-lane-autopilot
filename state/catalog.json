@@ -6204,7 +6204,7 @@
   "long": "2026-10-21"
  },
  "hamdan bin mohammed joins national guard personnel in hatta for iftar": {
-  "last_short": "2026-11-21",
+  "last_short": "2026-12-15",
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 7,
@@ -6226,8 +6226,21 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    8.953333333333331,
+    11.03
+   ],
+   [
+    27.053333333333335,
+    28.96333333333333
+   ],
+   [
+    32.25333333333333,
+    33.86333333333334
+   ]
+  ],
   "video_len": 52
  },
  "hamdan bin mohammed klaus schwab discuss enhancing strategic partnerships": {
@@ -17238,11 +17251,14 @@
   "video_len": 77
  },
  "official film clb9ONuVN7Q fazza’s thrilling dive with sharks – a royal adventure!\" #sh": {
+  "long_short": true,
   "montage_exhausted": true,
+  "no_hamdan": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 62
  },
  "official film clip-camels official footage of sheikh hamdan": {

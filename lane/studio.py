@@ -63,6 +63,7 @@ class Studio:
         self.cfg, self.brain, self.hamdan, self.work, self.cookies = cfg, brain, hamdan, work, cookies
         self.video_failures = 0
         self.video_successes = 0
+        self.photo_misses = 0
         self.face = FaceID()
         self.bank = fact_bank()
         self._scenes: dict[Path, list] = {}      # his scenes per video, scanned once per run
@@ -93,11 +94,13 @@ class Studio:
 
     def photos(self, key: str, ev: dict, limit: int = 8) -> list[Path]:
         out = []
+        self.photo_misses = 0        # photos of this event that could not be fetched (website refusing this machine)
         for i, url in enumerate(ev.get("photos", [])[:limit]):
             dest = self.work / "cache" / f"{_slug(key)}_{i}.jpg"
             try:
                 out.append(self.hamdan.download_photo(url, dest))
             except Exception as e:  # noqa: BLE001 — one missing photo is fine
+                self.photo_misses += 1
                 log.warning("photo skipped: %s", e)
         return out
 
@@ -160,7 +163,7 @@ class Studio:
                 continue
             if ev.get("video") and not u.get("video_exhausted"):
                 vids.append(k)
-            elif len(ev.get("photos", [])) >= 3 and not u.get("photo_short"):
+            elif len(ev.get("photos", [])) >= 3 and not u.get("photo_short") and u.get("no_photo_until", "") <= now:
                 pics.append(k)
         key = lambda k: (events[k].get("date") or "0000", k)  # noqa: E731
         vids.sort(key=key, reverse=True)
@@ -204,6 +207,12 @@ class Studio:
                                   "b64": image_b64(video, (a + b) / 2)})
         photos = self.his_photos(self.photos(key, ev, limit=6))
         if not items and (u.get("photo_short") or len(photos) < 3):
+            if self.photo_misses and not u.get("photo_short"):
+                # The photos could not be DOWNLOADED (hamdan.ae refuses GitHub's servers and the library mirror
+                # does not hold them yet). That says nothing about him being in them: the event only rests two
+                # days. (Before 2026-12-13 it was marked no_hamdan for ever: 82 photo stories were lost that way.)
+                u["no_photo_until"] = (datetime.now(timezone.utc) + timedelta(days=2)).date().isoformat()
+                return None
             u["no_hamdan" if not photos else "video_exhausted"] = True
             return None
         for p, s in photos[: (2 if items else 5)]:
@@ -249,6 +258,22 @@ class Studio:
         sc = self.cfg.get("short", {})
         share = float(sc.get("fallback_voice_share" if montage else "moment_voice_share", 1.0))
         return rng.random() < share
+
+    def make_toon(self, events: dict, usage: dict, cursors: dict, recent_titles: list[str], seed: int, day: str) -> dict | None:
+        """An animated (cartoon) Short: needs no footage at all (lane/toon.py). None when no story is left."""
+        from . import toon
+        entry = toon.next_entry(self.cfg, cursors, events, usage, day, seed,
+                                voiceover=lambda facts, text, title, words: self.brain.voiceover(facts, text, title, words),
+                                article=self.article_text, recent_titles=recent_titles, facts=self.facts_for_toon)
+        if not entry:
+            return None
+        work = self.work / f"toon_{seed}"
+        item = toon.produce(entry, self.cfg, work, seed)
+        item["entry"] = entry
+        return item
+
+    def facts_for_toon(self, n: int, rng: random.Random) -> list[str]:
+        return self.facts(None, n, rng)
 
     def make_moment(self, key: str, ev: dict, usage: dict, recent_titles: list[str], seed: int) -> dict | None:
         """A 'moment' Short in the style of the most-viewed Fazza Shorts (5-27M views): real clips of him, 12-17 s,

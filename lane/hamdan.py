@@ -201,15 +201,30 @@ class Hamdan:
     def __init__(self, library: Library | None = None) -> None:
         self.s = requests.Session()
         self.s.headers["User-Agent"] = UA
+        self.s.max_redirects = 6          # the site answers GitHub's servers with an endless redirect: give up fast
         self._warm = False
         self.library = library
+        self.blocked: set[str] = set()    # hosts that looped this run ("site", "assets"): never asked again this run
+        self._loops: dict[str, int] = {}
+
+    def _looped(self, host: str, limit: int = 2) -> None:
+        """A redirect loop means this machine is refused (not that one page is broken). After `limit` loops the host
+        is skipped for the rest of the run, so 30 Shorts never wait 20 s per photo for an answer that cannot come."""
+        self._loops[host] = self._loops.get(host, 0) + 1
+        if self._loops[host] >= limit and host not in self.blocked:
+            self.blocked.add(host)
+            log.warning("hamdan.ae (%s) keeps redirecting: skipped for the rest of this run; the library copy is used", host)
 
     def _post(self, path: str, body: dict, referer: str = "/en/media-gallery"):
+        if "site" in self.blocked:
+            raise SourceError("hamdan.ae is not reachable from this machine (redirect loop) this run")
         if not self._warm:
-            try:   # run 48953267334: a redirect loop here escaped as TooManyRedirects and killed the whole autopilot
+            # The warm-up page only collects cookies; the API also answers without it. So a failed warm-up is no
+            # longer fatal (run 49078393962: 'Exceeded 30 redirects' here stopped the whole sync): the API is tried.
+            try:
                 self.s.get(BASE + referer, timeout=30)
             except requests.RequestException as e:
-                raise SourceError(f"hamdan.ae {referer} warm-up failed: {e}") from e
+                log.warning("hamdan.ae %s warm-up failed (%s); trying the API without it", referer, e)
             self._warm = True
         hdr = {"Content-Type": "application/json", "Referer": BASE + referer, "Origin": BASE}
         last = None
@@ -218,6 +233,9 @@ class Hamdan:
                 r = self.s.post(BASE + path, data=json.dumps(body), headers=hdr, timeout=60)
                 r.raise_for_status()
                 return r.json()
+            except requests.TooManyRedirects as e:      # refused, not busy: waiting and retrying cannot help
+                self._looped("site", limit=1)
+                raise SourceError(f"hamdan.ae {path} failed: {e}") from e
             except (requests.RequestException, ValueError) as e:
                 last = e
                 time.sleep(5 * (attempt + 1))
@@ -295,7 +313,13 @@ class Hamdan:
         dest.parent.mkdir(parents=True, exist_ok=True)
         if self.library and self.library.photo(url, dest):      # mirror first: the website blocks GitHub's servers
             return dest
-        r = self.s.get(url, timeout=90)
+        if "assets" in self.blocked:
+            raise SourceError("photo not in the library mirror and hamdan.ae is not reachable this run")
+        try:
+            r = self.s.get(url, timeout=90)
+        except requests.TooManyRedirects as e:
+            self._looped("assets")
+            raise SourceError(f"photo unreachable (redirect loop): {url}") from e
         r.raise_for_status()
         if len(r.content) < 20_000:
             raise SourceError(f"photo too small: {url}")

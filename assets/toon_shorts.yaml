@@ -1,0 +1,59 @@
+# Hand-written animated (cartoon) Shorts. Every line is a verified fact from assets/fazza_facts.yaml. No years/dates.
+# Scenes are drawn automatically from the words of each sentence (lane/toon.py storyboard).
+shorts:
+  - id: fazza_name
+    title: What Fazza Really Means (Prince Hamdan's Secret Name)
+    hook: THE NAME NOBODY EXPLAINS
+    description: The story behind the pen name of Dubai's Crown Prince.
+    tags: [fazza, prince hamdan, dubai crown prince, sheikh hamdan]
+    script: >-
+      Everyone calls him Fazza, but why? Fazza is the pen name he uses for his Arabic poetry.
+      The word means the one who comes to help. He writes romantic and patriotic verse under that name.
+      Millions of people follow him online, yet this is the name they remember. Did you know this about him? Tell us below.
+  - id: fazza_gold
+    title: The Prince Who Won World Gold On Horseback
+    hook: A PRINCE. A WORLD CHAMPION.
+    description: Prince Hamdan's endurance riding success.
+    tags: [fazza, prince hamdan, endurance, horse, dubai]
+    script: >-
+      Dubai's Crown Prince is also a champion rider. He races in endurance, one of the hardest horse sports in the world.
+      He won individual gold at the World Equestrian Games in Normandy, France.
+      Before that, he had already won bronze at the games in Kentucky. He also led a team of five UAE riders at a world championship.
+      Which part surprised you most? Comment below.
+  - id: fazza_sky_sea
+    title: Dubai's Prince Jumps Out Of Planes And Dives The Deep
+    hook: HE DOES WHAT?
+    description: The adventurous side of Sheikh Hamdan.
+    tags: [fazza, prince hamdan, skydiving, diving, dubai]
+    script: >-
+      Most leaders sit behind a desk. Sheikh Hamdan jumps out of planes. He is a skydiver, free falling high above the desert.
+      He is also a scuba diver, and he dives off the coast of Fujairah. Sky above, sea below, he loves both.
+      Would you have guessed that? Tell us in the comments.
+  - id: fazza_sandhurst
+    title: The Dubai Prince Who Trained At Sandhurst
+    hook: FROM DUBAI TO SANDHURST
+    description: Education and military training of Dubai's Crown Prince.
+    tags: [fazza, prince hamdan, sandhurst, dubai crown prince]
+    script: >-
+      Before he led a city, he was a cadet. Prince Hamdan graduated from the Royal Military Academy Sandhurst in the United Kingdom.
+      He later studied at the London School of Economics and at the Dubai School of Government.
+      Today he is Deputy Prime Minister and Minister of Defence of the UAE.
+      What do you think? Tell us in the comments.
+  - id: fazza_burj
+    title: The Day Prince Hamdan Waved The Flag From Burj Khalifa
+    hook: ON TOP OF THE WORLD
+    description: Expo win celebration by Dubai's Crown Prince.
+    tags: [fazza, prince hamdan, burj khalifa, expo, dubai]
+    script: >-
+      Dubai wanted to host the world, and Prince Hamdan was part of the delegation that won Expo for the city.
+      Days later he climbed to the top of Burj Khalifa. There, high above Dubai, he waved the UAE flag.
+      It was a moment the whole country celebrated. Which part surprised you most? Comment below.
+  - id: fazza_global
+    title: Prince Hamdan's Plan To Put Dubai Offices On Five Continents
+    hook: A CITY GOING GLOBAL
+    description: The Dubai Global trade plan.
+    tags: [fazza, prince hamdan, dubai global, trade]
+    script: >-
+      Dubai is a small city with a very big plan. Prince Hamdan launched Dubai Global, a plan for fifty trade offices across the world.
+      The offices cover five continents. The goal is simple, to bring the world's business to Dubai.
+      What do you think? Tell us in the comments.

@@ -1704,6 +1704,7 @@
   "long": "2026-10-30",
   "long_short": true,
   "recycled": "2026-12-13",
+  "video_exhausted": true,
   "video_len": 44
  },
  "hamdan bin mohammed and india s minister of commerce and industry witness signing of 8 mous": {
@@ -2242,6 +2243,7 @@
   "recycled": "2026-12-13",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 38
  },
  "hamdan bin mohammed approves new urban planning model for residential areas in dubai": {
@@ -10929,14 +10931,27 @@
   "video_len": 53
  },
  "hamdan bin mohammed visits arabian travel market 2026": {
-  "last_short": "2026-10-05",
+  "last_short": "2026-12-14",
   "long": "2026-10-14",
   "no_video_until": "2026-11-18",
   "photo_short": true,
   "recut": true,
   "recycled": "2026-12-13",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    22.486666666666668,
+    24.363333333333333
+   ],
+   [
+    38.25333333333333,
+    39.96333333333334
+   ],
+   [
+    46.12,
+    49.13
+   ]
+  ],
   "video_len": 57
  },
  "hamdan bin mohammed visits area 2071 reviews dubai 10x initiative projects": {
@@ -13701,6 +13716,7 @@
  "ig:dubaimediaoffice:17908831533331802": {
   "long": "2026-10-31",
   "recycled": "2026-12-13",
+  "video_exhausted": true,
   "video_len": 44
  },
  "ig:dubaimediaoffice:17931614553279471": {
@@ -13716,11 +13732,13 @@
  "ig:dubaimediaoffice:17958432678248644": {
   "long": "2026-10-26",
   "recycled": "2026-12-13",
+  "video_exhausted": true,
   "video_len": 58
  },
  "ig:dubaimediaoffice:17967481827078120": {
   "long": "2026-10-31",
   "recycled": "2026-12-13",
+  "video_exhausted": true,
   "video_len": 38
  },
  "ig:dubaimediaoffice:17984230449065624": {
@@ -13735,11 +13753,14 @@
  "ig:dubaimediaoffice:18044201435817499": {
   "long": "2026-10-31",
   "recycled": "2026-12-13",
+  "video_exhausted": true,
   "video_len": 68
  },
  "ig:dubaimediaoffice:18058407671794623": {
   "long": "2026-11-02",
+  "no_hamdan": true,
   "recycled": "2026-12-13",
+  "video_exhausted": true,
   "video_len": 57
  },
  "ig:dubaimediaoffice:18076938170253729": {
@@ -13792,6 +13813,7 @@
  "ig:dubaimediaoffice:18114266015142739": {
   "long": "2026-10-31",
   "recycled": "2026-12-13",
+  "video_exhausted": true,
   "video_len": 90
  },
  "ig:dubaimediaoffice:18114870820766535": {
@@ -13837,6 +13859,7 @@
   "recycled": "2026-12-13",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 60
  },
  "ig:dubaimediaoffice:18128622343505408": {
@@ -13847,6 +13870,7 @@
  "ig:dubaimediaoffice:18130091401745842": {
   "long": "2026-10-31",
   "recycled": "2026-12-13",
+  "video_exhausted": true,
   "video_len": 122
  },
  "ig:dubaimediaoffice:18133213366644785": {
@@ -13861,6 +13885,7 @@
  "ig:dubaimediaoffice:18134849212629565": {
   "long": "2026-10-26",
   "recycled": "2026-12-13",
+  "video_exhausted": true,
   "video_len": 60
  },
  "ig:dubaimediaoffice:18201065956345278": {
@@ -13887,6 +13912,7 @@
  "ig:dubaimediaoffice:18357178693223628": {
   "long": "2026-10-30",
   "recycled": "2026-12-13",
+  "video_exhausted": true,
   "video_len": 77
  },
  "ig:dubaimediaoffice:18434264368149905": {
@@ -15860,6 +15886,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 209
  },
  "official film 7jcVd90JBfk official footage of sheikh hamdan": {
@@ -16149,6 +16176,7 @@
     44.78
    ]
   ],
+  "video_exhausted": true,
   "video_len": 139
  },
  "official film ErDSTdQP8_0 official footage of sheikh hamdan": {
@@ -16575,7 +16603,9 @@
   "video_len": 220
  },
  "official film Md6zO5aRHD4 \" \" () 2026": {
+  "no_hamdan": true,
   "recycled": "2026-12-13",
+  "video_exhausted": true,
   "video_len": 72
  },
  "official film NVc78TEHYjg sheikh hamdan rescues entangled oryx in dubai": {
@@ -17180,6 +17210,7 @@
  },
  "official film kBWsaf6o0j8 dubai crown prince visits injured indian pilot smit machchha": {
   "recycled": "2026-12-13",
+  "video_exhausted": true,
   "video_len": 23
  },
  "official film kOn0pLpweOA | 193": {
@@ -17228,6 +17259,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 353
  },
  "official film lfv5BeKJ8J4 official footage of sheikh hamdan": {
@@ -17302,10 +17334,12 @@
  },
  "official film nFMUNjItImM official footage of sheikh hamdan": {
   "montage_exhausted": true,
+  "no_hamdan": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 279
  },
  "official film nyVZE1Gms4Y \"cricket royal meet: jay shah x sheikh hamdan x indian icons": {
@@ -17622,11 +17656,14 @@
   "video_len": 138
  },
  "official film xOaAv3r3txM official footage of sheikh hamdan": {
+  "long_short": true,
   "montage_exhausted": true,
+  "no_hamdan": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 186
  },
  "official film xbVQCmsX0JU khaled bin mohamed bin zayed, hamdan bin mohammed receive de": {

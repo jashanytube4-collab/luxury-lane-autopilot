@@ -1737,6 +1737,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 30
  },
  "hamdan bin mohammed and kuwait s defence minister attend uae kuwait media forum": {
@@ -3841,6 +3842,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 65
  },
  "hamdan bin mohammed attends launch of first community space under hewi dubai initiative": {
@@ -4793,6 +4795,7 @@
   "recycled": "2026-12-13",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 58
  },
  "hamdan bin mohammed concludes official visit to kuwait": {
@@ -5754,6 +5757,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 105
  },
  "hamdan bin mohammed inaugurates dubai ai campus cluster at the difc innovation hub": {
@@ -7346,6 +7350,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 15
  },
  "hamdan bin mohammed meets with chairman of maersk": {
@@ -7588,6 +7593,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
+  "video_exhausted": true,
   "video_len": 18
  },
  "hamdan bin mohammed meets with indian prime minister to discuss future of bilateral partnership": {
@@ -7983,6 +7989,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 37
  },
  "hamdan bin mohammed meets with wakamiya kenji japan s minister for the world expo 2025": {
@@ -11224,6 +11231,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 43
  },
  "hamdan bin mohammed visits dental exhibition in dubai": {
@@ -15461,13 +15469,38 @@
   "long": "2026-10-21"
  },
  "in the presence of hamdan bin mohammed dubai chambers holds high level meeting in mumbai": {
-  "last_short": "2026-10-17",
+  "last_short": "2026-12-15",
   "long": "2026-10-30",
   "no_video_until": "2026-11-18",
   "recut": true,
   "recycled": "2026-12-13",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    10.453333333333331,
+    12.796666666666667
+   ],
+   [
+    21.28666666666667,
+    24.296666666666663
+   ],
+   [
+    24.686666666666667,
+    27.33
+   ],
+   [
+    27.720000000000002,
+    30.63
+   ],
+   [
+    43.95333333333333,
+    46.09666666666667
+   ],
+   [
+    47.28666666666667,
+    50.09666666666667
+   ]
+  ],
   "video_len": 51
  },
  "international space station mission carrying first emirati astronaut launched successfully": {
@@ -16507,6 +16540,7 @@
     88.11333333333333
    ]
   ],
+  "video_exhausted": true,
   "video_len": 107
  },
  "official film FaKfMgDgHYo 70 \" \"": {
@@ -17067,6 +17101,7 @@
     12.360000000000001
    ]
   ],
+  "video_exhausted": true,
   "video_len": 164
  },
  "official film _5RY_UvYN3Q sheikh hamdan at deep dive dubai| deepest pool in the world": {
@@ -17959,6 +17994,7 @@
     24.24
    ]
   ],
+  "video_exhausted": true,
   "video_len": 164
  },
  "official film wxQMlZ3mEzk dubai run 2021 with sheikh hamdan crown prince of dubai on s": {

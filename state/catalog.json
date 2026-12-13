@@ -4497,8 +4497,10 @@
   "video_exhausted": true
  },
  "hamdan bin mohammed chairs defence council meeting": {
+  "fails": 1,
   "last_short": "2026-10-16",
   "long": "2026-10-14",
+  "long_short": true,
   "no_video_until": "2026-11-18",
   "recut": true,
   "recycled": "2026-12-13",
@@ -4916,6 +4918,7 @@
   "last_short": "2026-12-14",
   "long": "2026-10-10",
   "no_video_until": "2026-11-18",
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-13",
   "shorts_made": 1,
@@ -4945,6 +4948,7 @@
     42.08
    ]
   ],
+  "video_exhausted": true,
   "video_len": 54
  },
  "hamdan bin mohammed directs dubai police to further enhance efforts to become the world s leading police force in harnessing technology and ai": {
@@ -7616,8 +7620,9 @@
   "video_exhausted": true
  },
  "hamdan bin mohammed meets with local dignitaries and senior officials at nad al sheba majlis": {
-  "last_short": "2026-11-24",
+  "last_short": "2026-12-15",
   "long": "2026-10-05",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 8,
   "recut": true,
@@ -7642,8 +7647,29 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    18.12,
+    19.763333333333332
+   ],
+   [
+    20.153333333333336,
+    23.13
+   ],
+   [
+    43.25333333333333,
+    44.86333333333334
+   ],
+   [
+    49.019999999999996,
+    50.49666666666667
+   ],
+   [
+    54.88666666666666,
+    56.36333333333334
+   ]
+  ],
   "video_len": 60
  },
  "hamdan bin mohammed meets with local dignitaries and senior officials at za abeel majlis": {
@@ -12485,6 +12511,7 @@
   "last_short": "2026-10-16",
   "long": "2026-10-20",
   "montage_exhausted": true,
+  "photo_exhausted": true,
   "photo_short": true,
   "recut": true,
   "recycled": "2026-12-13",
@@ -12493,6 +12520,7 @@
   "remix_reset": "2026-11-24",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 47
  },
  "hamdan bin mohammed visits mohammed bin rashid model school reviews preparations for dubai fitness challenge": {
@@ -13871,6 +13899,8 @@
  "ig:dubaimediaoffice:17987254074053166": {
   "last_short": "2026-12-14",
   "long": "2026-10-23",
+  "long_short": true,
+  "no_hamdan": true,
   "recycled": "2026-12-13",
   "shorts_made": 1,
   "shot_ranges": [
@@ -13895,6 +13925,7 @@
     75.0
    ]
   ],
+  "video_exhausted": true,
   "video_len": 93
  },
  "ig:dubaimediaoffice:18044201435817499": {
@@ -15185,6 +15216,8 @@
  "ig:faz3:18061251632321964": {
   "last_short": "2026-12-14",
   "long": "2026-10-31",
+  "long_short": true,
+  "no_hamdan": true,
   "recycled": "2026-12-13",
   "shorts_made": 1,
   "shot_ranges": [
@@ -15205,6 +15238,7 @@
     84.931837
    ]
   ],
+  "video_exhausted": true,
   "video_len": 85
  },
  "ig:faz3:18062756032958079": {
@@ -18364,10 +18398,12 @@
   "fails": 1,
   "long": "2026-10-31",
   "montage_exhausted": true,
+  "photo_exhausted": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-11-24",
+  "video_exhausted": true,
   "video_len": 83
  },
  "the executive council of dubai approves formation of emirati human resources development council and bicycle friendly city strategy 2025": {

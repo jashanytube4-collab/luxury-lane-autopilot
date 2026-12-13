@@ -246,11 +246,115 @@ def queued(issues: list[dict]) -> list[str]:
     return q
 
 
+def _item(name, pct, note="", state=None, eta=""):
+    pct = None if pct is None else max(0, min(100, int(pct)))
+    return {"name": name, "pct": pct, "note": note, "eta": eta,
+            "state": state or ("ok" if pct == 100 else "run")}
+
+
+def channel_items() -> list[dict]:
+    """One row per channel (16 non-Luxury). Factory channels: 50% prerequisites + 15 rendered + 15 checked + 10 sent + 10 approved."""
+    from tools.factory.status import check, STAGES
+    notes = _json(ROOT / "rocky" / "status_notes.json", {})
+    sent_manual = set(notes.get("sent", []))
+    sent_tg = {k.split("/")[0] for k in _json(ROOT / "work" / "send_candidates_done.json", {})}
+    out = []
+    for ch in _json(ROOT / "factory" / "registry.json", []):
+        k = ch["key"]
+        if k == "luxurylane":
+            continue
+        n = notes.get("channels", {}).get(k, {})
+        if ch["kind"] == "existing":
+            out.append(_item(ch["name"], n.get("pct", 40), n.get("note", ""), eta=n.get("eta", "")))
+            continue
+        st = check(ch)
+        pre = sum(st[s] for s in STAGES[:7]) / 7 * 50
+        rendered = any(not p.parts[-2].startswith("_") for p in (ROOT / "factory" / "out" / k).glob("*/final.mp4"))
+        checked = bool(st["test_video"])
+        sent = k in sent_manual or k in sent_tg
+        pct = n.get("pct", min(85, pre + 15 * rendered + 15 * checked + 10 * sent))   # honest estimate by Rocky; nothing is approved yet
+        steps = f"{'✓' if rendered else '·'}render {'✓' if checked else '·'}checked {'✓' if sent else '·'}sent to you ✗approved"
+        out.append(_item(ch["name"], pct, (n.get("note", "") + " — " if n.get("note") else "") + steps, eta=n.get("eta", "")))
+    return out
+
+
+def projects() -> list[dict]:
+    now = datetime.now(DUBAI)
+    bars_ = {b["name"]: b for b in bars()}
+    lux = next((b for b in bars_.values() if b["name"].startswith("Luxury long")), None)
+    shorts = next((b for b in bars_.values() if b["name"].startswith("Shorts ")), None)
+    stories = bars_.get("Written Luxury stories ahead (need 5)")
+    exps = bars_.get("Experiments read on time")
+    rev = {}
+    try:
+        import csv
+        from tools.rocky_mind import revenue_line
+        rev = revenue_line(list(csv.reader((ROOT / "rocky" / "metrics.csv").open(encoding="utf-8"))))
+    except Exception:  # noqa: BLE001
+        pass
+    L = []
+    items = [_item("Money today vs target", rev.get("pct_of_target", 0),
+                   f"Rs{rev.get('rev_per_day', '?')}/day now → first target Rs{rev.get('target', 1500)}/day, then Rs{rev.get('target2', 3333)}/day",
+                   "fail" if rev.get("pct_of_target", 0) < 50 else "run", "weeks, not days")]
+    if lux:
+        items.append(_item("Tonight's long video (robotaxi)", lux["pct"], lux["note"], lux["state"], "before 18:39 IST"))
+    if shorts:
+        items.append(_item("Shorts per day", shorts["pct"], shorts["note"], shorts["state"], "next autopilot runs"))
+    if stories:
+        items.append(_item("Stories written ahead", stories["pct"], stories["note"] + " of 5 needed", stories["state"], "restock = my top job"))
+    if exps:
+        items.append(_item("Experiments read on time", exps["pct"], exps["note"], exps["state"], "today"))
+    lux_pct = sum(i["pct"] or 0 for i in items[1:]) / max(1, len(items) - 1)
+    L.append({"id": "lux", "title": "Operation 1 Lakh — Luxury Lane", "pct": lux_pct, "eta": "Rs1 lakh/month = long-term; daily steps below", "items": items,
+              "info": "Goal: Rs1 lakh/month from Luxury Lane. The big bar is the average of the daily building blocks below (tonight's long video, Shorts, story stock, experiments). Money today shows how far revenue is from the first target."})
+    ch = channel_items()
+    L.append({"id": "pc", "title": "Project Correction — 16 channels", "pct": sum(c["pct"] or 0 for c in ch) / max(1, len(ch)),
+              "eta": "1 perfect video each, shown to you first", "items": ch,
+              "info": "Goal: one perfect video per channel, checked second by second, shown to you privately, nothing published without your OK. Each bar is my honest estimate (old renders with text screens do not count as done); nothing is approved by you yet."})
+    toon = len(re.findall(r"^\s*-\s+(?:id|title|name):", _read(ROOT / "assets" / "toon_shorts.yaml"), re.M))
+    ti = [_item("Cartoon Short engine built + wired into autopilot", 100, "slot type live, 25% share, max 8/day"),
+          _item("True-story bank", min(100, toon * 100 / 12), f"{toon} stories (target 12)", eta="grows daily"),
+          _item("Sample sent to you", 100, "Telegram"), _item("First batch published + result read", 0, "starts after next autopilot runs", "run", "48 h after first")]
+    L.append({"id": "toon", "title": "Animated Shorts — Luxury Lane", "pct": sum(i["pct"] or 0 for i in ti) / len(ti), "eta": "first results ~2 days", "items": ti,
+              "info": "Cartoon Shorts that need no real footage, so the daily Shorts count never drops again when clips run out. Success = views per Short vs normal narrated Shorts."})
+    log = _read(ROOT / "work" / "fw_log_generic.txt")
+    made = len(re.findall(r"OK published", log))
+    sn = _json(ROOT / "rocky" / "status_notes.json", {}).get("store", {})
+    si = [_item("Products with Fazza/Hamdan name archived", 100, "21 of 21 archived"),
+          _item("New generic Dubai products", made * 100 / 24, f"{made} of 24 published", eta="batch finished; rest retry"),
+          _item("Store name / web address (fazza-shop) / About text / YouTube feed", 0, sn.get("note", "needs your login"), "fail", sn.get("eta", ""))]
+    L.append({"id": "store", "title": "Luxury Lane Store — remove Fazza name", "pct": sum(i["pct"] or 0 for i in si) / len(si), "eta": sn.get("eta", ""), "items": si,
+              "info": "Rule: nothing in the store may carry Fazza/Hamdan, no 'Official' wording, only generic Dubai products. Remaining steps need the Fourthwall admin login (expired) — only you can sign in."})
+    return L
+
+
+def now_cards(workers: list[dict], proj_lux_note: str, claims: dict) -> list[dict]:
+    out = []
+    seen = set()
+    for w in workers:
+        who, what = w["who"], w["what"]
+        if "keepbusy" in what and "c" not in seen:
+            seen.add("c")
+            out.append({"who": "Claude", "title": "Luxury long video (robotaxi): fix checks → publish", "detail": proj_lux_note})
+        elif who.startswith("GPT") and "g" not in seen:
+            seen.add("g")
+            out.append({"who": "GPT (Codex)", "title": "16 channels: " + (claims.get("CODEX", "footage + quality checks")[:120]), "detail": ""})
+        elif "render" in what.lower() and "r" not in seen:
+            seen.add("r")
+            out.append({"who": "Laptop", "title": what, "detail": w["note"]})
+        elif "Sending" in what:
+            out.append({"who": "Laptop", "title": "Sending videos to your Telegram", "detail": ""})
+    return out
+
+
 def snapshot() -> dict:
     free, total = free_ram_mb()
     procs = processes()
     s = _snapshot(free, total, procs)
-    s["tasks"] = tasks(s["workers"], s["bars"], s["claims"])
+    s["projects"] = projects()
+    lux = next((i for p in s["projects"] if p["id"] == "lux" for i in p["items"] if i["name"].startswith("Tonight")), {})
+    s["now"] = now_cards(s["workers"], lux.get("note", ""), s["claims"])
+    s["helpers"] = sorted({w["what"] for w in s["workers"] if w["who"] == "Laptop"} - {c["title"] for c in s["now"]})
     s["queued"] = queued(s["issues"])
     return s
 
@@ -264,4 +368,5 @@ def _snapshot(free, total, procs) -> dict:
 
 if __name__ == "__main__":
     print(json.dumps(snapshot(), indent=1, ensure_ascii=False)[:6000])
+
 

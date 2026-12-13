@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -41,7 +41,13 @@
   .w.cl { border-color:#d4a017; } .w.gp { border-color:#10a37f; } .w.lp { border-color:#5b8def; } .w.iss { border-color:var(--red); }
   .bar { margin:9px 0; } .bt { display:flex; justify-content:space-between; font-size:14px; }
   .track { height:14px; background:#262a33; border-radius:7px; overflow:hidden; margin:3px 0; }
-  .fill.ind { background:repeating-linear-gradient(45deg,#2f8f5f 0 12px,#30a46c 12px 24px); background-size:34px 34px; animation:slide 1s linear infinite; }
+  .proj { background:var(--card); border-radius:12px; padding:10px 12px; margin:10px 0; }
+  .ph { display:flex; justify-content:space-between; font-size:16px; } .ph span { color:var(--gold); font-weight:700; }
+  .it { margin:8px 0 2px; padding-left:8px; border-left:2px solid #2b2f38; font-size:13px; }
+  .chip { font-size:11px; font-weight:700; padding:2px 7px; border-radius:9px; background:#2b2f38; margin-right:4px; }
+  .i, .tap { background:none; border:none; color:var(--gold); font-size:13px; padding:2px 6px; cursor:pointer; }
+  .info { background:#12151b; border-radius:8px; padding:8px; margin:6px 0; font-size:13px; line-height:1.4; }
+  .track { height:12px; } .fill { box-shadow:0 0 8px rgba(48,164,108,.35); }  .fill.ind { background:repeating-linear-gradient(45deg,#2f8f5f 0 12px,#30a46c 12px 24px); background-size:34px 34px; animation:slide 1s linear infinite; }
   @keyframes slide { to { background-position:34px 0; } }
   .fill { height:100%; background:var(--green); transition:width .6s; } .fill.fail { background:var(--red); } .fill.run { background:#4aa3ff; } .fill.ok { background:var(--green); }
 </style>
@@ -186,26 +192,36 @@ window.addEventListener("online", resumeJob);
 resumeJob();
 
 // ---- Status / mission control -------------------------------------------------------------------------------------
-let dashTimer = null;
+let dashTimer = null; const open = new Set(), infoOpen = new Set(), lastPct = {};
 function esc(s) { return String(s ?? "").replace(/[&<>]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[c])); }
+const cls = w => w.startsWith("Claude") ? "cl" : w.startsWith("GPT") ? "gp" : "lp";
+function barHtml(key, pct, state) {
+  const from = lastPct[key] ?? 0; lastPct[key] = pct ?? 100;
+  return `<div class="track"><div class="fill ${state} ${pct == null ? "ind" : ""}" data-to="${pct == null ? 100 : pct}" style="width:${pct == null ? 100 : from}%"></div></div>`;
+}
 async function loadDash() {
   try {
     const d = await (await fetch("status", {cache:"no-store"})).json();
     if (d.loading || d.error) { $("dashBody").innerHTML = "<p>" + esc(d.error || "Loading…") + "</p>"; return; }
-    const cls = w => w.startsWith("Claude") ? "cl" : w.startsWith("GPT") ? "gp" : "lp";
-    let h = `<p class="muted">Updated ${esc(d.time)} Dubai · laptop RAM free ${d.ram_free_mb} / ${d.ram_total_mb} MB</p>`;
-    h += `<h3>${d.tasks.length} tasks running at the same time</h3>`;
-    for (const t of d.tasks) h += `<div class="w ${cls(t.who)}"><div class="bt"><b>${esc(t.who)}</b><span>${t.pct == null ? "working" : t.pct + "%"}</span></div>${esc(t.title)}<div class="track"><div class="fill ${t.state} ${t.pct == null ? "ind" : ""}" style="width:${t.pct == null ? 100 : t.pct}%"></div></div><div class="muted">${esc(t.detail)}</div></div>`;
-    h += "<h3>Next in queue / unresolved</h3>" + (d.queued.length ? d.queued.map(q => `<div class="muted">• ${esc(q)}</div>`).join("") : "<p class='muted'>nothing queued</p>");
-    h += "<h3>Targets (progress)</h3>";
-    for (const b of d.bars) h += `<div class="bar"><div class="bt">${esc(b.name)} <span>${b.pct}%</span></div><div class="track"><div class="fill ${b.state}" style="width:${b.pct}%"></div></div><div class="muted">${esc(b.note)}</div></div>`;
-    h += "<h3>Problems I am fixing</h3>" + (d.issues.length ? d.issues.map(i => `<div class="w iss">${esc(i.evidence)}<div class="muted">fix: ${esc(i.proposed_fix)}</div></div>`).join("") : "<p class='muted'>none flagged</p>");
-    h += "<h3>Experiments / ideas</h3>" + d.experiments.map(e => `<div class="muted">• ${esc(e)}</div>`).join("");
-    h += "<h3>Latest notes (next steps)</h3>" + d.notes.map(e => `<div class="muted">• ${esc(e)}</div>`).join("");
+    let h = `<div class="muted">Live · ${esc(d.time)} Dubai · RAM free ${(d.ram_free_mb/1024).toFixed(1)} GB</div>`;
+    h += `<h3>⚡ Working right now (${d.now.length})</h3>`;
+    for (const t of d.now) h += `<div class="w ${cls(t.who)}"><span class="chip">${esc(t.who)}</span> ${esc(t.title)}<div class="track"><div class="fill ind run" style="width:100%"></div></div>${t.detail ? `<div class="muted">${esc(t.detail)}</div>` : ""}</div>`;
+    for (const p of d.projects) {
+      const pc = Math.round(p.pct);
+      h += `<div class="proj"><div class="ph" data-k="${p.id}"><b>${esc(p.title)}</b><span>${pc}%</span></div>${barHtml(p.id, pc, pc >= 80 ? "ok" : pc >= 35 ? "run" : "fail")}
+        <div class="muted">${esc(p.eta)} <button class="i" data-i="${p.id}">ⓘ</button> <span class="tap" data-k="${p.id}">${open.has(p.id) ? "▲ hide" : "▼ details"}</span></div>`;
+      if (infoOpen.has(p.id)) h += `<div class="info">${esc(p.info)}</div>`;
+      if (open.has(p.id)) for (const it of p.items) h += `<div class="it"><div class="bt"><span>${esc(it.name)}</span><span>${it.pct == null ? "…" : it.pct + "%"}</span></div>${barHtml(p.id + it.name, it.pct, it.state)}<div class="muted">${esc(it.note)}${it.eta ? " · ⏱ " + esc(it.eta) : ""}</div></div>`;
+      h += "</div>";
+    }
+    if (d.issues.length) h += "<h3>⚠ Needs attention</h3>" + d.issues.map(i => `<div class="w iss">${esc(i.evidence)}</div>`).join("");
+    if (d.helpers.length) h += `<div class="muted" style="margin-top:12px">Quiet helpers: ${esc(d.helpers.join(" · "))}</div>`;
     $("dashBody").innerHTML = h;
+    document.querySelectorAll("#dashBody .fill[data-to]").forEach(el => requestAnimationFrame(() => requestAnimationFrame(() => { el.style.width = el.dataset.to + "%"; })));
+    document.querySelectorAll("#dashBody [data-k]").forEach(el => el.onclick = () => { const k = el.dataset.k; open.has(k) ? open.delete(k) : open.add(k); loadDash(); });
+    document.querySelectorAll("#dashBody .i").forEach(el => el.onclick = () => { const k = el.dataset.i; infoOpen.has(k) ? infoOpen.delete(k) : infoOpen.add(k); loadDash(); });
   } catch (e) { $("dashBody").innerHTML = "<p>Laptop not reachable.</p>"; }
-}
-$("dashBtn").onclick = () => { $("dash").classList.remove("hide"); loadDash(); dashTimer = setInterval(loadDash, 8000); };
+}$("dashBtn").onclick = () => { $("dash").classList.remove("hide"); loadDash(); dashTimer = setInterval(loadDash, 8000); };
 $("dashClose").onclick = () => { $("dash").classList.add("hide"); clearInterval(dashTimer); };
 
 orb.onclick = () => {
@@ -224,3 +240,4 @@ $("end").onclick = () => {
 </script>
 </body>
 </html>
+

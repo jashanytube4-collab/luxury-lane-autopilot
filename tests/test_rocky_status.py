@@ -1,3 +1,5 @@
+import sys
+import pytest
 from tools import rocky_call, rocky_status
 
 
@@ -12,6 +14,7 @@ def test_classify_collapses_and_labels():
     assert any("render" in w for w in whats)
 
 
+@pytest.mark.skipif(sys.platform != "win32", reason="Status reads Windows memory/process info")
 def test_snapshot_has_bars():
     s = rocky_status.snapshot()
     assert s["bars"] and all(0 <= b["pct"] <= 100 for b in s["bars"])

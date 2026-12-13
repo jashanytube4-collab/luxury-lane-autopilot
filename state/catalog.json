@@ -7762,13 +7762,26 @@
  },
  "hamdan bin mohammed meets with members of the business and trading community": {
   "fails": 1,
-  "last_short": "2026-10-08",
+  "last_short": "2026-12-14",
   "long": "2026-10-30",
   "no_video_until": "2026-11-18",
   "recut": true,
   "recycled": "2026-12-13",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    19.28666666666667,
+    21.896666666666665
+   ],
+   [
+    24.62,
+    26.196666666666665
+   ],
+   [
+    37.22,
+    39.19666666666667
+   ]
+  ],
   "video_len": 60
  },
  "hamdan bin mohammed meets with minister of defence of uzbekistan": {

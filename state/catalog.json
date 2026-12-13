@@ -7597,7 +7597,7 @@
   "video_len": 18
  },
  "hamdan bin mohammed meets with indian prime minister to discuss future of bilateral partnership": {
-  "last_short": "2026-11-23",
+  "last_short": "2026-12-15",
   "long": "2026-10-10",
   "montage_exhausted": true,
   "montage_used": 6,
@@ -7619,8 +7619,21 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    6.58,
+    9.17
+   ],
+   [
+    14.28,
+    16.909999999999997
+   ],
+   [
+    22.62,
+    24.409999999999997
+   ]
+  ],
   "video_len": 36
  },
  "hamdan bin mohammed meets with italy s defence minister in abu dhabi": {
@@ -16986,7 +16999,9 @@
   "video_len": 243
  },
  "official film RzBCeUMVYks sheikh hamdan bin mohammed bin rashid al maktoum, crown prin": {
+  "no_hamdan": true,
   "recycled": "2026-12-13",
+  "video_exhausted": true,
   "video_len": 246
  },
  "official film S0F-ZizBHm4 mohammed bin rashid approves designs of new passenger termin": {
@@ -17381,11 +17396,14 @@
   "video_len": 57
  },
  "official film eoBysvS3RtY dubai crown prince sheikh hamdan arrives in india | welcomed": {
+  "long_short": true,
   "montage_exhausted": true,
+  "no_hamdan": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 172
  },
  "official film fGEM_-h_64w official footage of sheikh hamdan": {
@@ -17493,6 +17511,7 @@
   "last_short": "2026-12-06",
   "montage_exhausted": true,
   "montage_used": 12,
+  "no_hamdan": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [
@@ -17532,6 +17551,7 @@
     119.56
    ]
   ],
+  "video_exhausted": true,
   "video_len": 156
  },
  "official film iOXY4_1SCos pm modi speaks to wife & parents of flydubai ‘hero’ captain": {

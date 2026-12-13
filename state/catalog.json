@@ -3914,6 +3914,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 64
  },
  "hamdan bin mohammed attends peace shield 2026 joint military exercise between uae and azerbaijan": {
@@ -10023,6 +10024,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 116
  },
  "hamdan bin mohammed reviews preparations and protocols at dubai airport": {
@@ -10426,6 +10428,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 53
  },
  "hamdan bin mohammed tours gitex 2013": {
@@ -12878,6 +12881,7 @@
   "recycled": "2026-12-13",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 57
  },
  "hamdan bin mohammed visits thukhor social club for senior citizens": {
@@ -13061,6 +13065,7 @@
   "remix_reset": "2026-11-24",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 73
  },
  "hamdan bin mohammed witnesses launch of dubai digital twin platform marking a new milestone in dubai s futuristic journey": {
@@ -15133,8 +15138,29 @@
   "video_len": 60
  },
  "ig:faz3:18061251632321964": {
+  "last_short": "2026-12-14",
   "long": "2026-10-31",
-  "recycled": "2026-12-13"
+  "recycled": "2026-12-13",
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    12.719999999999999,
+    15.120000000000001
+   ],
+   [
+    34.96,
+    36.760000000000005
+   ],
+   [
+    73.52000000000001,
+    75.83999999999999
+   ],
+   [
+    79.24000000000001,
+    84.931837
+   ]
+  ],
+  "video_len": 85
  },
  "ig:faz3:18062756032958079": {
   "last_short": "2026-10-20",
@@ -15191,7 +15217,9 @@
   "recycled": "2026-12-13"
  },
  "ig:faz3:18101191255523061": {
-  "recycled": "2026-12-13"
+  "recycled": "2026-12-13",
+  "video_exhausted": true,
+  "video_len": 25
  },
  "ig:faz3:18106640728979406": {
   "long": "2026-11-01",
@@ -15270,7 +15298,9 @@
  },
  "ig:faz3:18426448819098880": {
   "long": "2026-11-03",
-  "recycled": "2026-12-13"
+  "recycled": "2026-12-13",
+  "video_exhausted": true,
+  "video_len": 105
  },
  "ig:faz3:18429849919109636": {
   "long": "2026-10-28",
@@ -15514,6 +15544,7 @@
    ]
   ],
   "remix_reset": "2026-11-24",
+  "video_exhausted": true,
   "video_len": 64
  },
  "khaled bin mohamed hamdan bin mohammed receive delegations attending dubai airshow 2023": {
@@ -16199,6 +16230,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 64
  },
  "official film C57H2NuvHzw official footage of sheikh hamdan": {

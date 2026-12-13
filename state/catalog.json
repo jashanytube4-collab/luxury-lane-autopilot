@@ -12397,7 +12397,8 @@
   "video_len": 213
  },
  "hamdan bin mohammed visits hazrat imam mosque in uzbekistan": {
-  "last_short": "2026-11-27",
+  "exp": "E8-question",
+  "last_short": "2026-12-15",
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 7,
@@ -12419,8 +12420,25 @@
    ]
   ],
   "remix_reset": "2026-11-24",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    14.7,
+    16.229999999999997
+   ],
+   [
+    25.96,
+    27.869999999999997
+   ],
+   [
+    28.26,
+    30.09
+   ],
+   [
+    32.64,
+    34.550000000000004
+   ]
+  ],
   "video_len": 39
  },
  "hamdan bin mohammed visits hms mirdif hospital and barraquer eye hospital underscoring the role of private healthcare in community service": {

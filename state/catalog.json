@@ -3006,6 +3006,7 @@
   "long": "2026-10-30",
   "montage_exhausted": true,
   "montage_used": 11,
+  "photo_exhausted": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [
@@ -3041,6 +3042,7 @@
     13.013333333333334
    ]
   ],
+  "video_exhausted": true,
   "video_len": 165
  },
  "hamdan bin mohammed attends dubai police graduation ceremony": {
@@ -5256,7 +5258,7 @@
   "video_len": 98
  },
  "hamdan bin mohammed goes on first test ride of cruise autonomous electric vehicle in jumeirah 1": {
-  "last_short": "2026-11-21",
+  "last_short": "2026-12-16",
   "long": "2026-10-08",
   "montage_exhausted": true,
   "montage_used": 10,
@@ -5282,8 +5284,25 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    28.486666666666668,
+    30.796666666666663
+   ],
+   [
+    34.019999999999996,
+    35.730000000000004
+   ],
+   [
+    58.78666666666667,
+    61.16333333333334
+   ],
+   [
+    72.48666666666666,
+    75.23
+   ]
+  ],
   "video_len": 75
  },
  "hamdan bin mohammed highlights dubai s focus on enhancing economic resilience to stay on high growth path": {
@@ -15484,7 +15503,11 @@
  },
  "ig:faz3:18010801556136239": {
   "long": "2026-10-31",
-  "recycled": "2026-12-13"
+  "long_short": true,
+  "no_hamdan": true,
+  "recycled": "2026-12-13",
+  "video_exhausted": true,
+  "video_len": 60
  },
  "ig:faz3:18016593319715593": {
   "no_hamdan": true,

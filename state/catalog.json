@@ -4048,7 +4048,9 @@
  "hamdan bin mohammed attends the graduation ceremony of rashid bin saeed al maktoum naval college": {
   "last_short": "2026-10-08",
   "long": "2026-10-06",
+  "long_short": true,
   "montage_exhausted": true,
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -4056,6 +4058,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 70
  },
  "hamdan bin mohammed attends the graduation ceremony of the 23rd cohort of rashid bin saeed al maktoum naval college": {
@@ -7558,6 +7561,7 @@
   "long": "2026-10-31",
   "no_video_until": "2026-11-18",
   "recycled": "2026-12-13",
+  "video_exhausted": true,
   "video_len": 37
  },
  "hamdan bin mohammed meets with india s defence minister": {
@@ -7748,6 +7752,7 @@
   "video_len": 58
  },
  "hamdan bin mohammed meets with members of the business and trading community": {
+  "fails": 1,
   "last_short": "2026-10-08",
   "long": "2026-10-30",
   "no_video_until": "2026-11-18",
@@ -15391,7 +15396,10 @@
  },
  "ig:faz3:18110662096449458": {
   "long": "2026-10-31",
-  "recycled": "2026-12-13"
+  "no_hamdan": true,
+  "recycled": "2026-12-13",
+  "video_exhausted": true,
+  "video_len": 208
  },
  "ig:faz3:18116157631125382": {
   "no_hamdan": true,
@@ -15627,6 +15635,7 @@
   "long": "2026-10-27",
   "montage_exhausted": true,
   "montage_used": 5,
+  "photo_exhausted": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [
@@ -15646,6 +15655,7 @@
     50.34666666666667
    ]
   ],
+  "video_exhausted": true,
   "video_len": 64
  },
  "khaled bin mohamed bin zayed hamdan bin mohammed bin rashid attend start of formula 1 etihad airways abu dhabi grand prix": {
@@ -17293,51 +17303,65 @@
   "video_len": 62
  },
  "official film clip-camels official footage of sheikh hamdan": {
+  "no_hamdan": true,
   "recycled": "2026-12-13",
+  "video_exhausted": true,
   "video_len": 26
  },
  "official film clip-ekh-m1 official footage of sheikh hamdan": {
   "montage_exhausted": true,
+  "no_hamdan": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 2
  },
  "official film clip-horses official footage of sheikh hamdan": {
   "montage_exhausted": true,
+  "no_hamdan": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 5
  },
  "official film clip-hxm-m1 official footage of sheikh hamdan": {
+  "no_hamdan": true,
   "recycled": "2026-12-13",
+  "video_exhausted": true,
   "video_len": 4
  },
  "official film clip-inf-00 official footage of sheikh hamdan": {
   "montage_exhausted": true,
+  "no_hamdan": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 8
  },
  "official film clip-inf-01 official footage of sheikh hamdan": {
   "montage_exhausted": true,
+  "no_hamdan": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 6
  },
  "official film clip-inf-03 official footage of sheikh hamdan": {
   "montage_exhausted": true,
+  "no_hamdan": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 8
  },
  "official film clip-inf-10 official footage of sheikh hamdan": {

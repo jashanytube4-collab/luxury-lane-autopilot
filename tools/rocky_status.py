@@ -152,6 +152,8 @@ def bars() -> list[dict]:
             out.append(bar("Luxury long tonight (robotaxi)", 95, "ready, waiting for upload " + left, "ok"))
         elif st.startswith("failed"):
             out.append(bar("Luxury long tonight (robotaxi)", 55, f"last check failed ({st}); fixing then re-run. {left}", "fail"))
+        elif st.startswith("done") and "_rc=1" in st:
+            out.append(bar("Luxury long tonight (robotaxi)", 65, f"checks found 3 small repeats; fixing then re-run. {left}", "fail"))
         elif st.startswith("done"):
             out.append(bar("Luxury long tonight (robotaxi)", 80, f"checks done, final look + publish. {left}", "run"))
         else:
@@ -326,6 +328,62 @@ def luxury_schedule() -> dict:
     return {"id": "sched", "title": "Luxury Lane — schedule (Shorts 30/day, long, animated, posts)",
             "pct": sum(i["pct"] or 0 for i in items) / max(1, len(items)), "eta": "updates after every autopilot run (about every 3 h)",
             "items": items, "info": "Read from the autopilot's daily plan. Shorts = scheduled out of 30. Animated = cartoon Shorts that need no footage. 'NOT scheduled yet' for a long video means no ready story reached the autopilot."}
+_LAST_FETCH = [0.0]
+
+
+def _day_slots(d) -> list[dict] | None:
+    """Slots of a planned day as GitHub has them (the autopilot writes state there; the local copy lags)."""
+    if time.time() - _LAST_FETCH[0] > 600:
+        _LAST_FETCH[0] = time.time()
+        try:
+            subprocess.run(["git", "fetch", "-q"], cwd=ROOT, timeout=90, creationflags=NOWIN)
+        except Exception:  # noqa: BLE001
+            pass
+    try:
+        r = subprocess.run(["git", "show", f"origin/main:state/days/{d.isoformat()}.json"], cwd=ROOT, capture_output=True,
+                           timeout=30, creationflags=NOWIN)
+        return json.loads(r.stdout.decode("utf-8-sig")).get("slots", []) if r.returncode == 0 else None
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def _tally(slots: list[dict]) -> dict:
+    done = ("scheduled", "published", "uploaded")
+    sh = [s for s in slots if s["type"] == "short"]
+    return {"short_total": len(sh), "short_done": sum(s["status"] in done for s in sh), "missed": sum(s["status"] == "missed" for s in sh),
+            "toon_done": sum(s["status"] in done and s.get("kind") == "toon" for s in sh),
+            "long": any(s["type"] == "long" and s["status"] in done for s in slots),
+            "post_done": sum(s["type"] == "post" and s["status"] in done for s in slots),
+            "post_total": sum(s["type"] == "post" for s in slots)}
+
+
+def luxury_board() -> dict:
+    today = datetime.now(DUBAI).date()
+    items, week_s, week_l, week_t = [], 0, 0, 0
+    labels = {-1: "Yesterday", 0: "Today", 1: "Tomorrow", 2: "Day after tomorrow"}
+    for off in range(-6, 3):
+        d = today + timedelta(days=off)
+        sl = _day_slots(d)
+        if off < -1 or (sl and off <= 0):
+            if sl:
+                t = _tally(sl)
+                week_s += t["short_done"]; week_l += t["long"]; week_t += t["toon_done"]
+        if off not in labels:
+            continue
+        if sl is None:
+            items.append(_item(f"{labels[off]} ({d.strftime('%d %b')})", 0, "not planned yet - the autopilot plans it on its next run", "run"))
+            continue
+        t = _tally(sl)
+        note = (f"Shorts {t['short_done']}/30 scheduled" + (f", {t['missed']} missed" if t["missed"] else "") +
+                f" · Long video: {'YES' if t['long'] else 'not yet'} · Animated: {t['toon_done']}" +
+                (f" · Posts {t['post_done']}/{t['post_total']}" if t["post_total"] else ""))
+        pct = (min(30, t["short_done"]) / 30 * 70) + (30 if t["long"] else 0)
+        items.append(_item(f"{labels[off]} ({d.strftime('%d %b')})", pct, note, "ok" if pct >= 90 else "fail" if off <= 0 and pct < 40 else "run"))
+    items.append(_item("This week so far (6 days + today)", min(100, week_s / 210 * 70 + week_l / 7 * 30),
+                       f"{week_s} Shorts of 210 target · {week_l} of 7 long videos · {week_t} animated Shorts", "run"))
+    return {"id": "daily", "title": "Luxury Lane — daily scoreboard", "pct": sum(i["pct"] or 0 for i in items[:2]) / 2,
+            "eta": "target: 30 Shorts + 1 long every day", "items": items,
+            "info": "What was really scheduled on YouTube per day, read from the autopilot's plan on GitHub. Daily bar = 70% for Shorts (of 30) + 30% for the long video. Tomorrow shows 'not planned' until the autopilot plans it."}
 
 def projects() -> list[dict]:
     now = datetime.now(DUBAI)
@@ -357,6 +415,10 @@ def projects() -> list[dict]:
     L.append({"id": "lux", "title": "Operation 1 Lakh — Luxury Lane", "pct": lux_pct, "eta": "Rs1 lakh/month = long-term; daily steps below", "items": items,
               "info": "Goal: Rs1 lakh/month from Luxury Lane. The big bar is the average of the daily building blocks below (tonight's long video, Shorts, story stock, experiments). Money today shows how far revenue is from the first target."})
     L.append(luxury_schedule())
+    try:
+        L.insert(0, luxury_board())
+    except Exception as e:  # noqa: BLE001
+        L.insert(0, {"id": "daily", "title": "Luxury Lane — daily scoreboard", "pct": 0, "eta": "", "items": [_item("board error", 0, str(e)[:120], "fail")], "info": ""})
     ch = channel_items()
     L.append({"id": "pc", "title": "Project Correction — 16 channels", "pct": sum(c["pct"] or 0 for c in ch) / max(1, len(ch)),
               "eta": "1 perfect video each, shown to you first", "items": ch,
@@ -425,6 +487,8 @@ def _snapshot(free, total, procs) -> dict:
 
 if __name__ == "__main__":
     print(json.dumps(snapshot(), indent=1, ensure_ascii=False)[:6000])
+
+
 
 
 

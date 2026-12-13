@@ -7850,6 +7850,7 @@
     23.896666666666665
    ]
   ],
+  "video_exhausted": true,
   "video_len": 58
  },
  "hamdan bin mohammed meets with members of the business and trading community": {
@@ -13094,7 +13095,7 @@
  },
  "hamdan bin mohammed visits the ministry of foreign affairs in abu dhabi": {
   "fails": 1,
-  "last_short": "2026-11-28",
+  "last_short": "2026-12-15",
   "long": "2026-10-23",
   "long_short": true,
   "montage_exhausted": true,
@@ -13133,8 +13134,25 @@
    ]
   ],
   "remix_reset": "2026-11-24",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    13.169,
+    18.645
+   ],
+   [
+    32.221,
+    34.542
+   ],
+   [
+    38.9,
+    43.007
+   ],
+   [
+    47.659,
+    52.242
+   ]
+  ],
   "video_len": 86
  },
  "hamdan bin mohammed visits the national guard headquarters in abu dhabi": {

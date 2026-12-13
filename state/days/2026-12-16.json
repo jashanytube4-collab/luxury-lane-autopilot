@@ -53,8 +53,13 @@
   },
   {
    "at": "2026-12-16T10:00:51+04:00",
-   "status": "open",
-   "type": "short"
+   "event": "montage",
+   "kind": "toon",
+   "status": "scheduled",
+   "title": "Why 17 Million People Follow Prince Hamdan",
+   "type": "short",
+   "video_id": "VkoA2DvOdO4",
+   "voiced": true
   },
   {
    "at": "2026-12-16T10:45:09+04:00",

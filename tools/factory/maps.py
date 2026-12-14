@@ -9,7 +9,7 @@ A beat carries  "scene": {...} | [{...},{...}]  (shown one after another, option
   arrows: [{"pts":[[lat,lon],..],"label":"..","color":"gold|cyan|red","at":1.0,"dur":1.6}]      glowing movement/route arrows
   supply: [{"pts":[[lat,lon],..],"label":".."}]                                  dotted moving supply line
   ruler:  [{"a":[lat,lon],"b":[lat,lon],"label":"optional (auto km)"}]
-  front:  [{"pts":[[lat,lon],..],"label":"CONTACT LINE"}]                       shaded front-line band (red)
+  front:  [{"pts":[[lat,lon],..],"label":"CONTACT LINE","color":"red","style":"lane"}]   shaded front-line band (red, ticks); style lane = soft shipping lane, no ticks
   xs:     [{"lat":..,"lon":..}]   red X (closed / blocked)
   chips:  [{"text":"ALMOST NONE","color":"red","lat":..,"lon":..}]  or without lat/lon -> placed top-left
   big:    {"text":"65 KM","sub":"at its narrowest"}                               big gold number, top centre
@@ -17,11 +17,15 @@ A beat carries  "scene": {...} | [{...},{...}]  (shown one after another, option
   panel:  {"title":"..","big":"3x","caption":"..","bars":[{"label":"A","value":12}]}   split map + stat panel (map shifts left)
   card:   {"title":"IT IS ABOUT THREE THINGS","items":["..",".."]}                 numbered promise card over a dimmed map
   text:   "ONE LAST DISTINCTION"           big statement over a dimmed map
-  src:    "UN, World Bank"                small source footer          names: true|false (faint country names, default true)"""
+  src:    "UN, World Bank"                small source footer          names: true|false (faint country names, default true)
+  movers: [{"icon":"tanker|lng|ship|dot","pts":[[lat,lon],..],"n":3,"period":6,"color":"gold","at":0,"loop":true,"halt":2.5,"size":1}]
+          n icons evenly spaced along the smoothed path at constant speed (period = s per full pass), heading follows the path, small
+          fading wake; loop:false = one pass then hold at the end; halt = time when every icon stops and tints red. No SFX per icon."""
 import json
 import math
 import re
 import subprocess
+import tempfile
 from pathlib import Path
 from PIL import Image, ImageChops, ImageDraw, ImageFilter
 import numpy as np
@@ -242,10 +246,15 @@ class Scene:
         self.split = bool(sc.get("panel"))
         v = sc.get("view") or self.autoview()
         self.cam1 = fit(v, self.split)
-        self.cam0 = cam0 or self.cam1
+        camera_from = sc.get("camera_from")
+        self.cam0 = fit(camera_from, self.split) if camera_from else cam0 or self.cam1
         moved = math.hypot(self.cam1[0] - self.cam0[0], self.cam1[1] - self.cam0[1]) > 0.002 or abs(math.log(self.cam1[2] / self.cam0[2])) > 0.15
         self.move = min(1.9, 0.5 * d) if (cam0 and moved) else 0.01
-        if moved and cam0:
+        if camera_from:
+            if self.cam0 == self.cam1:
+                raise ValueError("Planned map camera must move")
+            self.move = d
+        if moved and (cam0 or camera_from):
             self.events.append((0.05, "m_pan"))
         self.t_next = self.move * 0.35 + 0.2               # first item lands during the camera move (no bare-map opening)
         self.items = {}
@@ -332,6 +341,7 @@ class Scene:
         self.fronts = [dict(f, t=self.at(f, 1.0, "m_thud"), wp=smooth(wpts(f["pts"]))) for f in sc.get("front", [])]
         self.xs = [dict(x, t=self.at(x, 0.5, "m_thud")) for x in sc.get("xs", [])]
         self.chips = [dict(c, t=self.at(c, 0.6, "m_ping")) for c in sc.get("chips", [])]
+        self.movers = [dict(m, t=float(m.get("at", 0.0)), wp=smooth(wpts(m["pts"]))) for m in sc.get("movers", [])]
         self.big = dict(sc["big"], t=self.at(sc["big"], 1.0, "m_thud")) if sc.get("big") else None
         self.tl = [dict(e, t=float(e.get("at", 0.3 + i * 0.9))) for i, e in enumerate(sc.get("timeline", []))]
         for e in self.tl:
@@ -350,7 +360,8 @@ class Scene:
         e = ease(t / self.move) if self.move > 0.05 else 1.0
         cx, cy, ww = cam_at(self.cam0, self.cam1, e)
         k = ease(max(t - self.move, 0) / max(self.d - self.move, 0.1))
-        ww *= 1 - 0.05 * k                                   # slow push-in while holding
+        if not self.sc.get("camera_from"):
+            ww *= 1 - 0.05 * k                               # slow push-in while holding
         z = W / ww
         sx = W * (0.30 if self.split else 0.5)
         return cx, cy, z, sx, CEN_Y
@@ -475,17 +486,30 @@ class Scene:
                 continue
             pl = scr(fr["wp"])
             pts = [tuple(q) for q in pl.tolist()]
-            over.line(pts, fill=(205, 52, 48, int(80 * a)), width=44, joint="curve")
-            over.line(pts, fill=(235, 70, 60, int(255 * a)), width=5, joint="curve")
-            cl = cum_len(pl)
-            for s in np.arange(0, cl[-1], 34):
-                k = int(np.searchsorted(cl, s))
-                if 0 < k < len(pl):
-                    p, q = pl[k - 1], pl[k]
-                    n = np.array([-(q[1] - p[1]), q[0] - p[0]]); n /= max(np.hypot(*n), 1e-6)
-                    over.line((p[0], p[1], p[0] + n[0] * 16 * a, p[1] + n[1] * 16 * a), fill=(235, 70, 60, int(255 * a)), width=3)
+            lane = fr.get("style") == "lane"
+            cc = col(fr.get("color", "red"), PALETTE["red"]) if (lane or "color" in fr) else (205, 52, 48)
+            hi = tuple(min(255, int(v * 1.15)) for v in cc) if (lane or "color" in fr) else (235, 70, 60)
+            if lane:                                             # shipping lane: soft band + two bright edges, no ticks
+                over.line(pts, fill=cc + (int(70 * a),), width=40, joint="curve")
+                for side in (-1, 1):
+                    edge = []
+                    for i in range(len(pl)):
+                        p_, q_ = pl[max(i - 1, 0)], pl[min(i + 1, len(pl) - 1)]
+                        n = np.array([-(q_[1] - p_[1]), q_[0] - p_[0]]); n /= max(np.hypot(*n), 1e-6)
+                        edge.append((pl[i][0] + n[0] * 19 * side, pl[i][1] + n[1] * 19 * side))
+                    over.line(edge, fill=hi + (int(210 * a),), width=2, joint="curve")
+            else:
+                over.line(pts, fill=cc + (int(80 * a),), width=44, joint="curve")
+                over.line(pts, fill=hi + (int(255 * a),), width=5, joint="curve")
+                cl = cum_len(pl)
+                for s in np.arange(0, cl[-1], 34):
+                    k = int(np.searchsorted(cl, s))
+                    if 0 < k < len(pl):
+                        p, q = pl[k - 1], pl[k]
+                        n = np.array([-(q[1] - p[1]), q[0] - p[0]]); n /= max(np.hypot(*n), 1e-6)
+                        over.line((p[0], p[1], p[0] + n[0] * 16 * a, p[1] + n[1] * 16 * a), fill=hi + (int(255 * a),), width=3)
             mid = pts[len(pts) // 2]
-            pill(im, (mid[0], mid[1] - 56), fr.get("label", "CONTACT LINE"), 32, anchor="m", under=(235, 70, 60), alpha=a)
+            pill(im, (mid[0], mid[1] - 56), fr.get("label", "CONTACT LINE"), 32, anchor="m", under=hi, alpha=a)
         # arrows / supply
         for ar in self.arrows:
             p = (t - ar["t"]) / ar["dur"]
@@ -527,6 +551,9 @@ class Scene:
                 pill(im, (lbl_pt[0], lbl_pt[1] - 44), ar["label"].upper(), 32, anchor="m", under=cc, alpha=ease((p - 0.45) / 0.3))
         gl = glowl.filter(ImageFilter.GaussianBlur(6)).resize((W, H), Image.BILINEAR)
         im.alpha_composite(gl)
+        # movers (tankers / LNG carriers / ships / dots sailing along their lane)
+        if self.movers:
+            self.draw_movers(im, t, cx, cy, z, sx, sy)
         # rulers
         over = ImageDraw.Draw(im, "RGBA")
         for r in self.rulers:
@@ -622,6 +649,110 @@ class Scene:
             pill(im, (40, 1048), "SOURCE: " + self.sc["src"].upper(), 20, fill=(8, 10, 14, 200), under=None, fg=(190, 195, 205))
         return im
 
+    # --- movers (icons sailing along a path) ------------------------------------
+    MOVER_HULL = [(24, 0), (16, -7), (-20, -7), (-23, -4), (-23, 4), (-20, 7), (16, 7)]
+
+    @staticmethod
+    def _along(pl, cl, s):
+        """point on the screen polyline pl at arc length s (cl = cum_len(pl))."""
+        s = min(max(float(s), 0.0), float(cl[-1]))
+        k = int(np.searchsorted(cl, s))
+        k = min(max(k, 1), len(pl) - 1)
+        u = (s - cl[k - 1]) / max(cl[k] - cl[k - 1], 1e-6)
+        return pl[k - 1] + (pl[k] - pl[k - 1]) * u
+
+    def _mover_tile(self, icon, cc, ang, a, size):
+        """anti-aliased icon sprite drawn at 2x and rotated to heading `ang` (screen radians); returns (RGBA tile, half size)."""
+        R, SS = 40, 2
+        tile = Image.new("RGBA", (2 * R * SS, 2 * R * SS), (0, 0, 0, 0))
+        d = ImageDraw.Draw(tile)
+        ca, sa = math.cos(ang), math.sin(ang)
+
+        def P(x, y):
+            x, y = x * size, y * size
+            return (R * SS + (x * ca - y * sa) * SS, R * SS + (x * sa + y * ca) * SS)
+
+        def disc(x, y, r, fill, outline=None):
+            px, py = P(x, y)
+            r = r * size * SS
+            d.ellipse((px - r, py - r, px + r, py + r), fill=fill, outline=outline, width=SS)
+
+        A = int(255 * a)
+        dark = (10, 12, 16, A)
+        fill = cc + (A,)
+        light = (245, 245, 245, int(235 * a))
+        if icon == "dot":
+            disc(0, 0, 13, cc + (int(60 * a),))
+            disc(0, 0, 7, fill, dark)
+            return tile.resize((2 * R, 2 * R), Image.LANCZOS), R
+        hull = [P(*q) for q in self.MOVER_HULL]
+        d.polygon(hull, fill=fill)
+        d.line(hull + hull[:1], fill=dark, width=2 * SS, joint="curve")
+        if icon == "lng":                                      # bridge at the stern + three domes
+            d.polygon([P(-21, -4), P(-14, -4), P(-14, 4), P(-21, 4)], fill=light)
+            for x in (-5, 4, 13):
+                disc(x, 0, 4, light, dark)
+        elif icon == "ship":                                   # mid superstructure
+            d.polygon([P(-8, -4), P(6, -4), P(6, 4), P(-8, 4)], fill=light)
+            disc(10, 0, 1.6, dark)
+        else:                                                  # tanker: bridge at the stern, deck pipe, tank seams
+            d.polygon([P(-21, -4), P(-13, -4), P(-13, 4), P(-21, 4)], fill=light)
+            d.line([P(-11, 0), P(17, 0)], fill=dark, width=SS)
+            for x in (-6, 2, 10):
+                d.line([P(x, -4), P(x, 4)], fill=dark, width=SS)
+        return tile.resize((2 * R, 2 * R), Image.LANCZOS), R
+
+    def draw_movers(self, im, t, cx, cy, z, sx, sy):
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ld = ImageDraw.Draw(lay)
+        for m in self.movers:
+            el = t - m["t"]
+            if el < 0:
+                continue
+            halt = m.get("halt")
+            halted = halt is not None and t >= float(halt)
+            if halted:
+                el = max(float(halt) - m["t"], 0.0)
+            fade = ease(el / 0.35)
+            pl = (m["wp"] - [cx, cy]) * z + [sx, sy]
+            cl = cum_len(pl)
+            L = float(cl[-1])
+            if L < 4:
+                continue
+            n = max(int(m.get("n", 1)), 1)
+            period = max(float(m.get("period", 6.0)), 0.2)
+            loop = bool(m.get("loop", True))
+            size = float(m.get("size", 1.8))
+            icon = m.get("icon", "tanker")
+            cc = PALETTE["red"] if halted else col(m.get("color", "gold"), GOLD)
+            for i in range(n):
+                if loop:
+                    frac = (el / period + i / n) % 1.0
+                    edge = min(1.0, frac * L / 40.0, (1.0 - frac) * L / 40.0)   # fade at both path ends: no popping
+                else:
+                    frac = min(max(el / period - i / n, 0.0), 1.0)               # staggered single pass, hold at the end
+                    edge = 1.0 if i == 0 else min(1.0, frac * L / 30.0)
+                a = fade * edge
+                if a <= 0.03:
+                    continue
+                s = frac * L
+                q = self._along(pl, cl, s)
+                if not (-60 < q[0] < W + 60 and -60 < q[1] < H + 60):
+                    continue
+                pa, pb = self._along(pl, cl, s - 10), self._along(pl, cl, s + 10)
+                ang = math.atan2(pb[1] - pa[1], pb[0] - pa[0])
+                if icon != "dot" and not halted:                               # small fading wake behind the stern
+                    for j in range(1, 7):
+                        s1 = s - (20 + (j - 1) * 9) * size
+                        s0 = s - (20 + j * 9) * size
+                        if s1 <= 0:
+                            break
+                        p0, p1 = self._along(pl, cl, s0), self._along(pl, cl, s1)
+                        ld.line((p0[0], p0[1], p1[0], p1[1]), fill=(210, 235, 245, int(a * (150 - 22 * j))), width=int(3 + j * size))
+                tile, R = self._mover_tile(icon, cc, ang, a, size)
+                lay.paste(tile, (int(round(q[0] - R)), int(round(q[1] - R))), tile)
+        im.alpha_composite(lay)
+
     def active_fills(self, t):
         out = [(f, ease((t - f["t"]) / 0.6)) for f in self.fills]
         for i, s in enumerate(self.stages):
@@ -644,7 +775,8 @@ class Scene:
     def draw_timeline(self, im, t):
         d = ImageDraw.Draw(im, "RGBA")
         n = len(self.tl)
-        x0, x1, y = 200, W - 200, 78
+        large = self.sc.get("timeline_large", False)
+        x0, x1, y = 200, W - 200, H // 2 if large else 78
         d.rectangle((x0 - 40, y - 46, x1 + 40, y + 76), fill=(8, 10, 14, 200))
         d.line((x0, y, x1, y), fill=(90, 96, 106, 255), width=4)
         last = max([i for i, e in enumerate(self.tl) if t >= e["t"]], default=-1)
@@ -657,7 +789,7 @@ class Scene:
             p = out_back(min(max((t - e["t"]) / 0.3, 0), 1)) if on else 0
             r = 8 + 6 * p
             d.ellipse((x - r, y - r, x + r, y + r), fill=(self.acc if on else (70, 76, 86)) + (255,), outline=(255, 255, 255, 255 if on else 90), width=2)
-            d.text((x, y + 38), e["label"].upper(), font=font(MONT, 22), fill=(245, 245, 245, 255) if on else (120, 126, 136, 255), anchor="mm")
+            d.text((x, y + 38), e["label"].upper(), font=font(MONT, 44 if large else 22), fill=(245, 245, 245, 255) if on else (120, 126, 136, 255), anchor="mm")
 
     def draw_panel(self, im, t):
         p = self.panel
@@ -766,8 +898,35 @@ def auto_scene(b):
     return {"fill": [], "view": {"lat": 30, "lon": 20, "span": 150}}
 
 
+def render_footage(scene, prof, duration, out):
+    source = str(scene["clip"])
+    start = float(scene.get("start", 0))
+    label = scene.get("label", "")
+    if len(label.split()) > 4:
+        raise ValueError(f"Map footage label exceeds four words: {label}")
+    width, height, available = core.probe(source)
+    if not width or not height or not (0 <= start <= available - duration + 0.001):
+        raise ValueError(f"Map footage cannot cover its planned cut: {source}")
+    if not label:
+        core.cut_clip(source, start, duration, out, prof, None, width / height)
+    else:
+        with tempfile.TemporaryDirectory(dir=out.parent) as directory:
+            cut = Path(directory) / "cut.mp4"
+            overlay = Path(directory) / "label.png"
+            core.cut_clip(source, start, duration, cut, prof, None, width / height)
+            canvas = Image.new("RGBA", (W, H))
+            pill(canvas, (64, 95), label, 34)
+            canvas.save(overlay)
+            core.run([core.FF, "-y", "-loglevel", "error", "-i", cut, "-i", overlay,
+                      "-filter_complex", "overlay", "-an", "-c:v", "libx264",
+                      "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p",
+                      "-threads", "3", out])
+    if not core.shot_ok(out):
+        raise ValueError(f"Map footage failed shot QA: {source}")
+
+
 def plan_shots(beats, timing, prof, work: Path, broll=()):
-    shots, events, t = [], [], 0.0
+    shots, credits, events, t = [], [], [], 0.0
     _CAM[0] = None
     (work / "shots").mkdir(exist_ok=True)
     chap, since_flash = 0, 99
@@ -785,22 +944,29 @@ def plan_shots(beats, timing, prof, work: Path, broll=()):
             f0, f1 = round(st * FPS), round((st + sd) * FPS)
             nf = max(f1 - f0, 2)
             trans = None
-            if si == 0 and bi > 0:
+            if si == 0 and bi > 0 and "clip" not in sc and "cut_sfx" not in sc:
                 if mood == "reveal" and since_flash >= 8:
                     trans = "flash"; since_flash = 0
                 elif b.get("chapter", bi % 4 == 0):
                     trans = "dip"
             since_flash += 1
             sp = work / "shots" / f"m{bi:03d}_{si}.mp4"
-            evs = render_scene(sc, prof, bi * 3 + si, chap, nf / FPS, sp, nf, trans)
+            if "clip" in sc:
+                render_footage(sc, prof, nf / FPS, sp)
+                if sc.get("credit") and sc["credit"] not in credits:
+                    credits.append(sc["credit"])
+                evs = []
+            else:
+                evs = render_scene(sc, prof, bi * 3 + si, chap, nf / FPS, sp, nf, trans)
             events += [(st + e, k) for e, k in evs]
+            events.extend((st, sound) for sound in sc.get("cut_sfx", []))
             if trans == "flash":
                 events.append((max(st - 0.05, 0), "m_thud"))
             shots.append((sp, nf / FPS))
             st += nf / FPS
         t = st
         t = max(t, tm["start"] + D) if abs(t - (tm["start"] + D)) < 0.1 else t
-    return shots, [], events
+    return shots, credits, events
 
 
 def sfx_bank(sr):

@@ -7472,7 +7472,7 @@
   "video_len": 154
  },
  "hamdan bin mohammed meets with astronaut sultan al neyadi and zayed ambition 2 team": {
-  "last_short": "2026-11-26",
+  "last_short": "2026-12-16",
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 19,
@@ -7514,8 +7514,17 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    62.631,
+    71.875
+   ],
+   [
+    98.425,
+    110.505
+   ]
+  ],
   "video_len": 111
  },
  "hamdan bin mohammed meets with ceo of whoop tours pavilions of morocco switzerland and baden w rttemberg at expo 2020 dubai": {

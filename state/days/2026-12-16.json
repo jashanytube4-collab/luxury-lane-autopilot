@@ -228,7 +228,7 @@
   },
   {
    "at": "2026-12-16T21:49:35+04:00",
-   "status": "open",
+   "status": "skipped",
    "type": "short"
   },
   {
@@ -243,8 +243,14 @@
   },
   {
    "at": "2026-12-17T00:02:50+04:00",
-   "status": "skipped",
-   "type": "short"
+   "event": "hamdan bin mohammed meets with astronaut sultan al neyadi and zayed ambition 2 team",
+   "kind": "moment",
+   "seconds": 11.3,
+   "status": "scheduled",
+   "title": "When he smiles, Dubai smiles. ✨ #fazza #youtubeshorts #youtube",
+   "type": "short",
+   "video_id": "FZyoRLZTwVU",
+   "voiced": true
   },
   {
    "at": "2026-12-17T00:45:13+04:00",

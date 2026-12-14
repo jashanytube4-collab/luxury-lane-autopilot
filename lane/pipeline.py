@@ -850,7 +850,8 @@ class Runner:
                 if (s["type"] == "short" and s["status"] == "skipped" and not s.get("video_id")
                         and datetime.fromisoformat(s["at"]) >= datetime.now(timezone.utc) + lead):
                     s["status"] = "open"
-            notes = adopt_uploads(plan["slots"], mine, int(sc["shorts_per_day"]), 15, random.Random())
+            notes = adopt_uploads(plan["slots"], mine, int(sc["shorts_per_day"]), 15, random.Random(),
+                                  day=day, tz=tz)
             if notes:
                 self.state.save_day(date_s, plan)
                 self.report.note(f"{date_s}: duplicate guard — {len(notes)} slot(s) adjusted ({notes[0]})")

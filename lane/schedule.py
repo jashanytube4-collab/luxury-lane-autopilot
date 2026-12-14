@@ -131,7 +131,7 @@ def post_slots(day: date, cfg: dict, existing: list[datetime], rng: random.Rando
 
 
 def adopt_uploads(slots: list[dict], uploads: list[dict], per_day: int, min_gap_min: float,
-                  rng: random.Random) -> list[str]:
+                  rng: random.Random, day: date | None = None, tz=None) -> list[str]:
     """Match a day's open slots with what is already on the channel, so a lost state file can never cause a
     second upload at the same time (or more than `per_day` Shorts in a day).
 
@@ -160,10 +160,15 @@ def adopt_uploads(slots: list[dict], uploads: list[dict], per_day: int, min_gap_
                 notes.append(f"{sl['at']}: skipped, an upload is already within {int(min_gap_min)} min")
     # our own scheduled Shorts are on the channel too: count each video once (a double count skipped
     # half of a full day's slots on 2026-11-01: "the day already has 31 Shorts" with only 17 made)
+    # `uploads` are the channel's Shorts of ONE calendar day, but a day plan runs past midnight: its early-morning
+    # slots belong to the next calendar day and are counted there (2026-12-14: counting them here too skipped
+    # 3-6 real Shorts a day, Dec 16 ended at 24-25 of 28). With `day` + `tz` the cap compares like with like.
+    def same_day(sl: dict) -> bool:
+        return day is None or datetime.fromisoformat(sl["at"]).astimezone(tz).date() == day
     on_channel = {u["id"] for u in uploads if u["short"]}
     have = len(on_channel) + sum(1 for s in slots if s["type"] == "short" and s["status"] == "scheduled"
-                                 and s.get("video_id") not in on_channel)
-    open_shorts = [s for s in slots if s["type"] == "short" and s["status"] == "open"]
+                                 and s.get("video_id") not in on_channel and same_day(s))
+    open_shorts = [s for s in slots if s["type"] == "short" and s["status"] == "open" and same_day(s)]
     extra = len(open_shorts) + have - per_day
     if extra > 0:
         for sl in rng.sample(open_shorts, min(extra, len(open_shorts))):

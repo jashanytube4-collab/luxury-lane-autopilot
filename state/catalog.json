@@ -3054,6 +3054,7 @@
     13.013333333333334
    ]
   ],
+  "video_exhausted": true,
   "video_len": 165
  },
  "hamdan bin mohammed attends dubai police graduation ceremony": {
@@ -5303,6 +5304,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 75
  },
  "hamdan bin mohammed highlights dubai s focus on enhancing economic resilience to stay on high growth path": {
@@ -8124,7 +8126,7 @@
   "video_len": 63
  },
  "hamdan bin mohammed meets with top performing school and university graduates": {
-  "last_short": "2026-11-25",
+  "last_short": "2026-12-15",
   "long": "2026-10-17",
   "montage_exhausted": true,
   "montage_used": 17,
@@ -8162,8 +8164,37 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    7.353,
+    9.147
+   ],
+   [
+    13.525,
+    15.745
+   ],
+   [
+    17.797,
+    20.21
+   ],
+   [
+    26.354,
+    28.179
+   ],
+   [
+    30.528,
+    32.234
+   ],
+   [
+    37.003,
+    39.276
+   ],
+   [
+    55.914,
+    58.337
+   ]
+  ],
   "video_len": 63
  },
  "hamdan bin mohammed meets with uae diplomatic mission in india commends ministry of foreign affairs efforts": {
@@ -10313,6 +10344,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 84
  },
  "hamdan bin mohammed reviews progress of key initiatives under dubai s education 33 strategy": {
@@ -10702,6 +10734,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 70
  },
  "hamdan bin mohammed tours dubai airshow 2025": {
@@ -13366,6 +13399,7 @@
   "remix_reset": "2026-11-24",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 34
  },
  "hamdan bin mohammed wgs 2022 reflects mohammed bin rashid s vision": {
@@ -15416,7 +15450,9 @@
  },
  "ig:faz3:17977596494617750": {
   "long": "2026-10-31",
-  "recycled": "2026-12-13"
+  "recycled": "2026-12-13",
+  "video_exhausted": true,
+  "video_len": 48
  },
  "ig:faz3:17980436306441695": {
   "no_hamdan": true,
@@ -15457,7 +15493,9 @@
  },
  "ig:faz3:18010801556136239": {
   "long": "2026-10-31",
-  "recycled": "2026-12-13"
+  "recycled": "2026-12-13",
+  "video_exhausted": true,
+  "video_len": 60
  },
  "ig:faz3:18016593319715593": {
   "no_hamdan": true,
@@ -15569,7 +15607,9 @@
  },
  "ig:faz3:18078859945409245": {
   "long": "2026-11-02",
-  "recycled": "2026-12-13"
+  "recycled": "2026-12-13",
+  "video_exhausted": true,
+  "video_len": 90
  },
  "ig:faz3:18095594779160670": {
   "long": "2026-11-03",
@@ -16385,6 +16425,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 675
  },
  "official film 2m4Im6TZd-A religious, focused: machchhar family shares captain smit’s j": {
@@ -17765,6 +17806,7 @@
     93.96
    ]
   ],
+  "video_exhausted": true,
   "video_len": 239
  },
  "official film fbaMdGfHvBw \" 10\"": {
@@ -18231,6 +18273,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 76
  },
  "official film wSZx-cBwTn0 why the military is creating artificial reefs to protect u.s": {

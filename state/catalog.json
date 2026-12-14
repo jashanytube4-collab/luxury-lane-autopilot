@@ -1808,7 +1808,7 @@
  },
  "hamdan bin mohammed and maktoum bin mohammed offer condolences on the death of the late easa saleh al gurg": {},
  "hamdan bin mohammed and maktoum bin mohammed review dubai municipality s key strategic projects following corporate restructuring": {
-  "last_short": "2026-11-22",
+  "last_short": "2026-12-16",
   "long": "2026-10-27",
   "montage_exhausted": true,
   "montage_used": 15,
@@ -1838,8 +1838,29 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    35.507,
+    37.486
+   ],
+   [
+    39.008,
+    43.545
+   ],
+   [
+    52.396,
+    54.235
+   ],
+   [
+    60.619,
+    62.727
+   ],
+   [
+    70.566,
+    73.105
+   ]
+  ],
   "video_len": 73
  },
  "hamdan bin mohammed and maktoum bin mohammed review restructuring plans of dubai municipality and dubai land department": {

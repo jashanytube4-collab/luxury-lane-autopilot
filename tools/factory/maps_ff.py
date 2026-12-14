@@ -14,6 +14,18 @@ opening) and returns SFX events through the Scene (m_ping / m_thud / m_pan / m_d
   unfold: {lat, lon, span, panels, at, dur, rose, lanes}   the normal map of that view printed on a chart sheet on a dark desk;
          it opens panel by panel (perspective warp, crease shading, m_thud per panel), then a compass rose draws itself and the
          outbound (gold) / inbound (cyan) lanes ink in. Slow push-in.
+  tilt: {pitch, yaw_from, yaw_to, relief}   WRAPS the normal map scene (Scene.map_frame): the map lies like a 3D table (pitch deg),
+         the view orbits yaw_from -> yaw_to, hazy horizon over the far edge; relief: land gets a dark extrusion edge + a light sweep.
+  room: {at, door_at, tankers, floor: gulf}   isometric room in gold line work, the Gulf outline faint on its navy floor, tankers at
+         the producers' coasts; the one door in the right wall swings open (m_thud), warm light spills in, the first tanker sails out.
+  cutaway: {ship: vlcc, tanks, at, dur, jetty, cap}   side-view supertanker at a jetty, hull cut away; the loading arm swings over,
+         gold oil rises tank by tank, the hull settles to its loaded waterline (draft marks). cap = small unit label.
+  lineup: {width_km, ship_m, count, at, dur, north, south, cap}   top-down strip of water between two coasts (north on the left,
+         N arrow); supertankers drop in bow-to-stern, faster and faster, the camera pulls out until the far coast shows; a counter
+         races 1 -> count; cap under the ruler at the end.
+  section: {at, ship_at, draft_m, profile: hormuz, cap}   cross-section Iran (left) -> Musandam (right): depth-graded water, seabed
+         drawing itself, shallow shelf + 2 islands tinted red, deep channel teal, 0/50/100 m ticks; a loaded VLCC slides in and a
+         dashed draft line drops to draft_m.
 """
 import math
 
@@ -23,7 +35,7 @@ from PIL import Image, ImageChops, ImageDraw, ImageFilter
 from .tech import ease, mix, out_back, prog
 
 W, H = 1920, 1080
-KINDS = ("globe", "share", "fleet", "radar", "unfold")
+KINDS = ("globe", "share", "fleet", "radar", "unfold", "tilt", "room", "cutaway", "lineup", "section")
 NAVY_A, NAVY_B = (6, 11, 19), (14, 27, 41)
 LAND = (44, 46, 48)
 GOLD = (214, 170, 40)
@@ -42,7 +54,8 @@ def make(scene):
     k = kind_of(scene.sc)
     if not k:
         return None
-    return {"globe": Globe, "share": Share, "fleet": Fleet, "radar": Radar, "unfold": Unfold}[k](scene, scene.sc[k])
+    return {"globe": Globe, "share": Share, "fleet": Fleet, "radar": Radar, "unfold": Unfold, "tilt": Tilt, "room": Room,
+            "cutaway": Cutaway, "lineup": Lineup, "section": Section}[k](scene, scene.sc[k])
 
 
 # ----------------------------------------------------------------------------- shared look
@@ -754,3 +767,603 @@ class Unfold(Kind):
             d.polygon([tip, l_, (cx, cy)], fill=(GOLD if j == 0 else (226, 214, 180)) + (255,))
             d.polygon([tip, r_, (cx, cy)], fill=(120, 96, 30, 255) if j == 0 else (150, 140, 116, 255))
         d.ellipse((cx - 7, cy - 7, cx + 7, cy + 7), fill=(30, 34, 40, 255))
+
+
+# ----------------------------------------------------------------------------- tilt (3D table wrap of a normal map scene)
+class Tilt(Kind):
+    """The finished map frame is a plane in 3D, pitched back by `pitch` deg about the screen centre line and turned by yaw,
+    projected with focal = camera distance (centre keeps scale ~1). The texture is padded (OVER) with a blurred copy of the
+    frame so the near edge and the sides always leave the frame; only the far edge shows, with a hazy horizon above it."""
+    OVER = 1.32
+
+    def __init__(self, scene, spec):
+        super().__init__(scene, spec)
+        p = self.p
+        self.pitch = math.radians(min(max(float(p.get("pitch", 50)), 5), 70))
+        self.ya, self.yb = float(p.get("yaw_from", -6)), float(p.get("yaw_to", 6))
+        self.relief = bool(p.get("relief", True))
+        self.D = 1500.0
+        scene.sc = {**scene.sc, "src": ""}                  # the source footer is drawn flat on top, not warped into the table
+        self.ev(0.05, "m_pan")
+
+    def quad(self, yaw):
+        """screen corners (tl, tr, br, bl) of the padded map plane."""
+        hw, hh = W / 2 * self.OVER, H / 2 * self.OVER
+        cy, sy = math.cos(math.radians(yaw)), math.sin(math.radians(yaw))
+        out = []
+        for x, v in ((-hw, hh), (hw, hh), (hw, -hh), (-hw, -hh)):
+            xr, vr = x * cy - v * sy, x * sy + v * cy        # yaw = turn the table about its centre
+            Y, Z = vr * math.cos(self.pitch), self.D + vr * math.sin(self.pitch)
+            out.append((W / 2 + self.D * xr / Z, H * 0.56 - self.D * Y / Z))
+        return out
+
+    def sky(self):
+        if "tilt_sky" in _C:
+            return _C["tilt_sky"]
+        yy = np.linspace(0, 1, H, dtype=np.float32)[:, None, None]
+        top, hor = np.array((5, 9, 16), np.float32), np.array((30, 58, 78), np.float32)
+        g = top * (1 - yy ** 1.4) + hor * yy ** 1.4
+        _C["tilt_sky"] = Image.fromarray(np.ascontiguousarray(np.broadcast_to(g, (H, W, 3))).astype(np.uint8)).convert("RGBA")
+        return _C["tilt_sky"]
+
+    def frame(self, t):
+        flat = self.S.map_frame(t).convert("RGBA")
+        k = ease(t / max(self.d, 0.1))
+        q = self.quad(self.ya + (self.yb - self.ya) * k)
+        ow, oh = int(W * self.OVER), int(H * self.OVER)
+        x0, y0 = (ow - W) // 2, (oh - H) // 2
+        small = np.asarray(flat.resize((W // 4, H // 4), Image.BILINEAR))   # pad ring = mirrored, blurred continuation (no seam)
+        px, py = x0 // 4 + 1, y0 // 4 + 1
+        pad = np.pad(small, ((py, py), (px, px), (0, 0)), mode="reflect")
+        tex = Image.fromarray(pad).filter(ImageFilter.GaussianBlur(2)).resize((ow, oh), Image.BILINEAR)
+        tex = ImageChops.multiply(tex, Image.new("RGBA", (ow, oh), (190, 200, 210, 255)))
+        if "tilt_fm" not in _C:                             # sharp frame feathered into the pad
+            fm = Image.new("L", (W, H), 0)
+            ImageDraw.Draw(fm).rectangle((10, 10, W - 11, H - 11), fill=255)
+            _C["tilt_fm"] = fm.filter(ImageFilter.GaussianBlur(8))
+        tex.paste(flat, (x0, y0), _C["tilt_fm"])
+        if self.relief:
+            m = getattr(self.S, "last_mask", None)
+            if m is not None:
+                lm = Image.new("L", (ow, oh), 0)
+                lm.paste(m, (x0, y0))
+                xx = np.arange(ow, dtype=np.float32)[None, :]
+                yy = np.arange(oh, dtype=np.float32)[:, None]
+                c = (-0.35 + 1.5 * k) * ow                   # light band sweeps west -> east over the shot
+                band = np.exp(-(((xx + 0.45 * yy) - c) / (0.09 * ow)) ** 2)
+                la = np.asarray(lm, np.float32) / 255.0
+                lit = Image.fromarray((band * la * 70).astype(np.uint8))
+                tex.paste(Image.new("RGBA", (ow, oh), (255, 236, 190, 255)), (0, 0), lit)
+                edge = ImageChops.subtract(ImageChops.offset(lm, 0, 7), lm)       # extrusion wall under south-facing coasts
+                sh = ImageChops.subtract(ImageChops.offset(lm, 4, 16), lm).filter(ImageFilter.GaussianBlur(5))
+                tex.paste(Image.new("RGBA", (ow, oh), (0, 0, 0, 255)), (0, 0), sh.point(lambda v: int(v * 0.5)))
+                tex.paste(Image.new("RGBA", (ow, oh), (16, 17, 19, 255)), (0, 0), edge)
+        co = persp_coeffs(q, [(0, 0), (ow, 0), (ow, oh), (0, oh)])
+        plane = tex.transform((W, H), Image.PERSPECTIVE, co, Image.BICUBIC)
+        pm = Image.new("L", (W, H), 0)
+        ImageDraw.Draw(pm).polygon(q, fill=255)
+        pm = pm.filter(ImageFilter.GaussianBlur(1.2))
+        im = self.sky().copy()
+        im.paste(plane, (0, 0), pm)
+        top = max(q[0][1], q[1][1])                         # horizon haze over the far edge
+        hz = np.clip(1 - (np.arange(H, dtype=np.float32) - top) / 320.0, 0, 1) ** 1.6
+        A = Image.fromarray(np.ascontiguousarray(np.broadcast_to((hz * 150)[:, None], (H, W))).astype(np.uint8))
+        im.paste(Image.new("RGBA", (W, H), (36, 66, 86, 255)), (0, 0), A)
+        g = Image.new("RGBA", (W, H), (0, 0, 0, 0))         # glowing far rim of the table
+        ImageDraw.Draw(g).line([q[0], q[1]], fill=CYAN + (150,), width=4)
+        im.alpha_composite(g.filter(ImageFilter.GaussianBlur(5)))
+        footer(im, self.src)
+        return im
+
+
+# ----------------------------------------------------------------------------- room with one door (isometric)
+GULF_BOX = (47.5, 56.9, 23.8, 30.6)                         # lon0, lon1, lat0, lat1 drawn on the room floor
+
+
+class Room(Kind):
+    def __init__(self, scene, spec):
+        super().__init__(scene, spec)
+        p = self.p
+        self.t0 = float(p.get("at", 0.0))
+        self.door_at = float(p.get("door_at", self.d * 0.5))
+        self.n = max(int(p.get("tankers", 4)), 1)
+        self.L, self.B, self.F = np.array((330.0, 560.0)), np.array((1080.0, 250.0)), np.array((640.0, 930.0))
+        self.Hw = 300.0
+        self.dv0, self.dv1 = 0.48, 0.66                     # door span on the east (B -> R) wall, in v units
+        self.ev(self.t0 + 0.05, "m_draw")
+        self.ev(self.door_at, "m_thud")
+        self.ev(self.door_at + 0.45, "m_pan")
+        ports = [(53.0, 25.0), (50.2, 26.7), (48.9, 29.4), (51.6, 25.95)]   # Ruwais, Ras Tanura, Basra, Ras Laffan (lon, lat)
+        self.ports = [self.uv(*ports[i % len(ports)]) for i in range(self.n)]
+        self.tile = vlcc_tile(190, 38)
+        self.route = [self.uv(*q) for q in ((54.6, 25.75), (55.9, 26.35), (56.45, 26.62))]   # sea route Ruwais -> Hormuz
+        self.floor = self._floor()
+
+    def P(self, u, v):
+        return self.L + u * (self.B - self.L) + v * (self.F - self.L)
+
+    def uv(self, lon, lat):
+        lo0, lo1, la0, la1 = GULF_BOX
+        return ((lon - lo0) / (lo1 - lo0), (la1 - lat) / (la1 - la0))
+
+    def _floor(self):
+        """navy floor with the Gulf's land faint on it (affine map of lon/lat into the floor parallelogram)."""
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        d = ImageDraw.Draw(lay)
+        R = self.P(1, 1)
+        d.polygon([tuple(self.L), tuple(self.B), tuple(R), tuple(self.F)], fill=(10, 24, 38, 255))
+        for i in range(1, 10):                              # faint floor grid
+            k = i / 10
+            d.line([tuple(self.P(k, 0)), tuple(self.P(k, 1))], fill=(40, 70, 96, 70), width=1)
+            d.line([tuple(self.P(0, k)), tuple(self.P(1, k))], fill=(40, 70, 96, 70), width=1)
+        lo0, lo1, la0, la1 = GULF_BOX
+        land = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ld = ImageDraw.Draw(land)
+        for ring in lonlat_polys(1):
+            if ring[:, 0].max() < lo0 - 2 or ring[:, 0].min() > lo1 + 2 or ring[:, 1].max() < la0 - 2 or ring[:, 1].min() > la1 + 2:
+                continue
+            u = np.clip((ring[:, 0] - lo0) / (lo1 - lo0), 0, 1)
+            v = np.clip((la1 - ring[:, 1]) / (la1 - la0), 0, 1)
+            pts = self.L[None, :] + u[:, None] * (self.B - self.L)[None, :] + v[:, None] * (self.F - self.L)[None, :]
+            pl = [tuple(q) for q in pts.tolist()]
+            if len(pl) > 2:
+                ld.polygon(pl, fill=(52, 56, 60, 200))
+        lay.alpha_composite(land)
+        bd = ImageDraw.Draw(lay)
+        for ring in lonlat_polys(1):
+            if ring[:, 0].max() < lo0 - 2 or ring[:, 0].min() > lo1 + 2 or ring[:, 1].max() < la0 - 2 or ring[:, 1].min() > la1 + 2:
+                continue
+            u = (ring[:, 0] - lo0) / (lo1 - lo0)
+            v = (la1 - ring[:, 1]) / (la1 - la0)
+            ok = (u > 0.003) & (u < 0.997) & (v > 0.003) & (v < 0.997)
+            pts = self.L[None, :] + u[:, None] * (self.B - self.L)[None, :] + v[:, None] * (self.F - self.L)[None, :]
+            seg = []
+            for q, o in zip(pts.tolist(), ok):              # coastline only inside the floor (no ruler lines on the floor edge)
+                if o:
+                    seg.append(tuple(q))
+                else:
+                    if len(seg) > 1:
+                        bd.line(seg, fill=GOLD + (130,), width=2)
+                    seg = []
+            if len(seg) > 1:
+                bd.line(seg, fill=GOLD + (130,), width=2)
+        return lay
+
+    def wall(self, a, b):
+        return [tuple(a), tuple(b), (b[0], b[1] - self.Hw), (a[0], a[1] - self.Hw)]
+
+    def frame(self, t):
+        from .maps import cum_len, upto
+        im = backdrop().copy()
+        R = self.P(1, 1)
+        up = np.array((0.0, self.Hw))
+        ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        od = ImageDraw.Draw(ov)
+        wk = prog(t, self.t0 - 0.3, self.t0 + 0.45)
+        for wa, wb in ((self.L, self.B), (self.B, R)):      # the two back walls (navy panels, gold line work)
+            od.polygon(self.wall(wa, wb), fill=(14, 24, 38, int(240 * wk)))
+        for i in range(1, 8):
+            k = i / 8
+            a = self.P(k, 0)
+            od.line([tuple(a), tuple(a - up)], fill=GOLD + (int(55 * wk),), width=1)
+            b = self.P(1, k)
+            if not (self.dv0 - 0.04 < k < self.dv1 + 0.04):
+                od.line([tuple(b), tuple(b - up)], fill=GOLD + (int(55 * wk),), width=1)
+        im.alpha_composite(ov)
+        fk = prog(t, self.t0 - 0.3, self.t0 + 0.5)
+        fl = self.floor
+        if fk < 1:
+            fl = fl.copy()
+            fl.putalpha(fl.getchannel("A").point(lambda v: int(v * fk)))
+        im.alpha_composite(fl)
+        ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        od = ImageDraw.Draw(ov)
+        door = prog(t, self.door_at, self.door_at + 0.55)   # 0 closed -> 1 open (90 deg)
+        dA, dB = self.P(1, self.dv0), self.P(1, self.dv1)
+        dh = self.Hw * 0.74
+        hole = [tuple(dA), tuple(dB), tuple(dB - (0, dh)), tuple(dA - (0, dh))]
+        od.polygon(hole, fill=(255, 214, 140, int(255 * door)) if door > 0 else (24, 34, 46, int(255 * wk)))
+        if door > 0:                                        # warm light spills in across the floor
+            lit = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            lg = ImageDraw.Draw(lit)
+            sp = [tuple(dA), tuple(dB), tuple(self.P(0.55, self.dv1 + 0.2)), tuple(self.P(0.55, self.dv0 - 0.14))]
+            lg.polygon(sp, fill=(255, 200, 120, int(110 * door)))
+            lg.polygon(hole, fill=(255, 220, 150, int(200 * door)))
+            ov.alpha_composite(lit.filter(ImageFilter.GaussianBlur(18)))
+        draw_k = prog(t, self.t0 - 0.35, self.t0 + 0.6)     # gold edges draw in (already a third drawn on frame one)
+        edges = [[self.L, self.B, R], [self.L, self.L - up], [self.B, self.B - up], [R, R - up],
+                 [self.L - up, self.B - up, R - up], [R, self.F, self.L]]
+        for e in edges:
+            pl = np.array(e, float)
+            pts = upto(pl, cum_len(pl), draw_k)
+            if len(pts) > 1:
+                od.line(pts, fill=GOLD + (235,), width=4, joint="curve")
+        od.line([tuple(dA), tuple(dA - (0, dh)), tuple(dB - (0, dh)), tuple(dB)], fill=GOLD + (int(255 * draw_k),), width=4)
+        ang = door * math.pi * 0.5                          # door leaf hinged at dB swings out of the room (+u)
+        span = self.dv1 - self.dv0
+        fpt = self.P(1.0 + math.sin(ang) * span * 1.1, self.dv1 - math.cos(ang) * span)
+        leaf = [tuple(dB), tuple(fpt), tuple(fpt - (0, dh)), tuple(dB - (0, dh))]
+        od.polygon(leaf, fill=mix((30, 42, 58), (120, 92, 46), door) + (255,), outline=GOLD + (int(255 * draw_k),))
+        im.alpha_composite(ov)
+        mv = prog(t, self.door_at + 0.3, self.d - 0.02)     # the first tanker sails to the door and out into the light
+        door_in = np.array((0.96, (self.dv0 + self.dv1) / 2))
+        for i, (u, v) in enumerate(self.ports):
+            ta = self.t0 + 0.1 + i * 0.15
+            k = out_back((t - ta) / 0.35)
+            if k <= 0:
+                continue
+            pos = np.array((u, v), float) + 0.006 * math.sin(2.2 * t + i)
+            alpha, look = 1.0, door_in
+            if i == 0 and mv > 0:
+                route = [np.array((u, v))] + [np.array(q) for q in self.route] + [door_in, door_in + (0.3, 0.0)]
+                s_ = mv * (len(route) - 1)
+                j = min(int(s_), len(route) - 2)
+                pos = route[j] + (route[j + 1] - route[j]) * (s_ - j)
+                alpha = 1 - prog(pos[0], 1.0, 1.16)
+                look = route[j + 1] + (0.01, 0)
+            c = self.P(*pos)
+            tg = self.P(*look) - c
+            a = math.degrees(math.atan2(-tg[1], tg[0]))
+            sc = min(k, 1.15)
+            tl = self.tile.resize((max(int(self.tile.width * sc), 2), max(int(self.tile.height * sc), 2)), Image.BILINEAR)
+            tl = tl.rotate(a, resample=Image.BICUBIC, expand=True)
+            if alpha < 1:
+                tl.putalpha(tl.getchannel("A").point(lambda q_: int(q_ * max(alpha, 0))))
+            g = Image.new("RGBA", (W, H), (0, 0, 0, 0))     # soft gold glow under each loaded tanker
+            ImageDraw.Draw(g).ellipse((c[0] - 70, c[1] - 30, c[0] + 70, c[1] + 30), fill=GOLD + (int(70 * min(k, 1) * alpha),))
+            im.alpha_composite(g.filter(ImageFilter.GaussianBlur(14)))
+            im.alpha_composite(tl, (int(c[0] - tl.width / 2), int(c[1] - tl.height / 2)))
+        im = push_crop(im, 1.0 + 0.06 * ease(t / self.d))
+        footer(im, self.src)
+        return im
+
+
+# ----------------------------------------------------------------------------- side-view supertanker cutaway (loading)
+def side_hull(x0, x1, deck, keel):
+    """side profile of a tanker hull, stern at x0 (left), raked bow at x1."""
+    k = (keel - deck) / 270.0
+    return [(x0 + 10, deck), (x1 - 60 * k, deck), (x1, deck - 14 * k), (x1 - 40 * k, keel - 40 * k), (x1 - 110 * k, keel),
+            (x0 + 40 * k, keel), (x0, keel - 70 * k), (x0 + 4, deck)]
+
+
+class Cutaway(Kind):
+    def __init__(self, scene, spec):
+        super().__init__(scene, spec)
+        p = self.p
+        self.nt = max(int(p.get("tanks", 5)), 1)
+        self.t0, self.dur = float(p.get("at", 0.1)), float(p.get("dur", self.d * 0.8))
+        self.jetty, self.cap = bool(p.get("jetty", True)), str(p.get("cap", "") or "")
+        self.wl = 640                                       # waterline (screen y)
+        self.arm_on = self.t0 + 0.45
+        self.fill0 = self.arm_on + 0.08
+        self.ft = max(self.t0 + self.dur - self.fill0, 0.5) / self.nt
+        self.ev(0.05, "m_pan")
+        self.ev(self.arm_on, "m_thud")
+        self.ev(self.fill0 + self.ft * self.nt - 0.05, "m_ping")
+
+    def frame(self, t):
+        im = backdrop().copy()
+        ox = -70 * ease(t / self.d)                          # camera tracks along the hull
+        fullk = prog(t, self.fill0, self.fill0 + self.ft * self.nt)
+        sink = 46 * fullk
+        x0, x1 = 300 + ox, 1600 + ox
+        deck, keel = 430 + sink, 700 + sink
+        tx, ty = 690 + ox * 0.6, 190
+        if self.jetty:                                      # jetty behind the ship: terminal skyline, piles, deck, loading tower
+            jl = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            jd = ImageDraw.Draw(jl)
+            for j, (bx, bw, bh) in enumerate(((60, 150, 70), (240, 110, 52), (1300, 170, 80), (1500, 120, 58), (1700, 150, 66))):
+                bx += ox * 0.3                              # storage tanks of the terminal (far, slow parallax)
+                jd.rectangle((bx, 548 - bh, bx + bw, 548), fill=(22, 30, 40, 255))
+                jd.ellipse((bx, 548 - bh - 12, bx + bw, 548 - bh + 12), fill=(30, 40, 52, 255))
+            fx = 1220 + ox * 0.3                            # flare stack with a flickering flame
+            jd.rectangle((fx, 300, fx + 10, 548), fill=(26, 34, 44, 255))
+            fl_ = 1 + 0.25 * math.sin(t * 23) + 0.15 * math.sin(t * 37)
+            jd.ellipse((fx - 9 * fl_, 300 - 34 * fl_, fx + 19 * fl_, 302), fill=(255, 170, 60, 230))
+            jd.ellipse((fx - 2, 300 - 18 * fl_, fx + 12, 302), fill=(255, 236, 170, 255))
+            for px in range(80, 2000, 150):
+                jd.rectangle((px + ox * 0.6, 560, px + 14 + ox * 0.6, self.wl + 40), fill=(34, 40, 48, 255))
+            jd.rectangle((0, 548, W, 566), fill=(46, 52, 60, 255))
+            jd.rectangle((tx - 16, ty - 10, tx + 16, 560), fill=(46, 52, 60, 255), outline=GOLD + (140,), width=2)
+            for y in range(ty + 10, 550, 40):
+                jd.line((tx - 16, y, tx + 16, y + 40), fill=GOLD + (90,), width=2)
+            im.alpha_composite(jl)
+        hull = side_hull(x0, x1, deck, keel)
+        hl = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        hd = ImageDraw.Draw(hl)
+        hd.polygon(hull, fill=(58, 62, 70, 255))
+        red = Image.new("L", (W, H), 0)                     # red antifouling below the loaded waterline
+        ImageDraw.Draw(red).rectangle((0, self.wl + 4, W, H), fill=255)
+        red = ImageChops.offset(red, 0, int(sink - 46))
+        hm = Image.new("L", (W, H), 0)
+        ImageDraw.Draw(hm).polygon(hull, fill=255)
+        hl.paste(Image.new("RGBA", (W, H), (150, 44, 38, 255)), (0, 0), ImageChops.multiply(red, hm))
+        hd.line(hull + hull[:1], fill=(16, 18, 22, 255), width=4)
+        ix0, ix1, iy0, iy1 = x0 + 190, x1 - 170, deck + 22, keel - 26   # the cut-away: cargo tanks
+        hd.rectangle((ix0 - 8, iy0 - 8, ix1 + 8, iy1 + 8), fill=(12, 16, 22, 255), outline=GOLD + (255,), width=3)
+        tw = (ix1 - ix0) / self.nt
+        for i in range(self.nt):
+            a, b = ix0 + i * tw + 5, ix0 + (i + 1) * tw - 5
+            k = ease((t - self.fill0 - i * self.ft) / self.ft)
+            hd.rectangle((a, iy0, b, iy1), fill=(18, 24, 32, 255), outline=(120, 96, 30, 255), width=2)
+            if k > 0:
+                top = iy1 - (iy1 - iy0 - 6) * k
+                wob = 4 * math.sin(t * 9 + i) * (1 - k)
+                hd.polygon([(a + 2, iy1 - 2), (b - 2, iy1 - 2), (b - 2, top + wob), (a + 2, top - wob)], fill=(214, 166, 36, 255))
+                hd.line((a + 2, top - wob, b - 2, top + wob), fill=(255, 226, 130, 255), width=3)
+        sx = x0 + 30                                        # superstructure + funnel at the stern
+        hd.rectangle((sx, deck - 120, sx + 120, deck), fill=(232, 232, 232, 255), outline=(16, 18, 22, 255), width=3)
+        hd.rectangle((sx - 14, deck - 128, sx + 134, deck - 112), fill=(232, 232, 232, 255), outline=(16, 18, 22, 255), width=2)
+        for wx in range(int(sx + 6), int(sx + 118), 18):    # bridge windows + two rows of portholes
+            hd.rectangle((wx, deck - 106, wx + 11, deck - 94), fill=(40, 60, 80, 255))
+        for wy in (deck - 70, deck - 42):
+            for wx in range(int(sx + 14), int(sx + 110), 24):
+                hd.ellipse((wx, wy - 5, wx + 10, wy + 5), fill=(70, 84, 100, 255))
+        hd.polygon([(sx + 70, deck - 120), (sx + 110, deck - 120), (sx + 104, deck - 170), (sx + 76, deck - 170)], fill=(36, 40, 46, 255))
+        hd.rectangle((sx + 76, deck - 170, sx + 104, deck - 158), fill=GOLD + (255,))
+        dm = x1 - 100                                       # draft marks on the bow
+        for j in range(7):
+            y = keel - 30 - j * 22
+            hd.line((dm, y, dm + 16, y), fill=(235, 235, 235, 255), width=3)
+        hd.line((ix0, deck, ix1, deck), fill=GOLD + (255,), width=3)
+        im.alpha_composite(hl)
+        mx, my = (ix0 + ix1) / 2 + 60, deck - 6             # loading arm swings from the tower down onto the manifold
+        ak = out_back((t - self.t0) / max(self.arm_on - self.t0, 0.1))
+        far = (tx - 40, ty - 300)                           # parked: pointing up beside the tower
+        tip = (far[0] + (mx - far[0]) * ak, far[1] + (my - far[1]) * ak)
+        elbow = ((tx + tip[0]) / 2 + 20, min(ty, tip[1]) - 110)
+        ad = ImageDraw.Draw(im)
+        ad.line([(tx, ty), elbow, tip], fill=(16, 18, 22, 255), width=16, joint="curve")
+        ad.line([(tx, ty), elbow, tip], fill=GOLD + (255,), width=9, joint="curve")
+        ad.ellipse((tx - 12, ty - 12, tx + 12, ty + 12), fill=(236, 236, 236, 255))
+        ad.ellipse((elbow[0] - 9, elbow[1] - 9, elbow[0] + 9, elbow[1] + 9), fill=(236, 236, 236, 255))
+        if self.arm_on <= t and fullk < 1:                  # oil pulses through the arm while loading
+            ph = (t * 2.4) % 1
+            for q in (ph, (ph + 0.5) % 1):
+                a_, b_, u = ((tx, ty), elbow, q * 2) if q < 0.5 else (elbow, tip, (q - 0.5) * 2)
+                px, py = a_[0] + (b_[0] - a_[0]) * u, a_[1] + (b_[1] - a_[1]) * u
+                ad.ellipse((px - 7, py - 7, px + 7, py + 7), fill=(255, 230, 140, 255))
+        wa = Image.new("RGBA", (W, H), (0, 0, 0, 0))        # water in front: translucent so the cut-away stays readable
+        wd = ImageDraw.Draw(wa)
+        xs_ = list(range(0, W + 20, 20))
+        ys = [self.wl + 5 * math.sin(x / 60 + t * 3) for x in xs_]
+        wd.polygon(list(zip(xs_, ys)) + [(W, H), (0, H)], fill=(14, 50, 72, 120))
+        wd.line(list(zip(xs_, ys)), fill=CYAN + (200,), width=3)
+        im.alpha_composite(wa)
+        if self.cap:
+            from .maps import pill
+            ca = prog(t, self.fill0 + 0.2, self.fill0 + 0.6)
+            if ca > 0:
+                pill(im, ((ix0 + ix1) / 2, keel + 110), self.cap, 30, anchor="m", alpha=ca)
+        footer(im, self.src)
+        return im
+
+
+# ----------------------------------------------------------------------------- lineup: supertankers bow-to-stern across the strait
+def _ship_poly(x, y, L, B):
+    """top-down VLCC heading +x, stern at x."""
+    return [(x + L, y), (x + L * 0.88, y - B / 2), (x + 2, y - B / 2), (x, y - B / 2 + B * 0.15), (x, y + B / 2 - B * 0.15),
+            (x + 2, y + B / 2), (x + L * 0.88, y + B / 2)]
+
+
+class Lineup(Kind):
+    def __init__(self, scene, spec):
+        super().__init__(scene, spec)
+        p = self.p
+        self.n = max(int(p.get("count", 100)), 2)
+        self.t0, self.dur = float(p.get("at", 0.1)), float(p.get("dur", self.d * 0.65))
+        self.north, self.south = str(p.get("north", "") or ""), str(p.get("south", "") or "")
+        self.cap = str(p.get("cap", "") or "")
+        self.drop = [self.t0 + self.dur * math.sqrt(i / self.n) for i in range(self.n)]   # faster and faster
+        for tl in self.drop[:3]:
+            self.ev(tl + 0.05, "m_draw")
+        self.ev(self.t0 + self.dur * 0.35, "m_pan")
+        self.ev(self.drop[-1] + 0.12, "m_ping")
+        self.jag = np.random.default_rng(5).random(64)
+
+    def placed(self, t):
+        return sum(1 for tl in self.drop if t >= tl)
+
+    def coast(self, d, xs, side, s, ox):
+        """vertical jagged coast at world x `xs` (ship units), land on `side` (-1 left / +1 right)."""
+        pts = []
+        for j, y in enumerate(range(-40, H + 80, 40)):
+            jx = (self.jag[(j + (0 if side < 0 else 31)) % 64] - 0.5) * 22 + 10 * math.sin(j * 0.7)
+            pts.append((xs * s + ox + side * (14 + jx), y))
+        far = -400 if side < 0 else W + 400
+        d.polygon(pts + [(far, H + 80), (far, -40)], fill=LAND + (255,))
+        d.line(pts, fill=GOLD + (230,), width=3)
+
+    def frame(self, t):
+        from .tech import font
+        from .maps import ANTON, MONT, pill, dash_line
+        im = backdrop().copy()
+        k = max(t - self.t0, 0) / self.dur
+        nf = self.n * min(k, 1) ** 2                       # continuous count of placed ships (matches the sqrt drop times)
+        width = max(9.0, min(nf * 1.25 + 6, self.n + 12.0))
+        fin = prog(t, self.t0 + self.dur, self.t0 + self.dur + 0.5)
+        s = W / width                                       # px per ship length (one unit = one ship)
+        ox = 4.5 * s                                        # the north coast stays near the left edge while the line grows
+        ox += ((W - self.n * s) / 2 - ox) * fin            # then the whole line centres coast to coast
+        ycl = 560
+        d = ImageDraw.Draw(im)
+        for j in range(26):                                 # current streaks drifting: water, never a still frame
+            yy = 140 + (j * 37) % 820
+            xx = ((j * 211 + t * 90) % (W + 200)) - 100
+            d.line((xx, yy, xx + 60, yy), fill=(40, 80, 110, 70), width=2)
+        self.coast(d, 0, -1, s, ox)
+        self.coast(d, self.n, 1, s, ox)
+        sx_ = self.n * s + ox
+        ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        od = ImageDraw.Draw(ov)
+        rk = prog(t, self.t0, self.t0 + 0.4)                # dashed ruler coast to coast above the ships
+        ry = ycl - max(0.45 * s, 64)
+        if rk > 0:
+            x_end = ox + self.n * s
+            dash_line(od, [(ox, ry), (ox + (x_end - ox) * rk, ry)], (235, 235, 235, 220), 3, 16, 10)
+            od.line((ox, ry - 16, ox, ry + 16), fill=(235, 235, 235, 230), width=3)
+            if rk >= 1:
+                od.line((x_end, ry - 16, x_end, ry + 16), fill=(235, 235, 235, 230), width=3)
+        B = max(0.2 * s, 9.0)                               # stylised beam: stays readable when the camera is far out
+        for i, tl in enumerate(self.drop):
+            if t < tl:
+                break
+            a = min((t - tl) / 0.18, 1)
+            kk = out_back(a)
+            L = 0.97 * s * (1.25 - 0.25 * kk)
+            x = ox + i * s + (s - L) / 2
+            y = ycl - (1 - a) * 0.4 * s
+            fill = mix((255, 236, 170), (150, 156, 168) if s > 40 else GOLD, a)
+            if s > 10:
+                od.polygon(_ship_poly(x + 0.05 * s, y + 0.06 * s, L, B), fill=(0, 0, 0, 120))
+            od.polygon(_ship_poly(x, y, L, B), fill=fill + (255,))
+            if s > 14:
+                od.line((x + L * 0.18, y, x + L * 0.86, y), fill=GOLD + (255,), width=max(1, int(s / 60)))
+                od.rectangle((x + L * 0.03, y - B * 0.32, x + L * 0.13, y + B * 0.32), fill=(236, 236, 236, 255))
+            elif s > 8:
+                od.line((x + L * 0.25, y, x + L * 0.8, y), fill=(90, 64, 10, 255), width=1)
+            if a < 1:                                       # landing flash
+                r = max(0.4 * s, 10)
+                od.ellipse((x + L / 2 - r, y - r, x + L / 2 + r, y + r), outline=GOLD + (int(200 * (1 - a)),), width=max(2, int(s / 40)))
+        im.alpha_composite(ov)
+        n = self.placed(t)                                  # counter races beside the line
+        if n:
+            cd = ImageDraw.Draw(im)
+            box = (W - 330, 770, W - 70, 940)
+            pop = 1 + 0.12 * max(0, 1 - (t - self.drop[-1]) / 0.3) if n >= self.n else 1
+            cd.rounded_rectangle(box, 18, fill=(6, 10, 16, 215), outline=GOLD + (200,), width=3)
+            cd.text(((box[0] + box[2]) / 2, (box[1] + box[3]) / 2 - 4), str(n), font=font(ANTON, int(118 * pop)),
+                    fill=GOLD if n >= self.n else (245, 245, 245), anchor="mm")
+        if self.cap and t > self.drop[-1]:
+            pill(im, (W / 2, ry - 44), self.cap, 30, anchor="m", alpha=prog(t, self.drop[-1] + 0.1, self.drop[-1] + 0.45))
+        im = push_crop(im, 1.0 + 0.05 * prog(t, self.drop[-1] + 0.2, self.d))
+        if self.north:                                      # coast names stay pinned to the frame corners (drawn after the push)
+            pill(im, (40, 120), self.north.upper(), 30, alpha=prog(t, 0.0, 0.3))
+        if self.south and sx_ < W - 60:
+            pill(im, (W - 40, 120), self.south.upper(), 30, anchor="r", alpha=prog(sx_, W - 60, W - 260))
+        cd = ImageDraw.Draw(im)                             # north arrow (north is to the left in this strip)
+        ax, ay = 120, 900
+        cd.ellipse((ax - 52, ay - 52, ax + 52, ay + 52), fill=(6, 10, 16, 200), outline=(201, 162, 39, 160), width=2)
+        cd.polygon([(ax - 36, ay), (ax + 22, ay - 18), (ax + 10, ay), (ax + 22, ay + 18)], fill=GOLD + (255,))
+        cd.text((ax - 26, ay - 30), "N", font=font(MONT, 22), fill=(230, 230, 230), anchor="mm")
+        footer(im, self.src)
+        return im
+
+
+# ----------------------------------------------------------------------------- cross-section of the strait
+class Section(Kind):
+    SURF = 330
+    PXM = 4.6                                               # px per metre (schematic)
+
+    def __init__(self, scene, spec):
+        super().__init__(scene, spec)
+        p = self.p
+        self.t0 = float(p.get("at", 0.0))
+        self.ship_at = float(p.get("ship_at", 1.2))
+        self.draft = float(p.get("draft_m", 21))
+        self.cap = str(p.get("cap", "") or "")
+        self.xs = np.arange(0, W + 9, 8, dtype=np.float64)
+        self.depth = np.array([self.profile(x) for x in self.xs])
+        self.ev(self.t0 + 0.05, "m_draw")
+        self.ev(self.ship_at, "m_pan")
+        self.ev(self.ship_at + 1.0, "m_ping")
+
+    @staticmethod
+    def profile(x):
+        """schematic depth (m, negative = above water) along Iran (x=0) -> Musandam (x=W)."""
+        if x < 150:
+            return -40 + x / 150 * 48                       # Iranian coast going under
+        if x < 900:
+            d = 8 + 6 * math.sin((x - 150) / 120) ** 2      # shallow shelf (never as deep as a laden supertanker's keel)
+            for c, w in ((420, 60), (660, 48)):             # two islands breaking the surface
+                d -= 48 * math.exp(-((x - c) / w) ** 2)
+            return d
+        if x < 1120:
+            return 8 + (x - 900) / 220 * 80                 # slope into the channel
+        if x < 1620:
+            return 88 + 8 * math.sin((x - 1120) / 90)       # deep channel
+        if x < 1760:
+            return 92 - (x - 1620) / 140 * 152              # steep Musandam wall
+        return -60 - (x - 1760) * 0.25
+
+    def frame(self, t):
+        from .tech import font
+        from .maps import MONT, pill, dash_line
+        im = backdrop().copy()
+        SURF, PXM = self.SURF, self.PXM
+        oy = 130 * (1 - ease(t / 1.1))                      # starts at the surface; the camera sinks below the waterline
+        sy = SURF + oy
+        yb = sy + self.depth * PXM
+        yy = np.arange(H, dtype=np.float32)[:, None]
+        dm = np.clip((yy - sy) / (100 * PXM), 0, 1)
+        top, deep = np.array((26, 86, 112), np.float32), np.array((6, 20, 34), np.float32)
+        colr = top * (1 - dm) + deep * dm
+        water = np.zeros((H, W, 4), np.uint8)               # depth-graded water body
+        water[:, :, :3] = np.broadcast_to(colr[:, None, :], (H, W, 3)).astype(np.uint8)
+        water[:, :, 3] = np.broadcast_to((yy >= sy) * 255, (H, W)).astype(np.uint8)
+        im.alpha_composite(Image.fromarray(water))
+        ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        od = ImageDraw.Draw(ov)
+        tint = prog(t, self.t0 + 0.4, self.t0 + 0.9)       # water over the shallow shelf red, over the deep channel teal
+        if tint > 0:
+            sp = [(x, y) for x, y in zip(self.xs, yb) if 150 <= x <= 900]
+            od.polygon([(150, sy)] + sp + [(900, sy)], fill=(205, 52, 48, int(95 * tint)))
+            cp = [(x, y) for x, y in zip(self.xs, yb) if 1120 <= x <= 1620]
+            od.polygon([(1120, sy)] + cp + [(1620, sy)], fill=(38, 160, 150, int(85 * tint)))
+        im.alpha_composite(ov)
+        ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        od = ImageDraw.Draw(ov)
+        rock = [(x, y) for x, y in zip(self.xs, yb)] + [(W + 10, H + 10), (-10, H + 10)]
+        bed_k = prog(t, self.t0 - 0.3, self.t0 + 0.8)      # rock rises in with the seabed line drawing itself
+        od.polygon(rock, fill=LAND + (int(255 * min(bed_k * 1.6, 1)),))
+        nb = max(int(len(self.xs) * bed_k), 2)
+        od.line([(x, y) for x, y in zip(self.xs[:nb], yb[:nb])], fill=GOLD + (255,), width=4, joint="curve")
+        im.alpha_composite(ov)
+        d = ImageDraw.Draw(im)
+        xs_ = list(range(0, W + 20, 20))
+        ys = [min(sy + 4 * math.sin(x / 50 + t * 3), float(yb[min(int(x / 8), len(yb) - 1)])) for x in xs_]
+        d.line(list(zip(xs_, ys)), fill=CYAN + (230,), width=3)
+        tk = prog(t, self.t0 + 0.2, self.t0 + 0.6)          # depth ticks at the right
+        f = font(MONT, 24)
+        for m in (0, 50, 100):
+            y = sy + m * PXM
+            d.line((W - 70, y, W - 36, y), fill=(230, 230, 230, int(230 * tk)), width=3)
+            if tk > 0:
+                d.text((W - 80, y), f"{m} M", font=f, fill=(230, 230, 230, int(230 * tk)), anchor="rm")
+        nk = prog(t, self.t0 + 0.3, self.t0 + 0.7)
+        if nk > 0:
+            pill(im, (60, sy - 150), "IRAN", 28, alpha=nk)
+            pill(im, (W - 300, sy - 230), "MUSANDAM", 28, anchor="r", alpha=nk)
+        sk = ease((t - self.ship_at) / 0.9)                 # a loaded VLCC slides in over the deep channel
+        if sk > 0:
+            L = 470
+            xc = 1330 + (1 - sk) * 110
+            dpx = self.draft * PXM
+            deck, keel = sy - 34, sy + dpx
+            hull = side_hull(xc - L / 2, xc + L / 2, deck, keel)
+            hl = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            hd = ImageDraw.Draw(hl)
+            hd.polygon(hull, fill=(58, 62, 70, 255), outline=(16, 18, 22, 255))
+            hd.polygon([(q[0], max(q[1], sy + 2)) for q in hull], fill=(150, 44, 38, 255))
+            hd.line((xc - L / 2 + 90, deck, xc + L / 2 - 40, deck), fill=GOLD + (255,), width=3)
+            bx = xc - L / 2 + 16
+            hd.rectangle((bx, deck - 60, bx + 60, deck), fill=(232, 232, 232, 255))
+            hd.rectangle((bx + 36, deck - 86, bx + 52, deck - 60), fill=(36, 40, 46, 255))
+            if sk < 1:
+                hl.putalpha(hl.getchannel("A").point(lambda v: int(v * min(sk * 1.6, 1))))
+            im.alpha_composite(hl)
+            wa = Image.new("RGBA", (W, H), (0, 0, 0, 0))     # water in front of the submerged hull
+            ImageDraw.Draw(wa).rectangle((0, sy + 3, W, keel + 4), fill=(20, 70, 96, 60))
+            im.alpha_composite(wa)
+            dk = ease((t - self.ship_at - 0.6) / 0.7)        # dashed draft line drops from the surface to the keel depth
+            if dk > 0:
+                y = sy + dpx * dk
+                ov2 = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+                dash_line(ImageDraw.Draw(ov2), [(150, y), (xc + L / 2 + 20, y)], (255, 226, 130, 255), 4, 18, 12)
+                im.alpha_composite(ov2)
+                if self.cap:
+                    ca = prog(t, self.ship_at + 1.1, self.ship_at + 1.4)
+                    if ca > 0:
+                        pill(im, (xc + L / 2 + 40, y + 6), self.cap, 26, alpha=ca)
+        footer(im, self.src)
+        return im

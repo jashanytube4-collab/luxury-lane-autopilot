@@ -12,6 +12,13 @@ SCENES = {
     "fleet": {"fleet": {"ships": 10, "at": 0.0, "dur": 2.6, "gate": True, "bar": True}},
     "radar": {"radar": {"lat": 26.5, "lon": 56.3, "span": 2.6, "blips": 9, "sweep": 2.2, "at": 0.0, "lanes": True}},
     "unfold": {"unfold": {"lat": 26.6, "lon": 55.2, "span": 9, "panels": 3, "at": 0.0, "dur": 1.4, "rose": True, "lanes": True}},
+    "tilt": {"tilt": {"pitch": 52, "yaw_from": -7, "yaw_to": 5, "relief": True}, "fill": [{"c": "Oman", "color": "teal", "at": 0.1}],
+             "src": "Natural Earth"},
+    "room": {"room": {"at": 0.0, "door_at": 1.7, "tankers": 4, "floor": "gulf"}},
+    "cutaway": {"cutaway": {"ship": "vlcc", "tanks": 5, "at": 0.1, "dur": 2.0, "jetty": True, "cap": "~2M BARRELS"}},
+    "lineup": {"lineup": {"width_km": 33, "ship_m": 330, "count": 100, "at": 0.1, "dur": 2.6, "north": "IRAN", "south": "OMAN",
+                          "cap": "100 x 330 M"}},
+    "section": {"section": {"at": 0.0, "ship_at": 1.2, "draft_m": 21, "profile": "hormuz", "cap": "~21 M DRAFT"}},
 }
 
 
@@ -75,3 +82,33 @@ def test_lane_band_is_translucent_and_unlabelled():
     cy = int(np.median(ys))
     mid = a[cy, int(np.median(xs))]
     assert mid[0] < 150, f"band centre should be a soft tint, got {mid}"
+
+
+def test_tilt_wraps_the_map_and_keeps_footer_flat():
+    """tilt draws the normal map (map_frame) on a perspective plane; the map's own source footer is not warped into it."""
+    try:
+        maps.data()
+    except Exception as e:  # noqa: BLE001
+        pytest.skip(f"Natural Earth not cached: {e}")
+    S = maps.Scene(dict(SCENES["tilt"], view={"lat": 25.6, "lon": 56.0, "span": 5}), PROF, 2.8, None, 0)
+    assert S.sc.get("src") == "" and S.ff.src == "Natural Earth"
+    q = S.ff.quad(0.0)
+    assert q[0][1] > 0 and q[2][1] > 1080, "far edge inside the frame, near edge below it"
+    assert q[3][0] < 0 and q[2][0] > 1920, "near edge wider than the frame (no empty corners)"
+    a = np.asarray(S.frame(0.0).convert("RGB"), dtype=np.float32)
+    assert a[: int(q[0][1]) - 20].std() < a[int(q[0][1]) + 40:].std(), "sky above the horizon is calmer than the map"
+
+
+def test_lineup_counts_to_n_and_section_shelf_is_shallower_than_draft():
+    from tools.factory import maps_ff
+    try:
+        maps.data()
+    except Exception as e:  # noqa: BLE001
+        pytest.skip(f"Natural Earth not cached: {e}")
+    S = maps.Scene(SCENES["lineup"], PROF, 4.0, None, 0)
+    assert S.ff.placed(0.0) == 0 and S.ff.placed(2.8) == 100
+    gaps = np.diff(S.ff.drop)
+    assert gaps[0] > gaps[-1] * 5, "ships drop faster and faster"
+    shelf = [maps_ff.Section.profile(x) for x in range(160, 900, 10)]
+    assert max(shelf) < 21, "the shallow shelf must be shallower than a laden VLCC draft"
+    assert min(maps_ff.Section.profile(x) for x in range(1130, 1610, 10)) > 70, "deep channel"

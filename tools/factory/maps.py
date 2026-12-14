@@ -8,6 +8,7 @@ A beat carries  "scene": {...} | [{...},{...}]  (shown one after another, option
   pins:   [{"name":"Kaliningrad","lat":54.7,"lon":20.5,"dir":"r|l|u|d","at":1.0}]
   arrows: [{"pts":[[lat,lon],..],"label":"..","color":"gold|cyan|red","at":1.0,"dur":1.6}]      glowing movement/route arrows
   supply: [{"pts":[[lat,lon],..],"label":".."}]                                  dotted moving supply line
+  draw_borders: {at, dur}                                                          gold borders trace themselves round (pen dot)
   ruler:  [{"a":[lat,lon],"b":[lat,lon],"label":"optional (auto km); \"\" = no text (number is spoken)"}]
   front:  [{"pts":[[lat,lon],..],"label":"CONTACT LINE","color":"red","style":"lane"}]   shaded front-line band (red, ticks); style lane = soft shipping lane, no ticks
   xs:     [{"lat":..,"lon":..}]   red X (closed / blocked)
@@ -420,6 +421,9 @@ class Scene:
     def frame(self, t):
         if self.ff is not None:
             return self.ff.frame(t)
+        return self.map_frame(t)
+
+    def map_frame(self, t):
         cx, cy, z, sx, sy = self.camera(t)
         D = data()
         x0, y0 = cx - sx / z, cy - sy / z
@@ -443,6 +447,7 @@ class Scene:
                     md.polygon([tuple(q) for q in pl.tolist()], fill=255)
                     vis.append((c, pl, bb))
         mask = mask.filter(ImageFilter.GaussianBlur(0.8))
+        self.last_mask = mask                                 # land mask of this frame (tilt relief uses it)
         sea = D["sea"].copy()
         halo = mask.filter(ImageFilter.GaussianBlur(16)).point(lambda v: int(v * 0.55))
         shelf = Image.new("RGB", (W, H), (22, 52, 70))
@@ -495,8 +500,20 @@ class Scene:
         # borders + rivers
         bd = ImageDraw.Draw(im, "RGBA")
         lw = 1 if ww > 0.5 else 2
+        db = self.sc.get("draw_borders")
+        bk = prog(t, float(db.get("at", 0.0)), float(db.get("at", 0.0)) + float(db.get("dur", 1.5))) if db else 1.0
         for c, pl, bb in vis:
-            bd.line([tuple(q) for q in pl.tolist()] + [tuple(pl[0])], fill=GOLD + (170,), width=lw, joint="curve")
+            ring = np.vstack([pl, pl[:1]])
+            if bk >= 1:
+                bd.line([tuple(q) for q in ring.tolist()], fill=GOLD + (170,), width=lw, joint="curve")
+            elif bk > 0:                                      # draw_borders: every border traces itself round from its first point
+                cl = cum_len(ring)
+                pts = upto(ring, cl, bk)
+                if len(pts) > 1:
+                    bd.line(pts, fill=GOLD + (230,), width=lw + 1, joint="curve")
+                if len(pts) > 1 and cl[-1] > 240:               # pen dot only on the big outlines (no dots on every islet)
+                    x, y = pts[-1]
+                    bd.ellipse((x - 4, y - 4, x + 4, y + 4), fill=(255, 226, 130, 255))
         if ww < 0.45:
             for r, bb in D["r"]:
                 if visible(bb):

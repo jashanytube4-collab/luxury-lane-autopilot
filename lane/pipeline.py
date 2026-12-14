@@ -26,7 +26,7 @@ from .brain import AIUnavailable, Brain
 from .config import WORK_DIR, load_config, load_secrets
 from .hamdan import Hamdan, Library, SourceError, load_events, save_events
 from .instagram import Instagram, sync as sync_instagram
-from .moments import similar_title
+from .moments import moment_title, no_years, similar_title
 from .report import RunReport, setup_logging
 from .posts import make_post
 from .quotes import harvest as harvest_quotes
@@ -715,7 +715,13 @@ class Runner:
                     self._dry.add(MONTAGE)   # one empty montage scan per run (it costs 1-3 min), single events go on
                 continue
             p = item["plan"]
-            if not moment and any(_similar(p["title"], t) for t in self._recent_titles()[-120:]):
+            p["title"] = no_years(p["title"])     # owner rule: no years/dates in Luxury Lane titles (any kind)
+            if moment and any(_similar(p["title"], t) for t in self._recent_titles()[-120:]):
+                # a recycled moment re-cut skipped this guard and went out twice under one title (Dec 16 'Marine
+                # Transport Master Plan 2030', 13:51 + 16:15): give it a fresh fan line, never drop the render
+                p["title"] = moment_title("", self._recent_titles(), random.Random(seed + 11))
+                log.info("moment Short title repeated a recent one -> new title: %s", p["title"])
+            elif not moment and any(_similar(p["title"], t) for t in self._recent_titles()[-120:]):
                 fresh = self._fresh_title(p)
                 if not fresh:
                     self.report.note(f"Skipped a Short whose title repeats a recent one: {p['title']}")
@@ -733,6 +739,7 @@ class Runner:
                     log.info("E10 montage title: %s (was %s)", fresh, p["title"][:60])
                     p["title"] = fresh
                     item.setdefault("exp", []).append("E10-title")
+            p["title"] = no_years(p["title"])     # a retitle above is written by the AI: same rule again
             hashtags = " ".join(self.cfg["youtube"].get("base_hashtags", []))
             credit = credit_line(item["music"])
             made_by = "Narration and edit" if (not moment or item.get("voiced")) else "Edit"

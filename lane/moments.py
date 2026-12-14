@@ -95,9 +95,21 @@ NEWS_HOOK = re.compile(r"visit|hospital|surpris|honou?r|hero|pilot|child|kids|st
                        r"rescue|elder|wedding|birthday|record|first|meets? (?:a |an )?(?:boy|girl|fan|family)", re.I)
 
 
+_YEAR = re.compile(r"\s*\b(?:in |since |of )?(?:19|20)\d\d(?:\s*[-/]\s*(?:19|20)?\d\d)?\b")
+
+
+def no_years(title: str) -> str:
+    """Owner rule (no dates on Luxury Lane): drop years from a title ('Arab Travel Market 2024' -> 'Arab Travel
+    Market', 'Master Plan 2030' -> 'Master Plan'); a year dates the Short and makes old moments look old."""
+    t = _YEAR.sub("", title)
+    t = re.sub(r"\s+([,.!?:;])", r"\1", t)
+    t = re.sub(r"\s{2,}", " ", t).strip()
+    return re.sub(r"[\s|,:;-]+$", "", t) or title
+
+
 def news_title(event_title: str) -> str:
     """The official headline, made human: 'Hamdan bin Mohammed visits flydubai pilot...' -> 'Sheikh Hamdan visits...'."""
-    t = re.sub(r"^(H\.?H\.? )?Hamdan bin Mohammed( bin Rashid)?( Al Maktoum)?", "Sheikh Hamdan", event_title.strip())
+    t = re.sub(r"^(H\.?H\.? )?Hamdan bin Mohammed( bin Rashid)?( Al Maktoum)?", "Sheikh Hamdan", no_years(event_title.strip()))
     t = t.replace("Dubai Crown Prince", "Sheikh Hamdan")
     return t if len(t) <= 72 else t[:70].rsplit(" ", 1)[0] + "…"
 

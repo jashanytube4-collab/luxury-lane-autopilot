@@ -7,8 +7,9 @@ Used by Rocky (the owner's phone assistant) and handy by hand:
     python -m tools.studio_tool channel [28|7|90|365]                   channel analytics for the last N days
     python -m tools.studio_tool comments [scrolls]                      recent comments: author | text (read-only)
     python -m tools.studio_tool reschedule <id> "Oct 19, 2026" ["8:10 PM"]   move a scheduled video (times are IST)
+    python -m tools.studio_tool retitle <id> "New title"                change only the title (checked after reload)
 
-Read-only except `reschedule`, which changes only the publish date/time and checks the result after reloading.
+Read-only except `reschedule` (publish date/time) and `retitle` (title), which check the result after reloading.
 Never opens a window on the owner's screen.
 """
 from __future__ import annotations
@@ -197,6 +198,34 @@ def reschedule(vid: str, date: str, at: str | None = None) -> None:
             ctx.close()
 
 
+def retitle(vid: str, title: str) -> None:
+    """Change only a video's title (rule fixes on scheduled Shorts, e.g. a year in the title); nothing else is touched."""
+    from playwright.sync_api import sync_playwright
+    if not 3 <= len(title) <= 100:
+        raise SystemExit("title must be 3-100 characters")
+    SHOTS.mkdir(parents=True, exist_ok=True)
+    with sync_playwright() as p:
+        ctx, page = _open(p)
+        try:
+            _go(page, f"https://studio.youtube.com/video/{vid}/edit")
+            box = page.locator("#title-textarea #textbox, ytcp-video-title #textbox").first
+            old = box.inner_text().strip()
+            box.click()
+            page.keyboard.press("Control+A")
+            page.keyboard.press("Delete")
+            page.keyboard.insert_text(title)
+            page.wait_for_timeout(1500)
+            page.get_by_role("button", name="Save", exact=True).first.click()
+            page.wait_for_timeout(7000)
+            page.reload(wait_until="domcontentloaded")
+            page.wait_for_timeout(9000)
+            now = page.locator("#title-textarea #textbox, ytcp-video-title #textbox").first.inner_text().strip()
+            page.screenshot(path=str(SHOTS / f"{vid}_title.png"))
+            print(("OK: " if now == title.strip() else "CHECK FAILED: ") + f"{old!r} -> {now!r}")
+        finally:
+            ctx.close()
+
+
 def comments(scrolls: int = 8) -> None:
     """Read-only: list recent comments (author, text) from the Studio comments page, never opens any link."""
     from playwright.sync_api import sync_playwright
@@ -235,6 +264,8 @@ def main() -> None:
         channel(a[1] if len(a) > 1 else "28")
     elif a[0] == "comments":
         comments(int(a[1]) if len(a) > 1 else 8)
+    elif a[0] == "retitle" and len(a) > 2:
+        retitle(a[1], a[2])
     elif a[0] == "reschedule" and len(a) > 2:
         reschedule(a[1], a[2], a[3] if len(a) > 3 else None)
     else:

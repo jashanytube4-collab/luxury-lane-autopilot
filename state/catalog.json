@@ -7647,6 +7647,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 121
  },
  "hamdan bin mohammed meets with chairman of accor group": {
@@ -8310,6 +8311,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 63
  },
  "hamdan bin mohammed meets with top performing school and university graduates": {
@@ -8481,6 +8483,7 @@
     65.71
    ]
   ],
+  "video_exhausted": true,
   "video_len": 67
  },
  "hamdan bin mohammed names mansour bin mohammed as chairman of shabab al ahli s football club company": {
@@ -12340,7 +12343,7 @@
   "video_len": 79
  },
  "hamdan bin mohammed visits dubai autism center": {
-  "last_short": "2026-11-26",
+  "last_short": "2026-12-17",
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 34,
@@ -12410,8 +12413,29 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    5.922,
+    7.545
+   ],
+   [
+    12.343,
+    14.231
+   ],
+   [
+    28.791,
+    31.627
+   ],
+   [
+    43.352,
+    46.645
+   ],
+   [
+    52.679,
+    57.667
+   ]
+  ],
   "video_len": 191
  },
  "hamdan bin mohammed visits dubai chamber of commerce and industry": {

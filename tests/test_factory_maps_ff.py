@@ -28,6 +28,12 @@ SCENES = {
     "split_live": {"split": {"mode": "live_vs_price", "left": {"kind": "strait_live"}, "right": {"kind": "price", "jump_at": 0.9},
                              "at": 0.0, "dur": 2.6}},
     "pipe": {"pipe": {"from": "Abqaiq", "to": "Yanbu", "km": 1200, "pumps": 4, "at": 0.0, "dur": 2.6, "terrain": "desert"}},
+    "ticker": {"ticker": {"name": "BRENT", "at": 0.0, "jump_at": 1.2, "dur": 2.8, "cities": ["Tokyo", "Seoul", "Delhi"],
+                          "illustrative": True}},
+    "gauge": {"gauge": {"from": 0.15, "to": 0.8, "at": 0.2, "dur": 2.0, "ship": True, "coins": True}},
+    "scroll": {"scroll": {"decades": ["1980s", "1990s", "2000s", "2010s", "2020s"], "at": 0.0, "dur": 2.8, "ships_per": 3,
+                          "stop_at": "2020s"}},
+    "funnel": {"funnel": {"sources": 6, "at": 0.0, "jam_at": 1.6}},
 }
 
 
@@ -155,3 +161,25 @@ def test_road_morphs_to_sea_and_donut_peels_the_share():
     assert len(ff.go) == 20 and min(ff.go.values()) > ff.peel
     xs = [ff.pos(i, ff.peel)[0] for i in range(ff.hi)]
     assert min(xs) > ff.c[0], "the lit share must sit on the gap side of the ring"
+
+
+def test_batch5_motion_and_story_beats():
+    """ticker jumps then flashes every city; gauge needle lands near `to` and coins stack; scroll stops on stop_at;
+    funnel lower bulb drains after the jam."""
+    from tools.factory import maps_ff3
+    try:
+        maps.data()
+    except Exception as e:  # noqa: BLE001
+        pytest.skip(f"Natural Earth not cached: {e}")
+    S = maps.Scene(SCENES["ticker"], PROF, 3.0, None, 0)
+    kinds = [k for _, k in S.events]
+    assert kinds.count("m_ping") == 3 and "m_thud" in kinds
+    g = maps.Scene(SCENES["gauge"], PROF, 3.0, None, 0).ff
+    assert isinstance(g, maps_ff3.Gauge)
+    assert abs(g.val(0.0) - 0.15) < 1e-6 and abs(g.val(2.9) - 0.8) < 0.03
+    sc = maps.Scene(SCENES["scroll"], PROF, 3.0, None, 0).ff
+    assert sc._pos(0.0) < 1.0 and abs(sc._pos(2.95) - 4) < 1e-6
+    f = maps.Scene(SCENES["funnel"], PROF, 3.0, None, 0)
+    a0 = np.asarray(f.frame(1.0).convert("L"), dtype=np.float32)[700:1000, 600:1320]
+    a1 = np.asarray(f.frame(2.95).convert("L"), dtype=np.float32)[700:1000, 600:1320]
+    assert (a1 > 200).sum() < (a0 > 200).sum() * 0.3, "lower bulb must drain after the jam"

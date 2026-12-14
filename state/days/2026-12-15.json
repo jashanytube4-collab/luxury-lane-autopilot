@@ -285,8 +285,17 @@
   },
   {
    "at": "2026-12-16T03:51:41+04:00",
-   "status": "open",
-   "type": "short"
+   "event": "hamdan bin mohammed attends talk on middle eastern cities contributions to advancing human progress",
+   "exp": [
+    "EXP-D-long"
+   ],
+   "kind": "narrated",
+   "seconds": 13.1,
+   "status": "scheduled",
+   "title": "Prince Hamdan Connects East & West 🤍",
+   "type": "short",
+   "video_id": "kjZ99DqcpAw",
+   "voiced": true
   }
  ],
  "timezone": "Asia/Dubai"

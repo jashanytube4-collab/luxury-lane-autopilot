@@ -20,6 +20,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 37
  },
  "crown prince attends al falasi s wedding": {
@@ -4047,8 +4048,9 @@
   "video_exhausted": true
  },
  "hamdan bin mohammed attends talk on middle eastern cities contributions to advancing human progress": {
-  "last_short": "2026-11-21",
+  "last_short": "2026-12-15",
   "long": "2026-10-31",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 9,
   "recut": true,
@@ -4069,8 +4071,21 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    42.68666666666667,
+    45.19666666666667
+   ],
+   [
+    54.019999999999996,
+    57.06333333333334
+   ],
+   [
+    93.05333333333333,
+    97.33
+   ]
+  ],
   "video_len": 98
  },
  "hamdan bin mohammed attends the graduation ceremony of a new cohort of dubai police academy cadets": {
@@ -9217,11 +9232,14 @@
  "hamdan bin mohammed opens fifth edition of gov games in dubai festival city": {
   "fails": 1,
   "long": "2026-10-13",
+  "long_short": true,
   "montage_exhausted": true,
+  "photo_exhausted": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-11-20",
+  "video_exhausted": true,
   "video_len": 36
  },
  "hamdan bin mohammed opens first international campus of indian institute of management ahmedabad at dubai international academic city": {
@@ -16556,10 +16574,12 @@
  },
  "official film Ak_fJfFOGwU official footage of sheikh hamdan": {
   "montage_exhausted": true,
+  "no_hamdan": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 75
  },
  "official film BTBBySHMTck : \" \"": {
@@ -17284,10 +17304,12 @@
  },
  "official film S0F-ZizBHm4 mohammed bin rashid approves designs of new passenger termin": {
   "montage_exhausted": true,
+  "no_hamdan": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 85
  },
  "official film TTidoMuILjM 2026-2027": {
@@ -18276,10 +18298,12 @@
  },
  "official film wb-B3LWNXxE \" \"": {
   "montage_exhausted": true,
+  "no_hamdan": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 96
  },
  "official film wm7BL1jNn4s official footage of sheikh hamdan": {

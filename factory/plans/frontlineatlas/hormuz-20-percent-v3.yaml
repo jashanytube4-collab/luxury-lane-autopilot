@@ -1,0 +1,4605 @@
+# FABLE PLAN v3.2 - frontlineatlas / hormuz-20-percent-v3  (2026-12-14 IST, Claude Fable 5.1)
+# OWNER 2026-12-14 03:10: v2 REJECTED - style must be ANIMATION, no stock mix. OWNER follow-up: 'ensure it is NOT boring - a LOT of animations'.
+# v3.2 = v3.1 (same script, 43 map shots kept, 32 footage shots replaced by animated scenes) + richness pass built by
+# work/factory_fable/frontlineatlas/make_v32.py: every shot carries >=2 animated elements where the sentence allows, camera moves alternate
+# (fly/push/pull/drift never twice in a row), no two adjacent shots look alike, >=3 scene types in every 10 s window and >=6 animation
+# types per minute - verified by tools/factory/plan_variety.py both as planned and with every P1/P2 kind falling back.
+# Facts unchanged (EIA STEO Dec 2026 / EIA chokepoints / IMO TSS); new on-screen claims: East-West pipeline ~1,200 km (Aramco),
+# 84 % of Hormuz crude went to Asia in 2024 (EIA), VLCC ~330 m = ~100 ship-lengths across 33 km, 18d line = EIA 21.6 / 5.1 / 9.1 mb/d.
+# Price/insurance charts are marked illustrative and carry no numbers.
+# v3.3 (2026-12-14 08:05 Fable): movers implemented; lane fronts style lane cyan/gold; 2a dots confined to the lane bands; 5c chips off the path,
+# turn ends in frame + dotted wide-turn track; 4b convoy spread + chip in open water. Rebuilt from the v3.2 backup with fresh route lists (anchors were shared).
+# v3.4 (08:40 Fable, after the pilot r1 LOOK): 5x opens with coloured shores + deep-channel dots from frame one (r1 showed 0.6 s of bare dark water), 5c shores at 0.0;
+# every pilot shot's first element now lands by 0.05 s (r1 had 0.2-0.3 s bare-map lead-ins at 8, 35, 47, 53 s).
+# v3.5 (13:20 Fable): pulse / icons / grid / chart implemented in maps.py (tests/test_factory_maps_kinds.py) after a frame look at all 20 P1 shots:
+#   14c world view (span 270, Mumbai pill right) so no buyer pin hides under the chart box; 11b ruler reads EAST-WEST ~1,200 KM (supply label
+#   dropped: both pills sat on the same midpoint); 18d chart real: true (EIA numbers, no ILLUSTRATIVE footer). diagram (5x) still renders its fallback.
+#   14c cam_from span 250 (slow pull + drift) so Rotterdam's pin is in frame from the first second; hull icons 1.4x (~66 px).
+# v3.6 (18:05 Fable, after the 1 frame/s LOOK of the full v3.5 render): 13 shots pulled their first element to <= 0.05 s (6a 8b 9b 10a 10c
+#   11b 13c 16x 18n 20d 21x 22b 22a opened on an empty map for 0.5-1.8 s; beats 0-5 had this since v3.4); continuity pins added (9b Ras Laffan,
+#   20d Yanbu + Fujairah, 22b Strait of Hormuz, 22a Bosphorus) and 22b's fly follows a gold route line Hormuz -> Bosphorus; chapter dips are now
+#   a 0.10 s white blink in core._fade (5 x 0.17 s of black in the v3.5 render), never black. Only these 16 shots are re-rendered (rerender_v36.py).
+#   v3.6b: 11b Yanbu pin at 0.05 (dir l) so the wide fly-in shows a landmark from frame one; ruler + pumps follow.
+#   v3.6c: 9b Ras Laffan pin label to the LEFT (dir l) - with dir r the pill sat exactly on the eastbound Gas Exports arrow and hid it (full-res frames look_v36/9b_frames.jpg).
+channel: frontlineatlas
+slug: hormuz-20-percent-v3
+title: Why One 33 km Strait Carried A Fifth Of The World's Oil
+standard: 'ANIMATION-FIRST, RICH (owner 2026-12-14 03:10 + follow-up ''ensure it is NOT boring''): one consistent Frontline Atlas style, 0 stock clips,
+  0 word-only screens, every shot 2.7-5 s with a camera move that never repeats the previous move, a new animated idea every 3-5 s, layered motion (map
+  drift + moving objects + labels popping), >=3 distinct scene types in every 10 s window, >=6 animation types per minute, SFX on every reveal, music energy
+  shifts per section. Checked by tools/factory/plan_variety.py as planned AND with --without <unimplemented kinds>.'
+style:
+  palette: sea navy (8,15,24)->(15,29,43), land (44,46,48), borders + accents gold (201,162,39), secondary teal/cyan, danger red (205,52,48), text white
+  fonts: Montserrat for labels/chips/captions, Anton for big numbers (maps.py defaults)
+  lines: borders 2 px gold, arrows 6 px with glow, lanes = front style lane (cyan in / gold out shaded bands, no ticks), rulers dashed white with end ticks
+  camera: every shot moves (push / pull / drift / fly) with ease in-out; no held frame > 1 s; cam_from gives explicit start views for the globe dive (0a)
+    and the Hormuz->Bosphorus fly (22b)
+  icons: flat vector silhouettes (tanker, LNG carrier with domes, pump, barrel), 1.5 px gold or cyan stroke on dark, oriented along their path, small wake;
+    never emoji, never photos
+  stock: channel policy max ~10 % and only for a real moment; this video uses none
+pilot:
+  beats: 0-5 (plan_apply --beats 6, about 67 s)
+  needs:
+  - cam_from
+  - movers
+  must_pass: python -m tools.factory.plan_variety <plan> --timing <timing> --beats 6  (0 faults) and the same with --without <kinds not in maps.py yet>;
+    then plan_apply --beats 6 --without <same kinds> --write; Fable LOOKs 1 frame/s before the owner sees it
+  note: P1/P2 kinds in beats 0-5 (pulse 0c 3c, icons 4c 4x, diagram 5b 5x) all carry fallbacks, so the pilot renders with cam_from + movers alone
+engine_needs:
+  cam_from (P0, plan_apply): 'shot key cam_from: {lat, lon, span} -> used as the pack scene''s camera_from instead of the push/pull guess; lets 0a dive
+    from span 140 to 6 and 22b fly Hormuz -> Bosphorus'
+  movers (P0, maps.py): 'scene key movers: [{icon: tanker|lng|ship|dot, pts: [[lat,lon],..], n, period (s per full path), color, at, loop: true|false, halt:
+    seconds}] - n icons evenly spaced along the smoothed path, constant speed, heading follows the path, small fading wake; loop=false = one pass then hold
+    at the end; halt=t -> all icons stop at t and tint red (14a, 21b). No SFX per icon. DONE 2026-12-14 07:55 by Fable (maps.py movers + tests/test_factory_maps_movers.py);
+    default icon size 1.8 (~86 px hull).'
+  icons (P1, maps.py): 'scene key icons: [{kind: tanker|lng|pump|barrel|refinery, lat, lon, at, count}] - pop in with out_back, ~36 px, same silhouettes
+    as movers, count repeats the icon in a row'
+  pulse (P1, maps.py): 'scene key pulse: [{lat, lon, color, at, n}] - n expanding rings from the point, 1.2 s each, fading; event m_ping at `at`'
+  grid (P1, maps.py): 'scene key grid: {icon, total, hi, label, at} - icon array (10 per row) building in beside the map (map shifts left like panel), first
+    `hi` icons gold, rest grey, label under it'
+  chart (P1, maps.py): 'scene key chart: {title, kind: line|bars, series: [[x 0-1, y 0-1],..] or bars [{label,value}], marks: [{x, label}], at, dur} - panel-sized
+    box, gold line builds left->right over dur with glow, marks drop a dashed vertical + pill; axis unlabelled; footer src ''illustrative'' is mandatory
+    when series are not real data'
+  diagram (P2, maps.py): 'scene key diagram: {name: tanker_scale|depth_section, at} - tanker_scale: VLCC plan silhouette (330 m) against a 33 km bar = 100
+    ship lengths; depth_section: strait cross-section with lane depths shaded and a loaded-VLCC side silhouette showing ~20 m draft'
+  keep (P2, maps.py): 'scene option keep: true -> inherit the previous scene''s drawn elements (lanes, fills) without redrawing; v3 works around it with
+    at: 0.0'
+  plan_apply naming: pack name = <slug>.json when the slug already ends in -vN (today it would write hormuz-20-percent-v3-v2.json)
+  timeline_large (P0, maps.py): 'scene key timeline_large: true -> timeline strip drawn across the centre third with 44 px labels (2b roadmap, 15b); already
+    in Codex''s WIP maps.py diff'
+  music_sections (P1, mixer): 'plan audio.sections: [{from_beat, mood}] -> the music bed changes energy per section (hook: driving pulse; geography: steady;
+    alternatives: brighter lift; consequences: tense low drone + pulse; recap/outro: resolve) with a riser into each; fallback = v2 bed + risers'
+  globe (P2, maps.py): 'scene option globe: true on a cam_from shot -> the first ~1.2 s render as a 3D-ish globe turn (orthographic) before the flat dive
+    takes over; fallback = flat dive'
+  continuation (plan key, QA only): 'shot key continuation: true tells plan_variety the shot deliberately keeps the previous frame (6m); no engine work'
+  lane fronts (P0, maps.py): 'front item keys style: lane + color -> soft shaded band with two bright edges and no ticks (shipping lane look); red ticked
+    band stays for real fronts. DONE 2026-12-14 07:55 by Fable.'
+needs_index:
+  cam_from:
+  - 0a
+  - 15c
+  - 22b
+  - 23a
+  movers:
+  - 0b
+  - 1a
+  - 2a
+  - 3b
+  - 4b
+  - 5c
+  - 6b
+  - 7b
+  - 8a
+  - 9a
+  - 12b
+  - 13b
+  - 14a
+  - 16a
+  - 17c
+  - 18a
+  - 18b
+  - 18c
+  - 19b
+  - 20b
+  - 20c
+  - 21a
+  - 21b
+  - 22b
+  pulse:
+  - 0c
+  - 3c
+  - 10a
+  - 14a
+  - 14b
+  - 15x
+  - 16y
+  - 19a
+  - 19b
+  - 21b
+  - 23a
+  icons:
+  - 4c
+  - 4x
+  - 11b
+  diagram:
+  - 5b
+  - 5x
+  grid:
+  - 8c
+  chart:
+  - 14c
+  - 15a
+  - 16a
+  - 18d
+fallback_rule: a shot's `fallback` scene (existing kinds only) replaces the listed P1/P2 keys if they are not implemented yet, so the full video can render
+  at any time; `needs` tells Codex which kinds each shot wants
+voice: same script as v2 word for word - reuse factory/out/frontlineatlas/hormuz-20-percent-v2/voice.wav, tts/ and work/factory_fable/frontlineatlas/narration-timing.json;
+  no re-TTS
+beats:
+- i: 0
+  text: This strip of water is about thirty-three kilometres wide at its narrowest. Yet until early twenty twenty-six, one in every five barrels of oil
+    the world used had to squeeze through it.
+  shots:
+  - id: 0a
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        lat: 26.5
+        lon: 56.3
+        span: 6
+      fill:
+      - c: Iran
+        color: grey
+        at: 1.6
+      - c: Oman
+        color: teal
+        at: 2.0
+      - c: United Arab Emirates
+        color: gold
+        at: 2.3
+      ruler:
+      - a:
+        - 26.35
+        - 56.45
+        b:
+        - 26.62
+        - 56.95
+        label: ~33 KM
+        at: 2.8
+      src: EIA, Natural Earth
+    cam: 'HOOK: start on the whole hemisphere (cam_from) and dive 140 deg -> 6 deg onto the strait in 3 s; fills land as we arrive, ruler snaps across the
+      narrowest point'
+    cut: whip
+    sfx: riser+thud
+    needs:
+    - cam_from
+    cam_from:
+      lat: 22
+      lon: 48
+      span: 140
+  - id: 0b
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        lat: 26.5
+        lon: 56.4
+        span: 3.0
+      movers:
+      - icon: tanker
+        pts:
+        - - 26.1
+          - 54.8
+        - - 26.4
+          - 55.5
+        - - 26.55
+          - 56.0
+        - - 26.5
+          - 56.5
+        - - 26.2
+          - 56.9
+        - - 25.7
+          - 57.3
+        n: 4
+        period: 6.0
+        color: gold
+        at: 0.1
+      big:
+        text: 1 IN 5
+        sub: barrels of oil, until early 2026
+        at: 1.2
+      names: false
+      src: EIA, first half 2025
+    cam: push from span 6 to 3 while four gold tankers file out through the strait; big number slams at 1.2 s
+    cut: hard
+    sfx: thud
+    needs:
+    - movers
+    fallback:
+      arrows:
+      - pts:
+        - - 26.1
+          - 54.8
+        - - 26.4
+          - 55.5
+        - - 26.55
+          - 56.0
+        - - 26.5
+          - 56.5
+        - - 26.2
+          - 56.9
+        - - 25.7
+          - 57.3
+        color: gold
+        label: 1 in 5 barrels
+        at: 0.3
+        dur: 2.0
+  - id: 0c
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        lat: 26.5
+        lon: 56.4
+        span: 3.6
+      arrows:
+      - pts:
+        - - 26.0
+          - 54.0
+        - - 26.3
+          - 55.3
+        - - 26.55
+          - 56.3
+        - - 26.3
+          - 56.9
+        - - 25.6
+          - 58.8
+        label: 1 in 5 barrels
+        color: gold
+        at: 0.05
+      names: false
+      src: EIA, first half 2025
+      pulse:
+      - lat: 26.57
+        lon: 56.25
+        color: gold
+        at: 0.6
+        n: 2
+    cam: pull back while the export arrow flows out through the strait and gold rings pulse at the exit
+    cut: hard
+    sfx: whoosh
+    needs:
+    - pulse
+    fallback:
+      pins:
+      - name: Strait of Hormuz
+        lat: 26.57
+        lon: 56.25
+        dir: u
+        at: 0.5
+- i: 1
+  text: That was around twenty million barrels a day, squeezed through two shipping lanes, each only about three kilometres wide.
+  shots:
+  - id: 1a
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        lat: 26.5
+        lon: 56.4
+        span: 2.6
+      movers:
+      - icon: tanker
+        pts:
+        - - 26.1
+          - 54.8
+        - - 26.4
+          - 55.5
+        - - 26.55
+          - 56.0
+        - - 26.5
+          - 56.5
+        - - 26.2
+          - 56.9
+        - - 25.7
+          - 57.3
+        n: 3
+        period: 6.0
+        color: gold
+        at: 0.0
+      panel:
+        title: Oil through Hormuz
+        big: ~20M
+        caption: barrels a day in 2025
+        bars:
+        - label: Hormuz
+          value: 20
+        - label: Rest of world supply
+          value: 80
+        at: 0.4
+      names: false
+      src: EIA STEO, Dec 2026
+    cam: drift left as the stat panel slides in (map shifts left); tankers keep moving behind it
+    cut: hard
+    sfx: ping
+    needs:
+    - movers
+    fallback:
+      arrows:
+      - pts:
+        - - 26.1
+          - 54.8
+        - - 26.4
+          - 55.5
+        - - 26.55
+          - 56.0
+        - - 26.5
+          - 56.5
+        - - 26.2
+          - 56.9
+        - - 25.7
+          - 57.3
+        color: gold
+        label: ''
+        at: 0.2
+        dur: 1.5
+  - id: 1b
+    dur: rest
+    kind: map
+    scene:
+      view:
+        lat: 26.6
+        lon: 56.4
+        span: 1.1
+      front:
+      - pts:
+        - - 26.62
+          - 56.2
+        - - 26.72
+          - 56.6
+        label: INBOUND LANE
+        at: 0.05
+        style: lane
+        color: cyan
+      - pts:
+        - - 26.48
+          - 56.2
+        - - 26.58
+          - 56.6
+        label: OUTBOUND LANE
+        at: 0.95
+        style: lane
+        color: gold
+      chips:
+      - text: 3 KM LANES
+        color: gold
+        at: 1.65
+      names: false
+      src: IMO traffic separation scheme
+      ruler:
+      - a:
+        - 26.658
+        - 56.296
+        b:
+        - 26.632
+        - 56.304
+        label: ~3 KM
+        at: 1.6
+    cam: 'slow push from span 1.6 to 1.1 while the two lanes draw in one after the other; a short ruler snaps across one lane: ~3 km'
+    cut: hard
+    sfx: ping
+- i: 2
+  text: So why does so much depend on such a small place? Stay with me, and by the end you will read this map the way a shipping planner does.
+  chapter: true
+  shots:
+  - id: 2a
+    dur: 4.5
+    kind: map
+    scene:
+      view:
+        lat: 26.55
+        lon: 56.45
+        span: 2.0
+      front:
+      - pts:
+        - - 26.62
+          - 56.2
+        - - 26.72
+          - 56.6
+        label: INBOUND LANE
+        at: 0.0
+        style: lane
+        color: cyan
+      - pts:
+        - - 26.48
+          - 56.2
+        - - 26.58
+          - 56.6
+        label: OUTBOUND LANE
+        at: 0.0
+        style: lane
+        color: gold
+      movers:
+      - icon: dot
+        pts:
+        - - 26.76
+          - 56.75
+        - - 26.72
+          - 56.6
+        - - 26.62
+          - 56.2
+        - - 26.59
+          - 56.08
+        n: 4
+        period: 5.0
+        color: cyan
+        at: 0.0
+      - icon: dot
+        pts:
+        - - 26.45
+          - 56.08
+        - - 26.48
+          - 56.2
+        - - 26.58
+          - 56.6
+        - - 26.61
+          - 56.75
+        n: 4
+        period: 5.0
+        color: gold
+        at: 0.0
+      chips:
+      - text: THE PLANNER'S VIEW
+        color: gold
+        at: 0.5
+      names: false
+      src: IMO traffic separation scheme; traffic dots illustrative
+    cam: 'slow orbit drift over the lanes like a vessel-tracking screen: cyan dots in, gold dots out'
+    cut: dip
+    sfx: riser
+    needs:
+    - movers
+    fallback:
+      arrows:
+      - pts:
+        - - 25.8
+          - 57.3
+        - - 26.3
+          - 56.9
+        - - 26.65
+          - 56.5
+        - - 26.7
+          - 56.1
+        - - 26.5
+          - 55.5
+        - - 26.2
+          - 54.8
+        color: cyan
+        label: In
+        at: 0.3
+        dur: 1.6
+      - pts:
+        - - 26.1
+          - 54.8
+        - - 26.4
+          - 55.5
+        - - 26.55
+          - 56.0
+        - - 26.5
+          - 56.5
+        - - 26.2
+          - 56.9
+        - - 25.7
+          - 57.3
+        color: gold
+        label: Out
+        at: 1.2
+        dur: 1.6
+  - id: 2b
+    dur: rest
+    kind: map
+    scene:
+      view:
+        lat: 23.5
+        lon: 51.0
+        span: 30
+      timeline:
+      - label: 1 Geography
+        at: 0.5
+      - label: 2 Alternatives
+        at: 1.4
+      - label: 3 Consequences
+        at: 2.3
+      timeline_large: true
+      pins:
+      - name: Strait of Hormuz
+        lat: 26.57
+        lon: 56.25
+        dir: r
+        at: 0.05
+      src: Natural Earth
+    cam: pull back east across the Gulf; the three-step roadmap scrolls across the centre of the frame, one stop per second
+    cut: hard
+    sfx: ping x3
+- i: 3
+  text: First, the geography. The strait sits between Iran to the north, and Oman and the Emirates to the south. It is the only way in or out of the Persian
+    Gulf by sea.
+  shots:
+  - id: 3a
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        fit:
+        - Iran
+        - Oman
+        - United Arab Emirates
+      stages:
+      - fill:
+        - c: Iran
+          color: grey
+        at: 0.3
+      - fill:
+        - c: Oman
+          color: teal
+        - c: United Arab Emirates
+          color: gold
+        at: 1.9
+      pins:
+      - name: Strait of Hormuz
+        lat: 26.57
+        lon: 56.25
+        dir: r
+        at: 0.05
+      src: Natural Earth
+    cam: drift north-east to south-west; Iran fills on "Iran", Oman+UAE fill on "Oman and the Emirates"
+    cut: hard
+    sfx: ping
+  - id: 3b
+    dur: 3.5
+    kind: map
+    scene:
+      view:
+        lat: 25.9
+        lon: 56.2
+        span: 3.4
+      fill:
+      - c: Oman
+        color: teal
+        at: 0.2
+      - c: United Arab Emirates
+        color: gold
+        at: 0.8
+      pins:
+      - name: Musandam
+        lat: 26.2
+        lon: 56.3
+        dir: l
+        at: 1.4
+      chips:
+      - text: SOUTH SHORE
+        color: teal
+        at: 1.8
+      src: Natural Earth
+      movers:
+      - icon: tanker
+        pts:
+        - - 26.1
+          - 54.8
+        - - 26.4
+          - 55.5
+        - - 26.55
+          - 56.0
+        - - 26.5
+          - 56.5
+        - - 26.2
+          - 56.9
+        - - 25.7
+          - 57.3
+        n: 1
+        period: 5.0
+        color: gold
+        at: 0.0
+    cam: push onto the Musandam peninsula from the south; Oman then the Emirates light up while one tanker threads the strait between them
+    cut: hard
+    sfx: ping
+    needs:
+    - movers
+    fallback:
+      arrows:
+      - pts:
+        - - 26.1
+          - 54.8
+        - - 26.4
+          - 55.5
+        - - 26.55
+          - 56.0
+        - - 26.5
+          - 56.5
+        - - 26.2
+          - 56.9
+        - - 25.7
+          - 57.3
+        color: gold
+        label: ''
+        at: 0.3
+        dur: 1.8
+  - id: 3c
+    dur: rest
+    kind: map
+    scene:
+      view:
+        fit:
+        - Iran
+        - Saudi Arabia
+        - Oman
+        - United Arab Emirates
+        - Iraq
+        - Kuwait
+      fill:
+      - c: Iran
+        color: grey
+        at: 0.05
+      - c: Saudi Arabia
+        color: green
+        at: 0.6
+      - c: Iraq
+        color: blue
+        at: 0.95
+      - c: Kuwait
+        color: green
+        at: 1.3
+      - c: Qatar
+        color: green
+        at: 1.65
+      - c: United Arab Emirates
+        color: gold
+        at: 2.0
+      - c: Oman
+        color: teal
+        at: 2.35
+      chips:
+      - text: ONLY SEA EXIT
+        color: red
+        lat: 26.57
+        lon: 56.25
+        at: 2.7
+      src: Natural Earth
+      pulse:
+      - lat: 26.57
+        lon: 56.25
+        color: red
+        at: 1.2
+        n: 3
+    cam: pull back from the strait to the whole Gulf; chip "ONLY SEA EXIT" pulses at the strait at the end
+    cut: hard
+    sfx: thud
+    needs:
+    - pulse
+    fallback:
+      pins:
+      - name: Strait of Hormuz
+        lat: 26.57
+        lon: 56.25
+        dir: u
+        at: 0.8
+- i: 4
+  text: Think of the Gulf as a large room with one door. Producers on its shores, from Saudi Arabia and Iraq to Kuwait, Qatar and the Emirates, load their
+    tankers inside that room.
+  shots:
+  - id: 4a
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        fit:
+        - Saudi Arabia
+        - Iraq
+        - Iran
+        - Oman
+      stages:
+      - fill:
+        - c: Saudi Arabia
+          color: green
+        - c: Iraq
+          color: green
+        at: 0.3
+      chips:
+      - text: ONE DOOR
+        color: red
+        lat: 27.7
+        lon: 57.9
+        at: 0.05
+      src: Natural Earth
+      arrows:
+      - pts:
+        - - 25.9
+          - 52.3
+        - - 26.3
+          - 54.5
+        - - 26.5
+          - 56.2
+        - - 25.8
+          - 57.3
+        color: gold
+        label: ''
+        at: 0.4
+        dur: 2.0
+    cam: push toward the strait as one gold arrow leaves the room through its only door; ONE DOOR chip lands
+    cut: hard
+    sfx: whoosh+ping
+  - id: 4c
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        lat: 27.2
+        lon: 51.8
+        span: 13
+      pins:
+      - name: Ras Tanura
+        lat: 26.64
+        lon: 50.16
+        dir: r
+        at: 0.05
+      - name: Mina al-Ahmadi
+        lat: 29.07
+        lon: 48.17
+        dir: l
+        at: 0.75
+      - name: Basra terminal
+        lat: 29.68
+        lon: 48.8
+        dir: r
+        at: 1.2
+      - name: Ras Laffan
+        lat: 25.9
+        lon: 51.55
+        dir: d
+        at: 1.6500000000000001
+      - name: Ruwais
+        lat: 24.17
+        lon: 52.6
+        dir: r
+        at: 2.1
+      icons:
+      - kind: tanker
+        lat: 26.64
+        lon: 50.16
+        at: 0.5
+      - kind: tanker
+        lat: 29.07
+        lon: 48.17
+        at: 0.95
+      - kind: tanker
+        lat: 29.68
+        lon: 48.8
+        at: 1.4
+      - kind: tanker
+        lat: 25.9
+        lon: 51.55
+        at: 1.85
+      - kind: tanker
+        lat: 24.17
+        lon: 52.6
+        at: 2.3
+      src: EIA
+    cam: slow drift over the Gulf while five export terminals pin in one after another, each with a tanker icon
+    cut: hard
+    sfx: ping
+    needs:
+    - icons
+    note: 'icons optional: pins alone already carry the shot'
+    fallback:
+      chips:
+      - text: 5 EXPORT TERMINALS
+        color: gold
+        at: 0.4
+        lat: 27.3
+        lon: 51.3
+  - id: 4x
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        fit:
+        - Kuwait
+        - Qatar
+        - United Arab Emirates
+        - Iran
+      stages:
+      - fill:
+        - c: Kuwait
+          color: green
+        - c: Qatar
+          color: green
+        at: 0.05
+      - fill:
+        - c: United Arab Emirates
+          color: green
+        at: 1.9
+      src: Natural Earth
+      icons:
+      - kind: barrel
+        lat: 29.0
+        lon: 48.0
+        at: 0.5
+        count: 3
+      - kind: barrel
+        lat: 25.5
+        lon: 51.3
+        at: 1.0
+        count: 3
+      - kind: barrel
+        lat: 24.3
+        lon: 54.5
+        at: 1.5
+        count: 3
+    cam: push east as Kuwait, Qatar and the Emirates fill on their names, three barrels stacking up beside each
+    cut: hard
+    sfx: ping
+    needs:
+    - icons
+    fallback:
+      chips:
+      - text: ALL LOAD INSIDE
+        color: green
+        at: 1.0
+        lat: 24.5
+        lon: 50.0
+  - id: 4b
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        lat: 27.2
+        lon: 51.8
+        span: 13
+      pins:
+      - name: Ras Tanura
+        lat: 26.64
+        lon: 50.16
+        dir: r
+        at: 0.0
+      - name: Mina al-Ahmadi
+        lat: 29.07
+        lon: 48.17
+        dir: l
+        at: 0.0
+      - name: Basra terminal
+        lat: 29.68
+        lon: 48.8
+        dir: r
+        at: 0.0
+      - name: Ras Laffan
+        lat: 25.9
+        lon: 51.55
+        dir: d
+        at: 0.0
+      - name: Ruwais
+        lat: 24.17
+        lon: 52.6
+        dir: r
+        at: 0.0
+      movers:
+      - icon: tanker
+        pts:
+        - - 26.64
+          - 50.16
+        - - 26.52
+          - 53.17999999999999
+        - - 26.4
+          - 55.6
+        - - 26.55
+          - 56.3
+        n: 1
+        period: 3.6
+        color: gold
+        at: 0.1
+        loop: false
+      - icon: tanker
+        pts:
+        - - 29.07
+          - 48.17
+        - - 27.735
+          - 52.185
+        - - 26.4
+          - 55.6
+        - - 26.5
+          - 56.45
+        n: 1
+        period: 3.6
+        color: gold
+        at: 0.4
+        loop: false
+      - icon: tanker
+        pts:
+        - - 29.68
+          - 48.8
+        - - 28.04
+          - 52.5
+        - - 26.4
+          - 55.6
+        - - 26.42
+          - 56.6
+        n: 1
+        period: 3.6
+        color: gold
+        at: 0.7
+        loop: false
+      - icon: tanker
+        pts:
+        - - 25.9
+          - 51.55
+        - - 26.15
+          - 53.875
+        - - 26.4
+          - 55.6
+        - - 26.32
+          - 56.75
+        n: 1
+        period: 3.6
+        color: gold
+        at: 1.0
+        loop: false
+      - icon: tanker
+        pts:
+        - - 24.17
+          - 52.6
+        - - 25.285
+          - 54.4
+        - - 26.4
+          - 55.6
+        - - 26.2
+          - 56.9
+        n: 1
+        period: 3.6
+        color: gold
+        at: 1.3
+        loop: false
+      chips:
+      - text: LOADED INSIDE
+        color: gold
+        at: 0.4
+        lat: 27.9
+        lon: 50.5
+      src: EIA
+    cam: pull back a little as one loaded tanker leaves each terminal and all five converge on the single exit
+    cut: hard
+    sfx: whoosh
+    needs:
+    - movers
+    fallback:
+      supply:
+      - pts:
+        - - 26.64
+          - 50.16
+        - - 26.52
+          - 53.17999999999999
+        - - 26.4
+          - 55.6
+        - - 26.55
+          - 56.3
+        label: ''
+        at: 0.25
+      - pts:
+        - - 29.07
+          - 48.17
+        - - 27.735
+          - 52.185
+        - - 26.4
+          - 55.6
+        - - 26.5
+          - 56.45
+        label: ''
+        at: 0.85
+      - pts:
+        - - 29.68
+          - 48.8
+        - - 28.04
+          - 52.5
+        - - 26.4
+          - 55.6
+        - - 26.42
+          - 56.6
+        label: ''
+        at: 1.45
+      - pts:
+        - - 25.9
+          - 51.55
+        - - 26.15
+          - 53.875
+        - - 26.4
+          - 55.6
+        - - 26.32
+          - 56.75
+        label: ''
+        at: 2.05
+      - pts:
+        - - 24.17
+          - 52.6
+        - - 25.285
+          - 54.4
+        - - 26.4
+          - 55.6
+        - - 26.2
+          - 56.9
+        label: ''
+        at: 2.65
+- i: 5
+  text: Second, the narrow part. At its tightest, the water is about thirty-three kilometres across. That sounds wide, until you remember a loaded supertanker
+    needs deep water and room to turn.
+  shots:
+  - id: 5a
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        lat: 26.4
+        lon: 56.4
+        span: 2.4
+      ruler:
+      - a:
+        - 26.35
+        - 56.45
+        b:
+        - 26.62
+        - 56.95
+        label: ~33 KM
+        at: 0.25
+      names: false
+      src: EIA
+      fill:
+      - c: Iran
+        color: grey
+        at: 0.05
+      - c: Oman
+        color: teal
+        at: 0.5
+    cam: push-in from span 3.2 to 2.4 while both shores light up and the ruler draws across the narrowest point
+    cut: hard
+    sfx: ping
+  - id: 5b
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        lat: 26.45
+        lon: 56.5
+        span: 2.4
+      ruler:
+      - a:
+        - 26.35
+        - 56.45
+        b:
+        - 26.62
+        - 56.95
+        label: ~33 KM
+        at: 0.0
+      panel:
+        title: A loaded supertanker
+        big: 330 M
+        caption: long - the strait is about 100 ship-lengths wide at its narrowest
+        bars:
+        - label: One VLCC
+          value: 1
+        - label: Strait width
+          value: 100
+        at: 0.4
+      names: false
+      src: EIA; typical VLCC length
+    cam: hold the ruler, slide the scale panel in; the 1-vs-100 bars make the size real
+    cut: hard
+    sfx: ping
+    needs:
+    - diagram
+    note: better with diagram tanker_scale (P2) in place of the panel once it exists
+  - id: 5x
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        lat: 26.5
+        lon: 56.4
+        span: 2.6
+      diagram:
+        name: depth_section
+        at: 0.6
+      chips:
+      - text: DEEP WATER ONLY
+        color: teal
+        at: 1.2
+        lat: 26.3
+        lon: 56.1
+      - text: ~20 M DRAFT
+        color: gold
+        at: 2.2
+        lat: 26.72
+        lon: 56.75
+      names: false
+      src: IMO; EIA; typical loaded VLCC draft
+      fill:
+      - c: Iran
+        color: grey
+        at: 0.0
+      - c: Oman
+        color: teal
+        at: 0.0
+      supply:
+      - pts:
+        - - 26.45
+          - 56.05
+        - - 26.58
+          - 56.35
+        - - 26.55
+          - 56.8
+        label: Deep channel
+        color: cyan
+        at: 0.1
+    cam: pull back a little from the shores; the deep channel dots run through the strait, then the cross-section slides in
+    cut: hard
+    sfx: ping
+    needs:
+    - diagram
+    fallback:
+      supply:
+      - pts:
+        - - 26.45
+          - 56.05
+        - - 26.58
+          - 56.35
+        - - 26.55
+          - 56.8
+        label: Deep channel
+        color: cyan
+        at: 0.1
+    cam_from:
+      lat: 26.5
+      lon: 56.4
+      span: 2.2
+  - id: 5c
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        lat: 26.5
+        lon: 56.5
+        span: 1.6
+      movers:
+      - icon: tanker
+        pts:
+        - - 26.25
+          - 56.95
+        - - 26.45
+          - 56.7
+        - - 26.6
+          - 56.45
+        - - 26.68
+          - 56.15
+        - - 26.58
+          - 55.95
+        - - 26.45
+          - 55.95
+        n: 1
+        period: 3.8
+        color: gold
+        at: 0.0
+        loop: false
+      chips:
+      - text: ROOM TO TURN
+        color: teal
+        at: 0.4
+      - text: DEEP WATER ONLY
+        color: teal
+        at: 1.4
+      names: false
+      src: IMO; EIA
+      supply:
+      - pts:
+        - - 26.25
+          - 56.95
+        - - 26.45
+          - 56.7
+        - - 26.6
+          - 56.45
+        - - 26.68
+          - 56.15
+        - - 26.58
+          - 55.95
+        - - 26.45
+          - 55.95
+        label: wide turn
+        color: teal
+        at: 0.2
+        dur: 2.4
+      fill:
+      - c: Oman
+        color: teal
+        at: 0.0
+      - c: Iran
+        color: grey
+        at: 0.0
+    cam: tight push following one tanker through the bend of the strait; its wide turning arc is the point
+    cut: hard
+    sfx: whoosh
+    needs:
+    - movers
+    fallback:
+      arrows:
+      - pts:
+        - - 26.25
+          - 56.95
+        - - 26.45
+          - 56.7
+        - - 26.6
+          - 56.45
+        - - 26.68
+          - 56.15
+        - - 26.58
+          - 55.95
+        - - 26.45
+          - 55.95
+        color: gold
+        label: wide turn
+        at: 0.2
+        dur: 2.4
+- i: 6
+  text: And ships cannot use all of it. Shallow water and islands leave just two lanes for traffic, each about three kilometres wide, with a buffer zone
+    between them.
+  shots:
+  - id: 6a
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        lat: 26.62
+        lon: 56.35
+        span: 1.6
+      front:
+      - pts:
+        - - 26.62
+          - 56.2
+        - - 26.72
+          - 56.6
+        label: INBOUND LANE
+        at: 0.4
+        style: lane
+        color: cyan
+      - pts:
+        - - 26.48
+          - 56.2
+        - - 26.58
+          - 56.6
+        label: OUTBOUND LANE
+        at: 1.0
+        style: lane
+        color: gold
+      pins:
+      - name: Larak Island
+        lat: 26.85
+        lon: 56.36
+        dir: u
+        at: 0.05
+      - name: Qeshm Island
+        lat: 26.8
+        lon: 56.0
+        dir: l
+        at: 0.25
+      chips:
+      - text: ISLANDS + SHALLOWS
+        color: teal
+        at: 1.6
+      names: false
+      src: IMO traffic separation scheme
+    cam: slow lateral drift west->east; the islands pin first, then the two lanes draw in one after the other
+    cut: hard
+    sfx: ping, thud x2
+  - id: 6m
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        lat: 26.62
+        lon: 56.4
+        span: 1.1
+      front:
+      - pts:
+        - - 26.62
+          - 56.2
+        - - 26.72
+          - 56.6
+        label: INBOUND LANE
+        at: 0.0
+        style: lane
+        color: cyan
+      - pts:
+        - - 26.48
+          - 56.2
+        - - 26.58
+          - 56.6
+        label: OUTBOUND LANE
+        at: 0.0
+        style: lane
+        color: gold
+      chips:
+      - text: 3 KM EACH
+        color: gold
+        at: 1.2
+      names: false
+      src: IMO traffic separation scheme
+      ruler:
+      - a:
+        - 26.658
+        - 56.296
+        b:
+        - 26.632
+        - 56.304
+        label: ~3 KM
+        at: 0.6
+    cam: 'push in (continuation of 6a): lanes already on screen, a short ruler snaps across one lane: ~3 km'
+    cut: hard
+    sfx: thud
+    continuation: true
+  - id: 6b
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        lat: 26.6
+        lon: 56.4
+        span: 1.4
+      front:
+      - pts:
+        - - 26.62
+          - 56.2
+        - - 26.72
+          - 56.6
+        label: INBOUND LANE
+        at: 0.0
+        style: lane
+        color: cyan
+      - pts:
+        - - 26.48
+          - 56.2
+        - - 26.58
+          - 56.6
+        label: OUTBOUND LANE
+        at: 0.0
+        style: lane
+        color: gold
+      movers:
+      - icon: tanker
+        pts:
+        - - 25.8
+          - 57.3
+        - - 26.3
+          - 56.9
+        - - 26.65
+          - 56.5
+        - - 26.7
+          - 56.1
+        - - 26.5
+          - 55.5
+        - - 26.2
+          - 54.8
+        n: 2
+        period: 8.0
+        color: cyan
+        at: 0.0
+      - icon: tanker
+        pts:
+        - - 26.1
+          - 54.8
+        - - 26.4
+          - 55.5
+        - - 26.55
+          - 56.0
+        - - 26.5
+          - 56.5
+        - - 26.2
+          - 56.9
+        - - 25.7
+          - 57.3
+        n: 2
+        period: 8.0
+        color: gold
+        at: 0.0
+      chips:
+      - text: BUFFER ZONE
+        color: teal
+        at: 0.8
+        lat: 26.6
+        lon: 56.4
+      names: false
+      src: IMO traffic separation scheme
+    cam: pull back a touch; two ships per lane pass in opposite directions with the buffer chip between them
+    cut: hard
+    sfx: ping
+    needs:
+    - movers
+    fallback:
+      arrows:
+      - pts:
+        - - 25.8
+          - 57.3
+        - - 26.3
+          - 56.9
+        - - 26.65
+          - 56.5
+        - - 26.7
+          - 56.1
+        - - 26.5
+          - 55.5
+        - - 26.2
+          - 54.8
+        color: cyan
+        label: ''
+        at: 0.2
+        dur: 1.8
+      - pts:
+        - - 26.1
+          - 54.8
+        - - 26.4
+          - 55.5
+        - - 26.55
+          - 56.0
+        - - 26.5
+          - 56.5
+        - - 26.2
+          - 56.9
+        - - 25.7
+          - 57.3
+        color: gold
+        label: ''
+        at: 0.8
+        dur: 1.8
+- i: 7
+  text: Traffic runs one lane in and one lane out, like a two-way road, so very large ships are kept apart.
+  shots:
+  - id: 7a
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        lat: 26.5
+        lon: 56.4
+        span: 2.2
+      arrows:
+      - pts:
+        - - 26.8
+          - 57.0
+        - - 26.68
+          - 56.3
+        - - 26.5
+          - 55.6
+        label: ''
+        color: cyan
+        at: 0.25
+      - pts:
+        - - 26.3
+          - 55.6
+        - - 26.5
+          - 56.3
+        - - 26.62
+          - 57.0
+        label: ''
+        color: gold
+        at: 0.85
+      names: false
+      src: IMO
+      front:
+      - pts:
+        - - 26.62
+          - 56.2
+        - - 26.72
+          - 56.6
+        label: IN
+        at: 0.0
+        style: lane
+        color: cyan
+      - pts:
+        - - 26.48
+          - 56.2
+        - - 26.58
+          - 56.6
+        label: OUT
+        at: 0.0
+        style: lane
+        color: gold
+    cam: gentle push-in over the lanes; the two arrows draw in opposite directions with a moving dash phase so they keep flowing
+    cut: hard
+    sfx: whoosh x2
+  - id: 7b
+    dur: rest
+    kind: map
+    scene:
+      view:
+        lat: 26.5
+        lon: 56.4
+        span: 2.2
+      front:
+      - pts:
+        - - 26.62
+          - 56.2
+        - - 26.72
+          - 56.6
+        label: IN
+        at: 0.0
+        style: lane
+        color: cyan
+      - pts:
+        - - 26.48
+          - 56.2
+        - - 26.58
+          - 56.6
+        label: OUT
+        at: 0.0
+        style: lane
+        color: gold
+      movers:
+      - icon: tanker
+        pts:
+        - - 25.8
+          - 57.3
+        - - 26.3
+          - 56.9
+        - - 26.65
+          - 56.5
+        - - 26.7
+          - 56.1
+        - - 26.5
+          - 55.5
+        - - 26.2
+          - 54.8
+        n: 3
+        period: 7.0
+        color: cyan
+        at: 0.0
+      - icon: tanker
+        pts:
+        - - 26.1
+          - 54.8
+        - - 26.4
+          - 55.5
+        - - 26.55
+          - 56.0
+        - - 26.5
+          - 56.5
+        - - 26.2
+          - 56.9
+        - - 25.7
+          - 57.3
+        n: 3
+        period: 7.0
+        color: gold
+        at: 0.0
+      chips:
+      - text: KEPT APART
+        color: gold
+        at: 0.5
+      names: false
+      src: IMO
+    cam: pull back from the lanes as both streams keep flowing past each other
+    cut: hard
+    sfx: whoosh
+    needs:
+    - movers
+    fallback:
+      supply:
+      - pts:
+        - - 25.8
+          - 57.3
+        - - 26.3
+          - 56.9
+        - - 26.65
+          - 56.5
+        - - 26.7
+          - 56.1
+        - - 26.5
+          - 55.5
+        - - 26.2
+          - 54.8
+        label: ''
+        color: cyan
+        at: 0.2
+      - pts:
+        - - 26.1
+          - 54.8
+        - - 26.4
+          - 55.5
+        - - 26.55
+          - 56.0
+        - - 26.5
+          - 56.5
+        - - 26.2
+          - 56.9
+        - - 25.7
+          - 57.3
+        label: ''
+        color: gold
+        at: 0.6
+- i: 8
+  text: Now the numbers. Through twenty twenty-five, around twenty million barrels of oil passed through every day. That was about one fifth of everything
+    the world uses.
+  shots:
+  - id: 8x
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        fit:
+        - Iran
+        - Oman
+        - United Arab Emirates
+      pins:
+      - name: Strait of Hormuz
+        lat: 26.57
+        lon: 56.25
+        dir: u
+        at: 0.25
+      big:
+        text: 20M
+        sub: barrels a day, 2025
+        at: 0.5
+      src: EIA
+    cam: push-in to the strait, number slams
+    cut: hard
+    sfx: thud
+  - id: 8a
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        lat: 26.5
+        lon: 56.4
+        span: 3.0
+      movers:
+      - icon: tanker
+        pts:
+        - - 26.1
+          - 54.8
+        - - 26.4
+          - 55.5
+        - - 26.55
+          - 56.0
+        - - 26.5
+          - 56.5
+        - - 26.2
+          - 56.9
+        - - 25.7
+          - 57.3
+        n: 6
+        period: 6.0
+        color: gold
+        at: 0.0
+      chips:
+      - text: EVERY DAY, 2025
+        color: gold
+        at: 0.5
+      names: false
+      src: EIA STEO, Dec 2026
+    cam: steady drift alongside a dense file of six tankers streaming out; the stream never stops during the shot
+    cut: hard
+    sfx: whoosh
+    needs:
+    - movers
+    fallback:
+      arrows:
+      - pts:
+        - - 26.1
+          - 54.8
+        - - 26.4
+          - 55.5
+        - - 26.55
+          - 56.0
+        - - 26.5
+          - 56.5
+        - - 26.2
+          - 56.9
+        - - 25.7
+          - 57.3
+        color: gold
+        label: 20M barrels a day, 2025
+        at: 0.2
+        dur: 2.0
+  - id: 8b
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        fit:
+        - Iran
+        - Oman
+        - United Arab Emirates
+      panel:
+        title: Oil through Hormuz
+        big: ~20M
+        caption: barrels a day in 2025, about one fifth of world use
+        bars:
+        - label: Hormuz
+          value: 20
+        - label: Rest of world supply
+          value: 80
+        at: 0.05
+      src: EIA, rounded
+    cam: map pushes in slowly behind the panel; the two bars grow over 2 s (never a static panel)
+    cut: hard
+    sfx: ping
+  - id: 8c
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        lat: 20
+        lon: 60
+        span: 120
+      pins:
+      - name: Strait of Hormuz
+        lat: 26.57
+        lon: 56.25
+        dir: u
+        at: 0.2
+      grid:
+        icon: barrel
+        total: 100
+        hi: 20
+        label: 1 IN 5 BARRELS
+        at: 0.5
+      src: EIA, rounded
+    cam: pull out to the world; a 10x10 barrel grid builds beside the map and twenty of them turn gold
+    cut: hard
+    sfx: ping
+    needs:
+    - grid
+    fallback:
+      arrows:
+      - pts:
+        - - 26.5
+          - 56.3
+        - - 10.0
+          - 75.0
+        - - 5.0
+          - 100.0
+        - - 30.0
+          - 121.0
+        color: gold
+        label: to Asia
+        at: 0.3
+        dur: 2.0
+      - pts:
+        - - 26.5
+          - 56.3
+        - - 12.0
+          - 44.0
+        - - 30.0
+          - 32.5
+        - - 45.0
+          - 10.0
+        color: cyan
+        label: to Europe
+        at: 1.0
+        dur: 2.0
+      chips:
+      - text: 1 IN 5 BARRELS
+        color: gold
+        at: 0.4
+- i: 9
+  text: It was not only oil. More than a fifth of the world's traded liquefied natural gas, mostly from Qatar, left the Gulf through the same channel.
+  shots:
+  - id: 9m
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        fit:
+        - Qatar
+        - - 24.0
+          - 49.5
+        - - 27.0
+          - 53.5
+      fill:
+      - c: Qatar
+        color: teal
+        at: 0.25
+      pins:
+      - name: Ras Laffan
+        lat: 25.9
+        lon: 51.55
+        dir: r
+        at: 0.6
+      chips:
+      - text: QATAR'S GAS
+        color: teal
+        at: 1.0
+      src: EIA
+    cam: push-in on Qatar, pin pings
+    cut: hard
+    sfx: ping
+  - id: 9a
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        fit:
+        - Qatar
+        - Iran
+        - United Arab Emirates
+      fill:
+      - c: Qatar
+        color: teal
+        at: 0.0
+      pins:
+      - name: Ras Laffan
+        lat: 25.9
+        lon: 51.55
+        dir: r
+        at: 0.0
+      movers:
+      - icon: lng
+        pts:
+        - - 25.95
+          - 51.7
+        - - 26.1
+          - 53.0
+        - - 26.3
+          - 54.5
+        - - 26.45
+          - 55.6
+        - - 26.5
+          - 56.4
+        - - 26.0
+          - 57.2
+        n: 3
+        period: 6.0
+        color: white
+        at: 0.1
+      chips:
+      - text: 'LNG: ~20% OF WORLD TRADE'
+        color: teal
+        at: 0.6
+      src: EIA, 2024
+    cam: drift alongside three white LNG carriers from Ras Laffan to the strait; Qatar stays lit
+    cut: hard
+    sfx: whoosh
+    needs:
+    - movers
+    fallback:
+      supply:
+      - pts:
+        - - 25.95
+          - 51.7
+        - - 26.1
+          - 53.0
+        - - 26.3
+          - 54.5
+        - - 26.45
+          - 55.6
+        - - 26.5
+          - 56.4
+        - - 26.0
+          - 57.2
+        label: LNG
+        at: 0.25
+  - id: 9b
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        fit:
+        - Qatar
+        - Iran
+        - United Arab Emirates
+      fill:
+      - c: Qatar
+        color: teal
+        at: 0.0
+      arrows:
+      - pts:
+        - - 25.9
+          - 51.7
+        - - 26.3
+          - 53.5
+        - - 26.5
+          - 55.5
+        - - 26.55
+          - 56.3
+        - - 25.5
+          - 58.5
+        label: Gas exports
+        color: cyan
+        at: 0.2
+      src: EIA
+      pins:
+      - name: Ras Laffan
+        lat: 25.91
+        lon: 51.55
+        dir: l
+        at: 0.05
+    cam: camera follows the arrow head from Qatar out through the strait
+    cut: hard
+    sfx: whoosh
+- i: 10
+  text: So the obvious question. If the door is that narrow, can anyone go around it? Engineers have tried. The answer is a partial yes.
+  chapter: true
+  shots:
+  - id: 10a
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        lat: 25
+        lon: 52
+        span: 40
+      xs:
+      - lat: 26.57
+        lon: 56.25
+        at: 0.05
+      pulse:
+      - lat: 26.57
+        lon: 56.25
+        color: red
+        at: 0.1
+        n: 3
+      chips:
+      - text: A WAY AROUND?
+        color: red
+        at: 0.6
+      src: illustrative
+    cam: wide pull-back so the whole peninsula is in frame; red rings pulse out of the X at the strait
+    cut: dip
+    sfx: riser
+    needs:
+    - pulse
+    fallback:
+      chips:
+      - text: A WAY AROUND?
+        color: red
+        at: 0.6
+      xs:
+      - lat: 26.57
+        lon: 56.25
+        at: 0.4
+  - id: 10b
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        lat: 25.5
+        lon: 56.0
+        span: 7.5
+      xs:
+      - lat: 26.57
+        lon: 56.25
+        at: 0.25
+      chips:
+      - text: GO AROUND IT?
+        color: red
+        at: 0.65
+      src: illustrative
+      arrows:
+      - pts:
+        - - 25.6
+          - 53.2
+        - - 24.4
+          - 54.6
+        - - 23.8
+          - 56.6
+        - - 24.5
+          - 58.2
+        color: gold
+        label: Around?
+        at: 0.5
+        dur: 2.0
+    cam: push-in to the X at the strait while a gold arrow tries to loop around the peninsula overland
+    cut: hard
+    sfx: thud, whoosh
+  - id: 10c
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        fit:
+        - Saudi Arabia
+        - Oman
+        - Iran
+      supply:
+      - pts:
+        - - 26.3
+          - 50.1
+        - - 25.5
+          - 46.0
+        - - 24.1
+          - 38.1
+        label: AROUND?
+        at: 0.05
+      - pts:
+        - - 23.9
+          - 53.7
+        - - 24.6
+          - 55.4
+        - - 25.12
+          - 56.34
+        label: ''
+        at: 0.45
+      chips:
+      - text: A PARTIAL YES
+        color: teal
+        lat: 23.0
+        lon: 46.0
+        at: 1.1
+      src: EIA
+    cam: pull back over Arabia while both dotted routes sketch in
+    cut: hard
+    sfx: ping
+- i: 11
+  text: There are pipelines that carry oil overland to ports outside the Gulf. Saudi Arabia has one that runs east to west, all the way to the Red Sea coast.
+  shots:
+  - id: 11a
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        fit:
+        - Saudi Arabia
+      supply:
+      - pts:
+        - - 26.3
+          - 50.1
+        - - 25.5
+          - 46.0
+        - - 24.1
+          - 38.1
+        label: East-West pipeline
+        at: 1.05
+      pins:
+      - name: Gulf coast
+        lat: 26.3
+        lon: 50.1
+        dir: r
+        at: 0.25
+      - name: Red Sea coast
+        lat: 24.1
+        lon: 38.1
+        dir: l
+        at: 0.65
+      src: EIA
+    cam: pan west with the line as it draws from the Gulf coast to the Red Sea
+    cut: hard
+    sfx: whoosh
+  - id: 11b
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        fit:
+        - Saudi Arabia
+      supply:
+      - pts:
+        - - 26.3
+          - 50.1
+        - - 25.5
+          - 46.0
+        - - 24.1
+          - 38.1
+        label: ''
+        at: 0.05
+      ruler:
+      - a:
+        - 26.3
+        - 50.1
+        b:
+        - 24.1
+        - 38.1
+        label: EAST-WEST ~1,200 KM
+        at: 1.0
+      pins:
+      - name: Yanbu
+        lat: 24.1
+        lon: 38.1
+        dir: l
+        at: 0.05
+      icons:
+      - kind: pump
+        lat: 26.0
+        lon: 48.6
+        at: 0.3
+      - kind: pump
+        lat: 25.6
+        lon: 45.2
+        at: 0.6
+      - kind: pump
+        lat: 25.0
+        lon: 42.0
+        at: 0.9
+      - kind: pump
+        lat: 24.5
+        lon: 39.6
+        at: 1.2
+      src: EIA; Saudi Aramco
+    cam: push along the line as the dotted flow runs toward Yanbu; ruler gives the length, pump icons pop along it
+    cut: hard
+    sfx: ping
+    needs:
+    - icons
+    note: 'icons optional: supply + ruler + pin already carry the shot'
+  - id: 11c
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        lat: 24.1
+        lon: 38.6
+        span: 8
+      supply:
+      - pts:
+        - - 26.3
+          - 50.1
+        - - 25.5
+          - 46.0
+        - - 24.1
+          - 38.1
+        label: East-West pipeline
+        at: 0.65
+      pins:
+      - name: Yanbu
+        lat: 24.09
+        lon: 38.06
+        dir: l
+        at: 0.25
+      chips:
+      - text: OUTSIDE THE GULF
+        color: teal
+        at: 1.25
+      src: EIA
+    cam: pull back to show the whole Red Sea end of the line; Yanbu pins, chip lands
+    cut: hard
+    sfx: ping
+- i: 12
+  text: The Emirates have a shorter line from their oil fields to Fujairah, a port on the Gulf of Oman that is already outside the strait.
+  shots:
+  - id: 12a
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        fit:
+        - United Arab Emirates
+      supply:
+      - pts:
+        - - 23.9
+          - 53.7
+        - - 24.6
+          - 55.4
+        - - 25.12
+          - 56.34
+        label: Habshan-Fujairah line
+        at: 0.65
+      pins:
+      - name: Fujairah
+        lat: 25.12
+        lon: 56.34
+        dir: r
+        at: 0.25
+      src: EIA
+      fill:
+      - c: United Arab Emirates
+        color: gold
+        at: 0.2
+    cam: push toward Fujairah as the Emirates light up and the line draws to it
+    cut: hard
+    sfx: ping
+  - id: 12b
+    dur: rest
+    kind: map
+    scene:
+      view:
+        lat: 25.3
+        lon: 56.6
+        span: 3.0
+      pins:
+      - name: Fujairah
+        lat: 25.12
+        lon: 56.34
+        dir: l
+        at: 0.0
+      movers:
+      - icon: tanker
+        pts:
+        - - 25.12
+          - 56.42
+        - - 25.0
+          - 56.9
+        - - 24.8
+          - 57.5
+        - - 24.6
+          - 58.2
+        n: 2
+        period: 5.0
+        color: gold
+        at: 0.2
+        loop: false
+      chips:
+      - text: OUTSIDE THE STRAIT
+        color: gold
+        at: 0.5
+      src: EIA
+    cam: pull back from Fujairah as two tankers leave straight into the Gulf of Oman, never touching the strait
+    cut: hard
+    sfx: whoosh
+    needs:
+    - movers
+    fallback:
+      arrows:
+      - pts:
+        - - 25.12
+          - 56.42
+        - - 25.0
+          - 56.9
+        - - 24.8
+          - 57.5
+        - - 24.6
+          - 58.2
+        color: gold
+        label: no strait needed
+        at: 0.3
+        dur: 1.8
+- i: 13
+  text: But these pipelines can carry only part of the volume. Their spare capacity is a fraction of what the tankers moved through the strait in a normal
+    year.
+  shots:
+  - id: 13a
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        fit:
+        - Iran
+        - Oman
+        - United Arab Emirates
+      panel:
+        title: Bypass capacity
+        big: A PART
+        caption: pipeline capacity vs strait flow, rounded
+        bars:
+        - label: Strait volume
+          value: 20
+        - label: Pipelines (nameplate)
+          value: 8
+        at: 0.4
+      src: EIA, approximate
+    cam: map pushes in slowly behind the panel; bars grow (20 then 8) during the shot. Fact - EIA lists ~7 mb/d East-West + ~1.5 mb/d Habshan-Fujairah nameplate,
+      much of it already in use, so spare room is smaller still.
+    cut: hard
+    sfx: ping
+  - id: 13b
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        fit:
+        - Saudi Arabia
+        - Oman
+        - Iran
+      movers:
+      - icon: tanker
+        pts:
+        - - 26.1
+          - 54.8
+        - - 26.4
+          - 55.5
+        - - 26.55
+          - 56.0
+        - - 26.5
+          - 56.5
+        - - 26.2
+          - 56.9
+        - - 25.7
+          - 57.3
+        n: 5
+        period: 5.0
+        color: gold
+        at: 0.0
+      supply:
+      - pts:
+        - - 26.3
+          - 50.1
+        - - 25.5
+          - 46.0
+        - - 24.1
+          - 38.1
+        label: ''
+        at: 0.25
+      - pts:
+        - - 23.9
+          - 53.7
+        - - 24.6
+          - 55.4
+        - - 25.12
+          - 56.34
+        label: ''
+        at: 0.85
+      chips:
+      - text: TANKERS MOVED MOST
+        color: gold
+        at: 0.5
+      src: EIA, approximate
+    cam: 'drift across the peninsula: five tankers pour through the strait while two thin pipelines trickle - the proportion is the point'
+    cut: hard
+    sfx: ping
+    needs:
+    - movers
+    fallback:
+      arrows:
+      - pts:
+        - - 26.1
+          - 54.8
+        - - 26.4
+          - 55.5
+        - - 26.55
+          - 56.0
+        - - 26.5
+          - 56.5
+        - - 26.2
+          - 56.9
+        - - 25.7
+          - 57.3
+        color: gold
+        label: most
+        at: 0.2
+        dur: 1.5
+  - id: 13c
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        lat: 26.5
+        lon: 56.4
+        span: 2.4
+      arrows:
+      - pts:
+        - - 26.8
+          - 57.0
+        - - 26.68
+          - 56.3
+        - - 26.5
+          - 55.6
+        label: ''
+        color: cyan
+        at: 0.05
+      - pts:
+        - - 26.3
+          - 55.6
+        - - 26.5
+          - 56.3
+        - - 26.62
+          - 57.0
+        label: ''
+        color: gold
+        at: 0.5
+      chips:
+      - text: THE REST BY SEA
+        color: gold
+        at: 1.1
+      names: false
+      src: EIA
+    cam: pull back slowly as the two arrows keep flowing
+    cut: hard
+    sfx: whoosh
+- i: 14
+  text: Third, the consequences. Because so much flows through one place, any serious disruption, even a short one, makes energy buyers nervous at once.
+  chapter: true
+  shots:
+  - id: 14a
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        lat: 26.5
+        lon: 56.4
+        span: 2.6
+      movers:
+      - icon: tanker
+        pts:
+        - - 26.1
+          - 54.8
+        - - 26.4
+          - 55.5
+        - - 26.55
+          - 56.0
+        - - 26.5
+          - 56.5
+        - - 26.2
+          - 56.9
+        - - 25.7
+          - 57.3
+        n: 4
+        period: 6.0
+        color: gold
+        at: 0.0
+        halt: 1.4
+      xs:
+      - lat: 26.57
+        lon: 56.25
+        at: 1.4
+      pulse:
+      - lat: 26.57
+        lon: 56.25
+        color: red
+        at: 1.4
+        n: 3
+      chips:
+      - text: DISRUPTION
+        color: red
+        at: 1.8
+      names: false
+      src: illustrative
+    cam: tankers are flowing; at 1.4 s they stop dead, the X lands and red rings pulse - the moment buyers get nervous
+    cut: flash
+    sfx: thud
+    needs:
+    - movers
+    - pulse
+    fallback:
+      front:
+      - pts:
+        - - 26.45
+          - 56.1
+        - - 26.7
+          - 56.5
+        label: BLOCKED
+        at: 1.0
+      xs:
+      - lat: 26.57
+        lon: 56.25
+        at: 1.0
+      chips:
+      - text: DISRUPTION
+        color: red
+        at: 1.4
+  - id: 14b
+    dur: 3.5
+    kind: map
+    scene:
+      view:
+        fit:
+        - Iran
+        - Oman
+        - United Arab Emirates
+      chips:
+      - text: PRICE SENSITIVE
+        color: red
+        at: 0.65
+      xs:
+      - lat: 26.57
+        lon: 56.25
+        at: 0.25
+      src: illustrative
+      pulse:
+      - lat: 26.57
+        lon: 56.25
+        color: red
+        at: 0.4
+        n: 2
+    cam: hard push-in to the strait with a flash; red X pulses twice, chip lands
+    cut: flash
+    sfx: thud
+    needs:
+    - pulse
+    fallback:
+      xs:
+      - lat: 26.57
+        lon: 56.25
+        at: 0.3
+  - id: 14c
+    dur: rest
+    kind: map
+    scene:
+      view:
+        lat: 30
+        lon: 70
+        span: 270
+      pins:
+      - name: Tokyo
+        lat: 35.7
+        lon: 139.7
+        dir: l
+        at: 0.3
+      - name: Shanghai
+        lat: 31.2
+        lon: 121.5
+        dir: l
+        at: 0.7
+      - name: Mumbai
+        lat: 19.1
+        lon: 72.9
+        dir: r
+        at: 1.1
+      - name: Rotterdam
+        lat: 51.9
+        lon: 4.5
+        dir: r
+        at: 1.5000000000000002
+      chart:
+        title: Oil price, illustrative
+        kind: line
+        series:
+        - - 0
+          - 0.5
+        - - 0.3
+          - 0.52
+        - - 0.5
+          - 0.5
+        - - 0.55
+          - 0.85
+        - - 0.7
+          - 0.8
+        - - 1.0
+          - 0.75
+        marks:
+        - x: 0.55
+          label: INCIDENT
+        at: 0.6
+        dur: 2.4
+      chips:
+      - text: ENERGY BUYERS
+        color: red
+        at: 0.3
+      src: illustrative
+    cam: 'pull out to the buyers'' world: importer pins ping in and an illustrative price line jumps at the incident mark'
+    cam_from:
+      lat: 27
+      lon: 72
+      span: 250
+    cut: hard
+    sfx: ping
+    needs:
+    - chart
+    fallback:
+      chips:
+      - text: ENERGY BUYERS
+        color: red
+        at: 0.3
+      - text: NERVOUS
+        color: red
+        at: 1.2
+        lat: 31.2
+        lon: 121.5
+- i: 15
+  text: Markets react to threats and incidents before any ship is actually stopped, because traders price in risk. That is why news from this strait moves
+    prices far away.
+  shots:
+  - id: 15b
+    dur: 4.0
+    kind: map
+    scene:
+      timeline:
+      - label: Incident
+        at: 0.1
+      - label: Headlines
+        at: 0.35
+      - label: Prices move
+        at: 0.65
+      view:
+        fit:
+        - Iran
+        - Oman
+        - United Arab Emirates
+      names: false
+      timeline_large: true
+    cam: map drifts; the three timeline events land 0.8 s apart across the centre of the frame (large, 44 px labels)
+    cut: hard
+    sfx: ping x3
+  - id: 15a
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        fit:
+        - Egypt
+        - Iran
+        - India
+      chart:
+        title: Price reacts before any ship stops
+        kind: line
+        series:
+        - - 0
+          - 0.45
+        - - 0.25
+          - 0.47
+        - - 0.35
+          - 0.8
+        - - 0.6
+          - 0.78
+        - - 1.0
+          - 0.7
+        marks:
+        - x: 0.25
+          label: HEADLINE
+        - x: 0.6
+          label: NO SHIP STOPPED
+        at: 0.3
+        dur: 2.6
+      chips:
+      - text: MARKETS REACT FIRST
+        color: gold
+        at: 0.3
+        lat: 19.5
+        lon: 44.0
+      src: illustrative
+    cam: push in slowly while the line builds left to right and spikes at HEADLINE long before the NO SHIP STOPPED mark
+    cut: hard
+    sfx: ping
+    needs:
+    - chart
+    fallback:
+      big:
+        text: RISK PRICED IN
+        sub: before any ship is stopped
+        at: 0.8
+      pins:
+      - name: Strait of Hormuz
+        lat: 26.57
+        lon: 56.25
+        dir: u
+        at: 0.3
+  - id: 15x
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        fit:
+        - Egypt
+        - Iran
+        - India
+      pins:
+      - name: Strait of Hormuz
+        lat: 26.57
+        lon: 56.25
+        dir: u
+        at: 0.25
+      chips:
+      - text: RISK PRICED IN
+        color: red
+        at: 0.65
+      pulse:
+      - lat: 26.57
+        lon: 56.25
+        color: gold
+        at: 0.6
+        n: 3
+    cam: pull back from the strait to the wider region
+    cut: hard
+    sfx: ping
+    needs:
+    - pulse
+    fallback:
+      pins:
+      - name: Strait of Hormuz
+        lat: 26.57
+        lon: 56.25
+        dir: u
+        at: 0.3
+  - id: 15c
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        lat: 25
+        lon: 60
+        span: 150
+      pins:
+      - name: New Delhi
+        lat: 28.6
+        lon: 77.2
+        dir: r
+        at: 0.8
+      - name: Tokyo
+        lat: 35.7
+        lon: 139.7
+        dir: r
+        at: 1.1
+      - name: Rotterdam
+        lat: 51.9
+        lon: 4.5
+        dir: l
+        at: 1.4
+      - name: New York
+        lat: 40.7
+        lon: -74.0
+        dir: l
+        at: 1.7
+      arrows:
+      - pts:
+        - - 26.5
+          - 56.3
+        - - 28.6
+          - 77.2
+        color: gold
+        label: ''
+        at: 0.3
+        dur: 1.0
+      - pts:
+        - - 26.5
+          - 56.3
+        - - 20.0
+          - 100.0
+        - - 35.7
+          - 139.7
+        color: gold
+        label: ''
+        at: 0.5
+        dur: 1.4
+      - pts:
+        - - 26.5
+          - 56.3
+        - - 35.0
+          - 30.0
+        - - 51.9
+          - 4.5
+        color: gold
+        label: ''
+        at: 0.7
+        dur: 1.4
+      - pts:
+        - - 26.5
+          - 56.3
+        - - 45.0
+          - -20.0
+        - - 40.7
+          - -74.0
+        color: gold
+        label: ''
+        at: 0.9
+        dur: 1.8
+      chips:
+      - text: PRICES FAR AWAY
+        color: gold
+        at: 0.4
+      src: illustrative
+    cam: 'fly out from the region to the whole hemisphere (cam_from): four gold arrows race from the strait to pumps on four continents'
+    cut: hard
+    sfx: whoosh
+    cam_from:
+      lat: 22
+      lon: 60
+      span: 70
+    needs:
+    - cam_from
+- i: 16
+  text: Shipping companies and insurers watch it too. When risk in a region rises, the cost of insuring a ship rises with it.
+  shots:
+  - id: 16x
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        lat: 26.5
+        lon: 56.4
+        span: 3.0
+      arrows:
+      - pts:
+        - - 26.8
+          - 57.0
+        - - 26.68
+          - 56.3
+        - - 26.5
+          - 55.6
+        label: ''
+        color: cyan
+        at: 0.05
+      - pts:
+        - - 26.3
+          - 55.6
+        - - 26.5
+          - 56.3
+        - - 26.62
+          - 57.0
+        label: ''
+        color: gold
+        at: 0.5
+      chips:
+      - text: SHIPPERS WATCH
+        color: gold
+        at: 1.1
+      - text: INSURERS WATCH
+        color: teal
+        at: 1.7
+      names: false
+    cam: slow drift, chips pop one after the other
+    cut: hard
+    sfx: ping
+  - id: 16a
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        lat: 26.5
+        lon: 56.4
+        span: 3.0
+      movers:
+      - icon: tanker
+        pts:
+        - - 26.1
+          - 54.8
+        - - 26.4
+          - 55.5
+        - - 26.55
+          - 56.0
+        - - 26.5
+          - 56.5
+        - - 26.2
+          - 56.9
+        - - 25.7
+          - 57.3
+        n: 3
+        period: 7.0
+        color: gold
+        at: 0.0
+      front:
+      - pts:
+        - - 26.62
+          - 56.2
+        - - 26.72
+          - 56.6
+        label: IN
+        at: 0.0
+        style: lane
+        color: cyan
+      - pts:
+        - - 26.48
+          - 56.2
+        - - 26.58
+          - 56.6
+        label: OUT
+        at: 0.0
+        style: lane
+        color: gold
+      panel:
+        title: Ship insurance
+        big: RISES
+        caption: war-risk premiums move with regional risk; bars illustrative
+        at: 0.4
+        bars:
+        - label: Calm
+          value: 1
+        - label: Tension
+          value: 4
+      names: false
+      src: illustrative
+    cam: push in slightly as the insurance panel slides in beside the still-moving tankers
+    cut: hard
+    sfx: ping
+    needs:
+    - movers
+    - chart
+    fallback:
+      front:
+      - pts:
+        - - 26.62
+          - 56.2
+        - - 26.72
+          - 56.6
+        label: IN
+        at: 0.0
+        style: lane
+        color: cyan
+      - pts:
+        - - 26.48
+          - 56.2
+        - - 26.58
+          - 56.6
+        label: OUT
+        at: 0.0
+        style: lane
+        color: gold
+      arrows:
+      - pts:
+        - - 26.1
+          - 54.8
+        - - 26.4
+          - 55.5
+        - - 26.55
+          - 56.0
+        - - 26.5
+          - 56.5
+        - - 26.2
+          - 56.9
+        - - 25.7
+          - 57.3
+        color: gold
+        label: ''
+        at: 0.2
+        dur: 1.6
+      panel:
+        title: Ship insurance
+        big: RISES
+        caption: war-risk premiums move with regional risk; bars illustrative
+        at: 0.4
+        bars:
+        - label: Calm
+          value: 1
+        - label: Tension
+          value: 4
+    note: 'chart (P1): replace the panel with an illustrative bar pair CALM vs TENSION; fallback without movers = lanes + arrows + panel'
+  - id: 16y
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        fit:
+        - Iran
+        - Oman
+        - United Arab Emirates
+      xs:
+      - lat: 26.57
+        lon: 56.25
+        at: 0.25
+      chips:
+      - text: INSURANCE COSTS RISE
+        color: red
+        lat: 25.2
+        lon: 57.5
+        at: 0.65
+      src: illustrative
+      pulse:
+      - lat: 26.57
+        lon: 56.25
+        color: red
+        at: 0.4
+        n: 2
+    cam: pull back from the strait as red rings pulse out of the X; chip lands
+    cut: hard
+    sfx: thud
+    needs:
+    - pulse
+    fallback:
+      xs:
+      - lat: 26.57
+        lon: 56.25
+        at: 0.3
+- i: 17
+  text: Importers far from here, in Asia especially, depend heavily on these shipments. So the strait matters most to countries that never border it.
+  shots:
+  - id: 17b
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        fit:
+        - India
+        - China
+        - Japan
+        - South Korea
+        - Iran
+      fill:
+      - c: China
+        color: gold
+        at: 0.3
+      - c: India
+        color: gold
+        at: 0.6
+      - c: Japan
+        color: gold
+        at: 0.9
+      - c: South Korea
+        color: gold
+        at: 1.1
+      chips:
+      - text: 84% WENT TO ASIA, 2024
+        color: gold
+        at: 1.5
+      src: EIA, 2024
+    cam: slow push toward East Asia as the four biggest buyers light up gold one after another
+    cut: hard
+    sfx: ping
+  - id: 17a
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        fit:
+        - India
+        - China
+        - Japan
+        - South Korea
+        - Iran
+      arrows:
+      - pts:
+        - - 26.5
+          - 56.3
+        - - 22.0
+          - 62.0
+        - - 18.0
+          - 70.0
+        - - 15.0
+          - 80.0
+        - - 20.0
+          - 110.0
+        - - 33.0
+          - 130.0
+        label: to Asia
+        color: gold
+        at: 0.25
+      names: true
+      src: EIA
+      fill:
+      - c: China
+        color: gold
+        at: 0.0
+      - c: India
+        color: gold
+        at: 0.0
+      - c: Japan
+        color: gold
+        at: 0.0
+      - c: South Korea
+        color: gold
+        at: 0.0
+    cam: zoom out from the strait and follow the arrow head east to India, China, Japan
+    cut: hard
+    sfx: whoosh
+  - id: 17c
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        fit:
+        - India
+        - China
+        - Japan
+        - South Korea
+        - Iran
+      movers:
+      - icon: tanker
+        pts:
+        - - 26.5
+          - 56.3
+        - - 22.0
+          - 62.0
+        - - 15.0
+          - 72.0
+        - - 8.0
+          - 80.0
+        - - 5.0
+          - 95.0
+        - - 10.0
+          - 108.0
+        - - 22.0
+          - 118.0
+        - - 31.0
+          - 128.0
+        - - 35.0
+          - 139.0
+        n: 4
+        period: 8.0
+        color: gold
+        at: 0.0
+      pins:
+      - name: Mumbai
+        lat: 19.1
+        lon: 72.9
+        dir: r
+        at: 0.6
+      - name: Shanghai
+        lat: 31.2
+        lon: 121.5
+        dir: r
+        at: 1.0
+      - name: Busan
+        lat: 35.1
+        lon: 129.0
+        dir: r
+        at: 1.4
+      - name: Tokyo
+        lat: 35.7
+        lon: 139.7
+        dir: r
+        at: 1.8000000000000003
+      chips:
+      - text: NEVER BORDER IT
+        color: teal
+        at: 0.4
+      src: EIA, 2024
+    cam: track east along the tanker route; four port pins ping as the tankers pass
+    cut: hard
+    sfx: whoosh
+    needs:
+    - movers
+    fallback:
+      arrows:
+      - pts:
+        - - 26.5
+          - 56.3
+        - - 22.0
+          - 62.0
+        - - 15.0
+          - 72.0
+        - - 8.0
+          - 80.0
+        - - 5.0
+          - 95.0
+        - - 10.0
+          - 108.0
+        - - 22.0
+          - 118.0
+        - - 31.0
+          - 128.0
+        - - 35.0
+          - 139.0
+        color: gold
+        label: to Asia
+        at: 0.3
+        dur: 2.4
+- i: 18
+  text: One caution. Maps like this can make the strait look permanently on the edge. For decades ships passed every day, and most days nothing dramatic
+    happened. Then came twenty twenty-six. By spring, official American estimates put the flow near five million barrels a day, a quarter of normal, and
+    by autumn it had only partly recovered.
+  shots:
+  - id: 18m
+    dur: 3.4
+    kind: map
+    scene:
+      view:
+        fit:
+        - Iran
+        - Oman
+        - United Arab Emirates
+      xs:
+      - lat: 26.57
+        lon: 56.25
+        at: 0.25
+      chips:
+      - text: ALWAYS ON EDGE?
+        color: red
+        at: 0.65
+      src: illustrative
+    cam: push-in, X pulses
+    cut: hard
+    sfx: ping
+  - id: 18a
+    dur: 3.0
+    kind: map
+    scene:
+      view:
+        lat: 26.5
+        lon: 56.4
+        span: 3.0
+      timeline:
+      - label: 1980s
+        at: 0.2
+      - label: 1990s
+        at: 0.7
+      - label: 2000s
+        at: 1.2
+      - label: 2010s
+        at: 1.7
+      - label: 2020s
+        at: 2.2
+      movers:
+      - icon: tanker
+        pts:
+        - - 26.1
+          - 54.8
+        - - 26.4
+          - 55.5
+        - - 26.55
+          - 56.0
+        - - 26.5
+          - 56.5
+        - - 26.2
+          - 56.9
+        - - 25.7
+          - 57.3
+        n: 3
+        period: 7.0
+        color: gold
+        at: 0.0
+      - icon: tanker
+        pts:
+        - - 25.8
+          - 57.3
+        - - 26.3
+          - 56.9
+        - - 26.65
+          - 56.5
+        - - 26.7
+          - 56.1
+        - - 26.5
+          - 55.5
+        - - 26.2
+          - 54.8
+        n: 3
+        period: 7.0
+        color: cyan
+        at: 0.0
+      names: false
+      src: EIA
+    cam: steady drift; decades tick across the top while the two-way stream never changes
+    cut: hard
+    sfx: ping
+    needs:
+    - movers
+    fallback:
+      arrows:
+      - pts:
+        - - 26.1
+          - 54.8
+        - - 26.4
+          - 55.5
+        - - 26.55
+          - 56.0
+        - - 26.5
+          - 56.5
+        - - 26.2
+          - 56.9
+        - - 25.7
+          - 57.3
+        color: gold
+        label: ''
+        at: 0.2
+        dur: 1.2
+      - pts:
+        - - 25.8
+          - 57.3
+        - - 26.3
+          - 56.9
+        - - 26.65
+          - 56.5
+        - - 26.7
+          - 56.1
+        - - 26.5
+          - 55.5
+        - - 26.2
+          - 54.8
+        color: cyan
+        label: ''
+        at: 0.6
+        dur: 1.2
+  - id: 18n
+    dur: 3.0
+    kind: map
+    scene:
+      view:
+        lat: 26.5
+        lon: 56.4
+        span: 2.6
+      arrows:
+      - pts:
+        - - 26.8
+          - 57.0
+        - - 26.68
+          - 56.3
+        - - 26.5
+          - 55.6
+        label: ''
+        color: cyan
+        at: 0.05
+      - pts:
+        - - 26.3
+          - 55.6
+        - - 26.5
+          - 56.3
+        - - 26.62
+          - 57.0
+        label: ''
+        color: gold
+        at: 0.5
+      chips:
+      - text: SHIPS PASSED DAILY
+        color: teal
+        at: 1.1
+      names: false
+    cam: calm pull-back, arrows flow
+    cut: hard
+    sfx: whoosh
+  - id: 18b
+    dur: 3.0
+    kind: map
+    scene:
+      view:
+        lat: 26.55
+        lon: 56.45
+        span: 2.0
+      front:
+      - pts:
+        - - 26.62
+          - 56.2
+        - - 26.72
+          - 56.6
+        label: IN
+        at: 0.0
+        style: lane
+        color: cyan
+      - pts:
+        - - 26.48
+          - 56.2
+        - - 26.58
+          - 56.6
+        label: OUT
+        at: 0.0
+        style: lane
+        color: gold
+      movers:
+      - icon: tanker
+        pts:
+        - - 26.1
+          - 54.8
+        - - 26.4
+          - 55.5
+        - - 26.55
+          - 56.0
+        - - 26.5
+          - 56.5
+        - - 26.2
+          - 56.9
+        - - 25.7
+          - 57.3
+        n: 3
+        period: 7.0
+        color: gold
+        at: 0.0
+      - icon: tanker
+        pts:
+        - - 25.8
+          - 57.3
+        - - 26.3
+          - 56.9
+        - - 26.65
+          - 56.5
+        - - 26.7
+          - 56.1
+        - - 26.5
+          - 55.5
+        - - 26.2
+          - 54.8
+        n: 3
+        period: 7.0
+        color: cyan
+        at: 0.0
+      chips:
+      - text: ROUTINE
+        color: gold
+        at: 0.3
+      names: false
+      src: IMO
+    cam: push a touch closer; same calm traffic, nothing happens - that is the point
+    cut: hard
+    sfx: ping
+    needs:
+    - movers
+    fallback:
+      arrows:
+      - pts:
+        - - 26.1
+          - 54.8
+        - - 26.4
+          - 55.5
+        - - 26.55
+          - 56.0
+        - - 26.5
+          - 56.5
+        - - 26.2
+          - 56.9
+        - - 25.7
+          - 57.3
+        color: gold
+        label: ''
+        at: 0.2
+        dur: 1.2
+  - id: 18x
+    dur: 3.0
+    kind: map
+    scene:
+      view:
+        lat: 26.5
+        lon: 56.4
+        span: 4.0
+      xs:
+      - lat: 26.57
+        lon: 56.25
+        at: 0.25
+      big:
+        text: '2026'
+        sub: the flow drops
+        at: 0.5
+      names: false
+      src: EIA STEO, Dec 2026
+    cam: pull back from the strait, number slams
+    cut: hard
+    sfx: thud
+  - id: 18c
+    dur: 5.0
+    kind: map
+    scene:
+      view:
+        lat: 26.5
+        lon: 56.4
+        span: 2.6
+      panel:
+        title: Oil through Hormuz
+        big: 21 > 5
+        caption: million barrels a day, EIA estimates
+        bars:
+        - label: Late 2025
+          value: 21.6
+        - label: Spring 2026
+          value: 5.1
+        at: 0.4
+      names: false
+      src: EIA STEO, Dec 2026
+      movers:
+      - icon: tanker
+        pts:
+        - - 26.1
+          - 54.8
+        - - 26.4
+          - 55.5
+        - - 26.55
+          - 56.0
+        - - 26.5
+          - 56.5
+        - - 26.2
+          - 56.9
+        - - 25.7
+          - 57.3
+        n: 4
+        period: 6.0
+        color: gold
+        at: 0.0
+        halt: 2.2
+    cam: slow drift; the two bars grow one after the other while the tanker stream behind the panel thins and stops at 2.2 s
+    cut: hard
+    sfx: ping
+    needs:
+    - movers
+    fallback:
+      arrows:
+      - pts:
+        - - 26.1
+          - 54.8
+        - - 26.4
+          - 55.5
+        - - 26.55
+          - 56.0
+        - - 26.5
+          - 56.5
+        - - 26.2
+          - 56.9
+        - - 25.7
+          - 57.3
+        color: gold
+        label: ''
+        at: 0.2
+        dur: 1.6
+  - id: 18d
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        lat: 26.5
+        lon: 56.4
+        span: 4.0
+      chart:
+        title: Million barrels a day
+        kind: line
+        series:
+        - - 0
+          - 1.0
+        - - 0.2
+          - 0.95
+        - - 0.45
+          - 0.24
+        - - 0.7
+          - 0.3
+        - - 1.0
+          - 0.42
+        marks:
+        - x: 0.0
+          label: 'LATE 2025: 21.6'
+        - x: 0.45
+          label: 'SPRING 2026: 5.1'
+        - x: 1.0
+          label: 'AUTUMN 2026: 9.1'
+        at: 0.3
+        dur: 2.6
+        real: true
+      names: false
+      src: EIA STEO, Dec 2026
+    cam: 'push-in as the line falls off a cliff and climbs part of the way back: 21.6 -> 5.1 -> 9.1'
+    cut: hard
+    sfx: ping
+    needs:
+    - chart
+    fallback:
+      panel:
+        title: Autumn 2026
+        big: '9'
+        caption: million barrels a day, partly recovered
+        bars:
+        - label: Late 2025
+          value: 21.6
+        - label: Spring 2026
+          value: 5.1
+        - label: Autumn 2026
+          value: 9.1
+        at: 0.4
+      pins:
+      - name: Strait of Hormuz
+        lat: 26.57
+        lon: 56.25
+        dir: u
+        at: 0.2
+- i: 19
+  text: The real lesson is about concentration. When one narrow place carries so much, the whole system has little room for surprise.
+  shots:
+  - id: 19a
+    dur: 5.0
+    kind: map
+    scene:
+      view:
+        fit:
+        - Iran
+        - Oman
+        - United Arab Emirates
+      chips:
+      - text: NARROW PASSAGE
+        color: gold
+        lat: 27.5
+        lon: 57.3
+        at: 0.65
+      - text: HUGE VOLUME
+        color: teal
+        lat: 25.0
+        lon: 53.0
+        at: 1.25
+      - text: FEW ALTERNATIVES
+        color: red
+        lat: 23.5
+        lon: 58.0
+        at: 1.85
+      xs:
+      - lat: 26.57
+        lon: 56.25
+        at: 0.25
+      src: Natural Earth
+      pulse:
+      - lat: 26.57
+        lon: 56.25
+        color: gold
+        at: 0.5
+        n: 2
+    cam: slow zoom out; chips pop 1 s apart along the route (replaces the old word-only "The pattern" card)
+    cut: hard
+    sfx: ping x3
+    needs:
+    - pulse
+    fallback:
+      xs:
+      - lat: 26.57
+        lon: 56.25
+        at: 0.3
+  - id: 19b
+    dur: rest
+    kind: map
+    scene:
+      view:
+        lat: 27.2
+        lon: 51.8
+        span: 13
+      movers:
+      - icon: tanker
+        pts:
+        - - 26.64
+          - 50.16
+        - - 26.52
+          - 53.17999999999999
+        - - 26.4
+          - 55.6
+        - - 26.55
+          - 56.3
+        n: 2
+        period: 4.5
+        color: gold
+        at: 0.1
+      - icon: tanker
+        pts:
+        - - 29.07
+          - 48.17
+        - - 27.735
+          - 52.185
+        - - 26.4
+          - 55.6
+        - - 26.55
+          - 56.3
+        n: 2
+        period: 4.5
+        color: gold
+        at: 0.30000000000000004
+      - icon: tanker
+        pts:
+        - - 29.68
+          - 48.8
+        - - 28.04
+          - 52.5
+        - - 26.4
+          - 55.6
+        - - 26.55
+          - 56.3
+        n: 2
+        period: 4.5
+        color: gold
+        at: 0.5
+      - icon: tanker
+        pts:
+        - - 25.9
+          - 51.55
+        - - 26.15
+          - 53.875
+        - - 26.4
+          - 55.6
+        - - 26.55
+          - 56.3
+        n: 2
+        period: 4.5
+        color: gold
+        at: 0.7000000000000001
+      - icon: tanker
+        pts:
+        - - 24.17
+          - 52.6
+        - - 25.285
+          - 54.4
+        - - 26.4
+          - 55.6
+        - - 26.55
+          - 56.3
+        n: 2
+        period: 4.5
+        color: gold
+        at: 0.9
+      pulse:
+      - lat: 26.57
+        lon: 56.25
+        color: gold
+        at: 1.0
+        n: 2
+      chips:
+      - text: ONE GATE
+        color: gold
+        at: 1.0
+        lat: 26.57
+        lon: 56.25
+      src: EIA
+    cam: push in over the Gulf toward the gate as ten tankers from five ports funnel into it; gold rings pulse there
+    cut: hard
+    sfx: thud
+    needs:
+    - movers
+    - pulse
+    fallback:
+      supply:
+      - pts:
+        - - 26.64
+          - 50.16
+        - - 26.52
+          - 53.17999999999999
+        - - 26.4
+          - 55.6
+        - - 26.55
+          - 56.3
+        label: ''
+        at: 0.25
+      - pts:
+        - - 29.07
+          - 48.17
+        - - 27.735
+          - 52.185
+        - - 26.4
+          - 55.6
+        - - 26.55
+          - 56.3
+        label: ''
+        at: 0.85
+      - pts:
+        - - 29.68
+          - 48.8
+        - - 28.04
+          - 52.5
+        - - 26.4
+          - 55.6
+        - - 26.55
+          - 56.3
+        label: ''
+        at: 1.45
+      - pts:
+        - - 25.9
+          - 51.55
+        - - 26.15
+          - 53.875
+        - - 26.4
+          - 55.6
+        - - 26.55
+          - 56.3
+        label: ''
+        at: 2.05
+      - pts:
+        - - 24.17
+          - 52.6
+        - - 25.285
+          - 54.4
+        - - 26.4
+          - 55.6
+        - - 26.55
+          - 56.3
+        label: ''
+        at: 2.65
+      chips:
+      - text: ONE GATE
+        color: gold
+        at: 1.0
+        lat: 26.57
+        lon: 56.25
+      pins:
+      - name: Ras Tanura
+        lat: 26.64
+        lon: 50.16
+        dir: r
+        at: 0.2
+      - name: Mina al-Ahmadi
+        lat: 29.07
+        lon: 48.17
+        dir: l
+        at: 0.35
+      - name: Ras Laffan
+        lat: 25.9
+        lon: 51.55
+        dir: d
+        at: 0.5
+      - name: Ruwais
+        lat: 24.17
+        lon: 52.6
+        dir: r
+        at: 0.6499999999999999
+- i: 20
+  text: So let us recap. A strait about thirty-three kilometres wide, two lanes of about three kilometres each, around twenty million barrels a day in a
+    normal year, and only partial bypasses.
+  shots:
+  - id: 20a
+    dur: 3.0
+    kind: map
+    scene:
+      view:
+        lat: 26.4
+        lon: 56.4
+        span: 2.4
+      ruler:
+      - a:
+        - 26.35
+        - 56.45
+        b:
+        - 26.62
+        - 56.95
+        label: ~33 KM
+        at: 0.25
+      names: false
+      src: EIA
+      fill:
+      - c: Iran
+        color: grey
+        at: 0.0
+      - c: Oman
+        color: teal
+        at: 0.0
+    cam: quick pull-back; ruler draws in 1 s over the lit shores
+    cut: hard
+    sfx: ping
+  - id: 20b
+    dur: 3.0
+    kind: map
+    scene:
+      view:
+        lat: 26.5
+        lon: 56.5
+        span: 1.8
+      front:
+      - pts:
+        - - 26.62
+          - 56.2
+        - - 26.72
+          - 56.6
+        label: 3 KM
+        at: 0.25
+        style: lane
+        color: gold
+      - pts:
+        - - 26.48
+          - 56.2
+        - - 26.58
+          - 56.6
+        label: 3 KM
+        at: 0.95
+        style: lane
+        color: gold
+      names: false
+      src: IMO
+      movers:
+      - icon: dot
+        pts:
+        - - 25.8
+          - 57.3
+        - - 26.3
+          - 56.9
+        - - 26.65
+          - 56.5
+        - - 26.7
+          - 56.1
+        - - 26.5
+          - 55.5
+        - - 26.2
+          - 54.8
+        n: 2
+        period: 6.0
+        color: cyan
+        at: 0.0
+      - icon: dot
+        pts:
+        - - 26.1
+          - 54.8
+        - - 26.4
+          - 55.5
+        - - 26.55
+          - 56.0
+        - - 26.5
+          - 56.5
+        - - 26.2
+          - 56.9
+        - - 25.7
+          - 57.3
+        n: 2
+        period: 6.0
+        color: gold
+        at: 0.0
+    cam: lateral drift; lanes draw with traffic dots already moving
+    cut: hard
+    sfx: ping
+    needs:
+    - movers
+    fallback:
+      arrows:
+      - pts:
+        - - 25.8
+          - 57.3
+        - - 26.3
+          - 56.9
+        - - 26.65
+          - 56.5
+        - - 26.7
+          - 56.1
+        - - 26.5
+          - 55.5
+        - - 26.2
+          - 54.8
+        color: cyan
+        label: ''
+        at: 0.2
+        dur: 1.2
+      - pts:
+        - - 26.1
+          - 54.8
+        - - 26.4
+          - 55.5
+        - - 26.55
+          - 56.0
+        - - 26.5
+          - 56.5
+        - - 26.2
+          - 56.9
+        - - 25.7
+          - 57.3
+        color: gold
+        label: ''
+        at: 0.5
+        dur: 1.2
+  - id: 20c
+    dur: 3.0
+    kind: map
+    scene:
+      view:
+        lat: 26.5
+        lon: 56.4
+        span: 2.6
+      movers:
+      - icon: tanker
+        pts:
+        - - 26.1
+          - 54.8
+        - - 26.4
+          - 55.5
+        - - 26.55
+          - 56.0
+        - - 26.5
+          - 56.5
+        - - 26.2
+          - 56.9
+        - - 25.7
+          - 57.3
+        n: 4
+        period: 6.0
+        color: gold
+        at: 0.0
+      big:
+        text: ~20M
+        sub: barrels a day in a normal year
+        at: 0.4
+      names: false
+      src: EIA STEO, Dec 2026
+    cam: recap push with the stream flowing and the number slamming in
+    cut: hard
+    sfx: thud
+    needs:
+    - movers
+    fallback:
+      arrows:
+      - pts:
+        - - 26.1
+          - 54.8
+        - - 26.4
+          - 55.5
+        - - 26.55
+          - 56.0
+        - - 26.5
+          - 56.5
+        - - 26.2
+          - 56.9
+        - - 25.7
+          - 57.3
+        color: gold
+        label: ''
+        at: 0.2
+        dur: 1.2
+  - id: 20d
+    dur: rest
+    kind: map
+    scene:
+      view:
+        fit:
+        - Saudi Arabia
+        - Oman
+        - Iran
+      supply:
+      - pts:
+        - - 26.3
+          - 50.1
+        - - 25.5
+          - 46.0
+        - - 24.1
+          - 38.1
+        label: ''
+        at: 0.05
+      - pts:
+        - - 23.9
+          - 53.7
+        - - 24.6
+          - 55.4
+        - - 25.12
+          - 56.34
+        label: ''
+        at: 0.45
+      chips:
+      - text: PARTIAL BYPASS
+        color: teal
+        lat: 23.0
+        lon: 46.0
+        at: 1.0
+      src: EIA
+      pins:
+      - name: Yanbu
+        lat: 24.1
+        lon: 38.1
+        dir: l
+        at: 0.5
+      - name: Fujairah
+        lat: 25.12
+        lon: 56.34
+        dir: r
+        at: 0.9
+    cam: pull back over Arabia as both pipelines sketch in
+    cut: hard
+    sfx: ping
+- i: 21
+  text: And here is the distinction to keep. Routine is not the same as safe. For decades this was one of the busiest, most ordinary routes on Earth, right
+    up until it was not.
+  shots:
+  - id: 21a
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        lat: 26.55
+        lon: 56.45
+        span: 2.2
+      front:
+      - pts:
+        - - 26.62
+          - 56.2
+        - - 26.72
+          - 56.6
+        label: IN
+        at: 0.0
+        style: lane
+        color: cyan
+      - pts:
+        - - 26.48
+          - 56.2
+        - - 26.58
+          - 56.6
+        label: OUT
+        at: 0.0
+        style: lane
+        color: gold
+      movers:
+      - icon: tanker
+        pts:
+        - - 26.1
+          - 54.8
+        - - 26.4
+          - 55.5
+        - - 26.55
+          - 56.0
+        - - 26.5
+          - 56.5
+        - - 26.2
+          - 56.9
+        - - 25.7
+          - 57.3
+        n: 3
+        period: 7.0
+        color: gold
+        at: 0.0
+      - icon: tanker
+        pts:
+        - - 25.8
+          - 57.3
+        - - 26.3
+          - 56.9
+        - - 26.65
+          - 56.5
+        - - 26.7
+          - 56.1
+        - - 26.5
+          - 55.5
+        - - 26.2
+          - 54.8
+        n: 3
+        period: 7.0
+        color: cyan
+        at: 0.0
+      chips:
+      - text: ROUTINE
+        color: gold
+        at: 0.3
+      names: false
+      src: IMO
+    cam: calm drift, the ordinary two-way traffic one more time
+    cut: hard
+    sfx: ping
+    needs:
+    - movers
+    fallback:
+      arrows:
+      - pts:
+        - - 25.8
+          - 57.3
+        - - 26.3
+          - 56.9
+        - - 26.65
+          - 56.5
+        - - 26.7
+          - 56.1
+        - - 26.5
+          - 55.5
+        - - 26.2
+          - 54.8
+        color: cyan
+        label: ''
+        at: 0.2
+        dur: 1.4
+      - pts:
+        - - 26.1
+          - 54.8
+        - - 26.4
+          - 55.5
+        - - 26.55
+          - 56.0
+        - - 26.5
+          - 56.5
+        - - 26.2
+          - 56.9
+        - - 25.7
+          - 57.3
+        color: gold
+        label: ''
+        at: 0.6
+        dur: 1.4
+  - id: 21x
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        lat: 26.5
+        lon: 56.4
+        span: 5.0
+      arrows:
+      - pts:
+        - - 26.8
+          - 57.0
+        - - 26.68
+          - 56.3
+        - - 26.5
+          - 55.6
+        label: ''
+        color: cyan
+        at: 0.05
+      - pts:
+        - - 26.3
+          - 55.6
+        - - 26.5
+          - 56.3
+        - - 26.62
+          - 57.0
+        label: ''
+        color: gold
+        at: 0.5
+      chips:
+      - text: BUSIEST ROUTE
+        color: teal
+        at: 1.1
+      names: false
+    cam: pull back, arrows flow
+    cut: hard
+    sfx: whoosh
+  - id: 21b
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        lat: 26.55
+        lon: 56.45
+        span: 2.2
+      front:
+      - pts:
+        - - 26.62
+          - 56.2
+        - - 26.72
+          - 56.6
+        label: IN
+        at: 0.0
+        style: lane
+        color: cyan
+      - pts:
+        - - 26.48
+          - 56.2
+        - - 26.58
+          - 56.6
+        label: OUT
+        at: 0.0
+        style: lane
+        color: gold
+      movers:
+      - icon: tanker
+        pts:
+        - - 26.1
+          - 54.8
+        - - 26.4
+          - 55.5
+        - - 26.55
+          - 56.0
+        - - 26.5
+          - 56.5
+        - - 26.2
+          - 56.9
+        - - 25.7
+          - 57.3
+        n: 3
+        period: 7.0
+        color: gold
+        at: 0.0
+        halt: 1.0
+      - icon: tanker
+        pts:
+        - - 25.8
+          - 57.3
+        - - 26.3
+          - 56.9
+        - - 26.65
+          - 56.5
+        - - 26.7
+          - 56.1
+        - - 26.5
+          - 55.5
+        - - 26.2
+          - 54.8
+        n: 3
+        period: 7.0
+        color: cyan
+        at: 0.0
+        halt: 1.0
+      xs:
+      - lat: 26.57
+        lon: 56.25
+        at: 1.0
+      pulse:
+      - lat: 26.57
+        lon: 56.25
+        color: red
+        at: 1.0
+        n: 3
+      chips:
+      - text: UNTIL IT WAS NOT
+        color: red
+        at: 1.3
+      names: false
+      src: EIA STEO, Dec 2026
+    cam: same frame; at 1.0 s every ship freezes, the X slams, red rings pulse - the turn of the whole video
+    cut: flash
+    sfx: thud
+    needs:
+    - movers
+    - pulse
+    fallback:
+      xs:
+      - lat: 26.57
+        lon: 56.25
+        at: 0.8
+      chips:
+      - text: UNTIL IT WAS NOT
+        color: red
+        at: 1.1
+  - id: 21c
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        fit:
+        - Egypt
+        - Iran
+        - India
+      arrows:
+      - pts:
+        - - 26.8
+          - 57.0
+        - - 26.5
+          - 55.6
+        label: ''
+        color: cyan
+        at: 0.25
+      - pts:
+        - - 26.3
+          - 55.6
+        - - 26.62
+          - 57.0
+        label: ''
+        color: gold
+        at: 0.85
+      chips:
+      - text: ROUTINE IS NOT SAFE
+        color: gold
+        at: 1.45
+      names: true
+    cam: slow zoom out from the strait to the region; chip lands (replaces the old 12 s word-only screen)
+    cut: hard
+    sfx: ping
+- i: 22
+  text: If you want the next map in this series, tell me which strait, canal or border you would like explained. I read every comment.
+  shots:
+  - id: 22b
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        lat: 41.0
+        lon: 29.0
+        span: 4.5
+      pins:
+      - name: Strait of Hormuz
+        lat: 26.57
+        lon: 56.25
+        dir: u
+        at: 0.0
+      - name: Bosphorus
+        lat: 41.12
+        lon: 29.07
+        dir: r
+        at: 1.8
+      movers:
+      - icon: tanker
+        pts:
+        - - 40.95
+          - 28.95
+        - - 41.05
+          - 29.0
+        - - 41.15
+          - 29.08
+        - - 41.22
+          - 29.12
+        n: 2
+        period: 4.0
+        color: gold
+        at: 1.4
+      chips:
+      - text: 'NEXT: BOSPHORUS?'
+        color: gold
+        at: 2.2
+      src: Natural Earth
+      arrows:
+      - pts:
+        - - 26.57
+          - 56.25
+        - - 27.6
+          - 54.0
+        - - 30.0
+          - 48.5
+        - - 33.5
+          - 44.0
+        - - 37.5
+          - 38.0
+        - - 40.2
+          - 32.5
+        - - 41.1
+          - 29.15
+        label: ''
+        color: gold
+        at: 0.1
+        dur: 2.0
+    cam: fly from the strait north-west across Arabia and Anatolia along a gold route line that draws ahead of the camera; land on the Bosphorus, a ship
+      threads the channel as the pin pings
+    cut: whip
+    sfx: whoosh+ping
+    needs:
+    - cam_from
+    - movers
+    fallback:
+      arrows:
+      - pts:
+        - - 40.95
+          - 28.95
+        - - 41.22
+          - 29.12
+        color: gold
+        label: ''
+        at: 1.8
+        dur: 1.2
+    cam_from:
+      lat: 26.5
+      lon: 56.3
+      span: 10
+  - id: 22a
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        fit:
+        - Turkey
+        - Egypt
+        - Saudi Arabia
+        - Yemen
+      pins:
+      - name: Bosphorus
+        lat: 41.12
+        lon: 29.07
+        dir: r
+        at: 0.0
+      - name: Bab el-Mandeb
+        lat: 12.6
+        lon: 43.3
+        dir: r
+        at: 0.3
+      - name: Suez
+        lat: 30.5
+        lon: 32.3
+        dir: l
+        at: 0.7
+      supply:
+      - pts:
+        - - 26.5
+          - 56.3
+        - - 20.0
+          - 60.0
+        - - 12.6
+          - 43.3
+        - - 22.0
+          - 38.0
+        - - 30.5
+          - 32.3
+        - - 36.0
+          - 30.0
+        - - 41.1
+          - 29.05
+        label: ''
+        color: gold
+        at: 0.05
+      chips:
+      - text: WHICH ONE NEXT?
+        color: gold
+        at: 1.3
+      src: Natural Earth
+    cam: pull back from the Bosphorus to the whole region; a dotted series route links Hormuz, Bab el-Mandeb, Suez and the Bosphorus as the pins ping
+    cut: hard
+    sfx: ping x2
+- i: 23
+  text: Subscribe to Frontline Atlas for one clear map explained every week. See you in the next one.
+  shots:
+  - id: 23a
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        lat: 15
+        lon: 12
+        span: 230
+      pins:
+      - name: Strait of Hormuz
+        lat: 26.57
+        lon: 56.25
+        dir: u
+        at: 0.3
+      - name: Bab el-Mandeb
+        lat: 12.6
+        lon: 43.3
+        dir: l
+        at: 0.6499999999999999
+      - name: Suez
+        lat: 30.5
+        lon: 32.3
+        dir: l
+        at: 1.0
+      - name: Bosphorus
+        lat: 41.1
+        lon: 29.05
+        dir: u
+        at: 1.3499999999999999
+      - name: Malacca
+        lat: 2.5
+        lon: 101.5
+        dir: l
+        at: 1.7
+      - name: Panama
+        lat: 9.1
+        lon: -79.7
+        dir: r
+        at: 2.05
+      pulse:
+      - lat: 26.57
+        lon: 56.25
+        color: gold
+        at: 0.3
+        n: 2
+      chips:
+      - text: ONE MAP A WEEK
+        color: gold
+        at: 2.4
+      src: Natural Earth
+    cam: fly out from the Gulf to the whole world (cam_from); six chokepoint pins ping in around the globe, Hormuz pulses gold
+    cut: hard
+    sfx: ping
+    needs:
+    - cam_from
+    - pulse
+    fallback:
+      chips:
+      - text: ONE MAP A WEEK
+        color: gold
+        at: 2.0
+      arrows:
+      - pts:
+        - - 26.57
+          - 56.25
+        - - 12.6
+          - 43.3
+        color: gold
+        label: ''
+        at: 0.5
+        dur: 1.4
+      - pts:
+        - - 26.57
+          - 56.25
+        - - 30.5
+          - 32.3
+        color: gold
+        label: ''
+        at: 0.7
+        dur: 1.4
+      - pts:
+        - - 26.57
+          - 56.25
+        - - 41.1
+          - 29.05
+        color: gold
+        label: ''
+        at: 0.9
+        dur: 1.4
+      - pts:
+        - - 26.57
+          - 56.25
+        - - 2.5
+          - 101.5
+        color: gold
+        label: ''
+        at: 1.1
+        dur: 1.4
+      - pts:
+        - - 26.57
+          - 56.25
+        - - 9.1
+          - -79.7
+        color: gold
+        label: ''
+        at: 1.3
+        dur: 1.4
+    cam_from:
+      lat: 25
+      lon: 50
+      span: 60
+  - id: 23b
+    dur: 4.0
+    kind: map
+    scene:
+      view:
+        lat: 25
+        lon: 50
+        span: 60
+      pins:
+      - name: Strait of Hormuz
+        lat: 26.57
+        lon: 56.25
+        dir: u
+        at: 0.3
+      fill:
+      - c: Saudi Arabia
+        color: gold
+        at: 0.3
+      - c: Iraq
+        color: gold
+        at: 0.48
+      - c: Kuwait
+        color: gold
+        at: 0.6599999999999999
+      - c: Qatar
+        color: gold
+        at: 0.8400000000000001
+      - c: United Arab Emirates
+        color: gold
+        at: 1.02
+      - c: Oman
+        color: gold
+        at: 1.2
+      chips:
+      - text: ONE MAP A WEEK
+        color: gold
+        at: 1.4
+      src: Natural Earth
+    cam: push in from the world to the Gulf; the six Gulf states light up gold one after another; end-screen safe area free on the right third
+    cut: hard
+    sfx: ping
+audio:
+  voice: keep profile voice; re-TTS beats whose text changed (0, 1, 2, 3, 7, 8, 9, 10, 11, 12, 13, 16, 17, 18, 21, 22, 23).
+  music: energy shifts per section (see sections); riser into beats 2, 10, 14, 18, 22; no footage so no ducking needed
+  sfx: 'one event per cut (table above) + the engine''s own reveal events: thud on every `big` and front, ping on every pin/chip/timeline stop, draw on
+    every arrow/ruler, pan on every camera move.'
+  sections:
+  - from_beat: 0
+    mood: 'hook: driving pulse, high energy'
+  - from_beat: 3
+    mood: 'geography: steady mid-tempo bed'
+  - from_beat: 10
+    mood: 'alternatives: brighter lift'
+  - from_beat: 14
+    mood: 'consequences: tense low drone + pulse'
+  - from_beat: 18
+    mood: 'caution + lesson: sparse, then build'
+  - from_beat: 22
+    mood: 'outro: resolve, uplifting'
+qa_gate: '(1) plan_variety 0 faults as planned and with --without <unimplemented kinds> (owner rule: FAIL if any 10 s window has <3 distinct scene types
+  or adjacent scenes look alike); (2) plan_apply preflight 0 cadence faults; (3) maps.Scene dry run of every scene; (4) Fable looks at 1 frame/s of the
+  render (sentence_match, text_only=false, motion=true per second, no two same-looking shots in a row) before any owner preview.'

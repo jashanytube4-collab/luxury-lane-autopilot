@@ -1,0 +1,5464 @@
+{
+ "channel": "frontlineatlas",
+ "slug": "hormuz-20-percent-v3",
+ "title": "Why One 33 km Strait Carried A Fifth Of The World's Oil",
+ "description": "Facts used (US Energy Information Administration, World Oil Transit Chokepoints; IMO traffic separation scheme): the Strait of Hormuz is about 33 km wide at its narrowest; the two shipping lanes are about 3 km wide each with a buffer between them; roughly 20 million barrels of oil a day pass through it, about one fifth of world petroleum liquids consumption; a large share of global liquefied natural gas trade also passes through, mainly from Qatar. Bypass pipelines (Saudi East-West line, UAE Habshan-Fujairah line) can carry only part of the volume. Map: Natural Earth (public domain). Figures are rounded and change year to year.",
+ "tags": [
+  "geography",
+  "strait of hormuz",
+  "oil",
+  "maps"
+ ],
+ "thumb": {
+  "text": "33 KM",
+  "query": "oil tanker Strait of Hormuz",
+  "photo": "wp189050048"
+ },
+ "beats": [
+  {
+   "text": "This strip of water is about thirty-three kilometres wide at its narrowest. Yet until early twenty twenty-six, one in every five barrels of oil the world used had to squeeze through it.",
+   "scene": [
+    {
+     "view": {
+      "lat": 26.5,
+      "lon": 56.3,
+      "span": 6
+     },
+     "fill": [
+      {
+       "c": "Iran",
+       "color": "grey",
+       "at": 1.6
+      },
+      {
+       "c": "Oman",
+       "color": "teal",
+       "at": 2.0
+      },
+      {
+       "c": "United Arab Emirates",
+       "color": "gold",
+       "at": 2.3
+      }
+     ],
+     "ruler": [
+      {
+       "a": [
+        26.35,
+        56.45
+       ],
+       "b": [
+        26.62,
+        56.95
+       ],
+       "label": "~33 KM",
+       "at": 2.8
+      }
+     ],
+     "src": "EIA, Natural Earth",
+     "camera_from": {
+      "lat": 22,
+      "lon": 48,
+      "span": 140
+     },
+     "w": 4.054
+    },
+    {
+     "view": {
+      "lat": 26.5,
+      "lon": 56.4,
+      "span": 3.0
+     },
+     "movers": [
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         26.1,
+         54.8
+        ],
+        [
+         26.4,
+         55.5
+        ],
+        [
+         26.55,
+         56.0
+        ],
+        [
+         26.5,
+         56.5
+        ],
+        [
+         26.2,
+         56.9
+        ],
+        [
+         25.7,
+         57.3
+        ]
+       ],
+       "n": 4,
+       "period": 6.0,
+       "color": "gold",
+       "at": 0.1
+      }
+     ],
+     "big": {
+      "text": "1 IN 5",
+      "sub": "barrels of oil, until early 2026",
+      "at": 1.2
+     },
+     "names": false,
+     "src": "EIA, first half 2025",
+     "camera_from": {
+      "lat": 26.5,
+      "lon": 56.22,
+      "span": 4.5
+     },
+     "w": 4.054
+    },
+    {
+     "view": {
+      "lat": 26.5,
+      "lon": 56.4,
+      "span": 3.6
+     },
+     "arrows": [
+      {
+       "pts": [
+        [
+         26.0,
+         54.0
+        ],
+        [
+         26.3,
+         55.3
+        ],
+        [
+         26.55,
+         56.3
+        ],
+        [
+         26.3,
+         56.9
+        ],
+        [
+         25.6,
+         58.8
+        ]
+       ],
+       "label": "1 in 5 barrels",
+       "color": "gold",
+       "at": 0.05
+      }
+     ],
+     "names": false,
+     "src": "EIA, first half 2025",
+     "pulse": [
+      {
+       "lat": 26.57,
+       "lon": 56.25,
+       "color": "gold",
+       "at": 0.6,
+       "n": 2
+      }
+     ],
+     "camera_from": {
+      "lat": 26.5,
+      "lon": 56.4,
+      "span": 2.16
+     },
+     "w": 4.054
+    }
+   ]
+  },
+  {
+   "text": "That was around twenty million barrels a day, squeezed through two shipping lanes, each only about three kilometres wide.",
+   "scene": [
+    {
+     "view": {
+      "lat": 26.5,
+      "lon": 56.4,
+      "span": 2.6
+     },
+     "movers": [
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         26.1,
+         54.8
+        ],
+        [
+         26.4,
+         55.5
+        ],
+        [
+         26.55,
+         56.0
+        ],
+        [
+         26.5,
+         56.5
+        ],
+        [
+         26.2,
+         56.9
+        ],
+        [
+         25.7,
+         57.3
+        ]
+       ],
+       "n": 3,
+       "period": 6.0,
+       "color": "gold",
+       "at": 0.0
+      }
+     ],
+     "panel": {
+      "title": "Oil through Hormuz",
+      "big": "~20M",
+      "caption": "barrels a day in 2025",
+      "bars": [
+       {
+        "label": "Hormuz",
+        "value": 20
+       },
+       {
+        "label": "Rest of world supply",
+        "value": 80
+       }
+      ],
+      "at": 0.4
+     },
+     "names": false,
+     "src": "EIA STEO, Dec 2026",
+     "camera_from": {
+      "lat": 26.5,
+      "lon": 56.088,
+      "span": 2.808
+     },
+     "w": 4.0
+    },
+    {
+     "view": {
+      "lat": 26.6,
+      "lon": 56.4,
+      "span": 1.1
+     },
+     "front": [
+      {
+       "pts": [
+        [
+         26.62,
+         56.2
+        ],
+        [
+         26.72,
+         56.6
+        ]
+       ],
+       "label": "INBOUND LANE",
+       "at": 0.05,
+       "style": "lane",
+       "color": "cyan"
+      },
+      {
+       "pts": [
+        [
+         26.48,
+         56.2
+        ],
+        [
+         26.58,
+         56.6
+        ]
+       ],
+       "label": "OUTBOUND LANE",
+       "at": 0.95,
+       "style": "lane",
+       "color": "gold"
+      }
+     ],
+     "chips": [
+      {
+       "text": "3 KM LANES",
+       "color": "gold",
+       "at": 1.65
+      }
+     ],
+     "names": false,
+     "src": "IMO traffic separation scheme",
+     "ruler": [
+      {
+       "a": [
+        26.658,
+        56.296
+       ],
+       "b": [
+        26.632,
+        56.304
+       ],
+       "label": "~3 KM",
+       "at": 1.6
+      }
+     ],
+     "camera_from": {
+      "lat": 26.6,
+      "lon": 56.334,
+      "span": 1.65
+     },
+     "w": 4.166
+    }
+   ]
+  },
+  {
+   "text": "So why does so much depend on such a small place? Stay with me, and by the end you will read this map the way a shipping planner does.",
+   "scene": [
+    {
+     "view": {
+      "lat": 26.55,
+      "lon": 56.45,
+      "span": 2.0
+     },
+     "front": [
+      {
+       "pts": [
+        [
+         26.62,
+         56.2
+        ],
+        [
+         26.72,
+         56.6
+        ]
+       ],
+       "label": "INBOUND LANE",
+       "at": 0.0,
+       "style": "lane",
+       "color": "cyan"
+      },
+      {
+       "pts": [
+        [
+         26.48,
+         56.2
+        ],
+        [
+         26.58,
+         56.6
+        ]
+       ],
+       "label": "OUTBOUND LANE",
+       "at": 0.0,
+       "style": "lane",
+       "color": "gold"
+      }
+     ],
+     "movers": [
+      {
+       "icon": "dot",
+       "pts": [
+        [
+         26.76,
+         56.75
+        ],
+        [
+         26.72,
+         56.6
+        ],
+        [
+         26.62,
+         56.2
+        ],
+        [
+         26.59,
+         56.08
+        ]
+       ],
+       "n": 4,
+       "period": 5.0,
+       "color": "cyan",
+       "at": 0.0
+      },
+      {
+       "icon": "dot",
+       "pts": [
+        [
+         26.45,
+         56.08
+        ],
+        [
+         26.48,
+         56.2
+        ],
+        [
+         26.58,
+         56.6
+        ],
+        [
+         26.61,
+         56.75
+        ]
+       ],
+       "n": 4,
+       "period": 5.0,
+       "color": "gold",
+       "at": 0.0
+      }
+     ],
+     "chips": [
+      {
+       "text": "THE PLANNER'S VIEW",
+       "color": "gold",
+       "at": 0.5
+      }
+     ],
+     "names": false,
+     "src": "IMO traffic separation scheme; traffic dots illustrative",
+     "camera_from": {
+      "lat": 26.55,
+      "lon": 56.21,
+      "span": 2.16
+     },
+     "w": 4.5
+    },
+    {
+     "view": {
+      "lat": 23.5,
+      "lon": 51.0,
+      "span": 30
+     },
+     "timeline": [
+      {
+       "label": "1 Geography",
+       "at": 0.5
+      },
+      {
+       "label": "2 Alternatives",
+       "at": 1.4
+      },
+      {
+       "label": "3 Consequences",
+       "at": 2.3
+      }
+     ],
+     "timeline_large": true,
+     "pins": [
+      {
+       "name": "Strait of Hormuz",
+       "lat": 26.57,
+       "lon": 56.25,
+       "dir": "r",
+       "at": 0.05
+      }
+     ],
+     "src": "Natural Earth",
+     "camera_from": {
+      "lat": 23.5,
+      "lon": 51.0,
+      "span": 18.0
+     },
+     "w": 4.962
+    }
+   ],
+   "chapter": true
+  },
+  {
+   "text": "First, the geography. The strait sits between Iran to the north, and Oman and the Emirates to the south. It is the only way in or out of the Persian Gulf by sea.",
+   "scene": [
+    {
+     "view": {
+      "fit": [
+       "Iran",
+       "Oman",
+       "United Arab Emirates"
+      ]
+     },
+     "stages": [
+      {
+       "fill": [
+        {
+         "c": "Iran",
+         "color": "grey"
+        }
+       ],
+       "at": 0.3
+      },
+      {
+       "fill": [
+        {
+         "c": "Oman",
+         "color": "teal"
+        },
+        {
+         "c": "United Arab Emirates",
+         "color": "gold"
+        }
+       ],
+       "at": 1.9
+      }
+     ],
+     "pins": [
+      {
+       "name": "Strait of Hormuz",
+       "lat": 26.57,
+       "lon": 56.25,
+       "dir": "r",
+       "at": 0.05
+      }
+     ],
+     "src": "Natural Earth",
+     "camera_from": {
+      "lat": 28.847,
+      "lon": 43.909,
+      "span": 87.797
+     },
+     "w": 4.0
+    },
+    {
+     "view": {
+      "lat": 25.9,
+      "lon": 56.2,
+      "span": 3.4
+     },
+     "fill": [
+      {
+       "c": "Oman",
+       "color": "teal",
+       "at": 0.2
+      },
+      {
+       "c": "United Arab Emirates",
+       "color": "gold",
+       "at": 0.8
+      }
+     ],
+     "pins": [
+      {
+       "name": "Musandam",
+       "lat": 26.2,
+       "lon": 56.3,
+       "dir": "l",
+       "at": 1.4
+      }
+     ],
+     "chips": [
+      {
+       "text": "SOUTH SHORE",
+       "color": "teal",
+       "at": 1.8
+      }
+     ],
+     "src": "Natural Earth",
+     "movers": [
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         26.1,
+         54.8
+        ],
+        [
+         26.4,
+         55.5
+        ],
+        [
+         26.55,
+         56.0
+        ],
+        [
+         26.5,
+         56.5
+        ],
+        [
+         26.2,
+         56.9
+        ],
+        [
+         25.7,
+         57.3
+        ]
+       ],
+       "n": 1,
+       "period": 5.0,
+       "color": "gold",
+       "at": 0.0
+      }
+     ],
+     "camera_from": {
+      "lat": 25.9,
+      "lon": 55.996,
+      "span": 5.1
+     },
+     "w": 3.5
+    },
+    {
+     "view": {
+      "fit": [
+       "Iran",
+       "Saudi Arabia",
+       "Oman",
+       "United Arab Emirates",
+       "Iraq",
+       "Kuwait"
+      ]
+     },
+     "fill": [
+      {
+       "c": "Iran",
+       "color": "grey",
+       "at": 0.05
+      },
+      {
+       "c": "Saudi Arabia",
+       "color": "green",
+       "at": 0.6
+      },
+      {
+       "c": "Iraq",
+       "color": "blue",
+       "at": 0.95
+      },
+      {
+       "c": "Kuwait",
+       "color": "green",
+       "at": 1.3
+      },
+      {
+       "c": "Qatar",
+       "color": "green",
+       "at": 1.65
+      },
+      {
+       "c": "United Arab Emirates",
+       "color": "gold",
+       "at": 2.0
+      },
+      {
+       "c": "Oman",
+       "color": "teal",
+       "at": 2.35
+      }
+     ],
+     "chips": [
+      {
+       "text": "ONLY SEA EXIT",
+       "color": "red",
+       "lat": 26.57,
+       "lon": 56.25,
+       "at": 2.7
+      }
+     ],
+     "src": "Natural Earth",
+     "pulse": [
+      {
+       "lat": 26.57,
+       "lon": 56.25,
+       "color": "red",
+       "at": 1.2,
+       "n": 3
+      }
+     ],
+     "camera_from": {
+      "lat": 28.72,
+      "lon": 48.961,
+      "span": 49.307
+     },
+     "w": 4.938
+    }
+   ]
+  },
+  {
+   "text": "Think of the Gulf as a large room with one door. Producers on its shores, from Saudi Arabia and Iraq to Kuwait, Qatar and the Emirates, load their tankers inside that room.",
+   "scene": [
+    {
+     "view": {
+      "fit": [
+       "Saudi Arabia",
+       "Iraq",
+       "Iran",
+       "Oman"
+      ]
+     },
+     "stages": [
+      {
+       "fill": [
+        {
+         "c": "Saudi Arabia",
+         "color": "green"
+        },
+        {
+         "c": "Iraq",
+         "color": "green"
+        }
+       ],
+       "at": 0.3
+      }
+     ],
+     "chips": [
+      {
+       "text": "ONE DOOR",
+       "color": "red",
+       "lat": 27.7,
+       "lon": 57.9,
+       "at": 0.05
+      }
+     ],
+     "src": "Natural Earth",
+     "arrows": [
+      {
+       "pts": [
+        [
+         25.9,
+         52.3
+        ],
+        [
+         26.3,
+         54.5
+        ],
+        [
+         26.5,
+         56.2
+        ],
+        [
+         25.8,
+         57.3
+        ]
+       ],
+       "color": "gold",
+       "label": "",
+       "at": 0.4,
+       "dur": 2.0
+      }
+     ],
+     "camera_from": {
+      "lat": 28.72,
+      "lon": 44.03,
+      "span": 123.267
+     },
+     "w": 3.085
+    },
+    {
+     "view": {
+      "lat": 27.2,
+      "lon": 51.8,
+      "span": 13
+     },
+     "pins": [
+      {
+       "name": "Ras Tanura",
+       "lat": 26.64,
+       "lon": 50.16,
+       "dir": "r",
+       "at": 0.05
+      },
+      {
+       "name": "Mina al-Ahmadi",
+       "lat": 29.07,
+       "lon": 48.17,
+       "dir": "l",
+       "at": 0.75
+      },
+      {
+       "name": "Basra terminal",
+       "lat": 29.68,
+       "lon": 48.8,
+       "dir": "r",
+       "at": 1.2
+      },
+      {
+       "name": "Ras Laffan",
+       "lat": 25.9,
+       "lon": 51.55,
+       "dir": "d",
+       "at": 1.6500000000000001
+      },
+      {
+       "name": "Ruwais",
+       "lat": 24.17,
+       "lon": 52.6,
+       "dir": "r",
+       "at": 2.1
+      }
+     ],
+     "icons": [
+      {
+       "kind": "tanker",
+       "lat": 26.64,
+       "lon": 50.16,
+       "at": 0.5
+      },
+      {
+       "kind": "tanker",
+       "lat": 29.07,
+       "lon": 48.17,
+       "at": 0.95
+      },
+      {
+       "kind": "tanker",
+       "lat": 29.68,
+       "lon": 48.8,
+       "at": 1.4
+      },
+      {
+       "kind": "tanker",
+       "lat": 25.9,
+       "lon": 51.55,
+       "at": 1.85
+      },
+      {
+       "kind": "tanker",
+       "lat": 24.17,
+       "lon": 52.6,
+       "at": 2.3
+      }
+     ],
+     "src": "EIA",
+     "camera_from": {
+      "lat": 27.2,
+      "lon": 50.24,
+      "span": 14.04
+     },
+     "w": 3.085
+    },
+    {
+     "view": {
+      "fit": [
+       "Kuwait",
+       "Qatar",
+       "United Arab Emirates",
+       "Iran"
+      ]
+     },
+     "stages": [
+      {
+       "fill": [
+        {
+         "c": "Kuwait",
+         "color": "green"
+        },
+        {
+         "c": "Qatar",
+         "color": "green"
+        }
+       ],
+       "at": 0.05
+      },
+      {
+       "fill": [
+        {
+         "c": "United Arab Emirates",
+         "color": "green"
+        }
+       ],
+       "at": 1.9
+      }
+     ],
+     "src": "Natural Earth",
+     "icons": [
+      {
+       "kind": "barrel",
+       "lat": 29.0,
+       "lon": 48.0,
+       "at": 0.5,
+       "count": 3
+      },
+      {
+       "kind": "barrel",
+       "lat": 25.5,
+       "lon": 51.3,
+       "at": 1.0,
+       "count": 3
+      },
+      {
+       "kind": "barrel",
+       "lat": 24.3,
+       "lon": 54.5,
+       "at": 1.5,
+       "count": 3
+      }
+     ],
+     "camera_from": {
+      "lat": 31.588,
+      "lon": 49.954,
+      "span": 92.766
+     },
+     "w": 3.085
+    },
+    {
+     "view": {
+      "lat": 27.2,
+      "lon": 51.8,
+      "span": 13
+     },
+     "pins": [
+      {
+       "name": "Ras Tanura",
+       "lat": 26.64,
+       "lon": 50.16,
+       "dir": "r",
+       "at": 0.0
+      },
+      {
+       "name": "Mina al-Ahmadi",
+       "lat": 29.07,
+       "lon": 48.17,
+       "dir": "l",
+       "at": 0.0
+      },
+      {
+       "name": "Basra terminal",
+       "lat": 29.68,
+       "lon": 48.8,
+       "dir": "r",
+       "at": 0.0
+      },
+      {
+       "name": "Ras Laffan",
+       "lat": 25.9,
+       "lon": 51.55,
+       "dir": "d",
+       "at": 0.0
+      },
+      {
+       "name": "Ruwais",
+       "lat": 24.17,
+       "lon": 52.6,
+       "dir": "r",
+       "at": 0.0
+      }
+     ],
+     "movers": [
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         26.64,
+         50.16
+        ],
+        [
+         26.52,
+         53.17999999999999
+        ],
+        [
+         26.4,
+         55.6
+        ],
+        [
+         26.55,
+         56.3
+        ]
+       ],
+       "n": 1,
+       "period": 3.6,
+       "color": "gold",
+       "at": 0.1,
+       "loop": false
+      },
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         29.07,
+         48.17
+        ],
+        [
+         27.735,
+         52.185
+        ],
+        [
+         26.4,
+         55.6
+        ],
+        [
+         26.5,
+         56.45
+        ]
+       ],
+       "n": 1,
+       "period": 3.6,
+       "color": "gold",
+       "at": 0.4,
+       "loop": false
+      },
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         29.68,
+         48.8
+        ],
+        [
+         28.04,
+         52.5
+        ],
+        [
+         26.4,
+         55.6
+        ],
+        [
+         26.42,
+         56.6
+        ]
+       ],
+       "n": 1,
+       "period": 3.6,
+       "color": "gold",
+       "at": 0.7,
+       "loop": false
+      },
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         25.9,
+         51.55
+        ],
+        [
+         26.15,
+         53.875
+        ],
+        [
+         26.4,
+         55.6
+        ],
+        [
+         26.32,
+         56.75
+        ]
+       ],
+       "n": 1,
+       "period": 3.6,
+       "color": "gold",
+       "at": 1.0,
+       "loop": false
+      },
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         24.17,
+         52.6
+        ],
+        [
+         25.285,
+         54.4
+        ],
+        [
+         26.4,
+         55.6
+        ],
+        [
+         26.2,
+         56.9
+        ]
+       ],
+       "n": 1,
+       "period": 3.6,
+       "color": "gold",
+       "at": 1.3,
+       "loop": false
+      }
+     ],
+     "chips": [
+      {
+       "text": "LOADED INSIDE",
+       "color": "gold",
+       "at": 0.4,
+       "lat": 27.9,
+       "lon": 50.5
+      }
+     ],
+     "src": "EIA",
+     "camera_from": {
+      "lat": 27.2,
+      "lon": 51.8,
+      "span": 7.8
+     },
+     "w": 3.085
+    }
+   ]
+  },
+  {
+   "text": "Second, the narrow part. At its tightest, the water is about thirty-three kilometres across. That sounds wide, until you remember a loaded supertanker needs deep water and room to turn.",
+   "scene": [
+    {
+     "view": {
+      "lat": 26.4,
+      "lon": 56.4,
+      "span": 2.4
+     },
+     "ruler": [
+      {
+       "a": [
+        26.35,
+        56.45
+       ],
+       "b": [
+        26.62,
+        56.95
+       ],
+       "label": "~33 KM",
+       "at": 0.25
+      }
+     ],
+     "names": false,
+     "src": "EIA",
+     "fill": [
+      {
+       "c": "Iran",
+       "color": "grey",
+       "at": 0.05
+      },
+      {
+       "c": "Oman",
+       "color": "teal",
+       "at": 0.5
+      }
+     ],
+     "camera_from": {
+      "lat": 26.4,
+      "lon": 56.256,
+      "span": 3.6
+     },
+     "w": 3.487
+    },
+    {
+     "view": {
+      "lat": 26.45,
+      "lon": 56.5,
+      "span": 2.4
+     },
+     "ruler": [
+      {
+       "a": [
+        26.35,
+        56.45
+       ],
+       "b": [
+        26.62,
+        56.95
+       ],
+       "label": "~33 KM",
+       "at": 0.0
+      }
+     ],
+     "panel": {
+      "title": "A loaded supertanker",
+      "big": "330 M",
+      "caption": "long - the strait is about 100 ship-lengths wide at its narrowest",
+      "bars": [
+       {
+        "label": "One VLCC",
+        "value": 1
+       },
+       {
+        "label": "Strait width",
+        "value": 100
+       }
+      ],
+      "at": 0.4
+     },
+     "names": false,
+     "src": "EIA; typical VLCC length",
+     "camera_from": {
+      "lat": 26.45,
+      "lon": 56.212,
+      "span": 2.592
+     },
+     "w": 3.487
+    },
+    {
+     "view": {
+      "lat": 26.5,
+      "lon": 56.4,
+      "span": 2.6
+     },
+     "chips": [
+      {
+       "text": "DEEP WATER ONLY",
+       "color": "teal",
+       "at": 1.2,
+       "lat": 26.3,
+       "lon": 56.1
+      },
+      {
+       "text": "~20 M DRAFT",
+       "color": "gold",
+       "at": 2.2,
+       "lat": 26.72,
+       "lon": 56.75
+      }
+     ],
+     "names": false,
+     "src": "IMO; EIA; typical loaded VLCC draft",
+     "fill": [
+      {
+       "c": "Iran",
+       "color": "grey",
+       "at": 0.0
+      },
+      {
+       "c": "Oman",
+       "color": "teal",
+       "at": 0.0
+      }
+     ],
+     "supply": [
+      {
+       "pts": [
+        [
+         26.45,
+         56.05
+        ],
+        [
+         26.58,
+         56.35
+        ],
+        [
+         26.55,
+         56.8
+        ]
+       ],
+       "label": "Deep channel",
+       "color": "cyan",
+       "at": 0.1
+      }
+     ],
+     "camera_from": {
+      "lat": 26.5,
+      "lon": 56.4,
+      "span": 2.2
+     },
+     "w": 3.487
+    },
+    {
+     "view": {
+      "lat": 26.5,
+      "lon": 56.5,
+      "span": 1.6
+     },
+     "movers": [
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         26.25,
+         56.95
+        ],
+        [
+         26.45,
+         56.7
+        ],
+        [
+         26.6,
+         56.45
+        ],
+        [
+         26.68,
+         56.15
+        ],
+        [
+         26.58,
+         55.95
+        ],
+        [
+         26.45,
+         55.95
+        ]
+       ],
+       "n": 1,
+       "period": 3.8,
+       "color": "gold",
+       "at": 0.0,
+       "loop": false
+      }
+     ],
+     "chips": [
+      {
+       "text": "ROOM TO TURN",
+       "color": "teal",
+       "at": 0.4
+      },
+      {
+       "text": "DEEP WATER ONLY",
+       "color": "teal",
+       "at": 1.4
+      }
+     ],
+     "names": false,
+     "src": "IMO; EIA",
+     "supply": [
+      {
+       "pts": [
+        [
+         26.25,
+         56.95
+        ],
+        [
+         26.45,
+         56.7
+        ],
+        [
+         26.6,
+         56.45
+        ],
+        [
+         26.68,
+         56.15
+        ],
+        [
+         26.58,
+         55.95
+        ],
+        [
+         26.45,
+         55.95
+        ]
+       ],
+       "label": "wide turn",
+       "color": "teal",
+       "at": 0.2,
+       "dur": 2.4
+      }
+     ],
+     "fill": [
+      {
+       "c": "Oman",
+       "color": "teal",
+       "at": 0.0
+      },
+      {
+       "c": "Iran",
+       "color": "grey",
+       "at": 0.0
+      }
+     ],
+     "camera_from": {
+      "lat": 26.5,
+      "lon": 56.404,
+      "span": 2.4
+     },
+     "w": 3.487
+    }
+   ]
+  },
+  {
+   "text": "And ships cannot use all of it. Shallow water and islands leave just two lanes for traffic, each about three kilometres wide, with a buffer zone between them.",
+   "scene": [
+    {
+     "view": {
+      "lat": 26.62,
+      "lon": 56.35,
+      "span": 1.6
+     },
+     "front": [
+      {
+       "pts": [
+        [
+         26.62,
+         56.2
+        ],
+        [
+         26.72,
+         56.6
+        ]
+       ],
+       "label": "INBOUND LANE",
+       "at": 0.4,
+       "style": "lane",
+       "color": "cyan"
+      },
+      {
+       "pts": [
+        [
+         26.48,
+         56.2
+        ],
+        [
+         26.58,
+         56.6
+        ]
+       ],
+       "label": "OUTBOUND LANE",
+       "at": 1.0,
+       "style": "lane",
+       "color": "gold"
+      }
+     ],
+     "pins": [
+      {
+       "name": "Larak Island",
+       "lat": 26.85,
+       "lon": 56.36,
+       "dir": "u",
+       "at": 0.05
+      },
+      {
+       "name": "Qeshm Island",
+       "lat": 26.8,
+       "lon": 56.0,
+       "dir": "l",
+       "at": 0.25
+      }
+     ],
+     "chips": [
+      {
+       "text": "ISLANDS + SHALLOWS",
+       "color": "teal",
+       "at": 1.6
+      }
+     ],
+     "names": false,
+     "src": "IMO traffic separation scheme",
+     "camera_from": {
+      "lat": 26.62,
+      "lon": 56.158,
+      "span": 1.728
+     },
+     "w": 3.634
+    },
+    {
+     "view": {
+      "lat": 26.62,
+      "lon": 56.4,
+      "span": 1.1
+     },
+     "front": [
+      {
+       "pts": [
+        [
+         26.62,
+         56.2
+        ],
+        [
+         26.72,
+         56.6
+        ]
+       ],
+       "label": "INBOUND LANE",
+       "at": 0.0,
+       "style": "lane",
+       "color": "cyan"
+      },
+      {
+       "pts": [
+        [
+         26.48,
+         56.2
+        ],
+        [
+         26.58,
+         56.6
+        ]
+       ],
+       "label": "OUTBOUND LANE",
+       "at": 0.0,
+       "style": "lane",
+       "color": "gold"
+      }
+     ],
+     "chips": [
+      {
+       "text": "3 KM EACH",
+       "color": "gold",
+       "at": 1.2
+      }
+     ],
+     "names": false,
+     "src": "IMO traffic separation scheme",
+     "ruler": [
+      {
+       "a": [
+        26.658,
+        56.296
+       ],
+       "b": [
+        26.632,
+        56.304
+       ],
+       "label": "~3 KM",
+       "at": 0.6
+      }
+     ],
+     "camera_from": {
+      "lat": 26.62,
+      "lon": 56.334,
+      "span": 1.65
+     },
+     "w": 3.634
+    },
+    {
+     "view": {
+      "lat": 26.6,
+      "lon": 56.4,
+      "span": 1.4
+     },
+     "front": [
+      {
+       "pts": [
+        [
+         26.62,
+         56.2
+        ],
+        [
+         26.72,
+         56.6
+        ]
+       ],
+       "label": "INBOUND LANE",
+       "at": 0.0,
+       "style": "lane",
+       "color": "cyan"
+      },
+      {
+       "pts": [
+        [
+         26.48,
+         56.2
+        ],
+        [
+         26.58,
+         56.6
+        ]
+       ],
+       "label": "OUTBOUND LANE",
+       "at": 0.0,
+       "style": "lane",
+       "color": "gold"
+      }
+     ],
+     "movers": [
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         25.8,
+         57.3
+        ],
+        [
+         26.3,
+         56.9
+        ],
+        [
+         26.65,
+         56.5
+        ],
+        [
+         26.7,
+         56.1
+        ],
+        [
+         26.5,
+         55.5
+        ],
+        [
+         26.2,
+         54.8
+        ]
+       ],
+       "n": 2,
+       "period": 8.0,
+       "color": "cyan",
+       "at": 0.0
+      },
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         26.1,
+         54.8
+        ],
+        [
+         26.4,
+         55.5
+        ],
+        [
+         26.55,
+         56.0
+        ],
+        [
+         26.5,
+         56.5
+        ],
+        [
+         26.2,
+         56.9
+        ],
+        [
+         25.7,
+         57.3
+        ]
+       ],
+       "n": 2,
+       "period": 8.0,
+       "color": "gold",
+       "at": 0.0
+      }
+     ],
+     "chips": [
+      {
+       "text": "BUFFER ZONE",
+       "color": "teal",
+       "at": 0.8,
+       "lat": 26.6,
+       "lon": 56.4
+      }
+     ],
+     "names": false,
+     "src": "IMO traffic separation scheme",
+     "camera_from": {
+      "lat": 26.6,
+      "lon": 56.4,
+      "span": 0.84
+     },
+     "w": 3.634
+    }
+   ]
+  },
+  {
+   "text": "Traffic runs one lane in and one lane out, like a two-way road, so very large ships are kept apart.",
+   "scene": [
+    {
+     "view": {
+      "lat": 26.5,
+      "lon": 56.4,
+      "span": 2.2
+     },
+     "arrows": [
+      {
+       "pts": [
+        [
+         26.8,
+         57.0
+        ],
+        [
+         26.68,
+         56.3
+        ],
+        [
+         26.5,
+         55.6
+        ]
+       ],
+       "label": "",
+       "color": "cyan",
+       "at": 0.25
+      },
+      {
+       "pts": [
+        [
+         26.3,
+         55.6
+        ],
+        [
+         26.5,
+         56.3
+        ],
+        [
+         26.62,
+         57.0
+        ]
+       ],
+       "label": "",
+       "color": "gold",
+       "at": 0.85
+      }
+     ],
+     "names": false,
+     "src": "IMO",
+     "front": [
+      {
+       "pts": [
+        [
+         26.62,
+         56.2
+        ],
+        [
+         26.72,
+         56.6
+        ]
+       ],
+       "label": "IN",
+       "at": 0.0,
+       "style": "lane",
+       "color": "cyan"
+      },
+      {
+       "pts": [
+        [
+         26.48,
+         56.2
+        ],
+        [
+         26.58,
+         56.6
+        ]
+       ],
+       "label": "OUT",
+       "at": 0.0,
+       "style": "lane",
+       "color": "gold"
+      }
+     ],
+     "camera_from": {
+      "lat": 26.5,
+      "lon": 56.268,
+      "span": 3.3
+     },
+     "w": 4.0
+    },
+    {
+     "view": {
+      "lat": 26.5,
+      "lon": 56.4,
+      "span": 2.2
+     },
+     "front": [
+      {
+       "pts": [
+        [
+         26.62,
+         56.2
+        ],
+        [
+         26.72,
+         56.6
+        ]
+       ],
+       "label": "IN",
+       "at": 0.0,
+       "style": "lane",
+       "color": "cyan"
+      },
+      {
+       "pts": [
+        [
+         26.48,
+         56.2
+        ],
+        [
+         26.58,
+         56.6
+        ]
+       ],
+       "label": "OUT",
+       "at": 0.0,
+       "style": "lane",
+       "color": "gold"
+      }
+     ],
+     "movers": [
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         25.8,
+         57.3
+        ],
+        [
+         26.3,
+         56.9
+        ],
+        [
+         26.65,
+         56.5
+        ],
+        [
+         26.7,
+         56.1
+        ],
+        [
+         26.5,
+         55.5
+        ],
+        [
+         26.2,
+         54.8
+        ]
+       ],
+       "n": 3,
+       "period": 7.0,
+       "color": "cyan",
+       "at": 0.0
+      },
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         26.1,
+         54.8
+        ],
+        [
+         26.4,
+         55.5
+        ],
+        [
+         26.55,
+         56.0
+        ],
+        [
+         26.5,
+         56.5
+        ],
+        [
+         26.2,
+         56.9
+        ],
+        [
+         25.7,
+         57.3
+        ]
+       ],
+       "n": 3,
+       "period": 7.0,
+       "color": "gold",
+       "at": 0.0
+      }
+     ],
+     "chips": [
+      {
+       "text": "KEPT APART",
+       "color": "gold",
+       "at": 0.5
+      }
+     ],
+     "names": false,
+     "src": "IMO",
+     "camera_from": {
+      "lat": 26.5,
+      "lon": 56.4,
+      "span": 1.32
+     },
+     "w": 3.614
+    }
+   ]
+  },
+  {
+   "text": "Now the numbers. Through twenty twenty-five, around twenty million barrels of oil passed through every day. That was about one fifth of everything the world uses.",
+   "scene": [
+    {
+     "view": {
+      "fit": [
+       "Iran",
+       "Oman",
+       "United Arab Emirates"
+      ]
+     },
+     "pins": [
+      {
+       "name": "Strait of Hormuz",
+       "lat": 26.57,
+       "lon": 56.25,
+       "dir": "u",
+       "at": 0.25
+      }
+     ],
+     "big": {
+      "text": "20M",
+      "sub": "barrels a day, 2025",
+      "at": 0.5
+     },
+     "src": "EIA",
+     "camera_from": {
+      "lat": 28.847,
+      "lon": 48.787,
+      "span": 121.941
+     },
+     "w": 2.947
+    },
+    {
+     "view": {
+      "lat": 26.5,
+      "lon": 56.4,
+      "span": 3.0
+     },
+     "movers": [
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         26.1,
+         54.8
+        ],
+        [
+         26.4,
+         55.5
+        ],
+        [
+         26.55,
+         56.0
+        ],
+        [
+         26.5,
+         56.5
+        ],
+        [
+         26.2,
+         56.9
+        ],
+        [
+         25.7,
+         57.3
+        ]
+       ],
+       "n": 6,
+       "period": 6.0,
+       "color": "gold",
+       "at": 0.0
+      }
+     ],
+     "chips": [
+      {
+       "text": "EVERY DAY, 2025",
+       "color": "gold",
+       "at": 0.5
+      }
+     ],
+     "names": false,
+     "src": "EIA STEO, Dec 2026",
+     "camera_from": {
+      "lat": 26.5,
+      "lon": 56.04,
+      "span": 3.24
+     },
+     "w": 2.947
+    },
+    {
+     "view": {
+      "fit": [
+       "Iran",
+       "Oman",
+       "United Arab Emirates"
+      ]
+     },
+     "panel": {
+      "title": "Oil through Hormuz",
+      "big": "~20M",
+      "caption": "barrels a day in 2025, about one fifth of world use",
+      "bars": [
+       {
+        "label": "Hormuz",
+        "value": 20
+       },
+       {
+        "label": "Rest of world supply",
+        "value": 80
+       }
+      ],
+      "at": 0.05
+     },
+     "src": "EIA, rounded",
+     "camera_from": {
+      "lat": 28.847,
+      "lon": 48.787,
+      "span": 121.941
+     },
+     "w": 2.947
+    },
+    {
+     "view": {
+      "lat": 20,
+      "lon": 60,
+      "span": 120
+     },
+     "pins": [
+      {
+       "name": "Strait of Hormuz",
+       "lat": 26.57,
+       "lon": 56.25,
+       "dir": "u",
+       "at": 0.2
+      }
+     ],
+     "grid": {
+      "icon": "barrel",
+      "total": 100,
+      "hi": 20,
+      "label": "1 IN 5 BARRELS",
+      "at": 0.5
+     },
+     "src": "EIA, rounded",
+     "camera_from": {
+      "lat": 20.0,
+      "lon": 60.0,
+      "span": 72.0
+     },
+     "w": 2.947
+    }
+   ]
+  },
+  {
+   "text": "It was not only oil. More than a fifth of the world's traded liquefied natural gas, mostly from Qatar, left the Gulf through the same channel.",
+   "scene": [
+    {
+     "view": {
+      "fit": [
+       "Qatar",
+       [
+        24.0,
+        49.5
+       ],
+       [
+        27.0,
+        53.5
+       ]
+      ]
+     },
+     "fill": [
+      {
+       "c": "Qatar",
+       "color": "teal",
+       "at": 0.25
+      }
+     ],
+     "pins": [
+      {
+       "name": "Ras Laffan",
+       "lat": 25.9,
+       "lon": 51.55,
+       "dir": "r",
+       "at": 0.6
+      }
+     ],
+     "chips": [
+      {
+       "text": "QATAR'S GAS",
+       "color": "teal",
+       "at": 1.0
+      }
+     ],
+     "src": "EIA",
+     "camera_from": {
+      "lat": 25.509,
+      "lon": 50.889,
+      "span": 15.284
+     },
+     "w": 3.563
+    },
+    {
+     "view": {
+      "fit": [
+       "Qatar",
+       "Iran",
+       "United Arab Emirates"
+      ]
+     },
+     "fill": [
+      {
+       "c": "Qatar",
+       "color": "teal",
+       "at": 0.0
+      }
+     ],
+     "pins": [
+      {
+       "name": "Ras Laffan",
+       "lat": 25.9,
+       "lon": 51.55,
+       "dir": "r",
+       "at": 0.0
+      }
+     ],
+     "movers": [
+      {
+       "icon": "lng",
+       "pts": [
+        [
+         25.95,
+         51.7
+        ],
+        [
+         26.1,
+         53.0
+        ],
+        [
+         26.3,
+         54.5
+        ],
+        [
+         26.45,
+         55.6
+        ],
+        [
+         26.5,
+         56.4
+        ],
+        [
+         26.0,
+         57.2
+        ]
+       ],
+       "n": 3,
+       "period": 6.0,
+       "color": "white",
+       "at": 0.1
+      }
+     ],
+     "chips": [
+      {
+       "text": "LNG: ~20% OF WORLD TRADE",
+       "color": "teal",
+       "at": 0.6
+      }
+     ],
+     "src": "EIA, 2024",
+     "camera_from": {
+      "lat": 31.588,
+      "lon": 46.243,
+      "span": 66.792
+     },
+     "w": 3.563
+    },
+    {
+     "view": {
+      "fit": [
+       "Qatar",
+       "Iran",
+       "United Arab Emirates"
+      ]
+     },
+     "fill": [
+      {
+       "c": "Qatar",
+       "color": "teal",
+       "at": 0.0
+      }
+     ],
+     "arrows": [
+      {
+       "pts": [
+        [
+         25.9,
+         51.7
+        ],
+        [
+         26.3,
+         53.5
+        ],
+        [
+         26.5,
+         55.5
+        ],
+        [
+         26.55,
+         56.3
+        ],
+        [
+         25.5,
+         58.5
+        ]
+       ],
+       "label": "Gas exports",
+       "color": "cyan",
+       "at": 0.2
+      }
+     ],
+     "src": "EIA",
+     "pins": [
+      {
+       "name": "Ras Laffan",
+       "lat": 25.91,
+       "lon": 51.55,
+       "dir": "l",
+       "at": 0.05
+      }
+     ],
+     "camera_from": {
+      "lat": 31.588,
+      "lon": 49.954,
+      "span": 92.766
+     },
+     "w": 3.563
+    }
+   ]
+  },
+  {
+   "text": "So the obvious question. If the door is that narrow, can anyone go around it? Engineers have tried. The answer is a partial yes.",
+   "scene": [
+    {
+     "view": {
+      "lat": 25,
+      "lon": 52,
+      "span": 40
+     },
+     "xs": [
+      {
+       "lat": 26.57,
+       "lon": 56.25,
+       "at": 0.05
+      }
+     ],
+     "pulse": [
+      {
+       "lat": 26.57,
+       "lon": 56.25,
+       "color": "red",
+       "at": 0.1,
+       "n": 3
+      }
+     ],
+     "chips": [
+      {
+       "text": "A WAY AROUND?",
+       "color": "red",
+       "at": 0.6
+      }
+     ],
+     "src": "illustrative",
+     "camera_from": {
+      "lat": 25.0,
+      "lon": 52.0,
+      "span": 24.0
+     },
+     "w": 3.826
+    },
+    {
+     "view": {
+      "lat": 25.5,
+      "lon": 56.0,
+      "span": 7.5
+     },
+     "xs": [
+      {
+       "lat": 26.57,
+       "lon": 56.25,
+       "at": 0.25
+      }
+     ],
+     "chips": [
+      {
+       "text": "GO AROUND IT?",
+       "color": "red",
+       "at": 0.65
+      }
+     ],
+     "src": "illustrative",
+     "arrows": [
+      {
+       "pts": [
+        [
+         25.6,
+         53.2
+        ],
+        [
+         24.4,
+         54.6
+        ],
+        [
+         23.8,
+         56.6
+        ],
+        [
+         24.5,
+         58.2
+        ]
+       ],
+       "color": "gold",
+       "label": "Around?",
+       "at": 0.5,
+       "dur": 2.0
+      }
+     ],
+     "camera_from": {
+      "lat": 25.5,
+      "lon": 55.55,
+      "span": 11.25
+     },
+     "w": 3.826
+    },
+    {
+     "view": {
+      "fit": [
+       "Saudi Arabia",
+       "Oman",
+       "Iran"
+      ]
+     },
+     "supply": [
+      {
+       "pts": [
+        [
+         26.3,
+         50.1
+        ],
+        [
+         25.5,
+         46.0
+        ],
+        [
+         24.1,
+         38.1
+        ]
+       ],
+       "label": "AROUND?",
+       "at": 0.05
+      },
+      {
+       "pts": [
+        [
+         23.9,
+         53.7
+        ],
+        [
+         24.6,
+         55.4
+        ],
+        [
+         25.12,
+         56.34
+        ]
+       ],
+       "label": "",
+       "at": 0.45
+      }
+     ],
+     "chips": [
+      {
+       "text": "A PARTIAL YES",
+       "color": "teal",
+       "lat": 23.0,
+       "lon": 46.0,
+       "at": 1.1
+      }
+     ],
+     "src": "EIA",
+     "camera_from": {
+      "lat": 28.72,
+      "lon": 48.961,
+      "span": 49.307
+     },
+     "w": 3.826
+    }
+   ],
+   "chapter": true
+  },
+  {
+   "text": "There are pipelines that carry oil overland to ports outside the Gulf. Saudi Arabia has one that runs east to west, all the way to the Red Sea coast.",
+   "scene": [
+    {
+     "view": {
+      "fit": [
+       "Saudi Arabia"
+      ]
+     },
+     "supply": [
+      {
+       "pts": [
+        [
+         26.3,
+         50.1
+        ],
+        [
+         25.5,
+         46.0
+        ],
+        [
+         24.1,
+         38.1
+        ]
+       ],
+       "label": "East-West pipeline",
+       "at": 1.05
+      }
+     ],
+     "pins": [
+      {
+       "name": "Gulf coast",
+       "lat": 26.3,
+       "lon": 50.1,
+       "dir": "r",
+       "at": 0.25
+      },
+      {
+       "name": "Red Sea coast",
+       "lat": 24.1,
+       "lon": 38.1,
+       "dir": "l",
+       "at": 0.65
+      }
+     ],
+     "src": "EIA",
+     "camera_from": {
+      "lat": 24.494,
+      "lon": 38.745,
+      "span": 57.448
+     },
+     "w": 3.562
+    },
+    {
+     "view": {
+      "fit": [
+       "Saudi Arabia"
+      ]
+     },
+     "supply": [
+      {
+       "pts": [
+        [
+         26.3,
+         50.1
+        ],
+        [
+         25.5,
+         46.0
+        ],
+        [
+         24.1,
+         38.1
+        ]
+       ],
+       "label": "",
+       "at": 0.05
+      }
+     ],
+     "ruler": [
+      {
+       "a": [
+        26.3,
+        50.1
+       ],
+       "b": [
+        24.1,
+        38.1
+       ],
+       "label": "EAST-WEST ~1,200 KM",
+       "at": 1.0
+      }
+     ],
+     "pins": [
+      {
+       "name": "Yanbu",
+       "lat": 24.1,
+       "lon": 38.1,
+       "dir": "l",
+       "at": 0.05
+      }
+     ],
+     "icons": [
+      {
+       "kind": "pump",
+       "lat": 26.0,
+       "lon": 48.6,
+       "at": 0.3
+      },
+      {
+       "kind": "pump",
+       "lat": 25.6,
+       "lon": 45.2,
+       "at": 0.6
+      },
+      {
+       "kind": "pump",
+       "lat": 25.0,
+       "lon": 42.0,
+       "at": 0.9
+      },
+      {
+       "kind": "pump",
+       "lat": 24.5,
+       "lon": 39.6,
+       "at": 1.2
+      }
+     ],
+     "src": "EIA; Saudi Aramco",
+     "camera_from": {
+      "lat": 24.494,
+      "lon": 41.937,
+      "span": 79.789
+     },
+     "w": 3.562
+    },
+    {
+     "view": {
+      "lat": 24.1,
+      "lon": 38.6,
+      "span": 8
+     },
+     "supply": [
+      {
+       "pts": [
+        [
+         26.3,
+         50.1
+        ],
+        [
+         25.5,
+         46.0
+        ],
+        [
+         24.1,
+         38.1
+        ]
+       ],
+       "label": "East-West pipeline",
+       "at": 0.65
+      }
+     ],
+     "pins": [
+      {
+       "name": "Yanbu",
+       "lat": 24.09,
+       "lon": 38.06,
+       "dir": "l",
+       "at": 0.25
+      }
+     ],
+     "chips": [
+      {
+       "text": "OUTSIDE THE GULF",
+       "color": "teal",
+       "at": 1.25
+      }
+     ],
+     "src": "EIA",
+     "camera_from": {
+      "lat": 24.1,
+      "lon": 38.6,
+      "span": 4.8
+     },
+     "w": 3.562
+    }
+   ]
+  },
+  {
+   "text": "The Emirates have a shorter line from their oil fields to Fujairah, a port on the Gulf of Oman that is already outside the strait.",
+   "scene": [
+    {
+     "view": {
+      "fit": [
+       "United Arab Emirates"
+      ]
+     },
+     "supply": [
+      {
+       "pts": [
+        [
+         23.9,
+         53.7
+        ],
+        [
+         24.6,
+         55.4
+        ],
+        [
+         25.12,
+         56.34
+        ]
+       ],
+       "label": "Habshan-Fujairah line",
+       "at": 0.65
+      }
+     ],
+     "pins": [
+      {
+       "name": "Fujairah",
+       "lat": 25.12,
+       "lon": 56.34,
+       "dir": "r",
+       "at": 0.25
+      }
+     ],
+     "src": "EIA",
+     "fill": [
+      {
+       "c": "United Arab Emirates",
+       "color": "gold",
+       "at": 0.2
+      }
+     ],
+     "camera_from": {
+      "lat": 24.357,
+      "lon": 53.282,
+      "span": 17.397
+     },
+     "w": 4.0
+    },
+    {
+     "view": {
+      "lat": 25.3,
+      "lon": 56.6,
+      "span": 3.0
+     },
+     "pins": [
+      {
+       "name": "Fujairah",
+       "lat": 25.12,
+       "lon": 56.34,
+       "dir": "l",
+       "at": 0.0
+      }
+     ],
+     "movers": [
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         25.12,
+         56.42
+        ],
+        [
+         25.0,
+         56.9
+        ],
+        [
+         24.8,
+         57.5
+        ],
+        [
+         24.6,
+         58.2
+        ]
+       ],
+       "n": 2,
+       "period": 5.0,
+       "color": "gold",
+       "at": 0.2,
+       "loop": false
+      }
+     ],
+     "chips": [
+      {
+       "text": "OUTSIDE THE STRAIT",
+       "color": "gold",
+       "at": 0.5
+      }
+     ],
+     "src": "EIA",
+     "camera_from": {
+      "lat": 25.3,
+      "lon": 56.6,
+      "span": 1.8
+     },
+     "w": 4.43
+    }
+   ]
+  },
+  {
+   "text": "But these pipelines can carry only part of the volume. Their spare capacity is a fraction of what the tankers moved through the strait in a normal year.",
+   "scene": [
+    {
+     "view": {
+      "fit": [
+       "Iran",
+       "Oman",
+       "United Arab Emirates"
+      ]
+     },
+     "panel": {
+      "title": "Bypass capacity",
+      "big": "A PART",
+      "caption": "pipeline capacity vs strait flow, rounded",
+      "bars": [
+       {
+        "label": "Strait volume",
+        "value": 20
+       },
+       {
+        "label": "Pipelines (nameplate)",
+        "value": 8
+       }
+      ],
+      "at": 0.4
+     },
+     "src": "EIA, approximate",
+     "camera_from": {
+      "lat": 28.847,
+      "lon": 48.787,
+      "span": 121.941
+     },
+     "w": 3.5
+    },
+    {
+     "view": {
+      "fit": [
+       "Saudi Arabia",
+       "Oman",
+       "Iran"
+      ]
+     },
+     "movers": [
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         26.1,
+         54.8
+        ],
+        [
+         26.4,
+         55.5
+        ],
+        [
+         26.55,
+         56.0
+        ],
+        [
+         26.5,
+         56.5
+        ],
+        [
+         26.2,
+         56.9
+        ],
+        [
+         25.7,
+         57.3
+        ]
+       ],
+       "n": 5,
+       "period": 5.0,
+       "color": "gold",
+       "at": 0.0
+      }
+     ],
+     "supply": [
+      {
+       "pts": [
+        [
+         26.3,
+         50.1
+        ],
+        [
+         25.5,
+         46.0
+        ],
+        [
+         24.1,
+         38.1
+        ]
+       ],
+       "label": "",
+       "at": 0.25
+      },
+      {
+       "pts": [
+        [
+         23.9,
+         53.7
+        ],
+        [
+         24.6,
+         55.4
+        ],
+        [
+         25.12,
+         56.34
+        ]
+       ],
+       "label": "",
+       "at": 0.85
+      }
+     ],
+     "chips": [
+      {
+       "text": "TANKERS MOVED MOST",
+       "color": "gold",
+       "at": 0.5
+      }
+     ],
+     "src": "EIA, approximate",
+     "camera_from": {
+      "lat": 28.72,
+      "lon": 39.099,
+      "span": 88.753
+     },
+     "w": 3.5
+    },
+    {
+     "view": {
+      "lat": 26.5,
+      "lon": 56.4,
+      "span": 2.4
+     },
+     "arrows": [
+      {
+       "pts": [
+        [
+         26.8,
+         57.0
+        ],
+        [
+         26.68,
+         56.3
+        ],
+        [
+         26.5,
+         55.6
+        ]
+       ],
+       "label": "",
+       "color": "cyan",
+       "at": 0.05
+      },
+      {
+       "pts": [
+        [
+         26.3,
+         55.6
+        ],
+        [
+         26.5,
+         56.3
+        ],
+        [
+         26.62,
+         57.0
+        ]
+       ],
+       "label": "",
+       "color": "gold",
+       "at": 0.5
+      }
+     ],
+     "chips": [
+      {
+       "text": "THE REST BY SEA",
+       "color": "gold",
+       "at": 1.1
+      }
+     ],
+     "names": false,
+     "src": "EIA",
+     "camera_from": {
+      "lat": 26.5,
+      "lon": 56.4,
+      "span": 1.44
+     },
+     "w": 3.5
+    }
+   ]
+  },
+  {
+   "text": "Third, the consequences. Because so much flows through one place, any serious disruption, even a short one, makes energy buyers nervous at once.",
+   "scene": [
+    {
+     "view": {
+      "lat": 26.5,
+      "lon": 56.4,
+      "span": 2.6
+     },
+     "movers": [
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         26.1,
+         54.8
+        ],
+        [
+         26.4,
+         55.5
+        ],
+        [
+         26.55,
+         56.0
+        ],
+        [
+         26.5,
+         56.5
+        ],
+        [
+         26.2,
+         56.9
+        ],
+        [
+         25.7,
+         57.3
+        ]
+       ],
+       "n": 4,
+       "period": 6.0,
+       "color": "gold",
+       "at": 0.0,
+       "halt": 1.4
+      }
+     ],
+     "xs": [
+      {
+       "lat": 26.57,
+       "lon": 56.25,
+       "at": 1.4
+      }
+     ],
+     "pulse": [
+      {
+       "lat": 26.57,
+       "lon": 56.25,
+       "color": "red",
+       "at": 1.4,
+       "n": 3
+      }
+     ],
+     "chips": [
+      {
+       "text": "DISRUPTION",
+       "color": "red",
+       "at": 1.8
+      }
+     ],
+     "names": false,
+     "src": "illustrative",
+     "camera_from": {
+      "lat": 26.5,
+      "lon": 56.088,
+      "span": 2.808
+     },
+     "w": 4.0
+    },
+    {
+     "view": {
+      "fit": [
+       "Iran",
+       "Oman",
+       "United Arab Emirates"
+      ]
+     },
+     "chips": [
+      {
+       "text": "PRICE SENSITIVE",
+       "color": "red",
+       "at": 0.65
+      }
+     ],
+     "xs": [
+      {
+       "lat": 26.57,
+       "lon": 56.25,
+       "at": 0.25
+      }
+     ],
+     "src": "illustrative",
+     "pulse": [
+      {
+       "lat": 26.57,
+       "lon": 56.25,
+       "color": "red",
+       "at": 0.4,
+       "n": 2
+      }
+     ],
+     "camera_from": {
+      "lat": 28.847,
+      "lon": 48.787,
+      "span": 121.941
+     },
+     "w": 3.5
+    },
+    {
+     "view": {
+      "lat": 30,
+      "lon": 70,
+      "span": 270
+     },
+     "pins": [
+      {
+       "name": "Tokyo",
+       "lat": 35.7,
+       "lon": 139.7,
+       "dir": "l",
+       "at": 0.3
+      },
+      {
+       "name": "Shanghai",
+       "lat": 31.2,
+       "lon": 121.5,
+       "dir": "l",
+       "at": 0.7
+      },
+      {
+       "name": "Mumbai",
+       "lat": 19.1,
+       "lon": 72.9,
+       "dir": "r",
+       "at": 1.1
+      },
+      {
+       "name": "Rotterdam",
+       "lat": 51.9,
+       "lon": 4.5,
+       "dir": "r",
+       "at": 1.5000000000000002
+      }
+     ],
+     "chart": {
+      "title": "Oil price, illustrative",
+      "kind": "line",
+      "series": [
+       [
+        0,
+        0.5
+       ],
+       [
+        0.3,
+        0.52
+       ],
+       [
+        0.5,
+        0.5
+       ],
+       [
+        0.55,
+        0.85
+       ],
+       [
+        0.7,
+        0.8
+       ],
+       [
+        1.0,
+        0.75
+       ]
+      ],
+      "marks": [
+       {
+        "x": 0.55,
+        "label": "INCIDENT"
+       }
+      ],
+      "at": 0.6,
+      "dur": 2.4
+     },
+     "chips": [
+      {
+       "text": "ENERGY BUYERS",
+       "color": "red",
+       "at": 0.3
+      }
+     ],
+     "src": "illustrative",
+     "camera_from": {
+      "lat": 27,
+      "lon": 72,
+      "span": 250
+     },
+     "w": 3.378
+    }
+   ],
+   "chapter": true
+  },
+  {
+   "text": "Markets react to threats and incidents before any ship is actually stopped, because traders price in risk. That is why news from this strait moves prices far away.",
+   "scene": [
+    {
+     "timeline": [
+      {
+       "label": "Incident",
+       "at": 0.1
+      },
+      {
+       "label": "Headlines",
+       "at": 0.35
+      },
+      {
+       "label": "Prices move",
+       "at": 0.65
+      }
+     ],
+     "view": {
+      "fit": [
+       "Iran",
+       "Oman",
+       "United Arab Emirates"
+      ]
+     },
+     "names": false,
+     "timeline_large": true,
+     "camera_from": {
+      "lat": 28.847,
+      "lon": 43.909,
+      "span": 87.797
+     },
+     "w": 2.863
+    },
+    {
+     "view": {
+      "fit": [
+       "Egypt",
+       "Iran",
+       "India"
+      ]
+     },
+     "chart": {
+      "title": "Price reacts before any ship stops",
+      "kind": "line",
+      "series": [
+       [
+        0,
+        0.45
+       ],
+       [
+        0.25,
+        0.47
+       ],
+       [
+        0.35,
+        0.8
+       ],
+       [
+        0.6,
+        0.78
+       ],
+       [
+        1.0,
+        0.7
+       ]
+      ],
+      "marks": [
+       {
+        "x": 0.25,
+        "label": "HEADLINE"
+       },
+       {
+        "x": 0.6,
+        "label": "NO SHIP STOPPED"
+       }
+      ],
+      "at": 0.3,
+      "dur": 2.6
+     },
+     "chips": [
+      {
+       "text": "MARKETS REACT FIRST",
+       "color": "gold",
+       "at": 0.3,
+       "lat": 19.5,
+       "lon": 44.0
+      }
+     ],
+     "src": "illustrative",
+     "camera_from": {
+      "lat": 24.931,
+      "lon": 52.642,
+      "span": 209.539
+     },
+     "w": 2.863
+    },
+    {
+     "view": {
+      "fit": [
+       "Egypt",
+       "Iran",
+       "India"
+      ]
+     },
+     "pins": [
+      {
+       "name": "Strait of Hormuz",
+       "lat": 26.57,
+       "lon": 56.25,
+       "dir": "u",
+       "at": 0.25
+      }
+     ],
+     "chips": [
+      {
+       "text": "RISK PRICED IN",
+       "color": "red",
+       "at": 0.65
+      }
+     ],
+     "pulse": [
+      {
+       "lat": 26.57,
+       "lon": 56.25,
+       "color": "gold",
+       "at": 0.6,
+       "n": 3
+      }
+     ],
+     "camera_from": {
+      "lat": 24.931,
+      "lon": 61.023,
+      "span": 64.928
+     },
+     "w": 2.863
+    },
+    {
+     "view": {
+      "lat": 25,
+      "lon": 60,
+      "span": 150
+     },
+     "pins": [
+      {
+       "name": "New Delhi",
+       "lat": 28.6,
+       "lon": 77.2,
+       "dir": "r",
+       "at": 0.8
+      },
+      {
+       "name": "Tokyo",
+       "lat": 35.7,
+       "lon": 139.7,
+       "dir": "r",
+       "at": 1.1
+      },
+      {
+       "name": "Rotterdam",
+       "lat": 51.9,
+       "lon": 4.5,
+       "dir": "l",
+       "at": 1.4
+      },
+      {
+       "name": "New York",
+       "lat": 40.7,
+       "lon": -74.0,
+       "dir": "l",
+       "at": 1.7
+      }
+     ],
+     "arrows": [
+      {
+       "pts": [
+        [
+         26.5,
+         56.3
+        ],
+        [
+         28.6,
+         77.2
+        ]
+       ],
+       "color": "gold",
+       "label": "",
+       "at": 0.3,
+       "dur": 1.0
+      },
+      {
+       "pts": [
+        [
+         26.5,
+         56.3
+        ],
+        [
+         20.0,
+         100.0
+        ],
+        [
+         35.7,
+         139.7
+        ]
+       ],
+       "color": "gold",
+       "label": "",
+       "at": 0.5,
+       "dur": 1.4
+      },
+      {
+       "pts": [
+        [
+         26.5,
+         56.3
+        ],
+        [
+         35.0,
+         30.0
+        ],
+        [
+         51.9,
+         4.5
+        ]
+       ],
+       "color": "gold",
+       "label": "",
+       "at": 0.7,
+       "dur": 1.4
+      },
+      {
+       "pts": [
+        [
+         26.5,
+         56.3
+        ],
+        [
+         45.0,
+         -20.0
+        ],
+        [
+         40.7,
+         -74.0
+        ]
+       ],
+       "color": "gold",
+       "label": "",
+       "at": 0.9,
+       "dur": 1.8
+      }
+     ],
+     "chips": [
+      {
+       "text": "PRICES FAR AWAY",
+       "color": "gold",
+       "at": 0.4
+      }
+     ],
+     "src": "illustrative",
+     "camera_from": {
+      "lat": 22,
+      "lon": 60,
+      "span": 70
+     },
+     "w": 2.863
+    }
+   ]
+  },
+  {
+   "text": "Shipping companies and insurers watch it too. When risk in a region rises, the cost of insuring a ship rises with it.",
+   "scene": [
+    {
+     "view": {
+      "lat": 26.5,
+      "lon": 56.4,
+      "span": 3.0
+     },
+     "arrows": [
+      {
+       "pts": [
+        [
+         26.8,
+         57.0
+        ],
+        [
+         26.68,
+         56.3
+        ],
+        [
+         26.5,
+         55.6
+        ]
+       ],
+       "label": "",
+       "color": "cyan",
+       "at": 0.05
+      },
+      {
+       "pts": [
+        [
+         26.3,
+         55.6
+        ],
+        [
+         26.5,
+         56.3
+        ],
+        [
+         26.62,
+         57.0
+        ]
+       ],
+       "label": "",
+       "color": "gold",
+       "at": 0.5
+      }
+     ],
+     "chips": [
+      {
+       "text": "SHIPPERS WATCH",
+       "color": "gold",
+       "at": 1.1
+      },
+      {
+       "text": "INSURERS WATCH",
+       "color": "teal",
+       "at": 1.7
+      }
+     ],
+     "names": false,
+     "camera_from": {
+      "lat": 26.5,
+      "lon": 56.04,
+      "span": 3.24
+     },
+     "w": 2.962
+    },
+    {
+     "view": {
+      "lat": 26.5,
+      "lon": 56.4,
+      "span": 3.0
+     },
+     "movers": [
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         26.1,
+         54.8
+        ],
+        [
+         26.4,
+         55.5
+        ],
+        [
+         26.55,
+         56.0
+        ],
+        [
+         26.5,
+         56.5
+        ],
+        [
+         26.2,
+         56.9
+        ],
+        [
+         25.7,
+         57.3
+        ]
+       ],
+       "n": 3,
+       "period": 7.0,
+       "color": "gold",
+       "at": 0.0
+      }
+     ],
+     "front": [
+      {
+       "pts": [
+        [
+         26.62,
+         56.2
+        ],
+        [
+         26.72,
+         56.6
+        ]
+       ],
+       "label": "IN",
+       "at": 0.0,
+       "style": "lane",
+       "color": "cyan"
+      },
+      {
+       "pts": [
+        [
+         26.48,
+         56.2
+        ],
+        [
+         26.58,
+         56.6
+        ]
+       ],
+       "label": "OUT",
+       "at": 0.0,
+       "style": "lane",
+       "color": "gold"
+      }
+     ],
+     "panel": {
+      "title": "Ship insurance",
+      "big": "RISES",
+      "caption": "war-risk premiums move with regional risk; bars illustrative",
+      "at": 0.4,
+      "bars": [
+       {
+        "label": "Calm",
+        "value": 1
+       },
+       {
+        "label": "Tension",
+        "value": 4
+       }
+      ]
+     },
+     "names": false,
+     "src": "illustrative",
+     "camera_from": {
+      "lat": 26.5,
+      "lon": 56.22,
+      "span": 4.5
+     },
+     "w": 2.962
+    },
+    {
+     "view": {
+      "fit": [
+       "Iran",
+       "Oman",
+       "United Arab Emirates"
+      ]
+     },
+     "xs": [
+      {
+       "lat": 26.57,
+       "lon": 56.25,
+       "at": 0.25
+      }
+     ],
+     "chips": [
+      {
+       "text": "INSURANCE COSTS RISE",
+       "color": "red",
+       "lat": 25.2,
+       "lon": 57.5,
+       "at": 0.65
+      }
+     ],
+     "src": "illustrative",
+     "pulse": [
+      {
+       "lat": 26.57,
+       "lon": 56.25,
+       "color": "red",
+       "at": 0.4,
+       "n": 2
+      }
+     ],
+     "camera_from": {
+      "lat": 28.847,
+      "lon": 53.664,
+      "span": 48.776
+     },
+     "w": 2.962
+    }
+   ]
+  },
+  {
+   "text": "Importers far from here, in Asia especially, depend heavily on these shipments. So the strait matters most to countries that never border it.",
+   "scene": [
+    {
+     "view": {
+      "fit": [
+       "India",
+       "China",
+       "Japan",
+       "South Korea",
+       "Iran"
+      ]
+     },
+     "fill": [
+      {
+       "c": "China",
+       "color": "gold",
+       "at": 0.3
+      },
+      {
+       "c": "India",
+       "color": "gold",
+       "at": 0.6
+      },
+      {
+       "c": "Japan",
+       "color": "gold",
+       "at": 0.9
+      },
+      {
+       "c": "South Korea",
+       "color": "gold",
+       "at": 1.1
+      }
+     ],
+     "chips": [
+      {
+       "text": "84% WENT TO ASIA, 2024",
+       "color": "gold",
+       "at": 1.5
+      }
+     ],
+     "src": "EIA, 2024",
+     "camera_from": {
+      "lat": 33.743,
+      "lon": 82.791,
+      "span": 255.418
+     },
+     "w": 3.306
+    },
+    {
+     "view": {
+      "fit": [
+       "India",
+       "China",
+       "Japan",
+       "South Korea",
+       "Iran"
+      ]
+     },
+     "arrows": [
+      {
+       "pts": [
+        [
+         26.5,
+         56.3
+        ],
+        [
+         22.0,
+         62.0
+        ],
+        [
+         18.0,
+         70.0
+        ],
+        [
+         15.0,
+         80.0
+        ],
+        [
+         20.0,
+         110.0
+        ],
+        [
+         33.0,
+         130.0
+        ]
+       ],
+       "label": "to Asia",
+       "color": "gold",
+       "at": 0.25
+      }
+     ],
+     "names": true,
+     "src": "EIA",
+     "fill": [
+      {
+       "c": "China",
+       "color": "gold",
+       "at": 0.0
+      },
+      {
+       "c": "India",
+       "color": "gold",
+       "at": 0.0
+      },
+      {
+       "c": "Japan",
+       "color": "gold",
+       "at": 0.0
+      },
+      {
+       "c": "South Korea",
+       "color": "gold",
+       "at": 0.0
+      }
+     ],
+     "camera_from": {
+      "lat": 33.743,
+      "lon": 93.008,
+      "span": 102.167
+     },
+     "w": 3.306
+    },
+    {
+     "view": {
+      "fit": [
+       "India",
+       "China",
+       "Japan",
+       "South Korea",
+       "Iran"
+      ]
+     },
+     "movers": [
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         26.5,
+         56.3
+        ],
+        [
+         22.0,
+         62.0
+        ],
+        [
+         15.0,
+         72.0
+        ],
+        [
+         8.0,
+         80.0
+        ],
+        [
+         5.0,
+         95.0
+        ],
+        [
+         10.0,
+         108.0
+        ],
+        [
+         22.0,
+         118.0
+        ],
+        [
+         31.0,
+         128.0
+        ],
+        [
+         35.0,
+         139.0
+        ]
+       ],
+       "n": 4,
+       "period": 8.0,
+       "color": "gold",
+       "at": 0.0
+      }
+     ],
+     "pins": [
+      {
+       "name": "Mumbai",
+       "lat": 19.1,
+       "lon": 72.9,
+       "dir": "r",
+       "at": 0.6
+      },
+      {
+       "name": "Shanghai",
+       "lat": 31.2,
+       "lon": 121.5,
+       "dir": "r",
+       "at": 1.0
+      },
+      {
+       "name": "Busan",
+       "lat": 35.1,
+       "lon": 129.0,
+       "dir": "r",
+       "at": 1.4
+      },
+      {
+       "name": "Tokyo",
+       "lat": 35.7,
+       "lon": 139.7,
+       "dir": "r",
+       "at": 1.8000000000000003
+      }
+     ],
+     "chips": [
+      {
+       "text": "NEVER BORDER IT",
+       "color": "teal",
+       "at": 0.4
+      }
+     ],
+     "src": "EIA, 2024",
+     "camera_from": {
+      "lat": 33.743,
+      "lon": 72.575,
+      "span": 183.901
+     },
+     "w": 3.306
+    }
+   ]
+  },
+  {
+   "text": "One caution. Maps like this can make the strait look permanently on the edge. For decades ships passed every day, and most days nothing dramatic happened. Then came twenty twenty-six. By spring, official American estimates put the flow near five million barrels a day, a quarter of normal, and by autumn it had only partly recovered.",
+   "scene": [
+    {
+     "view": {
+      "fit": [
+       "Iran",
+       "Oman",
+       "United Arab Emirates"
+      ]
+     },
+     "xs": [
+      {
+       "lat": 26.57,
+       "lon": 56.25,
+       "at": 0.25
+      }
+     ],
+     "chips": [
+      {
+       "text": "ALWAYS ON EDGE?",
+       "color": "red",
+       "at": 0.65
+      }
+     ],
+     "src": "illustrative",
+     "camera_from": {
+      "lat": 28.847,
+      "lon": 48.787,
+      "span": 121.941
+     },
+     "w": 3.396
+    },
+    {
+     "view": {
+      "lat": 26.5,
+      "lon": 56.4,
+      "span": 3.0
+     },
+     "timeline": [
+      {
+       "label": "1980s",
+       "at": 0.2
+      },
+      {
+       "label": "1990s",
+       "at": 0.7
+      },
+      {
+       "label": "2000s",
+       "at": 1.2
+      },
+      {
+       "label": "2010s",
+       "at": 1.7
+      },
+      {
+       "label": "2020s",
+       "at": 2.2
+      }
+     ],
+     "movers": [
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         26.1,
+         54.8
+        ],
+        [
+         26.4,
+         55.5
+        ],
+        [
+         26.55,
+         56.0
+        ],
+        [
+         26.5,
+         56.5
+        ],
+        [
+         26.2,
+         56.9
+        ],
+        [
+         25.7,
+         57.3
+        ]
+       ],
+       "n": 3,
+       "period": 7.0,
+       "color": "gold",
+       "at": 0.0
+      },
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         25.8,
+         57.3
+        ],
+        [
+         26.3,
+         56.9
+        ],
+        [
+         26.65,
+         56.5
+        ],
+        [
+         26.7,
+         56.1
+        ],
+        [
+         26.5,
+         55.5
+        ],
+        [
+         26.2,
+         54.8
+        ]
+       ],
+       "n": 3,
+       "period": 7.0,
+       "color": "cyan",
+       "at": 0.0
+      }
+     ],
+     "names": false,
+     "src": "EIA",
+     "camera_from": {
+      "lat": 26.5,
+      "lon": 56.04,
+      "span": 3.24
+     },
+     "w": 2.996
+    },
+    {
+     "view": {
+      "lat": 26.5,
+      "lon": 56.4,
+      "span": 2.6
+     },
+     "arrows": [
+      {
+       "pts": [
+        [
+         26.8,
+         57.0
+        ],
+        [
+         26.68,
+         56.3
+        ],
+        [
+         26.5,
+         55.6
+        ]
+       ],
+       "label": "",
+       "color": "cyan",
+       "at": 0.05
+      },
+      {
+       "pts": [
+        [
+         26.3,
+         55.6
+        ],
+        [
+         26.5,
+         56.3
+        ],
+        [
+         26.62,
+         57.0
+        ]
+       ],
+       "label": "",
+       "color": "gold",
+       "at": 0.5
+      }
+     ],
+     "chips": [
+      {
+       "text": "SHIPS PASSED DAILY",
+       "color": "teal",
+       "at": 1.1
+      }
+     ],
+     "names": false,
+     "camera_from": {
+      "lat": 26.5,
+      "lon": 56.4,
+      "span": 1.56
+     },
+     "w": 2.996
+    },
+    {
+     "view": {
+      "lat": 26.55,
+      "lon": 56.45,
+      "span": 2.0
+     },
+     "front": [
+      {
+       "pts": [
+        [
+         26.62,
+         56.2
+        ],
+        [
+         26.72,
+         56.6
+        ]
+       ],
+       "label": "IN",
+       "at": 0.0,
+       "style": "lane",
+       "color": "cyan"
+      },
+      {
+       "pts": [
+        [
+         26.48,
+         56.2
+        ],
+        [
+         26.58,
+         56.6
+        ]
+       ],
+       "label": "OUT",
+       "at": 0.0,
+       "style": "lane",
+       "color": "gold"
+      }
+     ],
+     "movers": [
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         26.1,
+         54.8
+        ],
+        [
+         26.4,
+         55.5
+        ],
+        [
+         26.55,
+         56.0
+        ],
+        [
+         26.5,
+         56.5
+        ],
+        [
+         26.2,
+         56.9
+        ],
+        [
+         25.7,
+         57.3
+        ]
+       ],
+       "n": 3,
+       "period": 7.0,
+       "color": "gold",
+       "at": 0.0
+      },
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         25.8,
+         57.3
+        ],
+        [
+         26.3,
+         56.9
+        ],
+        [
+         26.65,
+         56.5
+        ],
+        [
+         26.7,
+         56.1
+        ],
+        [
+         26.5,
+         55.5
+        ],
+        [
+         26.2,
+         54.8
+        ]
+       ],
+       "n": 3,
+       "period": 7.0,
+       "color": "cyan",
+       "at": 0.0
+      }
+     ],
+     "chips": [
+      {
+       "text": "ROUTINE",
+       "color": "gold",
+       "at": 0.3
+      }
+     ],
+     "names": false,
+     "src": "IMO",
+     "camera_from": {
+      "lat": 26.55,
+      "lon": 56.33,
+      "span": 3.0
+     },
+     "w": 2.996
+    },
+    {
+     "view": {
+      "lat": 26.5,
+      "lon": 56.4,
+      "span": 4.0
+     },
+     "xs": [
+      {
+       "lat": 26.57,
+       "lon": 56.25,
+       "at": 0.25
+      }
+     ],
+     "big": {
+      "text": "2026",
+      "sub": "the flow drops",
+      "at": 0.5
+     },
+     "names": false,
+     "src": "EIA STEO, Dec 2026",
+     "camera_from": {
+      "lat": 26.5,
+      "lon": 56.4,
+      "span": 2.4
+     },
+     "w": 2.996
+    },
+    {
+     "view": {
+      "lat": 26.5,
+      "lon": 56.4,
+      "span": 2.6
+     },
+     "panel": {
+      "title": "Oil through Hormuz",
+      "big": "21 > 5",
+      "caption": "million barrels a day, EIA estimates",
+      "bars": [
+       {
+        "label": "Late 2025",
+        "value": 21.6
+       },
+       {
+        "label": "Spring 2026",
+        "value": 5.1
+       }
+      ],
+      "at": 0.4
+     },
+     "names": false,
+     "src": "EIA STEO, Dec 2026",
+     "movers": [
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         26.1,
+         54.8
+        ],
+        [
+         26.4,
+         55.5
+        ],
+        [
+         26.55,
+         56.0
+        ],
+        [
+         26.5,
+         56.5
+        ],
+        [
+         26.2,
+         56.9
+        ],
+        [
+         25.7,
+         57.3
+        ]
+       ],
+       "n": 4,
+       "period": 6.0,
+       "color": "gold",
+       "at": 0.0,
+       "halt": 2.2
+      }
+     ],
+     "camera_from": {
+      "lat": 26.5,
+      "lon": 56.088,
+      "span": 2.808
+     },
+     "w": 4.994
+    },
+    {
+     "view": {
+      "lat": 26.5,
+      "lon": 56.4,
+      "span": 4.0
+     },
+     "chart": {
+      "title": "Million barrels a day",
+      "kind": "line",
+      "series": [
+       [
+        0,
+        1.0
+       ],
+       [
+        0.2,
+        0.95
+       ],
+       [
+        0.45,
+        0.24
+       ],
+       [
+        0.7,
+        0.3
+       ],
+       [
+        1.0,
+        0.42
+       ]
+      ],
+      "marks": [
+       {
+        "x": 0.0,
+        "label": "LATE 2025: 21.6"
+       },
+       {
+        "x": 0.45,
+        "label": "SPRING 2026: 5.1"
+       },
+       {
+        "x": 1.0,
+        "label": "AUTUMN 2026: 9.1"
+       }
+      ],
+      "at": 0.3,
+      "dur": 2.6,
+      "real": true
+     },
+     "names": false,
+     "src": "EIA STEO, Dec 2026",
+     "camera_from": {
+      "lat": 26.5,
+      "lon": 56.16,
+      "span": 6.0
+     },
+     "w": 3.995
+    }
+   ]
+  },
+  {
+   "text": "The real lesson is about concentration. When one narrow place carries so much, the whole system has little room for surprise.",
+   "scene": [
+    {
+     "view": {
+      "fit": [
+       "Iran",
+       "Oman",
+       "United Arab Emirates"
+      ]
+     },
+     "chips": [
+      {
+       "text": "NARROW PASSAGE",
+       "color": "gold",
+       "lat": 27.5,
+       "lon": 57.3,
+       "at": 0.65
+      },
+      {
+       "text": "HUGE VOLUME",
+       "color": "teal",
+       "lat": 25.0,
+       "lon": 53.0,
+       "at": 1.25
+      },
+      {
+       "text": "FEW ALTERNATIVES",
+       "color": "red",
+       "lat": 23.5,
+       "lon": 58.0,
+       "at": 1.85
+      }
+     ],
+     "xs": [
+      {
+       "lat": 26.57,
+       "lon": 56.25,
+       "at": 0.25
+      }
+     ],
+     "src": "Natural Earth",
+     "pulse": [
+      {
+       "lat": 26.57,
+       "lon": 56.25,
+       "color": "gold",
+       "at": 0.5,
+       "n": 2
+      }
+     ],
+     "camera_from": {
+      "lat": 28.847,
+      "lon": 53.664,
+      "span": 48.776
+     },
+     "w": 5.0
+    },
+    {
+     "view": {
+      "lat": 27.2,
+      "lon": 51.8,
+      "span": 13
+     },
+     "movers": [
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         26.64,
+         50.16
+        ],
+        [
+         26.52,
+         53.17999999999999
+        ],
+        [
+         26.4,
+         55.6
+        ],
+        [
+         26.55,
+         56.3
+        ]
+       ],
+       "n": 2,
+       "period": 4.5,
+       "color": "gold",
+       "at": 0.1
+      },
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         29.07,
+         48.17
+        ],
+        [
+         27.735,
+         52.185
+        ],
+        [
+         26.4,
+         55.6
+        ],
+        [
+         26.55,
+         56.3
+        ]
+       ],
+       "n": 2,
+       "period": 4.5,
+       "color": "gold",
+       "at": 0.30000000000000004
+      },
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         29.68,
+         48.8
+        ],
+        [
+         28.04,
+         52.5
+        ],
+        [
+         26.4,
+         55.6
+        ],
+        [
+         26.55,
+         56.3
+        ]
+       ],
+       "n": 2,
+       "period": 4.5,
+       "color": "gold",
+       "at": 0.5
+      },
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         25.9,
+         51.55
+        ],
+        [
+         26.15,
+         53.875
+        ],
+        [
+         26.4,
+         55.6
+        ],
+        [
+         26.55,
+         56.3
+        ]
+       ],
+       "n": 2,
+       "period": 4.5,
+       "color": "gold",
+       "at": 0.7000000000000001
+      },
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         24.17,
+         52.6
+        ],
+        [
+         25.285,
+         54.4
+        ],
+        [
+         26.4,
+         55.6
+        ],
+        [
+         26.55,
+         56.3
+        ]
+       ],
+       "n": 2,
+       "period": 4.5,
+       "color": "gold",
+       "at": 0.9
+      }
+     ],
+     "pulse": [
+      {
+       "lat": 26.57,
+       "lon": 56.25,
+       "color": "gold",
+       "at": 1.0,
+       "n": 2
+      }
+     ],
+     "chips": [
+      {
+       "text": "ONE GATE",
+       "color": "gold",
+       "at": 1.0,
+       "lat": 26.57,
+       "lon": 56.25
+      }
+     ],
+     "src": "EIA",
+     "camera_from": {
+      "lat": 27.2,
+      "lon": 51.02,
+      "span": 19.5
+     },
+     "w": 4.39
+    }
+   ]
+  },
+  {
+   "text": "So let us recap. A strait about thirty-three kilometres wide, two lanes of about three kilometres each, around twenty million barrels a day in a normal year, and only partial bypasses.",
+   "scene": [
+    {
+     "view": {
+      "lat": 26.4,
+      "lon": 56.4,
+      "span": 2.4
+     },
+     "ruler": [
+      {
+       "a": [
+        26.35,
+        56.45
+       ],
+       "b": [
+        26.62,
+        56.95
+       ],
+       "label": "~33 KM",
+       "at": 0.25
+      }
+     ],
+     "names": false,
+     "src": "EIA",
+     "fill": [
+      {
+       "c": "Iran",
+       "color": "grey",
+       "at": 0.0
+      },
+      {
+       "c": "Oman",
+       "color": "teal",
+       "at": 0.0
+      }
+     ],
+     "camera_from": {
+      "lat": 26.4,
+      "lon": 56.4,
+      "span": 1.44
+     },
+     "w": 3.0
+    },
+    {
+     "view": {
+      "lat": 26.5,
+      "lon": 56.5,
+      "span": 1.8
+     },
+     "front": [
+      {
+       "pts": [
+        [
+         26.62,
+         56.2
+        ],
+        [
+         26.72,
+         56.6
+        ]
+       ],
+       "label": "3 KM",
+       "at": 0.25,
+       "style": "lane",
+       "color": "gold"
+      },
+      {
+       "pts": [
+        [
+         26.48,
+         56.2
+        ],
+        [
+         26.58,
+         56.6
+        ]
+       ],
+       "label": "3 KM",
+       "at": 0.95,
+       "style": "lane",
+       "color": "gold"
+      }
+     ],
+     "names": false,
+     "src": "IMO",
+     "movers": [
+      {
+       "icon": "dot",
+       "pts": [
+        [
+         25.8,
+         57.3
+        ],
+        [
+         26.3,
+         56.9
+        ],
+        [
+         26.65,
+         56.5
+        ],
+        [
+         26.7,
+         56.1
+        ],
+        [
+         26.5,
+         55.5
+        ],
+        [
+         26.2,
+         54.8
+        ]
+       ],
+       "n": 2,
+       "period": 6.0,
+       "color": "cyan",
+       "at": 0.0
+      },
+      {
+       "icon": "dot",
+       "pts": [
+        [
+         26.1,
+         54.8
+        ],
+        [
+         26.4,
+         55.5
+        ],
+        [
+         26.55,
+         56.0
+        ],
+        [
+         26.5,
+         56.5
+        ],
+        [
+         26.2,
+         56.9
+        ],
+        [
+         25.7,
+         57.3
+        ]
+       ],
+       "n": 2,
+       "period": 6.0,
+       "color": "gold",
+       "at": 0.0
+      }
+     ],
+     "camera_from": {
+      "lat": 26.5,
+      "lon": 56.284,
+      "span": 1.944
+     },
+     "w": 3.0
+    },
+    {
+     "view": {
+      "lat": 26.5,
+      "lon": 56.4,
+      "span": 2.6
+     },
+     "movers": [
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         26.1,
+         54.8
+        ],
+        [
+         26.4,
+         55.5
+        ],
+        [
+         26.55,
+         56.0
+        ],
+        [
+         26.5,
+         56.5
+        ],
+        [
+         26.2,
+         56.9
+        ],
+        [
+         25.7,
+         57.3
+        ]
+       ],
+       "n": 4,
+       "period": 6.0,
+       "color": "gold",
+       "at": 0.0
+      }
+     ],
+     "big": {
+      "text": "~20M",
+      "sub": "barrels a day in a normal year",
+      "at": 0.4
+     },
+     "names": false,
+     "src": "EIA STEO, Dec 2026",
+     "camera_from": {
+      "lat": 26.5,
+      "lon": 56.244,
+      "span": 3.9
+     },
+     "w": 3.0
+    },
+    {
+     "view": {
+      "fit": [
+       "Saudi Arabia",
+       "Oman",
+       "Iran"
+      ]
+     },
+     "supply": [
+      {
+       "pts": [
+        [
+         26.3,
+         50.1
+        ],
+        [
+         25.5,
+         46.0
+        ],
+        [
+         24.1,
+         38.1
+        ]
+       ],
+       "label": "",
+       "at": 0.05
+      },
+      {
+       "pts": [
+        [
+         23.9,
+         53.7
+        ],
+        [
+         24.6,
+         55.4
+        ],
+        [
+         25.12,
+         56.34
+        ]
+       ],
+       "label": "",
+       "at": 0.45
+      }
+     ],
+     "chips": [
+      {
+       "text": "PARTIAL BYPASS",
+       "color": "teal",
+       "lat": 23.0,
+       "lon": 46.0,
+       "at": 1.0
+      }
+     ],
+     "src": "EIA",
+     "pins": [
+      {
+       "name": "Yanbu",
+       "lat": 24.1,
+       "lon": 38.1,
+       "dir": "l",
+       "at": 0.5
+      },
+      {
+       "name": "Fujairah",
+       "lat": 25.12,
+       "lon": 56.34,
+       "dir": "r",
+       "at": 0.9
+      }
+     ],
+     "camera_from": {
+      "lat": 28.72,
+      "lon": 48.961,
+      "span": 49.307
+     },
+     "w": 4.788
+    }
+   ]
+  },
+  {
+   "text": "And here is the distinction to keep. Routine is not the same as safe. For decades this was one of the busiest, most ordinary routes on Earth, right up until it was not.",
+   "scene": [
+    {
+     "view": {
+      "lat": 26.55,
+      "lon": 56.45,
+      "span": 2.2
+     },
+     "front": [
+      {
+       "pts": [
+        [
+         26.62,
+         56.2
+        ],
+        [
+         26.72,
+         56.6
+        ]
+       ],
+       "label": "IN",
+       "at": 0.0,
+       "style": "lane",
+       "color": "cyan"
+      },
+      {
+       "pts": [
+        [
+         26.48,
+         56.2
+        ],
+        [
+         26.58,
+         56.6
+        ]
+       ],
+       "label": "OUT",
+       "at": 0.0,
+       "style": "lane",
+       "color": "gold"
+      }
+     ],
+     "movers": [
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         26.1,
+         54.8
+        ],
+        [
+         26.4,
+         55.5
+        ],
+        [
+         26.55,
+         56.0
+        ],
+        [
+         26.5,
+         56.5
+        ],
+        [
+         26.2,
+         56.9
+        ],
+        [
+         25.7,
+         57.3
+        ]
+       ],
+       "n": 3,
+       "period": 7.0,
+       "color": "gold",
+       "at": 0.0
+      },
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         25.8,
+         57.3
+        ],
+        [
+         26.3,
+         56.9
+        ],
+        [
+         26.65,
+         56.5
+        ],
+        [
+         26.7,
+         56.1
+        ],
+        [
+         26.5,
+         55.5
+        ],
+        [
+         26.2,
+         54.8
+        ]
+       ],
+       "n": 3,
+       "period": 7.0,
+       "color": "cyan",
+       "at": 0.0
+      }
+     ],
+     "chips": [
+      {
+       "text": "ROUTINE",
+       "color": "gold",
+       "at": 0.3
+      }
+     ],
+     "names": false,
+     "src": "IMO",
+     "camera_from": {
+      "lat": 26.55,
+      "lon": 56.186,
+      "span": 2.376
+     },
+     "w": 3.266
+    },
+    {
+     "view": {
+      "lat": 26.5,
+      "lon": 56.4,
+      "span": 5.0
+     },
+     "arrows": [
+      {
+       "pts": [
+        [
+         26.8,
+         57.0
+        ],
+        [
+         26.68,
+         56.3
+        ],
+        [
+         26.5,
+         55.6
+        ]
+       ],
+       "label": "",
+       "color": "cyan",
+       "at": 0.05
+      },
+      {
+       "pts": [
+        [
+         26.3,
+         55.6
+        ],
+        [
+         26.5,
+         56.3
+        ],
+        [
+         26.62,
+         57.0
+        ]
+       ],
+       "label": "",
+       "color": "gold",
+       "at": 0.5
+      }
+     ],
+     "chips": [
+      {
+       "text": "BUSIEST ROUTE",
+       "color": "teal",
+       "at": 1.1
+      }
+     ],
+     "names": false,
+     "camera_from": {
+      "lat": 26.5,
+      "lon": 56.4,
+      "span": 3.0
+     },
+     "w": 3.266
+    },
+    {
+     "view": {
+      "lat": 26.55,
+      "lon": 56.45,
+      "span": 2.2
+     },
+     "front": [
+      {
+       "pts": [
+        [
+         26.62,
+         56.2
+        ],
+        [
+         26.72,
+         56.6
+        ]
+       ],
+       "label": "IN",
+       "at": 0.0,
+       "style": "lane",
+       "color": "cyan"
+      },
+      {
+       "pts": [
+        [
+         26.48,
+         56.2
+        ],
+        [
+         26.58,
+         56.6
+        ]
+       ],
+       "label": "OUT",
+       "at": 0.0,
+       "style": "lane",
+       "color": "gold"
+      }
+     ],
+     "movers": [
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         26.1,
+         54.8
+        ],
+        [
+         26.4,
+         55.5
+        ],
+        [
+         26.55,
+         56.0
+        ],
+        [
+         26.5,
+         56.5
+        ],
+        [
+         26.2,
+         56.9
+        ],
+        [
+         25.7,
+         57.3
+        ]
+       ],
+       "n": 3,
+       "period": 7.0,
+       "color": "gold",
+       "at": 0.0,
+       "halt": 1.0
+      },
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         25.8,
+         57.3
+        ],
+        [
+         26.3,
+         56.9
+        ],
+        [
+         26.65,
+         56.5
+        ],
+        [
+         26.7,
+         56.1
+        ],
+        [
+         26.5,
+         55.5
+        ],
+        [
+         26.2,
+         54.8
+        ]
+       ],
+       "n": 3,
+       "period": 7.0,
+       "color": "cyan",
+       "at": 0.0,
+       "halt": 1.0
+      }
+     ],
+     "xs": [
+      {
+       "lat": 26.57,
+       "lon": 56.25,
+       "at": 1.0
+      }
+     ],
+     "pulse": [
+      {
+       "lat": 26.57,
+       "lon": 56.25,
+       "color": "red",
+       "at": 1.0,
+       "n": 3
+      }
+     ],
+     "chips": [
+      {
+       "text": "UNTIL IT WAS NOT",
+       "color": "red",
+       "at": 1.3
+      }
+     ],
+     "names": false,
+     "src": "EIA STEO, Dec 2026",
+     "camera_from": {
+      "lat": 26.55,
+      "lon": 56.186,
+      "span": 2.376
+     },
+     "w": 3.266
+    },
+    {
+     "view": {
+      "fit": [
+       "Egypt",
+       "Iran",
+       "India"
+      ]
+     },
+     "arrows": [
+      {
+       "pts": [
+        [
+         26.8,
+         57.0
+        ],
+        [
+         26.5,
+         55.6
+        ]
+       ],
+       "label": "",
+       "color": "cyan",
+       "at": 0.25
+      },
+      {
+       "pts": [
+        [
+         26.3,
+         55.6
+        ],
+        [
+         26.62,
+         57.0
+        ]
+       ],
+       "label": "",
+       "color": "gold",
+       "at": 0.85
+      }
+     ],
+     "chips": [
+      {
+       "text": "ROUTINE IS NOT SAFE",
+       "color": "gold",
+       "at": 1.45
+      }
+     ],
+     "names": true,
+     "camera_from": {
+      "lat": 24.931,
+      "lon": 61.023,
+      "span": 64.928
+     },
+     "w": 3.266
+    }
+   ]
+  },
+  {
+   "text": "If you want the next map in this series, tell me which strait, canal or border you would like explained. I read every comment.",
+   "scene": [
+    {
+     "view": {
+      "lat": 41.0,
+      "lon": 29.0,
+      "span": 4.5
+     },
+     "pins": [
+      {
+       "name": "Strait of Hormuz",
+       "lat": 26.57,
+       "lon": 56.25,
+       "dir": "u",
+       "at": 0.0
+      },
+      {
+       "name": "Bosphorus",
+       "lat": 41.12,
+       "lon": 29.07,
+       "dir": "r",
+       "at": 1.8
+      }
+     ],
+     "movers": [
+      {
+       "icon": "tanker",
+       "pts": [
+        [
+         40.95,
+         28.95
+        ],
+        [
+         41.05,
+         29.0
+        ],
+        [
+         41.15,
+         29.08
+        ],
+        [
+         41.22,
+         29.12
+        ]
+       ],
+       "n": 2,
+       "period": 4.0,
+       "color": "gold",
+       "at": 1.4
+      }
+     ],
+     "chips": [
+      {
+       "text": "NEXT: BOSPHORUS?",
+       "color": "gold",
+       "at": 2.2
+      }
+     ],
+     "src": "Natural Earth",
+     "arrows": [
+      {
+       "pts": [
+        [
+         26.57,
+         56.25
+        ],
+        [
+         27.6,
+         54.0
+        ],
+        [
+         30.0,
+         48.5
+        ],
+        [
+         33.5,
+         44.0
+        ],
+        [
+         37.5,
+         38.0
+        ],
+        [
+         40.2,
+         32.5
+        ],
+        [
+         41.1,
+         29.15
+        ]
+       ],
+       "label": "",
+       "color": "gold",
+       "at": 0.1,
+       "dur": 2.0
+      }
+     ],
+     "camera_from": {
+      "lat": 26.5,
+      "lon": 56.3,
+      "span": 10
+     },
+     "w": 4.623
+    },
+    {
+     "view": {
+      "fit": [
+       "Turkey",
+       "Egypt",
+       "Saudi Arabia",
+       "Yemen"
+      ]
+     },
+     "pins": [
+      {
+       "name": "Bosphorus",
+       "lat": 41.12,
+       "lon": 29.07,
+       "dir": "r",
+       "at": 0.0
+      },
+      {
+       "name": "Bab el-Mandeb",
+       "lat": 12.6,
+       "lon": 43.3,
+       "dir": "r",
+       "at": 0.3
+      },
+      {
+       "name": "Suez",
+       "lat": 30.5,
+       "lon": 32.3,
+       "dir": "l",
+       "at": 0.7
+      }
+     ],
+     "supply": [
+      {
+       "pts": [
+        [
+         26.5,
+         56.3
+        ],
+        [
+         20.0,
+         60.0
+        ],
+        [
+         12.6,
+         43.3
+        ],
+        [
+         22.0,
+         38.0
+        ],
+        [
+         30.5,
+         32.3
+        ],
+        [
+         36.0,
+         30.0
+        ],
+        [
+         41.1,
+         29.05
+        ]
+       ],
+       "label": "",
+       "color": "gold",
+       "at": 0.05
+      }
+     ],
+     "chips": [
+      {
+       "text": "WHICH ONE NEXT?",
+       "color": "gold",
+       "at": 1.3
+      }
+     ],
+     "src": "Natural Earth",
+     "camera_from": {
+      "lat": 28.346,
+      "lon": 40.172,
+      "span": 62.044
+     },
+     "w": 4.623
+    }
+   ]
+  },
+  {
+   "text": "Subscribe to Frontline Atlas for one clear map explained every week. See you in the next one.",
+   "scene": [
+    {
+     "view": {
+      "lat": 15,
+      "lon": 12,
+      "span": 230
+     },
+     "pins": [
+      {
+       "name": "Strait of Hormuz",
+       "lat": 26.57,
+       "lon": 56.25,
+       "dir": "u",
+       "at": 0.3
+      },
+      {
+       "name": "Bab el-Mandeb",
+       "lat": 12.6,
+       "lon": 43.3,
+       "dir": "l",
+       "at": 0.6499999999999999
+      },
+      {
+       "name": "Suez",
+       "lat": 30.5,
+       "lon": 32.3,
+       "dir": "l",
+       "at": 1.0
+      },
+      {
+       "name": "Bosphorus",
+       "lat": 41.1,
+       "lon": 29.05,
+       "dir": "u",
+       "at": 1.3499999999999999
+      },
+      {
+       "name": "Malacca",
+       "lat": 2.5,
+       "lon": 101.5,
+       "dir": "l",
+       "at": 1.7
+      },
+      {
+       "name": "Panama",
+       "lat": 9.1,
+       "lon": -79.7,
+       "dir": "r",
+       "at": 2.05
+      }
+     ],
+     "pulse": [
+      {
+       "lat": 26.57,
+       "lon": 56.25,
+       "color": "gold",
+       "at": 0.3,
+       "n": 2
+      }
+     ],
+     "chips": [
+      {
+       "text": "ONE MAP A WEEK",
+       "color": "gold",
+       "at": 2.4
+      }
+     ],
+     "src": "Natural Earth",
+     "camera_from": {
+      "lat": 25,
+      "lon": 50,
+      "span": 60
+     },
+     "w": 3.879
+    },
+    {
+     "view": {
+      "lat": 25,
+      "lon": 50,
+      "span": 60
+     },
+     "pins": [
+      {
+       "name": "Strait of Hormuz",
+       "lat": 26.57,
+       "lon": 56.25,
+       "dir": "u",
+       "at": 0.3
+      }
+     ],
+     "fill": [
+      {
+       "c": "Saudi Arabia",
+       "color": "gold",
+       "at": 0.3
+      },
+      {
+       "c": "Iraq",
+       "color": "gold",
+       "at": 0.48
+      },
+      {
+       "c": "Kuwait",
+       "color": "gold",
+       "at": 0.6599999999999999
+      },
+      {
+       "c": "Qatar",
+       "color": "gold",
+       "at": 0.8400000000000001
+      },
+      {
+       "c": "United Arab Emirates",
+       "color": "gold",
+       "at": 1.02
+      },
+      {
+       "c": "Oman",
+       "color": "gold",
+       "at": 1.2
+      }
+     ],
+     "chips": [
+      {
+       "text": "ONE MAP A WEEK",
+       "color": "gold",
+       "at": 1.4
+      }
+     ],
+     "src": "Natural Earth",
+     "camera_from": {
+      "lat": 25.0,
+      "lon": 46.4,
+      "span": 90.0
+     },
+     "w": 3.879
+    }
+   ]
+  }
+ ]
+}

@@ -232,7 +232,9 @@ def _fade(trans):
     if trans == "flash":
         return ",fade=t=in:st=0:d=0.16:color=white"
     if trans == "dip":
-        return ",fade=t=in:st=0:d=0.22"
+        # owner rule (2026-12-13/14): ZERO black frames. A chapter "dip" is now a 0.10 s blink from white (3 frames), the same
+        # language as the reveal flash, never a fade from black (the hormuz v3 full render had 5 x 0.17 s of pure black).
+        return ",fade=t=in:st=0:d=0.10:color=white"
     return ""
 
 

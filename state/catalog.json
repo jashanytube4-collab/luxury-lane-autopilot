@@ -9717,8 +9717,10 @@
   "video_len": 119
  },
  "hamdan bin mohammed opens salem medical fitness smart centre": {
-  "last_short": "2026-11-27",
+  "exp": "E8-question",
+  "last_short": "2026-12-17",
   "long": "2026-10-18",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 43,
   "recut": true,
@@ -9795,8 +9797,17 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    7.38,
+    11.780000000000001
+   ],
+   [
+    52.9,
+    56.910000000000004
+   ]
+  ],
   "video_len": 226
  },
  "hamdan bin mohammed opens smart police station at la mer": {
@@ -10224,6 +10235,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 95
  },
  "hamdan bin mohammed receives the order of the mother of the nation": {

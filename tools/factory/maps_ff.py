@@ -1174,7 +1174,7 @@ class Lineup(Kind):
         d.polygon(pts + [(far, H + 80), (far, -40)], fill=LAND + (255,))
         d.line(pts, fill=GOLD + (230,), width=3)
 
-    LENS_C, LENS_R, LENS_S = (W // 2, 800), 185, 165.0   # magnifier under the line: real hull detail once ships get small
+    LENS_C, LENS_R, LENS_S = (W // 2, 795), 200, 175.0   # magnifier under the line: real hull detail once ships get small
 
     def lens(self, im, t, s, ox, ycl):
         """Pilot r1 fault: pulled out to 100 ships the line is a 19 px hairline on an empty sea (blackdetect 1.1 s). A round
@@ -1189,7 +1189,7 @@ class Lineup(Kind):
         R, S = self.LENS_R, self.LENS_S
         cx, cy = self.LENS_C
         cy += (1 - out_back(a)) * 60
-        lay = Image.new("RGBA", (2 * R, 2 * R), (9, 24, 40, 255))
+        lay = Image.new("RGBA", (2 * R, 2 * R), (24, 62, 92, 255))
         ld = ImageDraw.Draw(lay)
         for j in range(9):                                  # water streaks drift in the lens too
             yy = 30 + j * 37
@@ -1233,6 +1233,9 @@ class Lineup(Kind):
         ox = 4.5 * s                                        # the north coast stays near the left edge while the line grows
         ox += ((W - self.n * s) / 2 - ox) * fin            # then the whole line centres coast to coast
         ycl = 560
+        sea = Image.new("RGBA", (W, H), (0, 0, 0, 0))      # the strait's lit water band behind the line (pilot r1: frame too dark)
+        ImageDraw.Draw(sea).rectangle((0, ycl - 230, W, ycl + 390), fill=(34, 86, 122, 120))
+        im.alpha_composite(sea.filter(ImageFilter.GaussianBlur(90)))
         d = ImageDraw.Draw(im)
         for j in range(26):                                 # current streaks drifting: water, never a still frame
             yy = 140 + (j * 37) % 820

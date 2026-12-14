@@ -17195,9 +17195,11 @@ sb-352806569:
   text_graphic: false
 sb-352806684:
   arab_people: null
-  desc: A pile of UAE banknotes.
+  desc: 'Stock: UAE dirham notes, the money for one kilometre'
   people: false
   tags:
+  - banknote
+  - dirham
   - banknotes
   - cash
   - central bank
@@ -17291,9 +17293,12 @@ sb-352806693:
   text_graphic: false
 sb-352806694:
   arab_people: false
-  desc: 'Stock: UAE dirham banknotes spread on a table, Emirati cash in billions'
+  desc: 'Stock: UAE dirham banknotes, billions of dirhams'
   people: false
   tags:
+  - banknote
+  - cost
+  - dirham
   - abu dhabi
   - banknotes
   - currency
@@ -18704,9 +18709,11 @@ sb-354420882:
   text_graphic: false
 sb-354420884:
   arab_people: null
-  desc: UAE currency coins and banknotes
+  desc: 'Stock: UAE dirham notes and coins, the price'
   people: false
   tags:
+  - dirham
+  - price
   - banknotes
   - building
   - coins
@@ -18792,9 +18799,10 @@ sb-354540780:
   text_graphic: false
 sb-354565636:
   arab_people: null
-  desc: 'Stock: the Museum of the Future in Dubai (Dubai Future Foundation) with the Emirates Towers behind it'
+  desc: 'Stock: the Museum of the Future in Dubai, the city that sells the future'
   people: false
   tags:
+  - future
   - building
   - city
   - dubai
@@ -23386,9 +23394,10 @@ sb-354534776:
   - fast
 sb-349101760:
   arab_people: null
-  desc: 'Stock: Dubai skyline with Burj Khalifa at night (aerial)'
+  desc: 'Stock: the Dubai skyline and the Burj Khalifa in the blue hour'
   people: false
   tags:
+  - burj
   - city
   - dubai
   - night
@@ -23420,9 +23429,12 @@ sb-355294128:
   - world
 sb-11019421:
   arab_people: null
-  desc: 'Stock: aerial view of the Burj Khalifa and the luxury towers of Dubai'
+  desc: 'Stock: Downtown Dubai from the air, beside the Burj Khalifa'
   people: false
   tags:
+  - aerial
+  - burj
+  - downtown
   - city
   - dubai
   - skyline
@@ -28758,9 +28770,11 @@ sb-354467577:
   - tower
 sb-354946233:
   arab_people: null
-  desc: 'Stock: concrete pours onto steel bars at a building site'
+  desc: 'Stock: steel bars and piles on a building site seen from above, building sites'
   people: false
   tags:
+  - building
+  - site
   - concrete
   - construction
   - steel
@@ -28793,16 +28807,21 @@ sb-354769074:
   - night
 sb-347090828:
   arab_people: null
-  desc: 'Stock: a deep tunnel under construction, rails and lights underground'
+  desc: 'Stock: a deep rail tunnel under construction, what digging underground looks like'
   people: false
   tags:
+  - dig
+  - tunnel
+  - underground
   - construction
   - train
 sb-4154237:
   arab_people: null
-  desc: 'Stock: a huge tunnel dug into the ground, lights along the walls'
+  desc: 'Stock: inside a tunnel under construction, kilometres of tunnels'
   people: false
   tags:
+  - tunnel
+  - underground
   - construction
   - ground
 sb-347793274:
@@ -28994,9 +29013,11 @@ sb-347581141:
   - terminal
 sb-352447072:
   arab_people: null
-  desc: 'Stock: crowds of travellers walking, seen from straight above (timelapse)'
+  desc: 'Stock: crowds of passengers walking, seen from above, thousands of passengers every hour'
   people: true
   tags:
+  - passenger
+  - walking
   - crowd
   - people
   faces: false
@@ -33067,9 +33088,10 @@ sb-354861428:
   - skyline
 sb-354862191:
   arab_people: null
-  desc: 'Stock: aerial view of the towers of Al Reem Island, Abu Dhabi, beside the mangroves'
+  desc: 'Stock: drone view over Dubai, the city the full network would cross'
   people: false
   tags:
+  - dubai
   - aerial
   - building
   - city
@@ -33952,9 +33974,11 @@ sb-9683800:
   - screen
 sb-354573123:
   arab_people: null
-  desc: 'Stock: the Burj Khalifa between palm trees in Downtown Dubai'
+  desc: 'Stock: the Burj Khalifa behind palm trees, somewhere in Dubai'
   people: false
   tags:
+  - burj
+  - city
   - dubai
   - palm
   - tower
@@ -36331,9 +36355,14 @@ sb-355339135:
   - dubai
 sb-358951297:
   arab_people: null
-  desc: 'Stock: cranes over a new waterfront building site in Dubai, the Marina towers behind'
+  desc: 'Stock: the skyline of Dubai with new towers rising, a city whose population and residents keep growing'
   people: false
   tags:
+  - city
+  - population
+  - resident
+  - skyline
+  - tower
   - building
   - crane
   - dubai
@@ -52686,3 +52715,2064 @@ sb-358071784:
   - screen
   - tower
   - wall
+sb-354568603:
+  arab_people: null
+  desc: 'Stock: the towers and the road bridges of Sheikh Zayed Road in Dubai, a project that is not on a road'
+  people: false
+  tags:
+  - bridge
+  - city
+  - dubai
+  - road
+  - tower
+sb-353857473:
+  arab_people: null
+  desc: 'Stock: the rooftops of Madinat Jumeirah in Dubai, where the World Governments Summit meets'
+  people: false
+  tags:
+  - city
+  - dubai
+  - roof
+  - summit
+sb-10888701:
+  arab_people: null
+  desc: 'Stock: drone view down on Sheikh Zayed Road traffic in Dubai, the most crowded parts of the city'
+  people: false
+  tags:
+  - aerial
+  - city
+  - crowded
+  - dubai
+  - road
+  - traffic
+sb-354765043:
+  arab_people: null
+  desc: 'Stock: time-lapse rushing through Downtown Dubai at night towards the Burj Khalifa, from one part of the city to another'
+  people: false
+  tags:
+  - burj
+  - city
+  - downtown
+  - dubai
+  - night
+sb-347193198:
+  arab_people: null
+  desc: 'Stock: the city of Las Vegas at dusk'
+  people: false
+  tags:
+  - city
+  - las
+  - vegas
+sb-352840100:
+  arab_people: null
+  desc: 'Stock: the Las Vegas Convention Center, the city''s huge convention centre'
+  people: false
+  tags:
+  - building
+  - centre
+  - convention
+  - las
+  - vegas
+sb-10907947:
+  arab_people: null
+  desc: 'Stock: a white Tesla, an ordinary Tesla car, driving down a road'
+  people: false
+  tags:
+  - car
+  - driving
+  - road
+  - tesla
+sb-354038793:
+  arab_people: null
+  desc: 'Stock: a driver''s hands on the steering wheel, a human driver'
+  people: true
+  tags:
+  - car
+  - driver
+  - hands
+  - wheel
+  faces: false
+sb-352328781:
+  arab_people: null
+  desc: 'Stock: drone view of traffic on a wide road in Dubai, its roads'
+  people: false
+  tags:
+  - car
+  - dubai
+  - road
+  - traffic
+sb-354991147:
+  arab_people: null
+  desc: 'Stock: a person walking past palm trees on a Dubai street, people in the city'
+  people: true
+  tags:
+  - city
+  - dubai
+  - people
+  - street
+  faces: false
+sb-121616:
+  arab_people: null
+  desc: 'Stock: time-lapse of traffic on Sheikh Zayed Road in Dubai, pressure on the same streets'
+  people: false
+  tags:
+  - car
+  - dubai
+  - road
+  - street
+  - traffic
+sb-354573178:
+  arab_people: null
+  desc: 'Stock: the busiest district of Dubai, Downtown and Sheikh Zayed Road, with very little room left'
+  people: false
+  tags:
+  - city
+  - district
+  - downtown
+  - dubai
+  - road
+sb-4155104:
+  arab_people: null
+  desc: 'Stock: a lit tunnel being dug under the ground'
+  people: true
+  tags:
+  - construction
+  - ground
+  - tunnel
+  - underground
+  faces: false
+sb-10987466:
+  arab_people: null
+  desc: 'Stock: time-lapse of the Burj Khalifa in Downtown Dubai, a city in a hurry'
+  people: false
+  tags:
+  - burj
+  - city
+  - downtown
+  - dubai
+sb-354774627:
+  arab_people: null
+  desc: 'Stock: drone view of the financial district of Dubai on Sheikh Zayed Road, home of the Dubai International Financial Centre'
+  people: false
+  tags:
+  - centre
+  - district
+  - dubai
+  - financial
+  - road
+sb-111104:
+  arab_people: null
+  desc: 'Stock: the giant waterfall inside the Dubai Mall'
+  people: false
+  tags:
+  - dubai
+  - mall
+sb-354565937:
+  arab_people: null
+  desc: 'Stock: taxis and cars in Dubai traffic on a city street, a drive in traffic'
+  people: false
+  tags:
+  - street
+  - car
+  - drive
+  - dubai
+  - taxi
+  - traffic
+sb-354774608:
+  arab_people: null
+  desc: 'Stock: the towers of Business Bay in Dubai, where the full network would reach'
+  people: false
+  tags:
+  - bay
+  - business
+  - city
+  - dubai
+  - tower
+sb-359077100:
+  arab_people: null
+  desc: 'Stock: a precast concrete factory yard with a gantry crane, where concrete pieces are cast'
+  people: false
+  tags:
+  - concrete
+  - crane
+  - factory
+  - piece
+  - precast
+sb-354169354:
+  arab_people: null
+  desc: 'Stock: a crane lifts heavy precast concrete pieces'
+  people: false
+  tags:
+  - concrete
+  - crane
+  - heavy
+  - piece
+sb-354023461:
+  arab_people: null
+  desc: 'Stock: an official stamp on documents, permits from government bodies'
+  people: true
+  tags:
+  - document
+  - government
+  - permit
+  - stamp
+  faces: false
+sb-358791651:
+  arab_people: null
+  desc: 'Stock: an excavator bucket digging into the ground, digging'
+  people: false
+  tags:
+  - digging
+  - excavator
+  - ground
+sb-354792549:
+  arab_people: null
+  desc: 'Stock: Business Bay in Dubai at night, one of the districts the full network would reach'
+  people: false
+  tags:
+  - bay
+  - business
+  - city
+  - dubai
+  - night
+sb-134324:
+  arab_people: null
+  desc: 'Stock: a driverless Dubai Metro train on its track, a city with a driverless metro'
+  people: false
+  tags:
+  - driverless
+  - dubai
+  - metro
+  - train
+sb-354569733:
+  arab_people: null
+  desc: 'Stock: the view from the front of a Dubai Metro train on its track, a metro with trains and bridges'
+  people: false
+  tags:
+  - bridge
+  - dubai
+  - metro
+  - track
+  - train
+sb-354776636:
+  arab_people: null
+  desc: 'Stock: a big Dubai road beside the metro line, another traffic jam the city wants to avoid'
+  people: false
+  tags:
+  - dubai
+  - metro
+  - road
+  - traffic
+sb-354792992:
+  arab_people: null
+  desc: 'Stock: a Dubai Metro station on Sheikh Zayed Road between the towers, from above'
+  people: false
+  tags:
+  - aerial
+  - dubai
+  - metro
+  - road
+  - station
+sb-354776285:
+  arab_people: null
+  desc: 'Stock: a Dubai Metro train crossing its bridge over a big Dubai road, mobility in the city'
+  people: false
+  tags:
+  - mobility
+  - bridge
+  - dubai
+  - metro
+  - road
+  - train
+sb-10888713:
+  arab_people: null
+  desc: 'Stock: Sheikh Zayed Road at night, rivers of car lights through Downtown Dubai, the streets under which no digging has begun'
+  people: false
+  tags:
+  - street
+  - dubai
+  - night
+  - road
+  - traffic
+sb-10958156:
+  arab_people: null
+  desc: 'Stock: a thumb typing on a phone keyboard, close up'
+  people: true
+  tags:
+  - app
+  - book
+  - phone
+  - typing
+  faces: false
+sb-348761059:
+  arab_people: null
+  desc: 'Stock: a hand signs a contract with a pen at a table, close up'
+  people: true
+  tags:
+  - table
+  - contract
+  - hand
+  - pen
+  - sign
+  faces: false
+sb-354449575:
+  arab_people: null
+  desc: 'Stock: a hand signs an official document, the contracts'
+  people: true
+  tags:
+  - contract
+  - document
+  - sign
+  faces: false
+sb-353304357:
+  arab_people: null
+  desc: 'Stock: Dubai at dusk from high above, the city lights coming on'
+  people: false
+  tags:
+  - aerial
+  - city
+  - dubai
+  - dusk
+sb-353806520:
+  arab_people: null
+  desc: 'Stock: a worker levels freshly cast concrete, face not shown'
+  people: true
+  tags:
+  - cast
+  - concrete
+  - worker
+  faces: false
+sb-351711555:
+  arab_people: null
+  desc: 'Stock: a car ride through a long lit road tunnel'
+  people: false
+  tags:
+  - ride
+  - car
+  - drive
+  - road
+  - tunnel
+sb-7007781:
+  arab_people: null
+  desc: 'Stock: a car ride through a lit road tunnel'
+  people: false
+  tags:
+  - ride
+  - car
+  - drive
+  - tunnel
+sb-11033521:
+  arab_people: null
+  desc: 'Stock: the Burj Khalifa and Downtown Dubai from the air'
+  people: false
+  tags:
+  - aerial
+  - burj
+  - downtown
+  - dubai
+clip:dl-d1-3:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-ss-8:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-d1-13:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-ss-9:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-d1-11:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-ms-36:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-ms-28:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-ss-7:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-d1-16:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-w6-1:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-w6-4:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-jp-4:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-d1-17:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-pf-2:
+  arab_people: null
+  desc: 'The Boring Company tunnel boring machine Prufrock: its cutting head, the machine and its tunnel'
+  hamdan: 0.0
+  people: false
+  tags:
+  - digging
+  - machine
+  - tunnel
+clip:dl-d1-1:
+  arab_people: true
+  desc: 'The World Governments Summit in Dubai: the venue, the halls and the crowds'
+  hamdan: 0.0
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-d1-2:
+  arab_people: true
+  desc: 'The World Governments Summit in Dubai: the venue, the halls and the crowds'
+  hamdan: 0.0
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-ms-20:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-d1-18:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-mk-24:
+  arab_people: false
+  desc: Elon Musk joins the World Governments Summit by video on the giant screen, Minister Omar Al Olama on the stage below
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - minister
+  - screen
+  - stage
+  - summit
+  - video
+clip:dl-mk-14:
+  arab_people: true
+  desc: The audience in the main hall of the World Governments Summit, the lights go down
+  hamdan: 0.0
+  people: true
+  tags:
+  - audience
+  - hall
+  - people
+  - summit
+clip:dl-mk-2L:
+  arab_people: false
+  desc: Elon Musk joins the World Governments Summit by video on the giant screen, Minister Omar Al Olama on the stage below
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - minister
+  - screen
+  - stage
+  - summit
+  - video
+clip:dl-mk-28:
+  arab_people: true
+  desc: The audience in the main hall of the World Governments Summit, the lights go down
+  hamdan: 0.0
+  people: true
+  tags:
+  - audience
+  - hall
+  - people
+  - summit
+clip:dl-mk-17:
+  arab_people: false
+  desc: Elon Musk joins the World Governments Summit by video on the giant screen, Minister Omar Al Olama on the stage below
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - minister
+  - screen
+  - stage
+  - summit
+  - video
+clip:dl-mk-15:
+  arab_people: true
+  desc: The audience in the main hall of the World Governments Summit, the lights go down
+  hamdan: 0.0
+  people: true
+  tags:
+  - audience
+  - hall
+  - people
+  - summit
+clip:dl-d1-12:
+  arab_people: true
+  desc: 'The World Governments Summit in Dubai: the venue, the halls and the crowds'
+  hamdan: 0.0
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-mk-42:
+  arab_people: true
+  desc: The audience in the main hall of the World Governments Summit, the lights go down
+  hamdan: 0.0
+  people: true
+  tags:
+  - audience
+  - hall
+  - people
+  - summit
+clip:dl-mk-53:
+  arab_people: true
+  desc: The audience in the main hall of the World Governments Summit, the lights go down
+  hamdan: 0.0
+  people: true
+  tags:
+  - audience
+  - hall
+  - people
+  - summit
+clip:dl-mk-9L:
+  arab_people: false
+  desc: Elon Musk joins the World Governments Summit by video on the giant screen, Minister Omar Al Olama on the stage below
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - minister
+  - screen
+  - stage
+  - summit
+  - video
+clip:dl-ls-4L:
+  arab_people: null
+  desc: 'The Boring Company film of its Loop: a Tesla drives into a narrow lit tunnel, through it and rises up again'
+  hamdan: 0.0
+  people: false
+  tags:
+  - car
+  - tesla
+  - tunnel
+  - underground
+clip:dl-mk-27:
+  arab_people: true
+  desc: The audience in the main hall of the World Governments Summit, the lights go down
+  hamdan: 0.0
+  people: true
+  tags:
+  - audience
+  - hall
+  - people
+  - summit
+clip:dl-ls-2:
+  arab_people: null
+  desc: 'The Boring Company film of its Loop: a Tesla drives into a narrow lit tunnel, through it and rises up again'
+  hamdan: 0.0
+  people: false
+  tags:
+  - car
+  - tesla
+  - tunnel
+  - underground
+clip:dl-ms-12:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-ms-13:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-pv-3:
+  arab_people: true
+  desc: The Dubai Loop stand at the World Governments Summit and the agreement to build the Dubai Loop
+  hamdan: 0.0
+  people: true
+  tags:
+  - meeting
+  - model
+  - signing
+  - stand
+  - tesla
+  - tunnel
+clip:dl-pv-7:
+  arab_people: true
+  desc: The Dubai Loop stand at the World Governments Summit and the agreement to build the Dubai Loop
+  hamdan: 0.0
+  people: true
+  tags:
+  - meeting
+  - model
+  - signing
+  - stand
+  - tesla
+  - tunnel
+clip:dl-mo-4:
+  arab_people: true
+  desc: Prince Hamdan watches the signing of the Dubai Loop agreement between the Roads and Transport Authority and The Boring Company
+  hamdan: 0.85
+  people: true
+  tags:
+  - agreement
+  - meeting
+  - people
+  - signing
+clip:dl-ms-21:
+  arab_people: true
+  desc: 'The World Governments Summit in Dubai: the venue, the halls and the crowds'
+  hamdan: 0.0
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-pf-4:
+  arab_people: null
+  desc: 'The Boring Company tunnel boring machine Prufrock: its cutting head, the machine and its tunnel'
+  hamdan: 0.0
+  people: false
+  tags:
+  - digging
+  - machine
+  - tunnel
+clip:dl-mo-1:
+  arab_people: true
+  desc: Prince Hamdan watches the signing of the Dubai Loop agreement between the Roads and Transport Authority and The Boring Company
+  hamdan: 0.85
+  people: true
+  tags:
+  - agreement
+  - meeting
+  - people
+  - signing
+clip:dl-ms-17:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-mo-3:
+  arab_people: true
+  desc: Prince Hamdan watches the signing of the Dubai Loop agreement between the Roads and Transport Authority and The Boring Company
+  hamdan: 0.85
+  people: true
+  tags:
+  - agreement
+  - meeting
+  - people
+  - signing
+clip:dl-d1-5:
+  arab_people: true
+  desc: 'The World Governments Summit in Dubai: the venue, the halls and the crowds'
+  hamdan: 0.0
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-ms-19:
+  arab_people: true
+  desc: 'The World Governments Summit in Dubai: the venue, the halls and the crowds'
+  hamdan: 0.0
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-ms-14:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-ms-15:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-ms-16:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-ms-18:
+  arab_people: true
+  desc: 'The World Governments Summit in Dubai: the venue, the halls and the crowds'
+  hamdan: 0.0
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-mk-51L:
+  arab_people: false
+  desc: Elon Musk joins the World Governments Summit by video on the giant screen, Minister Omar Al Olama on the stage below
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - minister
+  - screen
+  - stage
+  - summit
+  - video
+clip:dl-vt-5:
+  arab_people: false
+  desc: 'The Boring Company film: time-lapse of the Las Vegas Convention Center Loop station, Tesla cars and passengers'
+  hamdan: 0.0
+  people: true
+  tags:
+  - car
+  - las
+  - passenger
+  - station
+  - tesla
+  - vegas
+clip:dl-ls-8L:
+  arab_people: null
+  desc: 'The Boring Company film of its Loop: a Tesla drives into a narrow lit tunnel, through it and rises up again'
+  hamdan: 0.0
+  people: false
+  tags:
+  - car
+  - tesla
+  - tunnel
+  - underground
+clip:dl-ls-1:
+  arab_people: null
+  desc: 'The Boring Company film of its Loop: a Tesla drives into a narrow lit tunnel, through it and rises up again'
+  hamdan: 0.0
+  people: false
+  tags:
+  - car
+  - tesla
+  - tunnel
+  - underground
+clip:dl-ls-7:
+  arab_people: null
+  desc: 'The Boring Company film of its Loop: a Tesla drives into a narrow lit tunnel, through it and rises up again'
+  hamdan: 0.0
+  people: false
+  tags:
+  - car
+  - tesla
+  - tunnel
+  - underground
+clip:dl-ls-16:
+  arab_people: null
+  desc: 'The Boring Company film of its Loop: a Tesla drives into a narrow lit tunnel, through it and rises up again'
+  hamdan: 0.0
+  people: false
+  tags:
+  - car
+  - tesla
+  - tunnel
+  - underground
+clip:dl-ls-18L:
+  arab_people: null
+  desc: 'The Boring Company film of its Loop: a Tesla drives into a narrow lit tunnel, through it and rises up again'
+  hamdan: 0.0
+  people: false
+  tags:
+  - car
+  - tesla
+  - tunnel
+  - underground
+clip:dl-vt-13:
+  arab_people: false
+  desc: 'The Boring Company film: time-lapse of the Las Vegas Convention Center Loop station, Tesla cars and passengers'
+  hamdan: 0.0
+  people: true
+  tags:
+  - car
+  - las
+  - passenger
+  - station
+  - tesla
+  - vegas
+clip:dl-vt-15:
+  arab_people: false
+  desc: 'The Boring Company film: time-lapse of the Las Vegas Convention Center Loop station, Tesla cars and passengers'
+  hamdan: 0.0
+  people: true
+  tags:
+  - car
+  - las
+  - passenger
+  - station
+  - tesla
+  - vegas
+clip:dl-vt-11:
+  arab_people: false
+  desc: 'The Boring Company film: time-lapse of the Las Vegas Convention Center Loop station, Tesla cars and passengers'
+  hamdan: 0.0
+  people: true
+  tags:
+  - car
+  - las
+  - passenger
+  - station
+  - tesla
+  - vegas
+clip:dl-vt-16L:
+  arab_people: false
+  desc: 'The Boring Company film: time-lapse of the Las Vegas Convention Center Loop station, Tesla cars and passengers'
+  hamdan: 0.0
+  people: true
+  tags:
+  - car
+  - las
+  - passenger
+  - station
+  - tesla
+  - vegas
+clip:dl-pf-7:
+  arab_people: null
+  desc: 'The Boring Company tunnel boring machine Prufrock: its cutting head, the machine and its tunnel'
+  hamdan: 0.0
+  people: false
+  tags:
+  - digging
+  - machine
+  - tunnel
+clip:dl-pf-8:
+  arab_people: null
+  desc: 'The Boring Company tunnel boring machine Prufrock: its cutting head, the machine and its tunnel'
+  hamdan: 0.0
+  people: false
+  tags:
+  - digging
+  - machine
+  - tunnel
+clip:dl-em-2L:
+  arab_people: null
+  desc: 'The Boring Company film: the Prufrock machine breaks out of the earth at the end of its tunnel in Texas'
+  hamdan: 0.0
+  people: false
+  tags:
+  - earth
+  - machine
+  - texas
+  - tunnel
+clip:dl-w7-4:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-bl-2:
+  arab_people: true
+  desc: 'Dubai Metro Blue Line: Sheikh Mohammed launches its tunnelling works, the tunnel boring machine and the site'
+  hamdan: 0.0
+  people: true
+  tags:
+  - blue
+  - line
+  - machine
+  - metro
+  - tunnel
+clip:dl-zp-6:
+  arab_people: null
+  desc: 'The Boring Company film: tunnelling with nobody inside the tunnel, operators steer from a control room'
+  hamdan: 0.0
+  people: false
+  tags:
+  - control
+  - machine
+  - room
+  - tunnel
+clip:dl-pf-13:
+  arab_people: null
+  desc: 'The Boring Company tunnel boring machine Prufrock: its cutting head, the machine and its tunnel'
+  hamdan: 0.0
+  people: false
+  tags:
+  - digging
+  - machine
+  - tunnel
+clip:dl-rv-10:
+  arab_people: true
+  desc: Sheikh Mohammed bin Rashid, Ruler of Dubai, stops at the Dubai Loop stand of the transport authority at the summit
+  hamdan: 0.0
+  people: true
+  tags:
+  - father
+  - sheikh
+  - stand
+clip:dl-pf-5:
+  arab_people: null
+  desc: 'The Boring Company tunnel boring machine Prufrock: its cutting head, the machine and its tunnel'
+  hamdan: 0.0
+  people: false
+  tags:
+  - digging
+  - machine
+  - tunnel
+clip:dl-jp-12:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-w6-9:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-ls-17:
+  arab_people: null
+  desc: 'The Boring Company film of its Loop: a Tesla drives into a narrow lit tunnel, through it and rises up again'
+  hamdan: 0.0
+  people: false
+  tags:
+  - car
+  - tesla
+  - tunnel
+  - underground
+clip:dl-d1-7:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-ms-27:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-pv-8:
+  arab_people: true
+  desc: The Dubai Loop stand at the World Governments Summit and the agreement to build the Dubai Loop
+  hamdan: 0.0
+  people: true
+  tags:
+  - meeting
+  - model
+  - signing
+  - stand
+  - tesla
+  - tunnel
+clip:dl-pv-9:
+  arab_people: true
+  desc: The Dubai Loop stand at the World Governments Summit and the agreement to build the Dubai Loop
+  hamdan: 0.0
+  people: true
+  tags:
+  - meeting
+  - model
+  - signing
+  - stand
+  - tesla
+  - tunnel
+clip:dl-rb-1:
+  arab_people: null
+  desc: 'The Boring Company film: robot arms lift curved concrete pieces and build the rings of the tunnel'
+  hamdan: 0.0
+  people: false
+  tags:
+  - concrete
+  - piece
+  - ring
+  - robot
+  - tunnel
+clip:dl-pv-6:
+  arab_people: true
+  desc: The Dubai Loop stand at the World Governments Summit and the agreement to build the Dubai Loop
+  hamdan: 0.0
+  people: true
+  tags:
+  - meeting
+  - model
+  - signing
+  - stand
+  - tesla
+  - tunnel
+clip:dl-pv-2:
+  arab_people: true
+  desc: The Dubai Loop stand at the World Governments Summit and the agreement to build the Dubai Loop
+  hamdan: 0.0
+  people: true
+  tags:
+  - meeting
+  - model
+  - signing
+  - stand
+  - tesla
+  - tunnel
+clip:dl-pf-6:
+  arab_people: null
+  desc: 'The Boring Company tunnel boring machine Prufrock: its cutting head, the machine and its tunnel'
+  hamdan: 0.0
+  people: false
+  tags:
+  - digging
+  - machine
+  - tunnel
+clip:dl-zp-14:
+  arab_people: null
+  desc: 'The Boring Company film: tunnelling with nobody inside the tunnel, operators steer from a control room'
+  hamdan: 0.0
+  people: false
+  tags:
+  - control
+  - machine
+  - room
+  - tunnel
+clip:dl-pf-19:
+  arab_people: null
+  desc: 'The Boring Company tunnel boring machine Prufrock: its cutting head, the machine and its tunnel'
+  hamdan: 0.0
+  people: false
+  tags:
+  - digging
+  - machine
+  - tunnel
+clip:dl-pf-10:
+  arab_people: null
+  desc: 'The Boring Company tunnel boring machine Prufrock: its cutting head, the machine and its tunnel'
+  hamdan: 0.0
+  people: false
+  tags:
+  - digging
+  - machine
+  - tunnel
+clip:dl-ls-13:
+  arab_people: null
+  desc: 'The Boring Company film of its Loop: a Tesla drives into a narrow lit tunnel, through it and rises up again'
+  hamdan: 0.0
+  people: false
+  tags:
+  - car
+  - tesla
+  - tunnel
+  - underground
+clip:dl-pv-4:
+  arab_people: true
+  desc: The Dubai Loop stand at the World Governments Summit and the agreement to build the Dubai Loop
+  hamdan: 0.0
+  people: true
+  tags:
+  - meeting
+  - model
+  - signing
+  - stand
+  - tesla
+  - tunnel
+clip:dl-ls-14:
+  arab_people: null
+  desc: 'The Boring Company film of its Loop: a Tesla drives into a narrow lit tunnel, through it and rises up again'
+  hamdan: 0.0
+  people: false
+  tags:
+  - car
+  - tesla
+  - tunnel
+  - underground
+clip:dl-zp-2:
+  arab_people: null
+  desc: 'The Boring Company film: tunnelling with nobody inside the tunnel, operators steer from a control room'
+  hamdan: 0.0
+  people: false
+  tags:
+  - control
+  - machine
+  - room
+  - tunnel
+clip:dl-pf-9:
+  arab_people: null
+  desc: 'The Boring Company tunnel boring machine Prufrock: its cutting head, the machine and its tunnel'
+  hamdan: 0.0
+  people: false
+  tags:
+  - digging
+  - machine
+  - tunnel
+clip:dl-pv-1:
+  arab_people: null
+  desc: 'The Dubai Loop stand of the transport authority at the summit: a white Tesla inside a model of the tunnel'
+  hamdan: 0.0
+  people: false
+  tags:
+  - model
+  - stand
+  - tesla
+  - tunnel
+clip:dl-rv-5:
+  arab_people: true
+  desc: Sheikh Mohammed bin Rashid, Ruler of Dubai, stops at the Dubai Loop stand of the transport authority at the summit
+  hamdan: 0.0
+  people: true
+  tags:
+  - father
+  - sheikh
+  - stand
+clip:dl-ms-1:
+  arab_people: true
+  desc: 'The World Governments Summit in Dubai: the venue, the halls and the crowds'
+  hamdan: 0.0
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-rv-1:
+  arab_people: true
+  desc: Sheikh Mohammed bin Rashid, Ruler of Dubai, stops at the Dubai Loop stand of the transport authority at the summit
+  hamdan: 0.0
+  people: true
+  tags:
+  - father
+  - sheikh
+  - stand
+clip:dl-rv-4:
+  arab_people: true
+  desc: Sheikh Mohammed bin Rashid, Ruler of Dubai, stops at the Dubai Loop stand of the transport authority at the summit
+  hamdan: 0.0
+  people: true
+  tags:
+  - father
+  - sheikh
+  - stand
+clip:dl-rv-2:
+  arab_people: true
+  desc: Sheikh Mohammed bin Rashid, Ruler of Dubai, stops at the Dubai Loop stand of the transport authority at the summit
+  hamdan: 0.0
+  people: true
+  tags:
+  - father
+  - sheikh
+  - stand
+clip:dl-w7-3:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-ss-1:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-w7-1:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-ss-11:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-zp-7:
+  arab_people: null
+  desc: 'The Boring Company film: tunnelling with nobody inside the tunnel, operators steer from a control room'
+  hamdan: 0.0
+  people: false
+  tags:
+  - control
+  - machine
+  - room
+  - tunnel
+clip:dl-pf-1:
+  arab_people: null
+  desc: 'The Boring Company tunnel boring machine Prufrock: its cutting head, the machine and its tunnel'
+  hamdan: 0.0
+  people: false
+  tags:
+  - digging
+  - machine
+  - tunnel
+clip:dl-pf-11:
+  arab_people: null
+  desc: 'The Boring Company tunnel boring machine Prufrock: its cutting head, the machine and its tunnel'
+  hamdan: 0.0
+  people: false
+  tags:
+  - digging
+  - machine
+  - tunnel
+clip:dl-em-5L:
+  arab_people: null
+  desc: 'The Boring Company film: the Prufrock machine breaks out of the earth at the end of its tunnel in Texas'
+  hamdan: 0.0
+  people: false
+  tags:
+  - earth
+  - machine
+  - texas
+  - tunnel
+clip:dl-em-4:
+  arab_people: null
+  desc: 'The Boring Company film: the Prufrock machine breaks out of the earth at the end of its tunnel in Texas'
+  hamdan: 0.0
+  people: false
+  tags:
+  - earth
+  - machine
+  - texas
+  - tunnel
+clip:dl-pf-16:
+  arab_people: null
+  desc: 'The Boring Company tunnel boring machine Prufrock: its cutting head, the machine and its tunnel'
+  hamdan: 0.0
+  people: false
+  tags:
+  - digging
+  - machine
+  - tunnel
+clip:dl-zp-13:
+  arab_people: null
+  desc: 'The Boring Company film: tunnelling with nobody inside the tunnel, operators steer from a control room'
+  hamdan: 0.0
+  people: false
+  tags:
+  - control
+  - machine
+  - room
+  - tunnel
+clip:dl-rb-8L:
+  arab_people: null
+  desc: 'The Boring Company film: robot arms lift curved concrete pieces and build the rings of the tunnel'
+  hamdan: 0.0
+  people: false
+  tags:
+  - concrete
+  - piece
+  - ring
+  - robot
+  - tunnel
+clip:dl-zp-10:
+  arab_people: null
+  desc: 'The Boring Company film: tunnelling with nobody inside the tunnel, operators steer from a control room'
+  hamdan: 0.0
+  people: false
+  tags:
+  - control
+  - machine
+  - room
+  - tunnel
+clip:dl-zp-5:
+  arab_people: null
+  desc: 'The Boring Company film: tunnelling with nobody inside the tunnel, operators steer from a control room'
+  hamdan: 0.0
+  people: false
+  tags:
+  - control
+  - machine
+  - room
+  - tunnel
+clip:dl-zp-1:
+  arab_people: null
+  desc: 'The Boring Company film: tunnelling with nobody inside the tunnel, operators steer from a control room'
+  hamdan: 0.0
+  people: false
+  tags:
+  - control
+  - machine
+  - room
+  - tunnel
+clip:dl-zp-16:
+  arab_people: null
+  desc: 'The Boring Company film: tunnelling with nobody inside the tunnel, operators steer from a control room'
+  hamdan: 0.0
+  people: false
+  tags:
+  - control
+  - machine
+  - room
+  - tunnel
+clip:dl-pf-18:
+  arab_people: null
+  desc: 'The Boring Company tunnel boring machine Prufrock: its cutting head, the machine and its tunnel'
+  hamdan: 0.0
+  people: false
+  tags:
+  - digging
+  - machine
+  - tunnel
+clip:dl-rb-4L:
+  arab_people: null
+  desc: 'The Boring Company film: robot arms lift curved concrete pieces and build the rings of the tunnel'
+  hamdan: 0.0
+  people: false
+  tags:
+  - concrete
+  - piece
+  - ring
+  - robot
+  - tunnel
+clip:dl-zp-9:
+  arab_people: null
+  desc: 'The Boring Company film: tunnelling with nobody inside the tunnel, operators steer from a control room'
+  hamdan: 0.0
+  people: false
+  tags:
+  - control
+  - machine
+  - room
+  - tunnel
+clip:dl-d1-15:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-sp-3:
+  arab_people: true
+  desc: Prince Hamdan meets Steve Davis, the president of The Boring Company, in his office and hears the progress report
+  hamdan: 0.85
+  people: true
+  tags:
+  - meeting
+  - office
+  - people
+clip:dl-sp-2:
+  arab_people: true
+  desc: Steve Davis, president of The Boring Company, and Roads and Transport Authority officials in Sheikh Hamdan's office
+  hamdan: 0.0
+  people: true
+  tags:
+  - meeting
+  - office
+  - people
+clip:dl-sp-4:
+  arab_people: true
+  desc: Steve Davis, president of The Boring Company, and Roads and Transport Authority officials in Sheikh Hamdan's office
+  hamdan: 0.0
+  people: true
+  tags:
+  - meeting
+  - office
+  - people
+clip:dl-sp-1:
+  arab_people: true
+  desc: Prince Hamdan meets Steve Davis, the president of The Boring Company, in his office and hears the progress report
+  hamdan: 0.85
+  people: true
+  tags:
+  - meeting
+  - office
+  - people
+clip:dl-zp-3:
+  arab_people: null
+  desc: 'The Boring Company film: tunnelling with nobody inside the tunnel, operators steer from a control room'
+  hamdan: 0.0
+  people: false
+  tags:
+  - control
+  - machine
+  - room
+  - tunnel
+clip:dl-pf-14:
+  arab_people: null
+  desc: 'The Boring Company tunnel boring machine Prufrock: its cutting head, the machine and its tunnel'
+  hamdan: 0.0
+  people: false
+  tags:
+  - digging
+  - machine
+  - tunnel
+clip:dl-zp-11:
+  arab_people: null
+  desc: 'The Boring Company film: tunnelling with nobody inside the tunnel, operators steer from a control room'
+  hamdan: 0.0
+  people: false
+  tags:
+  - control
+  - machine
+  - room
+  - tunnel
+clip:dl-pf-17:
+  arab_people: null
+  desc: 'The Boring Company tunnel boring machine Prufrock: its cutting head, the machine and its tunnel'
+  hamdan: 0.0
+  people: false
+  tags:
+  - digging
+  - machine
+  - tunnel
+clip:dl-zp-12:
+  arab_people: null
+  desc: 'The Boring Company film: tunnelling with nobody inside the tunnel, operators steer from a control room'
+  hamdan: 0.0
+  people: false
+  tags:
+  - control
+  - machine
+  - room
+  - tunnel
+clip:dl-bl-12:
+  arab_people: true
+  desc: 'Dubai Metro Blue Line: Sheikh Mohammed launches its tunnelling works, the tunnel boring machine and the site'
+  hamdan: 0.0
+  people: true
+  tags:
+  - blue
+  - line
+  - machine
+  - metro
+  - tunnel
+clip:dl-zp-4:
+  arab_people: null
+  desc: 'The Boring Company film: tunnelling with nobody inside the tunnel, operators steer from a control room'
+  hamdan: 0.0
+  people: false
+  tags:
+  - control
+  - machine
+  - room
+  - tunnel
+clip:dl-pf-12:
+  arab_people: null
+  desc: 'The Boring Company tunnel boring machine Prufrock: its cutting head, the machine and its tunnel'
+  hamdan: 0.0
+  people: false
+  tags:
+  - digging
+  - machine
+  - tunnel
+clip:dl-zp-8:
+  arab_people: null
+  desc: 'The Boring Company film: tunnelling with nobody inside the tunnel, operators steer from a control room'
+  hamdan: 0.0
+  people: false
+  tags:
+  - control
+  - machine
+  - room
+  - tunnel
+clip:dl-rb-12:
+  arab_people: null
+  desc: 'The Boring Company film: robot arms lift curved concrete pieces and build the rings of the tunnel'
+  hamdan: 0.0
+  people: false
+  tags:
+  - concrete
+  - piece
+  - ring
+  - robot
+  - tunnel
+clip:dl-ms-37:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-zp-15:
+  arab_people: null
+  desc: 'The Boring Company film: tunnelling with nobody inside the tunnel, operators steer from a control room'
+  hamdan: 0.0
+  people: false
+  tags:
+  - control
+  - machine
+  - room
+  - tunnel
+clip:dl-bl-7:
+  arab_people: true
+  desc: 'Dubai Metro Blue Line: Sheikh Mohammed launches its tunnelling works, the tunnel boring machine and the site'
+  hamdan: 0.0
+  people: true
+  tags:
+  - blue
+  - line
+  - machine
+  - metro
+  - tunnel
+clip:dl-bl-3:
+  arab_people: true
+  desc: 'Dubai Metro Blue Line: Sheikh Mohammed launches its tunnelling works, the tunnel boring machine and the site'
+  hamdan: 0.0
+  people: true
+  tags:
+  - blue
+  - line
+  - machine
+  - metro
+  - tunnel
+clip:dl-bl-10:
+  arab_people: true
+  desc: 'Dubai Metro Blue Line: Sheikh Mohammed launches its tunnelling works, the tunnel boring machine and the site'
+  hamdan: 0.0
+  people: true
+  tags:
+  - blue
+  - line
+  - machine
+  - metro
+  - tunnel
+clip:dl-bl-1:
+  arab_people: true
+  desc: 'Dubai Metro Blue Line: Sheikh Mohammed launches its tunnelling works, the tunnel boring machine and the site'
+  hamdan: 0.0
+  people: true
+  tags:
+  - blue
+  - line
+  - machine
+  - metro
+  - tunnel
+clip:dl-bl-6:
+  arab_people: true
+  desc: 'Dubai Metro Blue Line: Sheikh Mohammed launches its tunnelling works, the tunnel boring machine and the site'
+  hamdan: 0.0
+  people: true
+  tags:
+  - blue
+  - line
+  - machine
+  - metro
+  - tunnel
+clip:dl-bl-8L:
+  arab_people: true
+  desc: 'Dubai Metro Blue Line: Sheikh Mohammed launches its tunnelling works, the tunnel boring machine and the site'
+  hamdan: 0.0
+  people: true
+  tags:
+  - blue
+  - line
+  - machine
+  - metro
+  - tunnel
+clip:dl-bl-11:
+  arab_people: true
+  desc: 'Dubai Metro Blue Line: Sheikh Mohammed launches its tunnelling works, the tunnel boring machine and the site'
+  hamdan: 0.0
+  people: true
+  tags:
+  - blue
+  - line
+  - machine
+  - metro
+  - tunnel
+clip:dl-bl-4L:
+  arab_people: true
+  desc: 'Dubai Metro Blue Line: Sheikh Mohammed launches its tunnelling works, the tunnel boring machine and the site'
+  hamdan: 0.0
+  people: true
+  tags:
+  - blue
+  - line
+  - machine
+  - metro
+  - tunnel
+clip:dl-pv-5:
+  arab_people: true
+  desc: The Dubai Loop stand at the World Governments Summit and the agreement to build the Dubai Loop
+  hamdan: 0.0
+  people: true
+  tags:
+  - meeting
+  - model
+  - signing
+  - stand
+  - tesla
+  - tunnel
+clip:dl-vt-9:
+  arab_people: false
+  desc: 'The Boring Company film: time-lapse of the Las Vegas Convention Center Loop station, Tesla cars and passengers'
+  hamdan: 0.0
+  people: true
+  tags:
+  - car
+  - las
+  - passenger
+  - station
+  - tesla
+  - vegas
+clip:dl-rb-2L:
+  arab_people: null
+  desc: 'The Boring Company film: robot arms lift curved concrete pieces and build the rings of the tunnel'
+  hamdan: 0.0
+  people: false
+  tags:
+  - concrete
+  - piece
+  - ring
+  - robot
+  - tunnel
+clip:dl-vt-12:
+  arab_people: false
+  desc: 'The Boring Company film: time-lapse of the Las Vegas Convention Center Loop station, Tesla cars and passengers'
+  hamdan: 0.0
+  people: true
+  tags:
+  - car
+  - las
+  - passenger
+  - station
+  - tesla
+  - vegas
+clip:dl-mk-54:
+  arab_people: true
+  desc: The audience in the main hall of the World Governments Summit, the lights go down
+  hamdan: 0.0
+  people: true
+  tags:
+  - audience
+  - hall
+  - people
+  - summit
+clip:dl-rv-8:
+  arab_people: true
+  desc: Sheikh Mohammed bin Rashid, Ruler of Dubai, stops at the Dubai Loop stand of the transport authority at the summit
+  hamdan: 0.0
+  people: true
+  tags:
+  - father
+  - sheikh
+  - stand
+clip:dl-rb-11:
+  arab_people: null
+  desc: 'The Boring Company film: robot arms lift curved concrete pieces and build the rings of the tunnel'
+  hamdan: 0.0
+  people: false
+  tags:
+  - concrete
+  - piece
+  - ring
+  - robot
+  - tunnel
+clip:dl-d1-9:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-mo-2:
+  arab_people: true
+  desc: Prince Hamdan watches the signing of the Dubai Loop agreement between the Roads and Transport Authority and The Boring Company
+  hamdan: 0.85
+  people: true
+  tags:
+  - agreement
+  - meeting
+  - people
+  - signing
+clip:dl-ls-3:
+  arab_people: null
+  desc: 'The Boring Company film of its Loop: a Tesla drives into a narrow lit tunnel, through it and rises up again'
+  hamdan: 0.0
+  people: false
+  tags:
+  - car
+  - tesla
+  - tunnel
+  - underground
+clip:dl-rb-13:
+  arab_people: null
+  desc: 'The Boring Company film: robot arms lift curved concrete pieces and build the rings of the tunnel'
+  hamdan: 0.0
+  people: false
+  tags:
+  - concrete
+  - piece
+  - ring
+  - robot
+  - tunnel
+clip:dl-ls-15:
+  arab_people: null
+  desc: 'The Boring Company film of its Loop: a Tesla drives into a narrow lit tunnel, through it and rises up again'
+  hamdan: 0.0
+  people: false
+  tags:
+  - car
+  - tesla
+  - tunnel
+  - underground
+clip:dl-mb-1:
+  arab_people: true
+  desc: 'The World Governments Summit in Dubai: the venue, the halls and the crowds'
+  hamdan: 0.0
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-mb-2:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-mb-3:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-mb-4:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-mb-6:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+sb-358711825:
+  arab_people: null
+  desc: 'Stock: night traffic in an underground road tunnel, cars queue with their brake lights on'
+  people: false
+  tags:
+  - car
+  - night
+  - traffic
+  - tunnel
+  - underground
+sb-352222431:
+  arab_people: null
+  desc: 'Stock: a single UAE one dirham coin spinning, a small price'
+  people: false
+  tags:
+  - coin
+  - dirham
+  - money
+  - price
+  - small
+sb-358020710:
+  arab_people: null
+  desc: 'Stock: an empty leather car seat in the sun, a seat still waiting'
+  people: false
+  tags:
+  - car
+  - empty
+  - seat
+clip:dl-jp-10:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit
+clip:dl-mk-42s:
+  arab_people: false
+  desc: Elon Musk joins the World Governments Summit by video on the giant screen, Minister Omar Al Olama on the stage below
+  hamdan: 0.0
+  people: true
+  tags:
+  - hall
+  - minister
+  - screen
+  - stage
+  - summit
+  - video
+clip:dl-pv-4s:
+  arab_people: true
+  desc: The Dubai Loop stand at the World Governments Summit and the agreement to build the Dubai Loop
+  hamdan: 0.0
+  people: true
+  tags:
+  - meeting
+  - model
+  - signing
+  - stand
+  - tesla
+  - tunnel
+clip:dl-zp-2s:
+  arab_people: null
+  desc: 'The Boring Company film: tunnelling with nobody inside the tunnel, operators steer from a control room'
+  hamdan: 0.0
+  people: false
+  tags:
+  - control
+  - machine
+  - room
+  - tunnel
+clip:dl-em-4s:
+  arab_people: null
+  desc: 'The Boring Company film: the Prufrock machine breaks out of the earth at the end of its tunnel in Texas'
+  hamdan: 0.0
+  people: false
+  tags:
+  - earth
+  - machine
+  - texas
+  - tunnel
+clip:dl-rb-8Ls:
+  arab_people: null
+  desc: 'The Boring Company film: robot arms lift curved concrete pieces and build the rings of the tunnel'
+  hamdan: 0.0
+  people: false
+  tags:
+  - concrete
+  - piece
+  - ring
+  - robot
+  - tunnel
+clip:dl-pv-5s:
+  arab_people: true
+  desc: The Dubai Loop stand at the World Governments Summit and the agreement to build the Dubai Loop
+  hamdan: 0.0
+  people: true
+  tags:
+  - meeting
+  - model
+  - signing
+  - stand
+  - tesla
+  - tunnel
+clip:dl-mo-13:
+  arab_people: true
+  desc: Prince Hamdan watches the signing of the Dubai Loop agreement between the Roads and Transport Authority and The Boring Company
+  hamdan: 0.85
+  people: true
+  tags:
+  - agreement
+  - meeting
+  - people
+  - signing
+clip:dl-rv-7:
+  arab_people: true
+  desc: Sheikh Mohammed bin Rashid, Ruler of Dubai, stops at the Dubai Loop stand of the transport authority at the summit
+  hamdan: 0.0
+  people: true
+  tags:
+  - father
+  - sheikh
+  - stand
+clip:dl-vt-6L:
+  arab_people: false
+  desc: 'The Boring Company film: time-lapse of the Las Vegas Convention Center Loop station, Tesla cars and passengers'
+  hamdan: 0.0
+  people: true
+  tags:
+  - car
+  - las
+  - passenger
+  - station
+  - tesla
+  - vegas
+clip:dl-ss-15:
+  arab_people: true
+  desc: Prince Hamdan at the World Governments Summit in Dubai, where the Dubai Loop with The Boring Company was announced
+  hamdan: 0.85
+  people: true
+  tags:
+  - dubai
+  - hall
+  - people
+  - summit

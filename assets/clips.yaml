@@ -32773,3 +32773,1321 @@ clips:
     note: moon rover story, 3.2 s, scan cut (work/s17/scan.py), logos/captions cropped, by Rocky 2026-12-13, slow motion 0.8x (low-motion shot)
     credit: Mohammed Bin Rashid Space Centre (official YouTube channel); rocket pictures from the ispace launch webcast
     speed: 0.8
+  dl-d1-3:
+    match: 'promised|wormhole|tunnels|america'
+    yt: XgKXp9uM6ow
+    parts:
+    - [6.05, 9.0]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: dubai loop story, 3.0 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-ss-8:
+    match: 'promised|wormhole|tunnels|america'
+    yt: RGmjqBCQmi8
+    parts:
+    - [33.71, 36.15]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 2.4 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: World Governments Summit official footage (Dubai Media Office)
+  dl-d1-13:
+    match: 'promised|wormhole|tunnels|america'
+    yt: XgKXp9uM6ow
+    parts:
+    - [37.85, 40.76]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: dubai loop story, 2.9 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-ss-9:
+    match: 'promised|wormhole|tunnels|america'
+    yt: RGmjqBCQmi8
+    parts:
+    - [36.31, 39.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.6 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: World Governments Summit official footage (Dubai Media Office)
+  dl-d1-11:
+    match: 'promised|wormhole|tunnels|america'
+    yt: XgKXp9uM6ow
+    parts:
+    - [31.48, 34.55]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: dubai loop story, 3.1 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-ms-36:
+    match: 'promised|wormhole|tunnels|america'
+    yt: AqScaOtu5ro
+    parts:
+    - [109.65, 112.89]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-ms-28:
+    match: 'promised|wormhole|tunnels|america'
+    yt: AqScaOtu5ro
+    parts:
+    - [84.21, 86.79]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: dubai loop story, 2.6 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-ss-7:
+    match: 'promised|wormhole|tunnels|america'
+    yt: RGmjqBCQmi8
+    parts:
+    - [30.98, 33.55]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 2.6 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: World Governments Summit official footage (Dubai Media Office)
+  dl-d1-16:
+    match: 'millions|sheikh|known|fazza'
+    yt: XgKXp9uM6ow
+    parts:
+    - [46.93, 49.87]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: dubai loop story, 2.9 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-w6-1:
+    match: 'millions|sheikh|known|fazza'
+    yt: io8nDDTyQVA
+    parts:
+    - [10.28, 13.76]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.5 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: World Governments Summit official footage (Dubai Media Office)
+  dl-w6-4:
+    match: 'executive|projects|council|biggest'
+    yt: io8nDDTyQVA
+    parts:
+    - [20.56, 24.16]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.6 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: World Governments Summit official footage (Dubai Media Office)
+  dl-jp-4:
+    match: 'executive|projects|council|biggest'
+    yt: h638R6WD2I8
+    parts:
+    - [17.81, 20.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 2.5 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: World Governments Summit official footage (Dubai Media Office)
+  dl-d1-17:
+    match: 'executive|projects|council|biggest'
+    yt: XgKXp9uM6ow
+    parts:
+    - [50.03, 53.27]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-pf-2:
+    match: 'project|ground|under|road'
+    yt: YY2mW1SrTVI
+    parts:
+    - [2.5, 5.8]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.3 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-d1-1:
+    match: 'governments|presidents|ministers|meeting'
+    yt: XgKXp9uM6ow
+    parts:
+    - [0.08, 2.76]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: dubai loop story, 2.7 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-d1-2:
+    match: 'governments|presidents|ministers|meeting'
+    yt: XgKXp9uM6ow
+    parts:
+    - [2.92, 5.89]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: dubai loop story, 3.0 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-ms-20:
+    match: 'through|session|crowds|sheikh'
+    yt: AqScaOtu5ro
+    parts:
+    - [58.71, 61.69]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: dubai loop story, 3.0 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-d1-18:
+    match: 'through|session|crowds|sheikh'
+    yt: XgKXp9uM6ow
+    parts:
+    - [53.43, 56.58]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: dubai loop story, 3.1 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-mk-24:
+    match: 'lights|inside|hall|down'
+    yt: ve4M3zUUf4o
+    parts:
+    - [78.6, 81.84]
+    crop: [0.03, 0.0, 0.85, 0.82]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Al Ittihad / Abu Dhabi TV news footage of the World Governments Summit session
+  dl-mk-14:
+    match: 'lights|inside|hall|down'
+    yt: ve4M3zUUf4o
+    parts:
+    - [44.6, 47.84]
+    crop: [0.03, 0.0, 0.85, 0.82]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Al Ittihad / Abu Dhabi TV news footage of the World Governments Summit session
+  dl-mk-2L:
+    match: 'appears|richest|screen|joined'
+    yt: ve4M3zUUf4o
+    parts:
+    - [4.04, 9.88]
+    crop: [0.03, 0.0, 0.85, 0.82]
+    note: dubai loop story, 5.8 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Al Ittihad / Abu Dhabi TV news footage of the World Governments Summit session
+  dl-mk-28:
+    match: 'wormhole|another|part|city'
+    yt: ve4M3zUUf4o
+    parts:
+    - [92.2, 95.44]
+    crop: [0.03, 0.0, 0.85, 0.82]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Al Ittihad / Abu Dhabi TV news footage of the World Governments Summit session
+  dl-mk-17:
+    match: 'intelligence|artificial|minister|country'
+    yt: ve4M3zUUf4o
+    parts:
+    - [54.8, 58.04]
+    crop: [0.03, 0.0, 0.85, 0.82]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Al Ittihad / Abu Dhabi TV news footage of the World Governments Summit session
+  dl-mk-15:
+    match: 'intelligence|artificial|minister|country'
+    yt: ve4M3zUUf4o
+    parts:
+    - [48.0, 51.24]
+    crop: [0.03, 0.0, 0.85, 0.82]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Al Ittihad / Abu Dhabi TV news footage of the World Governments Summit session
+  dl-d1-12:
+    match: 'intelligence|artificial|minister|country'
+    yt: XgKXp9uM6ow
+    parts:
+    - [34.71, 37.69]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: dubai loop story, 3.0 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-mk-42:
+    match: 'announcement|minister|project|called'
+    yt: ve4M3zUUf4o
+    parts:
+    - [139.84, 142.92]
+    crop: [0.03, 0.0, 0.85, 0.82]
+    note: dubai loop story, 3.1 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Al Ittihad / Abu Dhabi TV news footage of the World Governments Summit session
+  dl-mk-53:
+    match: 'tunnels|crowded|network|travel'
+    yt: ve4M3zUUf4o
+    parts:
+    - [176.48, 179.72]
+    crop: [0.03, 0.0, 0.85, 0.82]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Al Ittihad / Abu Dhabi TV news footage of the World Governments Summit session
+  dl-mk-9L:
+    match: 'explains|wormhole|going|musk'
+    yt: ve4M3zUUf4o
+    parts:
+    - [27.04, 33.68]
+    crop: [0.03, 0.0, 0.85, 0.82]
+    note: dubai loop story, 6.6 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Al Ittihad / Abu Dhabi TV news footage of the World Governments Summit session
+  dl-ls-4L:
+    match: 'really|think|says|cool'
+    yt: WQn-D-i5lyM
+    parts:
+    - [13.72, 20.47]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 6.7 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-mk-27:
+    match: 'promised|minister|first|ride'
+    yt: ve4M3zUUf4o
+    parts:
+    - [88.8, 92.04]
+    crop: [0.03, 0.0, 0.85, 0.82]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Al Ittihad / Abu Dhabi TV news footage of the World Governments Summit session
+  dl-ls-2:
+    match: 'promised|minister|first|ride'
+    yt: WQn-D-i5lyM
+    parts:
+    - [6.88, 10.16]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.3 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-ms-12:
+    match: 'bright|nearby|small|white'
+    yt: AqScaOtu5ro
+    parts:
+    - [32.15, 34.72]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: dubai loop story, 2.6 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-ms-13:
+    match: 'authority|transport|mattar|tayer'
+    yt: AqScaOtu5ro
+    parts:
+    - [34.88, 38.19]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: dubai loop story, 3.3 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-pv-3:
+    match: 'authority|transport|mattar|tayer'
+    yt: ekMmDKYfTRU
+    parts:
+    - [28.88, 32.28]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: dubai loop story, 3.4 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Akhbar Al Emarat / Dubai Media Office (official footage)
+  dl-pv-7:
+    match: 'authority|transport|mattar|tayer'
+    yt: ekMmDKYfTRU
+    parts:
+    - [41.84, 45.0]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Akhbar Al Emarat / Dubai Media Office (official footage)
+  dl-mo-4:
+    match: 'tunnelling|investor|company|boring'
+    yt: FijINEkG94A
+    parts:
+    - [21.68, 24.29]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 2.6 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-ms-21:
+    match: 'population|residents|fifteen|roughly'
+    yt: AqScaOtu5ro
+    parts:
+    - [61.85, 65.09]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-pf-4:
+    match: 'tunnelling|investor|company|boring'
+    yt: YY2mW1SrTVI
+    parts:
+    - [31.01, 34.16]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.1 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-mo-1:
+    match: 'watches|behind|sheikh|stands'
+    yt: FijINEkG94A
+    parts:
+    - [10.81, 14.05]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-ms-17:
+    match: 'watches|behind|sheikh|stands'
+    yt: AqScaOtu5ro
+    parts:
+    - [48.18, 50.75]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: dubai loop story, 2.6 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-mo-3:
+    match: 'agreement|study|sign|loop'
+    yt: FijINEkG94A
+    parts:
+    - [17.81, 21.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.7 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-d1-5:
+    match: 'agreement|study|sign|loop'
+    yt: XgKXp9uM6ow
+    parts:
+    - [12.56, 16.14]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: dubai loop story, 3.6 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-ms-19:
+    match: 'kilometres|seventeen|stations|tunnels'
+    yt: AqScaOtu5ro
+    parts:
+    - [54.88, 58.55]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: dubai loop story, 3.7 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-ms-14:
+    match: 'cameras|sheikh|stands|hands'
+    yt: AqScaOtu5ro
+    parts:
+    - [38.35, 41.55]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-ms-15:
+    match: 'cameras|sheikh|stands|hands'
+    yt: AqScaOtu5ro
+    parts:
+    - [41.71, 45.35]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: dubai loop story, 3.6 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-ms-16:
+    match: 'cameras|sheikh|stands|hands'
+    yt: AqScaOtu5ro
+    parts:
+    - [45.51, 48.02]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: dubai loop story, 2.5 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-ms-18:
+    match: 'himself|screen|still|only'
+    yt: AqScaOtu5ro
+    parts:
+    - [50.91, 54.72]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: dubai loop story, 3.8 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-mk-51L:
+    match: 'himself|screen|still|only'
+    yt: ve4M3zUUf4o
+    parts:
+    - [169.68, 176.32]
+    crop: [0.03, 0.0, 0.85, 0.82]
+    note: dubai loop story, 6.6 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Al Ittihad / Abu Dhabi TV news footage of the World Governments Summit session
+  dl-vt-5:
+    match: 'passengers|reputation|carrying|already'
+    yt: Ia0174-qKUI
+    parts:
+    - [13.68, 16.92]
+    crop: [0.25, 0.125, 1.0, 0.875]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-ls-8L:
+    match: 'enough|train|road|tube'
+    yt: WQn-D-i5lyM
+    parts:
+    - [27.1, 33.12]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 6.0 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-ls-1:
+    match: 'enough|train|road|tube'
+    yt: WQn-D-i5lyM
+    parts:
+    - [3.48, 6.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-ls-7:
+    match: 'ordinary|through|glowing|drives'
+    yt: WQn-D-i5lyM
+    parts:
+    - [23.7, 26.94]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-ls-16:
+    match: 'ordinary|through|glowing|drives'
+    yt: WQn-D-i5lyM
+    parts:
+    - [52.86, 56.1]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-ls-18L:
+    match: 'again|rises|other|step'
+    yt: WQn-D-i5lyM
+    parts:
+    - [58.91, 65.55]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 6.6 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-vt-13:
+    match: 'critics|future|kind|less'
+    yt: Ia0174-qKUI
+    parts:
+    - [40.88, 44.12]
+    crop: [0.25, 0.125, 1.0, 0.875]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-vt-15:
+    match: 'critics|future|kind|less'
+    yt: Ia0174-qKUI
+    parts:
+    - [47.68, 50.92]
+    crop: [0.25, 0.125, 1.0, 0.875]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-vt-11:
+    match: 'underground|traffic|events|jams'
+    yt: Ia0174-qKUI
+    parts:
+    - [34.08, 37.32]
+    crop: [0.25, 0.125, 1.0, 0.875]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-vt-16L:
+    match: 'professor|transit|called|absurd'
+    yt: Ia0174-qKUI
+    parts:
+    - [51.08, 57.72]
+    crop: [0.25, 0.125, 1.0, 0.875]
+    note: dubai loop story, 6.6 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-pf-7:
+    match: 'challenged|findings|problems|building'
+    yt: YY2mW1SrTVI
+    parts:
+    - [44.0, 47.24]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-pf-8:
+    match: 'challenged|findings|problems|building'
+    yt: YY2mW1SrTVI
+    parts:
+    - [47.4, 50.76]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.4 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-em-2L:
+    match: 'agreed|system|study'
+    yt: Wen1D43ABJM
+    parts:
+    - [2.91, 9.55]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 6.6 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-w7-4:
+    match: 'question|remember|getting|closer'
+    yt: SdFs6jMAsg4
+    parts:
+    - [20.25, 23.55]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.3 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: World Governments Summit official footage (Dubai Media Office)
+  dl-bl-2:
+    match: 'population|residents|fifteen|roughly'
+    yt: 3P8AIshQ_6s
+    parts:
+    - [13.75, 16.42]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 2.7 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-zp-6:
+    match: 'tunnelling|investor|company|boring'
+    yt: hY_K7v6q_0w
+    parts:
+    - [15.51, 18.44]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 2.9 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-pf-13:
+    match: 'thousand|hundred|recent|single'
+    yt: YY2mW1SrTVI
+    parts:
+    - [74.95, 77.58]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 2.6 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-rv-10:
+    match: 'districts|busiest|ground|little'
+    yt: 1tnIBnvVCf0
+    parts:
+    - [40.88, 43.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 2.8 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-pf-5:
+    match: 'ground|under|room'
+    yt: YY2mW1SrTVI
+    parts:
+    - [34.32, 36.71]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 2.4 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-jp-12:
+    match: 'strategies|approved|sheikh|world'
+    yt: h638R6WD2I8
+    parts:
+    - [44.21, 47.49]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.3 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: World Governments Summit official footage (Dubai Media Office)
+  dl-w6-9:
+    match: 'strategies|approved|sheikh|world'
+    yt: io8nDDTyQVA
+    parts:
+    - [36.24, 39.88]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.6 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: World Governments Summit official footage (Dubai Media Office)
+  dl-ls-17:
+    match: 'downtown|minutes|closer|twenty'
+    yt: WQn-D-i5lyM
+    parts:
+    - [56.26, 58.75]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 2.5 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-d1-7:
+    match: 'returned|sheikh|summit|later'
+    yt: XgKXp9uM6ow
+    parts:
+    - [19.03, 22.18]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: dubai loop story, 3.1 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-ms-27:
+    match: 'returned|sheikh|summit|later'
+    yt: AqScaOtu5ro
+    parts:
+    - [80.65, 84.05]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: dubai loop story, 3.4 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-pv-8:
+    match: 'agreement|authority|transport|signed'
+    yt: ekMmDKYfTRU
+    parts:
+    - [45.16, 48.4]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Akhbar Al Emarat / Dubai Media Office (official footage)
+  dl-pv-9:
+    match: 'agreement|authority|transport|signed'
+    yt: ekMmDKYfTRU
+    parts:
+    - [48.56, 51.72]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Akhbar Al Emarat / Dubai Media Office (official footage)
+  dl-rb-1:
+    match: 'agreement|authority|transport|signed'
+    yt: WVcLk05hnlM
+    parts:
+    - [0.08, 3.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-pv-6:
+    match: 'different|contract|very|plan'
+    yt: ekMmDKYfTRU
+    parts:
+    - [38.8, 41.68]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: dubai loop story, 2.9 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Akhbar Al Emarat / Dubai Media Office (official footage)
+  dl-pv-2:
+    match: 'different|contract|very|plan'
+    yt: ekMmDKYfTRU
+    parts:
+    - [25.72, 28.72]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: dubai loop story, 3.0 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Akhbar Al Emarat / Dubai Media Office (official footage)
+  dl-pf-6:
+    match: 'kilometres|stations|point|phase'
+    yt: YY2mW1SrTVI
+    parts:
+    - [40.27, 43.84]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.6 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-zp-14:
+    match: 'kilometres|stations|point|phase'
+    yt: hY_K7v6q_0w
+    parts:
+    - [40.2, 43.21]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.0 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-pf-19:
+    match: 'kilometres|stations|point|phase'
+    yt: YY2mW1SrTVI
+    parts:
+    - [97.01, 99.35]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 2.3 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-pf-10:
+    match: 'international|financial|khalifa|centre'
+    yt: YY2mW1SrTVI
+    parts:
+    - [57.18, 60.15]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.0 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-ls-13:
+    match: 'traffic|minutes|twenty|drive'
+    yt: WQn-D-i5lyM
+    parts:
+    - [42.66, 45.9]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-pv-4:
+    match: 'passengers|thirteen|thousand|remember'
+    yt: ekMmDKYfTRU
+    parts:
+    - [32.44, 35.4]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: dubai loop story, 3.0 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Akhbar Al Emarat / Dubai Media Office (official footage)
+  dl-ls-14:
+    match: 'passengers|thirteen|thousand|remember'
+    yt: WQn-D-i5lyM
+    parts:
+    - [46.06, 49.3]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-zp-2:
+    match: 'passengers|thirteen|thousand|remember'
+    yt: hY_K7v6q_0w
+    parts:
+    - [3.54, 6.05]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 2.5 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-pf-9:
+    match: 'kilometres|stations|nineteen|thousand'
+    yt: YY2mW1SrTVI
+    parts:
+    - [54.05, 57.02]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.0 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-pv-1:
+    match: 'transport|tunnel|inside|model'
+    yt: ekMmDKYfTRU
+    parts:
+    - [22.32, 25.56]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Akhbar Al Emarat / Dubai Media Office (official footage)
+  dl-rv-5:
+    match: 'transport|tunnel|inside|model'
+    yt: 1tnIBnvVCf0
+    parts:
+    - [24.32, 27.56]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-ms-1:
+    match: 'transport|tunnel|inside|model'
+    yt: AqScaOtu5ro
+    parts:
+    - [0.08, 2.69]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: dubai loop story, 2.6 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-rv-1:
+    match: 'mohammed|stopped|himself|father'
+    yt: 1tnIBnvVCf0
+    parts:
+    - [10.28, 13.68]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.4 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-rv-4:
+    match: 'mohammed|stopped|himself|father'
+    yt: 1tnIBnvVCf0
+    parts:
+    - [21.04, 24.16]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.1 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-rv-2:
+    match: 'mohammed|stopped|himself|father'
+    yt: 1tnIBnvVCf0
+    parts:
+    - [13.84, 17.48]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.6 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-w7-3:
+    match: 'together|signing|journey|sheikh'
+    yt: SdFs6jMAsg4
+    parts:
+    - [16.85, 20.09]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: World Governments Summit official footage (Dubai Media Office)
+  dl-ss-1:
+    match: 'together|signing|journey|sheikh'
+    yt: RGmjqBCQmi8
+    parts:
+    - [10.28, 13.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: World Governments Summit official footage (Dubai Media Office)
+  dl-w7-1:
+    match: 'together|signing|journey|sheikh'
+    yt: SdFs6jMAsg4
+    parts:
+    - [10.31, 13.89]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.6 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: World Governments Summit official footage (Dubai Media Office)
+  dl-ss-11:
+    match: 'mobility|quality|better|bring'
+    yt: RGmjqBCQmi8
+    parts:
+    - [43.48, 46.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: World Governments Summit official footage (Dubai Media Office)
+  dl-zp-7:
+    match: 'prufrock|tunnels|company|machine'
+    yt: hY_K7v6q_0w
+    parts:
+    - [18.6, 22.28]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.7 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-pf-1:
+    match: 'prufrock|tunnels|company|machine'
+    yt: YY2mW1SrTVI
+    parts:
+    - [0.08, 2.34]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 2.3 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-pf-11:
+    match: 'prufrock|tunnels|company|machine'
+    yt: YY2mW1SrTVI
+    parts:
+    - [60.31, 62.57]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 2.3 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-em-5L:
+    match: 'breaking|machines|company|tunnel'
+    yt: Wen1D43ABJM
+    parts:
+    - [13.11, 19.75]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 6.6 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-em-4:
+    match: 'machines|breaking|company|tunnel'
+    yt: Wen1D43ABJM
+    parts:
+    - [9.71, 12.95]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-pf-16:
+    match: 'cutting|through|pushing|machine'
+    yt: YY2mW1SrTVI
+    parts:
+    - [86.71, 89.51]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 2.8 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-zp-13:
+    match: 'cutting|through|pushing|machine'
+    yt: hY_K7v6q_0w
+    parts:
+    - [36.99, 40.04]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.0 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-rb-8L:
+    match: 'concrete|cutter|behind|pieces'
+    yt: WVcLk05hnlM
+    parts:
+    - [47.58, 54.22]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 6.6 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-zp-10:
+    match: 'tunnel|itself|builds|after'
+    yt: hY_K7v6q_0w
+    parts:
+    - [27.98, 31.03]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.1 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-zp-5:
+    match: 'government|different|company|permits'
+    yt: hY_K7v6q_0w
+    parts:
+    - [11.88, 15.35]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.5 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-zp-1:
+    match: 'controllers|operators|company|control'
+    yt: hY_K7v6q_0w
+    parts:
+    - [0.08, 3.38]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.3 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-zp-16:
+    match: 'controllers|operators|company|control'
+    yt: hY_K7v6q_0w
+    parts:
+    - [45.96, 48.34]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 2.4 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-pf-18:
+    match: 'controllers|operators|company|control'
+    yt: YY2mW1SrTVI
+    parts:
+    - [93.63, 96.85]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-rb-4L:
+    match: 'concrete|thousand|weighs|twenty'
+    yt: WVcLk05hnlM
+    parts:
+    - [10.28, 16.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 6.6 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-zp-9:
+    match: 'company|boring|office|sheikh'
+    yt: hY_K7v6q_0w
+    parts:
+    - [24.85, 27.82]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.0 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-d1-15:
+    match: 'company|boring|office|sheikh'
+    yt: XgKXp9uM6ow
+    parts:
+    - [44.09, 46.77]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: dubai loop story, 2.7 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-sp-3:
+    match: 'company|boring|office|sheikh'
+    yt: JZm1y0Plpvw
+    parts:
+    - [32.88, 35.72]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: dubai loop story, 2.8 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Akhbar Al Emarat / Dubai Media Office (official footage)
+  dl-sp-2:
+    match: 'president|company|davis|steve'
+    yt: JZm1y0Plpvw
+    parts:
+    - [30.44, 32.72]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: dubai loop story, 2.3 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Akhbar Al Emarat / Dubai Media Office (official footage)
+  dl-sp-4:
+    match: 'president|company|davis|steve'
+    yt: JZm1y0Plpvw
+    parts:
+    - [35.88, 39.12]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Akhbar Al Emarat / Dubai Media Office (official footage)
+  dl-sp-1:
+    match: 'progress|listened|report|across'
+    yt: JZm1y0Plpvw
+    parts:
+    - [26.68, 30.28]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: dubai loop story, 3.6 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Akhbar Al Emarat / Dubai Media Office (official footage)
+  dl-zp-3:
+    match: 'progress|listened|report|across'
+    yt: hY_K7v6q_0w
+    parts:
+    - [6.21, 8.64]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 2.4 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-pf-14:
+    match: 'tunnelling|concrete|together|machine'
+    yt: YY2mW1SrTVI
+    parts:
+    - [77.74, 81.0]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.3 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-zp-11:
+    match: 'tunnelling|concrete|together|machine'
+    yt: hY_K7v6q_0w
+    parts:
+    - [31.19, 33.83]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 2.6 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-pf-17:
+    match: 'tunnelling|efficient|promised|advanced'
+    yt: YY2mW1SrTVI
+    parts:
+    - [89.67, 93.47]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.8 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-zp-12:
+    match: 'tunnelling|efficient|promised|advanced'
+    yt: hY_K7v6q_0w
+    parts:
+    - [33.99, 36.83]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 2.8 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-bl-12:
+    match: 'tunnelling|efficient|promised|advanced'
+    yt: 3P8AIshQ_6s
+    parts:
+    - [44.98, 47.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 2.5 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-zp-4:
+    match: 'controllers|operators|company|control'
+    yt: hY_K7v6q_0w
+    parts:
+    - [8.8, 11.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 2.9 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-pf-12:
+    match: 'reports|running|early|first'
+    yt: YY2mW1SrTVI
+    parts:
+    - [72.44, 74.79]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 2.4 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-zp-8:
+    match: 'reports|running|early|first'
+    yt: hY_K7v6q_0w
+    parts:
+    - [22.44, 24.69]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 2.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-rb-12:
+    match: 'reports|running|early|first'
+    yt: WVcLk05hnlM
+    parts:
+    - [60.38, 63.15]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 2.8 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-ms-37:
+    match: 'question|tunnel|answer|price'
+    yt: AqScaOtu5ro
+    parts:
+    - [113.05, 116.42]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: dubai loop story, 3.4 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-zp-15:
+    match: 'question|tunnel|answer|price'
+    yt: hY_K7v6q_0w
+    parts:
+    - [43.37, 45.8]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 2.4 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-bl-7:
+    match: 'driverless|tunnels|metro|small'
+    yt: 3P8AIshQ_6s
+    parts:
+    - [28.88, 32.12]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-bl-3:
+    match: 'contracts|nobody|number|right'
+    yt: 3P8AIshQ_6s
+    parts:
+    - [16.58, 18.89]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 2.3 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-bl-10:
+    match: 'contracts|nobody|number|right'
+    yt: 3P8AIshQ_6s
+    parts:
+    - [39.08, 41.42]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 2.3 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-bl-1:
+    match: 'tunnelling|mohammed|launched|building'
+    yt: 3P8AIshQ_6s
+    parts:
+    - [10.28, 13.59]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.3 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-bl-6:
+    match: 'tunnelling|mohammed|launched|building'
+    yt: 3P8AIshQ_6s
+    parts:
+    - [25.65, 28.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.1 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-bl-8L:
+    match: 'tunnelling|mohammed|launched|building'
+    yt: 3P8AIshQ_6s
+    parts:
+    - [32.28, 38.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 6.6 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-bl-11:
+    match: 'kilometres|dirhams|billion|thirty'
+    yt: 3P8AIshQ_6s
+    parts:
+    - [41.58, 44.82]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-bl-4L:
+    match: 'kilometre|dirhams|hundred|roughly'
+    yt: 3P8AIshQ_6s
+    parts:
+    - [19.05, 25.49]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 6.4 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-pv-5:
+    match: 'kilometres|dirhams|billion|priced'
+    yt: ekMmDKYfTRU
+    parts:
+    - [35.56, 38.64]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: dubai loop story, 3.1 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Akhbar Al Emarat / Dubai Media Office (official footage)
+  dl-vt-9:
+    match: 'kilometre|dirhams|seventh|million'
+    yt: Ia0174-qKUI
+    parts:
+    - [27.28, 30.52]
+    crop: [0.25, 0.125, 1.0, 0.875]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-rb-2L:
+    match: 'kilometre|dirhams|seventh|million'
+    yt: WVcLk05hnlM
+    parts:
+    - [3.48, 10.12]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 6.6 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-vt-12:
+    match: 'kilometres|kilometre|another|metro'
+    yt: Ia0174-qKUI
+    parts:
+    - [37.48, 40.72]
+    crop: [0.25, 0.125, 1.0, 0.875]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-mk-54:
+    match: 'stations|bridges|carries|trains'
+    yt: ve4M3zUUf4o
+    parts:
+    - [179.88, 183.12]
+    crop: [0.03, 0.0, 0.85, 0.82]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Al Ittihad / Abu Dhabi TV news footage of the World Governments Summit session
+  dl-rv-8:
+    match: 'betting|traffic|between|another'
+    yt: 1tnIBnvVCf0
+    parts:
+    - [33.52, 37.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.8 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-rb-11:
+    match: 'betting|traffic|between|another'
+    yt: WVcLk05hnlM
+    parts:
+    - [56.98, 60.22]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-d1-9:
+    match: 'standards|lesson|fails|small'
+    yt: XgKXp9uM6ow
+    parts:
+    - [25.34, 28.58]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-mo-2:
+    match: 'discount|wormhole|watched|signed'
+    yt: FijINEkG94A
+    parts:
+    - [14.21, 17.65]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.4 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-ls-3:
+    match: 'discount|wormhole|watched|signed'
+    yt: WQn-D-i5lyM
+    parts:
+    - [10.32, 13.56]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-rb-13:
+    match: 'concrete|waiting|signed|pieces'
+    yt: WVcLk05hnlM
+    parts:
+    - [63.31, 66.42]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.1 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-ls-15:
+    match: 'somewhere|minister|waiting|first'
+    yt: WQn-D-i5lyM
+    parts:
+    - [49.46, 52.7]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-mb-1:
+    match: 'subscribe|digging|through|tunnel'
+    yt: rLxsu33CXWo
+    parts:
+    - [10.28, 13.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: World Governments Summit official footage (Dubai Media Office)
+  dl-mb-2:
+    match: 'subscribe|digging|through|tunnel'
+    yt: rLxsu33CXWo
+    parts:
+    - [13.68, 16.6]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 2.9 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: World Governments Summit official footage (Dubai Media Office)
+  dl-mb-3:
+    match: 'subscribe|digging|through|tunnel'
+    yt: rLxsu33CXWo
+    parts:
+    - [16.76, 19.4]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 2.6 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: World Governments Summit official footage (Dubai Media Office)
+  dl-mb-4:
+    match: 'subscribe|digging|through|tunnel'
+    yt: rLxsu33CXWo
+    parts:
+    - [19.56, 21.84]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 2.3 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: World Governments Summit official footage (Dubai Media Office)
+  dl-mb-6:
+    match: 'subscribe|digging|through|tunnel'
+    yt: rLxsu33CXWo
+    parts:
+    - [26.0, 28.96]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.0 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: World Governments Summit official footage (Dubai Media Office)
+  dl-jp-10:
+    match: 'appears|richest|screen|joined'
+    yt: h638R6WD2I8
+    parts:
+    - [37.08, 40.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: World Governments Summit official footage (Dubai Media Office)
+  dl-mk-42s:
+    match: 'announcement|minister|project|called'
+    yt: ve4M3zUUf4o
+    parts:
+    - [139.84, 142.92]
+    crop: [0.03, 0.0, 0.85, 0.82]
+    note: dubai loop story, 3.1 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14, slow motion 0.85x (low-motion shot)
+    credit: Al Ittihad / Abu Dhabi TV news footage of the World Governments Summit session
+    speed: 0.85
+  dl-pv-4s:
+    match: 'passengers|thirteen|thousand|remember'
+    yt: ekMmDKYfTRU
+    parts:
+    - [32.44, 35.4]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: dubai loop story, 3.0 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14, slow motion 0.8x (low-motion shot)
+    credit: Akhbar Al Emarat / Dubai Media Office (official footage)
+    speed: 0.8
+  dl-zp-2s:
+    match: 'passengers|thirteen|thousand|remember'
+    yt: hY_K7v6q_0w
+    parts:
+    - [3.54, 6.05]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 2.5 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14, slow motion 0.9x (low-motion shot)
+    credit: The Boring Company (official YouTube channel)
+    speed: 0.9
+  dl-em-4s:
+    match: 'breaking|machines|company|tunnel'
+    yt: Wen1D43ABJM
+    parts:
+    - [9.71, 12.95]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14, slow motion 0.85x (low-motion shot)
+    credit: The Boring Company (official YouTube channel)
+    speed: 0.85
+  dl-rb-8Ls:
+    match: 'concrete|behind|curved|cutter'
+    yt: WVcLk05hnlM
+    parts:
+    - [47.58, 54.22]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 6.6 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14, slow motion 0.9x (low-motion shot)
+    credit: The Boring Company (official YouTube channel)
+    speed: 0.9
+  dl-pv-5s:
+    match: 'kilometres|dirhams|billion|priced'
+    yt: ekMmDKYfTRU
+    parts:
+    - [35.56, 38.64]
+    crop: [0.12, 0.0, 0.88, 0.76]
+    note: dubai loop story, 3.1 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14, slow motion 0.85x (low-motion shot)
+    credit: Akhbar Al Emarat / Dubai Media Office (official footage)
+    speed: 0.85
+  dl-mo-13:
+    match: x
+    yt: FijINEkG94A
+    parts:
+    - [51.75, 54.99]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-rv-7:
+    match: 'concrete|waiting|signed|pieces'
+    yt: 1tnIBnvVCf0
+    parts:
+    - [30.6, 33.36]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 2.8 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  dl-vt-6L:
+    match: 'critics|future|kind|love'
+    yt: Ia0174-qKUI
+    parts:
+    - [17.08, 23.72]
+    crop: [0.25, 0.125, 1.0, 0.875]
+    note: dubai loop story, 6.6 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: The Boring Company (official YouTube channel)
+  dl-ss-15:
+    match: 'wormhole|promised|tunnels|streets'
+    yt: RGmjqBCQmi8
+    parts:
+    - [57.08, 60.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: dubai loop story, 3.2 s, scan cut (work/s18/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: World Governments Summit official footage (Dubai Media Office)

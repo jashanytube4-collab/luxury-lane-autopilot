@@ -1,0 +1,463 @@
+# Story 18 'dubai loop' (story builder 2026-12-14): Elon Musk promised Dubai a 'wormhole'; Sheikh Hamdan watched the Dubai Loop
+# Built by work/s18/build.py - edit there, not here.
+id: dubai_loop
+title: Elon Musk Promised Dubai a Wormhole. Fazza Said Yes. Then the Plan Changed
+thumbnail:
+  text: MUSK'S TUNNEL
+  tag: FAZZA SAID YES
+  scene: clip:dl-mo-13@1.0
+mood: epic
+commons: false
+footage: .
+ready: true
+stock_min: 0.15
+stock_min_reason: 'owner rule 53(d): mostly real footage, Storyblocks only at relevant places, never two stock clips back to back. The non-Hamdan subjects here are REAL official films: The Boring Company
+  (Loop, Prufrock, ring building, Vegas station), the summit session with Elon Musk on screen, Sheikh Mohammed at the Dubai Loop stand and at the Blue Line tunnel start. Stock (15%+, the floor) = Dubai
+  city, traffic, metro, money and construction shots only.'
+description: 'Sheikh Hamdan (Fazza), Crown Prince of Dubai, watched Dubai''s transport authority sign the first Dubai Loop agreement with Elon Musk''s Boring Company at the World Governments Summit, where
+  Musk promised a ''wormhole'' under the city. Later the plan was signed for real, but smaller: a 6.4 km pilot with four stations between the financial centre and Dubai Mall. What a Loop really is, what
+  critics in Las Vegas say, the machine that will dig it, his meeting with the company''s president, and the one number that explains the deal. Facts from the Dubai Media Office, WAM, the Roads and Transport
+  Authority, The Boring Company, Gulf News, Khaleej Times and The National. Digging has not been reported yet. The price per kilometre comparison is our own maths from the published contract values. Built
+  from official videos of the Dubai Media Office, the World Governments Summit, Akhbar Al Emarat, Al Ittihad and The Boring Company (credited below). Stock footage of Dubai, Las Vegas, traffic, money and
+  construction is for illustration only.'
+tags:
+- Sheikh Hamdan
+- Fazza
+- Crown Prince of Dubai
+- Prince Hamdan
+- Dubai Loop
+- Elon Musk Dubai
+- The Boring Company
+- Dubai tunnel
+- Elon Musk tunnel
+- World Governments Summit
+- Dubai transport
+- Dubai
+sections:
+- beats:
+  - say: Elon Musk promised Dubai a wormhole. The Crown Prince of Dubai watched the deal being signed. In America, critics have called Musk's tunnels a scam. So why did Dubai say yes? The answer is one
+      number, and you will hear it at the end.
+    show:
+    - clip:dl-d1-3
+    - clip:dl-ss-8
+    - clip:dl-d1-13
+    - clip:dl-ss-9
+    - clip:dl-d1-11
+    - clip:dl-ms-36
+    - clip:dl-ms-28
+    - clip:dl-ss-7
+    sfx: impact
+  - say: Sheikh Hamdan is known to millions as Fazza. He is next in line to rule Dubai.
+    show:
+    - clip:dl-d1-16
+    - clip:dl-w6-1
+    sfx: whoosh
+  - say: He chairs the city's executive council. That is the group that says yes or no to the biggest plans and projects across Dubai.
+    show:
+    - clip:dl-w6-4
+    - clip:dl-jp-4
+    - clip:dl-d1-17
+  - say: And this project is under the ground. Not on a road, and not in the sky.
+    show:
+    - clip:dl-pf-2
+    - sb-354568603
+    fx: flash
+  - say: It begins at the World Governments Summit, a meeting that brings presidents and ministers from around the world to Dubai.
+    show:
+    - clip:dl-d1-1
+    - sb-353857473
+    - clip:dl-d1-2
+    sfx: impact
+  - say: Sheikh Hamdan walks through the crowds from one session to the next.
+    show:
+    - clip:dl-ms-20
+    - clip:dl-d1-18
+  - say: Inside the main hall, the lights go down.
+    show:
+    - clip:dl-mk-24
+    - clip:dl-mk-14
+  - say: On the giant screen appears the richest man in the world, Elon Musk. He has joined by video.
+    show:
+    - clip:dl-mk-2L
+    - clip:dl-jp-10
+  - say: On the stage below him stands the country's minister for artificial intelligence, Omar Al Olama.
+    show:
+    - clip:dl-mk-17
+    - clip:dl-mk-15
+    - clip:dl-d1-12
+    sfx: impact
+  - say: The minister says they have an announcement to share. A joint project for the city, called the Dubai Loop.
+    show:
+    - clip:dl-mk-42s
+    - sb-354776636
+    fx: flash
+  - say: A network of tunnels, he says, for the most crowded parts of the city, so people can travel from point to point.
+    show:
+    - clip:dl-mk-53
+    - sb-10888701
+  - say: Then Musk explains it his way. It is going to be like a wormhole, he says.
+    show:
+    - clip:dl-mk-9L
+    sfx: whoosh
+  - say: You just wormhole from one part of the city, boom, and you are out in another part of the city.
+    show:
+    - sb-354765043
+    - clip:dl-mk-28
+  - say: Once people try it out, he says, they will think, wow, this is really cool.
+    show:
+    - clip:dl-ls-4L
+  - say: The minister even promised to ride in the very first pod.
+    show:
+    - clip:dl-mk-27
+    - clip:dl-ls-2
+    sfx: impact
+  - say: Nearby, in a small bright room, two men sit down at a white table.
+    show:
+    - sb-348761059
+    - clip:dl-ms-12
+    fx: flash
+  - say: One is the head of Dubai's transport authority, Mattar Al Tayer.
+    show:
+    - clip:dl-ms-13
+    - clip:dl-pv-3
+    - clip:dl-pv-7
+  - say: The other is a lead investor in Musk's tunnelling firm, The Boring Company.
+    show:
+    - clip:dl-mo-4
+    - clip:dl-zp-6
+    - clip:dl-pf-4
+  - say: Behind them, Sheikh Hamdan stands and watches.
+    show:
+    - clip:dl-mo-1
+    - clip:dl-ms-17
+    sfx: impact
+  - say: They sign an agreement to study the Dubai Loop.
+    show:
+    - clip:dl-mo-3
+    - clip:dl-d1-5
+  - say: The first plan sounds huge. Seventeen kilometres of tunnels. Eleven stations.
+    show:
+    - sb-4154237
+    - clip:dl-ms-19
+  - say: And more than twenty thousand passengers every hour.
+    show:
+    - sb-352447072
+  - say: Then the men stand up, shake hands, and pose for the cameras. Sheikh Hamdan stands with them.
+    show:
+    - clip:dl-ms-14
+    - clip:dl-ms-15
+    - clip:dl-ms-16
+    sfx: impact
+    fx: flash
+  - say: Musk himself was not in that room. To Dubai, he was still only a face on a screen.
+    show:
+    - clip:dl-ms-18
+    - clip:dl-mk-51L
+  - say: For the city, it was a bold bet. Because the only Loop already carrying passengers had a mixed reputation.
+    show:
+    - sb-354565636
+    - clip:dl-vt-5
+  - say: That Loop is in Las Vegas, under the city's huge convention centre.
+    show:
+    - sb-347193198
+    sfx: whoosh
+  - say: It is not a train. It is a road in a tube, just wide enough for one car.
+    show:
+    - clip:dl-ls-8L
+    - clip:dl-ls-1
+  - say: You get into an ordinary Tesla, the car drops below the street, and it drives you through a glowing tunnel.
+    show:
+    - sb-10907947
+    - clip:dl-ls-7
+    - clip:dl-ls-16
+  - say: At the other end, it rises up again, and you step out.
+    show:
+    - clip:dl-ls-18L
+    sfx: impact
+    fx: flash
+  - say: Is it the future? Fans love the ride. Critics are less kind.
+    show:
+    - clip:dl-vt-6L
+  - say: In Las Vegas, the cars still have human drivers.
+    show:
+    - sb-354038793
+  - say: At busy events, there were traffic jams underground.
+    show:
+    - clip:dl-vt-11
+    - sb-358711825
+  - say: One professor in Las Vegas called it the most absurd transit scam he had ever heard of.
+    show:
+    - clip:dl-vt-16L
+    - sb-352840100
+    sfx: impact
+  - say: Reports say the company was also fined for safety problems on its building sites. It has challenged some of those findings.
+    show:
+    - clip:dl-pf-7
+    - sb-354946233
+    - clip:dl-pf-8
+  - say: So this was the system Dubai had just agreed to study.
+    show:
+    - clip:dl-em-2L
+    fx: flash
+  - say: Remember that question. Why would a city like this still say yes? We are getting closer.
+    show:
+    - sb-11019421
+    - clip:dl-w7-4
+    sfx: whoosh
+  - say: Start with its roads.
+    show:
+    - sb-352328781
+  - say: Dubai now has more than four and a half million residents. Its population has roughly doubled in about fifteen years.
+    show:
+    - clip:dl-ms-21
+    - sb-358951297
+    - clip:dl-bl-2
+  - say: In one single recent year, the city added more than three hundred thousand people.
+    show:
+    - sb-354991147
+    - clip:dl-pf-13
+    sfx: impact
+  - say: Every one of them puts more pressure on the same streets.
+    show:
+    - sb-354565937
+  - say: And in the busiest districts, there is very little room left to build new roads above the ground.
+    show:
+    - clip:dl-rv-10
+    - sb-354573178
+  - say: Under the ground, there is room.
+    show:
+    - clip:dl-pf-5
+    - sb-4155104
+    fx: flash
+  - say: Sheikh Hamdan has approved strategies to make Dubai the best city in the world to live in.
+    show:
+    - clip:dl-jp-12
+    - clip:dl-w6-9
+    sfx: impact
+  - say: And a city where it takes three minutes, not twenty, to cross downtown would be one step closer.
+    show:
+    - sb-10987466
+    - clip:dl-ls-17
+    - sb-349101760
+  - say: A year later, the summit returned, and so did Sheikh Hamdan.
+    show:
+    - clip:dl-d1-7
+    - clip:dl-ms-27
+  - say: This time, there was no talk of a study. The transport authority signed a real agreement to build.
+    show:
+    - clip:dl-pv-8
+    - clip:dl-pv-9
+    - clip:dl-rb-1
+    sfx: whoosh
+  - say: But the plan in that contract was very different.
+    show:
+    - clip:dl-pv-6
+    - clip:dl-pv-2
+  - say: Phase one is just six point four kilometres, with four stations.
+    show:
+    - clip:dl-pf-6
+    - clip:dl-zp-14
+    - clip:dl-pf-19
+  - say: It links the Dubai International Financial Centre with the Dubai Mall, at the foot of the Burj Khalifa.
+    show:
+    - sb-354774627
+    - clip:dl-pf-10
+    - sb-111104
+    fx: flash
+  - say: A drive that can take about twenty minutes in traffic is meant to take about three.
+    show:
+    - clip:dl-ls-13
+    - sb-121616
+    sfx: whoosh
+  - say: Remember the first promise? Twenty thousand passengers an hour. Now the number is about thirteen thousand a day.
+    show:
+    - clip:dl-pv-4s
+    - clip:dl-ls-14
+    - clip:dl-zp-2s
+  - say: The full network grows to about twenty-two kilometres and nineteen stations, for around thirty thousand people a day.
+    show:
+    - sb-354774608
+    - clip:dl-pf-9
+    - sb-354792549
+  - say: At the transport stand, a white Tesla sat inside a model of the tunnel.
+    show:
+    - clip:dl-pv-1
+    - clip:dl-rv-5
+    - clip:dl-ms-1
+    sfx: impact
+  - say: His father, Sheikh Mohammed, who rules Dubai, stopped to look at it himself.
+    show:
+    - clip:dl-rv-1
+    - clip:dl-rv-4
+    - clip:dl-rv-2
+    fx: flash
+  - say: On the day of the signing, Sheikh Hamdan wrote that this was a journey they had begun together at the summit.
+    show:
+    - clip:dl-w7-3
+    - clip:dl-ss-1
+    - clip:dl-w7-1
+  - say: He said the Dubai Loop would bring a new era of mobility, and a better quality of life for the people of Dubai.
+    show:
+    - sb-354776285
+    - clip:dl-ss-11
+    sfx: whoosh
+  - say: And Elon Musk answered him in person, online. This will be super cool, he wrote.
+    show:
+    - sb-10958156
+  - say: To dig the tunnels, the company sends a machine with a name from a poem. It is called Prufrock.
+    show:
+    - clip:dl-zp-7
+    - clip:dl-pf-1
+    - clip:dl-pf-11
+  - say: At the company's site in Texas, one of these machines was filmed breaking out of the earth at the end of its tunnel.
+    show:
+    - clip:dl-em-4s
+    - clip:dl-em-5L
+    sfx: impact
+    fx: flash
+  - say: Its cutting head grinds through the soil while the machine keeps pushing forward.
+    show:
+    - clip:dl-pf-16
+    - clip:dl-zp-13
+  - say: Behind the cutter, robot arms lift curved concrete pieces and lock them into rings.
+    show:
+    - clip:dl-rb-8Ls
+  - say: Ring after ring, the tunnel builds itself as it goes.
+    show:
+    - clip:dl-zp-10
+    - sb-347090828
+    sfx: whoosh
+  - say: The company's goal is that nobody has to stand inside the tunnel while it digs. Operators steer from a control room, some of them with game controllers.
+    show:
+    - clip:dl-zp-4
+    - clip:dl-zp-1
+    - clip:dl-zp-16
+    - clip:dl-pf-18
+  - say: For Dubai's first phase alone, it needs about twenty-five thousand of those concrete pieces. Each one weighs about as much as a large car.
+    show:
+    - sb-359077100
+    - clip:dl-rb-4L
+    fx: flash
+  - say: Then, one day, the man who runs The Boring Company came to Sheikh Hamdan's office.
+    show:
+    - clip:dl-zp-9
+    - clip:dl-d1-15
+    - clip:dl-sp-3
+    sfx: impact
+  - say: His name is Steve Davis, the company's president.
+    show:
+    - clip:dl-sp-2
+    - clip:dl-sp-4
+  - say: Sheikh Hamdan sat across from him and listened to the progress report.
+    show:
+    - clip:dl-sp-1
+    - clip:dl-zp-3
+  - say: The tunnelling machine was being put together. The concrete pieces were being cast.
+    show:
+    - clip:dl-pf-14
+    - clip:dl-zp-11
+    - sb-353806520
+  - say: Davis promised tunnelling that is advanced, safe and highly efficient.
+    show:
+    - clip:dl-pf-17
+    - clip:dl-zp-12
+    - clip:dl-bl-12
+    sfx: impact
+  - say: But the company still needed about forty-eight permits, from around ten different government bodies.
+    show:
+    - sb-354023461
+    - clip:dl-zp-5
+    fx: flash
+  - say: The goal was to start digging soon after.
+    show:
+    - sb-358791651
+  - say: Early reports had even said the first Loop could be running by now. It is not.
+    show:
+    - clip:dl-pf-12
+    - clip:dl-zp-8
+    - clip:dl-rb-12
+  - say: So far, there is no report that the digging under Dubai has begun.
+    show:
+    - sb-10888713
+    sfx: impact
+  - say: And the answer to our question is not in the tunnel at all. It is in the price.
+    show:
+    - clip:dl-ms-37
+    - sb-354420884
+    - clip:dl-zp-15
+  - say: So why would a city with a driverless metro pay for small tunnels, built for cars?
+    show:
+    - sb-134324
+    - clip:dl-bl-7
+  - say: Here is the number. Nobody in Dubai has put it in these words, but it is right there in the contracts.
+    show:
+    - clip:dl-bl-3
+    - sb-354449575
+    - clip:dl-bl-10
+    sfx: whoosh
+    fx: flash
+  - say: Dubai is also building a new metro line, the Blue Line. Sheikh Mohammed launched its tunnelling works.
+    show:
+    - clip:dl-bl-1
+    - clip:dl-bl-6
+    - clip:dl-bl-8L
+  - say: That line costs about twenty point five billion dirhams, for thirty kilometres.
+    show:
+    - clip:dl-bl-11
+    - sb-352806694
+  - say: That is roughly six hundred and eighty million dirhams for every kilometre.
+    show:
+    - clip:dl-bl-4L
+    sfx: impact
+  - say: The full Dubai Loop is priced at about two billion dirhams, for around twenty-two kilometres.
+    show:
+    - clip:dl-pv-5s
+    - sb-354862191
+  - say: That is about ninety million dirhams a kilometre. Around one seventh of the price.
+    show:
+    - clip:dl-vt-9
+    - clip:dl-rb-2L
+    fx: flash
+  - say: Put another way, the money for one kilometre of new metro could pay for about seven kilometres of Loop.
+    show:
+    - sb-352806684
+    - clip:dl-vt-12
+    sfx: whoosh
+  - say: To be fair, a metro carries far more people, with trains, bridges and big stations. The two are not the same thing.
+    show:
+    - sb-354792992
+    - clip:dl-mk-54
+    - sb-354569733
+  - say: That is why Dubai said yes. For short hops between the busiest towers, it is betting that a cheap tunnel beats another traffic jam.
+    show:
+    - clip:dl-rv-8
+    - sb-354573123
+    - clip:dl-rb-11
+    sfx: whoosh
+  - say: And if it fails, the price of the lesson is small, by Dubai standards.
+    show:
+    - clip:dl-d1-9
+    - sb-352222431
+    fx: flash
+  - say: That is the deal Sheikh Hamdan watched being signed. A wormhole, at a discount.
+    show:
+    - clip:dl-mo-2
+    - clip:dl-ls-3
+  - say: The plan is signed. The concrete pieces are being cast. And the first ride is still waiting.
+    show:
+    - clip:dl-rb-13
+    - sb-354169354
+    - clip:dl-rv-7
+    sfx: impact
+  - say: And somewhere in Dubai, a minister is still waiting for his seat in the very first pod.
+    show:
+    - sb-358020710
+    - clip:dl-ls-15
+- beats:
+  - say: Would you ride a Tesla through a tunnel under Dubai? Yes or no? Drop it below, and subscribe to see the day the digging starts.
+    show:
+    - clip:dl-mb-1
+    - clip:dl-mb-2
+    - clip:dl-mb-3
+    - clip:dl-mb-4
+    - clip:dl-mb-6

@@ -1,0 +1,467 @@
+# Story 22 'the hundred-dirham note' (storywriter 2026-12-15) - DRAFT, ready: false. Built by work/s22/text.py --write: edit there.
+# TOPIC: Dubai's biggest budget ever (AED403.5 bn for three years, approved days ago; Fazza = chairman of the Executive
+#   Council, called it a financial roadmap). Paradox hook: no income tax + record budget = who pays? Device: the whole
+#   budget shrunk to ONE 100-dirham note, spent in the budget's own split (54 build / 21 people / 20 safety / 5 ideas),
+#   each piece shown through what Fazza opened, approved or walked (airport design review, council, Blue Line, Zabeel
+#   Health Centre, cancer hospital, Dubai Police HQ, AI festival), the catch (96 in per 100 out next year), then FLIP THE
+#   NOTE = the answer (fees 57 / taxes 31 / investments 6 / oil 6 in one budget that published the split; 4 % property fee,
+#   Tourism Dirham). Verdict: a no-tax city is a bet that people keep coming.
+# NOT A DUPLICATE: no story in assets/stories or reserve is about Dubai's public budget. zzz_fazza_money / zz_fazza_vs_musk
+#   = Fazza's PERSONAL wealth rumours; 00h airport = the airport itself (here one beat); 00e city_ai = AI agents.
+#   Type = record / biggest-ever + money explainer (rule 54).
+# PROOF (rule 59) - details work/s22/TOPIC.md: (a) latest: WAM / Arab News / Gulf Time Dec 13-15 (largest budget in
+#   Dubai's history); (b) demand: 'how Dubai makes money without tax' outliers (NRI Shaala 14,821 on 78.5K subs, inside
+#   ~95 days; DubaiOnPoint 11,508 on 3K subs; Logically Answered 46K; CNBC 3.0M; Nitish Rajput 7.7M), budget news 2.7-2.8K
+#   in 1-2 days on Malayalam news channels; (c) value: nobody splits the record budget into one note + answers 'who pays'.
+# TITLE A: 'Dubai Charges No Income Tax. So Who Pays for Its Dh403 Billion Budget?'
+#   B (A/B): 'Fazza's City Will Spend Dh4,000 Every Second. Here Is Where It Goes'
+# THUMBNAIL: Hamdan CLOSE hand on chin (ap fGEM_-h_64w @92-94, crop the caption bar) left; a real 100-dirham note torn in
+#   four (54 / 21 / 20 / 5 written on the pieces) right; words 'ZERO TAX?', red tag 'DH403 BILLION'. Not built; rule 49 sweep.
+# EXPERIMENT to log when built: E-s22 'money explainer with one physical device (100-dirham note) + reader payoff' vs the
+#   s16-s21 spines; title A (paradox question) vs B (per-second number) via Studio A/B (rule 66); read 48 h / 7 d.
+# THE clip ids BELOW ARE PLANNED CUTS, NOT YET IN assets/clips.yaml: nt-<film>-<n>; film + seconds in work/s22/plan.json.
+#   'nt-sb-*' = Storyblocks shots still to fetch (query in plan.json).
+# STILL MISSING BEFORE ready: true -> list in work/s22/TOPIC.md.
+id: budget_note
+title: Dubai Charges No Income Tax. So Who Pays for Its Dh403 Billion Budget?
+thumbnail:
+  text: ZERO TAX?
+  tag: DH403 BILLION
+  scene: clip:nt-ap-9@1.0
+mood: epic
+commons: false
+footage: .
+ready: false
+stock_min: 0.15
+stock_min_reason: 'owner rule 53(d): mostly real footage, Storyblocks only at relevant places, never two stock clips back to back. Hamdan and every named project are REAL official films (Dubai Media Office,
+  Dubai TV): the airport design review, the Executive Council, the Blue Line, Zabeel Health Centre, Dubai Hospital, the cancer hospital design, Dubai Police HQ, the AI festival, the Dubai Majlis. Stock
+  = banknotes, skyline/traffic, crowds, clinic/classroom, property keys, hotel lobby, port, oil platform only.'
+description: 'Dubai has no income tax on salaries, yet it just approved the biggest budget in its history: AED403.5 billion over three years. Sheikh Hamdan (Fazza), Crown Prince of Dubai and chairman of
+  the Executive Council, called it a financial roadmap. We shrink the whole budget into one 100-dirham note and spend it the way Dubai does: infrastructure and the economy, health and education, safety,
+  and ideas. Then we flip the note over to answer the real question: who pays? Facts from WAM, the Dubai Media Office, Dubai Finance, the Dubai Land Department, Dubai Health, Arab News, Gulf News, Khaleej
+  Times and Emirates NBD. Built from official videos of the Dubai Media Office and Dubai TV.'
+tags:
+- Sheikh Hamdan
+- Fazza
+- Crown Prince of Dubai
+- Prince Hamdan
+- Dubai budget
+- Dubai no income tax
+- how Dubai makes money
+- Dubai economy
+- Dubai government
+- Al Maktoum International Airport
+- Dubai Metro Blue Line
+- Tourism Dirham
+- Dubai
+sections:
+- beats:
+  - say: Dubai does not take a single dirham in income tax from anybody's salary. And yet, its government has just signed off the biggest budget in the city's history. Four hundred and three billion dirhams.
+      So who is paying for all of it? We followed the money to find out. The answer comes at the very end, and there is a fair chance you have already paid into it yourself.
+    show:
+    - clip:nt-mh-1
+    - clip:nt-ph-1
+    - clip:nt-zh-1
+    - clip:nt-ch-1
+    - clip:nt-pf-1
+    - clip:nt-ph-2
+    - clip:nt-zh-2
+    - clip:nt-ch-2
+    - clip:nt-ph-3
+    - clip:nt-pf-2
+    - clip:nt-zh-3
+    - clip:nt-ph-4
+    - clip:nt-zh-4
+    - clip:nt-mh-2
+    - clip:nt-zh-5
+    sfx: impact
+- beats:
+  - say: The man at the centre of it is Sheikh Hamdan, Crown Prince of Dubai. To millions of fans, he is simply Fazza.
+    show:
+    - clip:nt-mh-3
+    - clip:nt-zh-6
+    sfx: whoosh
+  - say: He chairs the Executive Council, the body that steers Dubai's government day to day.
+    show:
+    - clip:nt-ek-1
+    - clip:nt-ec-1
+    - clip:nt-ek-2
+  - say: The final signature came from his father, Dubai's Ruler, Sheikh Mohammed.
+    show:
+    - clip:nt-ap-1
+    - clip:nt-ap-2
+  - say: Fazza called the new budget a financial roadmap, built to speed up Dubai's ambitions.
+    show:
+    - clip:nt-ec-2
+    - clip:nt-mh-4
+    - clip:nt-zh-7
+    sfx: impact
+  - say: The size of it is hard to picture.
+    show:
+    - clip:nt-sb-1
+    - clip:nt-pf-3
+  - say: It is a third bigger than the last three-year budget.
+    show:
+    - clip:nt-mh-5
+    - clip:nt-sb-2
+  - say: Not long ago, a Dubai budget for three whole years came to one hundred and eighty-one billion. This one is more than twice that.
+    show:
+    - clip:nt-zh-8
+    - clip:nt-sb-3
+    - clip:nt-pf-4
+    fx: flash
+  - say: Spread it out evenly, and the city spends about three hundred and sixty-eight million dirhams a day.
+    show:
+    - clip:nt-sb-4
+    - clip:nt-pf-5
+  - say: That is more than four thousand two hundred dirhams, every single second.
+    show:
+    - clip:nt-sb-5
+    - clip:nt-zh-9
+    sfx: impact
+  - say: Since this video started, Dubai has already spent well over a hundred thousand.
+    show:
+    - clip:nt-ph-5
+    - clip:nt-ph-6
+  - say: About four point eight five million people live here. Share the budget between them, and each one gets roughly eighty-three thousand dirhams.
+    show:
+    - clip:nt-sb-6
+    - clip:nt-zh-10
+    - clip:nt-zh-11
+  - say: But numbers this big stop meaning anything. So we are going to shrink it.
+    show:
+    - clip:nt-zh-12
+    - clip:nt-ph-7
+    sfx: whoosh
+- beats:
+  - say: Picture the whole budget as one single hundred-dirham note.
+    show:
+    - clip:nt-sb-7
+    - clip:nt-ap-3
+    sfx: impact
+    fx: flash
+  - say: Now we spend it, piece by piece, in exactly the split Dubai has set for the first year of the plan.
+    show:
+    - clip:nt-ek-3
+    - clip:nt-ec-3
+    - clip:nt-ph-8
+  - say: Then we flip the note over, and see who paid for it. Remember that question. The answer is the twist.
+    show:
+    - clip:nt-mh-6
+    - clip:nt-ph-9
+    sfx: whoosh
+- beats:
+  - say: Fifty-four dirhams. More than half the note.
+    show:
+    - clip:nt-sb-8
+    - clip:nt-zh-13
+    sfx: impact
+    fx: flash
+  - say: This piece grows the economy, brings in investors and companies, and builds the city's biggest infrastructure.
+    show:
+    - clip:nt-sb-9
+    - clip:nt-ap-4
+    - clip:nt-ma-1
+  - say: The largest of those projects is one Fazza announced himself. Fresh contracts for Al Maktoum International Airport, worth roughly fifty-six point five billion dirhams.
+    show:
+    - clip:nt-ap-5
+    - clip:nt-sb-10
+    - clip:nt-ap-6
+  - say: Dubai says the finished airport will have five runways and room for over two hundred and sixty million travellers every year. That would make it the largest airport anywhere on the planet.
+    show:
+    - clip:nt-sb-11
+    - clip:nt-ap-7
+    - clip:nt-sb-12
+    sfx: impact
+  - say: He sat through the design reviews beside his father, hand on his chin, studying each model.
+    show:
+    - clip:nt-ap-8
+    - clip:nt-ap-9
+  - say: Then there is the metro.
+    show:
+    - clip:nt-bl-1
+    sfx: whoosh
+  - say: His Executive Council approved a package worth more than eleven billion dirhams. Part of it carries the metro all the way to the new airport city.
+    show:
+    - clip:nt-ec-4
+    - clip:nt-ek-4
+    - clip:nt-sb-13
+  - say: He has also walked the building site of the new Blue Line, and studied its new trains.
+    show:
+    - clip:nt-bl-2
+    - clip:nt-bl-3
+  - say: Economists at Emirates NBD name the new airport and the Blue Line as likely big winners from this budget.
+    show:
+    - clip:nt-ma-2
+    - clip:nt-ma-3
+  - say: At the Dubai Majlis, Fazza sat at round tables with the bosses of big companies. He said the city's progress comes from government and business pulling together.
+    show:
+    - clip:nt-ma-4
+    - clip:nt-ma-5
+    - clip:nt-ma-6
+    - clip:nt-ma-7
+  - say: But hold on to that bigger question. Who pays? We will get to the answer soon.
+    show:
+    - clip:nt-pf-6
+    - clip:nt-ph-10
+    sfx: impact
+- beats:
+  - say: Twenty-one dirhams. People.
+    show:
+    - clip:nt-sb-14
+    - clip:nt-zh-14
+    sfx: whoosh
+    fx: flash
+  - say: This piece is called social development, and most of it goes to hospitals, clinics and schools.
+    show:
+    - clip:nt-zh-15
+    - clip:nt-zh-16
+    - clip:nt-sb-15
+  - say: Fazza has opened health centres like this one himself, walking through them room by room.
+    show:
+    - clip:nt-zh-17
+    - clip:nt-zh-18
+    - clip:nt-zh-19
+    - clip:nt-zh-20
+  - say: He stopped at the screens, questioned the doctors, and read through the paperwork in his hands.
+    show:
+    - clip:nt-zh-21
+    - clip:nt-zh-22
+    - clip:nt-zh-23
+    - clip:nt-zh-24
+  - say: He climbed up to the roof to see the solar panels, and looked inside the ambulances parked outside.
+    show:
+    - clip:nt-zh-25
+    - clip:nt-zh-26
+    - clip:nt-zh-27
+    - clip:nt-zh-28
+  - say: At another hospital, he toured a brand-new building for outpatients, floor after floor.
+    show:
+    - clip:nt-dh-1
+    - clip:nt-dh-2
+    - clip:nt-dh-3
+  - say: Now, here is something most people miss. Not every new hospital is paid for from this note alone.
+    show:
+    - clip:nt-ch-3
+    - clip:nt-ch-4
+    sfx: impact
+  - say: Fazza presided over the foundation ceremony for the Hamdan Bin Rashid Cancer Hospital, Dubai's first integrated cancer hospital.
+    show:
+    - clip:nt-ch-5
+    - clip:nt-ch-6
+    - clip:nt-ch-7
+  - say: It is planned with one hundred and sixteen beds. Fifty clinics. Five rooms for radiotherapy.
+    show:
+    - clip:nt-ch-8
+    - clip:nt-ch-9
+  - say: And it is being built with the help of donations, raised by a charity that belongs to Dubai's own health service.
+    show:
+    - clip:nt-ch-10
+    - clip:nt-ch-11
+    - clip:nt-ch-12
+- beats:
+  - say: Twenty dirhams. Safety.
+    show:
+    - clip:nt-ph-11
+    - clip:nt-sb-16
+    sfx: whoosh
+    fx: flash
+  - say: One dirham in every five goes to security, to justice, and to keeping people safe.
+    show:
+    - clip:nt-ph-12
+    - clip:nt-ph-13
+  - say: That covers the police, the security systems behind them, and the newest technology.
+    show:
+    - clip:nt-ph-14
+    - clip:nt-ph-15
+    - clip:nt-ph-16
+  - say: At Dubai Police headquarters, Fazza shook hands down a long line of officers.
+    show:
+    - clip:nt-ph-17
+    - clip:nt-ph-18
+    - clip:nt-ph-19
+  - say: He walked into the control rooms, past walls of live screens.
+    show:
+    - clip:nt-ph-20
+    - clip:nt-ph-21
+    - clip:nt-ph-22
+  - say: Then he sat outside with the commanders, and listened.
+    show:
+    - clip:nt-ph-23
+    - clip:nt-ph-24
+    - clip:nt-ph-25
+    - clip:nt-ph-26
+  - say: As we see it, in a city with no income tax, safety is part of the deal. Families and companies come partly because they feel safe here.
+    show:
+    - clip:nt-ph-27
+    - clip:nt-sb-17
+    - clip:nt-ph-28
+    sfx: impact
+- beats:
+  - say: That leaves five dirhams. The smallest piece. Ideas.
+    show:
+    - clip:nt-ai-1
+    - clip:nt-ai-2
+    sfx: whoosh
+    fx: flash
+  - say: It pays for research, digital government, new start-ups, and artificial intelligence.
+    show:
+    - clip:nt-ai-3
+    - clip:nt-sb-18
+    - clip:nt-ai-4
+  - say: Five dirhams sounds tiny. But in the first year of the plan alone, five per cent comes to about six billion dirhams.
+    show:
+    - clip:nt-ai-5
+    - clip:nt-sb-19
+    - clip:nt-ai-6
+    sfx: impact
+  - say: Fazza walked the halls of Dubai's AI festival, stopping at stand after stand.
+    show:
+    - clip:nt-ai-7
+    - clip:nt-ai-8
+  - say: And on another stage, he handed awards to the young people building the city's next apps.
+    show:
+    - clip:nt-ca-1
+    - clip:nt-ca-2
+    - clip:nt-ca-3
+- beats:
+  - say: So that is the whole note. Fifty-four to build. Twenty-one for people. Twenty for safety. Five for ideas.
+    show:
+    - clip:nt-mh-7
+    - clip:nt-zh-29
+    - clip:nt-ph-29
+    - clip:nt-pf-7
+    sfx: whoosh
+  - say: But there is a catch, hiding in the small print.
+    show:
+    - clip:nt-sb-20
+    - clip:nt-ec-5
+    sfx: impact
+  - say: In the first year of the plan, Dubai expects to spend about one hundred and nineteen billion dirhams. It expects about one hundred and fifteen billion to come in.
+    show:
+    - clip:nt-ec-6
+    - clip:nt-ec-7
+    - clip:nt-zh-30
+  - say: For every hundred dirhams going out, about ninety-six are coming in.
+    show:
+    - clip:nt-sb-21
+    - clip:nt-zh-31
+  - say: A gap of about four point three billion.
+    show:
+    - clip:nt-zh-32
+    sfx: impact
+    fx: flash
+  - say: Economists at Emirates NBD say that would be Dubai's first planned shortfall in several budgets. Still, they expect it to stay under half of one per cent of the economy.
+    show:
+    - clip:nt-sb-22
+    - clip:nt-ma-8
+    - clip:nt-ma-9
+  - say: Their reading is simple. The government has chosen growth first.
+    show:
+    - clip:nt-zh-33
+    - clip:nt-zh-34
+  - say: And Dubai's finance chiefs say careful spending has already built up a general reserve.
+    show:
+    - clip:nt-ec-8
+    - clip:nt-zh-35
+  - say: Spending a little more than you earn is a choice. The question is who keeps the money coming in. And that answer is coming up next.
+    show:
+    - clip:nt-zh-36
+    - clip:nt-zh-37
+- beats:
+  - say: So flip the note over. No income tax. Who pays?
+    show:
+    - clip:nt-sb-23
+    - clip:nt-ph-30
+    sfx: whoosh
+    fx: flash
+  - say: We went looking for a Dubai budget that broke its income down. In one that did, here is how every hundred dirhams arrived.
+    show:
+    - clip:nt-ma-10
+    - clip:nt-ec-9
+  - say: Fifty-seven came from fees.
+    show:
+    - clip:nt-sb-24
+    sfx: impact
+  - say: Thirty-one came from taxes. Not one of them on salaries.
+    show:
+    - clip:nt-zh-38
+    - clip:nt-sb-25
+  - say: Six came from the government's own investments. And six came from oil.
+    show:
+    - clip:nt-ma-11
+    - clip:nt-sb-26
+  - say: Six. The thing most people think pays for Dubai brings in no more than the city's own investments.
+    show:
+    - clip:nt-zh-39
+    - clip:nt-zh-40
+    sfx: impact
+  - say: So what are these fees? They are small, and they are everywhere.
+    show:
+    - clip:nt-zh-41
+    - clip:nt-ph-31
+  - say: Buy a home here, and the Dubai Land Department takes a four per cent fee on the price.
+    show:
+    - clip:nt-sb-27
+    - clip:nt-zh-42
+  - say: Sleep in a five-star hotel, and twenty dirhams a night goes to the city, a charge called the Tourism Dirham.
+    show:
+    - clip:nt-sb-28
+    - clip:nt-zh-43
+  - say: Open a business, renew a licence, register a car. Little fees, paid again and again by millions of people.
+    show:
+    - clip:nt-ma-12
+    - clip:nt-sb-29
+    - clip:nt-ma-13
+  - say: So here is the answer, as the numbers show it. Dubai is paid for by the people who use it. Buyers, businesses and visitors.
+    show:
+    - clip:nt-ph-32
+    - clip:nt-ma-14
+    - clip:nt-ph-33
+    sfx: impact
+    fx: flash
+  - say: If you have ever slept in a Dubai hotel, you have already paid into notes like this one.
+    show:
+    - clip:nt-sb-30
+    - clip:nt-ph-34
+- beats:
+  - say: And that explains the whole plan.
+    show:
+    - clip:nt-zh-44
+    sfx: whoosh
+  - say: A city without income tax only grows richer if more people keep coming. To live, to visit, to buy, and to build.
+    show:
+    - clip:nt-sb-31
+    - clip:nt-zh-45
+    - clip:nt-sb-32
+  - say: That is why more than half of the note goes into runways, railways and roads. Every one of them is built to bring more people in.
+    show:
+    - clip:nt-zh-46
+    - clip:nt-sb-33
+  - say: The budget is built to serve Dubai's economic agenda, and that agenda has one huge target. Double the size of the economy, and make Dubai one of the top three city economies in the world.
+    show:
+    - clip:nt-zh-47
+    - clip:nt-ch-13
+    - clip:nt-zh-48
+    sfx: impact
+  - say: As we see it, this budget is a bet. A huge, very public bet, that the world will keep showing up.
+    show:
+    - clip:nt-zh-49
+    - clip:nt-ph-35
+    - clip:nt-zh-50
+  - say: So far, it has. In less than a year, Dubai added roughly two hundred and sixty-seven thousand new residents.
+    show:
+    - clip:nt-sb-34
+    - clip:nt-zh-51
+  - say: And by the time this video ends, the city will have spent more than two million dirhams.
+    show:
+    - clip:nt-ph-36
+    - clip:nt-zh-52
+    sfx: impact
+    fx: flash
+  - say: If that hundred-dirham note were yours, which piece would you make bigger? Tell us below. And if you want to know where this money really ends up, hit subscribe.
+    show:
+    - clip:nt-zh-53
+    - clip:nt-ph-37
+    - clip:nt-zh-54
+    sfx: whoosh

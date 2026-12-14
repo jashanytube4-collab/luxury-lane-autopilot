@@ -48,8 +48,8 @@ short:
   min_narration_seconds: 8          # a narrated Short talks at least this long (owner rule); a shorter script is lengthened, never dropped
   fps: 30
   toon_enabled: true                 # 2026-12-13 E9: animated cartoon Shorts (lane/toon.py), no footage needed
-  toon_share: 0.22                   # share of Short slots tried as animated first (falls back to footage Shorts)
-  toon_max_per_day: 7
+  toon_share: 0.17                   # 2026-12-15 E9 read: toons ~200 views vs ~1K footage Shorts -> 5/day (owner rule 63 minimum). share of Short slots tried as animated first (falls back to footage Shorts)
+  toon_max_per_day: 5                # 2026-12-15 E9 loser: owner range 5-7, kept at the minimum until toons earn more
   toon_min_per_day: 5                # guaranteed animated Shorts per day (rule: 20-23 normal + 5-7 animated)
   cooldown_days: 1                  # 2026-12-13 owner: old clips OK, fast cuts, new angle each time (was 3)
   moment_min_piece: 1.6              # moment Shorts: quick cuts of him from 2.5 s (older Shorts used the long moments)
@@ -60,7 +60,7 @@ short:
   moment_voice_share: 0.0            # of the "moment" Shorts, this share also gets a short TRUE voice-over (facts file / article only)
   fallback_voice_share: 1.0          # montage / re-cut fallback Shorts: always get a true voice-over (reused-content safety)
   long_share: 0.25                   # EXP-D 2026-12-07: share of narrated Shorts that are ~25-33 s stories (long_min/max_seconds); check 7 d vs 12-17 s
-  descriptive_title_share: 0.7       # E6 2026-12-12: moment Shorts use 'Prince Hamdan <real action>' titles instead of quotes (check 12-15)
+  descriptive_title_share: 0.9       # E6 WIN 2026-12-15: descriptive titles ~1.26K vs quote 632 views (Dec 14, n=12/9) -> pushed 0.7->0.9
   question_share: 0.2                # E8 2026-12-12 (rule 53): curiosity-question narrated Shorts, true facts only (check 12-15)
   montage_retitle_share: 0.5         # E10 2026-12-13: voiced montage/remix Shorts titled from their narration ('Prince Hamdan/Fazza + concrete') vs fan line; read upload+48h by title
   long_min_seconds: 25

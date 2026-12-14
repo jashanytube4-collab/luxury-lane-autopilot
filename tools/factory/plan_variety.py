@@ -14,7 +14,15 @@ FAILS when
 so the plan is judged exactly as it will render. Run it twice (as planned and with --without) before a FABLE REQUEST.
 Non-map engines (flat / mind / tech plans): a scene may carry an explicit `types: [..]` list (its content types for the
 variety rules) and `kind: <name>`; when that kind is listed in --without the whole scene is replaced by the shot's `fallback`
-(a complete scene with its own `types`). Camera text pan-l / pan-r / tilt counts as a fourth move class, pan."""
+(a complete scene with its own `types`). Camera text pan-l / pan-r / tilt counts as a fourth move class, pan.
+Footage shots (kind: footage) count as content type `clip`.
+
+OWNER 2026-12-14 20:35 hard targets (opt-in: plan key `targets`, judged as planned only, i.e. without --without):
+  avg_max      average shot length in seconds (e.g. 3.3)          min_types   distinct `atype` values (shot key, e.g. 12)
+  max_share    no single atype above this share of runtime (0.15)  max_map_run no more than N base-map shots in a row (2)
+  clip_share   [lo, hi] share of runtime that is real footage     no_echo     chips / big / grid / panel / chart text must not
+                                                                               repeat the beat's narration (core.is_echo)
+A shot's base is `clip` (footage), the full-frame kind it carries (globe / share / radar / room / cutaway / lineup / section / tilt / ...) or `map`."""
 import json
 import re
 import sys
@@ -26,7 +34,11 @@ from .plan_apply import beat_seconds, weights
 
 CONTENT = {"fill": "highlight", "stages": "highlight", "pins": "pins", "arrows": "route", "supply": "pipeline", "front": "lanes",
            "ruler": "ruler", "xs": "mark", "big": "counter", "timeline": "timeline", "movers": "movers", "pulse": "pulse",
-           "icons": "icons", "grid": "grid", "chart": "chart", "diagram": "diagram"}
+           "icons": "icons", "grid": "grid", "chart": "chart", "diagram": "diagram", "counter": "counter", "flow": "flow",
+           "globe": "globe", "radar": "radar", "tilt": "terrain", "room": "schematic", "cutaway": "cutaway", "lineup": "lineup",
+           "section": "section", "ticker": "ticker", "headline": "headline", "split": "split", "warships": "warships",
+           "flash": "flash", "road": "schematic", "share": "icon_share", "draw_borders": "borders"}
+FULLFRAME = ("globe", "share", "radar", "room", "cutaway", "lineup", "section", "tilt", "ticker", "headline", "split", "road")
 WORD_ONLY = ("card", "text")
 WINDOW, MIN_TYPES, MINUTE, MIN_PER_MINUTE = 10.0, 3, 60.0, 6
 
@@ -83,6 +95,57 @@ def all_types(shot, scene):
     return out
 
 
+def scene_texts(sc):
+    """On-screen words that are not place names: chips, big numbers, grid / panel / chart labels, ruler labels."""
+    out = [c.get("text", "") for c in sc.get("chips") or ()]
+    big = sc.get("big") or {}
+    out += [big.get("text", ""), big.get("sub", "")]
+    for k, f in (("grid", "label"), ("panel", "title"), ("panel", "caption"), ("chart", "title")):
+        out.append((sc.get(k) or {}).get(f, ""))
+    out += [a.get("label", "") for a in sc.get("arrows") or ()] + [r.get("label", "") for r in sc.get("ruler") or ()]
+    return [str(x) for x in out if x]
+
+
+def target_faults(rows, tg):
+    """Owner 2026-12-14 20:35 hard targets (see module doc)."""
+    out = []
+    if not rows or not tg:
+        return out
+    end = rows[-1]["start"] + rows[-1]["dur"]
+    if "avg_max" in tg and end / len(rows) > float(tg["avg_max"]) + 1e-6:
+        out.append(("AVG_LONG", "-", f"average shot {end / len(rows):.2f} s > {tg['avg_max']} s ({len(rows)} shots / {end:.0f} s)"))
+    share = {}
+    for r in rows:
+        share[r["atype"] or "?"] = share.get(r["atype"] or "?", 0.0) + r["dur"]
+    if "?" in share:
+        out.append(("NO_ATYPE", ",".join(r["id"] for r in rows if not r["atype"]), "shot has no atype"))
+    if "min_types" in tg and len(share) < int(tg["min_types"]):
+        out.append(("FEW_TYPES", "-", f"{len(share)} animation types < {tg['min_types']}: {sorted(share)}"))
+    for a, d in share.items():
+        if "max_share" in tg and d / end > float(tg["max_share"]) + 1e-6:
+            out.append(("TYPE_SHARE", a, f"{d / end:.0%} of runtime > {float(tg['max_share']):.0%}"))
+    run = 0
+    for r in rows:
+        run = run + 1 if r["base"] == "map" else 0
+        if "max_map_run" in tg and run > int(tg["max_map_run"]):
+            out.append(("MAP_RUN", r["id"], f"{run} base-map shots in a row > {tg['max_map_run']}"))
+    if "clip_share" in tg:
+        lo, hi = (float(x) for x in tg["clip_share"])
+        c = sum(r["dur"] for r in rows if r["base"] == "clip") / end
+        if not lo <= c <= hi:
+            out.append(("CLIP_SHARE", "-", f"real clips {c:.0%} of runtime, target {lo:.0%}-{hi:.0%}"))
+    if tg.get("no_echo"):
+        from .core import is_echo
+        for r in rows:
+            for txt in r["texts"]:
+                if is_echo(txt, r["narration"]):
+                    out.append(("ECHO", r["id"], f"on-screen '{txt}' repeats the narration"))
+    for a, b in zip(rows, rows[1:]):
+        if a["atype"] and a["atype"] == b["atype"]:
+            out.append(("SAME_ATYPE", f"{a['id']}>{b['id']}", f"atype {a['atype']} twice in a row"))
+    return out
+
+
 def views_close(a, b):
     a, b = a or {}, b or {}
     if "fit" in a or "fit" in b:
@@ -101,10 +164,14 @@ def table(plan, timing=None, beats=None, without=()):
     secs = beat_seconds(plan, timing)
     for b, bd in list(zip(plan["beats"], secs))[: beats or len(plan["beats"])]:
         for s, w in zip(b["shots"], weights(b["shots"], bd)):
-            sc = effective_scene(s, without)
-            rows.append({"id": s["id"], "start": round(t, 2), "dur": round(w, 2), "cam": cam_class(s), "content": content_types(sc),
-                         "types": all_types(s, sc), "view": sc.get("view"), "sfx": str(s.get("sfx") or ""),
-                         "word_only": any(sc.get(k) for k in WORD_ONLY), "continuation": bool(s.get("continuation"))})
+            clip = s.get("kind") == "footage"
+            sc = {} if clip else effective_scene(s, without)
+            base = "clip" if clip else next((k for k in FULLFRAME if sc.get(k)), "map")
+            rows.append({"id": s["id"], "start": round(t, 2), "dur": round(w, 2), "cam": cam_class(s),
+                         "content": {"clip"} if clip else content_types(sc),
+                         "types": {"clip"} if clip else all_types(s, sc), "view": sc.get("view"), "sfx": str(s.get("sfx") or ""),
+                         "word_only": any(sc.get(k) for k in WORD_ONLY), "continuation": bool(s.get("continuation")),
+                         "base": base, "atype": str(s.get("atype") or ""), "texts": scene_texts(sc), "narration": b.get("text", "")})
             t += w
         t += 0.0
     return rows
@@ -159,7 +226,10 @@ def faults(rows):
 
 def check(plan, timing=None, beats=None, without=()):
     rows = table(plan, timing, beats, without)
-    return rows, faults(rows)
+    fs = faults(rows)
+    if not without:
+        fs += target_faults(rows, plan.get("targets"))
+    return rows, fs
 
 
 def main(argv):
@@ -170,7 +240,7 @@ def main(argv):
     without = tuple(k for k in opt.get("--without", "").split(",") if k)
     rows, fs = check(plan, timing, int(opt.get("--beats", 0)) or None, without)
     for r in rows:
-        print(f"  {r['id']:>4} {r['start']:6.1f} {r['dur']:4.1f} {r['cam']:<5} {'/'.join(sorted(r['content'])) or '-'}")
+        print(f"  {r['id']:>4} {r['start']:6.1f} {r['dur']:4.1f} {r['cam']:<5} {r['base']:<8} {r['atype']:<14} {'/'.join(sorted(r['content'])) or '-'}")
     types = set().union(*(r["types"] for r in rows)) if rows else set()
     mode = f"without {','.join(without)}" if without else "as planned"
     print(f"{plan['channel']}/{plan['slug']} ({mode}): {len(rows)} shots, {len(types)} animation types, {len(fs)} faults")

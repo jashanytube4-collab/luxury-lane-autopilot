@@ -8,7 +8,7 @@ A beat carries  "scene": {...} | [{...},{...}]  (shown one after another, option
   pins:   [{"name":"Kaliningrad","lat":54.7,"lon":20.5,"dir":"r|l|u|d","at":1.0}]
   arrows: [{"pts":[[lat,lon],..],"label":"..","color":"gold|cyan|red","at":1.0,"dur":1.6}]      glowing movement/route arrows
   supply: [{"pts":[[lat,lon],..],"label":".."}]                                  dotted moving supply line
-  ruler:  [{"a":[lat,lon],"b":[lat,lon],"label":"optional (auto km)"}]
+  ruler:  [{"a":[lat,lon],"b":[lat,lon],"label":"optional (auto km); \"\" = no text (number is spoken)"}]
   front:  [{"pts":[[lat,lon],..],"label":"CONTACT LINE","color":"red","style":"lane"}]   shaded front-line band (red, ticks); style lane = soft shipping lane, no ticks
   xs:     [{"lat":..,"lon":..}]   red X (closed / blocked)
   chips:  [{"text":"ALMOST NONE","color":"red","lat":..,"lon":..}]  or without lat/lon -> placed top-left
@@ -608,7 +608,7 @@ class Scene:
             nv = np.array([-dv[1], dv[0]]) * 16
             for q in (sa, e_):
                 over.line((q[0] - nv[0], q[1] - nv[1], q[0] + nv[0], q[1] + nv[1]), fill=(245, 245, 245, 255), width=4)
-            if p > 0.8:
+            if p > 0.8 and r["label"]:                              # label "" = measure only (voice says the number)
                 m = (sa + sb) / 2
                 pill(im, (m[0], m[1] - 34), r["label"].upper(), 36, anchor="m", fill=(8, 10, 14, 235), under=(245, 245, 245), alpha=ease((p - 0.8) / 0.2))
         # pulse rings

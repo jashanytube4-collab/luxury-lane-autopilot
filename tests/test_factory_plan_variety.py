@@ -82,3 +82,25 @@ def test_explicit_types_and_kind_fallback():
     rows2, faults2 = plan_variety.check(_plan(shots), without=("stage", "anatomy"))
     assert rows2[1]["content"] == {"animal"} and rows2[2]["content"] == {"counter"}
     assert all(code != "WORD_ONLY" for code, _, _ in faults2)
+
+
+def test_owner_v4_targets():
+    """Owner 2026-12-14 20:35: avg <= 3.3 s, >= N atypes, none > 15 %, <= 2 base maps in a row, clip share, no echo text."""
+    m = lambda sid, at, sc, cam: _shot(sid, 3.0, dict({"view": V}, **sc), cam, atype=at)
+    shots = [
+        m("0a", "globe_spin", {"globe": {"at": 0}}, "push"),
+        m("0b", "dive", {"fill": [{"c": "Iran"}], "pins": [dict(HZ, name="X")]}, "pull"),
+        m("0c", "lanes", {"movers": [{"pts": [[1, 2], [3, 4]]}], "chips": [{"text": "TWO LANES"}]}, "push"),
+        m("0d", "ruler", {"ruler": [{"a": [1, 2], "b": [3, 4], "label": ""}], "pulse": [dict(HZ)]}, "pull"),
+    ]
+    plan = _plan(shots, words=6)
+    plan["beats"][0]["text"] = "two lanes through the strait"
+    plan["targets"] = {"avg_max": 2.5, "min_types": 5, "max_share": 0.2, "max_map_run": 2, "clip_share": [0.05, 0.2], "no_echo": True}
+    rows, faults = plan_variety.check(plan, [{"i": 0, "duration": 11.65, "words": [0] * 6}])
+    codes = {c for c, _, _ in faults}
+    assert [r["base"] for r in rows] == ["globe", "map", "map", "map"]
+    assert {"AVG_LONG", "FEW_TYPES", "TYPE_SHARE", "MAP_RUN", "CLIP_SHARE", "ECHO"} <= codes
+    assert ("MAP_RUN", "0d", "3 base-map shots in a row > 2") in faults
+    assert not any(c == "ECHO" and w == "0d" for c, w, _ in faults)          # a ruler without text never echoes
+    _, fb = plan_variety.check(plan, [{"i": 0, "duration": 11.65, "words": [0] * 6}], without=("globe",))
+    assert not {"MAP_RUN", "ECHO"} & {c for c, _, _ in fb}                   # targets are judged as planned only

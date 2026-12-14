@@ -365,6 +365,16 @@ class Scene:
         self.xs = [dict(x, t=self.at(x, 0.5, "m_thud")) for x in sc.get("xs", [])]
         self.chips = [dict(c, t=self.at(c, 0.6, "m_ping")) for c in sc.get("chips", [])]
         self.movers = [dict(m, t=float(m.get("at", 0.0)), wp=smooth(wpts(m["pts"]))) for m in sc.get("movers", [])]
+        self.flows = []
+        for f in sc.get("flow", []):                          # ribbons: width = share (owner v4: 'thick gold Asia vs thin cyan')
+            t0 = self.at(f, 0.5, "m_draw")
+            self.flows.append(dict(f, t=t0, dur=float(f.get("dur", 1.6)), wp=smooth(wpts(f["pts"]))))
+        self.counters = []
+        for c in sc.get("counter", []):                       # Anton number ticking from -> to at a map point
+            t0 = self.at(c, 0.6)
+            dur = max(float(c.get("dur", 1.4)), 0.2)
+            self.events.append((t0 + dur, "m_ping"))
+            self.counters.append(dict(c, t=t0, dur=dur))
         self.pulses = [dict(p, t=self.at(p, 0.6, "m_ping")) for p in sc.get("pulse", [])]
         self.icons = [dict(i, t=self.at(i, 0.45, "m_ping")) for i in sc.get("icons", [])]
         self.grid = dict(sc["grid"], t=self.at(sc["grid"], 0.6, "m_ping")) if sc.get("grid") else None
@@ -532,7 +542,10 @@ class Scene:
             cc = col(fr.get("color", "red"), PALETTE["red"]) if (lane or "color" in fr) else (205, 52, 48)
             hi = tuple(min(255, int(v * 1.15)) for v in cc) if (lane or "color" in fr) else (235, 70, 60)
             if lane:                                             # shipping lane: soft band + two bright edges, no ticks
-                over.line(pts, fill=cc + (int(70 * a),), width=40, joint="curve")
+                band = Image.new("RGBA", (W, H), (0, 0, 0, 0))   # own layer: drawing alpha straight onto RGBA overwrites (solid bar)
+                ImageDraw.Draw(band).line(pts, fill=cc + (int(70 * a),), width=40, joint="curve")
+                im.alpha_composite(band)
+                over = ImageDraw.Draw(im, "RGBA")
                 for side in (-1, 1):
                     edge = []
                     for i in range(len(pl)):
@@ -551,7 +564,8 @@ class Scene:
                         n = np.array([-(q[1] - p[1]), q[0] - p[0]]); n /= max(np.hypot(*n), 1e-6)
                         over.line((p[0], p[1], p[0] + n[0] * 16 * a, p[1] + n[1] * 16 * a), fill=hi + (int(255 * a),), width=3)
             mid = pts[len(pts) // 2]
-            pill(im, (mid[0], mid[1] - 56), fr.get("label", "CONTACT LINE"), 32, anchor="m", under=hi, alpha=a)
+            if fr.get("label", "CONTACT LINE"):                  # label "" = no pill (was an empty black box)
+                pill(im, (mid[0], mid[1] - 56), fr.get("label", "CONTACT LINE"), 32, anchor="m", under=hi, alpha=a)
         # arrows / supply
         for ar in self.arrows:
             p = (t - ar["t"]) / ar["dur"]
@@ -593,6 +607,8 @@ class Scene:
                 pill(im, (lbl_pt[0], lbl_pt[1] - 44), ar["label"].upper(), 32, anchor="m", under=cc, alpha=ease((p - 0.45) / 0.3))
         gl = glowl.filter(ImageFilter.GaussianBlur(6)).resize((W, H), Image.BILINEAR)
         im.alpha_composite(gl)
+        if self.flows:
+            self.draw_flows(im, t, cx, cy, z, sx, sy)
         # movers (tankers / LNG carriers / ships / dots sailing along their lane)
         if self.movers:
             self.draw_movers(im, t, cx, cy, z, sx, sy)
@@ -645,6 +661,8 @@ class Scene:
             dr = pn.get("dir", "r")
             off = {"r": (26, 0, "l"), "l": (-26, 0, "r"), "u": (0, -42, "m"), "d": (0, 52, "m")}[dr]
             pill(im, (px + off[0], py + off[1]), pn["name"].upper(), 28, anchor=off[2], alpha=min(p, 1))
+        if self.counters:
+            self.draw_counters(im, t, cx, cy, z, sx, sy)
         # big number
         if self.big:
             p = ease((t - self.big["t"]) / 0.35)
@@ -736,6 +754,15 @@ class Scene:
             disc(0, 0, 13, cc + (int(60 * a),))
             disc(0, 0, 7, fill, dark)
             return tile.resize((2 * R, 2 * R), Image.LANCZOS), R
+        if icon == "barrel":                                   # side-view oil drum; ang = roll angle (it tumbles as it moves)
+            body = [P(-11, -15), P(-8, -17), P(8, -17), P(11, -15), P(11, 15), P(8, 17), P(-8, 17), P(-11, 15)]
+            d.polygon(body, fill=fill)
+            d.polygon([P(-7, -14), P(-4, -14), P(-4, 14), P(-7, 14)], fill=(255, 255, 255, int(80 * a)))
+            for y in (-6, 6):
+                d.line([P(-11, y), P(11, y)], fill=dark, width=2 * SS)
+            d.line(body + body[:1], fill=dark, width=2 * SS, joint="curve")
+            d.line([P(-9, -17), P(9, -17)], fill=light, width=SS)
+            return tile.resize((2 * R, 2 * R), Image.LANCZOS), R
         hull = [P(*q) for q in self.MOVER_HULL]
         d.polygon(hull, fill=fill)
         d.line(hull + hull[:1], fill=dark, width=2 * SS, joint="curve")
@@ -792,7 +819,10 @@ class Scene:
                     continue
                 pa, pb = self._along(pl, cl, s - 10), self._along(pl, cl, s + 10)
                 ang = math.atan2(pb[1] - pa[1], pb[0] - pa[0])
-                if icon != "dot" and not halted:                               # small fading wake behind the stern
+                if icon == "barrel":                                           # roll: turn by distance / radius
+                    ang = s / (15.0 * size)
+                    ld.ellipse((q[0] - 15 * size, q[1] + 12 * size, q[0] + 15 * size, q[1] + 22 * size), fill=(0, 0, 0, int(90 * a)))
+                if icon not in ("dot", "barrel") and not halted:                               # small fading wake behind the stern
                     for j in range(1, 7):
                         s1 = s - (20 + (j - 1) * 9) * size
                         s0 = s - (20 + j * 9) * size
@@ -804,6 +834,88 @@ class Scene:
                 lay.paste(tile, (int(round(q[0] - R)), int(round(q[1] - R))), tile)
         im.alpha_composite(lay)
 
+
+    # --- flow ribbons + counters (Frontline Atlas v4) ---------------------------------
+    def draw_flows(self, im, t, cx, cy, z, sx, sy):
+        """ribbon drawn from the source (ease), width 4 + 30 * value/max px, soft glow, arrow tip, particles streaming along it."""
+        glow_l = Image.new("RGBA", (W // 2, H // 2), (0, 0, 0, 0))
+        gd = ImageDraw.Draw(glow_l)
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ld = ImageDraw.Draw(lay)
+        for f in self.flows:
+            p = (t - f["t"]) / f["dur"]
+            if p <= 0:
+                continue
+            pe = ease(min(p, 1))
+            pl = (f["wp"] - [cx, cy]) * z + [sx, sy]
+            cl = cum_len(pl)
+            pts = upto(pl, cl, pe)
+            if len(pts) < 2:
+                continue
+            cc = col(f.get("color", "gold"), GOLD)
+            hi = tuple(min(255, int(v * 1.25 + 30)) for v in cc)
+            wv = 4 + 30 * float(f.get("value", 50)) / max(float(f.get("max", 100)), 1e-6)
+            gd.line([(x / 2, y / 2) for x, y in pts], fill=cc + (170,), width=max(int(wv * 0.9), 4), joint="curve")
+            ld.line(pts, fill=(10, 12, 16, 220), width=int(wv + 6), joint="curve")
+            ld.line(pts, fill=cc + (255,), width=int(wv), joint="curve")
+            r0 = wv / 2 + 3
+            ld.ellipse((pts[0][0] - r0, pts[0][1] - r0, pts[0][0] + r0, pts[0][1] + r0), fill=cc + (255,), outline=(10, 12, 16, 220), width=3)
+            a_, b_ = np.array(pts[-4 if len(pts) > 4 else 0], float), np.array(pts[-1], float)
+            dv = b_ - a_
+            dv /= max(np.hypot(*dv), 1e-6)
+            nv = np.array([-dv[1], dv[0]])
+            hw = wv / 2 + 12
+            tip = b_ + dv * (hw + 6)
+            ld.polygon([tuple(tip), tuple(b_ - dv * 6 + nv * hw), tuple(b_ - dv * 6 - nv * hw)], fill=cc + (255,), outline=(10, 12, 16, 255))
+            sub = np.array(pts, float)
+            sl = cum_len(sub)
+            gap = 46 + wv
+            pr = max(1.6, wv * 0.16)
+            for s_ in np.arange((t * 140) % gap, sl[-1] - 10, gap):       # particles stream source -> tip
+                q = self._along(sub, sl, s_)
+                ld.ellipse((q[0] - pr, q[1] - pr, q[0] + pr, q[1] + pr), fill=hi + (235,))
+        im.alpha_composite(glow_l.filter(ImageFilter.GaussianBlur(7)).resize((W, H), Image.BILINEAR))
+        im.alpha_composite(lay)
+
+    def draw_counters(self, im, t, cx, cy, z, sx, sy):
+        """dark pill at the map point; Anton number ticks from -> to (ease-out), unit small under it, pulse ring when it lands."""
+        for c in self.counters:
+            el = t - c["t"]
+            if el < 0:
+                continue
+            q = (np.array(merc(c["lat"], c["lon"])) - [cx, cy]) * z + [sx, sy]
+            px, py = float(q[0]), float(q[1])
+            if not (-200 < px < W + 200 and 0 < py < H):
+                continue
+            k = min(el / c["dur"], 1.0)
+            v0, v1 = float(c.get("from", 0)), float(c["to"])
+            v = v0 + (v1 - v0) * (1 - (1 - k) ** 3)
+            dec = int(c.get("dec", 0 if float(v1).is_integer() and float(v0).is_integer() else 1))
+            txt = f"{v:,.{dec}f}" if dec else f"{int(round(v)):,}"
+            txt = str(c.get("prefix", "")) + txt + str(c.get("suffix", ""))
+            cc = col(c.get("color", "gold"), GOLD)
+            pop = out_back(min(el / 0.35, 1.0))
+            land = max(0.0, 1 - (el - c["dur"]) / 0.35) if el >= c["dur"] else 0.0
+            fN = font(ANTON, int(86 * (0.6 + 0.4 * pop) * (1 + 0.08 * land)))
+            fU = font(MONT, 22)
+            unit = str(c.get("unit", "")).upper()
+            tw = max(fN.getbbox(f"{v1:,.{dec}f}" if dec else f"{int(v1):,}")[2] + 40, fU.getbbox(unit)[2] + 36 if unit else 0, 150)
+            hh = 128 if unit else 104
+            lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            ld = ImageDraw.Draw(lay)
+            A = min(pop, 1.0)
+            if el >= c["dur"]:                                              # landing pulse
+                kk = min((el - c["dur"]) / 0.9, 1.0)
+                if kk < 1:
+                    rr = tw / 2 + 30 * ease(kk)
+                    ld.rounded_rectangle((px - rr, py - hh / 2 - 30 * ease(kk), px + rr, py + hh / 2 + 30 * ease(kk)), 28,
+                                         outline=cc + (int(230 * (1 - kk)),), width=4)
+            ld.rounded_rectangle((px - tw / 2, py - hh / 2, px + tw / 2, py + hh / 2), 22, fill=(8, 10, 14, int(225 * A)),
+                                 outline=cc + (int(255 * A),), width=3)
+            ld.text((px, py - (14 if unit else 0)), txt, font=fN, fill=cc + (int(255 * A),), anchor="mm")
+            if unit:
+                ld.text((px, py + hh / 2 - 22), unit, font=fU, fill=(225, 228, 232, int(235 * A)), anchor="mm")
+            im.alpha_composite(lay)
 
     # --- pulse rings ------------------------------------------------------------
     def draw_pulses(self, im, t, cx, cy, z, sx, sy):

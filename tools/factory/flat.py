@@ -920,7 +920,11 @@ def plan_shots(beats, timing, prof, work: Path, broll=()):
                     trans = "dip"
             since_flash += 1
             sp = work / "shots" / f"f{bi:03d}_{si}.mp4"
-            evs = render_scene(sc, prof, bi * 3 + si, chap, nf / FPS, sp, nf, trans)
+            if sc.get("clip"):                             # real footage (owner 2026-12-14: real deep-sea clips mixed in)
+                render_clip(sc, prof, nf / FPS, sp)
+                evs = [(0.0, SFX_MAP.get(n, "whoosh")) for n in (sc.get("sfx") or ["whoosh"])[:1]]
+            else:
+                evs = render_scene(sc, prof, bi * 3 + si, chap, nf / FPS, sp, nf, trans)
             if not sc.get("_t0"):                          # a continued close-up must not replay the wide shot's sounds
                 events += [(st + e, k) for e, k in evs]
             if trans:
@@ -929,7 +933,25 @@ def plan_shots(beats, timing, prof, work: Path, broll=()):
             st += nf / FPS
         t = st
         t = max(t, tm["start"] + D) if abs(t - (tm["start"] + D)) < .1 else t
-    return shots, [], events
+    credits = sorted({str(sc_.get('credit')) for b_ in beats for sc_ in (b_.get('scene') if isinstance(b_.get('scene'), list) else []) if sc_.get('clip') and sc_.get('credit')})
+    return shots, credits, events
+
+
+CLIP_GRADE = "eq=saturation=0.82:contrast=1.05:brightness=-0.02,colorbalance=rs=-0.06:gs=0.01:bs=0.05:rm=-0.04:bm=0.03"
+
+
+def render_clip(sc, prof, d, out: Path):
+    """A real clip graded to the channel look (cooler teal, softer colour, the channel vignette) so stock and the flat
+    animation read as one film; no text on it (labels repeat the voice)."""
+    src = str(sc["clip"])
+    w, h, length = core.probe(src)
+    if not w or not length:
+        raise ValueError(f"flat clip unreadable: {src}")
+    start = max(0.0, min(float(sc.get("start", 0)), length - d - 0.1))
+    gp = dict(prof, grade=f"{CLIP_GRADE},{prof['grade']}")
+    core.cut_clip(src, start, d, out, gp, None, w / h)
+    if not core.shot_ok(out):
+        raise ValueError(f"flat clip failed shot QA: {src}")
 
 
 def sfx_bank(sr):

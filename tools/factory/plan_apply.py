@@ -120,6 +120,23 @@ def cam_word(cam):
     return "push"
 
 
+ECHO_KEYS = ("label", "pill", "cap", "title")
+
+
+def strip_echo(sc, narration):
+    """Drop every text key that repeats the beat's narration (owner 2026-12-14, all channels); depth marks too."""
+    from .core import is_echo
+    sc = dict(sc)
+    for k in ECHO_KEYS:
+        if sc.get(k) and is_echo(str(sc[k]).replace("*", ""), narration):
+            sc.pop(k)
+            if k == "label":
+                sc.pop("sub", None)
+    if sc.get("marks"):
+        sc["marks"] = [m for m in sc["marks"] if not is_echo(str(m.get("t", "")), narration)]
+    return sc
+
+
 def flat_scene(shot, without=(), supported=None):
     """A flat-engine scene for one plan shot: the plan scene when its kind/variant is built (and not in `without`), else the
     shot's fallback. Adds cam (push/pull/pan-l/pan-r/fly), sfx names and, for the new animation kinds, the label as a pill."""
@@ -170,6 +187,9 @@ def convert(plan, timing=None, files=None, root=ROOT, fit=None, length=None, wit
                     missing.append((s["id"], path or src[:70]))
                 label = str(s.get("label") or "")
                 label = "" if label.lower() == "none" or len(label.split()) > 4 else label
+                if label:
+                    from .core import is_echo
+                    label = "" if is_echo(label, b["text"]) else label
                 note = re.search(r"use (\d+(?:\.\d+)?)\s*-", str(s.get("clip", "")))
                 start = float(s.get("start", note.group(1) if note else 0.0))
                 if length and path and (Path(root) / path).exists():
@@ -178,6 +198,7 @@ def convert(plan, timing=None, files=None, root=ROOT, fit=None, length=None, wit
                       "credit": "Storyblocks", "cut_sfx": cut or ["whoosh"]}
             elif flat:
                 sc, fell = flat_scene(s, without, supported)
+                sc = strip_echo(sc, b["text"])
                 if fell and fallbacks is not None:
                     fallbacks.append(s["id"])
             else:

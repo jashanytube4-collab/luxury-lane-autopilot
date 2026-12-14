@@ -694,6 +694,35 @@ _FILL = set("a an the and but or so if also even only of to in on at by for with
              "not no do does did can could would should will may might one".split())
 
 
+_NUMW = {"0": "zero", "1": "one", "2": "two", "3": "three", "4": "four", "5": "five", "6": "six", "7": "seven", "8": "eight", "9": "nine",
+         "10": "ten", "12": "twelve", "20": "twenty", "100": "hundred", "1000": "thousand"}
+_ECHO_STOP = {"the", "and", "for", "that", "this", "with", "was", "were", "had", "has", "have", "its", "his", "her", "our", "out",
+              "are", "but", "not", "can", "could", "into", "from", "how", "why", "what", "who", "all", "any", "one", "a", "an", "of",
+              "in", "on", "to", "it", "is", "as", "at", "by", "or", "we", "so"}
+
+
+def _echo_words(text):
+    out = []
+    for w in re.findall(r"[a-z0-9]+", str(text).lower().replace(",", "")):
+        w = _NUMW.get(w, w)
+        if w in _ECHO_STOP or (len(w) < 3 and not w.isdigit()):
+            continue
+        out.append(w[:-1] if len(w) > 3 and w.endswith("s") else w)
+    return out
+
+
+def is_echo(label, narration):
+    """OWNER 2026-12-14 (all channels): no on-screen text that repeats what the voice says (top-left pills, big headlines, word
+    captions). True when most content words of `label` are spoken in `narration` -> the renderer must SHOW it instead.
+    Labels for unspoken info (place names, units, sizes, sources) stay: 'GIANT SQUID / UP TO ~13 M' over 'something real'."""
+    lw = _echo_words(label)
+    if not lw:
+        return False
+    said = set(_echo_words(narration))
+    hit = sum(w in said for w in lw)
+    return hit >= max(1, round(len(lw) * 0.6))
+
+
 def _phrase(text, k=4):
     """A real headline from the narration: the first clause with >= 2 content words, filler trimmed at both ends, <= k words
     ('Tonight, write down one disagreement you lost.' -> 'WRITE DOWN ONE DISAGREEMENT'), never two unrelated words."""
@@ -905,7 +934,9 @@ def build(pack_path, preview=0):
     music = pick_music(prof)
     out = work / ("preview.mp4" if preview else "final.mp4")
     fonts = FONTS.as_posix().replace(":", r"\:")
-    vf = f"subtitles='{ass.as_posix().replace(':', chr(92) + ':')}':fontsdir='{fonts}'"
+    # OWNER 2026-12-14: no burned-in word captions that repeat the narration (all channels). subs.ass stays for the upload's
+    # closed captions; a profile may opt back in with "burn_subs": true.
+    vf = f"subtitles='{ass.as_posix().replace(':', chr(92) + ':')}':fontsdir='{fonts}'" if prof.get("burn_subs") else "null"
     # AUDIO IS MIXED FIRST, ALONE, to a PCM file (owner 2026-12-05: voice cut mid-sentence. Cause found: mixing inside the same
     # ffmpeg run as the slow video filters starved the audio graph -> 16 silent holes (10.4 s, up to 1.3 s each) in the AAC of
     # capone-ledger. A separate audio-only mix has no holes; the video run then just reads the finished mix.)

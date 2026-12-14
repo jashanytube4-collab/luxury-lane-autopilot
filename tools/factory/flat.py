@@ -617,8 +617,12 @@ def s_pin(sc, ctx):
             r2 = 11 * (1 + .4 * (1 - a))
             ImageDraw.Draw(im, "RGBA").ellipse((x - r2, y - r2, x + r2, y + r2), fill=ctx.acc + (int(255 * a),), outline=(255, 255, 255, int(255 * a)), width=2)
             if p.get("label"):
-                lx = x + 28 if x < W * .7 else x - 28
-                T(im, p["label"], lx, y - 4, 36, INK, a, "l" if x < W * .7 else "r", MONT, 3)
+                left = x >= W * .7 or any(0 < P(q["lon"], q["lat"])[0] - x < tw(p["label"], 36, 3) + 60 and abs(P(q["lon"], q["lat"])[1] - y) < 50
+                                          for q in pins if q is not p)   # a pin close on the right -> label on the left
+                if left and x < W * .7:                           # crowded on the right: centred under the pin (pans never clip it)
+                    T(im, p["label"], x, y + 42, 36, INK, a, "mm", MONT, 3)
+                else:
+                    T(im, p["label"], x - 28 if left else x + 28, y - 4, 36, INK, a, "r" if left else "l", MONT, 3)
     return .7, ctx.idx, frame
 
 

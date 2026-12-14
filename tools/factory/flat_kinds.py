@@ -439,7 +439,7 @@ def s_stage(sc, ctx):
                 base = (x + 40, .66 * H)
                 tip = (x - 90 + 40 * math.sin(t * 1.6), base[1] - (base[1] - y + 230) * g)
                 pts = cubic(base, (base[0] + 110, base[1] - 160 * g), (tip[0] + 170, tip[1] + 90), tip, 34)
-                tentacle(pen, pts, 150 * sc_, 18, side=-1)
+                tentacle(pen, pts, 150 * sc_ * (.3 + .7 * g), 18 * (.5 + .5 * g), side=-1)   # thin while it grows: no blob
             else:                                                  # arm lying on the sand (washed up, rotting)
                 off = (1 - ease(prog(u, 0, 1.2))) * -160 if anim == "wash" else 0
                 L = 520 * sc_
@@ -486,6 +486,8 @@ def s_stage(sc, ctx):
                 im.paste(eng, (int(x - eng.width / 2), int(y - eng.height / 2 + 10)), eng)
                 return
             elif name == "stamp":
+                if any(q.get("name") == "tear" and t >= float(q.get("at", 99)) for q in props):
+                    return                                     # the tear pieces carry the stamp from here
                 k = 1 + .8 * (1 - ease(prog(u, 0, .16)))
                 img = stamp_img(p.get("text", ""), int(300 * sc_))
                 if k > 1.01:
@@ -497,7 +499,8 @@ def s_stage(sc, ctx):
                 dy = (1 - ease(prog(u, 0, 1.0))) * -120 if anim == "wash" else 0
                 beak(pen, x, y + dy, 84 * sc_, rot=.3 + .1 * math.sin(t))
             elif name == "boot":
-                dy = (1 - ease(prog(u, 0, .4))) * -260
+                dy = (1 - ease(prog(u, 0, .3))) * -110
+                a = ease(prog(u, 0, .08))
                 pen.poly([(x - 40, y - 200 + dy), (x + 30, y - 200 + dy), (x + 30, y - 40 + dy), (x + 110, y - 20 + dy), (x + 110, y + dy),
                           (x - 40, y + dy)], (34, 28, 24))
                 pen.line([(x - 44, y + dy), (x + 112, y + dy)], (20, 16, 14), 10)

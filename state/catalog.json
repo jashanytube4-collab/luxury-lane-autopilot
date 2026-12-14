@@ -2831,7 +2831,7 @@
   "long": "2026-10-13"
  },
  "hamdan bin mohammed attends closing of 4th king abdulaziz camel festival": {
-  "last_short": "2026-11-22",
+  "last_short": "2026-12-17",
   "long": "2026-10-12",
   "montage_exhausted": true,
   "montage_used": 6,
@@ -2853,8 +2853,21 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    90.238,
+    93.278
+   ],
+   [
+    152.103,
+    154.189
+   ],
+   [
+    157.55,
+    165.138
+   ]
+  ],
   "video_len": 432
  },
  "hamdan bin mohammed attends day 1 of gov games": {
@@ -18819,6 +18832,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 84
  },
  "official film umQNJES3cXM official footage of sheikh hamdan": {

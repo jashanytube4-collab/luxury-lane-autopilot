@@ -97,11 +97,16 @@ def main(argv=None) -> int:
             title = long_title(page, a.to)
             print("long:", title)
             for s in todo:
-                try:
-                    r = link(page, s["video_id"], title)
-                except Exception as e:                       # one bad page must not stop the batch
+                r = None
+                for attempt in range(2):                     # Studio pages sometimes load slowly: one retry
+                    try:
+                        r = link(page, s["video_id"], title)
+                        break
+                    except Exception as e:                   # one bad page must not stop the batch
+                        err = e
+                if r is None:
                     fails += 1
-                    print("FAIL", s["video_id"], str(e)[:160])
+                    print("FAIL", s["video_id"], str(err)[:160])
                     continue
                 done[s["video_id"]] = {"to": a.to, "at": s["at"], "result": r}
                 DONE.write_text(json.dumps(done, indent=1), encoding="utf-8")

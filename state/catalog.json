@@ -4641,7 +4641,7 @@
   "long": "2026-10-18"
  },
  "hamdan bin mohammed attends wedding receptions in al ain dubai": {
-  "last_short": "2026-11-22",
+  "last_short": "2026-12-17",
   "long": "2026-10-15",
   "montage_exhausted": true,
   "montage_used": 16,
@@ -4679,8 +4679,21 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    0.22,
+    4.62
+   ],
+   [
+    25.820000000000004,
+    29.43
+   ],
+   [
+    29.820000000000004,
+    31.949999999999996
+   ]
+  ],
   "video_len": 106
  },
  "hamdan bin mohammed attends workshop by rta titled connecting bridges": {
@@ -19291,6 +19304,8 @@
  },
  "record participation in dubai fitness challenge as people across the city embrace a more active lifestyle": {},
  "ruler of umm al quwain accepts condolences from hamdan bin mohammed": {
+  "exp": "E8-question",
+  "fails": 1,
   "last_short": "2026-11-28",
   "long": "2026-10-28",
   "montage_exhausted": true,

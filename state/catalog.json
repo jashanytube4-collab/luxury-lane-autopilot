@@ -10870,7 +10870,7 @@
   "shot_ranges": []
  },
  "hamdan bin mohammed tours bustanica the world s largest vertical farm in dubai": {
-  "last_short": "2026-11-25",
+  "last_short": "2026-12-16",
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 16,
@@ -10908,8 +10908,21 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    14.488,
+    19.341
+   ],
+   [
+    42.553,
+    49.982
+   ],
+   [
+    95.656,
+    100.613
+   ]
+  ],
   "video_len": 149
  },
  "hamdan bin mohammed tours dubai airshow 2023": {

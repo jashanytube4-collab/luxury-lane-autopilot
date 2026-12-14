@@ -1825,8 +1825,10 @@
  "hamdan bin mohammed and maktoum bin mohammed review dubai municipality s key strategic projects following corporate restructuring": {
   "last_short": "2026-12-16",
   "long": "2026-10-27",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 15,
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -1876,6 +1878,7 @@
     73.105
    ]
   ],
+  "video_exhausted": true,
   "video_len": 73
  },
  "hamdan bin mohammed and maktoum bin mohammed review restructuring plans of dubai municipality and dubai land department": {
@@ -6127,10 +6130,11 @@
   "video_len": 316
  },
  "hamdan bin mohammed inaugurates the world s largest solar powered data centre": {
-  "last_short": "2026-12-16",
+  "last_short": "2026-12-17",
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 15,
+  "photo_short": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -6161,7 +6165,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 1,
+  "shorts_made": 2,
   "shot_ranges": [
    [
     16.453,
@@ -6188,6 +6192,7 @@
     59.001
    ]
   ],
+  "video_exhausted": true,
   "video_len": 61
  },
  "hamdan bin mohammed inaugurates zabeel healthcare center": {

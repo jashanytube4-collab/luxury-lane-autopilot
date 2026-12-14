@@ -7254,7 +7254,7 @@
  },
  "hamdan bin mohammed meets first batch of female cadets graduating from dubai police academy": {
   "fails": 1,
-  "last_short": "2026-11-25",
+  "last_short": "2026-12-17",
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 19,
@@ -7292,8 +7292,29 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    26.818,
+    32.887
+   ],
+   [
+    82.76,
+    84.52
+   ],
+   [
+    98.053,
+    101.116
+   ],
+   [
+    110.14,
+    112.393
+   ],
+   [
+    169.868,
+    174.03
+   ]
+  ],
   "video_len": 191
  },
  "hamdan bin mohammed meets government team behind uae s progress in world bank s ease of doing business ranking": {

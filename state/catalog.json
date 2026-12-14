@@ -10579,8 +10579,9 @@
   "video_exhausted": true
  },
  "hamdan bin mohammed reviews strategic plans of dubai civil defense": {
-  "last_short": "2026-12-16",
+  "last_short": "2026-12-17",
   "long": "2026-10-31",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 15,
   "recut": true,
@@ -10617,7 +10618,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 1,
+  "shorts_made": 2,
   "shot_ranges": [
    [
     27.986666666666668,
@@ -10630,6 +10631,26 @@
    [
     61.38666666666666,
     63.03000000000001
+   ],
+   [
+    7.72,
+    9.43
+   ],
+   [
+    9.819999999999999,
+    11.43
+   ],
+   [
+    42.45333333333333,
+    44.19666666666667
+   ],
+   [
+    46.85333333333333,
+    48.59666666666667
+   ],
+   [
+    54.18666666666667,
+    55.830000000000005
    ]
   ],
   "video_len": 68

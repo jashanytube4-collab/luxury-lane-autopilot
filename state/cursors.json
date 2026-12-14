@@ -1387,7 +1387,9 @@
   "ll0484c819e5",
   "llf701f7fbe4",
   "ll84330cabae",
-  "ll35e24c8d5a"
+  "ll35e24c8d5a",
+  "ll29ab486a6a",
+  "lle368a332cb"
  ],
  "quotes": [
   {
@@ -1542,6 +1544,13 @@
    "link": "https://www.mediaoffice.ae/en/news/2026/novemebr/11-11/hamdan-bin-mohammed-honours-winners-of-inaugural-dubai-it-award",
    "text": "We look forward to more success stories that raise the bar for ambition and strengthen Dubai’s global leadership.",
    "title": "Hamdan bin Mohammed honours winners of inaugural ...",
+   "used": ""
+  },
+  {
+   "id": "a5e755f6d418",
+   "link": "https://www.mediaoffice.ae/en/news/2026/december/14-12/joby-air-taxi-conducts-first-operational-test-flight-between-airport-and-dubai-marina-vertiports",
+   "text": "Today we entered an important phase of the air taxi's operational trials.",
+   "title": "Joby Air Taxi Conducts First Operational Test ...",
    "used": ""
   }
  ],
@@ -1911,8 +1920,8 @@
  ],
  "shorts_supply": {
   "date": "2026-12-14",
-  "days": 5.0,
-  "events": 139
+  "days": 4.8,
+  "events": 135
  },
  "stories_done": [
   "flydubai-hero",
@@ -1951,7 +1960,8 @@
   "still_married",
   "desert_school",
   "robotaxi",
-  "moon_rover"
+  "moon_rover",
+  "dubai_loop"
  ],
  "toon_used": {
   "ev-365b1d3896": "2026-12-14",

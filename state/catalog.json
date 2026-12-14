@@ -6710,7 +6710,7 @@
   "video_len": 42
  },
  "hamdan bin mohammed launches integrated housing plan to provide 15 800 homes for nationals in dubai over the next four years": {
-  "last_short": "2026-11-24",
+  "last_short": "2026-12-16",
   "montage_exhausted": true,
   "montage_used": 10,
   "recut": true,
@@ -6735,8 +6735,25 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    16.426,
+    18.185
+   ],
+   [
+    29.593,
+    31.449
+   ],
+   [
+    59.47,
+    63.019
+   ],
+   [
+    67.341,
+    72.681
+   ]
+  ],
   "video_len": 73
  },
  "hamdan bin mohammed launches middle east s first of its kind drone delivery system at dubai silicon oasis": {
@@ -10457,6 +10474,7 @@
     59.192
    ]
   ],
+  "video_exhausted": true,
   "video_len": 60
  },
  "hamdan bin mohammed reviews outcomes of sheikha hind bint maktoum family program and praises its profound social impact": {
@@ -15682,6 +15700,10 @@
  "ig:faz3:17988697726262611": {
   "recycled": "2026-12-13",
   "video_len": 105
+ },
+ "ig:faz3:18003232787824720": {
+  "video_exhausted": true,
+  "video_len": 32
  },
  "ig:faz3:18006598649398953": {
   "long": "2026-11-01",

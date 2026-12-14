@@ -345,7 +345,8 @@
   "video_len": 109
  },
  "dubai crown prince commends students selected for the hamdan bin mohammed scholarship programme": {
-  "last_short": "2026-12-15",
+  "exp": "E8-question",
+  "last_short": "2026-12-16",
   "long": "2026-11-02",
   "montage_exhausted": true,
   "montage_used": 15,
@@ -379,7 +380,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 1,
+  "shorts_made": 2,
   "shot_ranges": [
    [
     8.953333333333331,
@@ -396,6 +397,14 @@
    [
     41.65333333333333,
     45.63
+   ],
+   [
+    49.62,
+    51.56333333333334
+   ],
+   [
+    57.82,
+    61.66333300000001
    ]
   ],
   "video_len": 62
@@ -6339,6 +6348,7 @@
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 7,
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -6372,6 +6382,7 @@
     33.86333333333334
    ]
   ],
+  "video_exhausted": true,
   "video_len": 52
  },
  "hamdan bin mohammed klaus schwab discuss enhancing strategic partnerships": {
@@ -7901,6 +7912,7 @@
   "last_short": "2026-12-15",
   "long": "2026-10-30",
   "no_video_until": "2026-11-18",
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-13",
   "shorts_made": 2,
@@ -7926,6 +7938,7 @@
     59.403
    ]
   ],
+  "video_exhausted": true,
   "video_len": 60
  },
  "hamdan bin mohammed meets with minister of defence of uzbekistan": {
@@ -9717,6 +9730,7 @@
   "last_short": "2026-12-15",
   "long": "2026-11-02",
   "no_video_until": "2026-11-18",
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-13",
   "shorts_made": 1,
@@ -9730,6 +9744,7 @@
     18.13
    ]
   ],
+  "video_exhausted": true,
   "video_len": 46
  },
  "hamdan bin mohammed receives head of chechen republic": {
@@ -12541,6 +12556,10 @@
   "montage_used": 7,
   "recut": true,
   "recycled": "2026-12-13",
+  "rejected": {
+   "reason": "fans would not love it",
+   "score": 5
+  },
   "remix_exhausted": true,
   "remix_ranges": [
    [
@@ -12576,6 +12595,7 @@
     34.550000000000004
    ]
   ],
+  "video_exhausted": true,
   "video_len": 39
  },
  "hamdan bin mohammed visits hms mirdif hospital and barraquer eye hospital underscoring the role of private healthcare in community service": {
@@ -15930,6 +15950,7 @@
   "long_short": true,
   "montage_exhausted": true,
   "montage_used": 7,
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -15963,6 +15984,7 @@
     56.496667
    ]
   ],
+  "video_exhausted": true,
   "video_len": 57
  },
  "khaled bin mohamed bin zayed hamdan bin mohammed bin rashid tour natural history museum abu dhabi in saadiyat cultural district": {
@@ -18700,6 +18722,7 @@
   "last_short": "2026-12-15",
   "montage_exhausted": true,
   "montage_used": 5,
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -18725,6 +18748,7 @@
     36.67000000000001
    ]
   ],
+  "video_exhausted": true,
   "video_len": 39
  },
  "president receives hamdan and maktoum bin mohammed": {

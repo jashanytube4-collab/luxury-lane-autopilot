@@ -1174,6 +1174,53 @@ class Lineup(Kind):
         d.polygon(pts + [(far, H + 80), (far, -40)], fill=LAND + (255,))
         d.line(pts, fill=GOLD + (230,), width=3)
 
+    LENS_C, LENS_R, LENS_S = (W // 2, 800), 185, 165.0   # magnifier under the line: real hull detail once ships get small
+
+    def lens(self, im, t, s, ox, ycl):
+        """Pilot r1 fault: pulled out to 100 ships the line is a 19 px hairline on an empty sea (blackdetect 1.1 s). A round
+        magnifier rises under it once ships are small, tracking the newest ship while the line grows, then gliding to the middle:
+        close-up hulls (bridge, deck line, wake) so the frame stays full and every dot still reads as a 330 m supertanker."""
+        a = prog(-s, -70.0, -56.0)
+        n = self.placed(t)
+        if a <= 0 or not n:
+            return
+        fin = prog(t, self.drop[-1] + 0.1, self.drop[-1] + 0.9)
+        f = (n - 1.5) + ((self.n / 2) - (n - 1.5)) * ease(fin)
+        R, S = self.LENS_R, self.LENS_S
+        cx, cy = self.LENS_C
+        cy += (1 - out_back(a)) * 60
+        lay = Image.new("RGBA", (2 * R, 2 * R), (9, 24, 40, 255))
+        ld = ImageDraw.Draw(lay)
+        for j in range(9):                                  # water streaks drift in the lens too
+            yy = 30 + j * 37
+            xx = ((j * 97 + t * 140) % (2 * R + 120)) - 60
+            ld.line((xx, yy, xx + 46, yy), fill=(50, 100, 135, 110), width=2)
+        B = 0.2 * S
+        for i in range(int(f) - 2, int(f) + 3):
+            if i < 0 or i >= n:
+                continue
+            x = R + (i - f) * S - S / 2 + 0.015 * S
+            L = 0.97 * S
+            ld.line((x + L, R + B * 0.6, x + L + 70, R + B * 1.6), fill=(200, 220, 235, 90), width=3)   # wake off the stern side
+            ld.polygon(_ship_poly(x + 4, R + 5, L, B), fill=(0, 0, 0, 140))
+            ld.polygon(_ship_poly(x, R, L, B), fill=(150, 156, 168, 255))
+            ld.line((x + L * 0.18, R, x + L * 0.86, R), fill=GOLD + (255,), width=3)
+            for q in range(5):                              # tank hatches
+                hx = x + L * (0.24 + q * 0.12)
+                ld.rectangle((hx, R - B * 0.22, hx + L * 0.06, R + B * 0.22), outline=(90, 96, 108, 255), width=2)
+            ld.rectangle((x + L * 0.03, R - B * 0.32, x + L * 0.13, R + B * 0.32), fill=(236, 236, 236, 255))
+        m = Image.new("L", (2 * R, 2 * R), 0)
+        ImageDraw.Draw(m).ellipse((0, 0, 2 * R - 1, 2 * R - 1), fill=int(255 * min(a, 1)))
+        lay.putalpha(m)
+        lx = ox + (f + 0.5) * s                             # where the lens looks on the line
+        od = ImageDraw.Draw(im, "RGBA")
+        al = int(220 * min(a, 1))
+        od.line((lx, ycl + 8, cx, cy - R), fill=GOLD + (al,), width=3)
+        od.ellipse((lx - 2.6 * s, ycl - 14, lx + 2.6 * s, ycl + 14), outline=GOLD + (al,), width=3)
+        im.alpha_composite(lay, (int(cx - R), int(cy - R)))
+        od = ImageDraw.Draw(im, "RGBA")
+        od.ellipse((cx - R, cy - R, cx + R, cy + R), outline=GOLD + (al,), width=5)
+
     def frame(self, t):
         from .tech import font
         from .maps import ANTON, MONT, pill, dash_line
@@ -1226,6 +1273,7 @@ class Lineup(Kind):
                 r = max(0.4 * s, 10)
                 od.ellipse((x + L / 2 - r, y - r, x + L / 2 + r, y + r), outline=GOLD + (int(200 * (1 - a)),), width=max(2, int(s / 40)))
         im.alpha_composite(ov)
+        self.lens(im, t, s, ox, ycl)
         n = self.placed(t)                                  # counter races beside the line
         if n:
             cd = ImageDraw.Draw(im)

@@ -112,3 +112,18 @@ def test_lineup_counts_to_n_and_section_shelf_is_shallower_than_draft():
     shelf = [maps_ff.Section.profile(x) for x in range(160, 900, 10)]
     assert max(shelf) < 21, "the shallow shelf must be shallower than a laden VLCC draft"
     assert min(maps_ff.Section.profile(x) for x in range(1130, 1610, 10)) > 70, "deep channel"
+
+
+def test_lineup_lens_fills_the_far_out_frame():
+    """v4 pilot r1: pulled out to 100 ships the strip was a hairline on an empty sea (blackdetect 1.1 s). The magnifier lens must
+    show bright close-up hulls under the line once the ships are small."""
+    from tools.factory import maps_ff
+    try:
+        maps.data()
+    except Exception as e:  # noqa: BLE001
+        pytest.skip(f"Natural Earth not cached: {e}")
+    S = maps.Scene(SCENES["lineup"], PROF, 4.0, None, 0)
+    a = np.asarray(S.frame(3.5).convert("L"), dtype=float)
+    (cx, cy), R = maps_ff.Lineup.LENS_C, maps_ff.Lineup.LENS_R
+    lens = a[cy - R // 2: cy + R // 2, cx - R // 2: cx + R // 2]
+    assert (lens > 120).mean() > 0.04, "close-up hulls visible in the lens"

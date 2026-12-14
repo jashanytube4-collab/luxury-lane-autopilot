@@ -4949,7 +4949,7 @@
   "video_exhausted": true
  },
  "hamdan bin mohammed chairs virtual meeting of executive council": {
-  "last_short": "2026-11-22",
+  "last_short": "2026-12-17",
   "long": "2026-10-14",
   "montage_exhausted": true,
   "montage_used": 20,
@@ -4999,8 +4999,25 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    0.206,
+    5.968
+   ],
+   [
+    26.438,
+    29.245
+   ],
+   [
+    118.477,
+    121.963
+   ],
+   [
+    195.283,
+    199.137
+   ]
+  ],
   "video_len": 218
  },
  "hamdan bin mohammed challenges the city to join dubai fitness challenge 2018": {
@@ -12915,6 +12932,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-11-24",
+  "video_exhausted": true,
   "video_len": 164
  },
  "hamdan bin mohammed visits flydubai pilot and praises his courage": {
@@ -16092,7 +16110,9 @@
  },
  "ig:faz3:18101032345138537": {
   "long": "2026-10-22",
-  "recycled": "2026-12-13"
+  "recycled": "2026-12-13",
+  "video_exhausted": true,
+  "video_len": 72
  },
  "ig:faz3:18101191255523061": {
   "recycled": "2026-12-13",

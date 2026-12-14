@@ -20,7 +20,15 @@ A beat carries  "scene": {...} | [{...},{...}]  (shown one after another, option
   src:    "UN, World Bank"                small source footer          names: true|false (faint country names, default true)
   movers: [{"icon":"tanker|lng|ship|dot","pts":[[lat,lon],..],"n":3,"period":6,"color":"gold","at":0,"loop":true,"halt":2.5,"size":1}]
           n icons evenly spaced along the smoothed path at constant speed (period = s per full pass), heading follows the path, small
-          fading wake; loop:false = one pass then hold at the end; halt = time when every icon stops and tints red. No SFX per icon."""
+          fading wake; loop:false = one pass then hold at the end; halt = time when every icon stops and tints red. No SFX per icon.
+  pulse:  [{"lat":..,"lon":..,"color":"gold","at":0.6,"n":2,"gap":0.4,"dur":1.2}]   n expanding, fading rings from the point (m_ping at `at`)
+  icons:  [{"kind":"tanker|lng|ship|pump|barrel|refinery","lat":..,"lon":..,"at":0.5,"count":3,"size":1}]  ~36 px flat icons that pop in
+          (out_back); count repeats the icon in a row; pumps nod, refinery flares (m_ping per entry)
+  grid:   {"icon":"barrel","total":100,"hi":20,"label":"1 IN 5 BARRELS","at":0.5,"cols":10,"build":1.6}   icon array (10 per row) building in
+          beside the map (map shifts left like panel); the first `hi` icons gold, the rest grey, label lands under it (m_thud)
+  chart:  {"title":"..","kind":"line|bars","series":[[x 0-1,y 0-1],..] | "bars":[{"label":"A","value":12}],"marks":[{"x":0.55,"label":"INCIDENT"}],
+           "at":0.6,"dur":2.4,"real":false}   panel-sized box; the gold line builds left->right with glow + area fill, marks drop a dashed
+          vertical + pill when the line reaches them (m_ping); footer ILLUSTRATIVE unless real: true"""
 import json
 import math
 import re
@@ -237,13 +245,26 @@ def upto(pl, c, frac):
     return pts
 
 
+def _inv_ease(v):
+    """u in [0,1] with ease(u) == v (bisection); used to time chart-mark SFX on the eased line build."""
+    v = min(max(float(v), 0.0), 1.0)
+    lo, hi = 0.0, 1.0
+    for _ in range(24):
+        mid = (lo + hi) / 2
+        if ease(mid) < v:
+            lo = mid
+        else:
+            hi = mid
+    return (lo + hi) / 2
+
+
 # ----------------------------------------------------------------------------- scene
 class Scene:
     def __init__(self, sc, prof, d, cam0, idx):
         self.sc, self.prof, self.d, self.idx = sc, prof, d, idx
         self.acc = rgb(prof.get("accent", "#c9a227"))
         self.events = []
-        self.split = bool(sc.get("panel"))
+        self.split = bool(sc.get("panel") or sc.get("grid") or sc.get("chart"))
         v = sc.get("view") or self.autoview()
         self.cam1 = fit(v, self.split)
         camera_from = sc.get("camera_from")
@@ -342,6 +363,23 @@ class Scene:
         self.xs = [dict(x, t=self.at(x, 0.5, "m_thud")) for x in sc.get("xs", [])]
         self.chips = [dict(c, t=self.at(c, 0.6, "m_ping")) for c in sc.get("chips", [])]
         self.movers = [dict(m, t=float(m.get("at", 0.0)), wp=smooth(wpts(m["pts"]))) for m in sc.get("movers", [])]
+        self.pulses = [dict(p, t=self.at(p, 0.6, "m_ping")) for p in sc.get("pulse", [])]
+        self.icons = [dict(i, t=self.at(i, 0.45, "m_ping")) for i in sc.get("icons", [])]
+        self.grid = dict(sc["grid"], t=self.at(sc["grid"], 0.6, "m_ping")) if sc.get("grid") else None
+        if self.grid:
+            self.events.append((self.grid["t"] + 0.4 + float(self.grid.get("build", 1.6)), "m_thud"))
+        self.chart = dict(sc["chart"], t=self.at(sc["chart"], 0.6, "m_draw")) if sc.get("chart") else None
+        if self.chart:
+            dur = max(float(self.chart.get("dur", 2.0)), 0.2)
+            if self.chart.get("kind", "line") == "bars":
+                self.events += [(self.chart["t"] + 0.3 + i * 0.25, "m_ping") for i in range(len(self.chart.get("bars", [])))]
+            else:
+                ser = self.chart.get("series", [])
+                if len(ser) >= 2:
+                    xa, xb = float(ser[0][0]), float(ser[-1][0])
+                    for m in self.chart.get("marks", []):
+                        frac = (float(m["x"]) - xa) / max(xb - xa, 1e-6)
+                        self.events.append((self.chart["t"] + 0.3 + dur * _inv_ease(frac), "m_ping"))
         self.big = dict(sc["big"], t=self.at(sc["big"], 1.0, "m_thud")) if sc.get("big") else None
         self.tl = [dict(e, t=float(e.get("at", 0.3 + i * 0.9))) for i, e in enumerate(sc.get("timeline", []))]
         for e in self.tl:
@@ -554,6 +592,8 @@ class Scene:
         # movers (tankers / LNG carriers / ships / dots sailing along their lane)
         if self.movers:
             self.draw_movers(im, t, cx, cy, z, sx, sy)
+        if self.icons:
+            self.draw_icons(im, t, cx, cy, z, sx, sy)
         # rulers
         over = ImageDraw.Draw(im, "RGBA")
         for r in self.rulers:
@@ -571,6 +611,9 @@ class Scene:
             if p > 0.8:
                 m = (sa + sb) / 2
                 pill(im, (m[0], m[1] - 34), r["label"].upper(), 36, anchor="m", fill=(8, 10, 14, 235), under=(245, 245, 245), alpha=ease((p - 0.8) / 0.2))
+        # pulse rings
+        if self.pulses:
+            self.draw_pulses(im, t, cx, cy, z, sx, sy)
         # red X
         over = ImageDraw.Draw(im, "RGBA")
         for x in self.xs:
@@ -635,6 +678,10 @@ class Scene:
             self.draw_timeline(im, t)
         if self.panel:
             self.draw_panel(im, t)
+        if self.grid:
+            self.draw_grid(im, t)
+        if self.chart:
+            self.draw_chart(im, t)
         if self.dim:
             k = ease(t / 0.4)
             shade = Image.new("RGBA", (W, H), (6, 9, 14, int(255 * self.dim * k)))
@@ -752,6 +799,237 @@ class Scene:
                 tile, R = self._mover_tile(icon, cc, ang, a, size)
                 lay.paste(tile, (int(round(q[0] - R)), int(round(q[1] - R))), tile)
         im.alpha_composite(lay)
+
+
+    # --- pulse rings ------------------------------------------------------------
+    def draw_pulses(self, im, t, cx, cy, z, sx, sy):
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ld = ImageDraw.Draw(lay)
+        for p in self.pulses:
+            q = ((np.array(merc(p["lat"], p["lon"])) - [cx, cy]) * z + [sx, sy])
+            px, py = float(q[0]), float(q[1])
+            if not (-220 < px < W + 220 and -220 < py < H + 220):
+                continue
+            cc = col(p.get("color", "gold"), GOLD)
+            n = max(int(p.get("n", 2)), 1)
+            gap, life = float(p.get("gap", 0.4)), max(float(p.get("dur", 1.2)), 0.2)
+            total = life + gap * (n - 1)
+            kk = (t - p["t"]) / total
+            if 0 <= kk < 1:                                           # hot core while the burst runs
+                g = glow(140, cc, 0.9 * (1 - kk))
+                lay.paste(g, (int(px - 70), int(py - 70)), g)
+            for i in range(n):
+                k = (t - p["t"] - i * gap) / life
+                if not 0 < k < 1:
+                    continue
+                r = 16 + 170 * ease(k)
+                a = (1 - k) ** 1.1
+                ld.ellipse((px - r, py - r, px + r, py + r), fill=cc + (int(60 * a),))
+                ld.ellipse((px - r, py - r, px + r, py + r), outline=cc + (int(250 * a),), width=max(3, int(9 - 4 * k)))
+        im.alpha_composite(lay)
+
+    # --- flat explainer icons -------------------------------------------------------
+    def _icon_tile(self, kind, cc, a, t, size=1.0):
+        """static icon sprite (pump / barrel / refinery; tanker / lng / ship / dot reuse the mover hulls), drawn at 2x; returns (RGBA tile, half size)."""
+        if kind in ("tanker", "lng", "ship", "dot"):
+            return self._mover_tile(kind, cc, 0.0, a, 1.4 * size)              # ~66 px hull: readable next to a pin pill
+        R, SS = 40, 2
+        tile = Image.new("RGBA", (2 * R * SS, 2 * R * SS), (0, 0, 0, 0))
+        d = ImageDraw.Draw(tile)
+        A = int(255 * a)
+        dark = (10, 12, 16, A)
+        fill = cc + (A,)
+        light = (245, 245, 245, int(235 * a))
+
+        def P(x, y):
+            return (R * SS + x * size * SS, R * SS + y * size * SS)
+
+        def B(x0, y0, x1, y1):
+            return P(x0, y0) + P(x1, y1)
+        if kind == "barrel":
+            d.rounded_rectangle(B(-11, -17, 11, 17), radius=5 * size * SS, fill=fill, outline=dark, width=2 * SS)
+            for y in (-7, 7):
+                d.line([P(-11, y), P(11, y)], fill=dark, width=2 * SS)
+            d.rounded_rectangle(B(-7, -14, -4, 14), radius=2 * size * SS, fill=(255, 255, 255, int(70 * a)))
+        elif kind == "pump":                                        # pumpjack: base, A-frame, nodding beam with horse head
+            rock = math.sin(t * 2.4) * 0.2
+            d.rectangle(B(-18, 14, 18, 18), fill=dark)
+            d.rectangle(B(-17, 15, 17, 18), fill=fill)
+            d.line([P(-10, 14), P(0, -5), P(10, 14)], fill=fill, width=3 * SS, joint="curve")
+            ca, sa = math.cos(rock), math.sin(rock)
+
+            def Q(x, y):                                            # beam coordinates around the pivot (0, -5)
+                return P(x * ca - y * sa, -5 + x * sa + y * ca)
+            d.line([Q(-15, 0), Q(13, 0)], fill=fill, width=3 * SS)
+            d.polygon([Q(12, -5), Q(19, -3), Q(19, 5), Q(12, 5)], fill=light, outline=dark)
+            d.ellipse(B(-17.5 * ca + 2.5 * sa - 3, -5 - 17.5 * sa - 3, -17.5 * ca + 2.5 * sa + 3, -5 - 17.5 * sa + 3), fill=light, outline=dark)
+            d.line([Q(-15, 0), P(-13, 14)], fill=light, width=SS)
+        else:                                                       # refinery: two towers, pipe, tank, flare
+            d.rectangle(B(-15, -16, -9, 16), fill=fill, outline=dark, width=SS)
+            d.rectangle(B(-3, -8, 3, 16), fill=fill, outline=dark, width=SS)
+            d.line([P(-9, -2), P(14, -2)], fill=dark, width=3 * SS)
+            d.line([P(-9, -2), P(14, -2)], fill=light, width=SS)
+            d.rounded_rectangle(B(8, 4, 18, 16), radius=3 * size * SS, fill=light, outline=dark, width=SS)
+            fl = 4 + 2 * math.sin(t * 9)
+            d.polygon([P(-15, -16), P(-12, -16 - fl), P(-9, -16)], fill=(235, 140, 40, A))
+        return tile.resize((2 * R, 2 * R), Image.LANCZOS), R
+
+    def draw_icons(self, im, t, cx, cy, z, sx, sy):
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        for ic in self.icons:
+            q = ((np.array(merc(ic["lat"], ic["lon"])) - [cx, cy]) * z + [sx, sy])
+            for pn in self.pins:                                     # same spot as a pin: sit under (or over) its pill
+                pq = ((np.array(merc(pn["lat"], pn["lon"])) - [cx, cy]) * z + [sx, sy])
+                if abs(pq[0] - q[0]) < 40 and abs(pq[1] - q[1]) < 40:
+                    q = q + [0, -50 if pn.get("dir", "r") == "d" else 50]
+                    break
+            n = max(int(ic.get("count", 1)), 1)
+            size = float(ic.get("size", 1.0))
+            cc = col(ic.get("color", "gold"), GOLD)
+            pitch = 36 * size
+            for i in range(n):
+                k = out_back(min(max((t - ic["t"] - i * 0.14) / 0.4, 0), 1))
+                if k <= 0:
+                    continue
+                x, y = q[0] + (i - (n - 1) / 2) * pitch, q[1]
+                if not (-80 < x < W + 80 and -80 < y < H + 80):
+                    continue
+                tile, R = self._icon_tile(ic.get("kind", "tanker"), cc, min(1.0, k * 2), t, size * max(k, 0.05))
+                lay.paste(tile, (int(round(x - R)), int(round(y - R))), tile)
+        im.alpha_composite(lay)
+
+    # --- side boxes: icon grid + chart -----------------------------------------------
+    def side_box(self, im, t, t0, title):
+        a = ease((t - t0) / 0.5)
+        if a <= 0:
+            return None, 0.0
+        x0 = int(W - 780 + (1 - a) * 160)
+        box = (x0, 120, x0 + 700, 820)
+        d = ImageDraw.Draw(im, "RGBA")
+        d.rectangle(box, fill=(8, 10, 14, int(232 * a)), outline=self.acc + (int(255 * a),), width=3)
+        d.rectangle((box[0], box[1], box[2], box[1] + 8), fill=self.acc + (int(255 * a),))
+        if title:
+            d.text((box[0] + 40, box[1] + 56), str(title).upper(), font=font(MONT, 30), fill=self.acc + (int(255 * a),), anchor="lm")
+        return box, a
+
+    def draw_grid(self, im, t):
+        g = self.grid
+        box, a = self.side_box(im, t, g["t"], g.get("title", ""))
+        if not box:
+            return
+        total, hi = max(int(g.get("total", 100)), 1), int(g.get("hi", 0))
+        cols = max(int(g.get("cols", 10)), 1)
+        rows = math.ceil(total / cols)
+        cell = min(56, 620 // cols, 540 // rows)
+        gw, gh = cell * cols, cell * rows
+        gx = box[0] + 40 + (620 - gw) // 2
+        gy = box[1] + (110 if g.get("title") else 70) + (540 - gh) // 2
+        build = max(float(g.get("build", 1.6)), 0.2)
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        for i in range(total):
+            k = out_back(min(max((t - g["t"] - 0.3 - build * i / total) / 0.35, 0), 1))
+            if k <= 0:
+                break
+            r, c = divmod(i, cols)
+            x, y = gx + c * cell + cell / 2, gy + r * cell + cell / 2
+            cc = self.acc if i < hi else (96, 102, 112)
+            tile, R = self._icon_tile(g.get("icon", "barrel"), cc, min(1.0, k * 2), t, 0.8 * cell / 36 * min(k, 1.1))
+            lay.paste(tile, (int(round(x - R)), int(round(y - R))), tile)
+        im.alpha_composite(lay)
+        kl = ease((t - g["t"] - 0.4 - build) / 0.4)
+        if kl > 0:
+            d = ImageDraw.Draw(im, "RGBA")
+            if hi:                                                  # dashed frame around the highlighted block
+                hr, hc = divmod(hi, cols)
+                pts = [(gx, gy), (gx + gw, gy), (gx + gw, gy + hr * cell)]
+                if hc:
+                    pts += [(gx + hc * cell, gy + hr * cell), (gx + hc * cell, gy + (hr + 1) * cell), (gx, gy + (hr + 1) * cell)]
+                else:
+                    pts += [(gx, gy + hr * cell)]
+                dash_line(d, pts + pts[:1], self.acc + (int(255 * kl),), 3, 14, 10, t * 40)
+            if g.get("label"):
+                pill(im, (box[0] + 350, gy + gh + 50), str(g["label"]).upper(), 40, anchor="m", under=self.acc, alpha=kl)
+
+    def draw_chart(self, im, t):
+        ch = self.chart
+        box, a = self.side_box(im, t, ch["t"], ch.get("title", ""))
+        if not box:
+            return
+        d = ImageDraw.Draw(im, "RGBA")
+        px0, py0, px1, py1 = box[0] + 60, box[1] + 150, box[2] - 50, box[3] - 110
+        for i in range(5):
+            y = py0 + (py1 - py0) * i / 4
+            d.line((px0, y, px1, y), fill=(60, 66, 76, int(160 * a)), width=1)
+        d.line((px0, py1, px1, py1), fill=(150, 156, 166, int(255 * a)), width=2)
+        d.line((px0, py0, px0, py1), fill=(150, 156, 166, int(255 * a)), width=2)
+        dur = max(float(ch.get("dur", 2.0)), 0.2)
+        p = ease((t - ch["t"] - 0.3) / dur)
+        cc = col(ch.get("color", "gold"), GOLD)
+        if ch.get("kind", "line") == "bars":
+            bars = ch.get("bars", [])
+            mx = max((float(b["value"]) for b in bars), default=1) or 1
+            bw = (px1 - px0) / max(len(bars), 1)
+            for i, b in enumerate(bars):
+                k = ease((t - ch["t"] - 0.3 - i * 0.25) / 0.7)
+                if k <= 0:
+                    continue
+                x = px0 + bw * i + bw * 0.18
+                h = (py1 - py0) * 0.88 * float(b["value"]) / mx * k
+                d.rectangle((x, py1 - h, x + bw * 0.64, py1), fill=(cc if (i == 0 or b.get("hi")) else (110, 118, 130)) + (255,))
+                d.text((x + bw * 0.32, py1 + 26), str(b["label"]).upper(), font=font(MONT, 22), fill=(205, 210, 220, 255), anchor="mm")
+                d.text((x + bw * 0.32, py1 - h - 22), f"{b['value']:,}", font=font(MONT, 26), fill=(245, 245, 245, int(255 * k)), anchor="mm")
+        else:
+            ser = [(float(x), float(y)) for x, y in ch.get("series", [])]
+            if len(ser) >= 2 and p > 0:
+                xa, xb = ser[0][0], ser[-1][0]
+                xcut = xa + (xb - xa) * p
+
+                def X(x):
+                    return px0 + (px1 - px0) * (x - xa) / max(xb - xa, 1e-6)
+
+                def Y(y):
+                    return py1 - (py1 - py0) * (0.08 + 0.84 * y)
+                pts = [ser[0]]
+                for (x0_, y0_), (x1_, y1_) in zip(ser, ser[1:]):
+                    if x1_ <= xcut:
+                        pts.append((x1_, y1_))
+                    else:
+                        u = (xcut - x0_) / max(x1_ - x0_, 1e-6)
+                        pts.append((xcut, y0_ + (y1_ - y0_) * u))
+                        break
+                spts = [(X(x), Y(y)) for x, y in pts]
+                if len(spts) >= 2:
+                    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+                    ld = ImageDraw.Draw(lay)
+                    ld.polygon(spts + [(spts[-1][0], py1), (spts[0][0], py1)], fill=cc + (45,))
+                    ld.line(spts, fill=cc + (70,), width=18, joint="curve")
+                    ld.line(spts, fill=cc + (255,), width=6, joint="curve")
+                    ex, ey = spts[-1]
+                    ld.ellipse((ex - 11, ey - 11, ex + 11, ey + 11), fill=cc + (255,), outline=(255, 255, 255, 255), width=3)
+                    im.alpha_composite(lay)
+                    d = ImageDraw.Draw(im, "RGBA")
+                    for mi, m in enumerate(ch.get("marks", [])):
+                        mx_ = float(m["x"])
+                        lead = max(0.05 * (xb - xa), 1e-6)
+                        km = ease((xcut - mx_ + lead) / lead)
+                        if km <= 0:
+                            continue
+                        yv = None
+                        for (x0_, y0_), (x1_, y1_) in zip(ser, ser[1:]):
+                            if x0_ <= mx_ <= x1_:
+                                yv = y0_ + (y1_ - y0_) * (mx_ - x0_) / max(x1_ - x0_, 1e-6)
+                                break
+                        yv = ser[-1][1] if yv is None else yv
+                        mxp = X(mx_)
+                        dash_line(d, [(mxp, Y(yv)), (mxp, py0 - 6)], (245, 245, 245, int(210 * km)), 2, 10, 8, t * 30)
+                        d.ellipse((mxp - 7, Y(yv) - 7, mxp + 7, Y(yv) + 7), fill=(245, 245, 245, int(255 * km)))
+                        rel = (mx_ - xa) / max(xb - xa, 1e-6)
+                        anchor = "l" if rel < 0.2 else "r" if rel > 0.8 else "m"
+                        ly = py0 - 26 if mi % 2 == 0 else py0 + 34
+                        pill(im, (mxp, ly), str(m.get("label", "")).upper(), 24, anchor=anchor, under=cc, alpha=km)
+        if not ch.get("real"):
+            d = ImageDraw.Draw(im, "RGBA")
+            d.text((box[2] - 40, box[3] - 36), "ILLUSTRATIVE", font=font(MONT, 20), fill=(150, 156, 166, int(255 * a)), anchor="rm")
 
     def active_fills(self, t):
         out = [(f, ease((t - f["t"]) / 0.6)) for f in self.fills]

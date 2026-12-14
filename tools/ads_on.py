@@ -126,7 +126,11 @@ def main(argv: list[str]) -> int:
     if not ids and not long_ids(1):
         print("could not read the video list (wrong Studio channel or signed out): NOT 'all on', nothing checked")
         return 1
-    ids = ids or videos_with_ads_off()
+    if check and ids:   # --check <id>: really look it up (was: echoed the given ids as "OFF")
+        off = videos_with_ads_off()
+        ids = [v for v in ids if v in off]
+    else:
+        ids = ids or videos_with_ads_off()
     if not ids:
         print("every long video already has ads on")
         return 0

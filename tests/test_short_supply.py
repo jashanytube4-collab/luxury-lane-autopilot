@@ -115,3 +115,23 @@ def test_kind_not_dry_after_12_misses_and_no_event_retried():
     assert r._fill_short(day, slot, {}, False) is None
     assert len(seen) == 20 and len(set(seen)) == 20          # the next slot went on with the 8 untried events
     assert not r._more_left(day, False)
+
+
+def test_toon_forced_once_normal_shorts_reach_the_cap(monkeypatch):
+    """Dec 16: 25 normal + 4 animated because the toon chance stayed ~22 %; at 23 normal the next Short is a toon."""
+    r, _ = _runner({}, {})
+    r.cfg["short"].update(toon_enabled=True, toon_share=0.0, toon_max_per_day=7, toon_min_per_day=5)
+    calls = []
+    r._fill_short = lambda day, slot, plan, moment, members=False, remix=False, toon_short=False: (
+        calls.append(toon_short) or (True if toon_short else None))
+    slots = [{"type": "short", "status": "scheduled", "kind": "narrated"} for _ in range(23)]
+    slots += [{"type": "short", "status": "scheduled", "kind": "toon"} for _ in range(4)]
+    slots += [{"type": "short", "status": "open"} for _ in range(6)]   # open slots the guard may skip later
+    monkeypatch.setattr(pl.random, "random", lambda: 0.99)                 # the old ramp: no toon at this roll
+    assert r.fill_short(date.today(), {"at": datetime.now(timezone.utc).isoformat()}, {"slots": slots}) is True
+    assert calls[0] is True
+    # below the cap the old chance still decides (no forced toon)
+    calls.clear()
+    plan = {"slots": slots[:20] + slots[23:]}
+    r.fill_short(date.today(), {"at": datetime.now(timezone.utc).isoformat()}, plan)
+    assert calls and calls[0] is False

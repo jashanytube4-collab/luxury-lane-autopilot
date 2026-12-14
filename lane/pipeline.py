@@ -616,6 +616,11 @@ class Runner:
         need = int(self.cfg["short"].get("toon_min_per_day", 0)) - self._toon_today(plan)
         left = sum(1 for s in plan.get("slots", []) if s.get("status") == "open") or 1
         p_toon = max(float(tc["share"]), min(1.0, need / left)) if need > 0 else float(tc["share"])
+        # hard cap on normal Shorts (shorts_per_day - toon_min_per_day = 23): the ramp above is only a chance and
+        # 'open' slots later skipped by the duplicate guard kept it low (Dec 16: 25 normal + 4 animated)
+        if need > 0 and self._normal_today(plan) >= int(self.cfg["schedule"].get("shorts_per_day", 28)) - \
+                int(self.cfg["short"].get("toon_min_per_day", 0)):
+            p_toon = 1.0
         if self._toon_ok(plan) and random.random() < p_toon:
             done = self._fill_short(day, slot, plan, False, toon_short=True)
             if done is not None:
@@ -656,6 +661,13 @@ class Runner:
     @staticmethod
     def _toon_today(plan: dict) -> int:
         return sum(1 for s in (plan or {}).get("slots", []) if s.get("kind") == "toon")
+
+    @staticmethod
+    def _normal_today(plan: dict) -> int:
+        """Footage Shorts (moment / narrated / remix) already scheduled for this day."""
+        return sum(1 for s in (plan or {}).get("slots", [])
+                   if s.get("status") == "scheduled" and s.get("type", "short") == "short"
+                   and s.get("kind") not in (None, "toon"))
 
     def _fill_short(self, day, slot: dict, plan: dict, moment: bool, members: bool = False,
                     remix: bool = False, toon_short: bool = False) -> bool | None:

@@ -359,3 +359,105 @@ shorts:
       Prince Hamdan launched Dubai Can, a city-wide campaign to cut single-use plastic bottles.
       Free water refill stations went up in parks, on beaches and along the streets, so people could fill their own bottles.
       Do you carry your own bottle? Comment below.
+  # 2026-12-14 restock (E11 story items): 10 more, each checked on the web (outlet in the commit report)
+  - id: fazza_drone_firefighters
+    title: The Drones That Fought A Dubai Building Fire, And The Prince Who Thanked Them
+    hook: DRONES VS FIRE
+    description: Dubai Civil Defence used Shaheen drones on an Al Barsha fire, and Prince Hamdan met the team.
+    tags: [fazza, prince hamdan, dubai civil defence, drones, firefighters]
+    script: >-
+      Smoke poured from a residential building in Al Barsha, Dubai.
+      Firefighters sent up Shaheen drones, which fly up to 200 metres high with 1,200 litres of water and foam.
+      The fire was quickly brought under control.
+      Days later, Prince Hamdan met the Civil Defence team to praise them.
+      Would you trust a drone to fight a fire? Tell us below.
+  - id: fazza_tokyo_coffee
+    title: Prince Hamdan's Coffee Lesson From A World Champion In Tokyo
+    hook: COFFEE WITH A CHAMPION
+    description: Prince Hamdan's trip to Japan, from Tokyo crossings to a coffee tasting with a former world champion.
+    tags: [fazza, prince hamdan, japan, tokyo, coffee]
+    script: >-
+      Prince Hamdan walked across one of Tokyo's famous busy crossings, camera in hand.
+      He ate sushi and met a traditional geisha.
+      Then he sat down at a small coffee shop called Philocoffea, for a tasting with Tetsu Kasuya, a former World Brewers Cup champion.
+      He shared it all on his Instagram. Would you rather have sushi or coffee in Tokyo? Comment below.
+  - id: fazza_robot_city
+    title: Prince Hamdan's Plan To Bring 200,000 Robots To Dubai
+    hook: 200,000 ROBOTS
+    description: The Dubai Robotics and Automation Programme launched by Prince Hamdan.
+    tags: [fazza, prince hamdan, robots, robotics, dubai future]
+    script: >-
+      Imagine robots working in Dubai's hospitals, warehouses, hotels and factories.
+      Prince Hamdan launched the Dubai Robotics and Automation Programme.
+      The plan is to bring in 200,000 robots, and grow the sector to 9 percent of Dubai's economy.
+      The goal: a top 10 robotics city.
+      Would you work next to a robot? Tell us in the comments.
+  - id: fazza_presidents_cup
+    title: The 160 Kilometre Horse Race Prince Hamdan Won In The Final Stretch
+    hook: 160 KM ON HORSEBACK
+    description: Prince Hamdan's win in the UAE President's Cup endurance ride on Kaysand Farrazah.
+    tags: [fazza, prince hamdan, endurance, horse race, presidents cup]
+    script: >-
+      The race was 160 kilometres across the sand near Abu Dhabi. Prince Hamdan rode a horse called Kaysand Farrazah.
+      Near the end, a leading rider's horse went lame about two kilometres from the finish.
+      Prince Hamdan pushed on and won the President's Cup in 6 hours, 52 minutes and 29 seconds.
+      Could you ride for seven hours? Tell us below.
+  - id: fazza_night_beach
+    title: Prince Hamdan Approved A Dubai Beach You Can Swim At Night
+    hook: SWIM AFTER DARK
+    description: The 500 million dirham Umm Suqeim Beach master plan with lighting for night swimming.
+    tags: [fazza, prince hamdan, umm suqeim beach, night swimming, dubai beach]
+    script: >-
+      Picture a Dubai beach at night, the sand glowing under bright lights, and people swimming in the dark sea.
+      Prince Hamdan approved a 500 million dirham plan for Umm Suqeim Beach.
+      Smart lights will cover 130,000 square metres for night swimming, and a 38 metre lookout tower will rise above the sand.
+      Would you swim at night? Comment below.
+  - id: fazza_couple_photo
+    title: A Couple Asked A Stranger For A Photo. It Was Dubai's Crown Prince
+    hook: GUESS WHO TOOK IT
+    description: Prince Hamdan taking a holiday picture of a couple in New Zealand.
+    tags: [fazza, prince hamdan, new zealand, kindness, photography]
+    script: >-
+      In the wilderness of New Zealand, a couple posed for a picture together.
+      The man holding the camera wore simple casual clothes. It was Prince Hamdan, Dubai's Crown Prince, on holiday.
+      He shared the moment, his brother Sheikh Mansoor reposted it, and it went viral.
+      Imagine finding out who took your photo. Tell us in the comments.
+  - id: fazza_london_selfie
+    title: Two Dubai Fans Spotted Prince Hamdan's Car In London
+    hook: SPOTTED IN LONDON
+    description: The London selfie with two Dubai residents, filmed by his friend Ahmad Jaber Al Harbi.
+    tags: [fazza, prince hamdan, london, selfie, fans]
+    script: >-
+      On a summer break in London, Prince Hamdan was sitting in the front seat of his car.
+      Two people from Dubai spotted him and asked for a photo.
+      He said yes and even helped focus her phone. When the man said sorry for bothering him, the Prince said it was fine and shook his hand.
+      What would you ask him? Comment below.
+  - id: fazza_scholarships
+    title: Prince Hamdan's 1.1 Billion Dirham Gift For Top Students
+    hook: 100 STUDENTS A YEAR
+    description: The Hamdan bin Mohammed Scholarship Programme for outstanding Emirati school graduates.
+    tags: [fazza, prince hamdan, scholarship, students, university]
+    script: >-
+      A young student dreams of a top university abroad.
+      Prince Hamdan launched a scholarship programme worth 1.1 billion dirhams.
+      Every year, 100 outstanding Emirati school graduates from Dubai can go to leading universities around the world.
+      Which university would you choose? Tell us below.
+  - id: fazza_pearl_divers
+    title: The Breath-Holding Contest That Carries Prince Hamdan's Name
+    hook: HOLD YOUR BREATH
+    description: The Fazza Championship for Freediving, a tribute to the UAE's old pearl divers.
+    tags: [fazza, prince hamdan, freediving, pearl diving, heritage]
+    script: >-
+      Long ago, Emirati divers went down into the sea for pearls with nothing but one deep breath.
+      Today divers from many countries compete in the Fazza Championship for Freediving, run by the heritage centre that carries Prince Hamdan's name.
+      No air tanks are allowed. Whoever stays under the longest wins. How long can you hold your breath? Comment below.
+  - id: fazza_dubai_farms
+    title: Prince Hamdan's Plan To Help Dubai's Farmers Grow More Food
+    hook: FARMS IN THE DESERT
+    description: The Dubai Farms programme for Emirati farmers, with home gardening and a farming festival.
+    tags: [fazza, prince hamdan, dubai farms, farmers, hatta]
+    script: >-
+      Emirati farmers grow food in the hot desert.
+      Prince Hamdan launched Dubai Farms to help them, with cheaper supplies, lab tests for their crops and help selling in local shops.
+      He also ordered a farmers' association, plus a grow-at-home campaign called Plant Your Food.
+      Would you grow your own food? Tell us in the comments.

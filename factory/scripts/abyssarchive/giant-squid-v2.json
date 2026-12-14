@@ -1,0 +1,3734 @@
+{
+ "channel": "abyssarchive",
+ "slug": "giant-squid-v2",
+ "title": "The Sea Monster Nobody Could Film Alive",
+ "description": "How the kraken legend turned into a real animal, and how scientists finally filmed a living giant squid in the deep with dim red light and a glowing lure.\n\nSources: Smithsonian Ocean (giant squid); Kubodera & Mori, Proceedings of the Royal Society B (first photos of a live giant squid in the wild); Nilsson et al., Current Biology (giant eyes and sperm whales); Winkelmann et al., Proceedings of the Royal Society B (one global species); NOAA Ocean Exploration (Gulf of Mexico footage); Schmidt Ocean Institute (colossal squid on film). All animal art is drawn procedurally; nothing to credit.\n\nSubscribe to Abyss Archive, and we will keep looking.",
+ "tags": [
+  "giant squid",
+  "kraken",
+  "deep sea",
+  "sperm whale",
+  "colossal squid",
+  "ocean mysteries",
+  "sea monster",
+  "deep sea creatures",
+  "Edith Widder"
+ ],
+ "thumb": {
+  "text": "GIANT SQUID",
+  "query": "giant squid",
+  "photo": "wp40090",
+  "layout": "top"
+ },
+ "beats": [
+  {
+   "text": "For hundreds of years, sailors swore that something enormous lived in the deep. Arms as thick as a man. Eyes the size of plates.",
+   "scene": [
+    {
+     "kind": "encounter",
+     "actors": [
+      "squid",
+      "ship"
+     ],
+     "action": "approach",
+     "depth": 0.3,
+     "glow": false,
+     "pill": "THE SAILORS SWORE",
+     "cam": "fly",
+     "sfx": [
+      "riser",
+      "creak"
+     ],
+     "w": 3.6
+    },
+    {
+     "kind": "stage",
+     "bg": "deck",
+     "light": "night",
+     "figures": [
+      {
+       "pose": "point",
+       "x": 0.3
+      },
+      {
+       "pose": "look",
+       "x": 0.45
+      },
+      {
+       "pose": "look",
+       "x": 0.62,
+       "flip": true
+      }
+     ],
+     "props": [
+      {
+       "name": "lantern",
+       "x": 0.5,
+       "y": 0.25,
+       "at": 0,
+       "anim": "swing"
+      },
+      {
+       "name": "arm",
+       "x": 0.82,
+       "y": 0.55,
+       "at": 0.4,
+       "anim": "rise"
+      }
+     ],
+     "motion": [
+      "rock"
+     ],
+     "pill": "ARMS THICK AS A MAN",
+     "cam": "pan-r",
+     "sfx": [
+      "creak",
+      "splash"
+     ],
+     "w": 3.6
+    },
+    {
+     "kind": "anatomy",
+     "animal": "squid",
+     "part": "eye_plate",
+     "inset": true,
+     "pill": "EYES LIKE PLATES",
+     "cam": "push",
+     "sfx": [
+      "thud"
+     ],
+     "w": 3.64
+    }
+   ]
+  },
+  {
+   "text": "Scientists called it a sailor's tale. And yet, the bodies kept washing up.",
+   "scene": [
+    {
+     "kind": "stage",
+     "bg": "cabin",
+     "light": "lamp",
+     "figures": [
+      {
+       "pose": "dismiss",
+       "x": 0.4
+      }
+     ],
+     "props": [
+      {
+       "name": "kraken_sketch",
+       "x": 0.7,
+       "y": 0.4,
+       "at": 0
+      },
+      {
+       "name": "stamp",
+       "x": 0.7,
+       "y": 0.4,
+       "at": 1.8,
+       "anim": "stamp"
+      }
+     ],
+     "motion": [
+      "lamp"
+     ],
+     "pill": "A SAILOR'S TALE",
+     "cam": "pull",
+     "sfx": [
+      "thud"
+     ],
+     "w": 3.4
+    },
+    {
+     "kind": "stage",
+     "bg": "shore",
+     "light": "day",
+     "figures": [],
+     "props": [
+      {
+       "name": "arm",
+       "x": 0.45,
+       "y": 0.7,
+       "at": 0.6,
+       "anim": "wash"
+      },
+      {
+       "name": "beak",
+       "x": 0.7,
+       "y": 0.74,
+       "at": 2.2,
+       "anim": "wash"
+      },
+      {
+       "name": "gull",
+       "x": 0.2,
+       "y": 0.2,
+       "at": 0,
+       "anim": "circle"
+      }
+     ],
+     "motion": [
+      "wave"
+     ],
+     "pill": "THE BODIES KEPT COMING",
+     "cam": "pan-l",
+     "sfx": [
+      "wave"
+     ],
+     "w": 3.75
+    }
+   ]
+  },
+  {
+   "text": "Rotting arms on beaches. Huge beaks inside the bellies of whales. Something real was down there, and nobody had ever seen it alive in its home.",
+   "scene": [
+    {
+     "kind": "stage",
+     "bg": "shore",
+     "light": "day",
+     "figures": [
+      {
+       "pose": "look",
+       "x": 0.22
+      }
+     ],
+     "props": [
+      {
+       "name": "arm",
+       "x": 0.55,
+       "y": 0.68,
+       "at": 0,
+       "scale": 2.2
+      },
+      {
+       "name": "boot",
+       "x": 0.35,
+       "y": 0.78,
+       "at": 1.2
+      }
+     ],
+     "motion": [
+      "drip",
+      "wave"
+     ],
+     "pill": "ROTTING ARMS",
+     "cam": "push",
+     "sfx": [
+      "drip"
+     ],
+     "w": 3.6
+    },
+    {
+     "kind": "stage",
+     "bg": "whaler_deck",
+     "light": "night",
+     "figures": [
+      {
+       "pose": "cut",
+       "x": 0.3
+      },
+      {
+       "pose": "cut",
+       "x": 0.5
+      }
+     ],
+     "props": [
+      {
+       "name": "belly",
+       "x": 0.6,
+       "y": 0.6,
+       "at": 0
+      },
+      {
+       "name": "beak_pile",
+       "x": 0.72,
+       "y": 0.72,
+       "at": 1.0,
+       "anim": "pile"
+      }
+     ],
+     "motion": [
+      "rock"
+     ],
+     "pill": "BEAKS INSIDE WHALES",
+     "cam": "pan-r",
+     "sfx": [
+      "thud"
+     ],
+     "w": 3.6
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "NEVER SEEN ALIVE",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": -1,
+     "glow": true,
+     "label": "GIANT SQUID",
+     "sub": "UP TO ~13 M",
+     "cam": "pull",
+     "sfx": [
+      "ping"
+     ],
+     "w": 4.39
+    }
+   ]
+  },
+  {
+   "text": "This is the story of how we finally found it, and why it took so long.",
+   "scene": [
+    {
+     "kind": "pin",
+     "title": "HOW WE *FOUND* IT",
+     "region": [
+      -170,
+      -58,
+      180,
+      75
+     ],
+     "pins": [
+      {
+       "lon": 5.3,
+       "lat": 60.4,
+       "label": "NORWAY"
+      },
+      {
+       "lon": -16.6,
+       "lat": 28.3,
+       "label": "CANARIES"
+      },
+      {
+       "lon": -52.9,
+       "lat": 47.6,
+       "label": "NEWFOUNDLAND"
+      },
+      {
+       "lon": 142.2,
+       "lat": 27.1,
+       "label": "JAPAN"
+      },
+      {
+       "lon": -88.4,
+       "lat": 28.3,
+       "label": "GULF OF MEXICO"
+      }
+     ],
+     "dots": true,
+     "pulse": true,
+     "cam": "pan-r",
+     "sfx": [
+      "ping"
+     ],
+     "w": 2.8
+    },
+    {
+     "kind": "cam_drop",
+     "rig": "line_camera",
+     "light": "none",
+     "lure": false,
+     "squid": "none",
+     "depth_to": 1000,
+     "pill": "WHY IT TOOK SO LONG",
+     "cam": "push",
+     "sfx": [
+      "bubbles",
+      "riser"
+     ],
+     "w": 2.75
+    }
+   ]
+  },
+  {
+   "text": "To find it, we have to go down. Past the sunlight, past the twilight, into water where almost no light ever reaches.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "fish",
+     "cap": "PAST THE SUNLIGHT",
+     "len": 0.22,
+     "y": 0.5,
+     "depth": 0.1,
+     "dir": 1,
+     "school": true,
+     "diver": true,
+     "cam": "pan-l",
+     "sfx": [
+      "bubbles"
+     ],
+     "w": 3.0
+    },
+    {
+     "kind": "ocean",
+     "animal": "fish",
+     "cap": "THE TWILIGHT ZONE",
+     "len": 0.2,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": -1,
+     "glow": true,
+     "cam": "push",
+     "sfx": [
+      "ping"
+     ],
+     "w": 3.0
+    },
+    {
+     "kind": "depth",
+     "to": 1000,
+     "marks": [
+      {
+       "d": 200,
+       "t": "SUNLIGHT FADES"
+      },
+      {
+       "d": 650,
+       "t": "TWILIGHT ENDS"
+      },
+      {
+       "d": 1000,
+       "t": "ALMOST NO LIGHT"
+      }
+     ],
+     "animal": "squid",
+     "label": "GIANT SQUID",
+     "cam": "pull",
+     "sfx": [
+      "bubbles"
+     ],
+     "w": 3.07
+    }
+   ]
+  },
+  {
+   "text": "Norwegian sailors had a name for the monster. They called it the kraken, a beast so big it could be mistaken for an island.",
+   "scene": [
+    {
+     "kind": "pin",
+     "title": "NORWEGIAN *SAILORS*",
+     "region": [
+      -5,
+      55,
+      35,
+      72
+     ],
+     "pins": [
+      {
+       "lon": 5.3,
+       "lat": 60.4,
+       "label": "BERGEN"
+      }
+     ],
+     "route": [
+      [
+       5.3,
+       60.4
+      ],
+      [
+       2.0,
+       62.0
+      ],
+      [
+       -2.0,
+       64.0
+      ]
+     ],
+     "mover": "ship",
+     "cam_push": true,
+     "cam": "push",
+     "sfx": [
+      "ping"
+     ],
+     "w": 3.2
+    },
+    {
+     "kind": "stage",
+     "bg": "deck",
+     "light": "fog",
+     "figures": [
+      {
+       "pose": "point",
+       "x": 0.3
+      },
+      {
+       "pose": "look",
+       "x": 0.45
+      }
+     ],
+     "props": [
+      {
+       "name": "island_hump",
+       "x": 0.72,
+       "y": 0.5,
+       "at": 0.3,
+       "anim": "rise_sink"
+      },
+      {
+       "name": "fog",
+       "x": 0.5,
+       "y": 0.4,
+       "at": 0
+      }
+     ],
+     "motion": [
+      "rock"
+     ],
+     "pill": "THE KRAKEN",
+     "cam": "pan-r",
+     "sfx": [
+      "creak"
+     ],
+     "w": 3.0
+    },
+    {
+     "kind": "encounter",
+     "actors": [
+      "squid",
+      "ship"
+     ],
+     "action": "island",
+     "depth": 0.15,
+     "glow": false,
+     "pill": "MISTAKEN FOR AN ISLAND",
+     "cam": "pull",
+     "sfx": [
+      "splash"
+     ],
+     "w": 3.09
+    }
+   ]
+  },
+  {
+   "text": "A bishop in Norway even wrote about it in a book of natural history, and warned that it could drag a ship under the waves.",
+   "scene": [
+    {
+     "kind": "stage",
+     "bg": "page",
+     "light": "lamp",
+     "figures": [
+      {
+       "pose": "write",
+       "x": 0.3
+      }
+     ],
+     "props": [
+      {
+       "name": "candle",
+       "x": 0.18,
+       "y": 0.3,
+       "at": 0,
+       "anim": "flicker"
+      },
+      {
+       "name": "book",
+       "x": 0.62,
+       "y": 0.5,
+       "at": 0
+      },
+      {
+       "name": "kraken_engraving",
+       "x": 0.62,
+       "y": 0.5,
+       "at": 0.6,
+       "anim": "ink"
+      }
+     ],
+     "motion": [
+      "ink"
+     ],
+     "pill": "A BISHOP'S WARNING",
+     "cam": "push",
+     "sfx": [
+      "scratch"
+     ],
+     "w": 3.5
+    },
+    {
+     "kind": "encounter",
+     "actors": [
+      "squid",
+      "ship"
+     ],
+     "action": "drag",
+     "depth": 0.3,
+     "glow": false,
+     "pill": "DRAGGED UNDER",
+     "cam": "pan-l",
+     "sfx": [
+      "creak",
+      "splash"
+     ],
+     "w": 4.54
+    }
+   ]
+  },
+  {
+   "text": "Most of that was myth. But the myth had a real animal hiding inside it.",
+   "scene": [
+    {
+     "kind": "stage",
+     "bg": "page",
+     "light": "lamp",
+     "figures": [],
+     "props": [
+      {
+       "name": "kraken_engraving",
+       "x": 0.5,
+       "y": 0.45,
+       "at": 0
+      },
+      {
+       "name": "stamp",
+       "x": 0.5,
+       "y": 0.45,
+       "at": 1.0,
+       "anim": "stamp",
+       "text": "MYTH"
+      },
+      {
+       "name": "tear",
+       "x": 0.5,
+       "y": 0.45,
+       "at": 2.4,
+       "anim": "tear"
+      }
+     ],
+     "motion": [
+      "ink"
+     ],
+     "pill": "MOSTLY MYTH",
+     "cam": "pull",
+     "sfx": [
+      "thud"
+     ],
+     "w": 3.2
+    },
+    {
+     "kind": "anatomy",
+     "animal": "squid",
+     "part": "reveal",
+     "inset": false,
+     "pill": "A REAL ANIMAL INSIDE",
+     "cam": "push",
+     "sfx": [
+      "riser",
+      "ping"
+     ],
+     "w": 3.58
+    }
+   ]
+  },
+  {
+   "text": "A Danish zoologist named Japetus Steenstrup studied the old reports and a huge beak that had washed ashore.",
+   "scene": [
+    {
+     "kind": "cards",
+     "title": "JAPETUS STEENSTRUP",
+     "cards": [
+      {
+       "animal": "diver",
+       "label": "Japetus"
+      },
+      {
+       "animal": "squid",
+       "label": "Steenstrup"
+      }
+     ],
+     "hl": 0,
+     "chip": "DANISH ZOOLOGIST",
+     "cam": "pan-r",
+     "sfx": [
+      "page"
+     ],
+     "w": 3.6
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "ONE HUGE BEAK",
+     "len": 0.66,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": 1,
+     "label": "BEAK",
+     "cam": "push",
+     "sfx": [
+      "thud"
+     ],
+     "w": 3.92
+    }
+   ]
+  },
+  {
+   "text": "He gave the animal a scientific name, Architeuthis. It means chief squid.",
+   "scene": [
+    {
+     "kind": "cards",
+     "title": "ARCHITEUTHIS",
+     "cards": [
+      {
+       "animal": "diver",
+       "label": "Architeuthis"
+      }
+     ],
+     "hl": 0,
+     "chip": "1857",
+     "cam": "pull",
+     "sfx": [
+      "scratch"
+     ],
+     "w": 3.4
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "CHIEF SQUID",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.55,
+     "dir": -1,
+     "glow": true,
+     "school": true,
+     "cam": "push",
+     "sfx": [
+      "whoosh"
+     ],
+     "w": 3.89
+    }
+   ]
+  },
+  {
+   "text": "Then came a close encounter the world could not ignore.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "A CLOSE ENCOUNTER",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.1,
+     "dir": 1,
+     "glow": true,
+     "cam": "pan-l",
+     "sfx": [
+      "riser"
+     ],
+     "w": 4.46
+    }
+   ]
+  },
+  {
+   "text": "Off the Canary Islands, a French warship named the Alecton found a giant squid floating at the surface.",
+   "scene": [
+    {
+     "kind": "pin",
+     "title": "THE *ALECTON*",
+     "region": [
+      -40,
+      10,
+      20,
+      55
+     ],
+     "pins": [
+      {
+       "lon": -16.6,
+       "lat": 28.3,
+       "label": "TENERIFE"
+      }
+     ],
+     "route": [
+      [
+       -5.0,
+       43.0
+      ],
+      [
+       -10.0,
+       36.0
+      ],
+      [
+       -16.6,
+       28.3
+      ]
+     ],
+     "mover": "ship",
+     "cam_push": true,
+     "chip": "1861",
+     "cam": "push",
+     "sfx": [
+      "ping"
+     ],
+     "w": 3.4
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "FLOATING AT THE SURFACE",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.1,
+     "dir": -1,
+     "glow": true,
+     "cam": "pull",
+     "sfx": [
+      "splash"
+     ],
+     "w": 3.82
+    }
+   ]
+  },
+  {
+   "text": "The crew shot at it, threw harpoons, and tried to haul it aboard with a rope.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "ship",
+     "cap": "SHOTS AND HARPOONS",
+     "len": 0.45,
+     "y": 0.32,
+     "depth": 0.25,
+     "dir": 1,
+     "cam": "pan-r",
+     "sfx": [
+      "shot",
+      "whoosh"
+     ],
+     "w": 2.8
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "HAULED BY A ROPE",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.1,
+     "dir": -1,
+     "glow": true,
+     "cam": "push",
+     "sfx": [
+      "rope",
+      "creak"
+     ],
+     "w": 2.78
+    }
+   ]
+  },
+  {
+   "text": "But the body tore apart under its own weight. All they brought home was a piece of the tail.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "IT TORE APART",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.15,
+     "dir": 1,
+     "glow": true,
+     "cam": "pull",
+     "sfx": [
+      "tear",
+      "splash"
+     ],
+     "w": 3.6
+    },
+    {
+     "kind": "ocean",
+     "animal": "ship",
+     "cap": "ONLY THE TAIL",
+     "len": 0.45,
+     "y": 0.32,
+     "depth": 0.25,
+     "dir": -1,
+     "cam": "pan-l",
+     "sfx": [
+      "thud"
+     ],
+     "w": 3.82
+    }
+   ]
+  },
+  {
+   "text": "Their report reached the French Academy of Sciences, and soon a famous writer put the creature into a novel.",
+   "scene": [
+    {
+     "kind": "cards",
+     "title": "THE FRENCH ACADEMY",
+     "cards": [
+      {
+       "animal": "diver",
+       "label": "The"
+      },
+      {
+       "animal": "squid",
+       "label": "French"
+      },
+      {
+       "animal": "ship",
+       "label": "Academy"
+      }
+     ],
+     "hl": 0,
+     "cam": "push",
+     "sfx": [
+      "page"
+     ],
+     "w": 3.3
+    },
+    {
+     "kind": "cards",
+     "title": "A FAMOUS WRITER",
+     "cards": [
+      {
+       "animal": "diver",
+       "label": "Famous"
+      },
+      {
+       "animal": "squid",
+       "label": "Writer"
+      }
+     ],
+     "hl": 0,
+     "cam": "pan-r",
+     "sfx": [
+      "scratch"
+     ],
+     "w": 3.49
+    }
+   ]
+  },
+  {
+   "text": "In Jules Verne's Twenty Thousand Leagues Under the Sea, a giant squid attacks Captain Nemo's submarine.",
+   "scene": [
+    {
+     "kind": "cards",
+     "title": "20,000 LEAGUES",
+     "cards": [
+      {
+       "animal": "diver",
+       "label": "20000"
+      },
+      {
+       "animal": "squid",
+       "label": "Leagues"
+      }
+     ],
+     "hl": 0,
+     "cam": "pull",
+     "sfx": [
+      "page"
+     ],
+     "w": 3.0
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "THE NAUTILUS ATTACKED",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.5,
+     "dir": 1,
+     "glow": true,
+     "cam": "push",
+     "sfx": [
+      "creak",
+      "thud"
+     ],
+     "w": 3.09
+    }
+   ]
+  },
+  {
+   "text": "Then in Newfoundland, two fishermen and a boy in a small boat were attacked by a giant squid.",
+   "scene": [
+    {
+     "kind": "pin",
+     "title": "ATTACK AT *PORTUGAL COVE*",
+     "region": [
+      -75,
+      38,
+      -40,
+      58
+     ],
+     "pins": [
+      {
+       "lon": -52.9,
+       "lat": 47.6,
+       "label": "PORTUGAL COVE"
+      }
+     ],
+     "pulse": true,
+     "cam_push": true,
+     "chip": "1873",
+     "cam": "pull",
+     "sfx": [
+      "ping"
+     ],
+     "w": 3.0
+    },
+    {
+     "kind": "ocean",
+     "animal": "ship",
+     "cap": "TWO MEN AND A BOY",
+     "len": 0.45,
+     "y": 0.32,
+     "depth": 0.25,
+     "dir": -1,
+     "cam": "pan-l",
+     "sfx": [
+      "splash",
+      "creak"
+     ],
+     "w": 3.56
+    }
+   ]
+  },
+  {
+   "text": "The boy grabbed a hatchet and chopped off a piece of tentacle nearly six metres long. The squid let go and vanished.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "ship",
+     "cap": "THE HATCHET",
+     "len": 0.45,
+     "y": 0.32,
+     "depth": 0.25,
+     "dir": 1,
+     "cam": "push",
+     "sfx": [
+      "chop"
+     ],
+     "w": 3.0
+    },
+    {
+     "kind": "big",
+     "big": 6,
+     "prefix": "~",
+     "suffix": " M",
+     "caption": "OF *TENTACLE* CUT OFF",
+     "animal": "squid",
+     "depth": 0.5,
+     "cam": "pull",
+     "sfx": [
+      "impact"
+     ],
+     "w": 2.8
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "IT LET GO",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.4,
+     "dir": -1,
+     "glow": true,
+     "cam": "pan-r",
+     "sfx": [
+      "whoosh"
+     ],
+     "w": 3.15
+    }
+   ]
+  },
+  {
+   "text": "A local minister, Moses Harvey, kept that tentacle, and soon he photographed a whole giant squid draped over his bathtub. It was one of the first photos ever taken of one.",
+   "scene": [
+    {
+     "kind": "cards",
+     "title": "MOSES HARVEY",
+     "cards": [
+      {
+       "animal": "diver",
+       "label": "Moses"
+      },
+      {
+       "animal": "squid",
+       "label": "Harvey"
+      }
+     ],
+     "hl": 0,
+     "cam": "push",
+     "sfx": [
+      "thud"
+     ],
+     "w": 3.6
+    },
+    {
+     "kind": "cards",
+     "title": "A SQUID IN A BATHTUB",
+     "cards": [
+      {
+       "animal": "diver",
+       "label": "Squid"
+      },
+      {
+       "animal": "squid",
+       "label": "Bathtub"
+      }
+     ],
+     "hl": 0,
+     "cam": "pan-l",
+     "sfx": [
+      "flash"
+     ],
+     "w": 3.8
+    },
+    {
+     "kind": "cards",
+     "title": "ONE OF THE FIRST PHOTOS",
+     "cards": [
+      {
+       "animal": "diver",
+       "label": "One"
+      },
+      {
+       "animal": "squid",
+       "label": "The"
+      },
+      {
+       "animal": "ship",
+       "label": "First"
+      }
+     ],
+     "hl": 0,
+     "cam": "pull",
+     "sfx": [
+      "ping"
+     ],
+     "w": 3.64
+    }
+   ]
+  },
+  {
+   "text": "So what is this animal, really? Let's measure it properly, without the sailors' exaggeration.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "THE REAL ANIMAL",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.5,
+     "dir": 1,
+     "glow": true,
+     "cam": "push",
+     "sfx": [
+      "whoosh"
+     ],
+     "w": 3.4
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "MEASURED PROPERLY",
+     "len": 0.66,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": -1,
+     "label": "RULER",
+     "cam": "pan-r",
+     "sfx": [
+      "ping"
+     ],
+     "w": 3.69
+    }
+   ]
+  },
+  {
+   "text": "The longest reliably measured giant squid reach about twelve to thirteen metres, from the tip of the body to the end of the two long feeding tentacles.",
+   "scene": [
+    {
+     "kind": "scale",
+     "title": "HOW *BIG* IS IT",
+     "items": [
+      {
+       "animal": "squid",
+       "m": 13,
+       "label": "GIANT SQUID",
+       "hl": true
+      },
+      {
+       "animal": "diver",
+       "m": 1.8,
+       "label": "YOU"
+      }
+     ],
+     "cam": "pull",
+     "sfx": [
+      "whoosh"
+     ],
+     "w": 4.2
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "12 TO 13 METRES",
+     "len": 0.66,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": 1,
+     "label": "TENTACLE TIPS",
+     "cam": "push",
+     "sfx": [
+      "ping"
+     ],
+     "w": 4.45
+    }
+   ]
+  },
+  {
+   "text": "That is as long as a city bus. But most of that length is the two thin tentacles, which can stretch like elastic.",
+   "scene": [
+    {
+     "kind": "scale",
+     "title": "AS LONG AS A *BUS*",
+     "items": [
+      {
+       "animal": "squid",
+       "m": 13,
+       "label": "GIANT SQUID",
+       "hl": true
+      },
+      {
+       "animal": "bus",
+       "m": 12,
+       "label": "CITY BUS"
+      }
+     ],
+     "cam": "pan-l",
+     "sfx": [
+      "whoosh"
+     ],
+     "w": 3.2
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "ELASTIC TENTACLES",
+     "len": 0.66,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": -1,
+     "label": "TENTACLE STRETCH",
+     "cam": "push",
+     "sfx": [
+      "whoosh"
+     ],
+     "w": 3.0
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "MOSTLY TENTACLE",
+     "len": 0.7,
+     "y": 0.5,
+     "depth": 0.55,
+     "dir": 1,
+     "label": "TWO FEEDING TENTACLES",
+     "cam": "pull",
+     "sfx": [
+      "ping"
+     ],
+     "w": 2.98
+    }
+   ]
+  },
+  {
+   "text": "The body itself, the mantle, is about two metres long. Females grow much bigger than males.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "THE MANTLE",
+     "len": 0.66,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": -1,
+     "label": "MANTLE",
+     "cam": "pan-r",
+     "sfx": [
+      "ping"
+     ],
+     "w": 3.6
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "FEMALES GROW BIGGER",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.55,
+     "dir": 1,
+     "glow": true,
+     "cam": "push",
+     "sfx": [
+      "whoosh"
+     ],
+     "w": 3.95
+    }
+   ]
+  },
+  {
+   "text": "The heaviest females weigh around two hundred and seventy-five kilos, more than three grown men.",
+   "scene": [
+    {
+     "kind": "bars",
+     "title": "WEIGHT IN *KILOS*",
+     "unit": "KG",
+     "items": [
+      {
+       "label": "Female squid",
+       "value": 275
+      },
+      {
+       "label": "One man",
+       "value": 80
+      }
+     ],
+     "hl": [
+      0
+     ],
+     "cam": "pull",
+     "sfx": [
+      "whoosh",
+      "impact"
+     ],
+     "w": 3.2
+    },
+    {
+     "kind": "cards",
+     "title": "THREE GROWN MEN",
+     "cards": [
+      {
+       "animal": "diver",
+       "label": "Three"
+      },
+      {
+       "animal": "squid",
+       "label": "Grown"
+      },
+      {
+       "animal": "ship",
+       "label": "Men"
+      }
+     ],
+     "hl": 0,
+     "cam": "push",
+     "sfx": [
+      "thud"
+     ],
+     "w": 2.66
+    }
+   ]
+  },
+  {
+   "text": "It has eight arms covered in suckers, and two tentacles with wide clubs at the end.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "8 ARMS, 2 TENTACLES",
+     "len": 0.66,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": -1,
+     "label": "ARMS COUNT",
+     "cam": "pull",
+     "sfx": [
+      "ping"
+     ],
+     "w": 3.0
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "THE CLUBS",
+     "len": 0.66,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": 1,
+     "label": "CLUB",
+     "cam": "pan-l",
+     "sfx": [
+      "thud"
+     ],
+     "w": 3.09
+    }
+   ]
+  },
+  {
+   "text": "And every sucker is ringed with tiny sharp teeth, so whatever it grabs cannot slip away.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "TEETH IN EVERY SUCKER",
+     "len": 0.66,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": -1,
+     "label": "SUCKER TEETH",
+     "cam": "push",
+     "sfx": [
+      "ping"
+     ],
+     "w": 3.0
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "NOTHING SLIPS AWAY",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": 1,
+     "glow": true,
+     "school": true,
+     "cam": "pull",
+     "sfx": [
+      "splash"
+     ],
+     "w": 3.09
+    }
+   ]
+  },
+  {
+   "text": "In the middle of the arms sits a hard beak, shaped like a parrot's, strong enough to slice through fish.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "A PARROT'S BEAK",
+     "len": 0.66,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": -1,
+     "label": "BEAK PARROT",
+     "cam": "push",
+     "sfx": [
+      "thud"
+     ],
+     "w": 3.4
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "SLICES THROUGH FISH",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": 1,
+     "glow": true,
+     "school": true,
+     "cam": "pan-r",
+     "sfx": [
+      "chop"
+     ],
+     "w": 3.61
+    }
+   ]
+  },
+  {
+   "text": "And here is the strange part. Its brain is shaped like a ring, and its throat runs right through the middle of it.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "THE STRANGE PART",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.65,
+     "dir": -1,
+     "glow": true,
+     "cam": "pull",
+     "sfx": [
+      "riser"
+     ],
+     "w": 3.0
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "A RING-SHAPED BRAIN",
+     "len": 0.66,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": 1,
+     "label": "BRAIN RING",
+     "cam": "push",
+     "sfx": [
+      "ping"
+     ],
+     "w": 3.0
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "THROAT THROUGH THE BRAIN",
+     "len": 0.66,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": -1,
+     "label": "THROAT",
+     "cam": "pan-l",
+     "sfx": [
+      "bubbles"
+     ],
+     "w": 3.18
+    }
+   ]
+  },
+  {
+   "text": "So the beak and a rough, toothed tongue must cut every meal into small pieces. Swallow something too big, and it could hurt its own brain.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "A TOOTHED TONGUE",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": 1,
+     "glow": true,
+     "school": true,
+     "cam": "push",
+     "sfx": [
+      "scratch"
+     ],
+     "w": 3.2
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "SMALL PIECES ONLY",
+     "len": 0.66,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": -1,
+     "label": "PIECES",
+     "cam": "pull",
+     "sfx": [
+      "ping"
+     ],
+     "w": 3.2
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "TOO BIG HURTS THE BRAIN",
+     "len": 0.66,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": 1,
+     "label": "TOO BIG",
+     "cam": "pan-r",
+     "sfx": [
+      "thud"
+     ],
+     "w": 3.47
+    }
+   ]
+  },
+  {
+   "text": "It has three hearts and blue blood, because its blood carries oxygen with copper instead of iron.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "THREE HEARTS",
+     "len": 0.66,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": -1,
+     "label": "HEARTS",
+     "cam": "push",
+     "sfx": [
+      "thud",
+      "thud",
+      "thud"
+     ],
+     "w": 3.2
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "COPPER, NOT IRON",
+     "len": 0.66,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": 1,
+     "label": "BLOOD",
+     "cam": "pull",
+     "sfx": [
+      "ping"
+     ],
+     "w": 3.12
+    }
+   ]
+  },
+  {
+   "text": "Its flesh is full of ammonium, which is lighter than seawater. That lets it hang in the deep without swimming, but it makes the meat taste bitter.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "FULL OF AMMONIUM",
+     "len": 0.66,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": -1,
+     "label": "AMMONIUM",
+     "cam": "pan-l",
+     "sfx": [
+      "bubbles"
+     ],
+     "w": 3.3
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "NO SWIMMING NEEDED",
+     "len": 0.5,
+     "y": 0.5,
+     "depth": 0.7,
+     "dir": 1,
+     "school": true,
+     "cam": "push",
+     "sfx": [
+      "ping"
+     ],
+     "w": 3.3
+    },
+    {
+     "kind": "cards",
+     "title": "BITTER MEAT",
+     "cards": [
+      {
+       "animal": "diver",
+       "label": "Bitter"
+      },
+      {
+       "animal": "squid",
+       "label": "Meat"
+      }
+     ],
+     "hl": 0,
+     "cam": "pull",
+     "sfx": [
+      "thud"
+     ],
+     "w": 3.51
+    }
+   ]
+  },
+  {
+   "text": "Then there are the eyes. The giant squid and its cousin, the colossal squid, have the largest eyes in the animal kingdom.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "THE EYES",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.7,
+     "dir": -1,
+     "glow": true,
+     "cam": "push",
+     "sfx": [
+      "riser"
+     ],
+     "w": 3.0
+    },
+    {
+     "kind": "cards",
+     "title": "THE *LARGEST* EYES",
+     "cards": [
+      {
+       "animal": "squid",
+       "label": "Giant squid"
+      },
+      {
+       "animal": "squid",
+       "label": "Colossal squid"
+      },
+      {
+       "animal": "blue_whale",
+       "label": "Blue whale"
+      }
+     ],
+     "hl": 0,
+     "cam": "pan-r",
+     "sfx": [
+      "whoosh"
+     ],
+     "w": 3.0
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "ANIMAL KINGDOM RECORD",
+     "len": 0.66,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": 1,
+     "label": "EYE COMPARE",
+     "cam": "pull",
+     "sfx": [
+      "ping"
+     ],
+     "w": 2.95
+    }
+   ]
+  },
+  {
+   "text": "About twenty-seven centimetres across. As big as a dinner plate, in an animal that lives where it is almost totally dark.",
+   "scene": [
+    {
+     "kind": "big",
+     "big": 27,
+     "prefix": "~",
+     "suffix": " CM",
+     "caption": "ACROSS: ONE *EYE*",
+     "animal": "squid",
+     "depth": 0.75,
+     "cam": "push",
+     "sfx": [
+      "impact"
+     ],
+     "w": 3.0
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "A DINNER PLATE",
+     "len": 0.66,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": -1,
+     "label": "EYE PLATE2",
+     "cam": "pan-l",
+     "sfx": [
+      "thud"
+     ],
+     "w": 2.8
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "ALMOST TOTAL DARKNESS",
+     "len": 0.6,
+     "y": 0.5,
+     "depth": 0.85,
+     "dir": 1,
+     "glow": true,
+     "cam": "pull",
+     "sfx": [
+      "ping"
+     ],
+     "w": 2.92
+    }
+   ]
+  },
+  {
+   "text": "Why would you need eyes that big in the dark? For a long time, nobody knew.",
+   "scene": [
+    {
+     "kind": "cards",
+     "title": "WHY SO BIG?",
+     "cards": [
+      {
+       "animal": "diver",
+       "label": "Why"
+      },
+      {
+       "animal": "squid",
+       "label": "Big?"
+      }
+     ],
+     "hl": 0,
+     "cam": "push",
+     "sfx": [
+      "scratch"
+     ],
+     "w": 3.6
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "NOBODY KNEW",
+     "len": 0.66,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": -1,
+     "label": "EYE DARK",
+     "cam": "pull",
+     "sfx": [
+      "ping"
+     ],
+     "w": 3.95
+    }
+   ]
+  },
+  {
+   "text": "Then a team of scientists worked it out. The deep is not perfectly black. Tiny animals flash with light when something big pushes past them.",
+   "scene": [
+    {
+     "kind": "cards",
+     "title": "A TEAM WORKED IT OUT",
+     "cards": [
+      {
+       "animal": "diver",
+       "label": "Team"
+      },
+      {
+       "animal": "squid",
+       "label": "Worked"
+      },
+      {
+       "animal": "ship",
+       "label": "Out"
+      }
+     ],
+     "hl": 0,
+     "cam": "pan-r",
+     "sfx": [
+      "page"
+     ],
+     "w": 3.4
+    },
+    {
+     "kind": "ocean",
+     "animal": "fish",
+     "cap": "NOT PERFECTLY BLACK",
+     "len": 0.2,
+     "y": 0.5,
+     "depth": 0.8,
+     "dir": 1,
+     "glow": true,
+     "school": true,
+     "cam": "push",
+     "sfx": [
+      "ping"
+     ],
+     "w": 3.6
+    },
+    {
+     "kind": "ocean",
+     "animal": "fish",
+     "cap": "TINY ANIMALS FLASH",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.8,
+     "dir": -1,
+     "glow": true,
+     "cam": "pull",
+     "sfx": [
+      "bubbles"
+     ],
+     "w": 4.11
+    }
+   ]
+  },
+  {
+   "text": "A diving sperm whale leaves a faint glowing trail behind it. Huge eyes can spot that glow from more than a hundred metres away.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "sperm_whale",
+     "cap": "A GLOWING TRAIL",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.8,
+     "dir": 1,
+     "glow": true,
+     "cam": "pan-l",
+     "sfx": [
+      "whoosh"
+     ],
+     "w": 3.6
+    },
+    {
+     "kind": "ocean",
+     "animal": "sperm_whale",
+     "cap": "SEEN FROM 100 M",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.8,
+     "dir": -1,
+     "glow": true,
+     "cam": "push",
+     "sfx": [
+      "ping"
+     ],
+     "w": 3.0
+    },
+    {
+     "kind": "big",
+     "big": 120,
+     "prefix": ">",
+     "suffix": " M",
+     "caption": "THE EYE SPOTS THE *GLOW*",
+     "animal": "squid",
+     "depth": 0.8,
+     "cam": "pull",
+     "sfx": [
+      "impact"
+     ],
+     "w": 2.82
+    }
+   ]
+  },
+  {
+   "text": "So these eyes are not mainly for hunting. They are an early warning system, built to see the one animal that hunts them.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "AN EARLY WARNING SYSTEM",
+     "len": 0.66,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": 1,
+     "label": "EYE RADAR",
+     "cam": "push",
+     "sfx": [
+      "sonar"
+     ],
+     "w": 3.0
+    },
+    {
+     "kind": "ocean",
+     "animal": "sperm_whale",
+     "cap": "THE ONE THAT HUNTS THEM",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.75,
+     "dir": -1,
+     "glow": true,
+     "cam": "pan-r",
+     "sfx": [
+      "riser"
+     ],
+     "w": 3.0
+    },
+    {
+     "kind": "ocean",
+     "animal": "sperm_whale",
+     "cap": "THE *HUNTER*",
+     "len": 0.7,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": 1,
+     "label": "SPERM WHALE",
+     "sub": "UP TO ~16 M",
+     "cam": "pull",
+     "sfx": [
+      "thud"
+     ],
+     "w": 3.18
+    }
+   ]
+  },
+  {
+   "text": "That hunter is the sperm whale, the largest predator with teeth on the planet.",
+   "scene": [
+    {
+     "kind": "scale",
+     "title": "THE *HUNTER*",
+     "items": [
+      {
+       "animal": "sperm_whale",
+       "m": 16,
+       "label": "SPERM WHALE",
+       "hl": true
+      },
+      {
+       "animal": "diver",
+       "m": 1.8,
+       "label": "YOU"
+      }
+     ],
+     "cam": "push",
+     "sfx": [
+      "whoosh"
+     ],
+     "w": 2.8
+    },
+    {
+     "kind": "ocean",
+     "animal": "sperm_whale",
+     "cap": "LARGEST TOOTHED PREDATOR",
+     "len": 0.66,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": -1,
+     "label": "WHALE JAW",
+     "cam": "pan-l",
+     "sfx": [
+      "thud"
+     ],
+     "w": 2.82
+    }
+   ]
+  },
+  {
+   "text": "It dives a thousand metres or more, holds its breath for up to an hour, and hunts in total darkness using sound.",
+   "scene": [
+    {
+     "kind": "depth",
+     "to": 2000,
+     "marks": [
+      {
+       "d": 200,
+       "t": "SUNLIGHT FADES"
+      },
+      {
+       "d": 1000,
+       "t": "GIANT SQUID ZONE"
+      },
+      {
+       "d": 2000,
+       "t": "SPERM WHALE DIVES"
+      }
+     ],
+     "animal": "sperm_whale",
+     "label": "ONE BREATH, ONE HOUR",
+     "cam": "pull",
+     "sfx": [
+      "bubbles"
+     ],
+     "w": 3.6
+    },
+    {
+     "kind": "ocean",
+     "animal": "sperm_whale",
+     "cap": "HUNTING WITH SOUND",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.8,
+     "dir": 1,
+     "cam": "push",
+     "sfx": [
+      "sonar"
+     ],
+     "w": 3.88
+    }
+   ]
+  },
+  {
+   "text": "Whalers who cut open sperm whales found squid beaks in their stomachs, sometimes thousands of them, mostly from smaller squid, but some from giants.",
+   "scene": [
+    {
+     "kind": "stage",
+     "bg": "whaler_deck",
+     "light": "day",
+     "figures": [
+      {
+       "pose": "cut",
+       "x": 0.3
+      },
+      {
+       "pose": "cut",
+       "x": 0.5,
+       "flip": true
+      },
+      {
+       "pose": "look",
+       "x": 0.7
+      }
+     ],
+     "props": [
+      {
+       "name": "belly",
+       "x": 0.6,
+       "y": 0.6,
+       "at": 0
+      },
+      {
+       "name": "beak_pile",
+       "x": 0.72,
+       "y": 0.72,
+       "at": 0.8,
+       "anim": "pile"
+      }
+     ],
+     "motion": [
+      "rock"
+     ],
+     "pill": "INSIDE THE STOMACH",
+     "cam": "pan-l",
+     "sfx": [
+      "chop",
+      "thud"
+     ],
+     "w": 3.4
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "SOME FROM GIANTS",
+     "len": 0.66,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": 1,
+     "label": "BEAK SIZES",
+     "cam": "pull",
+     "sfx": [
+      "impact",
+      "thud"
+     ],
+     "w": 4.55
+    }
+   ]
+  },
+  {
+   "text": "Beaks are too hard to digest, so they pile up. That is how we know these whales eat the giants.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "sperm_whale",
+     "cap": "TOO HARD TO DIGEST",
+     "len": 0.66,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": -1,
+     "label": "STOMACH",
+     "cam": "pan-r",
+     "sfx": [
+      "thud"
+     ],
+     "w": 3.0
+    },
+    {
+     "kind": "cards",
+     "title": "PROOF IN THE PILE",
+     "cards": [
+      {
+       "animal": "diver",
+       "label": "Proof"
+      },
+      {
+       "animal": "squid",
+       "label": "The"
+      },
+      {
+       "animal": "ship",
+       "label": "Pile"
+      }
+     ],
+     "hl": 0,
+     "cam": "push",
+     "sfx": [
+      "ping"
+     ],
+     "w": 2.6
+    },
+    {
+     "kind": "ocean",
+     "animal": "sperm_whale",
+     "cap": "WHALES EAT GIANTS",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.75,
+     "dir": 1,
+     "cam": "pull",
+     "sfx": [
+      "whoosh"
+     ],
+     "w": 2.88
+    }
+   ]
+  },
+  {
+   "text": "And the whales carry the scars. Round marks on their heads, left by toothed suckers fighting back.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "sperm_whale",
+     "cap": "ROUND SCARS",
+     "len": 0.66,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": -1,
+     "label": "SCARS",
+     "cam": "push",
+     "sfx": [
+      "ping"
+     ],
+     "w": 3.6
+    },
+    {
+     "kind": "ocean",
+     "animal": "sperm_whale",
+     "cap": "FIGHTING BACK",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.75,
+     "dir": 1,
+     "cam": "pan-l",
+     "sfx": [
+      "creak",
+      "thud"
+     ],
+     "w": 4.18
+    }
+   ]
+  },
+  {
+   "text": "A big male sperm whale is around sixteen metres long and more than a hundred times heavier than any giant squid. This is not a fair fight.",
+   "scene": [
+    {
+     "kind": "scale",
+     "title": "LENGTH IN *METRES*",
+     "items": [
+      {
+       "animal": "sperm_whale",
+       "m": 16,
+       "label": "SPERM WHALE",
+       "hl": true
+      },
+      {
+       "animal": "squid",
+       "m": 13,
+       "label": "GIANT SQUID"
+      },
+      {
+       "animal": "diver",
+       "m": 1.8,
+       "label": "YOU"
+      }
+     ],
+     "cam": "pull",
+     "sfx": [
+      "whoosh"
+     ],
+     "w": 3.4
+    },
+    {
+     "kind": "big",
+     "big": 100,
+     "prefix": ">",
+     "suffix": "X",
+     "caption": "HEAVIER THAN ANY *GIANT SQUID*",
+     "animal": "sperm_whale",
+     "depth": 0.5,
+     "cam": "push",
+     "sfx": [
+      "impact"
+     ],
+     "w": 3.0
+    },
+    {
+     "kind": "ocean",
+     "animal": "sperm_whale",
+     "cap": "NOT A FAIR FIGHT",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.7,
+     "dir": -1,
+     "cam": "pan-r",
+     "sfx": [
+      "thud"
+     ],
+     "w": 3.71
+    }
+   ]
+  },
+  {
+   "text": "Nobody has ever filmed the two fighting. That battle still happens in the dark, unseen.",
+   "scene": [
+    {
+     "kind": "cam_drop",
+     "rig": "line_camera",
+     "light": "none",
+     "lure": false,
+     "squid": "none",
+     "depth_to": 1000,
+     "pill": "NEVER FILMED",
+     "cam": "push",
+     "sfx": [
+      "ping"
+     ],
+     "w": 3.5
+    },
+    {
+     "kind": "ocean",
+     "animal": "sperm_whale",
+     "cap": "UNSEEN, STILL HAPPENING",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.85,
+     "dir": 1,
+     "cam": "pull",
+     "sfx": [
+      "thud"
+     ],
+     "w": 3.83
+    }
+   ]
+  },
+  {
+   "text": "For more than a century after it got its name, the giant squid was known only from dead bodies and pieces in whale stomachs.",
+   "scene": [
+    {
+     "kind": "cards",
+     "title": "A CENTURY OF BODIES",
+     "cards": [
+      {
+       "animal": "squid",
+       "label": "Named"
+      },
+      {
+       "animal": "squid",
+       "label": "Alecton"
+      },
+      {
+       "animal": "squid",
+       "label": "Hatchet"
+      }
+     ],
+     "hl": 0,
+     "cam": "pan-l",
+     "sfx": [
+      "ping"
+     ],
+     "w": 3.6
+    },
+    {
+     "kind": "ocean",
+     "animal": "fish",
+     "school": true,
+     "diver": true,
+     "cap": "ONLY DEAD BODIES",
+     "len": 0.2,
+     "depth": 0.2,
+     "dir": -1,
+     "cam": "push",
+     "sfx": [
+      "wave",
+      "flash"
+     ],
+     "w": 4.35
+    }
+   ]
+  },
+  {
+   "text": "Expeditions went looking. Big budgets, submarines, bright lights. They found nothing.",
+   "scene": [
+    {
+     "kind": "depth",
+     "to": 800,
+     "marks": [
+      {
+       "d": 200,
+       "t": "SUNLIGHT FADES"
+      },
+      {
+       "d": 800,
+       "t": "BIG LIGHTS, BIG SU"
+      }
+     ],
+     "cam": "pan-r",
+     "sfx": [
+      "hum",
+      "riser"
+     ],
+     "w": 3.6
+    },
+    {
+     "kind": "ocean",
+     "animal": "ship",
+     "cap": "THEY FOUND NOTHING",
+     "len": 0.45,
+     "y": 0.32,
+     "depth": 0.25,
+     "dir": 1,
+     "cam": "pull",
+     "sfx": [
+      "thud"
+     ],
+     "w": 4.26
+    }
+   ]
+  },
+  {
+   "text": "The problem may have been the lights. Bright white lamps and noisy engines probably scared it away long before a camera got close.",
+   "scene": [
+    {
+     "kind": "depth",
+     "to": 800,
+     "marks": [
+      {
+       "d": 200,
+       "t": "SUNLIGHT FADES"
+      },
+      {
+       "d": 800,
+       "t": "SCARED BY THE LIGH"
+      }
+     ],
+     "animal": "squid",
+     "label": "SCARED BY THE LIGHTS",
+     "cam": "pan-r",
+     "sfx": [
+      "whoosh"
+     ],
+     "w": 3.2
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "NOISY ENGINES",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.75,
+     "dir": -1,
+     "glow": true,
+     "cam": "push",
+     "sfx": [
+      "hum"
+     ],
+     "w": 3.0
+    },
+    {
+     "kind": "depth",
+     "to": 800,
+     "marks": [
+      {
+       "d": 200,
+       "t": "SUNLIGHT FADES"
+      },
+      {
+       "d": 800,
+       "t": "GONE BEFORE THE CA"
+      }
+     ],
+     "animal": "squid",
+     "label": "GONE BEFORE THE CAMERA",
+     "cam": "pull",
+     "sfx": [
+      "ping"
+     ],
+     "w": 2.98
+    }
+   ]
+  },
+  {
+   "text": "A Japanese zoologist, Tsunemi Kubodera, tried something simpler. He lowered a camera on a long line, with bait, near islands far south of Tokyo.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "ship",
+     "cap": "TSUNEMI KUBODERA",
+     "len": 0.45,
+     "y": 0.32,
+     "depth": 0.25,
+     "dir": 1,
+     "cam": "push",
+     "sfx": [
+      "rope"
+     ],
+     "w": 3.2
+    },
+    {
+     "kind": "pin",
+     "title": "SOUTH OF *TOKYO*",
+     "region": [
+      125,
+      18,
+      155,
+      42
+     ],
+     "pins": [
+      {
+       "lon": 139.7,
+       "lat": 35.7,
+       "label": "TOKYO"
+      },
+      {
+       "lon": 142.2,
+       "lat": 27.1,
+       "label": "CAMERA DROP"
+      }
+     ],
+     "route": [
+      [
+       139.7,
+       35.7
+      ],
+      [
+       141.0,
+       31.0
+      ],
+      [
+       142.2,
+       27.1
+      ]
+     ],
+     "mover": "ship",
+     "cam_push": true,
+     "cam": "pull",
+     "sfx": [
+      "ping"
+     ],
+     "w": 3.0
+    },
+    {
+     "kind": "cam_drop",
+     "rig": "line_camera",
+     "light": "none",
+     "lure": false,
+     "squid": "none",
+     "depth_to": 900,
+     "pill": "A CAMERA ON A LINE",
+     "cam": "pan-l",
+     "sfx": [
+      "bubbles"
+     ],
+     "w": 3.22
+    }
+   ]
+  },
+  {
+   "text": "About nine hundred metres down, a giant squid attacked the bait. The camera snapped more than five hundred photos as it fought to get free.",
+   "scene": [
+    {
+     "kind": "depth",
+     "to": 900,
+     "marks": [
+      {
+       "d": 200,
+       "t": "SUNLIGHT FADES"
+      },
+      {
+       "d": 900,
+       "t": "900 M DOWN: IT BIT"
+      }
+     ],
+     "animal": "squid",
+     "label": "900 M DOWN: IT BIT",
+     "cam": "push",
+     "sfx": [
+      "thud"
+     ],
+     "w": 3.4
+    },
+    {
+     "kind": "big",
+     "big": 500,
+     "prefix": ">",
+     "suffix": "",
+     "caption": "*PHOTOS* SNAPPED",
+     "animal": "squid",
+     "depth": 0.85,
+     "cam": "pull",
+     "sfx": [
+      "flash"
+     ],
+     "w": 3.0
+    },
+    {
+     "kind": "cards",
+     "title": "FOUGHT FOR HOURS",
+     "cards": [
+      {
+       "animal": "diver",
+       "label": "Fought"
+      },
+      {
+       "animal": "squid",
+       "label": "For"
+      },
+      {
+       "animal": "ship",
+       "label": "Hours"
+      }
+     ],
+     "hl": 0,
+     "cam": "pan-r",
+     "sfx": [
+      "flash",
+      "rope"
+     ],
+     "w": 3.24
+    }
+   ]
+  },
+  {
+   "text": "After hours of struggle, it tore itself free and swam away, leaving behind a tentacle about five and a half metres long.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "IT TORE FREE",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.85,
+     "dir": -1,
+     "glow": true,
+     "cam": "push",
+     "sfx": [
+      "tear"
+     ],
+     "w": 3.6
+    },
+    {
+     "kind": "big",
+     "big": 5.5,
+     "prefix": "~",
+     "suffix": " M",
+     "caption": "OF *TENTACLE* LEFT ON THE LINE",
+     "animal": "squid",
+     "depth": 0.8,
+     "dec": 1,
+     "cam": "pull",
+     "sfx": [
+      "impact"
+     ],
+     "w": 3.88
+    }
+   ]
+  },
+  {
+   "text": "For the first time, a living giant squid had been photographed in its own home. But photos were not enough. People wanted to see it move.",
+   "scene": [
+    {
+     "kind": "cards",
+     "title": "FIRST LIVE PHOTO",
+     "cards": [
+      {
+       "animal": "diver",
+       "label": "First"
+      },
+      {
+       "animal": "squid",
+       "label": "Live"
+      },
+      {
+       "animal": "ship",
+       "label": "Photo"
+      }
+     ],
+     "hl": 0,
+     "chip": "2004",
+     "cam": "pan-l",
+     "sfx": [
+      "flash"
+     ],
+     "w": 3.6
+    },
+    {
+     "kind": "cards",
+     "title": "PHOTOS WERE NOT ENOUGH",
+     "cards": [
+      {
+       "animal": "diver",
+       "label": "Photos"
+      },
+      {
+       "animal": "squid",
+       "label": "Were"
+      },
+      {
+       "animal": "ship",
+       "label": "Not"
+      }
+     ],
+     "hl": 0,
+     "cam": "push",
+     "sfx": [
+      "thud"
+     ],
+     "w": 3.6
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "SEE IT MOVE",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.8,
+     "dir": 1,
+     "glow": true,
+     "cam": "pull",
+     "sfx": [
+      "riser"
+     ],
+     "w": 4.14
+    }
+   ]
+  },
+  {
+   "text": "Kubodera later teamed up with two other squid hunters, the American deep-sea biologist Edith Widder and the New Zealand scientist Steve O'Shea.",
+   "scene": [
+    {
+     "kind": "cards",
+     "title": "THREE SQUID HUNTERS",
+     "cards": [
+      {
+       "animal": "diver",
+       "label": "Three"
+      },
+      {
+       "animal": "squid",
+       "label": "Squid"
+      },
+      {
+       "animal": "ship",
+       "label": "Hunters"
+      }
+     ],
+     "hl": 0,
+     "cam": "push",
+     "sfx": [
+      "thud",
+      "thud",
+      "thud"
+     ],
+     "w": 3.6
+    },
+    {
+     "kind": "pin",
+     "title": "JAPAN, USA, *NEW ZEALAND*",
+     "region": [
+      -170,
+      -58,
+      180,
+      75
+     ],
+     "pins": [
+      {
+       "lon": 140,
+       "lat": 36,
+       "label": "JAPAN"
+      },
+      {
+       "lon": -80,
+       "lat": 27,
+       "label": "USA"
+      },
+      {
+       "lon": 174,
+       "lat": -37,
+       "label": "NEW ZEALAND"
+      }
+     ],
+     "dots": true,
+     "cam": "pull",
+     "sfx": [
+      "ping"
+     ],
+     "w": 3.88
+    }
+   ]
+  },
+  {
+   "text": "Widder had a theory. Many deep animals cannot see red light. So her camera, called Medusa, used only dim red light that a squid would not notice.",
+   "scene": [
+    {
+     "kind": "cards",
+     "title": "WIDDER'S THEORY",
+     "cards": [
+      {
+       "animal": "diver",
+       "label": "Widder'S"
+      },
+      {
+       "animal": "squid",
+       "label": "Theory"
+      }
+     ],
+     "hl": 0,
+     "cam": "pan-r",
+     "sfx": [
+      "ping"
+     ],
+     "w": 3.4
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "RED LIGHT: INVISIBLE",
+     "len": 0.66,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": -1,
+     "label": "EYE RED",
+     "cam": "push",
+     "sfx": [
+      "ping",
+      "thud"
+     ],
+     "w": 3.4
+    },
+    {
+     "kind": "depth",
+     "to": 700,
+     "marks": [
+      {
+       "d": 200,
+       "t": "SUNLIGHT FADES"
+      },
+      {
+       "d": 700,
+       "t": "THE MEDUSA"
+      }
+     ],
+     "cam": "pull",
+     "sfx": [
+      "bubbles"
+     ],
+     "w": 4.78
+    }
+   ]
+  },
+  {
+   "text": "Then she added a lure that copies a glowing jellyfish. When that jellyfish is attacked, it flashes like a burglar alarm, calling bigger hunters to eat its attacker.",
+   "scene": [
+    {
+     "kind": "depth",
+     "to": 700,
+     "marks": [
+      {
+       "d": 200,
+       "t": "SUNLIGHT FADES"
+      },
+      {
+       "d": 700,
+       "t": "THE E-JELLY LURE"
+      }
+     ],
+     "cam": "push",
+     "sfx": [
+      "ping"
+     ],
+     "w": 3.4
+    },
+    {
+     "kind": "ocean",
+     "animal": "fish",
+     "cap": "A BURGLAR ALARM",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.8,
+     "dir": 1,
+     "glow": true,
+     "school": true,
+     "cam": "pan-l",
+     "sfx": [
+      "alarm"
+     ],
+     "w": 3.4
+    },
+    {
+     "kind": "ocean",
+     "animal": "shark",
+     "cap": "CALLING BIGGER HUNTERS",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.8,
+     "dir": -1,
+     "school": true,
+     "cam": "pull",
+     "sfx": [
+      "whoosh",
+      "thud"
+     ],
+     "w": 3.54
+    }
+   ]
+  },
+  {
+   "text": "Her idea was simple. A big predator like the giant squid would come to that alarm, looking for a meal.",
+   "scene": [
+    {
+     "kind": "cards",
+     "title": "THE IDEA",
+     "cards": [
+      {
+       "animal": "diver",
+       "label": "The"
+      },
+      {
+       "animal": "squid",
+       "label": "Idea"
+      }
+     ],
+     "hl": 0,
+     "cam": "push",
+     "sfx": [
+      "scratch"
+     ],
+     "w": 3.6
+    },
+    {
+     "kind": "depth",
+     "to": 700,
+     "marks": [
+      {
+       "d": 200,
+       "t": "SUNLIGHT FADES"
+      },
+      {
+       "d": 700,
+       "t": "COME TO THE ALARM"
+      }
+     ],
+     "animal": "squid",
+     "label": "COME TO THE ALARM",
+     "cam": "pull",
+     "sfx": [
+      "riser"
+     ],
+     "w": 4.88
+    }
+   ]
+  },
+  {
+   "text": "It worked. Off the same Japanese islands, Widder's camera caught a giant squid in the dark.",
+   "scene": [
+    {
+     "kind": "pin",
+     "title": "SAME *ISLANDS*",
+     "region": [
+      125,
+      18,
+      155,
+      42
+     ],
+     "pins": [
+      {
+       "lon": 142.2,
+       "lat": 27.1,
+       "label": "OGASAWARA"
+      }
+     ],
+     "pulse": true,
+     "cam_push": true,
+     "chip": "2012",
+     "cam": "pan-r",
+     "sfx": [
+      "ping"
+     ],
+     "w": 3.4
+    },
+    {
+     "kind": "depth",
+     "to": 700,
+     "marks": [
+      {
+       "d": 200,
+       "t": "SUNLIGHT FADES"
+      },
+      {
+       "d": 700,
+       "t": "IT WORKED"
+      }
+     ],
+     "animal": "squid",
+     "label": "IT WORKED",
+     "cam": "push",
+     "sfx": [
+      "thud",
+      "riser"
+     ],
+     "w": 4.15
+    }
+   ]
+  },
+  {
+   "text": "Then Kubodera, inside a small submarine, followed one between about six and nine hundred metres down, and filmed it face to face, shining silver and gold.",
+   "scene": [
+    {
+     "kind": "cards",
+     "title": "INSIDE A SMALL SUB",
+     "cards": [
+      {
+       "animal": "diver",
+       "label": "Inside"
+      },
+      {
+       "animal": "squid",
+       "label": "Small"
+      },
+      {
+       "animal": "ship",
+       "label": "Sub"
+      }
+     ],
+     "hl": 0,
+     "cam": "pan-r",
+     "sfx": [
+      "hum",
+      "bubbles"
+     ],
+     "w": 3.0
+    },
+    {
+     "kind": "depth",
+     "to": 900,
+     "marks": [
+      {
+       "d": 600,
+       "t": "FOLLOWED FROM"
+      },
+      {
+       "d": 900,
+       "t": "TO"
+      }
+     ],
+     "animal": "squid",
+     "label": "600-900 M DOWN",
+     "cam": "pull",
+     "sfx": [
+      "ping"
+     ],
+     "w": 2.6
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "SILVER AND GOLD",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.8,
+     "dir": 1,
+     "glow": true,
+     "cam": "pan-l",
+     "sfx": [
+      "riser"
+     ],
+     "w": 2.81
+    }
+   ]
+  },
+  {
+   "text": "The sailors' monster was real. And it was not a monster at all. It was a shy animal that had been hiding from our lights.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "THE MONSTER WAS REAL",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": -1,
+     "glow": true,
+     "cam": "push",
+     "sfx": [
+      "thud"
+     ],
+     "w": 3.6
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "NOT A MONSTER",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.75,
+     "dir": 1,
+     "glow": true,
+     "cam": "pull",
+     "sfx": [
+      "bubbles"
+     ],
+     "w": 3.6
+    },
+    {
+     "kind": "depth",
+     "to": 800,
+     "marks": [
+      {
+       "d": 200,
+       "t": "SUNLIGHT FADES"
+      },
+      {
+       "d": 800,
+       "t": "HIDING FROM OUR LI"
+      }
+     ],
+     "animal": "squid",
+     "label": "HIDING FROM OUR LIGHTS",
+     "cam": "pan-r",
+     "sfx": [
+      "click",
+      "ping"
+     ],
+     "w": 3.91
+    }
+   ]
+  },
+  {
+   "text": "Later, Widder and a colleague used the same trick in the Gulf of Mexico. A young giant squid, about three metres long, rose out of the dark and grabbed at the lure.",
+   "scene": [
+    {
+     "kind": "pin",
+     "title": "THE *GULF OF MEXICO*",
+     "region": [
+      -100,
+      15,
+      -75,
+      35
+     ],
+     "pins": [
+      {
+       "lon": -88.4,
+       "lat": 28.3,
+       "label": "THE LURE"
+      }
+     ],
+     "pulse": true,
+     "cam_push": true,
+     "chip": "2019",
+     "cam": "push",
+     "sfx": [
+      "ping"
+     ],
+     "w": 3.4
+    },
+    {
+     "kind": "depth",
+     "to": 750,
+     "marks": [
+      {
+       "d": 200,
+       "t": "SUNLIGHT FADES"
+      },
+      {
+       "d": 750,
+       "t": "A YOUNG GIANT"
+      }
+     ],
+     "animal": "squid",
+     "label": "A YOUNG GIANT",
+     "cam": "pan-l",
+     "sfx": [
+      "riser",
+      "thud"
+     ],
+     "w": 3.4
+    },
+    {
+     "kind": "scale",
+     "title": "ABOUT *3* METRES",
+     "items": [
+      {
+       "animal": "squid",
+       "m": 3,
+       "label": "YOUNG SQUID",
+       "hl": true
+      },
+      {
+       "animal": "diver",
+       "m": 1.8,
+       "label": "YOU"
+      }
+     ],
+     "cam": "pull",
+     "sfx": [
+      "whoosh"
+     ],
+     "w": 4.47
+    }
+   ]
+  },
+  {
+   "text": "It was the first giant squid ever filmed in American waters. The same trick had worked on opposite sides of the world.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "ship",
+     "cap": "FIRST IN AMERICAN WATERS",
+     "len": 0.45,
+     "y": 0.32,
+     "depth": 0.25,
+     "dir": -1,
+     "cam": "push",
+     "sfx": [
+      "thud"
+     ],
+     "w": 3.95
+    },
+    {
+     "kind": "pin",
+     "title": "OPPOSITE *SIDES* OF THE WORLD",
+     "region": [
+      -170,
+      -58,
+      180,
+      75
+     ],
+     "pins": [
+      {
+       "lon": 142.2,
+       "lat": 27.1,
+       "label": "JAPAN"
+      },
+      {
+       "lon": -88.4,
+       "lat": 28.3,
+       "label": "GULF OF MEXICO"
+      }
+     ],
+     "route": [
+      [
+       142.2,
+       27.1
+      ],
+      [
+       -150,
+       40
+      ],
+      [
+       -88.4,
+       28.3
+      ]
+     ],
+     "pulse": true,
+     "cam": "pull",
+     "sfx": [
+      "ping"
+     ],
+     "w": 5.0
+    }
+   ]
+  },
+  {
+   "text": "One giant squid even swam into a shallow harbour in Japan. A diver filmed it up close, then gently guided it back toward deeper water.",
+   "scene": [
+    {
+     "kind": "pin",
+     "title": "*TOYAMA BAY*, JAPAN",
+     "region": [
+      125,
+      25,
+      150,
+      45
+     ],
+     "pins": [
+      {
+       "lon": 137.2,
+       "lat": 36.8,
+       "label": "TOYAMA BAY"
+      }
+     ],
+     "pulse": true,
+     "cam_push": true,
+     "cam": "push",
+     "sfx": [
+      "ping"
+     ],
+     "w": 3.0
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "A DIVER, UP CLOSE",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.1,
+     "dir": 1,
+     "glow": true,
+     "cam": "pan-r",
+     "sfx": [
+      "bubbles"
+     ],
+     "w": 3.4
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "GUIDED BACK TO THE DEEP",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.3,
+     "dir": -1,
+     "glow": true,
+     "cam": "pull",
+     "sfx": [
+      "bubbles"
+     ],
+     "w": 3.24
+    }
+   ]
+  },
+  {
+   "text": "Genetic tests on giant squid from many oceans gave another surprise. They are all one single species.",
+   "scene": [
+    {
+     "kind": "cards",
+     "title": "GENETIC TESTS",
+     "cards": [
+      {
+       "animal": "diver",
+       "label": "Genetic"
+      },
+      {
+       "animal": "squid",
+       "label": "Tests"
+      }
+     ],
+     "hl": 0,
+     "cam": "push",
+     "sfx": [
+      "ping"
+     ],
+     "w": 3.6
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "ONE SINGLE SPECIES",
+     "len": 0.66,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": 1,
+     "label": "DNA MERGE",
+     "cam": "pull",
+     "sfx": [
+      "riser"
+     ],
+     "w": 4.18
+    }
+   ]
+  },
+  {
+   "text": "Squid caught thousands of kilometres apart turned out to be almost identical in their DNA, as if one huge population drifts through every ocean.",
+   "scene": [
+    {
+     "kind": "pin",
+     "title": "THOUSANDS OF *KM* APART",
+     "region": [
+      -170,
+      -58,
+      180,
+      75
+     ],
+     "pins": [
+      {
+       "lon": 140,
+       "lat": 36,
+       "label": "JAPAN"
+      },
+      {
+       "lon": -80,
+       "lat": 27,
+       "label": "FLORIDA"
+      },
+      {
+       "lon": -6,
+       "lat": 43,
+       "label": "SPAIN"
+      },
+      {
+       "lon": 174,
+       "lat": -37,
+       "label": "NEW ZEALAND"
+      },
+      {
+       "lon": 20,
+       "lat": -34,
+       "label": "SOUTH AFRICA"
+      }
+     ],
+     "dots": true,
+     "cam": "pan-l",
+     "sfx": [
+      "ping"
+     ],
+     "w": 3.6
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "ONE DRIFTING POPULATION",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.7,
+     "dir": -1,
+     "glow": true,
+     "school": true,
+     "cam": "push",
+     "sfx": [
+      "bubbles"
+     ],
+     "w": 4.35
+    }
+   ]
+  },
+  {
+   "text": "Its heavier cousin, the colossal squid, was filmed alive in the deep only much later. And that one was a baby, about thirty centimetres long.",
+   "scene": [
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "THE COLOSSAL SQUID",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.75,
+     "dir": 1,
+     "glow": true,
+     "cam": "pull",
+     "sfx": [
+      "whoosh"
+     ],
+     "w": 3.4
+    },
+    {
+     "kind": "depth",
+     "to": 600,
+     "marks": [
+      {
+       "d": 200,
+       "t": "SUNLIGHT FADES"
+      },
+      {
+       "d": 600,
+       "t": "FIRST FILMED, 2025"
+      }
+     ],
+     "animal": "squid",
+     "label": "FIRST FILMED, 2025",
+     "chip": "2025",
+     "cam": "push",
+     "sfx": [
+      "ping"
+     ],
+     "w": 3.0
+    },
+    {
+     "kind": "scale",
+     "title": "ABOUT *30* CM",
+     "items": [
+      {
+       "animal": "squid",
+       "m": 0.3,
+       "label": "BABY COLOSSAL",
+       "hl": true
+      },
+      {
+       "animal": "diver",
+       "m": 1.8,
+       "label": "YOU"
+      }
+     ],
+     "cam": "pan-r",
+     "sfx": [
+      "whoosh"
+     ],
+     "w": 3.24
+    }
+   ]
+  },
+  {
+   "text": "We still do not know how long a giant squid lives, how it finds a mate, or how many are out there.",
+   "scene": [
+    {
+     "kind": "cards",
+     "title": "STILL *UNKNOWN*",
+     "cards": [
+      {
+       "animal": "squid",
+       "label": "Lifespan"
+      },
+      {
+       "animal": "squid",
+       "label": "Mating"
+      },
+      {
+       "animal": "squid",
+       "label": "How many"
+      }
+     ],
+     "hl": 2,
+     "cam": "push",
+     "sfx": [
+      "whoosh"
+     ],
+     "w": 3.6
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "STILL UNKNOWN",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.8,
+     "dir": -1,
+     "glow": true,
+     "cam": "pull",
+     "sfx": [
+      "ping"
+     ],
+     "w": 3.88
+    }
+   ]
+  },
+  {
+   "text": "Most of what we know still comes from dead animals. Only a handful have ever been seen alive in the dark.",
+   "scene": [
+    {
+     "kind": "cards",
+     "title": "MOSTLY FROM THE DEAD",
+     "cards": [
+      {
+       "animal": "diver",
+       "label": "Mostly"
+      },
+      {
+       "animal": "squid",
+       "label": "From"
+      },
+      {
+       "animal": "ship",
+       "label": "The"
+      }
+     ],
+     "hl": 0,
+     "cam": "pan-r",
+     "sfx": [
+      "thud"
+     ],
+     "w": 3.72
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "ONLY A HANDFUL ALIVE",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.8,
+     "dir": 1,
+     "glow": true,
+     "cam": "push",
+     "sfx": [
+      "ping"
+     ],
+     "w": 5.0
+    }
+   ]
+  },
+  {
+   "text": "So here is what the deep has taught us. One. The monster was real, but it was never really a monster. Just shy.",
+   "scene": [
+    {
+     "kind": "cards",
+     "title": "WHAT THE *DEEP* TAUGHT US",
+     "cards": [
+      {
+       "animal": "squid",
+       "label": "It was shy"
+      },
+      {
+       "animal": "diver",
+       "label": "Our lights"
+      },
+      {
+       "animal": "sperm_whale",
+       "label": "It hid for centuries"
+      }
+     ],
+     "hl": 0,
+     "cam": "pull",
+     "sfx": [
+      "whoosh"
+     ],
+     "w": 3.555
+    },
+    {
+     "kind": "encounter",
+     "actors": [
+      "squid",
+      "ship"
+     ],
+     "action": "approach",
+     "depth": 0.3,
+     "glow": false,
+     "pill": "ONE: NEVER A MONSTER",
+     "cam": "push",
+     "sfx": [
+      "thud"
+     ],
+     "w": 3.555
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "JUST SHY",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": 1,
+     "glow": true,
+     "cam": "pan-l",
+     "sfx": [
+      "bubbles"
+     ],
+     "w": 5.0
+    }
+   ]
+  },
+  {
+   "text": "Two. Our own bright lights were the reason we could not find it for so long.",
+   "scene": [
+    {
+     "kind": "depth",
+     "to": 800,
+     "marks": [
+      {
+       "d": 200,
+       "t": "SUNLIGHT FADES"
+      },
+      {
+       "d": 800,
+       "t": "TWO: OUR OWN LIGHT"
+      }
+     ],
+     "animal": "squid",
+     "label": "TWO: OUR OWN LIGHTS",
+     "cam": "push",
+     "sfx": [
+      "whoosh"
+     ],
+     "w": 3.6
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "WHITE VS RED",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.6,
+     "dir": -1,
+     "glow": true,
+     "cam": "pull",
+     "sfx": [
+      "ping"
+     ],
+     "w": 3.95
+    }
+   ]
+  },
+  {
+   "text": "Three. The ocean is so big and so dark that a thirteen metre animal could hide from us for centuries.",
+   "scene": [
+    {
+     "kind": "pin",
+     "title": "THREE: THE *OCEAN* IS HUGE",
+     "region": [
+      -170,
+      -58,
+      180,
+      75
+     ],
+     "pins": [],
+     "cam": "pan-r",
+     "sfx": [
+      "riser"
+     ],
+     "w": 3.0
+    },
+    {
+     "kind": "big",
+     "big": 13,
+     "prefix": "",
+     "suffix": " M",
+     "caption": "HID FOR *CENTURIES*",
+     "animal": "squid",
+     "depth": 0.7,
+     "cam": "push",
+     "sfx": [
+      "impact"
+     ],
+     "w": 2.5
+    },
+    {
+     "kind": "ocean",
+     "animal": "squid",
+     "cap": "HIDDEN FOR CENTURIES",
+     "len": 0.62,
+     "y": 0.5,
+     "depth": 0.8,
+     "dir": 1,
+     "glow": true,
+     "cam": "pan-r",
+     "sfx": [
+      "bubbles"
+     ],
+     "w": 2.98
+    }
+   ]
+  },
+  {
+   "text": "And if something that big stayed hidden that long, what else is still down there, waiting for the right light?",
+   "scene": [
+    {
+     "kind": "depth",
+     "to": 900,
+     "marks": [
+      {
+       "d": 200,
+       "t": "SUNLIGHT FADES"
+      },
+      {
+       "d": 900,
+       "t": "WHAT ELSE IS DOWN "
+      }
+     ],
+     "animal": "squid",
+     "label": "WHAT ELSE IS DOWN THERE",
+     "cam": "push",
+     "sfx": [
+      "riser"
+     ],
+     "w": 3.4
+    },
+    {
+     "kind": "ocean",
+     "animal": "fish",
+     "cap": "WAITING FOR THE RIGHT LIGHT",
+     "len": 0.2,
+     "y": 0.5,
+     "depth": 0.8,
+     "dir": -1,
+     "glow": true,
+     "school": true,
+     "cam": "pull",
+     "sfx": [
+      "ping"
+     ],
+     "w": 3.61
+    }
+   ]
+  },
+  {
+   "text": "Subscribe to Abyss Archive, and we will keep looking.",
+   "scene": [
+    {
+     "kind": "depth",
+     "to": 900,
+     "marks": [
+      {
+       "d": 200,
+       "t": "SUNLIGHT FADES"
+      },
+      {
+       "d": 900,
+       "t": "ABYSS ARCHIVE"
+      }
+     ],
+     "animal": "squid",
+     "label": "ABYSS ARCHIVE",
+     "cam": "pan-l",
+     "sfx": [
+      "ping",
+      "thud"
+     ],
+     "w": 4.47
+    }
+   ]
+  }
+ ]
+}

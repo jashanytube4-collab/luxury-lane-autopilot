@@ -110,9 +110,52 @@ def scene_for(shot, without=()):
     return sc
 
 
-def convert(plan, timing=None, files=None, root=ROOT, fit=None, length=None, without=()):
+def cam_word(cam):
+    """flat engine camera move from the plan's free-text `cam` line (first matching word wins in this order)."""
+    c = str(cam or "").lower()
+    for word, rx in (("fly", r"\bfly"), ("pan-l", r"pan-l|pan left"), ("pan-r", r"pan-r|pan right"), ("pull", r"pull|zoom out|zoom-out"),
+                     ("push", r"push|zoom in|follow|drop")):
+        if re.search(rx, c):
+            return word
+    return "push"
+
+
+def flat_scene(shot, without=(), supported=None):
+    """A flat-engine scene for one plan shot: the plan scene when its kind/variant is built (and not in `without`), else the
+    shot's fallback. Adds cam (push/pull/pan-l/pan-r/fly), sfx names and, for the new animation kinds, the label as a pill."""
+    sc = dict(shot["scene"])
+    sc.setdefault("kind", shot["kind"])
+    fell = sc["kind"] in without or (supported is not None and not supported(sc))
+    if fell:
+        sc = dict(shot.get("fallback") or {"kind": "ocean", "animal": "squid", "cap": str(sc.get("label", ""))})
+    elif sc["kind"] in FLAT_NEW and sc.get("label"):
+        sc["pill"] = sc.pop("label")
+    sc.pop("types", None)
+    if shot.get("chip"):
+        sc["chip"] = str(shot["chip"])
+    sc["cam"] = cam_word(shot.get("cam"))
+    sc["sfx"] = [x.strip() for x in str(shot.get("sfx", "")).split("+") if x.strip()]
+    return sc, fell
+
+
+FLAT_NEW = ("stage", "encounter", "anatomy", "cam_drop", "glow", "split", "timeline")
+
+
+def plan_engine(plan, root=ROOT):
+    f = Path(root) / "factory" / "profiles" / f"{plan.get('channel', '')}.json"
+    try:
+        return json.loads(f.read_text(encoding="utf-8")).get("engine", "maps")
+    except (OSError, ValueError):
+        return "maps"
+
+
+def convert(plan, timing=None, files=None, root=ROOT, fit=None, length=None, without=(), fallbacks=None):
     files = files or {}
     beats, missing, cadence = [], [], []
+    flat = plan_engine(plan, root) == "flat"
+    supported = None
+    if flat:
+        from .flat_kinds import supported
     for b, secs in zip(plan["beats"], beat_seconds(plan, timing)):
         ws = weights(b["shots"], secs)
         scenes = []
@@ -133,6 +176,10 @@ def convert(plan, timing=None, files=None, root=ROOT, fit=None, length=None, wit
                     start = max(0.0, min(start, length(str(Path(root) / path)) - w - 0.15))
                 sc = {"clip": str(Path(root) / path) if path else "", "start": round(start, 2), "label": label,
                       "credit": "Storyblocks", "cut_sfx": cut or ["whoosh"]}
+            elif flat:
+                sc, fell = flat_scene(s, without, supported)
+                if fell and fallbacks is not None:
+                    fallbacks.append(s["id"])
             else:
                 sc = scene_for(s, without)
                 sc["camera_from"] = dict(s["cam_from"]) if s.get("cam_from") else camera_from(sc["view"], s.get("cam", ""), bool(sc.get("panel") or sc.get("grid") or sc.get("chart")), fit)
@@ -152,7 +199,8 @@ def main(argv):
     timing = json.loads(Path(opt["--timing"]).read_text(encoding="utf-8")) if "--timing" in opt else None
     from .core import probe
     without = tuple(k for k in opt.get("--without", "").split(",") if k)
-    beats, missing, cadence = convert(plan, timing, stock_files(opt.get("--request")), length=lambda f: probe(f)[2], without=without)
+    fb = []
+    beats, missing, cadence = convert(plan, timing, stock_files(opt.get("--request")), length=lambda f: probe(f)[2], without=without, fallbacks=fb)
     n = int(opt.get("--beats", 0)) or len(beats)
     ids = {s["id"] for b in plan["beats"][:n] for s in b["shots"]}
     missing = [m for m in missing if m[0] in ids]
@@ -160,6 +208,10 @@ def main(argv):
     needs = sorted({k for b in beats[:n] for sc in b["scene"] for k in ENGINE_KINDS if sc.get(k)})
     print(f"{plan['channel']}/{plan['slug']}: {n} beats, {len(ids)} shots, footage missing {len(missing)}, outside 3-5.5 s {len(cadence)}, "
           f"engine kinds used: {', '.join(needs) or 'none'}" + (f" (fallbacks applied for {', '.join(without)})" if without else ""))
+    ids_n = [s["id"] for b in plan["beats"][:n] for s in b["shots"]]
+    fb = [i for i in fb if i in ids_n]
+    if fb:
+        print(f"  FALLBACK (engine kind/variant not built) {len(fb)}: {' '.join(fb)}")
     for sid, what in missing:
         print(f"  MISSING {sid}: {what}")
     for sid, secs in cadence:

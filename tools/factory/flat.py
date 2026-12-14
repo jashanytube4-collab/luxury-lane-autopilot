@@ -557,15 +557,57 @@ def s_pin(sc, ctx):
     region = sc.get("region", [-170, -58, 180, 84])
     lay, P = land(region)
     pins = sc["pins"]
+    gap = .6 if len(pins) < 4 else .35
     for k in range(len(pins)):
-        ctx.events.append((.5 + k * .6, "ping"))
+        ctx.events.append((.5 + k * gap, "ping"))
+    route = [P(lon, lat) for lon, lat in sc.get("route", [])]
+    seg = [math.hypot(route[i + 1][0] - route[i][0], route[i + 1][1] - route[i][1]) for i in range(len(route) - 1)]
+    mover = sprite("sailship", 110) if sc.get("mover") and route else None
+
+    def along(f):
+        L, tot = sum(seg) * f, 0
+        for i, s_ in enumerate(seg):
+            if tot + s_ >= L:
+                u = (L - tot) / (s_ or 1)
+                return route[i][0] + (route[i + 1][0] - route[i][0]) * u, route[i][1] + (route[i + 1][1] - route[i][1]) * u
+            tot += s_
+        return route[-1]
+
+    def dotted(dd, a, b, frac, col, arc=0.0):
+        """dotted line a -> b drawn up to frac; arc > 0 bows it upward (quadratic) so long links never run over each other."""
+        L = math.hypot(b[0] - a[0], b[1] - a[1])
+        cx, cy = (a[0] + b[0]) / 2, (a[1] + b[1]) / 2 - arc * L
+        n = int(L * (1 + arc) * frac / 22)
+        for j in range(n):
+            u = j * 22 / max(L * (1 + arc), 1)
+            x = (1 - u) ** 2 * a[0] + 2 * u * (1 - u) * cx + u * u * b[0]
+            y = (1 - u) ** 2 * a[1] + 2 * u * (1 - u) * cy + u * u * b[1]
+            dd.ellipse((x - 4, y - 4, x + 4, y + 4), fill=col)
 
     def frame(t, im):
         im.paste(lay, (0, 0), lay)
         if sc.get("title"):
             title(im, ctx, sc["title"], t)
+        dd = ImageDraw.Draw(im, "RGBA")
+        if sc.get("dots"):
+            for k in range(1, len(pins)):
+                f = prog(t, .5 + k * gap - gap * .9, .5 + k * gap)
+                if f > 0:
+                    dotted(dd, P(pins[k - 1]["lon"], pins[k - 1]["lat"]), P(pins[k]["lon"], pins[k]["lat"]), f, ctx.acc + (230,), .18 + .06 * (k % 2))
+        if route:
+            f = ease(prog(t, .2, max(ctx.d * .8, .8)))
+            L, tot = sum(seg) * f, 0
+            for i, s_ in enumerate(seg):
+                if tot >= L:
+                    break
+                dotted(dd, route[i], route[i + 1], min(1, (L - tot) / (s_ or 1)), ctx.acc + (230,))
+                tot += s_
+            if mover:
+                mx, my = along(f)
+                sp_, mm = mover
+                blit(im, sp_, mx - sp_.width / 2, my - mm["wl"] + math.sin(t * 2) * 2)
         for k, p in enumerate(pins):
-            t0 = .5 + k * .6
+            t0 = .5 + k * gap
             a = ease(prog(t, t0, t0 + .4))
             x, y = P(p["lon"], p["lat"])
             ph = (t - t0) % 1.6 / 1.6
@@ -681,6 +723,12 @@ def render_scene(sc, prof, idx, chap, d, out: Path, nframes, trans=None):
     depth, seed, frame = SCENES[sc["kind"]](sc, ctx)
     z0, z1 = (1.0, 1.06) if idx % 2 == 0 else (1.06, 1.0)
     side = 1 if idx % 3 else -1
+    cam = sc.get("cam")
+    if cam in CAMS:                                           # plan camera move for the whole shot (Fable plan v2)
+        z0, z1, side = CAMS[cam]
+    for k, nm in enumerate(sc.get("sfx", [])[:2]):
+        ctx.events.append((.02 if k == 0 else max(.4, d * .45), SFX_MAP.get(nm, "ping")))
+    lead = .8 if idx == 0 and sc["kind"] in OLD_KINDS else .5 if cam in CAMS and sc["kind"] in ("ocean", "big", "cards", "scale") else 0
     toff = float(sc.get("_t0", 0))                            # close-up variant continues the wide shot's animation
     foc = sc.get("_focus")
     if foc:
@@ -693,11 +741,11 @@ def render_scene(sc, prof, idx, chap, d, out: Path, nframes, trans=None):
         for i in range(nframes):
             t = i / FPS
             im = backdrop(t, depth, seed)
-            frame(t + toff + (.8 if idx == 0 else 0), im)     # video opens on a full picture, not an empty fade-in frame
+            frame(t + toff + lead, im)                        # video opens on a full picture, not an empty fade-in frame
             e = ease(t / max(d, .1))
             zz = z0 + (z1 - z0) * e
             cw_, ch_ = W / zz, H / zz
-            px = (W - cw_) * (.5 + .1 * side * (e - .5))
+            px = (W - cw_) * (.5 + (.1 if abs(side) < 2 else 1.0) * (side / max(abs(side), 1)) * (e - .5))
             py = (H - ch_) * .5
             if foc:
                 px = min(max(foc[0] * W - cw_ / 2, 0), W - cw_)
@@ -705,6 +753,8 @@ def render_scene(sc, prof, idx, chap, d, out: Path, nframes, trans=None):
             fr = im.convert("RGB").resize((W, H), Image.BILINEAR, box=(px, py, px + cw_, py + ch_))
             if foc:
                 overlay(fr, ctx, sc.get("_ovl") or {})
+            if sc.get("pill") or sc.get("chip"):
+                pill(fr, ctx, sc.get("pill", ""), sc.get("chip", ""), t)
             try:
                 p.stdin.write(fr.tobytes())
             except OSError:
@@ -721,6 +771,31 @@ def render_scene(sc, prof, idx, chap, d, out: Path, nframes, trans=None):
         if p.poll() is None:
             p.kill()
     return ctx.events
+
+
+OLD_KINDS = ("ocean", "depth", "scale", "bars", "pin", "cards", "big", "text")
+# z0, z1, side: side +-2 = full lateral slide (pans), +-1 = the old small drift
+CAMS = {"push": (1.0, 1.10, 1), "pull": (1.10, 1.0, -1), "fly": (1.0, 1.14, 0), "pan-l": (1.07, 1.07, -2), "pan-r": (1.07, 1.07, 2)}
+SFX_MAP = {"riser": "whoosh", "whoosh": "whoosh", "thud": "impact", "impact": "impact", "ping": "ping", "bubbles": "bubbles",
+           "splash": "splash", "creak": "creak", "wave": "wave", "scratch": "scratch", "drip": "bubbles", "hum": "bubbles", "alarm": "bubbles",
+           "rope": "creak", "tear": "scratch", "chop": "impact", "shot": "impact", "click": "ping", "page": "scratch", "flash": "ping",
+           "sonar": "ping"}
+
+
+def pill(im, ctx, text, chip, t):
+    """Plan label (<= 4 words) as a small dark pill top-left with a gold edge; year/role chip under it. Drawn after the camera."""
+    a = ease(prog(t, 0, .25))
+    d = ImageDraw.Draw(im, "RGBA")
+    y = 58
+    if text:
+        wd = tw(text, 32, 3) + 44
+        d.rounded_rectangle((60, y, 60 + wd, y + 56), 28, fill=(6, 14, 20, int(200 * a)), outline=ctx.acc + (int(255 * a),), width=2)
+        T(im, text, 82, y + 28, 32, INK, a, "l", MONT, 3)
+        y += 70
+    if chip:
+        wd = tw(str(chip), 26, 3) + 34
+        d.rounded_rectangle((60, y, 60 + wd, y + 42), 21, fill=ctx.acc + (int(230 * a),))
+        T(im, str(chip), 77, y + 21, 26, (20, 16, 10), a, "l", MONT, 3)
 
 
 def auto_scene(b):
@@ -872,4 +947,31 @@ def sfx_bank(sr):
         tb = np.arange(ln) / sr
         if i0 + ln <= m:
             b[i0:i0 + ln] += np.sin(2 * np.pi * (420 + 2600 * tb + rng.uniform(0, 300)) * tb) * np.exp(-tb * 45) * .12
-    return {"ping": ping, "bubbles": b}
+    def nz(n_, k=1.0):
+        return rng.standard_normal(n_).astype(np.float32) * k
+
+    def lp(x, a):
+        y, s_ = np.empty_like(x), 0.0
+        for i in range(len(x)):
+            s_ += a * (x[i] - s_); y[i] = s_
+        return y
+    n2 = int(1.1 * sr)
+    t3 = np.arange(n2) / sr
+    splash = lp(nz(n2), .35) * (np.exp(-t3 * 6) * np.minimum(1, t3 * 60))      # water splash: filtered noise burst
+    splash = (.5 * splash / (np.abs(splash).max() + 1e-6)).astype(np.float32)
+    n3 = int(1.2 * sr)
+    t4 = np.arange(n3) / sr
+    creak = np.sin(2 * np.pi * (110 + 30 * np.sin(2 * np.pi * 3 * t4)) * t4) * (np.sign(np.sin(2 * np.pi * 23 * t4)) * .5 + .5)
+    creak = lp(creak.astype(np.float32), .2) * np.sin(np.pi * t4 / 1.2) ** 2              # wooden hull creak
+    creak = (.35 * creak / (np.abs(creak).max() + 1e-6)).astype(np.float32)
+    n4 = int(1.6 * sr)
+    t5 = np.arange(n4) / sr
+    wave = lp(nz(n4), .08) * np.sin(np.pi * t5 / 1.6) ** 2                                  # soft wave wash
+    wave = (.4 * wave / (np.abs(wave).max() + 1e-6)).astype(np.float32)
+    n5 = int(.5 * sr)
+    sc_ = nz(n5) * (np.abs(np.sin(2 * np.pi * 9 * np.arange(n5) / sr)) ** 6)
+    scratch = (.18 * sc_ / (np.abs(sc_).max() + 1e-6)).astype(np.float32)                    # quill / paper scratch
+    return {"ping": ping, "bubbles": b, "splash": splash, "creak": creak, "wave": wave, "scratch": scratch}
+
+
+from . import flat_kinds  # noqa: E402,F401  (registers stage / encounter / anatomy / cam_drop)

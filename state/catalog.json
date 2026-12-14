@@ -19306,7 +19306,7 @@
  "ruler of umm al quwain accepts condolences from hamdan bin mohammed": {
   "exp": "E8-question",
   "fails": 1,
-  "last_short": "2026-11-28",
+  "last_short": "2026-12-17",
   "long": "2026-10-28",
   "montage_exhausted": true,
   "montage_used": 22,
@@ -19352,8 +19352,25 @@
    ]
   ],
   "remix_reset": "2026-11-24",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    33.498,
+    40.75
+   ],
+   [
+    44.88,
+    48.012
+   ],
+   [
+    51.209,
+    53.864
+   ],
+   [
+    77.292,
+    79.665
+   ]
+  ],
   "video_len": 120
  },
  "rulers of ajman fujairah and ras al khaimah offer condolences to sheikh hamdan on mansour bin ahmed": {

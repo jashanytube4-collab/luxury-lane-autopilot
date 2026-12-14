@@ -891,7 +891,8 @@
   "video_len": 155
  },
  "dubai crown prince reviews preparations for emirates mars mission": {
-  "last_short": "2026-11-22",
+  "last_short": "2026-12-17",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 15,
   "recut": true,
@@ -932,8 +933,29 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    4.22,
+    6.15
+   ],
+   [
+    10.139999999999999,
+    12.91
+   ],
+   [
+    20.660000000000004,
+    22.59
+   ],
+   [
+    31.820000000000004,
+    36.22
+   ],
+   [
+    60.3,
+    64.69999999999999
+   ]
+  ],
   "video_len": 78
  },
  "dubai crown prince visits dubai municipality": {
@@ -1997,9 +2019,10 @@
   "video_len": 494
  },
  "hamdan bin mohammed announces conclusion of phase one of dubai 10x": {
-  "fails": 1,
+  "fails": 2,
   "last_short": "2026-11-21",
   "long": "2026-10-31",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 3,
   "recycled": "2026-12-13",
@@ -2017,6 +2040,7 @@
     7.04
    ]
   ],
+  "video_exhausted": true,
   "video_len": 54
  },
  "hamdan bin mohammed approves aed1 billion in economic incentives during dubai executive council meeting": {
@@ -2533,10 +2557,12 @@
  "hamdan bin mohammed attends ai everything conference": {
   "long": "2026-10-31",
   "montage_exhausted": true,
+  "photo_exhausted": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-11-20",
+  "video_exhausted": true,
   "video_len": 158
  },
  "hamdan bin mohammed attends al amri wedding": {
@@ -7215,6 +7241,7 @@
   "last_short": "2026-10-11",
   "long": "2026-10-30",
   "montage_exhausted": true,
+  "no_hamdan": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -7222,9 +7249,11 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 40
  },
  "hamdan bin mohammed meets first batch of female cadets graduating from dubai police academy": {
+  "fails": 1,
   "last_short": "2026-11-25",
   "long": "2026-10-31",
   "montage_exhausted": true,
@@ -10581,10 +10610,12 @@
  "hamdan bin mohammed reviews preparations and protocols at dubai airport": {
   "long": "2026-10-31",
   "montage_exhausted": true,
+  "photo_exhausted": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-11-20",
+  "video_exhausted": true,
   "video_len": 301
  },
  "hamdan bin mohammed reviews progress of a housing project for citizens in al khawaneej 2": {},
@@ -10791,6 +10822,7 @@
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 3,
+  "photo_exhausted": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [
@@ -10806,6 +10838,7 @@
     46.160000000000004
    ]
   ],
+  "video_exhausted": true,
   "video_len": 54
  },
  "hamdan bin mohammed senior officials partake in car free day initiative": {},
@@ -15583,7 +15616,10 @@
  },
  "ig:faz3:17891286067659937": {
   "long": "2026-10-31",
-  "recycled": "2026-12-13"
+  "no_hamdan": true,
+  "recycled": "2026-12-13",
+  "video_exhausted": true,
+  "video_len": 56
  },
  "ig:faz3:17892440248057164": {
   "no_hamdan": true,

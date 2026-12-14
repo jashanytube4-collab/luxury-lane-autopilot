@@ -6103,7 +6103,7 @@
   "video_len": 316
  },
  "hamdan bin mohammed inaugurates the world s largest solar powered data centre": {
-  "last_short": "2026-11-22",
+  "last_short": "2026-12-16",
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 15,
@@ -6137,8 +6137,33 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    16.453,
+    18.247
+   ],
+   [
+    25.322,
+    28.883
+   ],
+   [
+    33.954,
+    35.673
+   ],
+   [
+    40.397,
+    42.156
+   ],
+   [
+    48.675,
+    52.882
+   ],
+   [
+    55.796,
+    59.001
+   ]
+  ],
   "video_len": 61
  },
  "hamdan bin mohammed inaugurates zabeel healthcare center": {

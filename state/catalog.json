@@ -2203,7 +2203,7 @@
   "video_exhausted": true
  },
  "hamdan bin mohammed approves mbz sat for launch": {
-  "last_short": "2026-11-22",
+  "last_short": "2026-12-15",
   "long": "2026-10-11",
   "montage_exhausted": true,
   "montage_used": 16,
@@ -2237,8 +2237,33 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    23.38666666666667,
+    25.33
+   ],
+   [
+    29.020000000000003,
+    30.63
+   ],
+   [
+    39.32,
+    41.263333333333335
+   ],
+   [
+    43.88666666666666,
+    45.66333333333334
+   ],
+   [
+    46.053333333333335,
+    47.86333333333334
+   ],
+   [
+    50.62,
+    53.730000000000004
+   ]
+  ],
   "video_len": 57
  },
  "hamdan bin mohammed approves new ai initiatives to fast track dubai s digital transformation": {
@@ -2271,8 +2296,10 @@
   "fails": 1,
   "last_short": "2026-11-20",
   "long": "2026-10-11",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 3,
+  "photo_exhausted": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [
@@ -2288,6 +2315,7 @@
     28.1082
    ]
   ],
+  "video_exhausted": true,
   "video_len": 43
  },
  "hamdan bin mohammed approves package of strategic initiatives aimed at strengthening the family s role as the foundation of society": {
@@ -3408,6 +3436,7 @@
   "long": "2026-10-28",
   "montage_exhausted": true,
   "montage_used": 4,
+  "photo_exhausted": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [
@@ -3421,6 +3450,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
+  "video_exhausted": true,
   "video_len": 62
  },
  "hamdan bin mohammed attends graduation ceremony for ministry of defence personnel completing the future leaders and young leaders empowerment programmes": {
@@ -5845,6 +5875,7 @@
   "video_len": 105
  },
  "hamdan bin mohammed inaugurates dubai ai campus cluster at the difc innovation hub": {
+  "fails": 1,
   "last_short": "2026-11-21",
   "long": "2026-10-30",
   "montage_exhausted": true,
@@ -13125,6 +13156,7 @@
   "remix_reset": "2026-11-24",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 86
  },
  "hamdan bin mohammed visits the national guard headquarters in abu dhabi": {
@@ -16342,10 +16374,12 @@
  },
  "official film 59Q9L_U9ALA saving coral reefs in dubai": {
   "montage_exhausted": true,
+  "no_hamdan": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 239
  },
  "official film 5fI4mIRmpWY uae deputy pm meets captain smit machchhar in hospital follo": {
@@ -18196,8 +18230,10 @@
  },
  "official film wWHRkFaH7UI hamdan bin mohammed visits uae ministry of defence, reviews": {
   "last_short": "2026-12-02",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 3,
+  "no_hamdan": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [
@@ -18213,6 +18249,7 @@
     69.0
    ]
   ],
+  "video_exhausted": true,
   "video_len": 71
  },
  "official film wb-B3LWNXxE \" \"": {
@@ -18435,8 +18472,10 @@
  },
  "official film yeorow1zzyk \" 2024\"": {
   "last_short": "2026-12-09",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 13,
+  "no_hamdan": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [
@@ -18476,6 +18515,7 @@
     48.74666666666667
    ]
   ],
+  "video_exhausted": true,
   "video_len": 53
  },
  "official film yqpEb67KObI watch: dubai crown prince sheikh hamdan arrives in delhi | i": {

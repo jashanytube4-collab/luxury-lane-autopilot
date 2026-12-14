@@ -37,3 +37,47 @@ def test_moment_repeat_title_gets_new_line():
     recent = ["Prince Hamdan approves Dubai Marine Transport Master Plan 2030 👑"]
     t = moment_title("", recent, random.Random(11))
     assert not _similar(t, recent[0])
+
+
+def test_recent_titles_include_day_files(tmp_path):
+    """A title saved only in a day file (cursor update lost when a run was killed) still blocks a repeat."""
+    import json
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    from lane.pipeline import Runner
+    from lane.state import State
+    st = State(tmp_path)
+    st.cursors["recent_titles"] = ["Old title one"]
+    day = datetime.now(ZoneInfo("Asia/Dubai")).date().isoformat()
+    (tmp_path / "days").mkdir(exist_ok=True)
+    (tmp_path / "days" / f"{day}.json").write_text(json.dumps({"slots": [
+        {"type": "short", "video_id": "x1", "title": "Some people light up a room. He lights up a nation."},
+        {"type": "short", "title": "not uploaded yet"},
+        {"type": "long", "video_id": "x2", "title": "a long"}]}))
+    p = Runner.__new__(Runner)
+    p.state = st
+    t = p._recent_titles()
+    assert t[0] == "Old title one" and "Some people light up a room. He lights up a nation." in t
+    assert "not uploaded yet" not in t and "a long" not in t
+
+
+def test_toon_used_healed_from_day_files(tmp_path):
+    """A toon story uploaded by a run that died before saving cursors is still counted as used (Dec 13 doubles)."""
+    import json
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    from lane.pipeline import Runner
+    from lane.state import State
+    st = State(tmp_path)
+    st.cursors["toon_used"] = {"name": "2026-01-01"}
+    day = datetime.now(ZoneInfo("Asia/Dubai")).date().isoformat()
+    (tmp_path / "days").mkdir(exist_ok=True)
+    (tmp_path / "days" / f"{day}.json").write_text(json.dumps({"slots": [
+        {"type": "short", "kind": "toon", "video_id": "v1", "toon_id": "name"},
+        {"type": "short", "kind": "toon", "video_id": "v2", "toon_id": "sandhurst"},
+        {"type": "short", "kind": "toon", "toon_id": "open_slot"}]}))
+    p = Runner.__new__(Runner)
+    p.state = st
+    p._heal_toon_used()
+    used = st.cursors["toon_used"]
+    assert used["name"] == day and used["sandhurst"] == day and "open_slot" not in used

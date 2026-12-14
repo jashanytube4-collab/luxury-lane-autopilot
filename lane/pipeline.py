@@ -582,7 +582,37 @@ class Runner:
 
     # ---- Shorts -----------------------------------------------------------------------------------------
     def _recent_titles(self) -> list[str]:
-        return self.state.cursors.get("recent_titles", [])[-300:]
+        """Cursor titles + every Short title already in the day files (5 days back .. 7 ahead). A run killed after
+        upload loses its cursor update but keeps the day file, so the day files are the safer memory
+        (2026-12-16 had the same fan line twice: one of the two was missing from recent_titles)."""
+        titles = list(self.state.cursors.get("recent_titles", [])[-300:])
+        seen = set(titles)
+        try:
+            base = datetime.now(ZoneInfo("Asia/Dubai")).date()
+            for off in range(-5, 8):
+                plan = self.state.load_day((base + timedelta(days=off)).isoformat()) or {}
+                for s in plan.get("slots") or []:
+                    t = s.get("title")
+                    if s.get("type") == "short" and s.get("video_id") and t and t not in seen:
+                        titles.append(t)
+                        seen.add(t)
+        except Exception as e:  # noqa: BLE001 - the guard must never stop a run
+            log.info("day-file titles not read: %s", str(e)[:120])
+        return titles
+
+    def _heal_toon_used(self) -> None:
+        """toon ids saved in day files (2 weeks back .. 7 ahead) count as used, also when a killed run lost its cursor."""
+        used = self.state.cursors.setdefault("toon_used", {})
+        try:
+            base = datetime.now(ZoneInfo("Asia/Dubai")).date()
+            for off in range(-14, 8):
+                d = (base + timedelta(days=off)).isoformat()
+                for s in (self.state.load_day(d) or {}).get("slots") or []:
+                    tid = s.get("toon_id")
+                    if tid and s.get("video_id") and used.get(tid, "") < d:
+                        used[tid] = d
+        except Exception as e:  # noqa: BLE001
+            log.info("toon_used not healed: %s", str(e)[:120])
 
     def _fresh_title(self, p: dict, tries: int = 3) -> str:
         """A made Short whose title repeats a recent one keeps its video and gets a new, non-repeating title
@@ -699,6 +729,7 @@ class Runner:
             t0 = time.time()
             try:
                 if key == TOON:
+                    self._heal_toon_used()
                     item = self.studio.make_toon(self.events, self.usage, self.state.cursors, self._recent_titles(),
                                                  seed, day.isoformat())
                 elif key in (MONTAGE, REMIX):
@@ -733,6 +764,14 @@ class Runner:
                 # Transport Master Plan 2030', 13:51 + 16:15): give it a fresh fan line, never drop the render
                 p["title"] = moment_title("", self._recent_titles(), random.Random(seed + 11))
                 log.info("moment Short title repeated a recent one -> new title: %s", p["title"])
+            elif key == TOON and any(_similar(p["title"], t) for t in self._recent_titles()[-120:]):
+                # same animated story again (Dec 13-14: 6 bio toons went out twice after killed runs lost the
+                # cursor): a new title would only hide a duplicate video, so drop it and mark the story used
+                self.report.note(f"Skipped an animated Short already told: {p['title']}")
+                if item.get("toon_id") and not self.args.dry_run:
+                    self.state.cursors.setdefault("toon_used", {})[item["toon_id"]] = day.isoformat()
+                shutil.rmtree(item["work"], ignore_errors=True)
+                continue
             elif not moment and any(_similar(p["title"], t) for t in self._recent_titles()[-120:]):
                 fresh = self._fresh_title(p)
                 if not fresh:
@@ -799,6 +838,8 @@ class Runner:
             slot.update(status="scheduled", video_id=vid, title=p["title"], event=key if key not in (MONTAGE, REMIX, TOON) else "montage",
                         kind=("toon" if key == TOON else "narrated" if not moment else "remix" if key == REMIX else "montage" if key == MONTAGE else "moment"),
                         voiced=bool(not moment or item.get("voiced")))
+            if key == TOON and item.get("toon_id"):
+                slot["toon_id"] = item["toon_id"]     # day files remember the story even if the cursor save is lost
             try:                    # per-video length + experiment tags, so experiments can be read per Short
                 from pathlib import Path as _Path
                 from .media import probe as _probe

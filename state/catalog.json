@@ -1875,6 +1875,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 85
  },
  "hamdan bin mohammed and maktoum bin mohammed witness mohammed bin rashid bin mohammed bin rashid s graduation from the royal military academy sandhurst": {
@@ -3849,7 +3850,7 @@
   "video_len": 249
  },
  "hamdan bin mohammed attends iftar banquet with autistic children and their families": {
-  "last_short": "2026-11-22",
+  "last_short": "2026-12-16",
   "long": "2026-11-02",
   "montage_exhausted": true,
   "montage_used": 13,
@@ -3883,8 +3884,33 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    0.201,
+    3.321
+   ],
+   [
+    12.423,
+    14.367
+   ],
+   [
+    21.11,
+    23.691
+   ],
+   [
+    26.185,
+    29.762
+   ],
+   [
+    33.84,
+    38.192
+   ],
+   [
+    43.187,
+    44.913
+   ]
+  ],
   "video_len": 48
  },
  "hamdan bin mohammed attends joint military exercise desert flag 10": {
@@ -4197,6 +4223,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 99
  },
  "hamdan bin mohammed attends the graduation of the first batch of the dubai future experts program": {
@@ -6934,6 +6961,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 56
  },
  "hamdan bin mohammed launches uae ai robotics award for good": {
@@ -13319,6 +13347,7 @@
   "remix_reset": "2026-11-24",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 75
  },
  "hamdan bin mohammed visits umex and simtex 2022 exhibition in abu dhabi": {},
@@ -17400,6 +17429,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 243
  },
  "official film RzBCeUMVYks sheikh hamdan bin mohammed bin rashid al maktoum, crown prin": {
@@ -17763,6 +17793,7 @@
  },
  "official film dfX6B6H5P1o dubai crown prince takes twins on beautiful bike ride throug": {
   "recycled": "2026-12-13",
+  "video_exhausted": true,
   "video_len": 193
  },
  "official film dkIioqe_vHs \" \"": {

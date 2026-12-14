@@ -59,6 +59,13 @@ def run(vid: str, thumbs: list[Path], dry: bool = False) -> str:
             page.screenshot(path=str(SHOTS / f"abthumb_{vid}_after.png"))
             body = page.locator("body").inner_text()
             ok = "Running" in body               # the Thumbnail box shows the A/B split + 'Running...' (seen 2026-12-14)
+            if not ok:                           # scheduled (not yet public) videos: the report says the test waits
+                page.get_by_text("A/B Testing").first.click()
+                page.wait_for_timeout(5000)
+                body = page.locator("body").inner_text()
+                page.screenshot(path=str(SHOTS / f"abthumb_{vid}_report.png"))
+                if "started yet" in body or "will start once" in body:
+                    return f"test set, starts when the video goes public (check {SHOTS / f'abthumb_{vid}_report.png'})"
             return ("test set" if ok else "saved, but no running-test text found") + \
                 f" (check {SHOTS / f'abthumb_{vid}_after.png'})"
         finally:

@@ -62,3 +62,23 @@ def test_continuation_and_distant_views_are_not_alike():
     assert not [f for f in faults if f[0] == "ALIKE"]
     assert plan_variety.views_close(V, dict(V, span=1.2)) is False
     assert plan_variety.views_close(V, dict(V, lat=26.9)) is True
+
+
+def test_explicit_types_and_kind_fallback():
+    """Flat-engine plans: scenes carry `types`, a missing kind swaps in the whole fallback scene, pan is its own move class."""
+    sc = {"kind": "stage", "bg": "deck", "types": ["stage", "figures", "rock"]}
+    fb = {"kind": "ocean", "animal": "ship", "types": ["animal"]}
+    shots = [
+        _shot("0a", 4.0, {"kind": "encounter", "types": ["encounter", "wrap", "fly"]}, "fly in from the surface",
+              fallback={"kind": "ocean", "animal": "squid", "types": ["animal", "glow"]}),
+        _shot("0b", 4.0, sc, "pan-r along the rail", fallback=fb),
+        _shot("0c", 4.0, {"kind": "anatomy", "types": ["callout", "eye", "inset"]}, "push into the eye",
+              fallback={"kind": "big", "types": ["counter"]}),
+    ]
+    rows, faults = plan_variety.check(_plan(shots))
+    assert [r["cam"] for r in rows] == ["push", "pan", "push"]
+    assert rows[1]["content"] == {"stage", "figures", "rock"}
+    assert faults == []
+    rows2, faults2 = plan_variety.check(_plan(shots), without=("stage", "anatomy"))
+    assert rows2[1]["content"] == {"animal"} and rows2[2]["content"] == {"counter"}
+    assert all(code != "WORD_ONLY" for code, _, _ in faults2)

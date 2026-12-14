@@ -11,7 +11,10 @@ FAILS when
   * the first shot has no hook (no fly-in from far away and no big number),
   * a shot has no SFX, no camera move, or is a word-only card/text.
 --without lists scene kinds the engine does not implement yet: those keys are dropped and the shot's `fallback` is merged in,
-so the plan is judged exactly as it will render. Run it twice (as planned and with --without) before a FABLE REQUEST."""
+so the plan is judged exactly as it will render. Run it twice (as planned and with --without) before a FABLE REQUEST.
+Non-map engines (flat / mind / tech plans): a scene may carry an explicit `types: [..]` list (its content types for the
+variety rules) and `kind: <name>`; when that kind is listed in --without the whole scene is replaced by the shot's `fallback`
+(a complete scene with its own `types`). Camera text pan-l / pan-r / tilt counts as a fourth move class, pan."""
 import json
 import re
 import sys
@@ -37,12 +40,16 @@ def cam_class(shot):
         return "pull"
     if re.search(r"push|zoom in|fly|follow", c):
         return "push"
+    if re.search(r"\bpan-[lr]\b|\btilt\b", c):
+        return "pan"
     return "drift"
 
 
 def effective_scene(shot, without=()):
     """The scene as it will render: kinds listed in `without` are dropped and the shot's fallback takes their place."""
     sc = dict(shot.get("scene") or {})
+    if without and sc.get("kind") in without:               # flat/mind plans: the kind itself is missing -> whole-scene fallback
+        return dict(shot.get("fallback") or {})
     if without and any(k in sc for k in without):
         sc = {k: v for k, v in sc.items() if k not in without}
         sc.update(shot.get("fallback") or {})
@@ -59,6 +66,8 @@ def content_types(scene):
     p = scene.get("panel")
     if p:
         out.add("compare" if p.get("bars") else "panel")
+    for t in scene.get("types") or ():                      # explicit content types (non-map engines)
+        out.add(str(t))
     return out
 
 

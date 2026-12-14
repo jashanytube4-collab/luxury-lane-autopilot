@@ -346,6 +346,7 @@
  },
  "dubai crown prince commends students selected for the hamdan bin mohammed scholarship programme": {
   "exp": "E8-question",
+  "fails": 1,
   "last_short": "2026-12-16",
   "long": "2026-11-02",
   "montage_exhausted": true,
@@ -407,6 +408,7 @@
     61.66333300000001
    ]
   ],
+  "video_exhausted": true,
   "video_len": 62
  },
  "dubai crown prince hands over hamdan bin mohammed program for smart government flag to dubai police": {
@@ -10818,10 +10820,11 @@
   "video_len": 75
  },
  "hamdan bin mohammed tours arabian travel market 2024": {
-  "last_short": "2026-12-16",
+  "last_short": "2026-12-17",
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 19,
+  "photo_short": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -10860,7 +10863,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 2,
+  "shorts_made": 3,
   "shot_ranges": [
    [
     9.587,
@@ -10895,6 +10898,7 @@
     61.46333333333334
    ]
   ],
+  "video_exhausted": true,
   "video_len": 66
  },
  "hamdan bin mohammed tours arabian travel market 2025": {

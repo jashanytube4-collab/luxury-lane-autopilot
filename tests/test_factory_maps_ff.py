@@ -19,6 +19,15 @@ SCENES = {
     "lineup": {"lineup": {"width_km": 33, "ship_m": 330, "count": 100, "at": 0.1, "dur": 2.6, "north": "IRAN", "south": "OMAN",
                           "cap": "100 x 330 M"}},
     "section": {"section": {"at": 0.0, "ship_at": 1.2, "draft_m": 21, "profile": "hormuz", "cap": "~21 M DRAFT"}},
+    "road": {"road": {"at": 0.0, "morph_at": 1.2, "vehicles": 8, "median": True}},
+    "road_sea": {"road": {"at": 0.0, "morph_at": 0.0, "vehicles": 6, "median": True, "start": "sea"}},
+    "donut": {"donut": {"n": 100, "hi": 20, "at": 0.05, "build": 1.0, "peel_at": 1.5, "icon": "barrel", "gap": True}},
+    "split_tanks": {"split": {"mode": "tanks", "left": {"kind": "strait", "value": 20, "color": "gold", "label": "HORMUZ"},
+                              "right": {"kind": "pipes", "value": 2.6, "color": "cyan", "label": "BYPASS"}, "max": 20,
+                              "unit": "M B/D", "at": 0.1, "dur": 2.0}},
+    "split_live": {"split": {"mode": "live_vs_price", "left": {"kind": "strait_live"}, "right": {"kind": "price", "jump_at": 0.9},
+                             "at": 0.0, "dur": 2.6}},
+    "pipe": {"pipe": {"from": "Abqaiq", "to": "Yanbu", "km": 1200, "pumps": 4, "at": 0.0, "dur": 2.6, "terrain": "desert"}},
 }
 
 
@@ -127,3 +136,22 @@ def test_lineup_lens_fills_the_far_out_frame():
     (cx, cy), R = maps_ff.Lineup.LENS_C, maps_ff.Lineup.LENS_R
     lens = a[cy - R // 2: cy + R // 2, cx - R // 2: cx + R // 2]
     assert (lens > 120).mean() > 0.04, "close-up hulls visible in the lens"
+
+
+def test_road_morphs_to_sea_and_donut_peels_the_share():
+    """road: asphalt (grey) before morph_at, navy sea after; donut: the `hi` barrels leave the ring through the gap."""
+    try:
+        maps.data()
+    except Exception as e:  # noqa: BLE001
+        pytest.skip(f"Natural Earth not cached: {e}")
+    S = maps.Scene(dict(SCENES["road"], view={"lat": 26.5, "lon": 56.4, "span": 3}), PROF, 3.0, None, 0)
+    mid = slice(400, 500), slice(0, 1920)
+    a0 = np.asarray(S.frame(0.2).convert("RGB"), dtype=np.float32)[mid]
+    a1 = np.asarray(S.frame(2.9).convert("RGB"), dtype=np.float32)[mid]
+    assert a0[..., 2].mean() - a0[..., 0].mean() < 8, "road should be grey asphalt before the morph"
+    assert a1[..., 2].mean() - a1[..., 0].mean() > 8, "road should be navy sea after the morph"
+    D = maps.Scene(dict(SCENES["donut"], view={"lat": 26.5, "lon": 56.4, "span": 3}), PROF, 3.8, None, 0)
+    ff = D.ff
+    assert len(ff.go) == 20 and min(ff.go.values()) > ff.peel
+    xs = [ff.pos(i, ff.peel)[0] for i in range(ff.hi)]
+    assert min(xs) > ff.c[0], "the lit share must sit on the gap side of the ring"

@@ -7752,8 +7752,10 @@
  "hamdan bin mohammed meets with indian prime minister to discuss future of bilateral partnership": {
   "last_short": "2026-12-15",
   "long": "2026-10-10",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 6,
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -7787,6 +7789,7 @@
     24.409999999999997
    ]
   ],
+  "video_exhausted": true,
   "video_len": 36
  },
  "hamdan bin mohammed meets with italy s defence minister in abu dhabi": {
@@ -7802,6 +7805,7 @@
   "long_short": true,
   "montage_exhausted": true,
   "montage_used": 8,
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -7847,6 +7851,7 @@
     56.36333333333334
    ]
   ],
+  "video_exhausted": true,
   "video_len": 60
  },
  "hamdan bin mohammed meets with local dignitaries and senior officials at za abeel majlis": {
@@ -10511,12 +10516,13 @@
  },
  "hamdan bin mohammed senior officials partake in car free day initiative": {},
  "hamdan bin mohammed shares iftar with national service recruits in abu dhabi": {
-  "last_short": "2026-12-15",
+  "last_short": "2026-12-16",
   "long": "2026-10-14",
   "no_video_until": "2026-11-18",
+  "photo_short": true,
   "recut": true,
   "recycled": "2026-12-13",
-  "shorts_made": 1,
+  "shorts_made": 2,
   "shot_ranges": [
    [
     41.58,
@@ -10535,6 +10541,7 @@
     60.599999999999994
    ]
   ],
+  "video_exhausted": true,
   "video_len": 77
  },
  "hamdan bin mohammed strikes gold in france": {
@@ -14389,6 +14396,7 @@
   "last_short": "2026-12-15",
   "long": "2026-10-30",
   "long_short": true,
+  "no_hamdan": true,
   "recut": true,
   "recycled": "2026-12-13",
   "shorts_made": 2,
@@ -14450,6 +14458,7 @@
     307.731
    ]
   ],
+  "video_exhausted": true,
   "video_len": 328
  },
  "ig:dubaimediaoffice:18134849212629565": {
@@ -14504,6 +14513,7 @@
  "ig:dubaimediaoffice:18646769758028622": {
   "fails": 1,
   "last_short": "2026-12-15",
+  "no_hamdan": true,
   "recut": true,
   "recycled": "2026-12-13",
   "shorts_made": 2,
@@ -14529,6 +14539,7 @@
     60.964
    ]
   ],
+  "video_exhausted": true,
   "video_len": 64
  },
  "ig:faz3:17841490177024724": {
@@ -15791,6 +15802,7 @@
  "in the presence of hamdan bin mohammed dubai chambers holds high level meeting in mumbai": {
   "last_short": "2026-12-15",
   "long": "2026-10-30",
+  "no_hamdan": true,
   "no_video_until": "2026-11-18",
   "recut": true,
   "recycled": "2026-12-13",
@@ -15821,6 +15833,7 @@
     50.09666666666667
    ]
   ],
+  "video_exhausted": true,
   "video_len": 51
  },
  "international space station mission carrying first emirati astronaut launched successfully": {
@@ -16222,6 +16235,7 @@
   "long": "2026-10-28",
   "montage_exhausted": true,
   "montage_used": 5,
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -16247,6 +16261,7 @@
     78.03
    ]
   ],
+  "video_exhausted": true,
   "video_len": 85
  },
  "mohammed bin rashid attends al marmoum heritage festival closing races": {
@@ -17949,6 +17964,7 @@
   "last_short": "2026-12-15",
   "montage_exhausted": true,
   "montage_used": 6,
+  "no_hamdan": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -17982,6 +17998,7 @@
     43.93000000000001
    ]
   ],
+  "video_exhausted": true,
   "video_len": 66
  },
  "official film l4bzl4gKFfg co-pilot stabs captain aboard israel-bound flight fz1073, pl": {

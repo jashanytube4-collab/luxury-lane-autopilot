@@ -1774,8 +1774,10 @@
  },
  "hamdan bin mohammed and maktoum bin mohammed attend kuwait prime minister s address at world government summit 2022": {},
  "hamdan bin mohammed and maktoum bin mohammed meet dubai s top performing high school students": {
+  "exp": "E8-question",
   "last_short": "2026-12-16",
   "long": "2026-10-17",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 12,
   "recut": true,
@@ -1819,6 +1821,7 @@
     27.096666666666664
    ]
   ],
+  "video_exhausted": true,
   "video_len": 54
  },
  "hamdan bin mohammed and maktoum bin mohammed offer condolences on the death of the late easa saleh al gurg": {},
@@ -6739,6 +6742,7 @@
   "last_short": "2026-12-16",
   "montage_exhausted": true,
   "montage_used": 10,
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -6780,6 +6784,7 @@
     72.681
    ]
   ],
+  "video_exhausted": true,
   "video_len": 73
  },
  "hamdan bin mohammed launches middle east s first of its kind drone delivery system at dubai silicon oasis": {
@@ -8147,6 +8152,7 @@
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 5,
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -8172,6 +8178,7 @@
     47.86
    ]
   ],
+  "video_exhausted": true,
   "video_len": 63
  },
  "hamdan bin mohammed meets with participants of retail summit in dubai": {
@@ -10939,8 +10946,9 @@
   "shot_ranges": []
  },
  "hamdan bin mohammed tours bustanica the world s largest vertical farm in dubai": {
-  "last_short": "2026-12-16",
+  "last_short": "2026-12-17",
   "long": "2026-10-31",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 16,
   "recut": true,
@@ -10977,7 +10985,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 1,
+  "shorts_made": 2,
   "shot_ranges": [
    [
     14.488,
@@ -10990,6 +10998,14 @@
    [
     95.656,
     100.613
+   ],
+   [
+    83.02,
+    85.47
+   ],
+   [
+    22.42,
+    24.99
    ]
   ],
   "video_len": 149

@@ -21,7 +21,7 @@ schedule:
   gap_minutes: [38, 55]                    # random gap between Shorts (30 a day fill the whole 24 hours)
   one_per_hour: false                      # with 30 a day some hours get two; never closer than 38 minutes
   long_between: ["18:00", "20:00"]         # the daily long-form episode goes out in this evening window
-  days_ahead: 3                            # keep today + tomorrow scheduled, so a missed run never leaves a gap
+  days_ahead: 5                            # keep today + tomorrow scheduled, so a missed run never leaves a gap
   min_lead_minutes: 25                     # never schedule anything sooner than this from "now"
   posts_per_day: 0                         # picture Shorts off: picture posts go to the Posts tab from the yearly pack
   posts_between: ["07:00", "23:30"]

@@ -1134,7 +1134,7 @@
   "video_len": 345
  },
  "dubai crown prince visits emirates nbd head office": {
-  "last_short": "2026-11-22",
+  "last_short": "2026-12-17",
   "montage_exhausted": true,
   "montage_used": 20,
   "recut": true,
@@ -1175,8 +1175,21 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    32.02,
+    33.71000000000001
+   ],
+   [
+    65.02,
+    69.19
+   ],
+   [
+    140.06,
+    143.58999999999997
+   ]
+  ],
   "video_len": 208
  },
  "dubai crown prince visits expo 2020 site": {
@@ -7636,6 +7649,7 @@
   "long": "2026-11-02",
   "montage_exhausted": true,
   "montage_used": 3,
+  "photo_exhausted": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [
@@ -7651,6 +7665,7 @@
     44.32
    ]
   ],
+  "video_exhausted": true,
   "video_len": 77
  },
  "hamdan bin mohammed meets with apple ceo": {

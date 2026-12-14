@@ -2138,10 +2138,11 @@
   "shot_ranges": []
  },
  "hamdan bin mohammed approves dubai marine transport master plan 2030": {
-  "last_short": "2026-12-16",
+  "last_short": "2026-12-17",
   "long": "2026-10-22",
   "montage_exhausted": true,
   "montage_used": 8,
+  "photo_short": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -2164,7 +2165,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 1,
+  "shorts_made": 2,
   "shot_ranges": [
    [
     16.597,
@@ -2179,6 +2180,7 @@
     48.826
    ]
   ],
+  "video_exhausted": true,
   "video_len": 52
  },
  "hamdan bin mohammed approves dubai quality of life strategy 2033 featuring more than 200 projects and initiatives": {
@@ -7556,6 +7558,7 @@
   "video_len": 154
  },
  "hamdan bin mohammed meets with astronaut sultan al neyadi and zayed ambition 2 team": {
+  "fails": 1,
   "last_short": "2026-12-16",
   "long": "2026-10-31",
   "montage_exhausted": true,

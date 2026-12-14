@@ -10946,7 +10946,8 @@
   "video_len": 43
  },
  "hamdan bin mohammed the uae has taken strides in energy sustainability": {
-  "last_short": "2026-11-25",
+  "exp": "E8-question",
+  "last_short": "2026-12-17",
   "long": "2026-10-14",
   "montage_exhausted": true,
   "montage_used": 15,
@@ -10984,8 +10985,17 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    3.22,
+    5.15
+   ],
+   [
+    20.62,
+    23.31
+   ]
+  ],
   "video_len": 75
  },
  "hamdan bin mohammed tours arabian travel market 2024": {

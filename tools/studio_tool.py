@@ -184,7 +184,10 @@ def reschedule(vid: str, date: str, at: str | None = None) -> None:
             page.wait_for_timeout(9000)
             page.locator("ytcp-video-metadata-visibility").first.click()
             page.wait_for_timeout(2000)
-            now = page.locator("ytcp-video-visibility-select").first.inner_text()
+            sel = page.locator("ytcp-video-visibility-select").first
+            # the date/time live in <input> values, which inner_text() does not include
+            vals = sel.locator("input").evaluate_all("els => els.map(e => e.value || '')")
+            now = sel.inner_text() + " " + " ".join(v for v in vals if v)
             page.screenshot(path=str(SHOTS / f"{vid}_schedule.png"))
             ok = date in now and (not at or at.replace(" ", "").lower() in now.replace(" ", "").lower()
                                   or at.replace(" ", "") in now.replace(" ", ""))

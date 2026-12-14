@@ -1,0 +1,7334 @@
+# FABLE PLAN v2 - boardroomwars / panic-1907-morgan-library  (2026-12-14 IST, Claude Fable 5.1; built by work/factory_fable/boardroomwars/make_v2.py)
+# STEP 1 LOOK of the Dec-5 render (work/factory_fable/boardroomwars/look_panic_1907.md + look/sheet_01..09.jpg): FAIL - ~68 % of the runtime is held
+# still photos (one garden photo for the whole 74 s library night, one portrait for the last 51 s), modern Storyblocks for 1907 sentences (a white ferry
+# for the Knickerbocker run, an Occupy crowd for the copper corner), no Morgan, no bankers, no queue, no signature, no SFX.
+# OWNER RULES applied (2026-12-13 14:05 + 2026-12-14 03:10 / follow-up): ONE consistent Boardroom Wars look, animation-first and RICH (a new animated idea
+# every 3-5 s, >= 6 animation types a minute, layered motion, SFX on every cut), 0 word-only screens, 0 black, stock <= 10 % and only real moments
+# (public-domain period film, graded, labelled), still photos only as 3 s portrait cards of the real men (never two in a row).
+# Script = the Dec-5 pack word for word (hedges kept on screen: BY ONE ACCOUNT / BY THE USUAL TELLING / IT WAS SAID). Dates allowed on this channel.
+channel: boardroomwars
+slug: panic-1907-morgan-library
+title: The Night J.P. Morgan Locked Bankers In His Library To Stop The Panic Of 1907
+standard: 'ANIMATED ARCHIVE, RICH: one consistent Boardroom Wars style (dark umber/ink paper, gold #c9a227, crimson for losses, ivory text, Montserrat labels / Anton
+  numbers), 0 word-only screens, 0 black, every shot 2.5-5.5 s with its own camera move (never the same twice in a row), a new animated idea every 3-5 s, >= 3 content
+  types in every 10 s window, >= 6 animation types per minute, SFX on every cut, music energy per section. Checked by tools/factory/plan_variety.py as planned AND
+  --without stage,explainer,street,doc,portrait.'
+style:
+  palette: paper (28,22,16) -> (46,36,24) with faint ledger lines and grain; land on maps umber (58,48,36); accent gold (201,162,39); loss crimson (139,26,26); ink
+    ivory (236,228,210); muted (150,138,120)
+  fonts: Montserrat-ExtraBold labels / pills, Anton-Regular big numbers, a typewriter face (Courier Prime or similar) only inside doc scenes
+  figures: flat silhouette men in frock coats and top hats (head, hat, torso, two arms, two legs), ~0.24 H tall, one limb moves in every pose; Morgan = broader, moustache
+    + cigar; never photos as figures
+  sets: 'stage backgrounds drawn in the palette: library_hall (shelves, columns, bronze door), study (desk, paintings, lamp), bank_hall (counter, grille, clerks),
+    facade (columned front + street), office (desk, telephone, wall map), exchange (pit rail, posts), curb (street + posts), train (car window, seats), white_house
+    / capitol (columns, dome), hearing (long table), parlour (lamp, curtains), church (pulpit, pews, rays), skyline (silhouette, moon), door / door_inside / door_open
+    (the bronze door, handle, key), boardroom (long table), close_two (two figures large)'
+  camera: every shot moves (push / pull / pan / drift / fly) with ease in-out; parallax between set layers; no held frame > 1 s; cam_from flies for 0a, 6b, 41b, 63a,
+    65a
+  photos: portrait kind = a PD photo cut inside a gold oval/rect frame that slides in with 2-layer parallax + ink-wash reveal + name chip, <= 3 s, never two in a
+    row (9 in the video)
+  stock: 'channel policy max ~10 %: 6 public-domain film cuts (~19 s, 4 %) from factory/stock/panic1907 (LoC 1899-1906 New York, The Saphead 1920 staged pit, The
+    Evidence of the Film 1913 staged office), 4:3 cropped to 16:9, graded sepia-umber + grain + vignette, labelled PERIOD FILM / STAGED, 1920 FILM'
+pilot:
+  beats: '0-8 (plan_apply --beats 9, about 60 s: snow hook, library, Morgan alone, the lock, the promise, copper)'
+  needs:
+  - cam_from
+  - street
+  - stage
+  - portrait
+  - explainer
+  - doc
+  must_pass: python -m tools.factory.plan_variety factory/plans/boardroomwars/panic-1907-morgan-library.yaml --timing work/factory_fable/boardroomwars/narration-timing.json
+    --beats 9 (0 faults); plan_apply --beats 9 --write; Fable LOOKs 1 frame/s (0 black, 0 word-only, every shot matches its sentence) before the owner sees it
+  note: with every new kind falling back the pilot renders on today's maps.py (pins / pulse / arrows / chart / timeline on a Manhattan map) - a proof that the engine
+    work is needed, not a release path
+engine_needs:
+  stage (P0, maps.py or tools/factory/stage.py): 'scene key stage: {bg, light: night|day|lamp|dawn, figures: [{pose, x, flip, name}], props: [{name, x, y, anim, at,
+    text}], motion: [...], label, at} - a flat set in the channel palette (see style.sets) with silhouette figures (poses: stand stand_big sit sit_alone sit_point
+    walk walk_paper pace argue point lean plead refuse cards clerk queue carry_bag cheer shout hands_up slump head_hands slam pull handover receive hand_key hold_ledger
+    read write lantern pulpit allow) where one limb or the torso moves; props as vector shapes with anim (tick sweep_9_12 sweep_fast play patience tape tape_red fly_in
+    rise payout payout_fast down swing_shut swing_open open close shake rattle turn click burn_out empty push_away push_off stamp stamp_gold turn_pages carry carry_in
+    handover toss ripple fall flicker lights_streak sway glow lock blow dim flood static); motion = layered background movement (lamp_flicker snow gaslamps smoke
+    queue_grows dawn ripple red_tint converge); name chips under named figures; label = pill top-left (<= 4 words); m_thud on the cut'
+  explainer (P0, same module): 'scene key explainer: {name, label, chips, at} - named motion-graphic animations in the palette, each 3-5 s with layered motion and
+    an m_ping on its reveal: money_web (gold lines from a hand to bank icons), squeeze (two gold brackets close on grey traders, arrow up), collapse (certificates
+    rain, arrow crashes red), links (figure linked to bank icons), empty_chair (ring of banks round an empty seat), run (figures stream out of a bank with bags),
+    jump (red pulse hops copper -> trusts), interest (coin stacks race), spread (newspapers + rings over the grid), verdict (? over a building turns red), question
+    (dozens of ? over bank icons), clock_open / clock / clock_dawn / clock_market (big clock face, hands sweep, sky changes), deposit ($ bags drop into banks), who_runs
+    (spotlight swings Capitol -> Morgan), stay_open (red shutter stopped by a gold hand), city_short (City Hall coin meter drains), churches (church icons pulse gold
+    on the grid), fires / two_fires / one_fire (flames lit and put out, day-night sky), bleed (coins leak from trust icons), collateral (loan paper chained to TC&I
+    shares), domino (dominoes tip, freeze), two_rooms (library floor plan, figures in two rooms), patience (cards flip in columns), key_pocket (key drops into a waistcoat
+    pocket), umbrella (coins pool into a gold shield), acquire (big icon swallows small), bargain (price tag slashed), calm (red pulses fade to gold), lived_died
+    (one bank gold, one crumbles red), two_fates (split: X vs tick), age (candle burns beside 70), scale (balance: character wins), handover (key floats from a silhouette
+    to a Fed building), one_man (one figure holds the skyline -> a ring of 12 columns), build (building rises block by block), subscribe (gold pill + bell, books
+    stack)'
+  street (P1, same module): 'scene key street: {area: midtown|downtown, pins: [{name, loc: [lat, lon], at}], route: [[lat, lon], ..], mover: cab|cabs|walk|queue,
+    motion: [snow|gaslamps|glow|dawn|queue|converge|pulse_red|ring_gold|day|night], label, light} - a stylised Manhattan street grid (avenues/streets as fine gold
+    lines on umber, blocks as faint rectangles, Broadway diagonal) projected from lat/lon; named buildings glow with a pin + label; a route draws on; cabs / walking
+    figures / a growing queue of dots move along it; fallback = real-map pins'
+  doc (P1, same module): 'scene key doc: {kind: calendar|certificate|newspaper|cheque|ledger|bond|pledge|pledge_close|court|report|testimony|act|scoreboard, title,
+    lines, amount, sign: [names], stamp, label, at} - paper slides in with a shadow, the title types, lines ink in, an amount counts, a pen draws each signature (m_ping),
+    a stamp slams (m_thud); scoreboard rows carry small icons (copper bar cracks, figure fades, doors slam, crown, steel beam) - never a plain word card'
+  portrait (P0, same module): 'scene key portrait: {q, name, role, side, frame: oval|rect, must, at} - PD photo via assets.photo_pool(q) (Wikimedia Commons / LoC,
+    PD only; `must` tells Fable''s LOOK what the photo has to show) inside a gold frame that slides in from `side` with 2-layer parallax and an ink-wash reveal, name
+    + role chips; the renderer must refuse a photo that is not PD or does not match q'
+  palette (P1, maps.py): 'profile key map_palette: {sea, land, text} so Boardroom Wars maps render on umber paper instead of navy sea; until built the live fallbacks
+    render navy'
+  icons (P1, maps.py): 'icon kinds bank, church, train, mill (grid / icons / movers); fallback: grid -> big counter, movers train -> dot'
+  weather (P2, maps.py): 'scene key weather: {snow: true} - drifting snow particles over a map shot (0a)'
+  footage 4:3 (P0, maps.render_footage / core.cut_clip): 'archive clips 640x480: crop to 16:9 centre (no pillarbox), grade sepia-umber + grain + vignette to the channel
+    look, label pill as today'
+  sfx (P1, mixer): 'names used in shots beyond whoosh/thud/ping/riser: lock click, steps, hooves, murmur, cards, crowd, ticker, stamp, paper, pages, coins, count,
+    creak, crash, train, cheer, door, door slam, rattle, key, chain, wind, bell, organ, hush, tick, chime, gavel, type, pen, fire, dominoes, drain, stone, steel,
+    crumble, tap - procedural or from the bank; unknown names map to the nearest of whoosh/thud/ping'
+  music_sections (P1, mixer): plan audio.sections -> energy per section with a riser into each; fallback = the channel bed
+fallback_rule: Every new-kind shot carries `fallback` built only from live maps.py keys (pins + pulse / arrows / xs / big + chips) at the real place; plan_apply --without
+  <kinds> swaps them in.
+voice: reuse factory/out/boardroomwars/panic-1907-morgan-library/voice.wav + tts/ (en-US-SteffanNeural, 485 s); timing work/factory_fable/boardroomwars/narration-timing.json
+  from its subs.ass
+audio:
+  sections:
+  - from_beat: 0
+    mood: 'cold open: low strings + clock tick, snow'
+  - from_beat: 6
+    mood: driving (copper corner, collapse)
+  - from_beat: 12
+    mood: unease, pulse (no central bank, the run)
+  - from_beat: 23
+    mood: tense build (is my bank next, cash carried in)
+  - from_beat: 30
+    mood: urgent (exchange, 100 percent, pledge)
+  - from_beat: 37
+    mood: dark, two fires
+  - from_beat: 43
+    mood: 'the library night: sparse, clock, held breath'
+  - from_beat: 51
+    mood: release (door opens) then driving (steel deal)
+  - from_beat: 58
+    mood: reflective (one private banker)
+  - from_beat: 62
+    mood: resolve, building (commission, Jekyll, Fed)
+  - from_beat: 68
+    mood: scoreboard then outro
+facts_checked:
+- 'Panic of 1907: United Copper corner by F. Augustus and Otto Heinze failed 16 Oct 1907; United Copper fell from ~$60 to ~$10 within days (LoC Inside Adams; Fed
+  History).'
+- Heinze was president of the Mercantile National Bank; Charles W. Morse linked the Heinze interests to Charles T. Barney of the Knickerbocker Trust (chip MORSE in
+  16b).
+- National Bank of Commerce refused to clear for the Knickerbocker on 21 Oct 1907; the run on 22 Oct paid out about $8M in under 3 hours; the Knickerbocker closed
+  around noon (Fed History / Boston Fed).
+- Barney died 14 Nov 1907 (chip DIED, NOVEMBER 1907). Trust Company of America, 37 Wall St; Benjamin Strong examined its books; 'this is the place to stop the trouble'
+  = usual telling (hedged on screen).
+- 'Cortelyou deposited about $25M of Treasury money in New York banks (Oct 1907). 24 Oct 1907: call-money rate reached 100 %; Morgan raised $23.6M from 14 bank presidents
+  (chip 14 banks, $23M+).'
+- 'City of New York: Morgan''s syndicate took about $30M of city revenue bonds (Oct-Nov 1907). Churches asked to preach calm (Sunday 27 Oct / 3 Nov, hedged by the
+  script).'
+- Moore & Schley, 80 Broadway; loans collateralised by Tennessee Coal, Iron and Railroad (Birmingham, Alabama). Library meeting Sat 2 Nov 1907; trust presidents'
+  $25M pool signed about 4:45 a.m. 3 Nov; Edward King of Union Trust (Bruner & Carr). Locked door / key = one account (hedged on screen).
+- Frick and Gary saw Roosevelt on Mon 4 Nov 1907 before the market opened; U.S. Steel bought TC&I; U.S. v. U.S. Steel filed Oct 1911, Supreme Court 1920 ruled for
+  the company (timeline 57c).
+- 'Aldrich-Vreeland Act, 30 May 1908, created the National Monetary Commission; Jekyll Island meeting Nov 1910; Pujo Committee: Morgan testified 18-19 Dec 1912 (''the
+  first thing is character''); Morgan died in Rome 31 Mar 1913; Federal Reserve Act signed 23 Dec 1913; 12 reserve banks opened Nov 1914 (pins 67b / 70b).'
+- Reserve bars 14b are marked illustrative (trust companies held far lower cash reserves than national banks; no exact ratio on screen). Charts 5a / 9a / 56b / 52c
+  illustrative, no numbers; 10a and 31b real.
+qa_gate: tools/factory/plan_variety.py 0 faults as planned and --without stage,explainer,street,doc,portrait; plan_apply preflight 0 cadence faults; Fable LOOK 1
+  frame/s on every render; every PD photo checked against `must`; every film cut checked against its sentence; marker factory/approved/boardroomwars.json only after
+  the full LOOK passes
+beats:
+- i: 0
+  text: New York. A Saturday night in November 1907. Snow-cold air on Madison Avenue.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view:
+        lat: 40.73
+        lon: -73.99
+        span: 0.6
+      names: false
+      pins:
+      - name: MORGAN LIBRARY
+        lat: 40.7492
+        lon: -73.9815
+        dir: r
+        at: 1.0
+      pulse:
+      - lat: 40.7492
+        lon: -73.9815
+        color: gold
+        at: 1.2
+        n: 3
+      weather:
+        snow: true
+      chips:
+      - text: NEW YORK
+        color: gold
+        at: 0.5
+    cam: fly from the whole United States down into Manhattan at night, snow drifting
+    cut: hard
+    sfx: riser + thud
+    cam_from:
+      lat: 38
+      lon: -96
+      span: 60
+    id: 0a
+  - kind: map
+    dur: rest
+    scene:
+      view: &id001
+        lat: 40.749
+        lon: -73.983
+        span: 0.12
+      names: false
+      street:
+        area: midtown
+        pins:
+        - name: MORGAN LIBRARY
+          loc:
+          - 40.7492
+          - -73.9815
+          at: 0.05
+        motion:
+        - snow
+        - gaslamps
+        label: MADISON AVENUE
+        light: night
+        at: 0.0
+        mover: cab
+      types:
+      - street
+      - area_midtown
+      - pins
+      - movers
+    cam: push in slowly
+    cut: hard
+    sfx: whoosh + hooves
+    needs:
+    - street
+    fallback:
+      view: *id001
+      names: false
+      pins:
+      - name: MORGAN LIBRARY
+        lat: 40.7492
+        lon: -73.9815
+        dir: r
+        at: 0.05
+      chips:
+      - text: MADISON AVENUE
+        color: gold
+        at: 0.5
+      types:
+      - pins
+      - pulse
+      - mark
+      pulse:
+      - lat: 40.7492
+        lon: -73.9815
+        color: gold
+        at: 0.4
+        n: 2
+      xs:
+      - lat: 40.7522
+        lon: -73.97749999999999
+        at: 0.9
+    id: 0b
+- i: 1
+  text: Inside a marble library, the most powerful bankers in America are waiting.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: &id002
+        lat: 40.73
+        lon: -73.99
+        span: 0.5
+      names: false
+      stage:
+        bg: library_hall
+        light: lamp
+        figures:
+        - pose: stand
+          x: 0.18
+        - pose: pace
+          x: 0.32
+        - pose: argue
+          x: 0.47
+        - pose: lean
+          x: 0.6
+        - pose: stand
+          x: 0.74
+          flip: true
+        - pose: point
+          x: 0.86
+          flip: true
+        props:
+        - name: clock
+          x: 0.5
+          y: 0.18
+          anim: tick
+          at: 0.2
+        motion:
+        - lamp_flicker
+        - pace
+        label: MORGAN LIBRARY, EAST ROOM
+        at: 0.0
+      types:
+      - stage
+      - set_library_hall
+      - fx_lamp_flicker
+      - fx_pace
+    cam: pull back
+    cut: hard
+    sfx: thud + murmur
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: MORGAN LIBRARY, EAST R
+        lat: 40.7492
+        lon: -73.9815
+        dir: r
+        at: 0.05
+      chips:
+      - text: MORGAN LIBRARY, EAST ROOM
+        color: gold
+        at: 0.5
+      pulse:
+      - lat: 40.7492
+        lon: -73.9815
+        color: gold
+        at: 0.3
+        n: 2
+      arrows:
+      - pts:
+        - - 40.7372
+          - -74.0015
+        - - 40.7492
+          - -73.9815
+        label: ''
+        color: gold
+        at: 0.6000000000000001
+        dur: 1.2
+      types:
+      - pins
+      - pulse
+      - route
+    id: 1a
+- i: 2
+  text: In the next room, a seventy-year-old man is playing cards by himself.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: study
+        light: lamp
+        figures:
+        - pose: cards
+          x: 0.5
+          name: MORGAN
+        props:
+        - name: cards
+          x: 0.5
+          y: 0.62
+          anim: play
+          at: 0.2
+        - name: painting
+          x: 0.25
+          y: 0.3
+          anim: static
+          at: 0.3
+        - name: painting
+          x: 0.75
+          y: 0.3
+          anim: static
+          at: 0.3
+        motion:
+        - cards
+        - smoke
+        label: THE WEST ROOM
+        at: 0.0
+      types:
+      - stage
+      - set_study
+      - fx_cards
+      - fx_smoke
+    cam: pan-l drift
+    cut: hard
+    sfx: cards + ping
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: THE WEST ROOM
+        lat: 40.7492
+        lon: -73.9815
+        dir: r
+        at: 0.05
+      chips: []
+      xs:
+      - lat: 40.7532
+        lon: -73.9755
+        at: 0.6
+      big:
+        text: THE WEST ROOM
+        sub: New York, 1907
+        at: 0.4
+      types:
+      - pins
+      - mark
+      - counter
+    id: 2a
+- i: 3
+  text: His name is John Pierpont Morgan, and tonight he holds the country's money system in his hands.
+  shots:
+  - kind: map
+    dur: 3.0
+    scene:
+      view: *id002
+      names: false
+      portrait:
+        q: J. P. Morgan portrait Edward Steichen 1903
+        name: J. PIERPONT MORGAN
+        role: age 70
+        side: l
+        frame: oval
+        must: Morgan's face, Steichen 1903 or a Bain photo
+        at: 0.05
+      types:
+      - portrait
+    cam: drift with slow parallax
+    cut: hard
+    sfx: thud
+    needs:
+    - portrait
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: J. PIERPONT MORGAN
+        lat: 40.7492
+        lon: -73.9815
+        dir: r
+        at: 0.05
+      chips:
+      - text: J. PIERPONT MORGAN
+        color: gold
+        at: 0.5
+      arrows:
+      - pts:
+        - - 40.7372
+          - -74.0015
+        - - 40.7492
+          - -73.9815
+        label: ''
+        color: gold
+        at: 0.2
+        dur: 1.2
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.5
+      types:
+      - pins
+      - route
+      - highlight
+    id: 3a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: money_web
+        label: THE MONEY SYSTEM
+        chips:
+        - BANKS
+        - TRUSTS
+        - EXCHANGE
+        at: 0.0
+      types:
+      - explainer
+      - fx_money_web
+    cam: push toward the figures
+    cut: hard
+    sfx: ping + riser
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: THE MONEY SYSTEM
+        lat: 40.7066
+        lon: -74.0105
+        dir: r
+        at: 0.05
+      chips: []
+      pulse:
+      - lat: 40.7066
+        lon: -74.0105
+        color: gold
+        at: 0.3
+        n: 2
+      big:
+        text: THE MONEY
+        sub: New York, 1907
+        at: 0.4
+      types:
+      - pins
+      - pulse
+      - counter
+    id: 3b
+- i: 4
+  text: The bankers think they can go home whenever they like. They are wrong. The front door has been locked.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: library_hall
+        light: lamp
+        figures:
+        - pose: walk
+          x: 0.3
+        - pose: walk
+          x: 0.45
+        - pose: walk
+          x: 0.6
+          flip: true
+        - pose: stand
+          x: 0.8
+          flip: true
+        props:
+        - name: door
+          x: 0.92
+          y: 0.5
+          anim: static
+          at: 0.3
+        motion:
+        - walk
+        label: ''
+        at: 0.0
+      types:
+      - stage
+      - set_library_hall
+      - fx_walk
+    cam: pan-r slide
+    cut: hard
+    sfx: whoosh + steps
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: NEW YORK
+        lat: 40.7492
+        lon: -73.9815
+        dir: r
+        at: 0.05
+      chips: []
+      xs:
+      - lat: 40.7532
+        lon: -73.9755
+        at: 0.6
+      arrows:
+      - pts:
+        - - 40.7372
+          - -74.0015
+        - - 40.7492
+          - -73.9815
+        label: ''
+        color: gold
+        at: 0.6000000000000001
+        dur: 1.2
+      types:
+      - pins
+      - mark
+      - route
+    id: 4a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: door
+        light: night
+        figures:
+        - pose: hand_key
+          x: 0.5
+        props:
+        - name: key
+          x: 0.5
+          y: 0.55
+          anim: turn
+          at: 0.6
+        - name: lock
+          x: 0.5
+          y: 0.5
+          anim: click
+          at: 1.1
+        motion:
+        - lock
+        label: LOCKED
+        at: 0.0
+      types:
+      - stage
+      - set_door
+      - fx_lock
+    cam: pull wide
+    cut: hard
+    sfx: lock click + thud
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: LOCKED
+        lat: 40.7492
+        lon: -73.9815
+        dir: r
+        at: 0.05
+      chips:
+      - text: LOCKED
+        color: gold
+        at: 0.5
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.1
+      pulse:
+      - lat: 40.7492
+        lon: -73.9815
+        color: gold
+        at: 0.7
+        n: 2
+      types:
+      - pins
+      - highlight
+      - pulse
+    id: 4b
+- i: 5
+  text: This is the story of how one banker stopped a crash with a locked door, and why America decided no one man should ever do that again.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      chart:
+        title: Stock prices, illustrative
+        kind: line
+        series:
+        - - 0
+          - 0.72
+        - - 0.25
+          - 0.66
+        - - 0.45
+          - 0.4
+        - - 0.58
+          - 0.34
+        - - 0.62
+          - 0.36
+        - - 0.8
+          - 0.44
+        - - 1
+          - 0.5
+        marks:
+        - x: 0.6
+          label: THE LOCKED DOOR
+        at: 0.2
+        dur: 2.6
+        real: false
+    cam: drift up
+    cut: hard
+    sfx: draw + ping
+    id: 5a
+  - kind: map
+    dur: rest
+    scene:
+      view: &id003
+        lat: 38
+        lon: -96
+        span: 60
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.1
+      timeline:
+      - label: 1907 THE PANIC
+        at: 0.3
+      - label: 1908 A COMMISSION
+        at: 1.3
+      - label: 1913 FEDERAL RESERVE
+        at: 2.3
+      timeline_large: true
+    cam: push in slowly
+    cut: hard
+    sfx: ping x3
+    id: 5b
+- i: 6
+  text: To see why that door mattered, go back four weeks. It starts with a bet on copper.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view:
+        lat: 46
+        lon: -112.5
+        span: 9
+      names: false
+      pins:
+      - name: BUTTE, MONTANA
+        lat: 46.0038
+        lon: -112.5348
+        dir: r
+        at: 0.3
+      pulse:
+      - lat: 46.0038
+        lon: -112.5348
+        color: orange
+        at: 0.5
+        n: 2
+      chips:
+      - text: FOUR WEEKS EARLIER
+        color: gold
+        at: 0.1
+      - text: A BET ON COPPER
+        color: gold
+        at: 0.5
+      timeline:
+      - label: OCT 14 COPPER
+        at: 0.2
+      - label: NOV 2 THE DOOR
+        at: 1.6
+    cam: fly west from New York to the copper mines
+    cut: hard
+    sfx: riser + ping
+    cam_from:
+      lat: 42
+      lon: -90
+      span: 60
+    id: 6a
+- i: 7
+  text: In October 1907, a mining millionaire named Augustus Heinze and his brother Otto tried to corner the shares of their own company, United Copper.
+  shots:
+  - kind: map
+    dur: 3.0
+    scene:
+      view: *id002
+      names: false
+      portrait:
+        q: F. Augustus Heinze Bain
+        name: F. AUGUSTUS HEINZE
+        role: copper millionaire
+        side: r
+        frame: oval
+        must: Heinze's face (Bain News Service, PD)
+        at: 0.05
+      types:
+      - portrait
+    cam: pull back
+    cut: hard
+    sfx: thud
+    needs:
+    - portrait
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: F. AUGUSTUS HEINZE
+        lat: 46.0038
+        lon: -112.5348
+        dir: r
+        at: 0.05
+      chips:
+      - text: F. AUGUSTUS HEINZE
+        color: gold
+        at: 0.5
+      xs:
+      - lat: 46.007799999999996
+        lon: -112.5288
+        at: 0.6
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.5
+      types:
+      - pins
+      - mark
+      - highlight
+    id: 7a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: office
+        light: day
+        figures:
+        - pose: read
+          x: 0.38
+          name: AUGUSTUS
+        - pose: stand
+          x: 0.62
+          flip: true
+          name: OTTO
+        props:
+        - name: ticker
+          x: 0.5
+          y: 0.62
+          anim: tape
+          at: 0.3
+        motion:
+        - ticker
+        label: THE HEINZE BROTHERS
+        at: 0.0
+      types:
+      - stage
+      - set_office
+      - fx_ticker
+    cam: pan-l drift
+    cut: hard
+    sfx: ticker + whoosh
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: THE HEINZE BROTHERS
+        lat: 40.7066
+        lon: -74.0105
+        dir: r
+        at: 0.05
+      chips:
+      - text: THE HEINZE BROTHERS
+        color: gold
+        at: 0.5
+      pulse:
+      - lat: 40.7066
+        lon: -74.0105
+        color: gold
+        at: 0.3
+        n: 2
+      arrows:
+      - pts:
+        - - 40.6946
+          - -74.03049999999999
+        - - 40.7066
+          - -74.0105
+        label: ''
+        color: gold
+        at: 0.6000000000000001
+        dur: 1.2
+      types:
+      - pins
+      - pulse
+      - route
+    id: 7b
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      doc:
+        kind: certificate
+        title: UNITED COPPER COMPANY
+        lines:
+        - CAPITAL STOCK
+        sign: []
+        label: THEIR OWN COMPANY
+        at: 0.0
+        stamp: BUY
+      types:
+      - doc
+      - doc_certificate
+      - stamp
+    cam: drift with slow parallax
+    cut: hard
+    sfx: stamp + paper
+    needs:
+    - doc
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: THEIR OWN COMPANY
+        lat: 40.7069
+        lon: -74.0113
+        dir: r
+        at: 0.05
+      chips: []
+      big:
+        text: THEIR OWN
+        sub: New York, 1907
+        at: 0.4
+      xs:
+      - lat: 40.710899999999995
+        lon: -74.0053
+        at: 1.0
+      types:
+      - pins
+      - counter
+      - mark
+    id: 7c
+- i: 8
+  text: The plan was simple. Buy up the shares, squeeze the traders who had bet against them, and force the price up.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: curb
+        light: day
+        figures:
+        - pose: hands_up
+          x: 0.2
+        - pose: hands_up
+          x: 0.35
+        - pose: shout
+          x: 0.5
+        - pose: hands_up
+          x: 0.65
+          flip: true
+        - pose: shout
+          x: 0.8
+          flip: true
+        props:
+        - name: certificates
+          x: 0.5
+          y: 0.4
+          anim: fly_in
+          at: 0.2
+        - name: arrow_up
+          x: 0.85
+          y: 0.3
+          anim: rise
+          at: 1.0
+        motion:
+        - crowd
+        - fly
+        label: BUY UP THE SHARES
+        at: 0.0
+      types:
+      - stage
+      - set_curb
+      - fx_crowd
+      - fx_fly
+    cam: push toward the figures
+    cut: hard
+    sfx: crowd + whoosh
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: BUY UP THE SHARES
+        lat: 40.7069
+        lon: -74.0113
+        dir: r
+        at: 0.05
+      chips:
+      - text: BUY UP THE SHARES
+        color: gold
+        at: 0.5
+      arrows:
+      - pts:
+        - - 40.6949
+          - -74.0313
+        - - 40.7069
+          - -74.0113
+        label: ''
+        color: gold
+        at: 0.2
+        dur: 1.2
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.5
+      types:
+      - pins
+      - route
+      - highlight
+    id: 8a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: squeeze
+        label: THE SQUEEZE
+        chips:
+        - SHORT SELLERS
+        at: 0.0
+      types:
+      - explainer
+      - fx_squeeze
+    cam: pan-r slide
+    cut: hard
+    sfx: creak + thud
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: THE SQUEEZE
+        lat: 40.7069
+        lon: -74.0113
+        dir: r
+        at: 0.05
+      chips: []
+      pulse:
+      - lat: 40.7069
+        lon: -74.0113
+        color: gold
+        at: 0.3
+        n: 2
+      big:
+        text: THE SQUEEZE
+        sub: New York, 1907
+        at: 0.4
+      types:
+      - pins
+      - pulse
+      - counter
+    id: 8b
+- i: 9
+  text: For one day it worked. Then the traders found shares somewhere else, and the price collapsed.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      chart:
+        title: United Copper, illustrative
+        kind: line
+        series:
+        - - 0
+          - 0.3
+        - - 0.3
+          - 0.38
+        - - 0.45
+          - 0.82
+        - - 0.55
+          - 0.8
+        - - 0.65
+          - 0.35
+        - - 1
+          - 0.12
+        marks:
+        - x: 0.45
+          label: ONE DAY
+        - x: 0.65
+          label: COLLAPSE
+        at: 0.1
+        dur: 2.4
+        real: false
+    cam: pull wide
+    cut: hard
+    sfx: draw + thud
+    id: 9a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: collapse
+        label: SHARES FOUND ELSEWHERE
+        chips:
+        - $
+        at: 0.0
+      types:
+      - explainer
+      - fx_collapse
+    cam: drift up
+    cut: hard
+    sfx: riser + crash
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: SHARES FOUND ELSEWHERE
+        lat: 40.7069
+        lon: -74.0113
+        dir: r
+        at: 0.05
+      chips:
+      - text: SHARES FOUND ELSEWHERE
+        color: gold
+        at: 0.5
+      xs:
+      - lat: 40.710899999999995
+        lon: -74.0053
+        at: 0.6
+      arrows:
+      - pts:
+        - - 40.6949
+          - -74.0313
+        - - 40.7069
+          - -74.0113
+        label: ''
+        color: gold
+        at: 0.6000000000000001
+        dur: 1.2
+      types:
+      - pins
+      - mark
+      - route
+    id: 9b
+- i: 10
+  text: In a few days the stock fell from around sixty dollars to around ten.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      big:
+        text: $60 TO $10
+        sub: United Copper, in a few days, October 1907
+        at: 0.2
+      chart:
+        title: United Copper share price
+        kind: bars
+        bars:
+        - label: BEFORE
+          value: 60
+        - label: DAYS LATER
+          value: 10
+        at: 0.6
+        dur: 1.8
+        real: true
+    cam: push in slowly
+    cut: hard
+    sfx: count + thud
+    id: 10a
+- i: 11
+  text: A copper deal gone wrong should have been a small story. But the Heinze brothers were tied to banks.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      doc:
+        kind: newspaper
+        title: COPPER CORNER FAILS
+        lines:
+        - A small story
+        sign: []
+        label: A SMALL STORY
+        at: 0.0
+      types:
+      - doc
+      - doc_newspaper
+    cam: pull back
+    cut: hard
+    sfx: paper + whoosh
+    needs:
+    - doc
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: A SMALL STORY
+        lat: 40.7069
+        lon: -74.0113
+        dir: r
+        at: 0.05
+      chips: []
+      big:
+        text: A SMALL STORY
+        sub: New York, 1907
+        at: 0.4
+      arrows:
+      - pts:
+        - - 40.6949
+          - -74.0313
+        - - 40.7069
+          - -74.0113
+        label: ''
+        color: gold
+        at: 0.6000000000000001
+        dur: 1.2
+      types:
+      - pins
+      - counter
+      - route
+    id: 11a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: links
+        label: TIED TO BANKS
+        chips:
+        - HEINZE
+        - MERCANTILE NATIONAL
+        at: 0.0
+      types:
+      - explainer
+      - fx_links
+    cam: pan-l drift
+    cut: hard
+    sfx: ping + riser
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: TIED TO BANKS
+        lat: 40.7066
+        lon: -74.0105
+        dir: r
+        at: 0.05
+      chips:
+      - text: TIED TO BANKS
+        color: gold
+        at: 0.5
+      xs:
+      - lat: 40.7106
+        lon: -74.0045
+        at: 0.6
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.5
+      types:
+      - pins
+      - mark
+      - highlight
+    id: 11b
+- i: 12
+  text: And in 1907 there was no central bank. No Federal Reserve. No lender of last resort.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id003
+      names: false
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.05
+      xs:
+      - lat: 38.8977
+        lon: -77.0365
+        at: 0.6
+      pulse:
+      - lat: 38.8977
+        lon: -77.0365
+        color: red
+        at: 0.7
+        n: 2
+      chips:
+      - text: NO CENTRAL BANK
+        color: gold
+        at: 0.5
+    cam: drift with slow parallax
+    cut: hard
+    sfx: thud + ping
+    id: 12a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id003
+      names: false
+      explainer:
+        name: empty_chair
+        label: NO LENDER OF LAST RESORT
+        chips:
+        - '1907'
+        at: 0.0
+      types:
+      - explainer
+      - fx_empty_chair
+    cam: push toward the figures
+    cut: hard
+    sfx: creak + thud
+    needs:
+    - explainer
+    fallback:
+      view: *id003
+      names: false
+      pins:
+      - name: NO LENDER OF LAST RESO
+        lat: 38.8977
+        lon: -77.0365
+        dir: r
+        at: 0.05
+      chips: []
+      big:
+        text: NO LENDER OF
+        sub: New York, 1907
+        at: 0.4
+      pulse:
+      - lat: 38.8977
+        lon: -77.0365
+        color: gold
+        at: 0.7
+        n: 2
+      types:
+      - pins
+      - counter
+      - pulse
+    id: 12b
+- i: 13
+  text: If people panicked and wanted their cash back, nobody had to save them.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: bank_hall
+        light: day
+        figures:
+        - pose: queue
+          x: 0.15
+        - pose: queue
+          x: 0.25
+        - pose: queue
+          x: 0.35
+        - pose: queue
+          x: 0.45
+        - pose: clerk
+          x: 0.7
+          flip: true
+        props:
+        - name: cash
+          x: 0.62
+          y: 0.55
+          anim: payout
+          at: 0.3
+        - name: shutter
+          x: 0.7
+          y: 0.4
+          anim: down
+          at: 2.0
+        motion:
+        - queue
+        - shutter
+        label: NO RESCUE
+        at: 0.0
+      types:
+      - stage
+      - set_bank_hall
+      - fx_queue
+      - fx_shutter
+    cam: pan-r slide
+    cut: hard
+    sfx: coins + thud
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: NO RESCUE
+        lat: 40.7484
+        lon: -73.9849
+        dir: r
+        at: 0.05
+      chips: []
+      xs:
+      - lat: 40.752399999999994
+        lon: -73.9789
+        at: 0.6
+      big:
+        text: NO RESCUE
+        sub: New York, 1907
+        at: 0.4
+      types:
+      - pins
+      - mark
+      - counter
+    id: 13a
+- i: 14
+  text: The fear jumped from copper to the trust companies. These were lightly regulated banks that paid high interest and kept little cash.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: jump
+        label: TRUST COMPANIES
+        chips:
+        - COPPER
+        - TRUSTS
+        at: 0.0
+      types:
+      - explainer
+      - fx_jump
+    cam: pull wide
+    cut: hard
+    sfx: riser + ping
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: TRUST COMPANIES
+        lat: 40.7484
+        lon: -73.9849
+        dir: r
+        at: 0.05
+      chips: []
+      pulse:
+      - lat: 40.7484
+        lon: -73.9849
+        color: gold
+        at: 0.3
+        n: 2
+      big:
+        text: TRUST
+        sub: New York, 1907
+        at: 0.4
+      types:
+      - pins
+      - pulse
+      - counter
+    id: 14a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      chart:
+        title: Cash kept in reserve, illustrative
+        kind: bars
+        bars:
+        - label: NATIONAL BANKS
+          value: 25
+        - label: TRUST COMPANIES
+          value: 5
+        at: 0.2
+        dur: 1.8
+        real: false
+    cam: drift up
+    cut: hard
+    sfx: draw + ping
+    id: 14b
+- i: 15
+  text: The third biggest in New York was the Knickerbocker Trust, a marble temple on Fifth Avenue.
+  shots:
+  - kind: map
+    dur: 2.55
+    scene:
+      view: *id002
+      names: false
+      portrait:
+        q: Knickerbocker Trust Company building Fifth Avenue 34th Street 1900s
+        name: KNICKERBOCKER TRUST
+        role: Fifth Avenue & 34th
+        side: r
+        frame: rect
+        must: the columned Stanford White building, people in front if possible
+        at: 0.05
+      types:
+      - portrait
+    cam: push in slowly
+    cut: hard
+    sfx: thud
+    needs:
+    - portrait
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: KNICKERBOCKER TRUST
+        lat: 40.7484
+        lon: -73.9849
+        dir: r
+        at: 0.05
+      chips:
+      - text: KNICKERBOCKER TRUST
+        color: gold
+        at: 0.5
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.1
+      pulse:
+      - lat: 40.7484
+        lon: -73.9849
+        color: gold
+        at: 0.7
+        n: 2
+      types:
+      - pins
+      - highlight
+      - pulse
+    id: 15a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id001
+      names: false
+      street:
+        area: midtown
+        pins:
+        - name: KNICKERBOCKER TRUST
+          loc:
+          - 40.7484
+          - -73.9849
+          at: 0.05
+        - name: MORGAN LIBRARY
+          loc:
+          - 40.7492
+          - -73.9815
+          at: 0.39999999999999997
+        motion:
+        - glow
+        label: A MARBLE TEMPLE
+        light: day
+        at: 0.0
+        mover: cab
+      types:
+      - street
+      - area_midtown
+      - pins
+      - movers
+    cam: pull back
+    cut: hard
+    sfx: whoosh + hooves
+    needs:
+    - street
+    fallback:
+      view: *id001
+      names: false
+      pins:
+      - name: KNICKERBOCKER TRUST
+        lat: 40.7484
+        lon: -73.9849
+        dir: r
+        at: 0.05
+      - name: MORGAN LIBRARY
+        lat: 40.7492
+        lon: -73.9815
+        dir: l
+        at: 0.39999999999999997
+      chips:
+      - text: A MARBLE TEMPLE
+        color: gold
+        at: 0.5
+      types:
+      - pins
+      - pulse
+      - mark
+      pulse:
+      - lat: 40.7484
+        lon: -73.9849
+        color: gold
+        at: 0.4
+        n: 2
+      xs:
+      - lat: 40.7514
+        lon: -73.98089999999999
+        at: 0.9
+    id: 15b
+- i: 16
+  text: Its president, Charles Barney, had business links to the men behind the copper corner.
+  shots:
+  - kind: map
+    dur: 2.5
+    scene:
+      view: *id002
+      names: false
+      portrait:
+        q: Charles T. Barney
+        name: CHARLES T. BARNEY
+        role: president, Knickerbocker Trust
+        side: l
+        frame: oval
+        must: Barney's face
+        at: 0.05
+      types:
+      - portrait
+    cam: pan-l drift
+    cut: hard
+    sfx: thud
+    needs:
+    - portrait
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: CHARLES T. BARNEY
+        lat: 40.7484
+        lon: -73.9849
+        dir: r
+        at: 0.05
+      chips: []
+      arrows:
+      - pts:
+        - - 40.736399999999996
+          - -74.00489999999999
+        - - 40.7484
+          - -73.9849
+        label: ''
+        color: gold
+        at: 0.2
+        dur: 1.2
+      big:
+        text: CHARLES T.
+        sub: New York, 1907
+        at: 0.4
+      types:
+      - pins
+      - route
+      - counter
+    id: 16a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: links
+        label: LINKED TO THE CORNER
+        chips:
+        - BARNEY
+        - HEINZE
+        - MORSE
+        at: 0.0
+      types:
+      - explainer
+      - fx_links
+    cam: drift with slow parallax
+    cut: hard
+    sfx: ping + riser
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: LINKED TO THE CORNER
+        lat: 40.7484
+        lon: -73.9849
+        dir: r
+        at: 0.05
+      chips:
+      - text: LINKED TO THE CORNER
+        color: gold
+        at: 0.5
+      xs:
+      - lat: 40.752399999999994
+        lon: -73.9789
+        at: 0.6
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.5
+      types:
+      - pins
+      - mark
+      - highlight
+    id: 16b
+- i: 17
+  text: On the twenty-first of October, a big bank said it would no longer clear the Knickerbocker's cheques. The news was out by morning.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      doc:
+        kind: cheque
+        title: KNICKERBOCKER TRUST CO.
+        lines:
+        - PAY TO THE ORDER OF
+        sign: []
+        label: 21 OCTOBER 1907
+        at: 0.0
+        stamp: NOT CLEARED
+      types:
+      - doc
+      - doc_cheque
+      - stamp
+    cam: push toward the figures
+    cut: hard
+    sfx: stamp + thud
+    needs:
+    - doc
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: 21 OCTOBER 1907
+        lat: 40.7484
+        lon: -73.9849
+        dir: r
+        at: 0.05
+      chips: []
+      big:
+        text: 21 OCTOBER
+        sub: New York, 1907
+        at: 0.4
+      pulse:
+      - lat: 40.7484
+        lon: -73.9849
+        color: gold
+        at: 0.7
+        n: 2
+      types:
+      - pins
+      - counter
+      - pulse
+    id: 17a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: spread
+        label: OUT BY MORNING
+        chips:
+        - NEWS
+        at: 0.0
+      types:
+      - explainer
+      - fx_spread
+    cam: pan-r slide
+    cut: hard
+    sfx: paper + riser
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: OUT BY MORNING
+        lat: 40.7484
+        lon: -73.9849
+        dir: r
+        at: 0.05
+      chips: []
+      xs:
+      - lat: 40.752399999999994
+        lon: -73.9789
+        at: 0.6
+      big:
+        text: OUT BY
+        sub: New York, 1907
+        at: 0.4
+      types:
+      - pins
+      - mark
+      - counter
+    id: 17b
+- i: 18
+  text: Morgan had just come back from a church meeting in Virginia. His men studied the Knickerbocker's books through the night.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view:
+        lat: 39.2
+        lon: -75.5
+        span: 9
+      names: false
+      pins:
+      - name: RICHMOND
+        lat: 37.5407
+        lon: -77.436
+        dir: l
+        at: 0.1
+      - name: NEW YORK
+        lat: 40.7128
+        lon: -74.006
+        dir: r
+        at: 0.3
+      arrows:
+      - pts:
+        - - 37.5407
+          - -77.436
+        - - 38.9
+          - -76.6
+        - - 40.2
+          - -74.7
+        - - 40.7128
+          - -74.006
+        label: ''
+        color: gold
+        at: 0.4
+        dur: 1.8
+      movers:
+      - icon: dot
+        pts:
+        - - 37.5407
+          - -77.436
+        - - 38.9
+          - -76.6
+        - - 40.2
+          - -74.7
+        - - 40.7128
+          - -74.006
+        n: 1
+        period: 3.0
+        color: gold
+        at: 0.4
+        loop: false
+      chips:
+      - text: BACK FROM VIRGINIA
+        color: gold
+        at: 0.5
+    cam: pull wide
+    cut: hard
+    sfx: train + whoosh
+    id: 18a
+  - kind: footage
+    src: factory/stock/panic1907/broker-office/evidence_ledger_a.mp4
+    start: 0.3
+    label: 1913 FILM, STAGED
+    scene:
+      view: *id002
+      types:
+      - film
+    dur: rest
+    cam: drift up (sepia grade + grain)
+    sfx: pages + whoosh
+    cut: hard
+    id: 18b
+- i: 19
+  text: Their answer was cold. They could not be sure the Knickerbocker was solid. Morgan decided not to save it.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: verdict
+        label: NOT SURE IT WAS SOLID
+        chips:
+        - KNICKERBOCKER
+        at: 0.0
+      types:
+      - explainer
+      - fx_verdict
+    cam: push in slowly
+    cut: hard
+    sfx: creak + thud
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: NOT SURE IT WAS SOLID
+        lat: 40.7484
+        lon: -73.9849
+        dir: r
+        at: 0.05
+      chips:
+      - text: NOT SURE IT WAS SOLID
+        color: gold
+        at: 0.5
+      arrows:
+      - pts:
+        - - 40.736399999999996
+          - -74.00489999999999
+        - - 40.7484
+          - -73.9849
+        label: ''
+        color: gold
+        at: 0.2
+        dur: 1.2
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.5
+      types:
+      - pins
+      - route
+      - highlight
+    id: 19a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: study
+        light: lamp
+        figures:
+        - pose: refuse
+          x: 0.45
+          name: MORGAN
+        - pose: hold_ledger
+          x: 0.7
+          flip: true
+        props:
+        - name: file
+          x: 0.62
+          y: 0.6
+          anim: push_away
+          at: 1.2
+        motion:
+        - refuse
+        label: NO RESCUE
+        at: 0.0
+      types:
+      - stage
+      - set_study
+      - fx_refuse
+    cam: pull back
+    cut: hard
+    sfx: paper + thud
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: NO RESCUE
+        lat: 40.7492
+        lon: -73.9815
+        dir: r
+        at: 0.05
+      chips: []
+      pulse:
+      - lat: 40.7492
+        lon: -73.9815
+        color: gold
+        at: 0.3
+        n: 2
+      big:
+        text: NO RESCUE
+        sub: New York, 1907
+        at: 0.4
+      types:
+      - pins
+      - pulse
+      - counter
+    id: 19b
+- i: 20
+  text: On the twenty-second of October, the line outside the Knickerbocker stretched down the street.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: facade
+        light: dawn
+        figures:
+        - pose: queue
+          x: 0.1
+        - pose: queue
+          x: 0.17
+        - pose: queue
+          x: 0.24
+        - pose: queue
+          x: 0.31
+        - pose: queue
+          x: 0.38
+        - pose: queue
+          x: 0.45
+        - pose: queue
+          x: 0.52
+        - pose: queue
+          x: 0.59
+        props:
+        - name: columns
+          x: 0.78
+          y: 0.45
+          anim: static
+          at: 0.3
+        motion:
+        - queue_grows
+        - dawn
+        label: 22 OCTOBER 1907
+        at: 0.0
+      types:
+      - stage
+      - set_facade
+      - fx_queue_grows
+      - fx_dawn
+    cam: pan-l drift
+    cut: hard
+    sfx: crowd + whoosh
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: 22 OCTOBER 1907
+        lat: 40.7484
+        lon: -73.9849
+        dir: r
+        at: 0.05
+      chips:
+      - text: 22 OCTOBER 1907
+        color: gold
+        at: 0.5
+      xs:
+      - lat: 40.752399999999994
+        lon: -73.9789
+        at: 0.6
+      arrows:
+      - pts:
+        - - 40.736399999999996
+          - -74.00489999999999
+        - - 40.7484
+          - -73.9849
+        label: ''
+        color: gold
+        at: 0.6000000000000001
+        dur: 1.2
+      types:
+      - pins
+      - mark
+      - route
+    id: 20a
+- i: 21
+  text: Clerks paid out about eight million dollars in less than three hours. Then, around noon, the doors closed.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: bank_hall
+        light: day
+        figures:
+        - pose: clerk
+          x: 0.3
+        - pose: clerk
+          x: 0.55
+        - pose: queue
+          x: 0.75
+          flip: true
+        - pose: queue
+          x: 0.85
+          flip: true
+        props:
+        - name: cash
+          x: 0.42
+          y: 0.55
+          anim: payout_fast
+          at: 0.1
+        - name: clock
+          x: 0.5
+          y: 0.15
+          anim: sweep_9_12
+          at: 0.1
+        motion:
+        - payout
+        - clock
+        label: ''
+        at: 0.0
+      types:
+      - stage
+      - set_bank_hall
+      - fx_payout
+      - fx_clock
+      big:
+        text: $8M
+        sub: paid out in under 3 hours
+        at: 0.4
+    cam: drift with slow parallax
+    cut: hard
+    sfx: coins + count
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: NEW YORK
+        lat: 40.7484
+        lon: -73.9849
+        dir: r
+        at: 0.05
+      chips: []
+      big:
+        text: $8M
+        sub: paid out in under 3 hours
+        at: 0.4
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.5
+      types:
+      - counter
+      - highlight
+      - pins
+    id: 21a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: door
+        light: day
+        figures:
+        - pose: stand
+          x: 0.25
+          flip: true
+        - pose: stand
+          x: 0.35
+          flip: true
+        props:
+        - name: doors
+          x: 0.62
+          y: 0.5
+          anim: swing_shut
+          at: 0.4
+        - name: sign
+          x: 0.62
+          y: 0.3
+          anim: static
+          at: 1.4
+          text: CLOSED
+        motion:
+        - doors
+        label: CLOSED, NOON
+        at: 0.0
+      types:
+      - stage
+      - set_door
+      - fx_doors
+    cam: push toward the figures
+    cut: hard
+    sfx: door slam + thud
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: CLOSED, NOON
+        lat: 40.7484
+        lon: -73.9849
+        dir: r
+        at: 0.05
+      chips: []
+      arrows:
+      - pts:
+        - - 40.736399999999996
+          - -74.00489999999999
+        - - 40.7484
+          - -73.9849
+        label: ''
+        color: gold
+        at: 0.2
+        dur: 1.2
+      big:
+        text: CLOSED
+        sub: New York, 1907
+        at: 0.4
+      types:
+      - pins
+      - route
+      - counter
+    id: 21b
+- i: 22
+  text: Charles Barney never recovered. He died a few weeks later.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: study
+        light: lamp
+        figures:
+        - pose: sit
+          x: 0.5
+          name: BARNEY
+        props:
+        - name: candle
+          x: 0.68
+          y: 0.55
+          anim: burn_out
+          at: 0.4
+        - name: chair
+          x: 0.5
+          y: 0.6
+          anim: empty
+          at: 2.2
+        motion:
+        - fade
+        label: DIED, NOVEMBER 1907
+        at: 0.0
+      types:
+      - stage
+      - set_study
+      - fx_fade
+    cam: pan-r slide
+    cut: hard
+    sfx: hush + ping
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: DIED, NOVEMBER 1907
+        lat: 40.7484
+        lon: -73.9849
+        dir: r
+        at: 0.05
+      chips:
+      - text: DIED, NOVEMBER 1907
+        color: gold
+        at: 0.5
+      xs:
+      - lat: 40.752399999999994
+        lon: -73.9789
+        at: 0.6
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.5
+      types:
+      - pins
+      - mark
+      - highlight
+    id: 22a
+- i: 23
+  text: Now every depositor in New York asked the same question. Is my bank next?
+  shots:
+  - kind: footage
+    src: factory/stock/panic1907/crowd/loc_curb_crowd_bank.mp4
+    start: 0.0
+    label: PERIOD FILM
+    scene:
+      view: *id002
+      types:
+      - film
+    dur: rest
+    cam: pull wide (sepia grade + grain)
+    sfx: crowd + whoosh
+    cut: hard
+    id: 23a
+- i: 24
+  text: The next target was the Trust Company of America. People lined up before dawn.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: &id004
+        lat: 40.708
+        lon: -74.01
+        span: 0.1
+      names: false
+      street:
+        area: downtown
+        pins:
+        - name: TRUST CO. OF AMERICA
+          loc:
+          - 40.7068
+          - -74.0092
+          at: 0.05
+        - name: WALL STREET
+          loc:
+          - 40.7066
+          - -74.0085
+          at: 0.39999999999999997
+        motion:
+        - dawn
+        - queue
+        label: 37 WALL STREET
+        light: dawn
+        at: 0.0
+        mover: queue
+      types:
+      - street
+      - area_downtown
+      - pins
+      - movers
+    cam: drift up
+    cut: hard
+    sfx: whoosh + ping
+    needs:
+    - street
+    fallback:
+      view: *id004
+      names: false
+      pins:
+      - name: TRUST CO. OF AMERICA
+        lat: 40.7068
+        lon: -74.0092
+        dir: r
+        at: 0.05
+      - name: WALL STREET
+        lat: 40.7066
+        lon: -74.0085
+        dir: l
+        at: 0.39999999999999997
+      chips:
+      - text: 37 WALL STREET
+        color: gold
+        at: 0.5
+      types:
+      - pins
+      - pulse
+      - mark
+      pulse:
+      - lat: 40.7068
+        lon: -74.0092
+        color: gold
+        at: 0.4
+        n: 2
+      xs:
+      - lat: 40.7098
+        lon: -74.0052
+        at: 0.9
+    id: 24a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: facade
+        light: night
+        figures:
+        - pose: queue
+          x: 0.12
+        - pose: queue
+          x: 0.2
+        - pose: queue
+          x: 0.28
+        - pose: lantern
+          x: 0.36
+        - pose: queue
+          x: 0.44
+        - pose: queue
+          x: 0.52
+        props:
+        - name: lantern
+          x: 0.36
+          y: 0.45
+          anim: flicker
+          at: 0.1
+        motion:
+        - dawn
+        - queue
+        label: BEFORE DAWN
+        at: 0.0
+      types:
+      - stage
+      - set_facade
+      - fx_dawn
+      - fx_queue
+    cam: push in slowly
+    cut: hard
+    sfx: hush + steps
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: BEFORE DAWN
+        lat: 40.7068
+        lon: -74.0092
+        dir: r
+        at: 0.05
+      chips: []
+      xs:
+      - lat: 40.7108
+        lon: -74.0032
+        at: 0.6
+      big:
+        text: BEFORE DAWN
+        sub: New York, 1907
+        at: 0.4
+      types:
+      - pins
+      - mark
+      - counter
+    id: 24b
+- i: 25
+  text: Morgan sent a young banker named Benjamin Strong to check its books. Strong reported it was in trouble, but basically sound.
+  shots:
+  - kind: map
+    dur: 3.0
+    scene:
+      view: *id002
+      names: false
+      portrait:
+        q: Benjamin Strong Jr.
+        name: BENJAMIN STRONG
+        role: sent by Morgan
+        side: l
+        frame: oval
+        must: Strong's face (Bain, PD)
+        at: 0.05
+      types:
+      - portrait
+    cam: pull back
+    cut: hard
+    sfx: thud
+    needs:
+    - portrait
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: BENJAMIN STRONG
+        lat: 40.7068
+        lon: -74.0092
+        dir: r
+        at: 0.05
+      chips:
+      - text: BENJAMIN STRONG
+        color: gold
+        at: 0.5
+      arrows:
+      - pts:
+        - - 40.6948
+          - -74.0292
+        - - 40.7068
+          - -74.0092
+        label: ''
+        color: gold
+        at: 0.2
+        dur: 1.2
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.5
+      types:
+      - pins
+      - route
+      - highlight
+    id: 25a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: office
+        light: lamp
+        figures:
+        - pose: read
+          x: 0.5
+          name: STRONG
+        props:
+        - name: ledger
+          x: 0.5
+          y: 0.62
+          anim: turn_pages
+          at: 0.2
+        - name: lamp
+          x: 0.72
+          y: 0.35
+          anim: static
+          at: 0.3
+        - name: stamp
+          x: 0.62
+          y: 0.58
+          anim: stamp_gold
+          at: 2.6
+          text: SOUND
+        motion:
+        - pages
+        - stamp
+        label: BASICALLY SOUND
+        at: 0.0
+      types:
+      - stage
+      - set_office
+      - fx_pages
+      - fx_stamp
+    cam: pan-l drift
+    cut: hard
+    sfx: pages + stamp
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: BASICALLY SOUND
+        lat: 40.7068
+        lon: -74.0092
+        dir: r
+        at: 0.05
+      chips: []
+      pulse:
+      - lat: 40.7068
+        lon: -74.0092
+        color: gold
+        at: 0.3
+        n: 2
+      big:
+        text: BASICALLY
+        sub: New York, 1907
+        at: 0.4
+      types:
+      - pins
+      - pulse
+      - counter
+    id: 25b
+- i: 26
+  text: 'By the usual telling, Morgan said: this, then, is the place to stop the trouble.'
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: office
+        light: lamp
+        figures:
+        - pose: point
+          x: 0.4
+          name: MORGAN
+        - pose: stand
+          x: 0.62
+          flip: true
+        - pose: stand
+          x: 0.75
+          flip: true
+        props:
+        - name: wall_map
+          x: 0.78
+          y: 0.35
+          anim: static
+          at: 0.3
+        - name: ring
+          x: 0.78
+          y: 0.4
+          anim: pulse
+          at: 0.8
+        motion:
+        - point
+        label: BY THE USUAL TELLING
+        at: 0.0
+      types:
+      - stage
+      - set_office
+      - fx_point
+    cam: drift with slow parallax
+    cut: hard
+    sfx: thud + ping
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: BY THE USUAL TELLING
+        lat: 40.7066
+        lon: -74.0105
+        dir: r
+        at: 0.05
+      chips:
+      - text: BY THE USUAL TELLING
+        color: gold
+        at: 0.5
+      xs:
+      - lat: 40.7106
+        lon: -74.0045
+        at: 0.6
+      arrows:
+      - pts:
+        - - 40.6946
+          - -74.03049999999999
+        - - 40.7066
+          - -74.0105
+        label: ''
+        color: gold
+        at: 0.6000000000000001
+        dur: 1.2
+      types:
+      - pins
+      - mark
+      - route
+    id: 26a
+- i: 27
+  text: Cash was carried in through the crowds. The Trust Company of America survived the day.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: facade
+        light: day
+        figures:
+        - pose: carry_bag
+          x: 0.3
+        - pose: carry_bag
+          x: 0.42
+        - pose: queue
+          x: 0.6
+          flip: true
+        - pose: queue
+          x: 0.7
+          flip: true
+        - pose: queue
+          x: 0.8
+          flip: true
+        props:
+        - name: bags
+          x: 0.36
+          y: 0.55
+          anim: carry_in
+          at: 0.2
+        motion:
+        - carry
+        - crowd
+        label: CASH CARRIED IN
+        at: 0.0
+      types:
+      - stage
+      - set_facade
+      - fx_carry
+      - fx_crowd
+    cam: push toward the figures
+    cut: hard
+    sfx: crowd + coins
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: CASH CARRIED IN
+        lat: 40.7068
+        lon: -74.0092
+        dir: r
+        at: 0.05
+      chips:
+      - text: CASH CARRIED IN
+        color: gold
+        at: 0.5
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.1
+      pulse:
+      - lat: 40.7068
+        lon: -74.0092
+        color: gold
+        at: 0.7
+        n: 2
+      types:
+      - pins
+      - highlight
+      - pulse
+    id: 27a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: clock_open
+        label: SURVIVED THE DAY
+        chips:
+        - 3 P.M.
+        at: 0.0
+      types:
+      - explainer
+      - fx_clock_open
+    cam: pan-r slide
+    cut: hard
+    sfx: ping + thud
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: SURVIVED THE DAY
+        lat: 40.7068
+        lon: -74.0092
+        dir: r
+        at: 0.05
+      chips: []
+      big:
+        text: SURVIVED THE
+        sub: New York, 1907
+        at: 0.4
+      arrows:
+      - pts:
+        - - 40.6948
+          - -74.0292
+        - - 40.7068
+          - -74.0092
+        label: ''
+        color: gold
+        at: 0.6000000000000001
+        dur: 1.2
+      types:
+      - pins
+      - counter
+      - route
+    id: 27b
+- i: 28
+  text: Washington moved too. Treasury Secretary George Cortelyou came to New York and put about twenty-five million dollars of government money into the banks.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: &id005
+        lat: 39.5
+        lon: -76.5
+        span: 14
+      names: false
+      pins:
+      - name: WASHINGTON
+        lat: 38.8977
+        lon: -77.0365
+        dir: l
+        at: 0.1
+      - name: NEW YORK
+        lat: 40.7128
+        lon: -74.006
+        dir: r
+        at: 0.3
+      arrows:
+      - pts:
+        - - 38.8977
+          - -77.0365
+        - - 39.3
+          - -76.6
+        - - 40.2
+          - -74.9
+        - - 40.7128
+          - -74.006
+        label: ''
+        color: gold
+        at: 0.4
+        dur: 1.6
+      movers:
+      - icon: dot
+        pts:
+        - - 38.8977
+          - -77.0365
+        - - 39.3
+          - -76.6
+        - - 40.2
+          - -74.9
+        - - 40.7128
+          - -74.006
+        n: 1
+        period: 2.8
+        color: gold
+        at: 0.4
+        loop: false
+      chips:
+      - text: THE TREASURY MOVES
+        color: gold
+        at: 0.5
+    cam: pull wide
+    cut: hard
+    sfx: train + whoosh
+    id: 28a
+  - kind: map
+    dur: 3.0
+    scene:
+      view: *id002
+      names: false
+      portrait:
+        q: George B. Cortelyou
+        name: GEORGE CORTELYOU
+        role: Treasury Secretary
+        side: r
+        frame: oval
+        must: Cortelyou's face
+        at: 0.05
+      types:
+      - portrait
+    cam: drift up
+    cut: hard
+    sfx: thud
+    needs:
+    - portrait
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: GEORGE CORTELYOU
+        lat: 38.8977
+        lon: -77.0365
+        dir: r
+        at: 0.05
+      chips:
+      - text: GEORGE CORTELYOU
+        color: gold
+        at: 0.5
+      xs:
+      - lat: 38.9017
+        lon: -77.0305
+        at: 0.6
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.5
+      types:
+      - pins
+      - mark
+      - highlight
+    id: 28b
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: deposit
+        label: GOVERNMENT MONEY
+        chips:
+        - TREASURY
+        at: 0.0
+      types:
+      - explainer
+      - fx_deposit
+      big:
+        text: $25M
+        sub: of government money into the banks, October 1907
+        at: 0.5
+    cam: push in slowly
+    cut: hard
+    sfx: coins + count
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: GOVERNMENT MONEY
+        lat: 40.7066
+        lon: -74.0105
+        dir: r
+        at: 0.05
+      chips:
+      - text: GOVERNMENT MONEY
+        color: gold
+        at: 0.5
+      pulse:
+      - lat: 40.7066
+        lon: -74.0105
+        color: gold
+        at: 0.3
+        n: 2
+      arrows:
+      - pts:
+        - - 40.6946
+          - -74.03049999999999
+        - - 40.7066
+          - -74.0105
+        label: ''
+        color: gold
+        at: 0.6000000000000001
+        dur: 1.2
+      types:
+      - pins
+      - pulse
+      - route
+    id: 28c
+- i: 29
+  text: But the government was not running the rescue. Morgan was.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: who_runs
+        label: MORGAN WAS
+        chips:
+        - WASHINGTON
+        - MORGAN
+        at: 0.0
+      types:
+      - explainer
+      - fx_who_runs
+    cam: pull back
+    cut: hard
+    sfx: riser + thud
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: MORGAN WAS
+        lat: 40.7066
+        lon: -74.0105
+        dir: r
+        at: 0.05
+      chips: []
+      big:
+        text: MORGAN WAS
+        sub: New York, 1907
+        at: 0.4
+      xs:
+      - lat: 40.7106
+        lon: -74.0045
+        at: 1.0
+      types:
+      - pins
+      - counter
+      - mark
+    id: 29a
+- i: 30
+  text: On the twenty-fourth of October, the president of the Stock Exchange walked across the street to Morgan's office.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id004
+      names: false
+      street:
+        area: downtown
+        pins:
+        - name: STOCK EXCHANGE
+          loc:
+          - 40.7069
+          - -74.0113
+          at: 0.05
+        - name: J.P. MORGAN & CO.
+          loc:
+          - 40.7066
+          - -74.0105
+          at: 0.39999999999999997
+        motion:
+        - day
+        label: 24 OCTOBER 1907
+        light: day
+        at: 0.0
+        route:
+        - - 40.7069
+          - -74.0113
+        - - 40.7068
+          - -74.0109
+        - - 40.7066
+          - -74.0105
+        mover: walk
+      types:
+      - street
+      - area_downtown
+      - pins
+      - route
+      - movers
+    cam: pan-l drift
+    cut: hard
+    sfx: steps + ping
+    needs:
+    - street
+    fallback:
+      view: *id004
+      names: false
+      pins:
+      - name: STOCK EXCHANGE
+        lat: 40.7069
+        lon: -74.0113
+        dir: r
+        at: 0.05
+      - name: J.P. MORGAN & CO.
+        lat: 40.7066
+        lon: -74.0105
+        dir: l
+        at: 0.39999999999999997
+      chips:
+      - text: 24 OCTOBER 1907
+        color: gold
+        at: 0.5
+      types:
+      - pins
+      - pulse
+      - route
+      pulse:
+      - lat: 40.7069
+        lon: -74.0113
+        color: gold
+        at: 0.4
+        n: 2
+      arrows:
+      - pts:
+        - - 40.7069
+          - -74.0113
+        - - 40.7068
+          - -74.0109
+        - - 40.7066
+          - -74.0105
+        label: ''
+        color: gold
+        at: 0.2
+        dur: 1.4
+    id: 30a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: facade_two
+        light: day
+        figures:
+        - pose: walk
+          x: 0.45
+          name: THOMAS
+        props:
+        - name: exchange_front
+          x: 0.2
+          y: 0.45
+          anim: static
+          at: 0.3
+        - name: morgan_front
+          x: 0.8
+          y: 0.45
+          anim: static
+          at: 0.3
+        motion:
+        - walk_across
+        label: ACROSS THE STREET
+        at: 0.0
+      types:
+      - stage
+      - set_facade_two
+      - fx_walk_across
+    cam: drift with slow parallax
+    cut: hard
+    sfx: steps + whoosh
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: ACROSS THE STREET
+        lat: 40.7066
+        lon: -74.0105
+        dir: r
+        at: 0.05
+      chips:
+      - text: ACROSS THE STREET
+        color: gold
+        at: 0.5
+      arrows:
+      - pts:
+        - - 40.6946
+          - -74.03049999999999
+        - - 40.7066
+          - -74.0105
+        label: ''
+        color: gold
+        at: 0.2
+        dur: 1.2
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.5
+      types:
+      - pins
+      - route
+      - highlight
+    id: 30b
+- i: 31
+  text: Brokers could not borrow money at any price. The interest rate on overnight loans had shot up to one hundred percent.
+  shots:
+  - kind: footage
+    src: factory/stock/panic1907/exchange/saphead_active_pit.mp4
+    start: 0.3
+    label: STAGED, 1920 FILM
+    scene:
+      view: *id002
+      types:
+      - film
+    dur: rest
+    cam: push toward the figures (sepia grade + grain)
+    sfx: crowd + whoosh
+    cut: hard
+    id: 31a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      chart:
+        title: Overnight loan rate, 24 Oct 1907
+        kind: line
+        series:
+        - - 0
+          - 0.08
+        - - 0.4
+          - 0.1
+        - - 0.6
+          - 0.2
+        - - 0.75
+          - 0.55
+        - - 0.85
+          - 0.95
+        - - 1
+          - 0.95
+        marks:
+        - x: 0.85
+          label: 100%
+        at: 0.1
+        dur: 2.2
+        real: true
+      big:
+        text: 100%
+        sub: interest on overnight loans
+        at: 2.0
+    cam: pan-r slide
+    cut: hard
+    sfx: draw + thud
+    id: 31b
+- i: 32
+  text: He said the Exchange might have to close early. Morgan told him it would not close.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: office
+        light: lamp
+        figures:
+        - pose: sit_point
+          x: 0.4
+          name: MORGAN
+        - pose: plead
+          x: 0.64
+          flip: true
+          name: THOMAS
+        props:
+        - name: desk
+          x: 0.5
+          y: 0.62
+          anim: static
+          at: 0.3
+        motion:
+        - point
+        label: IT WILL NOT CLOSE
+        at: 0.0
+      types:
+      - stage
+      - set_office
+      - fx_point
+    cam: pull wide
+    cut: hard
+    sfx: thud
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: IT WILL NOT CLOSE
+        lat: 40.7066
+        lon: -74.0105
+        dir: r
+        at: 0.05
+      chips: []
+      pulse:
+      - lat: 40.7066
+        lon: -74.0105
+        color: gold
+        at: 0.3
+        n: 2
+      big:
+        text: IT WILL NOT
+        sub: New York, 1907
+        at: 0.4
+      types:
+      - pins
+      - pulse
+      - counter
+    id: 32a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: stay_open
+        label: THE EXCHANGE STAYS OPEN
+        chips:
+        - OPEN
+        at: 0.0
+      types:
+      - explainer
+      - fx_stay_open
+    cam: drift up
+    cut: hard
+    sfx: creak + ping
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: THE EXCHANGE STAYS OPE
+        lat: 40.7069
+        lon: -74.0113
+        dir: r
+        at: 0.05
+      chips:
+      - text: THE EXCHANGE STAYS OPEN
+        color: gold
+        at: 0.5
+      xs:
+      - lat: 40.710899999999995
+        lon: -74.0053
+        at: 0.6
+      arrows:
+      - pts:
+        - - 40.6949
+          - -74.0313
+        - - 40.7069
+          - -74.0113
+        label: ''
+        color: gold
+        at: 0.6000000000000001
+        dur: 1.2
+      types:
+      - pins
+      - mark
+      - route
+    id: 32b
+- i: 33
+  text: Morgan called the bank presidents into his office. Within minutes they pledged more than twenty-three million dollars.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: office
+        light: lamp
+        figures:
+        - pose: stand
+          x: 0.45
+          name: MORGAN
+        - pose: walk
+          x: 0.1
+        - pose: walk
+          x: 0.2
+        - pose: walk
+          x: 0.3
+        - pose: walk
+          x: 0.7
+          flip: true
+        - pose: walk
+          x: 0.8
+          flip: true
+        - pose: walk
+          x: 0.9
+          flip: true
+        props:
+        - name: clock
+          x: 0.5
+          y: 0.15
+          anim: sweep_fast
+          at: 0.2
+        motion:
+        - walk_in
+        - clock
+        label: THE BANK PRESIDENTS
+        at: 0.0
+      types:
+      - stage
+      - set_office
+      - fx_walk_in
+      - fx_clock
+    cam: push in slowly
+    cut: hard
+    sfx: steps + murmur
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: THE BANK PRESIDENTS
+        lat: 40.7066
+        lon: -74.0105
+        dir: r
+        at: 0.05
+      chips:
+      - text: THE BANK PRESIDENTS
+        color: gold
+        at: 0.5
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.1
+      pulse:
+      - lat: 40.7066
+        lon: -74.0105
+        color: gold
+        at: 0.7
+        n: 2
+      types:
+      - pins
+      - highlight
+      - pulse
+    id: 33a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      grid:
+        icon: bank
+        total: 14
+        hi: 14
+        label: $23M+ IN MINUTES
+        at: 0.2
+        cols: 7
+        build: 1.6
+      big:
+        text: $23M+
+        sub: pledged by 14 banks within minutes, 24 Oct 1907
+        at: 1.8
+    cam: pull back
+    cut: hard
+    sfx: coins + thud
+    id: 33b
+- i: 34
+  text: When the money reached the trading floor, it was said the brokers' cheering could be heard outside.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: exchange
+        light: day
+        figures:
+        - pose: cheer
+          x: 0.15
+        - pose: cheer
+          x: 0.3
+        - pose: cheer
+          x: 0.45
+        - pose: cheer
+          x: 0.6
+          flip: true
+        - pose: cheer
+          x: 0.75
+          flip: true
+        - pose: cheer
+          x: 0.9
+          flip: true
+        props:
+        - name: hats
+          x: 0.5
+          y: 0.3
+          anim: toss
+          at: 0.4
+        - name: sound_rings
+          x: 0.5
+          y: 0.5
+          anim: ripple
+          at: 0.6
+        motion:
+        - cheer
+        - ripple
+        label: IT WAS SAID
+        at: 0.0
+      types:
+      - stage
+      - set_exchange
+      - fx_cheer
+      - fx_ripple
+    cam: pan-l drift
+    cut: hard
+    sfx: cheer + whoosh
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: IT WAS SAID
+        lat: 40.7069
+        lon: -74.0113
+        dir: r
+        at: 0.05
+      chips: []
+      arrows:
+      - pts:
+        - - 40.6949
+          - -74.0313
+        - - 40.7069
+          - -74.0113
+        label: ''
+        color: gold
+        at: 0.2
+        dur: 1.2
+      big:
+        text: IT WAS SAID
+        sub: New York, 1907
+        at: 0.4
+      types:
+      - pins
+      - route
+      - counter
+    id: 34a
+- i: 35
+  text: Days later, the City of New York itself was running short. Morgan's group agreed to buy about thirty million dollars of city bonds.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: city_short
+        label: THE CITY RUNS SHORT
+        chips:
+        - CITY HALL
+        at: 0.0
+      types:
+      - explainer
+      - fx_city_short
+    cam: drift with slow parallax
+    cut: hard
+    sfx: drain + thud
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: THE CITY RUNS SHORT
+        lat: 40.7128
+        lon: -74.006
+        dir: r
+        at: 0.05
+      chips:
+      - text: THE CITY RUNS SHORT
+        color: gold
+        at: 0.5
+      xs:
+      - lat: 40.7168
+        lon: -74.0
+        at: 0.6
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.5
+      types:
+      - pins
+      - mark
+      - highlight
+    id: 35a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      doc:
+        kind: bond
+        title: CITY OF NEW YORK
+        lines:
+        - GOLD BOND
+        sign: []
+        label: CITY BONDS
+        at: 0.0
+        stamp: MORGAN'S GROUP
+      types:
+      - doc
+      - doc_bond
+      - stamp
+      big:
+        text: $30M
+        sub: of city bonds, November 1907
+        at: 0.6
+    cam: push toward the figures
+    cut: hard
+    sfx: stamp + count
+    needs:
+    - doc
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: CITY BONDS
+        lat: 40.7128
+        lon: -74.006
+        dir: r
+        at: 0.05
+      chips:
+      - text: CITY BONDS
+        color: gold
+        at: 0.5
+      pulse:
+      - lat: 40.7128
+        lon: -74.006
+        color: gold
+        at: 0.3
+        n: 2
+      arrows:
+      - pts:
+        - - 40.7008
+          - -74.026
+        - - 40.7128
+          - -74.006
+        label: ''
+        color: gold
+        at: 0.6000000000000001
+        dur: 1.2
+      types:
+      - counter
+      - pins
+      - pulse
+      - route
+      big:
+        text: $30M
+        sub: of city bonds, November 1907
+        at: 0.6
+    id: 35b
+- i: 36
+  text: On Sunday, churches across the city were asked to preach calm from the pulpit.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: church
+        light: day
+        figures:
+        - pose: pulpit
+          x: 0.5
+        - pose: sit
+          x: 0.15
+        - pose: sit
+          x: 0.25
+        - pose: sit
+          x: 0.35
+        - pose: sit
+          x: 0.65
+          flip: true
+        - pose: sit
+          x: 0.75
+          flip: true
+        - pose: sit
+          x: 0.85
+          flip: true
+        props:
+        - name: rays
+          x: 0.5
+          y: 0.2
+          anim: glow
+          at: 0.1
+        motion:
+        - rays
+        label: PREACH CALM
+        at: 0.0
+      types:
+      - stage
+      - set_church
+      - fx_rays
+    cam: pan-r slide
+    cut: hard
+    sfx: organ + hush
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: PREACH CALM
+        lat: 40.7128
+        lon: -74.006
+        dir: r
+        at: 0.05
+      chips: []
+      xs:
+      - lat: 40.7168
+        lon: -74.0
+        at: 0.6
+      big:
+        text: PREACH CALM
+        sub: New York, 1907
+        at: 0.4
+      types:
+      - pins
+      - mark
+      - counter
+    id: 36a
+- i: 37
+  text: Each day, Morgan stopped one fire. And each night, a new one started.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: fires
+        label: ONE FIRE A DAY
+        chips:
+        - DAY
+        - NIGHT
+        at: 0.0
+      types:
+      - explainer
+      - fx_fires
+    cam: pull wide
+    cut: hard
+    sfx: fire + whoosh
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: ONE FIRE A DAY
+        lat: 40.7066
+        lon: -74.0105
+        dir: r
+        at: 0.05
+      chips: []
+      pulse:
+      - lat: 40.7066
+        lon: -74.0105
+        color: gold
+        at: 0.3
+        n: 2
+      big:
+        text: ONE FIRE A
+        sub: New York, 1907
+        at: 0.4
+      types:
+      - pins
+      - pulse
+      - counter
+    id: 37a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: skyline
+        light: night
+        figures:
+        - pose: stand
+          x: 0.2
+          name: MORGAN
+        props:
+        - name: glow_red
+          x: 0.75
+          y: 0.35
+          anim: rise
+          at: 0.5
+        - name: moon
+          x: 0.85
+          y: 0.15
+          anim: static
+          at: 0.3
+        motion:
+        - night
+        - glow
+        label: EACH NIGHT, A NEW ONE
+        at: 0.0
+      types:
+      - stage
+      - set_skyline
+      - fx_night
+      - fx_glow
+    cam: drift up
+    cut: hard
+    sfx: riser + hush
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: EACH NIGHT, A NEW ONE
+        lat: 40.7128
+        lon: -74.006
+        dir: r
+        at: 0.05
+      chips:
+      - text: EACH NIGHT, A NEW ONE
+        color: gold
+        at: 0.5
+      xs:
+      - lat: 40.7168
+        lon: -74.0
+        at: 0.6
+      arrows:
+      - pts:
+        - - 40.7008
+          - -74.026
+        - - 40.7128
+          - -74.006
+        label: ''
+        color: gold
+        at: 0.6000000000000001
+        dur: 1.2
+      types:
+      - pins
+      - mark
+      - route
+    id: 37b
+- i: 38
+  text: By the first week of November, two fires were burning at once.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: two_fires
+        label: FIRST WEEK OF NOVEMBER
+        chips:
+        - TRUSTS
+        - MOORE & SCHLEY
+        at: 0.0
+      types:
+      - explainer
+      - fx_two_fires
+    cam: push in slowly
+    cut: hard
+    sfx: fire + thud
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: FIRST WEEK OF NOVEMBER
+        lat: 40.7066
+        lon: -74.0105
+        dir: r
+        at: 0.05
+      chips: []
+      big:
+        text: FIRST WEEK OF
+        sub: New York, 1907
+        at: 0.4
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.5
+      types:
+      - pins
+      - counter
+      - highlight
+    id: 38a
+- i: 39
+  text: 'Fire one: the trust companies were still bleeding cash, and the strong ones refused to help the weak ones.'
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: bleed
+        label: 'FIRE ONE: THE TRUSTS'
+        chips:
+        - CASH
+        at: 0.0
+      types:
+      - explainer
+      - fx_bleed
+    cam: pull back
+    cut: hard
+    sfx: coins + riser
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: 'FIRE ONE: THE TRUSTS'
+        lat: 40.7484
+        lon: -73.9849
+        dir: r
+        at: 0.05
+      chips: []
+      arrows:
+      - pts:
+        - - 40.736399999999996
+          - -74.00489999999999
+        - - 40.7484
+          - -73.9849
+        label: ''
+        color: gold
+        at: 0.2
+        dur: 1.2
+      big:
+        text: 'FIRE ONE: THE'
+        sub: New York, 1907
+        at: 0.4
+      types:
+      - pins
+      - route
+      - counter
+    id: 39a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: boardroom
+        light: lamp
+        figures:
+        - pose: stand_big
+          x: 0.22
+        - pose: stand_big
+          x: 0.36
+        - pose: plead
+          x: 0.62
+          flip: true
+        - pose: plead
+          x: 0.74
+          flip: true
+        - pose: plead
+          x: 0.86
+          flip: true
+        props:
+        - name: turn_away
+          x: 0.3
+          y: 0.5
+          anim: turn
+          at: 0.8
+        motion:
+        - turn_away
+        label: STRONG REFUSED WEAK
+        at: 0.0
+      types:
+      - stage
+      - set_boardroom
+      - fx_turn_away
+    cam: pan-l drift
+    cut: hard
+    sfx: thud + creak
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: STRONG REFUSED WEAK
+        lat: 40.7492
+        lon: -73.9815
+        dir: r
+        at: 0.05
+      chips:
+      - text: STRONG REFUSED WEAK
+        color: gold
+        at: 0.5
+      xs:
+      - lat: 40.7532
+        lon: -73.9755
+        at: 0.6
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.5
+      types:
+      - pins
+      - mark
+      - highlight
+    id: 39b
+- i: 40
+  text: 'Fire two: a big brokerage firm, Moore and Schley, was about to fail.'
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: office
+        light: lamp
+        figures:
+        - pose: slump
+          x: 0.4
+        - pose: head_hands
+          x: 0.62
+          flip: true
+        props:
+        - name: sign
+          x: 0.5
+          y: 0.2
+          anim: static
+          at: 0.0
+          text: MOORE & SCHLEY
+        - name: papers
+          x: 0.5
+          y: 0.5
+          anim: fall
+          at: 0.4
+        motion:
+        - papers_fall
+        - red_tint
+        label: FIRE TWO
+        at: 0.0
+      types:
+      - stage
+      - set_office
+      - fx_papers_fall
+      - fx_red_tint
+    cam: drift with slow parallax
+    cut: hard
+    sfx: paper + thud
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: FIRE TWO
+        lat: 40.7075
+        lon: -74.012
+        dir: r
+        at: 0.05
+      chips:
+      - text: FIRE TWO
+        color: gold
+        at: 0.5
+      pulse:
+      - lat: 40.7075
+        lon: -74.012
+        color: gold
+        at: 0.3
+        n: 2
+      arrows:
+      - pts:
+        - - 40.6955
+          - -74.032
+        - - 40.7075
+          - -74.012
+        label: ''
+        color: gold
+        at: 0.6000000000000001
+        dur: 1.2
+      types:
+      - pins
+      - pulse
+      - route
+    id: 40a
+- i: 41
+  text: Its loans were backed by shares in a southern steel company, Tennessee Coal, Iron and Railroad.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: collateral
+        label: LOANS BACKED BY TC&I
+        chips:
+        - LOAN
+        - SHARES
+        at: 0.0
+      types:
+      - explainer
+      - fx_collateral
+    cam: push toward the figures
+    cut: hard
+    sfx: chain + thud
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: LOANS BACKED BY TC&I
+        lat: 40.7075
+        lon: -74.012
+        dir: r
+        at: 0.05
+      chips: []
+      xs:
+      - lat: 40.7115
+        lon: -74.006
+        at: 0.6
+      big:
+        text: LOANS BACKED
+        sub: New York, 1907
+        at: 0.4
+      types:
+      - pins
+      - mark
+      - counter
+    id: 41a
+  - kind: map
+    dur: rest
+    scene:
+      view:
+        lat: 35.5
+        lon: -84
+        span: 14
+      names: false
+      pins:
+      - name: BIRMINGHAM, ALABAMA
+        lat: 33.5186
+        lon: -86.8104
+        dir: r
+        at: 0.6
+      pulse:
+      - lat: 33.5186
+        lon: -86.8104
+        color: orange
+        at: 0.8
+        n: 2
+      icons:
+      - kind: mill
+        lat: 34.0186
+        lon: -87.7104
+        at: 1.2
+        count: 2
+      chips:
+      - text: TENNESSEE COAL, IRON & RAILROAD
+        color: gold
+        at: 0.5
+    cam: fly south from New York to the southern steel country
+    cut: hard
+    sfx: riser + ping
+    cam_from:
+      lat: 39
+      lon: -78
+      span: 24
+    id: 41b
+- i: 42
+  text: If that firm went down, the whole market could go with it.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: domino
+        label: THE WHOLE MARKET
+        chips:
+        - MOORE & SCHLEY
+        - BANKS
+        - MARKET
+        at: 0.0
+      types:
+      - explainer
+      - fx_domino
+    cam: pan-r slide
+    cut: hard
+    sfx: dominoes + thud
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: THE WHOLE MARKET
+        lat: 40.7069
+        lon: -74.0113
+        dir: r
+        at: 0.05
+      chips:
+      - text: THE WHOLE MARKET
+        color: gold
+        at: 0.5
+      arrows:
+      - pts:
+        - - 40.6949
+          - -74.0313
+        - - 40.7069
+          - -74.0113
+        label: ''
+        color: gold
+        at: 0.2
+        dur: 1.2
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.5
+      types:
+      - pins
+      - route
+      - highlight
+    id: 42a
+- i: 43
+  text: So on Saturday, the second of November, Morgan called everyone to his private library on Thirty-Sixth Street.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id001
+      names: false
+      street:
+        area: midtown
+        pins:
+        - name: MORGAN LIBRARY
+          loc:
+          - 40.7492
+          - -73.9815
+          at: 0.05
+        motion:
+        - night
+        - converge
+        label: 2 NOVEMBER 1907
+        light: night
+        at: 0.0
+        route:
+        - - 40.7425
+          - -73.99
+        - - 40.7455
+          - -73.986
+        - - 40.7492
+          - -73.9815
+        mover: cabs
+      types:
+      - street
+      - area_midtown
+      - pins
+      - route
+      - movers
+    cam: pull wide
+    cut: hard
+    sfx: hooves + riser
+    needs:
+    - street
+    fallback:
+      view: *id001
+      names: false
+      pins:
+      - name: MORGAN LIBRARY
+        lat: 40.7492
+        lon: -73.9815
+        dir: r
+        at: 0.05
+      chips:
+      - text: 2 NOVEMBER 1907
+        color: gold
+        at: 0.5
+      types:
+      - pins
+      - pulse
+      - route
+      pulse:
+      - lat: 40.7492
+        lon: -73.9815
+        color: gold
+        at: 0.4
+        n: 2
+      arrows:
+      - pts:
+        - - 40.7425
+          - -73.99
+        - - 40.7455
+          - -73.986
+        - - 40.7492
+          - -73.9815
+        label: ''
+        color: gold
+        at: 0.2
+        dur: 1.4
+    id: 43a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: facade
+        light: night
+        figures:
+        - pose: walk
+          x: 0.25
+        - pose: walk
+          x: 0.38
+        - pose: walk
+          x: 0.5
+        - pose: walk
+          x: 0.7
+          flip: true
+        props:
+        - name: library_front
+          x: 0.5
+          y: 0.45
+          anim: static
+          at: 0.3
+        - name: door
+          x: 0.5
+          y: 0.55
+          anim: open
+          at: 0.6
+        - name: gaslamp
+          x: 0.2
+          y: 0.4
+          anim: flicker
+          at: 0.1
+        motion:
+        - arrive
+        - gaslamps
+        label: 36TH STREET
+        at: 0.0
+      types:
+      - stage
+      - set_facade
+      - fx_arrive
+      - fx_gaslamps
+    cam: drift up
+    cut: hard
+    sfx: steps + door
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: 36TH STREET
+        lat: 40.7492
+        lon: -73.9815
+        dir: r
+        at: 0.05
+      chips: []
+      pulse:
+      - lat: 40.7492
+        lon: -73.9815
+        color: gold
+        at: 0.3
+        n: 2
+      big:
+        text: 36TH STREET
+        sub: New York, 1907
+        at: 0.4
+      types:
+      - pins
+      - pulse
+      - counter
+    id: 43b
+- i: 44
+  text: The trust company presidents sat in one room. Morgan's own bankers sat in another.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: two_rooms
+        label: ONE ROOM... ANOTHER
+        chips:
+        - TRUST PRESIDENTS
+        - MORGAN'S BANKERS
+        at: 0.0
+      types:
+      - explainer
+      - fx_two_rooms
+    cam: push in slowly
+    cut: hard
+    sfx: whoosh + ping
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: ONE ROOM... ANOTHER
+        lat: 40.7492
+        lon: -73.9815
+        dir: r
+        at: 0.05
+      chips:
+      - text: ONE ROOM... ANOTHER
+        color: gold
+        at: 0.5
+      xs:
+      - lat: 40.7532
+        lon: -73.9755
+        at: 0.6
+      arrows:
+      - pts:
+        - - 40.7372
+          - -74.0015
+        - - 40.7492
+          - -73.9815
+        label: ''
+        color: gold
+        at: 0.6000000000000001
+        dur: 1.2
+      types:
+      - pins
+      - mark
+      - route
+    id: 44a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: library_hall
+        light: lamp
+        figures:
+        - pose: sit
+          x: 0.2
+        - pose: sit
+          x: 0.35
+        - pose: argue
+          x: 0.5
+        - pose: sit
+          x: 0.65
+        - pose: sit
+          x: 0.8
+        props:
+        - name: ledgers
+          x: 0.5
+          y: 0.62
+          anim: static
+          at: 0.3
+        - name: clock
+          x: 0.5
+          y: 0.15
+          anim: tick
+          at: 0.1
+        motion:
+        - tense
+        - lamp_flicker
+        label: THE TRUST PRESIDENTS
+        at: 0.0
+      types:
+      - stage
+      - set_library_hall
+      - fx_tense
+      - fx_lamp_flicker
+    cam: pull back
+    cut: hard
+    sfx: murmur + thud
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: THE TRUST PRESIDENTS
+        lat: 40.7492
+        lon: -73.9815
+        dir: r
+        at: 0.05
+      chips:
+      - text: THE TRUST PRESIDENTS
+        color: gold
+        at: 0.5
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.1
+      pulse:
+      - lat: 40.7492
+        lon: -73.9815
+        color: gold
+        at: 0.7
+        n: 2
+      types:
+      - pins
+      - highlight
+      - pulse
+    id: 44b
+- i: 45
+  text: Morgan sat alone in his study, under his paintings, playing patience with a deck of cards.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: study
+        light: lamp
+        figures:
+        - pose: cards
+          x: 0.5
+          name: MORGAN
+        props:
+        - name: cards
+          x: 0.5
+          y: 0.62
+          anim: patience
+          at: 0.1
+        - name: painting
+          x: 0.22
+          y: 0.3
+          anim: static
+          at: 0.3
+        - name: painting
+          x: 0.5
+          y: 0.25
+          anim: static
+          at: 0.3
+        - name: painting
+          x: 0.78
+          y: 0.3
+          anim: static
+          at: 0.3
+        - name: cigar_smoke
+          x: 0.56
+          y: 0.45
+          anim: drift
+          at: 0.1
+        motion:
+        - cards
+        - smoke
+        label: ALONE
+        at: 0.0
+      types:
+      - stage
+      - set_study
+      - fx_cards
+      - fx_smoke
+    cam: pan-l drift
+    cut: hard
+    sfx: cards + hush
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: ALONE
+        lat: 40.7492
+        lon: -73.9815
+        dir: r
+        at: 0.05
+      chips: []
+      arrows:
+      - pts:
+        - - 40.7372
+          - -74.0015
+        - - 40.7492
+          - -73.9815
+        label: ''
+        color: gold
+        at: 0.2
+        dur: 1.2
+      big:
+        text: ALONE
+        sub: New York, 1907
+        at: 0.4
+      types:
+      - pins
+      - route
+      - counter
+    id: 45a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: patience
+        label: PATIENCE
+        chips:
+        - A DECK OF CARDS
+        at: 0.0
+      types:
+      - explainer
+      - fx_patience
+    cam: drift with slow parallax
+    cut: hard
+    sfx: cards + ping
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: PATIENCE
+        lat: 40.7492
+        lon: -73.9815
+        dir: r
+        at: 0.05
+      chips:
+      - text: PATIENCE
+        color: gold
+        at: 0.5
+      xs:
+      - lat: 40.7532
+        lon: -73.9755
+        at: 0.6
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.5
+      types:
+      - pins
+      - mark
+      - highlight
+    id: 45b
+- i: 46
+  text: Hours passed. Midnight passed. The trust presidents argued and would not agree.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: clock
+        label: MIDNIGHT
+        chips:
+        - '9'
+        - '12'
+        - '1'
+        at: 0.0
+      types:
+      - explainer
+      - fx_clock
+    cam: push toward the figures
+    cut: hard
+    sfx: tick + chime
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: MIDNIGHT
+        lat: 40.7492
+        lon: -73.9815
+        dir: r
+        at: 0.05
+      chips:
+      - text: MIDNIGHT
+        color: gold
+        at: 0.5
+      pulse:
+      - lat: 40.7492
+        lon: -73.9815
+        color: gold
+        at: 0.3
+        n: 2
+      arrows:
+      - pts:
+        - - 40.7372
+          - -74.0015
+        - - 40.7492
+          - -73.9815
+        label: ''
+        color: gold
+        at: 0.6000000000000001
+        dur: 1.2
+      types:
+      - pins
+      - pulse
+      - route
+    id: 46a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: library_hall
+        light: lamp
+        figures:
+        - pose: argue
+          x: 0.25
+        - pose: point
+          x: 0.4
+        - pose: argue
+          x: 0.55
+          flip: true
+        - pose: slam
+          x: 0.7
+          flip: true
+        - pose: stand
+          x: 0.85
+          flip: true
+        props:
+        - name: table
+          x: 0.55
+          y: 0.62
+          anim: static
+          at: 0.3
+        motion:
+        - argue
+        - slam
+        label: NO AGREEMENT
+        at: 0.0
+      types:
+      - stage
+      - set_library_hall
+      - fx_argue
+      - fx_slam
+    cam: pan-r slide
+    cut: hard
+    sfx: thud + murmur
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: NO AGREEMENT
+        lat: 40.7492
+        lon: -73.9815
+        dir: r
+        at: 0.05
+      chips: []
+      xs:
+      - lat: 40.7532
+        lon: -73.9755
+        at: 0.6
+      big:
+        text: NO AGREEMENT
+        sub: New York, 1907
+        at: 0.4
+      types:
+      - pins
+      - mark
+      - counter
+    id: 46b
+- i: 47
+  text: Then, by one account, some of them decided to leave. They found the front door locked. The key was in Morgan's pocket.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: door_inside
+        light: lamp
+        figures:
+        - pose: pull
+          x: 0.62
+        - pose: stand
+          x: 0.45
+        - pose: stand
+          x: 0.3
+          flip: true
+        props:
+        - name: door
+          x: 0.8
+          y: 0.5
+          anim: shake
+          at: 0.8
+        - name: handle
+          x: 0.74
+          y: 0.52
+          anim: rattle
+          at: 0.8
+        motion:
+        - rattle
+        label: BY ONE ACCOUNT
+        at: 0.0
+      types:
+      - stage
+      - set_door_inside
+      - fx_rattle
+    cam: pull wide
+    cut: hard
+    sfx: rattle + thud
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: BY ONE ACCOUNT
+        lat: 40.7492
+        lon: -73.9815
+        dir: r
+        at: 0.05
+      chips:
+      - text: BY ONE ACCOUNT
+        color: gold
+        at: 0.5
+      arrows:
+      - pts:
+        - - 40.7372
+          - -74.0015
+        - - 40.7492
+          - -73.9815
+        label: ''
+        color: gold
+        at: 0.2
+        dur: 1.2
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.5
+      types:
+      - pins
+      - route
+      - highlight
+    id: 47a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: key_pocket
+        label: THE KEY
+        chips:
+        - MORGAN'S POCKET
+        at: 0.0
+      types:
+      - explainer
+      - fx_key_pocket
+    cam: drift up
+    cut: hard
+    sfx: key + ping
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: THE KEY
+        lat: 40.7492
+        lon: -73.9815
+        dir: r
+        at: 0.05
+      chips: []
+      pulse:
+      - lat: 40.7492
+        lon: -73.9815
+        color: gold
+        at: 0.3
+        n: 2
+      big:
+        text: THE KEY
+        sub: New York, 1907
+        at: 0.4
+      types:
+      - pins
+      - pulse
+      - counter
+    id: 47b
+- i: 48
+  text: Morgan's demand was simple. The trust companies would raise twenty-five million dollars together to protect the weaker ones.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      doc:
+        kind: pledge
+        title: SUBSCRIPTION
+        lines:
+        - We, the undersigned trust companies
+        sign: []
+        label: MORGAN'S DEMAND
+        at: 0.0
+      types:
+      - doc
+      - doc_pledge
+      big:
+        text: $25M
+        sub: raised together by the trust companies
+        at: 0.6
+    cam: push in slowly
+    cut: hard
+    sfx: paper + count
+    needs:
+    - doc
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: MORGAN'S DEMAND
+        lat: 40.7492
+        lon: -73.9815
+        dir: r
+        at: 0.05
+      chips:
+      - text: MORGAN'S DEMAND
+        color: gold
+        at: 0.5
+      xs:
+      - lat: 40.7532
+        lon: -73.9755
+        at: 0.6
+      arrows:
+      - pts:
+        - - 40.7372
+          - -74.0015
+        - - 40.7492
+          - -73.9815
+        label: ''
+        color: gold
+        at: 0.6000000000000001
+        dur: 1.2
+      types:
+      - counter
+      - mark
+      - pins
+      - route
+      big:
+        text: $25M
+        sub: raised together by the trust companies
+        at: 0.6
+    id: 48a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: umbrella
+        label: PROTECT THE WEAK
+        chips:
+        - STRONG
+        - WEAK
+        at: 0.0
+      types:
+      - explainer
+      - fx_umbrella
+    cam: pull back
+    cut: hard
+    sfx: coins + riser
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: PROTECT THE WEAK
+        lat: 40.7492
+        lon: -73.9815
+        dir: r
+        at: 0.05
+      chips:
+      - text: PROTECT THE WEAK
+        color: gold
+        at: 0.5
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.1
+      pulse:
+      - lat: 40.7492
+        lon: -73.9815
+        color: gold
+        at: 0.7
+        n: 2
+      types:
+      - pins
+      - highlight
+      - pulse
+    id: 48b
+- i: 49
+  text: Around a quarter to five in the morning, Morgan walked in with a paper and a pen.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: library_hall
+        light: dawn
+        figures:
+        - pose: sit
+          x: 0.2
+        - pose: sit
+          x: 0.32
+        - pose: sit
+          x: 0.44
+        - pose: sit
+          x: 0.56
+        - pose: walk_paper
+          x: 0.85
+          flip: true
+          name: MORGAN
+        props:
+        - name: clock
+          x: 0.5
+          y: 0.15
+          anim: static
+          at: 0.0
+          text: '4:45'
+        - name: paper_pen
+          x: 0.82
+          y: 0.5
+          anim: carry
+          at: 0.1
+        motion:
+        - enter
+        - dawn
+        label: 4:45 A.M.
+        at: 0.0
+      types:
+      - stage
+      - set_library_hall
+      - fx_enter
+      - fx_dawn
+    cam: pan-l drift
+    cut: hard
+    sfx: steps + thud
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: 4:45 A.M.
+        lat: 40.7492
+        lon: -73.9815
+        dir: r
+        at: 0.05
+      chips: []
+      arrows:
+      - pts:
+        - - 40.7372
+          - -74.0015
+        - - 40.7492
+          - -73.9815
+        label: ''
+        color: gold
+        at: 0.2
+        dur: 1.2
+      big:
+        text: 4:45 A.M.
+        sub: New York, 1907
+        at: 0.4
+      types:
+      - pins
+      - route
+      - counter
+    id: 49a
+- i: 50
+  text: 'By one account, he handed the pen to Edward King, the leader of the trust presidents, and said: here''s the place, King.'
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: close_two
+        light: dawn
+        figures:
+        - pose: handover
+          x: 0.42
+          name: MORGAN
+        - pose: receive
+          x: 0.6
+          flip: true
+          name: KING
+        props:
+        - name: pen
+          x: 0.51
+          y: 0.52
+          anim: handover
+          at: 0.8
+        motion:
+        - handover
+        label: BY ONE ACCOUNT
+        at: 0.0
+      types:
+      - stage
+      - set_close_two
+      - fx_handover
+    cam: drift with slow parallax
+    cut: hard
+    sfx: hush + ping
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: BY ONE ACCOUNT
+        lat: 40.7492
+        lon: -73.9815
+        dir: r
+        at: 0.05
+      chips:
+      - text: BY ONE ACCOUNT
+        color: gold
+        at: 0.5
+      pulse:
+      - lat: 40.7492
+        lon: -73.9815
+        color: gold
+        at: 0.3
+        n: 2
+      arrows:
+      - pts:
+        - - 40.7372
+          - -74.0015
+        - - 40.7492
+          - -73.9815
+        label: ''
+        color: gold
+        at: 0.6000000000000001
+        dur: 1.2
+      types:
+      - pins
+      - pulse
+      - route
+    id: 50a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      doc:
+        kind: pledge_close
+        title: SUBSCRIPTION
+        lines:
+        - $25,000,000
+        sign: []
+        label: HERE'S THE PLACE, KING
+        at: 0.0
+      types:
+      - doc
+      - doc_pledge_close
+    cam: push toward the figures
+    cut: hard
+    sfx: tap + paper
+    needs:
+    - doc
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: HERE'S THE PLACE, KING
+        lat: 40.7492
+        lon: -73.9815
+        dir: r
+        at: 0.05
+      chips: []
+      big:
+        text: HERE'S THE
+        sub: New York, 1907
+        at: 0.4
+      xs:
+      - lat: 40.7532
+        lon: -73.9755
+        at: 1.0
+      types:
+      - pins
+      - counter
+      - mark
+    id: 50b
+- i: 51
+  text: King signed. The others followed. Then the door was opened.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: door_open
+        light: dawn
+        figures:
+        - pose: sign
+          x: 0.22
+          name: KING
+        - pose: sign
+          x: 0.34
+        - pose: walk
+          x: 0.54
+          flip: true
+        - pose: walk
+          x: 0.64
+          flip: true
+        props:
+        - name: paper_signed
+          x: 0.28
+          y: 0.55
+          anim: sign
+          at: 0.1
+        - name: door
+          x: 0.84
+          y: 0.5
+          anim: swing_open
+          at: 2.4
+        - name: daylight
+          x: 0.84
+          y: 0.5
+          anim: flood
+          at: 2.6
+        motion:
+        - sign
+        - door_open
+        label: SIGNED. DOOR OPENED
+        at: 0.0
+      types:
+      - stage
+      - set_door_open
+      - fx_sign
+      - fx_door_open
+    cam: pan-r slide
+    cut: hard
+    sfx: pen x3 + door + riser
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: SIGNED. DOOR OPENED
+        lat: 40.7492
+        lon: -73.9815
+        dir: r
+        at: 0.05
+      chips:
+      - text: SIGNED. DOOR OPENED
+        color: gold
+        at: 0.5
+      arrows:
+      - pts:
+        - - 40.7372
+          - -74.0015
+        - - 40.7492
+          - -73.9815
+        label: ''
+        color: gold
+        at: 0.2
+        dur: 1.2
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.5
+      types:
+      - pins
+      - route
+      - highlight
+    id: 51a
+- i: 52
+  text: That still left fire two. Morgan's answer was to have U.S. Steel buy the Tennessee company, so the brokerage firm's shares would be worth something again.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: one_fire
+        label: FIRE TWO
+        chips:
+        - MOORE & SCHLEY
+        at: 0.0
+      types:
+      - explainer
+      - fx_one_fire
+    cam: pull wide
+    cut: hard
+    sfx: fire + whoosh
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: FIRE TWO
+        lat: 40.7075
+        lon: -74.012
+        dir: r
+        at: 0.05
+      chips: []
+      pulse:
+      - lat: 40.7075
+        lon: -74.012
+        color: gold
+        at: 0.3
+        n: 2
+      big:
+        text: FIRE TWO
+        sub: New York, 1907
+        at: 0.4
+      types:
+      - pins
+      - pulse
+      - counter
+    id: 52a
+  - kind: footage
+    src: factory/stock/panic1907/steel/loc_ironworkers_e.mp4
+    start: 0.5
+    label: PERIOD FILM, STEEL
+    scene:
+      view: *id002
+      types:
+      - film
+    dur: rest
+    cam: drift up (sepia grade + grain)
+    sfx: steel + whoosh
+    cut: hard
+    id: 52b
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: acquire
+        label: U.S. STEEL BUYS TC&I
+        chips:
+        - U.S. STEEL
+        - TC&I
+        - WORTH SOMETHING AGAIN
+        at: 0.0
+      types:
+      - explainer
+      - fx_acquire
+    cam: push in slowly
+    cut: hard
+    sfx: thud + riser
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: U.S. STEEL BUYS TC&I
+        lat: 40.7069
+        lon: -74.0113
+        dir: r
+        at: 0.05
+      chips:
+      - text: U.S. STEEL BUYS TC&I
+        color: gold
+        at: 0.5
+      xs:
+      - lat: 40.710899999999995
+        lon: -74.0053
+        at: 0.6
+      arrows:
+      - pts:
+        - - 40.6949
+          - -74.0313
+        - - 40.7069
+          - -74.0113
+        label: ''
+        color: gold
+        at: 0.6000000000000001
+        dur: 1.2
+      types:
+      - pins
+      - mark
+      - route
+    id: 52c
+- i: 53
+  text: There was one problem. U.S. Steel was already huge, and President Theodore Roosevelt was attacking big trusts.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: giant
+        label: ALREADY HUGE
+        chips:
+        - U.S. STEEL
+        at: 0.0
+      types:
+      - explainer
+      - fx_giant
+    cam: pull back
+    cut: hard
+    sfx: thud + riser
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: ALREADY HUGE
+        lat: 40.7069
+        lon: -74.0113
+        dir: r
+        at: 0.05
+      chips:
+      - text: ALREADY HUGE
+        color: gold
+        at: 0.5
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.1
+      pulse:
+      - lat: 40.7069
+        lon: -74.0113
+        color: gold
+        at: 0.7
+        n: 2
+      types:
+      - pins
+      - highlight
+      - pulse
+    id: 53a
+  - kind: map
+    dur: 3.0
+    scene:
+      view: *id002
+      names: false
+      portrait:
+        q: Theodore Roosevelt portrait 1904
+        name: THEODORE ROOSEVELT
+        role: President, trust-buster
+        side: l
+        frame: oval
+        must: Roosevelt's face
+        at: 0.05
+      types:
+      - portrait
+    cam: pan-l drift
+    cut: hard
+    sfx: thud
+    needs:
+    - portrait
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: THEODORE ROOSEVELT
+        lat: 38.8977
+        lon: -77.0365
+        dir: r
+        at: 0.05
+      chips: []
+      arrows:
+      - pts:
+        - - 38.8857
+          - -77.0565
+        - - 38.8977
+          - -77.0365
+        label: ''
+        color: gold
+        at: 0.2
+        dur: 1.2
+      big:
+        text: THEODORE
+        sub: New York, 1907
+        at: 0.4
+      types:
+      - pins
+      - route
+      - counter
+    id: 53b
+- i: 54
+  text: So two U.S. Steel men, Henry Clay Frick and Elbert Gary, took a night train to Washington.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: train
+        light: night
+        figures:
+        - pose: sit
+          x: 0.35
+          name: FRICK
+        - pose: sit
+          x: 0.6
+          flip: true
+          name: GARY
+        props:
+        - name: window
+          x: 0.5
+          y: 0.35
+          anim: lights_streak
+          at: 0.0
+        - name: sway
+          x: 0.5
+          y: 0.5
+          anim: sway
+          at: 0.0
+        motion:
+        - train
+        - lights
+        label: FRICK & GARY
+        at: 0.0
+      types:
+      - stage
+      - set_train
+      - fx_train
+      - fx_lights
+    cam: drift with slow parallax
+    cut: hard
+    sfx: train + whoosh
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: FRICK & GARY
+        lat: 38.8977
+        lon: -77.0365
+        dir: r
+        at: 0.05
+      chips:
+      - text: FRICK & GARY
+        color: gold
+        at: 0.5
+      xs:
+      - lat: 38.9017
+        lon: -77.0305
+        at: 0.6
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.5
+      types:
+      - pins
+      - mark
+      - highlight
+    id: 54a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id005
+      names: false
+      pins:
+      - name: NEW YORK
+        lat: 40.7128
+        lon: -74.006
+        dir: r
+        at: 0.1
+      - name: WASHINGTON
+        lat: 38.8977
+        lon: -77.0365
+        dir: l
+        at: 0.3
+      movers:
+      - icon: train
+        pts:
+        - - 40.7128
+          - -74.006
+        - - 40.2
+          - -74.9
+        - - 39.3
+          - -76.6
+        - - 38.8977
+          - -77.0365
+        n: 1
+        period: 3.0
+        color: gold
+        at: 0.3
+        loop: false
+      arrows:
+      - pts:
+        - - 40.7128
+          - -74.006
+        - - 40.2
+          - -74.9
+        - - 39.3
+          - -76.6
+        - - 38.8977
+          - -77.0365
+        label: ''
+        color: gold
+        at: 0.3
+        dur: 2.0
+      chips:
+      - text: NIGHT TRAIN TO WASHINGTON
+        color: gold
+        at: 0.5
+    cam: push toward the figures
+    cut: hard
+    sfx: train + ping
+    id: 54b
+- i: 55
+  text: On Monday morning, before the market opened, they saw Roosevelt at the White House.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: white_house
+        light: dawn
+        figures:
+        - pose: walk
+          x: 0.4
+        - pose: walk
+          x: 0.5
+        props:
+        - name: columns
+          x: 0.5
+          y: 0.45
+          anim: static
+          at: 0.3
+        - name: dawn
+          x: 0.5
+          y: 0.2
+          anim: glow
+          at: 0.1
+        motion:
+        - climb_steps
+        - dawn
+        label: MONDAY MORNING
+        at: 0.0
+      types:
+      - stage
+      - set_white_house
+      - fx_climb_steps
+      - fx_dawn
+    cam: pan-r slide
+    cut: hard
+    sfx: steps + riser
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: MONDAY MORNING
+        lat: 38.8977
+        lon: -77.0365
+        dir: r
+        at: 0.05
+      chips:
+      - text: MONDAY MORNING
+        color: gold
+        at: 0.5
+      pulse:
+      - lat: 38.8977
+        lon: -77.0365
+        color: gold
+        at: 0.3
+        n: 2
+      arrows:
+      - pts:
+        - - 38.8857
+          - -77.0565
+        - - 38.8977
+          - -77.0365
+        label: ''
+        color: gold
+        at: 0.6000000000000001
+        dur: 1.2
+      types:
+      - pins
+      - pulse
+      - route
+    id: 55a
+- i: 56
+  text: Roosevelt said he would not object. The deal went through, and the market held.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: office
+        light: day
+        figures:
+        - pose: allow
+          x: 0.4
+          name: ROOSEVELT
+        - pose: stand
+          x: 0.62
+          flip: true
+          name: FRICK
+        - pose: stand
+          x: 0.74
+          flip: true
+          name: GARY
+        props:
+        - name: flag
+          x: 0.15
+          y: 0.4
+          anim: static
+          at: 0.3
+        motion:
+        - nod
+        label: NO OBJECTION
+        at: 0.0
+      types:
+      - stage
+      - set_office
+      - fx_nod
+    cam: pull wide
+    cut: hard
+    sfx: thud
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: NO OBJECTION
+        lat: 38.8977
+        lon: -77.0365
+        dir: r
+        at: 0.05
+      chips:
+      - text: NO OBJECTION
+        color: gold
+        at: 0.5
+      arrows:
+      - pts:
+        - - 38.8857
+          - -77.0565
+        - - 38.8977
+          - -77.0365
+        label: ''
+        color: gold
+        at: 0.2
+        dur: 1.2
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.5
+      types:
+      - pins
+      - route
+      - highlight
+    id: 56a
+- i: 57
+  text: Critics later said Morgan's company got a rich prize very cheaply in the middle of a panic. The government's later antitrust case against U.S. Steel raised
+    that deal again.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: bargain
+        label: A RICH PRIZE, CHEAPLY
+        chips:
+        - TC&I
+        at: 0.0
+      types:
+      - explainer
+      - fx_bargain
+    cam: drift up
+    cut: hard
+    sfx: coins + thud
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: A RICH PRIZE, CHEAPLY
+        lat: 40.7069
+        lon: -74.0113
+        dir: r
+        at: 0.05
+      chips: []
+      pulse:
+      - lat: 40.7069
+        lon: -74.0113
+        color: gold
+        at: 0.3
+        n: 2
+      big:
+        text: A RICH PRIZE
+        sub: New York, 1907
+        at: 0.4
+      types:
+      - pins
+      - pulse
+      - counter
+    id: 57a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      doc:
+        kind: court
+        title: UNITED STATES v. U.S. STEEL
+        lines:
+        - ANTITRUST
+        sign: []
+        label: THE ANTITRUST CASE
+        at: 0.0
+        stamp: '1911'
+      types:
+      - doc
+      - doc_court
+      - stamp
+    cam: push in slowly
+    cut: hard
+    sfx: gavel + thud
+    needs:
+    - doc
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: THE ANTITRUST CASE
+        lat: 38.8977
+        lon: -77.0365
+        dir: r
+        at: 0.05
+      chips: []
+      big:
+        text: THE ANTITRUST
+        sub: New York, 1907
+        at: 0.4
+      xs:
+      - lat: 38.9017
+        lon: -77.0305
+        at: 1.0
+      types:
+      - pins
+      - counter
+      - mark
+    id: 57b
+  - kind: map
+    dur: rest
+    scene:
+      view: *id003
+      names: false
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.05
+      timeline:
+      - label: 1907 THE DEAL
+        at: 0.2
+      - label: 1911 SUIT FILED
+        at: 1.1
+      - label: 1920 RULING
+        at: 2.0
+      timeline_large: true
+    cam: pull back
+    cut: hard
+    sfx: ping x3
+    id: 57c
+- i: 58
+  text: The panic ended. Morgan was called the man who saved Wall Street.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: calm
+        label: THE PANIC ENDED
+        chips:
+        - SAVED WALL STREET
+        at: 0.0
+      types:
+      - explainer
+      - fx_calm
+    cam: pan-l drift
+    cut: hard
+    sfx: hush + riser
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: THE PANIC ENDED
+        lat: 40.7128
+        lon: -74.006
+        dir: r
+        at: 0.05
+      chips:
+      - text: THE PANIC ENDED
+        color: gold
+        at: 0.5
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.1
+      pulse:
+      - lat: 40.7128
+        lon: -74.006
+        color: gold
+        at: 0.7
+        n: 2
+      types:
+      - pins
+      - highlight
+      - pulse
+    id: 58a
+- i: 59
+  text: But the same story frightened a lot of people. One private banker had just decided which banks lived and which banks died.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: lived_died
+        label: LIVED... DIED
+        chips:
+        - BANKS
+        at: 0.0
+      types:
+      - explainer
+      - fx_lived_died
+    cam: drift with slow parallax
+    cut: hard
+    sfx: thud + crumble
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: LIVED... DIED
+        lat: 40.7066
+        lon: -74.0105
+        dir: r
+        at: 0.05
+      chips: []
+      arrows:
+      - pts:
+        - - 40.6946
+          - -74.03049999999999
+        - - 40.7066
+          - -74.0105
+        label: ''
+        color: gold
+        at: 0.2
+        dur: 1.2
+      big:
+        text: LIVED... DIED
+        sub: New York, 1907
+        at: 0.4
+      types:
+      - pins
+      - route
+      - counter
+    id: 59a
+  - kind: footage
+    src: factory/stock/panic1907/crowd/loc_tr1910_crowd_c.mp4
+    start: 0.5
+    label: PERIOD FILM
+    scene:
+      view: *id002
+      types:
+      - film
+    dur: rest
+    cam: push toward the figures (sepia grade + grain)
+    sfx: crowd + hush
+    cut: hard
+    id: 59b
+- i: 60
+  text: The Knickerbocker was allowed to fall. The Trust Company of America was saved. Morgan made that call in his own offices.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: two_fates
+        label: FALL / SAVED
+        chips:
+        - KNICKERBOCKER
+        - TRUST CO. OF AMERICA
+        at: 0.0
+      types:
+      - explainer
+      - fx_two_fates
+    cam: pan-r slide
+    cut: hard
+    sfx: thud + ping
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: FALL / SAVED
+        lat: 40.7484
+        lon: -73.9849
+        dir: r
+        at: 0.05
+      chips:
+      - text: FALL / SAVED
+        color: gold
+        at: 0.5
+      xs:
+      - lat: 40.752399999999994
+        lon: -73.9789
+        at: 0.6
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.5
+      types:
+      - pins
+      - mark
+      - highlight
+    id: 60a
+  - kind: map
+    dur: 3.0
+    scene:
+      view: *id002
+      names: false
+      portrait:
+        q: J. Pierpont Morgan 1902 photograph
+        name: J. PIERPONT MORGAN
+        role: made that call alone
+        side: r
+        frame: oval
+        must: a different Morgan photo from 3a
+        at: 0.05
+      types:
+      - portrait
+    cam: pull wide
+    cut: hard
+    sfx: thud
+    needs:
+    - portrait
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: J. PIERPONT MORGAN
+        lat: 40.7066
+        lon: -74.0105
+        dir: r
+        at: 0.05
+      chips:
+      - text: J. PIERPONT MORGAN
+        color: gold
+        at: 0.5
+      pulse:
+      - lat: 40.7066
+        lon: -74.0105
+        color: gold
+        at: 0.3
+        n: 2
+      arrows:
+      - pts:
+        - - 40.6946
+          - -74.03049999999999
+        - - 40.7066
+          - -74.0105
+        label: ''
+        color: gold
+        at: 0.6000000000000001
+        dur: 1.2
+      types:
+      - pins
+      - pulse
+      - route
+    id: 60b
+- i: 61
+  text: And Morgan was seventy. What would happen in the next panic, when he was gone?
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: age
+        label: SEVENTY
+        chips:
+        - '70'
+        at: 0.0
+      types:
+      - explainer
+      - fx_age
+      big:
+        text: '70'
+        sub: Morgan's age in 1907
+        at: 0.3
+    cam: drift up
+    cut: hard
+    sfx: count + hush
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: SEVENTY
+        lat: 40.7066
+        lon: -74.0105
+        dir: r
+        at: 0.05
+      chips: []
+      xs:
+      - lat: 40.7106
+        lon: -74.0045
+        at: 0.6
+      big:
+        text: SEVENTY
+        sub: New York, 1907
+        at: 0.4
+      types:
+      - pins
+      - mark
+      - counter
+    id: 61a
+- i: 62
+  text: In 1908, Congress passed an emergency currency law and set up a National Monetary Commission to study the problem.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: capitol
+        light: day
+        figures:
+        - pose: walk
+          x: 0.3
+        - pose: walk
+          x: 0.4
+        - pose: stand
+          x: 0.6
+          flip: true
+        props:
+        - name: dome
+          x: 0.5
+          y: 0.3
+          anim: static
+          at: 0.3
+        - name: bill
+          x: 0.5
+          y: 0.55
+          anim: stamp
+          at: 1.0
+          text: '1908'
+        motion:
+        - stamp
+        label: ALDRICH-VREELAND ACT, 1908
+        at: 0.0
+      types:
+      - stage
+      - set_capitol
+      - fx_stamp
+    cam: push in slowly
+    cut: hard
+    sfx: gavel + thud
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: 'ALDRICH-VREELAND ACT, '
+        lat: 38.8977
+        lon: -77.0365
+        dir: r
+        at: 0.05
+      chips: []
+      pulse:
+      - lat: 38.8977
+        lon: -77.0365
+        color: gold
+        at: 0.3
+        n: 2
+      big:
+        text: ALDRICH-VREEL
+        sub: New York, 1907
+        at: 0.4
+      types:
+      - pins
+      - pulse
+      - counter
+    id: 62a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      doc:
+        kind: report
+        title: NATIONAL MONETARY COMMISSION
+        lines:
+        - Report
+        sign: []
+        label: STUDY THE PROBLEM
+        at: 0.0
+      types:
+      - doc
+      - doc_report
+    cam: pull back
+    cut: hard
+    sfx: pages + ping
+    needs:
+    - doc
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: STUDY THE PROBLEM
+        lat: 38.8977
+        lon: -77.0365
+        dir: r
+        at: 0.05
+      chips: []
+      big:
+        text: STUDY THE
+        sub: New York, 1907
+        at: 0.4
+      xs:
+      - lat: 38.9017
+        lon: -77.0305
+        at: 1.0
+      types:
+      - pins
+      - counter
+      - mark
+    id: 62b
+- i: 63
+  text: In 1910, a few senators and bankers met in secret at Jekyll Island in Georgia to draft a plan.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view:
+        lat: 31.5
+        lon: -81.5
+        span: 7
+      names: false
+      pins:
+      - name: JEKYLL ISLAND, GEORGIA
+        lat: 31.0744
+        lon: -81.412
+        dir: r
+        at: 0.5
+      pulse:
+      - lat: 31.0744
+        lon: -81.412
+        color: gold
+        at: 0.7
+        n: 2
+      movers:
+      - icon: dot
+        pts:
+        - - 36.5
+          - -78.5
+        - - 33.8
+          - -80.2
+        - - 31.0744
+          - -81.412
+        n: 1
+        period: 2.4
+        color: gold
+        at: 0.1
+        loop: false
+      chips:
+      - text: 1910, IN SECRET
+        color: gold
+        at: 0.5
+    cam: fly south down the coast to Jekyll Island
+    cut: hard
+    sfx: riser + ping
+    cam_from:
+      lat: 38
+      lon: -79
+      span: 30
+    id: 63a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: parlour
+        light: lamp
+        figures:
+        - pose: sit
+          x: 0.2
+        - pose: sit
+          x: 0.33
+        - pose: write
+          x: 0.46
+        - pose: sit
+          x: 0.59
+          flip: true
+        - pose: sit
+          x: 0.72
+          flip: true
+        - pose: lean
+          x: 0.85
+          flip: true
+        props:
+        - name: lamp
+          x: 0.5
+          y: 0.3
+          anim: flicker
+          at: 0.1
+        - name: curtain
+          x: 0.1
+          y: 0.4
+          anim: static
+          at: 0.3
+        - name: papers
+          x: 0.5
+          y: 0.6
+          anim: static
+          at: 0.3
+        motion:
+        - lamp_flicker
+        - write
+        label: DRAFT A PLAN
+        at: 0.0
+      types:
+      - stage
+      - set_parlour
+      - fx_lamp_flicker
+      - fx_write
+    cam: pan-l drift
+    cut: hard
+    sfx: pen + hush
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: DRAFT A PLAN
+        lat: 31.0744
+        lon: -81.412
+        dir: r
+        at: 0.05
+      chips:
+      - text: DRAFT A PLAN
+        color: gold
+        at: 0.5
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.1
+      pulse:
+      - lat: 31.0744
+        lon: -81.412
+        color: gold
+        at: 0.7
+        n: 2
+      types:
+      - pins
+      - highlight
+      - pulse
+    id: 63b
+- i: 64
+  text: 'In 1912, Morgan was called before Congress. Asked if credit was based on money or property, he answered: the first thing is character.'
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: hearing
+        light: day
+        figures:
+        - pose: sit
+          x: 0.15
+        - pose: sit
+          x: 0.27
+        - pose: sit
+          x: 0.39
+        - pose: sit
+          x: 0.51
+        - pose: sit
+          x: 0.63
+        - pose: sit
+          x: 0.75
+        - pose: sit_alone
+          x: 0.88
+          flip: true
+          name: MORGAN
+        props:
+        - name: long_table
+          x: 0.45
+          y: 0.6
+          anim: static
+          at: 0.3
+        - name: gavel
+          x: 0.3
+          y: 0.55
+          anim: static
+          at: 0.3
+        motion:
+        - hearing
+        label: PUJO COMMITTEE, 1912
+        at: 0.0
+      types:
+      - stage
+      - set_hearing
+      - fx_hearing
+    cam: drift with slow parallax
+    cut: hard
+    sfx: murmur + gavel
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: PUJO COMMITTEE, 1912
+        lat: 38.8977
+        lon: -77.0365
+        dir: r
+        at: 0.05
+      chips: []
+      arrows:
+      - pts:
+        - - 38.8857
+          - -77.0565
+        - - 38.8977
+          - -77.0365
+        label: ''
+        color: gold
+        at: 0.2
+        dur: 1.2
+      big:
+        text: PUJO
+        sub: New York, 1907
+        at: 0.4
+      types:
+      - pins
+      - route
+      - counter
+    id: 64a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      doc:
+        kind: testimony
+        title: TESTIMONY, DECEMBER 1912
+        lines:
+        - Q. Is commercial credit based on money or property?
+        - A. No, sir. The first thing is character.
+        sign: []
+        label: THE FIRST THING
+        at: 0.0
+      types:
+      - doc
+      - doc_testimony
+    cam: push toward the figures
+    cut: hard
+    sfx: type + ping
+    needs:
+    - doc
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: THE FIRST THING
+        lat: 38.8977
+        lon: -77.0365
+        dir: r
+        at: 0.05
+      chips: []
+      big:
+        text: THE FIRST
+        sub: New York, 1907
+        at: 0.4
+      xs:
+      - lat: 38.9017
+        lon: -77.0305
+        at: 1.0
+      types:
+      - pins
+      - counter
+      - mark
+    id: 64b
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: scale
+        label: CHARACTER
+        chips:
+        - MONEY
+        - PROPERTY
+        - CHARACTER
+        at: 0.0
+      types:
+      - explainer
+      - fx_scale
+    cam: pan-r slide
+    cut: hard
+    sfx: creak + thud
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: CHARACTER
+        lat: 38.8977
+        lon: -77.0365
+        dir: r
+        at: 0.05
+      chips:
+      - text: CHARACTER
+        color: gold
+        at: 0.5
+      pulse:
+      - lat: 38.8977
+        lon: -77.0365
+        color: gold
+        at: 0.3
+        n: 2
+      arrows:
+      - pts:
+        - - 38.8857
+          - -77.0565
+        - - 38.8977
+          - -77.0365
+        label: ''
+        color: gold
+        at: 0.6000000000000001
+        dur: 1.2
+      types:
+      - pins
+      - pulse
+      - route
+    id: 64c
+- i: 65
+  text: He died in Rome in March 1913.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view:
+        lat: 41.9
+        lon: 12.5
+        span: 7
+      names: false
+      pins:
+      - name: ROME
+        lat: 41.9028
+        lon: 12.4964
+        dir: r
+        at: 0.6
+      pulse:
+      - lat: 41.9028
+        lon: 12.4964
+        color: grey
+        at: 0.8
+        n: 2
+      chips:
+      - text: MARCH 1913
+        color: gold
+        at: 0.5
+    cam: fly across the Atlantic to Rome, slow
+    cut: hard
+    sfx: riser + hush
+    cam_from:
+      lat: 42
+      lon: -30
+      span: 110
+    id: 65a
+- i: 66
+  text: Nine months later, President Woodrow Wilson signed the Federal Reserve Act.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      doc:
+        kind: act
+        title: FEDERAL RESERVE ACT
+        lines:
+        - An Act to provide for the establishment of Federal reserve banks
+        sign:
+        - Woodrow Wilson
+        label: 23 DECEMBER 1913
+        at: 0.0
+        stamp: SEAL
+      types:
+      - doc
+      - doc_act
+      - pen
+      - stamp
+    cam: pull wide
+    cut: hard
+    sfx: pen + stamp
+    needs:
+    - doc
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: 23 DECEMBER 1913
+        lat: 38.8977
+        lon: -77.0365
+        dir: r
+        at: 0.05
+      chips: []
+      big:
+        text: 23 DECEMBER
+        sub: New York, 1907
+        at: 0.4
+      xs:
+      - lat: 38.9017
+        lon: -77.0305
+        at: 1.0
+      types:
+      - pins
+      - counter
+      - mark
+    id: 66a
+- i: 67
+  text: From then on, the job Morgan did that night would belong to a public central bank, not a private man with a key.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: handover
+        label: A PUBLIC CENTRAL BANK
+        chips:
+        - MORGAN
+        - FEDERAL RESERVE
+        at: 0.0
+      types:
+      - explainer
+      - fx_handover
+    cam: drift up
+    cut: hard
+    sfx: key + riser
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: A PUBLIC CENTRAL BANK
+        lat: 38.8977
+        lon: -77.0365
+        dir: r
+        at: 0.05
+      chips:
+      - text: A PUBLIC CENTRAL BANK
+        color: gold
+        at: 0.5
+      arrows:
+      - pts:
+        - - 38.8857
+          - -77.0565
+        - - 38.8977
+          - -77.0365
+        label: ''
+        color: gold
+        at: 0.2
+        dur: 1.2
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.5
+      types:
+      - pins
+      - route
+      - highlight
+    id: 67a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id003
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.05
+      pins:
+      - name: BOSTON
+        lat: 42.36
+        lon: -71.06
+        dir: l
+        at: 0.3
+      - name: NEW YORK
+        lat: 40.71
+        lon: -74.01
+        dir: r
+        at: 0.52
+      - name: PHILADELPHIA
+        lat: 39.95
+        lon: -75.17
+        dir: l
+        at: 0.74
+      - name: CLEVELAND
+        lat: 41.5
+        lon: -81.69
+        dir: r
+        at: 0.96
+      - name: RICHMOND
+        lat: 37.54
+        lon: -77.44
+        dir: l
+        at: 1.18
+      - name: ATLANTA
+        lat: 33.75
+        lon: -84.39
+        dir: r
+        at: 1.4000000000000001
+      - name: CHICAGO
+        lat: 41.88
+        lon: -87.63
+        dir: l
+        at: 1.62
+      - name: ST. LOUIS
+        lat: 38.63
+        lon: -90.2
+        dir: r
+        at: 1.84
+      - name: MINNEAPOLIS
+        lat: 44.98
+        lon: -93.27
+        dir: l
+        at: 2.06
+      - name: KANSAS CITY
+        lat: 39.1
+        lon: -94.58
+        dir: r
+        at: 2.28
+      - name: DALLAS
+        lat: 32.78
+        lon: -96.8
+        dir: l
+        at: 2.5
+      - name: SAN FRANCISCO
+        lat: 37.77
+        lon: -122.42
+        dir: r
+        at: 2.7199999999999998
+      pulse:
+      - lat: 38.9
+        lon: -77.0
+        color: gold
+        at: 0.2
+        n: 3
+      chips:
+      - text: 12 RESERVE BANKS
+        color: gold
+        at: 0.5
+    cam: push in slowly
+    cut: hard
+    sfx: ping x12
+    id: 67b
+- i: 68
+  text: So who won the Panic of 1907? The Heinze brothers lost their corner. Barney lost everything. The Knickerbocker lost its doors.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      doc:
+        kind: scoreboard
+        title: WHO WON THE PANIC OF 1907?
+        lines:
+        - HEINZE - LOST THE CORNER
+        - BARNEY - LOST EVERYTHING
+        - KNICKERBOCKER - LOST ITS DOORS
+        sign: []
+        label: WHO WON?
+        at: 0.0
+        stamp: LOST
+      types:
+      - doc
+      - doc_scoreboard
+      - stamp
+    cam: pull back
+    cut: hard
+    sfx: stamp x3
+    needs:
+    - doc
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: WHO WON?
+        lat: 40.7128
+        lon: -74.006
+        dir: r
+        at: 0.05
+      chips: []
+      big:
+        text: WHO WON?
+        sub: New York, 1907
+        at: 0.4
+      pulse:
+      - lat: 40.7128
+        lon: -74.006
+        color: gold
+        at: 0.7
+        n: 2
+      types:
+      - pins
+      - counter
+      - pulse
+    id: 68a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: facade
+        light: day
+        figures:
+        - pose: stand
+          x: 0.2
+          flip: true
+        props:
+        - name: columns
+          x: 0.6
+          y: 0.45
+          anim: static
+          at: 0.3
+        - name: chain
+          x: 0.6
+          y: 0.55
+          anim: lock
+          at: 0.5
+        - name: leaves
+          x: 0.5
+          y: 0.7
+          anim: blow
+          at: 0.1
+        motion:
+        - chain
+        - wind
+        label: LOST ITS DOORS
+        at: 0.0
+      types:
+      - stage
+      - set_facade
+      - fx_chain
+      - fx_wind
+    cam: pan-l drift
+    cut: hard
+    sfx: chain + wind
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: LOST ITS DOORS
+        lat: 40.7484
+        lon: -73.9849
+        dir: r
+        at: 0.05
+      chips:
+      - text: LOST ITS DOORS
+        color: gold
+        at: 0.5
+      xs:
+      - lat: 40.752399999999994
+        lon: -73.9789
+        at: 0.6
+      arrows:
+      - pts:
+        - - 40.736399999999996
+          - -74.00489999999999
+        - - 40.7484
+          - -73.9849
+        label: ''
+        color: gold
+        at: 0.6000000000000001
+        dur: 1.2
+      types:
+      - pins
+      - mark
+      - route
+    id: 68b
+- i: 69
+  text: Morgan won the week, and U.S. Steel won a steel company.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      doc:
+        kind: scoreboard
+        title: WHO WON THE PANIC OF 1907?
+        lines:
+        - MORGAN - WON THE WEEK
+        - U.S. STEEL - WON A STEEL COMPANY
+        sign: []
+        label: WON
+        at: 0.0
+        stamp: WON
+      types:
+      - doc
+      - doc_scoreboard
+      - stamp
+    cam: drift with slow parallax
+    cut: hard
+    sfx: stamp x2 + ping
+    needs:
+    - doc
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: WON
+        lat: 40.7066
+        lon: -74.0105
+        dir: r
+        at: 0.05
+      chips: []
+      big:
+        text: WON
+        sub: New York, 1907
+        at: 0.4
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.5
+      types:
+      - pins
+      - counter
+      - highlight
+    id: 69a
+- i: 70
+  text: But in the long run, the real winner was the idea that the system should never again depend on one man.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: one_man
+        label: NEVER ONE MAN AGAIN
+        chips:
+        - ONE MAN
+        - THE SYSTEM
+        at: 0.0
+      types:
+      - explainer
+      - fx_one_man
+    cam: push toward the figures
+    cut: hard
+    sfx: riser + thud
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: NEVER ONE MAN AGAIN
+        lat: 40.7066
+        lon: -74.0105
+        dir: r
+        at: 0.05
+      chips: []
+      arrows:
+      - pts:
+        - - 40.6946
+          - -74.03049999999999
+        - - 40.7066
+          - -74.0105
+        label: ''
+        color: gold
+        at: 0.2
+        dur: 1.2
+      big:
+        text: NEVER ONE MAN
+        sub: New York, 1907
+        at: 0.4
+      types:
+      - pins
+      - route
+      - counter
+    id: 70a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id003
+      names: false
+      pins:
+      - name: BOSTON
+        lat: 42.36
+        lon: -71.06
+        dir: l
+        at: 0.1
+      - name: NEW YORK
+        lat: 40.71
+        lon: -74.01
+        dir: r
+        at: 0.22
+      - name: PHILADELPHIA
+        lat: 39.95
+        lon: -75.17
+        dir: l
+        at: 0.33999999999999997
+      - name: CLEVELAND
+        lat: 41.5
+        lon: -81.69
+        dir: r
+        at: 0.45999999999999996
+      - name: RICHMOND
+        lat: 37.54
+        lon: -77.44
+        dir: l
+        at: 0.58
+      - name: ATLANTA
+        lat: 33.75
+        lon: -84.39
+        dir: r
+        at: 0.7
+      - name: CHICAGO
+        lat: 41.88
+        lon: -87.63
+        dir: l
+        at: 0.82
+      - name: ST. LOUIS
+        lat: 38.63
+        lon: -90.2
+        dir: r
+        at: 0.94
+      - name: MINNEAPOLIS
+        lat: 44.98
+        lon: -93.27
+        dir: l
+        at: 1.06
+      - name: KANSAS CITY
+        lat: 39.1
+        lon: -94.58
+        dir: r
+        at: 1.1800000000000002
+      - name: DALLAS
+        lat: 32.78
+        lon: -96.8
+        dir: l
+        at: 1.3
+      - name: SAN FRANCISCO
+        lat: 37.77
+        lon: -122.42
+        dir: r
+        at: 1.42
+      arrows:
+      - pts:
+        - - 40.71
+          - -74.01
+        - - 41.88
+          - -87.63
+        - - 37.77
+          - -122.42
+        label: ''
+        color: gold
+        at: 0.6
+        dur: 1.8
+      pulse:
+      - lat: 39.8
+        lon: -98.5
+        color: gold
+        at: 1.0
+        n: 3
+      chips:
+      - text: THE SYSTEM
+        color: gold
+        at: 0.5
+    cam: pan-r slide
+    cut: hard
+    sfx: ping + riser
+    id: 70b
+- i: 71
+  text: Morgan stopped the crash by locking the door. America answered by building a bank that would not need him.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: door
+        light: night
+        figures:
+        - pose: hand_key
+          x: 0.5
+        props:
+        - name: key
+          x: 0.5
+          y: 0.55
+          anim: turn
+          at: 0.3
+        - name: lock
+          x: 0.5
+          y: 0.5
+          anim: click
+          at: 0.8
+        motion:
+        - lock
+        label: THE LOCKED DOOR
+        at: 0.0
+      types:
+      - stage
+      - set_door
+      - fx_lock
+    cam: pull wide
+    cut: hard
+    sfx: lock click + thud
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: THE LOCKED DOOR
+        lat: 40.7492
+        lon: -73.9815
+        dir: r
+        at: 0.05
+      chips:
+      - text: THE LOCKED DOOR
+        color: gold
+        at: 0.5
+      xs:
+      - lat: 40.7532
+        lon: -73.9755
+        at: 0.6
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.5
+      types:
+      - pins
+      - mark
+      - highlight
+    id: 71a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: build
+        label: A BANK WITHOUT MORGAN
+        chips:
+        - FEDERAL RESERVE
+        at: 0.0
+      types:
+      - explainer
+      - fx_build
+    cam: drift up
+    cut: hard
+    sfx: stone + riser
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: A BANK WITHOUT MORGAN
+        lat: 38.8977
+        lon: -77.0365
+        dir: r
+        at: 0.05
+      chips:
+      - text: A BANK WITHOUT MORGAN
+        color: gold
+        at: 0.5
+      pulse:
+      - lat: 38.8977
+        lon: -77.0365
+        color: gold
+        at: 0.3
+        n: 2
+      arrows:
+      - pts:
+        - - 38.8857
+          - -77.0565
+        - - 38.8977
+          - -77.0365
+        label: ''
+        color: gold
+        at: 0.6000000000000001
+        dur: 1.2
+      types:
+      - pins
+      - pulse
+      - route
+    id: 71b
+- i: 72
+  text: If you like true business wars from the history books, subscribe. Next time, it's another boardroom where someone does not get to leave.
+  shots:
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      explainer:
+        name: subscribe
+        label: SUBSCRIBE
+        chips:
+        - BOARDROOM WARS
+        at: 0.0
+      types:
+      - explainer
+      - fx_subscribe
+    cam: push in slowly
+    cut: hard
+    sfx: bell + ping
+    needs:
+    - explainer
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: SUBSCRIBE
+        lat: 40.7128
+        lon: -74.006
+        dir: r
+        at: 0.05
+      chips: []
+      xs:
+      - lat: 40.7168
+        lon: -74.0
+        at: 0.6
+      big:
+        text: SUBSCRIBE
+        sub: New York, 1907
+        at: 0.4
+      types:
+      - pins
+      - mark
+      - counter
+    id: 72a
+  - kind: map
+    dur: rest
+    scene:
+      view: *id002
+      names: false
+      stage:
+        bg: boardroom
+        light: lamp
+        figures:
+        - pose: sit_alone
+          x: 0.5
+        props:
+        - name: long_table
+          x: 0.5
+          y: 0.6
+          anim: static
+          at: 0.3
+        - name: door
+          x: 0.88
+          y: 0.5
+          anim: close
+          at: 1.0
+        - name: lamp
+          x: 0.5
+          y: 0.25
+          anim: dim
+          at: 1.8
+        motion:
+        - door_close
+        - dim
+        label: NEXT TIME
+        at: 0.0
+      types:
+      - stage
+      - set_boardroom
+      - fx_door_close
+      - fx_dim
+    cam: pull back
+    cut: hard
+    sfx: door + thud
+    needs:
+    - stage
+    fallback:
+      view: *id002
+      names: false
+      pins:
+      - name: NEXT TIME
+        lat: 40.7492
+        lon: -73.9815
+        dir: r
+        at: 0.05
+      chips:
+      - text: NEXT TIME
+        color: gold
+        at: 0.5
+      arrows:
+      - pts:
+        - - 40.7372
+          - -74.0015
+        - - 40.7492
+          - -73.9815
+        label: ''
+        color: gold
+        at: 0.2
+        dur: 1.2
+      fill:
+      - c: United States of America
+        color: grey
+        at: 0.5
+      types:
+      - pins
+      - route
+      - highlight
+    id: 72b
+needs_index:
+  street:
+  - 0b
+  - 15b
+  - 24a
+  - 30a
+  - 43a
+  stage:
+  - 1a
+  - 2a
+  - 4a
+  - 4b
+  - 7b
+  - 8a
+  - 13a
+  - 19b
+  - 20a
+  - 21a
+  - 21b
+  - 22a
+  - 24b
+  - 25b
+  - 26a
+  - 27a
+  - 30b
+  - 32a
+  - 33a
+  - 34a
+  - 36a
+  - 37b
+  - 39b
+  - 40a
+  - 43b
+  - 44b
+  - 45a
+  - 46b
+  - 47a
+  - 49a
+  - 50a
+  - 51a
+  - 54a
+  - 55a
+  - 56a
+  - 62a
+  - 63b
+  - 64a
+  - 68b
+  - 71a
+  - 72b
+  portrait:
+  - 3a
+  - 7a
+  - 15a
+  - 16a
+  - 25a
+  - 28b
+  - 53b
+  - 60b
+  explainer:
+  - 3b
+  - 8b
+  - 9b
+  - 11b
+  - 12b
+  - 14a
+  - 16b
+  - 17b
+  - 19a
+  - 27b
+  - 28c
+  - 29a
+  - 32b
+  - 35a
+  - 37a
+  - 38a
+  - 39a
+  - 41a
+  - 42a
+  - 44a
+  - 45b
+  - 46a
+  - 47b
+  - 48b
+  - 52a
+  - 52c
+  - 53a
+  - 57a
+  - 58a
+  - 59a
+  - 60a
+  - 61a
+  - 64c
+  - 67a
+  - 70a
+  - 71b
+  - 72a
+  doc:
+  - 7c
+  - 11a
+  - 17a
+  - 35b
+  - 48a
+  - 50b
+  - 57b
+  - 62b
+  - 64b
+  - 66a
+  - 68a
+  - 69a

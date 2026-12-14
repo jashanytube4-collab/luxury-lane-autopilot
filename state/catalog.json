@@ -30,7 +30,7 @@
   "long": "2026-10-23"
  },
  "crown prince of dubai inaugurates the hamdan smart station for simulation and training": {
-  "last_short": "2026-11-21",
+  "last_short": "2026-12-17",
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 11,
@@ -56,8 +56,25 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    51.3,
+    53.71000000000001
+   ],
+   [
+    65.98,
+    70.11
+   ],
+   [
+    117.9,
+    120.31
+   ],
+   [
+    176.46,
+    178.26999999999998
+   ]
+  ],
   "video_len": 413
  },
  "crown prince offers condolences to al adab family": {
@@ -1151,6 +1168,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 197
  },
  "dubai crown prince visits worldskills abu dhabi 2017": {
@@ -4135,6 +4153,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-11-20",
+  "video_exhausted": true,
   "video_len": 82
  },
  "hamdan bin mohammed attends signing of an agreement for the launch of the mohammed bin rashid explorer spacecraft": {
@@ -5902,6 +5921,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 54
  },
  "hamdan bin mohammed inaugurates aeedc dubai 2022": {
@@ -6131,6 +6151,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 316
  },
  "hamdan bin mohammed inaugurates the world s largest solar powered data centre": {
@@ -6732,6 +6753,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-11-20",
+  "video_exhausted": true,
   "video_len": 70
  },
  "hamdan bin mohammed launches erth dubai initiative": {
@@ -7353,7 +7375,9 @@
  },
  "hamdan bin mohammed meets medical team that conducted the arab world s first ever intrauterine fetal surgery": {
   "last_short": "2026-10-11",
+  "long_short": true,
   "montage_exhausted": true,
+  "no_hamdan": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -7361,6 +7385,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 102
  },
  "hamdan bin mohammed meets members of the un secretary general s high level panel on women s economic empowerment": {
@@ -9962,6 +9987,7 @@
     16.060000000000006
    ]
   ],
+  "video_exhausted": true,
   "video_len": 33
  },
  "hamdan bin mohammed receives his highness the president s hot air balloon team": {
@@ -10348,6 +10374,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 169
  },
  "hamdan bin mohammed reviews jumeirah beach 1 development project underscores role of public beaches in enhancing quality of life": {
@@ -12948,6 +12975,7 @@
   "remix_reset": "2026-11-24",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 172
  },
  "hamdan bin mohammed visits innovation labs 2018": {
@@ -15443,7 +15471,9 @@
  },
  "ig:faz3:17877510389252099": {
   "long": "2026-10-31",
-  "recycled": "2026-12-13"
+  "recycled": "2026-12-13",
+  "video_exhausted": true,
+  "video_len": 115
  },
  "ig:faz3:17877990645022141": {
   "long": "2026-11-02",
@@ -15518,7 +15548,9 @@
   "video_exhausted": true
  },
  "ig:faz3:17886472046047165": {
-  "recycled": "2026-12-13"
+  "recycled": "2026-12-13",
+  "video_exhausted": true,
+  "video_len": 120
  },
  "ig:faz3:17886503186189911": {
   "no_hamdan": true,
@@ -15592,7 +15624,9 @@
   "video_len": 60
  },
  "ig:faz3:17898442852856554": {
-  "recycled": "2026-12-13"
+  "recycled": "2026-12-13",
+  "video_exhausted": true,
+  "video_len": 130
  },
  "ig:faz3:17899165135078205": {
   "long": "2026-10-27",
@@ -15600,7 +15634,10 @@
  },
  "ig:faz3:17899581361634030": {
   "long": "2026-10-30",
-  "recycled": "2026-12-13"
+  "no_hamdan": true,
+  "recycled": "2026-12-13",
+  "video_exhausted": true,
+  "video_len": 40
  },
  "ig:faz3:17900364406048879": {
   "recycled": "2026-12-13",
@@ -15643,7 +15680,9 @@
   "video_len": 60
  },
  "ig:faz3:17912056117574256": {
-  "recycled": "2026-12-13"
+  "recycled": "2026-12-13",
+  "video_exhausted": true,
+  "video_len": 63
  },
  "ig:faz3:17912918356034977": {
   "no_hamdan": true,
@@ -18318,10 +18357,12 @@
  },
  "official film kAnZwy3waYY prince of dubai sheikh hamdan helped in pulling a truck with": {
   "montage_exhausted": true,
+  "no_hamdan": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 123
  },
  "official film kBWsaf6o0j8 dubai crown prince visits injured indian pilot smit machchha": {

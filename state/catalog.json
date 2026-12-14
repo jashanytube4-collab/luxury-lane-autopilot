@@ -6684,6 +6684,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 61
  },
  "hamdan bin mohammed launches dubai mallathon to transform shopping malls into fitness hubs": {
@@ -10383,7 +10384,7 @@
   "video_exhausted": true
  },
  "hamdan bin mohammed reviews outcomes of farmers souq initiative": {
-  "last_short": "2026-11-26",
+  "last_short": "2026-12-15",
   "montage_exhausted": true,
   "montage_used": 16,
   "recut": true,
@@ -10420,8 +10421,37 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    11.822,
+    13.785
+   ],
+   [
+    21.176,
+    22.94
+   ],
+   [
+    25.37,
+    27.184
+   ],
+   [
+    29.214,
+    30.849
+   ],
+   [
+    47.387,
+    49.08
+   ],
+   [
+    52.49,
+    54.38
+   ],
+   [
+    56.106,
+    59.192
+   ]
+  ],
   "video_len": 60
  },
  "hamdan bin mohammed reviews outcomes of sheikha hind bint maktoum family program and praises its profound social impact": {

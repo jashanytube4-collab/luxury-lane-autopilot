@@ -282,6 +282,8 @@ class Scene:
         self.build()
         self.close = self.cam1[2] < 0.03                      # ~11 deg wide or less: viewers need names to orient
         self.name_pts = self.interior_names() if (sc.get("names", True) or self.close) else []
+        from . import maps_ff                                 # full-frame kinds (globe / share / fleet ...) draw the whole frame
+        self.ff = maps_ff.make(self)
 
     def interior_names(self):
         """Name every big country visible in the FINAL view at the deepest interior point of its on-screen part,
@@ -406,6 +408,8 @@ class Scene:
 
     # --- frame ----------------------------------------------------------------
     def frame(self, t):
+        if self.ff is not None:
+            return self.ff.frame(t)
         cx, cy, z, sx, sy = self.camera(t)
         D = data()
         x0, y0 = cx - sx / z, cy - sy / z

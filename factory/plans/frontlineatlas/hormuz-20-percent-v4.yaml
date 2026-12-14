@@ -9,8 +9,8 @@ slug: hormuz-20-percent-v4
 title: Why One 33 km Strait Carried A Fifth Of The World's Oil
 standard: 'OWNER 2026-12-14 20:35 v4 FULL REBUILD (not a patch): rich, never repetitive animation-first video in ONE Frontline Atlas style; a
   NEW animation idea every 3-5 s, >= 12 animation types, none > 15 % of runtime, never more than 2 base-map shots in a row (globe / tilt / radar
-  / room / cutaway / lineup / section / share / real clips break them), ~10 % real clips graded to the map look, ZERO text that repeats the narration
-  (numbers are shown as barrels, ships, counters, ribbons); labels only for place names, units and sources.'
+  / room / cutaway / lineup / section / share / fleet / unfold break them), OWNER 20:40: 100 % ANIMATED - ZERO real clips / stock / film, ZERO
+  text that repeats the narration (numbers are shown as barrels, ships, counters, ribbons); labels only for place names, units and sources.'
 style:
   palette: sea navy (8,15,24)->(15,29,43), land (44,46,48), borders + accents gold (201,162,39), secondary teal/cyan, danger red (205,52,48),
     text white
@@ -37,7 +37,8 @@ pilot:
   - section
   - mover_barrel
   - draw_borders
-  - footage_grade
+  - fleet
+  - unfold
   must_pass: plan_variety <plan> --timing timing_v3voice.json --beats 6 = 0 faults (incl. owner targets); render with ALL pilot kinds built (fallbacks
     are only for crash-safety - a fallback pilot breaks the map-run target and must not go to the owner); Fable LOOKs 1 frame/s before the owner
     sees it
@@ -77,8 +78,12 @@ engine_needs:
   section (P0): '{at, ship_at, draft_m, profile: hormuz, cap} cross-section Iran (left) -> Musandam (right): water body with depth gradient, seabed
     line; shallow shelf + 2 island bumps on the Iranian side tinted red, deep channel teal, depth ticks 0/50/100 m at the side; a side-view loaded
     VLCC slides in at ship_at and a dashed draft line drops to draft_m; footer ''SCHEMATIC, NOT TO SCALE''.'
-  footage_grade (P0): 'maps.render_footage: grade every real clip to the map look (slight desaturation, teal shadows / gold highlights, soft navy
-    vignette, 1-2 % slow push) so clips sit inside the same style; label stays empty.'
+  fleet (P0): '{ships, at, dur, gate, bar} full-frame top-down night sea (navy gradient + slow wave noise drifting = camera tracks the fleet):
+    `ships` VLCC top-down silhouettes (gold deck lines, white wakes) in two staggered columns sail left -> right through a glowing cyan gate line
+    across the frame; each ship that crosses lights one of `ships` gold segments of a bar along the bottom (m_ping on each); no numbers on screen.'
+  unfold (P0): '{lat, lon, span, panels, at, dur, rose, lanes} full-frame: the normal map frame of that view printed on a chart sheet lying on
+    a dark desk; it starts folded and opens panel by panel (perspective QUAD warp per panel, shading on the fold creases, m_thud/creak), slight
+    push-in; a compass rose draws itself in a corner and the outbound (gold) / inbound (cyan) lanes ink in along OUT_LANE / IN_LANE.'
 needs_index:
   cam_from:
   - 0a
@@ -167,8 +172,8 @@ targets:
   max_share: 0.15
   max_map_run: 2
   clip_share:
-  - 0.07
-  - 0.14
+  - 0.0
+  - 0.0
   no_echo: true
 beats:
 - i: 0
@@ -393,18 +398,38 @@ beats:
   shots:
   - id: 1a
     dur: 3.3
-    kind: footage
-    atype: real_clip
-    src: factory/stock/frontlineatlas/hormuz/sb_354311500_tanker_topdown_loaded.mp4
-    start: 2.0
-    label: none
-    cam: 'push: slow digital push-in on the top-down loaded tanker'
+    kind: map
+    atype: fleet_gate
+    scene:
+      view:
+        lat: 26.5
+        lon: 56.6
+        span: 2.0
+      fleet:
+        ships: 10
+        at: 0.0
+        dur: 2.6
+        gate: true
+        bar: true
+      src: EIA ~20 M b/d, 2024-25; a VLCC carries ~2 M barrels
+    cam: 'pan-r (camera glides with the fleet): top-down night sea, ten supertankers in two columns sail through a glowing gate line; each one
+      that crosses lights one of ten gold segments of a bar - twenty million barrels = about ten full supertankers every single day'
     cut: hard
-    sfx: whoosh
-    grade: frontline
-    why: '''around twenty million barrels a day'' over a real loaded tanker deck - the real thing behind the number'
+    sfx: whoosh+ping
     needs:
-    - footage_grade
+    - fleet
+    fallback:
+      view:
+        lat: 26.5
+        lon: 56.6
+        span: 2.0
+      movers:
+      - icon: tanker
+        pts: *id006
+        n: 5
+        period: 3.0
+        color: gold
+        at: 0.0
   - id: 1b
     dur: 4.54
     kind: map
@@ -613,18 +638,57 @@ beats:
       span: 12
   - id: 2b
     dur: 2.6
-    kind: footage
-    atype: real_clip
-    src: factory/stock/frontlineatlas/people/sb_354096435_dispatchers_world_map_screens.mp4
-    start: 3.0
-    label: none
-    cam: 'push: slow push toward the wall of map screens'
+    kind: map
+    atype: chart_unfold
+    scene:
+      view:
+        lat: 26.6
+        lon: 55.2
+        span: 9
+      unfold:
+        lat: 26.6
+        lon: 55.2
+        span: 9
+        panels: 3
+        at: 0.0
+        dur: 1.4
+        rose: true
+        lanes: true
+      src: Natural Earth; IMO traffic separation scheme
+    cam: 'push (down onto the table): a folded nautical chart of the Gulf opens panel by panel in 3D, a compass rose draws itself and the two
+      shipping lanes ink in - ''read this map'' becomes a map in your hands'
     cut: hard
-    sfx: whoosh
-    grade: frontline
-    why: '''stay with me ... read this map'' over real dispatchers at world-map screens - the human element'
+    sfx: creak+draw
     needs:
-    - footage_grade
+    - unfold
+    fallback:
+      view:
+        lat: 26.6
+        lon: 55.2
+        span: 9
+      front:
+      - pts: *id006
+        label: ''
+        style: lane
+        color: gold
+        at: 0.2
+      - pts:
+        - - 25.8
+          - 57.4
+        - - 26.3
+          - 57.0
+        - - 26.62
+          - 56.55
+        - - 26.68
+          - 56.0
+        - - 26.5
+          - 55.4
+        - - 26.2
+          - 54.7
+        label: ''
+        style: lane
+        color: cyan
+        at: 0.5
   - id: 2c
     dur: 2.71
     kind: map

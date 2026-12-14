@@ -37,8 +37,8 @@ CONTENT = {"fill": "highlight", "stages": "highlight", "pins": "pins", "arrows":
            "icons": "icons", "grid": "grid", "chart": "chart", "diagram": "diagram", "counter": "counter", "flow": "flow",
            "globe": "globe", "radar": "radar", "tilt": "terrain", "room": "schematic", "cutaway": "cutaway", "lineup": "lineup",
            "section": "section", "ticker": "ticker", "headline": "headline", "split": "split", "warships": "warships",
-           "flash": "flash", "road": "schematic", "share": "icon_share", "draw_borders": "borders"}
-FULLFRAME = ("globe", "share", "radar", "room", "cutaway", "lineup", "section", "tilt", "ticker", "headline", "split", "road")
+           "flash": "flash", "road": "schematic", "share": "icon_share", "draw_borders": "borders", "fleet": "fleet", "unfold": "chart_unfold"}
+FULLFRAME = ("globe", "share", "radar", "room", "cutaway", "lineup", "section", "tilt", "ticker", "headline", "split", "road", "fleet", "unfold")
 WORD_ONLY = ("card", "text")
 WINDOW, MIN_TYPES, MINUTE, MIN_PER_MINUTE = 10.0, 3, 60.0, 6
 

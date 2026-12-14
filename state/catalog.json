@@ -558,7 +558,7 @@
   "video_len": 171
  },
  "dubai crown prince honours winners of hamdan bin mohammed award for innovation in projects management": {
-  "last_short": "2026-11-24",
+  "last_short": "2026-12-17",
   "long": "2026-10-30",
   "montage_exhausted": true,
   "montage_used": 24,
@@ -612,8 +612,25 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    6.173,
+    10.315
+   ],
+   [
+    110.477,
+    114.847
+   ],
+   [
+    132.059,
+    137.979
+   ],
+   [
+    178.099,
+    183.006
+   ]
+  ],
   "video_len": 253
  },
  "dubai crown prince in riyadh to attend king abdulaziz camel festival": {
@@ -16741,6 +16758,7 @@
   "remix_reset": "2026-11-24",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 300
  },
  "mohamed bin zayed hamdan bin mohammed take part in walk unified event": {

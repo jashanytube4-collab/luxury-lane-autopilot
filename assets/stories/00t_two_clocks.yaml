@@ -1,0 +1,505 @@
+# Story 20 'two clocks' (storywriter 2026-12-14) - DRAFT, ready: false. Built by work/s20/text.py --write: edit there.
+# TOPIC: trains. The year Fazza became Crown Prince, California voted for a bullet train. Dubai since then: driverless metro
+#   (his father = first passenger), the wire-free tram Fazza flagged off, the world-fair metro line he laid the stone for,
+#   the Etihad Rail national network reaching Dubai (he opened the station; the President rode in as the first passenger),
+#   a 350 km/h line under construction, new Blue Line trains he inspected. California: no passenger yet, cost up to USD 128bn,
+#   USD 4bn federal money pulled, this month's watchdog report (USD 2.2m legal bills, USD 589/h lawyer). Two open loops
+#   (surprise passenger, the Dh39 ticket Fazza shared) answered at the end; honest caveats said out loud.
+# NOT A DUPLICATE: no story in assets/stories or reserve is about rail. 00r dubai_loop = Musk tunnels (mentions the Blue Line
+#   in 2 lines), 00h airport = 1 line on a metro extension, 00p robotaxi = 2 lines on the driverless metro. Type = world-tech
+#   'first' + human scene + money/controversy (rule 54; compare-2026-12-12: airport 9.4K / taxi 6.7K / Amazon 5.3K).
+# PROOF (rule 59) - details work/s20/TOPIC.md:
+#   (a) latest: California HSR inspector-general report on legal bills (KCRA Dec 13, CalMatters Dec 7); track-laying said to
+#       start around now; Etihad Rail Liwa/Madinat Zayed stations opened (Nov 30); Hamdan's Blue Line train review (Nov 22).
+#   (b) demand, last 90 days (yt-dlp 2026-12-14, work/s20/yt_meta_rail.txt): Nirja and Abhishek 'We Took UAE's New ETIHAD
+#       RAIL Train' 1,059,261 on a 3,100-sub channel; Nick Shirley 'Investigating California's High Speed Rail' 873,924;
+#       The B1M '$13BN Desert Railway ... Abu Dhabi' 499,344; ST Travel 'Riding Etihad Rail' 377,497 (497K subs); PRATIK JAIN
+#       'UAE's First Ever Passenger Train' 352,252; Leader Of No One 'INSANE Opening Day' 289,262 (33K subs); Nonstop Eurotrip
+#       109,667 (165K subs); PassengerYaatri 57,363 (6K subs); mateosssss CA HSR update 78,168 (3.5K subs).
+#   (c) value: Hamdan's personal rail record in one story (tram, world-fair metro stone, station, high-speed, Blue Line) told as a
+#       race against California from the same starting year, with this month's watchdog numbers and our own ticket maths.
+# TITLE A: 'Fazza Opened a New Train Station. Then the First Train Brought a Surprise Passenger'
+#   B (A/B): 'California Spent Billions and Has Zero Passengers. Fazza's Train Ticket Costs Dh39'
+# THUMBNAIL: Hamdan CLOSE profile (er hLJZDPa3xfQ @40-42 or rs rfHQeH7ISo8 @238) left, silver Etihad Rail train at the
+#   platform (ef FhNFKiWBd1E @12-14) right; words 'WHO WAS ON THE TRAIN?', red tag 'FIRST PASSENGER'. Not built; rule 49 sweep.
+# EXPERIMENT to log when built: E-s20 'mystery-passenger cold open + human-surprise title (A) vs money-contrast title (B)'
+#   via Studio thumbnail/title A/B (rule 66); baseline s19 drone_door + s16 robotaxi; read 48 h / 7 d.
+# THE clip ids BELOW ARE PLANNED CUTS, NOT YET IN assets/clips.yaml: tc-<film>-<n>; film + seconds in work/s20/plan.json.
+#   'tc-sb-*' = Storyblocks shots still to fetch (query in plan.json).
+# STILL MISSING BEFORE ready: true -> list at the end of work/s20/TOPIC.md.
+id: two_clocks
+title: Fazza Opened a New Train Station. Then the First Train Brought a Surprise Passenger
+thumbnail:
+  text: WHO WAS ON THE TRAIN?
+  tag: FIRST PASSENGER
+  scene: clip:tc-er-3@1.0
+mood: epic
+commons: false
+footage: .
+ready: false
+stock_min: 0.15
+stock_min_reason: 'owner rule 53(d): mostly real footage, Storyblocks only at relevant places, never two stock clips back to back. The non-Hamdan subjects are REAL official films: Etihad Rail (the President
+  on the train, platforms, trains, maps), Dubai Media Office / Abu Dhabi Media Office (high-speed line, Blue Line trains, the metro line to the world fair), Dubai Metro opening photos. Stock = the California
+  lines, the tram and a few desert / traffic shots only.'
+description: The year Sheikh Hamdan (Fazza) became Crown Prince of Dubai, California voted for a bullet train. Since then Dubai opened a driverless metro, the wire-free tram Fazza flagged off, a metro line
+  to the world fair site that he laid the first stone for, and the Etihad Rail station he opened, where the UAE President arrived as the first passenger. A 350 km/h line to Abu Dhabi is under construction
+  and Fazza has inspected the new Blue Line trains. California's train has carried no passenger yet. Facts from Etihad Rail, the Dubai Media Office, Abu Dhabi Media Office, WAM, Khaleej Times, Gulf News,
+  The National, Alstom, AP, CBS News, KCRA and CalMatters. Built from official videos of Etihad Rail and the Dubai Media Office.
+tags:
+- Sheikh Hamdan
+- Fazza
+- Crown Prince of Dubai
+- Prince Hamdan
+- Etihad Rail
+- Etihad Rail Dubai
+- UAE train
+- Dubai Metro
+- Blue Line
+- Abu Dhabi Dubai high speed train
+- California high-speed rail
+- bullet train
+- Dubai
+sections:
+- beats:
+  - say: A brand new train station, on the edge of Dubai. Sheikh Hamdan walks in to open it. Down on the platform, the very first train from the capital is pulling in. And on board is a passenger who came
+      as a surprise. Who was it? And why did Fazza later share a photo of a train ticket that cost just thirty-nine dirhams? I will tell you both at the end. But first, we need to start two clocks.
+    show:
+    - clip:tc-er-1
+    - clip:tc-dr-1
+    - clip:tc-er-2
+    - clip:tc-es-1
+    - clip:tc-ef-1
+    - clip:tc-er-3
+    - clip:tc-dr-2
+    - clip:tc-ec-1
+    - clip:tc-es-2
+    - clip:tc-er-4
+    - clip:tc-dr-3
+    - clip:tc-ep-1
+    - clip:tc-ec-2
+    - clip:tc-ef-2
+    - clip:tc-er-5
+    - clip:tc-dr-4
+    sfx: impact
+- beats:
+  - say: He is Sheikh Hamdan, the heir to Dubai. Most people just call him Fazza.
+    show:
+    - clip:tc-rs-1
+    - clip:tc-ri-1
+    sfx: whoosh
+  - say: Follow his official films for a while, and you notice something. He keeps turning up at railways.
+    show:
+    - clip:tc-ri-2
+    - clip:tc-rs-2
+    - clip:tc-ri-3
+  - say: Clock number one starts in Dubai, in the year he became Crown Prince.
+    show:
+    - clip:tc-rs-3
+    - clip:tc-rs-4
+  - say: Clock number two starts in that very same year, far away in America.
+    show:
+    - clip:tc-sb-1
+    - clip:tc-rs-5
+    fx: flash
+  - say: In California, voters said yes to a bullet train.
+    show:
+    - clip:tc-sb-2
+    - clip:tc-rs-6
+  - say: The promise sounded simple. San Francisco to Los Angeles, in two hours and forty minutes.
+    show:
+    - clip:tc-sb-3
+    - clip:tc-rs-7
+    - clip:tc-sb-4
+  - say: Back then, the whole thing was supposed to cost about thirty-three billion dollars.
+    show:
+    - clip:tc-rs-8
+    - clip:tc-sb-5
+  - say: Two promises. One starting year. Now let's see how far each clock got.
+    show:
+    - clip:tc-rs-9
+    - clip:tc-ri-4
+    sfx: impact
+    fx: flash
+- beats:
+  - say: In Dubai, the first big move came fast. A metro with nobody driving it.
+    show:
+    - clip:tc-mp-1
+    - clip:tc-ri-5
+    sfx: whoosh
+  - say: Not everyone believed in it.
+    show:
+    - clip:tc-ri-6
+    - clip:tc-rs-10
+  - say: Fazza's father, Sheikh Mohammed, later said there had been conflicting opinions. He went ahead anyway.
+    show:
+    - clip:tc-mp-2
+    - clip:tc-rs-11
+  - say: On opening night, the very first passenger was Sheikh Mohammed himself.
+    show:
+    - clip:tc-mp-3
+    - clip:tc-ri-7
+    fx: flash
+  - say: Remember that. The first passenger. It matters at the end.
+    show:
+    - clip:tc-rs-12
+    - clip:tc-ri-8
+    sfx: impact
+  - say: Since that night, the metro has carried more than two billion riders.
+    show:
+    - clip:tc-mp-4
+    - clip:tc-ri-9
+  - say: Then it was Fazza's turn. He flagged off Dubai's very first tram, and climbed aboard for its first ride.
+    show:
+    - clip:tc-yt-1
+    - clip:tc-sb-6
+    - clip:tc-rs-13
+    sfx: whoosh
+  - say: Look up as it passes. There are no wires overhead.
+    show:
+    - clip:tc-sb-7
+    - clip:tc-rs-14
+  - say: The power comes from a strip in the ground, switched on only beneath the tram.
+    show:
+    - clip:tc-sb-8
+    - clip:tc-rs-15
+  - say: Its builder, Alstom, called it the first line in the world with no overhead wires along its whole length.
+    show:
+    - clip:tc-rs-16
+    - clip:tc-sb-9
+    - clip:tc-rs-17
+  - say: So Dubai's clock showed a metro and a tram. California's clock showed the first shovel, only just going into the ground.
+    show:
+    - clip:tc-ri-10
+    - clip:tc-sb-10
+    - clip:tc-rs-18
+    sfx: impact
+    fx: flash
+- beats:
+  - say: Next came a stone.
+    show:
+    - clip:tc-rs-19
+    sfx: whoosh
+  - say: In a dark hall full of light, Fazza laid the first stone of a new metro line.
+    show:
+    - clip:tc-rs-20
+    - clip:tc-rs-21
+  - say: It would stretch the Red Line all the way out to the site of the world fair.
+    show:
+    - clip:tc-rs-22
+    - clip:tc-rs-23
+  - say: Fifteen kilometres. Seven stations. About eleven billion dirhams.
+    show:
+    - clip:tc-rs-24
+    - clip:tc-rs-25
+    - clip:tc-rs-26
+    sfx: impact
+    fx: flash
+  - say: He shook hands, one by one, with the companies that would build it.
+    show:
+    - clip:tc-rs-27
+    - clip:tc-rs-28
+    - clip:tc-rs-29
+  - say: And later, he came back to check. Walking the new stations, standing up front, watching the track run ahead.
+    show:
+    - clip:tc-ri-11
+    - clip:tc-ri-12
+    - clip:tc-ri-13
+    - clip:tc-ri-14
+  - say: By then, the whole world was wearing masks. The work had carried on anyway.
+    show:
+    - clip:tc-ri-15
+    - clip:tc-ri-16
+  - say: The line was ready before the world fair opened its gates.
+    show:
+    - clip:tc-rg-1
+    - clip:tc-ri-17
+    - clip:tc-rg-2
+  - say: Dubai's clock kept moving.
+    show:
+    - clip:tc-ri-18
+    - clip:tc-rg-3
+    sfx: impact
+- beats:
+  - say: Now, let's check the other clock. And let's be fair about it.
+    show:
+    - clip:tc-sb-11
+    - clip:tc-ri-19
+    sfx: whoosh
+  - say: California's bullet train did start building. Concrete viaducts now cross the farmland in the middle of the state.
+    show:
+    - clip:tc-sb-12
+    - clip:tc-rs-30
+    - clip:tc-sb-13
+  - say: But it has not carried a single passenger.
+    show:
+    - clip:tc-rs-31
+    sfx: impact
+  - say: The latest estimates now run up to a hundred and twenty-eight billion dollars. Almost four times the first promise.
+    show:
+    - clip:tc-sb-14
+    - clip:tc-ri-20
+    fx: flash
+  - say: Washington pulled about four billion dollars of federal money. It said the state could not even open the first stretch in time.
+    show:
+    - clip:tc-sb-15
+    - clip:tc-ri-21
+    - clip:tc-sb-16
+  - say: Federal officials also said some fifteen billion dollars had been spent, without one piece of high-speed track laid.
+    show:
+    - clip:tc-ri-22
+    - clip:tc-sb-17
+  - say: And that first stretch does not reach San Francisco or Los Angeles. It joins two valley cities, Merced and Bakersfield.
+    show:
+    - clip:tc-ri-23
+    - clip:tc-sb-18
+  - say: Then the project's own watchdog published its latest report.
+    show:
+    - clip:tc-rs-32
+    - clip:tc-sb-19
+    sfx: whoosh
+  - say: It found about two point two million dollars in questionable legal bills.
+    show:
+    - clip:tc-ri-24
+  - say: Around one point three million of that went to a single lawyer, close to the former boss.
+    show:
+    - clip:tc-sb-20
+    - clip:tc-ri-25
+  - say: He was not licensed to practise law in California. And he billed five hundred and eighty-nine dollars an hour, when the contract allowed four hundred and forty.
+    show:
+    - clip:tc-sb-21
+    - clip:tc-ri-26
+    - clip:tc-rs-33
+    fx: flash
+  - say: The former boss had already resigned, after an earlier report on consultants' travel bills. He said he left for family reasons.
+    show:
+    - clip:tc-sb-22
+    - clip:tc-ri-27
+  - say: Here is our own maths. One hour of that lawyer would buy more than fifty train tickets in the Emirates. Keep that ticket in mind.
+    show:
+    - clip:tc-es-3
+    - clip:tc-ep-2
+    - clip:tc-er-6
+    sfx: impact
+  - say: To be fair, California is far bigger, and harder to build in. Mountains, earthquake faults, and long legal fights over land.
+    show:
+    - clip:tc-sb-23
+    - clip:tc-ri-28
+  - say: And a Gulf state can decide much faster than an American one. That difference is real.
+    show:
+    - clip:tc-rs-34
+    - clip:tc-ri-29
+- beats:
+  - say: We will get to that surprise passenger soon. First, look at what the whole country was building.
+    show:
+    - clip:tc-er-7
+    - clip:tc-es-4
+    sfx: whoosh
+  - say: Meanwhile, the Emirates were laying something far longer than a city line.
+    show:
+    - clip:tc-hs-1
+    - clip:tc-er-8
+    sfx: whoosh
+  - say: Etihad Rail. A national railway about nine hundred kilometres long, from the Saudi border in the west, to Fujairah on the east coast.
+    show:
+    - clip:tc-dr-5
+    - clip:tc-mr-1
+    - clip:tc-er-9
+  - say: It started with freight. Containers, and rock for building.
+    show:
+    - clip:tc-hs-2
+    - clip:tc-sb-24
+  - say: Its chairman, Sheikh Theyab, says the whole network came together in less than five years.
+    show:
+    - clip:tc-ef-3
+    - clip:tc-er-10
+    - clip:tc-ec-3
+  - say: Then came the passengers, at up to two hundred kilometres an hour.
+    show:
+    - clip:tc-ef-4
+    - clip:tc-mr-2
+    - clip:tc-er-11
+    sfx: whoosh
+    fx: flash
+  - say: Dubai to Abu Dhabi takes about an hour. Ten trips a day.
+    show:
+    - clip:tc-dr-6
+    - clip:tc-ec-4
+    - clip:tc-er-12
+  - say: On opening day, Fazza stopped at the ticket machines, and looked into the driver's cab.
+    show:
+    - clip:tc-er-13
+    - clip:tc-ep-3
+    - clip:tc-er-14
+  - say: He sat down in a passenger seat beside Sheikh Theyab, and listened as the team explained how it all works.
+    show:
+    - clip:tc-ec-5
+    - clip:tc-ef-5
+    - clip:tc-ec-6
+  - say: Tickets start at thirty-nine dirhams. That is about ten dollars.
+    show:
+    - clip:tc-ep-4
+    - clip:tc-es-5
+    sfx: impact
+  - say: In the first month of full service, more than one hundred and twenty thousand tickets were sold.
+    show:
+    - clip:tc-er-15
+    - clip:tc-ep-5
+    - clip:tc-es-6
+  - say: The Dubai station even has a bridge straight to the metro. And one code works on the train, the metro, the tram and the bus.
+    show:
+    - clip:tc-dr-7
+    - clip:tc-ef-6
+    - clip:tc-er-16
+    - clip:tc-ri-30
+  - say: And the map keeps growing. New stations deep in the western desert, near Liwa, have just opened.
+    show:
+    - clip:tc-er-17
+    - clip:tc-sb-25
+    - clip:tc-es-7
+- beats:
+  - say: But Fazza has already been shown what comes next.
+    show:
+    - clip:tc-hs-3
+    - clip:tc-hs-4
+    sfx: whoosh
+  - say: Standing beside Abu Dhabi's crown prince, he watched a new line being announced. A high-speed train.
+    show:
+    - clip:tc-hs-5
+    - clip:tc-hs-6
+    - clip:tc-hs-7
+  - say: Three hundred and fifty kilometres an hour. Abu Dhabi to Dubai in about thirty minutes.
+    show:
+    - clip:tc-ad-1
+    - clip:tc-hs-8
+    - clip:tc-ad-2
+    sfx: impact
+    fx: flash
+  - say: At the rail depot that day, he took a seat inside one of the passenger carriages, and talked it through.
+    show:
+    - clip:tc-hs-9
+    - clip:tc-hs-10
+    - clip:tc-hs-11
+  - say: Six stations, from the islands of Abu Dhabi to Jaddaf, beside Dubai Creek.
+    show:
+    - clip:tc-hs-12
+    - clip:tc-ad-3
+  - say: Construction has started. Nobody has ridden it yet.
+    show:
+    - clip:tc-hs-13
+    - clip:tc-ad-4
+  - say: Inside Dubai, he has also inspected the trains for the city's next metro line. It is called the Blue Line.
+    show:
+    - clip:tc-bl-1
+    - clip:tc-bl-2
+    - clip:tc-bl-3
+    sfx: whoosh
+  - say: Each one can carry more than twelve hundred people.
+    show:
+    - clip:tc-bl-4
+    - clip:tc-bl-5
+  - say: There is a gold class with wireless charging, and a carriage just for women and children.
+    show:
+    - clip:tc-bl-6
+    - clip:tc-bl-7
+  - say: He was also shown a system that checks the rails automatically.
+    show:
+    - clip:tc-bl-8
+    - clip:tc-bl-9
+  - say: Part of it will cross Dubai Creek on a long bridge, and the work in the water has already begun.
+    show:
+    - clip:tc-bl-10
+    - clip:tc-bl-11
+    - clip:tc-bl-12
+  - say: That line is now close to a third built.
+    show:
+    - clip:tc-bl-13
+    - clip:tc-bl-14
+    fx: flash
+- beats:
+  - say: So let's stop both clocks.
+    show:
+    - clip:tc-rs-35
+    - clip:tc-ri-31
+    sfx: impact
+  - say: 'Dubai''s clock: a metro with no driver, a tram with no wires, a metro line to the world fair, a national railway at its door, and a bullet train on the way.'
+    show:
+    - clip:tc-rg-4
+    - clip:tc-mp-5
+    - clip:tc-rs-36
+    - clip:tc-er-18
+    - clip:tc-ad-5
+    sfx: whoosh
+  - say: 'California''s clock: viaducts in the fields, a bill that keeps climbing, and zero passengers.'
+    show:
+    - clip:tc-sb-26
+    - clip:tc-rs-37
+    - clip:tc-sb-27
+  - say: Same starting year. Very different finish.
+    show:
+    - clip:tc-dr-8
+    - clip:tc-er-19
+    sfx: impact
+    fx: flash
+  - say: Money helps, of course. So does deciding fast. But there is one more thing, and you will see it in the next minute.
+    show:
+    - clip:tc-rs-38
+    - clip:tc-ri-32
+- beats:
+  - say: Now, back to that new station, and the surprise passenger I promised you.
+    show:
+    - clip:tc-ef-7
+    - clip:tc-ef-8
+    sfx: whoosh
+  - say: The train from Abu Dhabi rolled in. And its surprise passenger was the President of the UAE, Sheikh Mohamed bin Zayed.
+    show:
+    - clip:tc-er-20
+    - clip:tc-er-21
+    - clip:tc-dr-9
+    sfx: impact
+    fx: flash
+  - say: He had ridden from the capital himself, to become the first passenger ever to arrive at Dubai's new station.
+    show:
+    - clip:tc-er-22
+    - clip:tc-dr-10
+    - clip:tc-er-23
+  - say: Fazza greeted him inside. He said the President's visit made their celebration twice as special.
+    show:
+    - clip:tc-er-24
+    - clip:tc-er-25
+  - say: And remember the metro? Its first passenger was Fazza's father.
+    show:
+    - clip:tc-mp-6
+    - clip:tc-dr-11
+  - say: Two openings. Two leaders. And both chose to ride first.
+    show:
+    - clip:tc-dr-12
+    - clip:tc-er-26
+    sfx: impact
+  - say: And the ticket? Fazza shared a photo of his own. Dubai to Abu Dhabi. Just over an hour. Comfort class. Thirty-nine dirhams.
+    show:
+    - clip:tc-ep-6
+    - clip:tc-es-8
+    - clip:tc-ec-7
+    sfx: whoosh
+  - say: A crown prince, holding the cheapest ticket on the train. The way we read it, the message was simple. This train is for everyone.
+    show:
+    - clip:tc-ec-8
+    - clip:tc-ef-9
+    - clip:tc-dr-13
+    fx: flash
+  - say: Because a train only works if people trust it. And as we see it, people trust it faster when the men at the top ride it first.
+    show:
+    - clip:tc-er-27
+    - clip:tc-ef-10
+    - clip:tc-dr-14
+  - say: The real test is still ahead. The fast line still has to be built, and people have to keep picking the train over the car.
+    show:
+    - clip:tc-dr-15
+    - clip:tc-sb-28
+    - clip:tc-er-28
+  - say: Would you take the train from Dubai to Abu Dhabi, or would you still drive? Answer in the comments. Then subscribe, to catch the day the high-speed line opens.
+    show:
+    - clip:tc-dr-16
+    - clip:tc-er-29
+    - clip:tc-ec-9
+    sfx: whoosh

@@ -3057,6 +3057,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 58
  },
  "hamdan bin mohammed attends dubai police academy graduation ceremony": {
@@ -6088,6 +6089,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 69
  },
  "hamdan bin mohammed inaugurates the new building of dubai fertility centre": {
@@ -8218,6 +8220,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-11-20",
+  "video_exhausted": true,
   "video_len": 27
  },
  "hamdan bin mohammed meets with the mayor of miami at expo 2020 dubai": {
@@ -11002,6 +11005,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 138
  },
  "hamdan bin mohammed tours gulfood 2023": {
@@ -13505,6 +13509,7 @@
     97.36
    ]
   ],
+  "video_exhausted": true,
   "video_len": 97
  },
  "hamdan bin mohammed visits world s largest diamond tender facility at dmcc": {},
@@ -17684,7 +17689,7 @@
   "video_len": 68
  },
  "official film aWIybRj2qo4 dubai’s crown sheikh hamdan meets pakistani viral delivery m": {
-  "last_short": "2026-12-05",
+  "last_short": "2026-12-16",
   "montage_exhausted": true,
   "montage_used": 14,
   "recut": true,
@@ -17717,8 +17722,21 @@
    ]
   ],
   "remix_reset": "2026-12-01",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    1.435,
+    8.129
+   ],
+   [
+    33.626,
+    41.769
+   ],
+   [
+    69.855,
+    73.618
+   ]
+  ],
   "video_len": 103
  },
  "official film bTBHDtvcFQE \" \"": {
@@ -18140,6 +18158,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 118
  },
  "official film kdBiGZWU1Ww new footage captures booming fish life in dubai reef ecosyst": {
@@ -18441,6 +18460,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 205
  },
  "official film uL5rZv77ptc flydubai incident: what went wrong on flydubai flight fz 107": {

@@ -1,0 +1,530 @@
+# Story 17 'moon rover' (story builder 2026-12-13): Dubai's first Moon rover Rashid, lost when its Japanese lander crashed; the
+# Built by work/s17/build.py - edit there, not here.
+id: moon_rover
+title: Fazza's First Moon Rover Crashed. Now He Is Aiming for the Side Nobody Can See
+thumbnail:
+  text: FAR SIDE
+  tag: FAZZA
+  scene: clip:ms-tm-7@1.0
+  scene_crop:
+  - 0.0
+  - 0.0
+  - 0.8
+  - 1.0
+mood: epic
+commons: false
+footage: .
+ready: true
+stock_min: 0.15
+stock_min_reason: 'owner rule 53(d) 2026-12-05: mostly real footage, Storyblocks only at relevant places and fewer, never two stock clips back to back. Every Dubai beat has official film (Dubai Media Office,
+  WAM, the Mohammed Bin Rashid Space Centre: the Firefly signing, launch night, the day after the crash, the lab visit, the Rashid 2 tests; Firefly and NASA: the lander and the far side); stock (15%, the
+  floor) only shows what no official film can: Tokyo, Texas, China, the Moon in the sky, a suitcase, a radio dish, a spacesuit, a flight, a rocket.'
+description: Sheikh Hamdan (Fazza), Crown Prince of Dubai and President of the Mohammed Bin Rashid Space Centre, watched Dubai's first Moon rover, Rashid, leave Earth. Its Japanese lander crashed on the
+  Moon. The next day a second rover was announced, and he later witnessed the agreement with Firefly Aerospace to carry Rashid 2 to the far side of the Moon. Facts from the Dubai Media Office, WAM, the
+  Mohammed Bin Rashid Space Centre, The National, Gulf News, ispace, Firefly Aerospace and NASA. The rover has not launched yet. Built from official videos of the Dubai Media Office, WAM, the Mohammed Bin
+  Rashid Space Centre, Firefly Aerospace and NASA (credited below). Stock footage of the Moon, Tokyo, Texas, a rocket and a spacesuit is for illustration only.
+tags:
+- Sheikh Hamdan
+- Fazza
+- Crown Prince of Dubai
+- Prince Hamdan
+- Rashid Rover
+- Rashid 2
+- far side of the Moon
+- Moon rover
+- Mohammed Bin Rashid Space Centre
+- Blue Ghost
+- Dubai space
+- Dubai
+sections:
+- beats:
+  - say: Only one country on Earth has ever landed on the far side of the Moon. Now the Crown Prince of Dubai has signed a deal to send a small Emirati rover there. But his first Moon rover was destroyed.
+      So why did he choose the hardest landing of all? You will hear the answer at the very end, in one sentence he said himself.
+    show:
+    - clip:ms-tm-7
+    - clip:mr-la-28
+    - clip:ms-st-22
+    - clip:ms-tm-1
+    - clip:ms-st-26
+    - clip:ms-tm-21
+    - clip:mr-tm-14
+    - clip:ms-st-29
+    - clip:ms-tm-18
+    - clip:mr-st-32
+    sfx: impact
+  - say: Meet Sheikh Hamdan, Dubai's Crown Prince, the man millions call Fazza.
+    show:
+    - clip:ms-tm-9
+    - clip:ms-tm-13
+    sfx: whoosh
+  - say: He is also the president of Dubai's space centre.
+    show:
+    - clip:ms-bd-8
+    - clip:ms-bd-11
+  - say: One morning in Dubai, he walks into a hall where an American space boss is waiting.
+    show:
+    - clip:ms-fs-11
+    - clip:ms-fs-12
+    - clip:ms-fs-14
+    fx: flash
+  - say: Behind them stands a picture of a small rover on four wheels.
+    show:
+    - clip:ms-fs-16
+    - clip:ms-jr-22
+  - say: Two men sit down and sign, with Sheikh Hamdan standing right behind them.
+    show:
+    - clip:ms-fs-17
+    - clip:ms-fs-18
+    sfx: whoosh
+  - say: With those signatures, Dubai's space centre booked a ride to the side of the Moon that nobody on Earth can ever see.
+    show:
+    - clip:ms-jr-1
+    - sb-359202074
+  - say: To understand how bold that is, you need to know what happened to the first rover.
+    show:
+    - clip:ms-st-25
+    - clip:mr-la-4
+  - say: The story starts inside a clean white laboratory in Dubai.
+    show:
+    - clip:mr-st-21
+    - clip:ms-st-24
+    sfx: impact
+  - say: There, a small team of Emirati engineers set out to build a rover for the Moon. The core team was only about eleven people.
+    show:
+    - clip:mr-tm-19
+    - clip:ms-tm-17
+    - clip:ms-tm-20
+    fx: flash
+  - say: They called it Rashid.
+    show:
+    - clip:mr-vt-4
+  - say: It weighed about ten kilograms. That is less than a packed suitcase.
+    show:
+    - sb-10919335
+  - say: It stood about eighty centimetres tall, on four small wheels. The space centre called it the most compact rover in the world.
+    show:
+    - clip:ms-ds-7
+    - clip:ms-jr-21
+    - clip:ms-jr-23
+    sfx: impact
+  - say: It carried cameras, a microscope camera, and a probe to study the thin electric haze just above the Moon's ground.
+    show:
+    - clip:ms-jr-25
+    - clip:mr-jr-20
+    - clip:ms-jr-26
+  - say: Sheikh Hamdan came to the laboratories to see the work himself.
+    show:
+    - clip:ms-st-27
+    - clip:mr-st-14
+    sfx: impact
+    fx: flash
+  - say: Engineers showed him test rovers with big rubber wheels, and a screen filled with the grey ground they hoped to reach.
+    show:
+    - clip:mr-st-20
+    - clip:mr-st-18
+    - clip:mr-st-15
+    - clip:mr-st-17
+  - say: A young Emirati engineer walked him through the mission, step by step.
+    show:
+    - clip:mr-st-33
+    - clip:ms-st-31
+  - say: Then came the hard part. A machine built in a clean room has to survive a rocket.
+    show:
+    - clip:mr-la-3
+    - clip:mr-jr-2
+    - sb-54794
+    sfx: whoosh
+  - say: So they shook the rover hard, to copy a launch.
+    show:
+    - clip:ms-vb-11
+    - clip:ms-vb-12
+  - say: They drove it across desert sand.
+    show:
+    - clip:mr-ds-2
+    - sb-347410021
+  - say: They tested it against the harsh conditions of space, again and again.
+    show:
+    - clip:ms-ds-4
+    - clip:ms-ds-3
+  - say: The work took almost five years.
+    show:
+    - clip:ms-st-36
+    sfx: whoosh
+    fx: flash
+  - say: Then the little rover was packed up, and flown to a launch pad in Florida.
+    show:
+    - sb-347462199
+  - say: On launch day, Sheikh Hamdan stood in the mission control room in Dubai, next to his father, Sheikh Mohammed, the Ruler of Dubai.
+    show:
+    - clip:mr-la-30
+    - clip:ms-la-29
+    - clip:ms-la-31
+  - say: Around them, engineers sat in a half circle of screens.
+    show:
+    - clip:ms-la-14
+    - clip:mr-la-12
+    sfx: impact
+  - say: On the big wall, a rocket waited on its pad, half a planet away. The room went quiet.
+    show:
+    - clip:ms-la-16
+    - sb-358071784
+    - clip:ms-la-18
+    - clip:mr-la-17
+  - say: The countdown reached zero. Fire lit up the Florida night.
+    show:
+    - clip:ms-la-20
+    - clip:mr-ls-7
+  - say: In Dubai, the room broke into applause.
+    show:
+    - clip:mr-la-25
+    - clip:ms-ce-4
+    sfx: whoosh
+    fx: flash
+  - say: Near the launch pad, members of the team looked up, and cheered.
+    show:
+    - clip:mr-la-27
+    - clip:ms-ce-1
+  - say: High above the Earth, the spacecraft let go of its rocket.
+    show:
+    - clip:ms-la-26
+    - clip:ms-jr-8
+  - say: The first Arab mission to the Moon was on its way.
+    show:
+    - clip:ms-jr-3
+    - clip:ms-jr-7
+  - say: The rover did not fly alone. It rode inside a lander built by a private Japanese company.
+    show:
+    - clip:ms-jr-12
+    - sb-358283109
+    sfx: whoosh
+  - say: To save fuel, the lander took the long way round.
+    show:
+    - clip:mr-jr-13
+    - sb-348790001
+  - say: The journey took about five months, and covered around one point four million kilometres.
+    show:
+    - clip:ms-jr-6
+    - sb-10788106
+  - say: The Moon itself is only about three hundred and eighty-five thousand kilometres away.
+    show:
+    - clip:ms-jr-4
+    - sb-353174970
+    sfx: impact
+    fx: flash
+  - say: Then came landing day. The target was a crater called Atlas, in the north of the Moon.
+    show:
+    - clip:mr-tr-3
+    - sb-352045064
+  - say: In Dubai, the team gathered in front of the screens once more.
+    show:
+    - clip:ms-la-11
+    - clip:ms-la-13
+  - say: The lander fired its engine, and began to come down.
+    show:
+    - clip:mr-jr-14
+    - clip:mr-jr-16
+    sfx: whoosh
+  - say: Then, in the last moments, the signal stopped.
+    show:
+    - clip:ms-jr-17
+    - clip:mr-jr-18
+  - say: No picture. No data. Only silence.
+    show:
+    - clip:mr-tr-9
+    - clip:ms-vt-28
+  - say: Inside the space centre in Dubai, hope turned into sorrow.
+    show:
+    - clip:ms-vt-17
+    - clip:ms-vt-21
+  - say: Later, the Japanese company explained what had gone wrong.
+    show:
+    - sb-347471492
+    sfx: whoosh
+    fx: flash
+  - say: The lander's computer had stopped trusting its own height sensor.
+    show:
+    - clip:mr-jr-19
+    - sb-358071756
+  - say: It believed it was close to the ground. In truth, it was still about five kilometres up.
+    show:
+    - clip:mr-tr-6
+    - clip:mr-tr-17
+  - say: It hovered there until the fuel ran out. Then it fell.
+    show:
+    - clip:mr-tr-15
+    - clip:mr-tr-19
+  - say: A NASA spacecraft circling the Moon later photographed the place where it hit.
+    show:
+    - clip:mr-tr-8
+    - clip:mr-tr-10
+    sfx: whoosh
+  - say: The lander was destroyed. And the little rover from Dubai was lost with it.
+    show:
+    - clip:ms-tr-12
+    - clip:ms-tr-11
+  - say: Almost five years of work were gone in a few seconds.
+    show:
+    - clip:mr-vt-3
+    - clip:ms-la-5
+  - say: The very next day, a car pulled up at the space centre.
+    show:
+    - clip:ms-vt-2
+    - clip:ms-vt-1
+    fx: flash
+  - say: Sheikh Mohammed had come in person. Sheikh Hamdan was with him.
+    show:
+    - clip:mr-vt-5
+    - clip:mr-vt-6
+    sfx: whoosh
+  - say: They did not send a message. They went to the engineers.
+    show:
+    - clip:mr-vp-32
+    - clip:ms-vt-9
+  - say: The team sat in a wide circle of white chairs, with the two leaders among them.
+    show:
+    - clip:ms-vt-26
+    - clip:ms-vp-30
+  - say: These were the men and women who had just watched their rover vanish.
+    show:
+    - clip:ms-vt-34
+    - clip:ms-vt-30
+  - say: Sheikh Mohammed told them the attempt had not succeeded. But, in his words, we kept our aspirations high.
+    show:
+    - clip:ms-vt-13
+    - clip:ms-vp-10
+    sfx: whoosh
+  - say: He said Emiratis had proved they can build advanced space projects.
+    show:
+    - clip:ms-vp-18
+    - clip:ms-vt-32
+  - say: Sheikh Hamdan sat beside him, listening.
+    show:
+    - clip:ms-vp-12
+    fx: flash
+  - say: Then came an announcement that almost nobody expected so soon.
+    show:
+    - clip:ms-vt-14
+    - clip:ms-vt-15
+    sfx: impact
+  - say: There would be a second rover. It would be called Rashid Two, and the order was to start at once.
+    show:
+    - clip:mr-vt-7
+    - clip:mr-t2-9
+    - clip:ms-ds-5
+  - say: One day after losing the first rover, Dubai had already decided to go back.
+    show:
+    - clip:ms-bd-12
+    - clip:mr-tr-4
+  - say: But a second rover needs a second ride. And this is where the story turns.
+    show:
+    - clip:ms-bj-1
+    - clip:mr-bj-6
+    sfx: whoosh
+  - say: Reports had said the new rover might fly on a Chinese lander. In the end, that did not happen.
+    show:
+    - clip:ms-bd-10
+    - sb-347366056
+    - clip:ms-bd-9
+  - say: Instead, the space centre studied its options, and picked a new target.
+    show:
+    - clip:mr-bd-5
+    - clip:mr-tr-18
+    fx: flash
+  - say: Not the side of the Moon we see every night. The other side.
+    show:
+    - clip:mr-tr-1
+    - clip:mr-fa-1
+    sfx: impact
+  - say: The Moon always keeps the same face turned towards the Earth.
+    show:
+    - sb-354182573
+  - say: So almost half of it has never been seen by anyone standing on our planet.
+    show:
+    - clip:ms-la-1
+    - sb-351705682
+  - say: People call it the dark side. It is not dark. The Sun shines there just as much.
+    show:
+    - clip:ms-fa-15
+    - clip:ms-bj-24
+  - say: But it is silent. The Moon itself blocks every radio signal from Earth.
+    show:
+    - clip:ms-fa-6
+    - sb-2202429
+    sfx: impact
+  - say: A machine that lands there cannot talk to home directly. Every message has to pass through another spacecraft, flying around the Moon.
+    show:
+    - clip:mr-bj-3
+    - sb-351890784
+    - clip:ms-bj-14
+  - say: The ground is rougher too, with more craters and fewer smooth plains.
+    show:
+    - sb-358027683
+    - clip:mr-tr-7
+    fx: flash
+  - say: That is why, so far, only China has landed there.
+    show:
+    - sb-358972890
+    sfx: whoosh
+  - say: No other country has made a soft landing on that side. Not one.
+    show:
+    - clip:mr-tr-21
+    - clip:mr-tr-22
+  - say: So who could carry a rover to a place like that?
+    show:
+    - clip:mr-bj-9
+    - clip:mr-bj-8
+  - say: The answer was a private company from Texas, called Firefly.
+    show:
+    - sb-347054945
+  - say: Its lander, Blue Ghost, had just touched down on the Moon, upright and working.
+    show:
+    - clip:ms-bg-43
+    - clip:ms-bg-39
+    sfx: whoosh
+  - say: It stayed alive for about two weeks, a full day on the Moon, and sent its pictures home.
+    show:
+    - clip:mr-bg-20
+    - sb-10985031
+    - clip:mr-bg-22
+  - say: Only two private companies have ever landed safely on the Moon. Firefly is one of them.
+    show:
+    - clip:mr-bg-46
+    - clip:mr-bg-47
+    - clip:mr-bg-48
+    fx: flash
+  - say: Remember that signing in Dubai, with Sheikh Hamdan standing behind the two men? This was the American company.
+    show:
+    - clip:mr-tm-4
+    - clip:ms-bg-1
+    - clip:mr-bg-45
+    sfx: impact
+  - say: Blue Ghost will carry Rashid Two to the far side, together with instruments from NASA, Europe and Australia.
+    show:
+    - clip:mr-bj-10
+    - clip:mr-bj-11
+    - clip:mr-bj-17
+  - say: Sheikh Hamdan wrote that the mission would make the Emirates only the second country in history to attempt a landing on the far side of the Moon.
+    show:
+    - clip:ms-tm-16
+    - clip:mr-tm-2
+    - clip:ms-tm-8
+    - clip:mr-fa-18
+  - say: He said the country's journey in space is driven by the talent of its youth.
+    show:
+    - clip:ms-tm-10
+    - clip:ms-tm-11
+    sfx: whoosh
+  - say: Meanwhile, in Dubai, the new rover took shape.
+    show:
+    - clip:ms-tm-15
+    - clip:ms-t2-1
+    fx: flash
+  - say: This time, its wheels carry small metal plates. They will show how the Moon's sharp dust scratches different materials.
+    show:
+    - clip:mr-t2-3
+    - clip:ms-t2-2
+    - clip:mr-b4-4
+  - say: That matters, because one day spacesuits and Moon shelters will have to survive the same dust.
+    show:
+    - sb-346642219
+    - clip:mr-b4-6
+    sfx: impact
+  - say: The rover also carries a small radio transmitter, built to work with other instruments on the lander.
+    show:
+    - clip:mr-t2-4
+    - clip:mr-bj-16
+    - clip:mr-bj-22
+  - say: Then it was flown to the United States, where engineers in white coats watched it roll off the lander's ramp, and onto the floor.
+    show:
+    - sb-348798919
+    - clip:mr-t2-5
+    - clip:mr-t2-6
+    - clip:mr-t2-7
+  - say: They checked that the rover and the lander could talk to each other by radio.
+    show:
+    - clip:mr-t2-8
+    - clip:mr-bj-18
+    sfx: whoosh
+    fx: flash
+  - say: The space centre said the tests were a success, and that the rover was ready.
+    show:
+    - clip:ms-la-6
+    - clip:ms-st-40
+  - say: So, has it landed? Not yet.
+    show:
+    - clip:mr-tr-16
+    - clip:mr-bd-1
+  - say: The launch has slipped more than once. Reports say the lander was still waiting for parts of its engines.
+    show:
+    - sb-359319736
+    - clip:mr-bj-20
+  - say: Space does not hurry for anyone. Not even for a prince.
+    show:
+    - clip:ms-st-30
+    - sb-346710119
+    sfx: whoosh
+  - say: So the little rover waits, finished and tested, for its rocket.
+    show:
+    - clip:ms-ce-3
+    - clip:ms-ce-6
+  - say: And when that rocket goes, the hardest part will still be ahead. The last minutes above the grey ground. The same kind of minutes in which the first rover was lost.
+    show:
+    - clip:mr-bg-14
+    - clip:mr-b4-1
+    - clip:ms-bg-29
+    - clip:ms-b4-9
+  - say: And on the far side, nobody on Earth will be able to see it, or hear it, directly.
+    show:
+    - clip:mr-b4-2
+    - sb-354511409
+    sfx: impact
+    fx: flash
+  - say: So why did Dubai choose the hardest landing of all, after losing its first rover?
+    show:
+    - clip:mr-tr-2
+    - sb-349101804
+  - say: Sheikh Hamdan answered that himself, the day after the crash.
+    show:
+    - clip:ms-vt-10
+    - clip:ms-vp-17
+  - say: He repeated a line of his father's.
+    show:
+    - clip:ms-vt-24
+    sfx: whoosh
+  - say: The biggest risk in life is not taking any risk.
+    show:
+    - clip:ms-vt-36
+  - say: That is his answer, and the whole plan, in one sentence.
+    show:
+    - clip:ms-st-34
+    - clip:ms-tm-5
+  - say: A country that had never sent anything to the Moon built a rover, lost it, and answered by aiming for the place almost nobody has reached.
+    show:
+    - sb-348797750
+    - clip:mr-ds-1
+    - clip:mr-tr-23
+  - say: Sheikh Mohammed said the Emirates built a space sector from scratch within just ten years.
+    show:
+    - clip:mr-la-7
+    - clip:ms-st-39
+    sfx: whoosh
+    fx: flash
+  - say: The first rover never touched the Moon. But it was the first Arab rover to reach the Moon's orbit.
+    show:
+    - clip:mr-bg-16
+    - sb-348390445
+  - say: The second one is built. Its ride is booked. The far side is waiting.
+    show:
+    - clip:mr-bj-21
+    - sb-352044894
+- beats:
+  - say: And in Dubai, a room full of young engineers is waiting with it.
+    show:
+    - clip:ms-ls-1
+    - clip:ms-ls-18
+    sfx: impact
+  - say: Will the little rover make it this time? Tell us below, and subscribe, so you hear the story the day it lands.
+    show:
+    - clip:ms-ls-5
+    - clip:ms-ls-13
+    - clip:ms-ls-16

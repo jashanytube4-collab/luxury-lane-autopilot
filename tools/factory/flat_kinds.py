@@ -5,7 +5,7 @@ Registered into flat.SCENES at import. One look: channel water + flat sets, dark
              props: [{name, x, y, at, anim, scale, text}], motion: [rock|wave|lamp|ink|drip]}
             poses: stand point look dismiss cut write; props: lantern arm kraken_sketch stamp beak gull boot belly beak_pile
             island_hump fog candle book kraken_engraving tear
-  encounter {actors: [squid, ship], action: approach|island|drag, depth}
+  encounter {actors: [squid, ship], action: approach|island|drag|face|fight|shy, depth}   (face/fight/shy + glow: flat_sea.py)
   anatomy   {animal: squid, part: eye_plate|reveal}
   cam_drop  {rig: line_camera|sub|medusa|rov, light: none|white|dim|red|flash|white_to_off, lure, squid: none|approach|attack|flee|
              watch|grab|rise|follow|shadow|pass, depth_to, types: [sweep, far, small, rec, subscribe]}
@@ -30,9 +30,9 @@ BGS = ("deck", "whaler_deck", "shore", "cabin", "page", "lab")
 POSES = ("stand", "point", "look", "dismiss", "cut", "write", "read", "think", "shrug", "sit", "hold", "stand_f")
 PROPS = ("lantern", "arm", "kraken_sketch", "stamp", "beak", "gull", "boot", "belly", "beak_pile", "island_hump", "fog", "candle",
          "book", "kraken_engraving", "tear") + LAB.PROPS
-ACTIONS = ("approach", "island", "drag")
+ACTIONS = ("approach", "island", "drag", "face", "fight", "shy")
 PARTS = ("eye_plate", "reveal")
-NEW = ("stage", "encounter", "anatomy", "cam_drop", "glow", "split", "timeline")
+NEW = ("stage", "encounter", "anatomy", "cam_drop", "split", "timeline")
 
 
 def supported(sc):
@@ -751,6 +751,8 @@ def _place(sp, cx, wl_y, meta, ang):
 
 def s_encounter(sc, ctx):
     act = sc.get("action", "approach")
+    if act in FSEA.ACTIONS:
+        return FSEA.ACTIONS[act](sc, ctx)
     d = ctx.d
     ship, sm = F.sprite("sailship", int(W * {"approach": .46, "island": .16, "drag": .4}.get(act, .4)))
     rnd = random.Random(ctx.idx)
@@ -1449,3 +1451,6 @@ def s_cam_drop(sc, ctx):
 
 
 F.SCENES.update(stage=s_stage, encounter=s_encounter, anatomy=s_anatomy, cam_drop=s_cam_drop)
+
+from . import flat_sea as FSEA  # noqa: E402  (batch 3: encounter face/fight/shy + glow; imports this module)
+F.SCENES.update(glow=FSEA.s_glow)

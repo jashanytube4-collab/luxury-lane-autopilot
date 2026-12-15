@@ -56,7 +56,8 @@ def test_supported_variants():
     assert not supported({"kind": "encounter", "action": "sonar"})
     assert supported({"kind": "stage", "bg": "lab", "figures": [], "props": []})
     assert not supported({"kind": "stage", "bg": "kitchen", "figures": [], "props": []})
-    assert not supported({"kind": "glow"})
+    assert supported({"kind": "glow"})                       # built in flat_sea (batch 3)
+    assert not supported({"kind": "split"})
     assert supported({"kind": "ocean"})
 
 

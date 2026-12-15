@@ -1464,7 +1464,10 @@
   "llff4eb2cc4c",
   "ll47bf22c4e3",
   "llb7be3d8b9b",
-  "ll93265159e4"
+  "ll93265159e4",
+  "ll6805355f94",
+  "ll7f7b437f60",
+  "ll96a2b05164"
  ],
  "quotes": [
   {
@@ -1995,8 +1998,8 @@
  ],
  "shorts_supply": {
   "date": "2026-12-15",
-  "days": 3.4,
-  "events": 95
+  "days": 3.3,
+  "events": 92
  },
  "stories_done": [
   "flydubai-hero",
@@ -2038,7 +2041,8 @@
   "moon_rover",
   "dubai_loop",
   "drone_door",
-  "two_clocks"
+  "two_clocks",
+  "robot_count"
  ],
  "toon_used": {
   "ev-365b1d3896": "2026-12-14",

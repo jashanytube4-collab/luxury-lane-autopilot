@@ -290,8 +290,15 @@
   },
   {
    "at": "2026-12-18T23:23:57+04:00",
-   "status": "skipped",
-   "type": "short"
+   "event": "montage",
+   "kind": "toon",
+   "seconds": 19.7,
+   "status": "scheduled",
+   "title": "The Childhood Camping Trip Prince Hamdan Never Forgot",
+   "toon_id": "fazza_ghamran_camp",
+   "type": "short",
+   "video_id": "EuusDHeCIIc",
+   "voiced": true
   },
   {
    "at": "2026-12-19T00:12:15+04:00",

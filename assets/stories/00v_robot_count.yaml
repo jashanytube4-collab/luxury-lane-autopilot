@@ -1,51 +1,24 @@
-# Story 21 'the robot count' (storywriter 2026-12-14) - DRAFT, ready: false. Built by work/s21/text.py --write: edit there.
-# TOPIC: robots. Fazza launched the Dubai Robotics and Automation Program at Dubai Future Labs: 200,000 robots + 9% of GDP
-#   within ten years, top-10 robot city. We COUNT the robots in Dubai from published numbers, stop by stop: Dubai Police
-#   (36, vs its old 'a quarter of the force' goal), robotaxis (144), delivery robots (plan only), the robot-built villa (not
-#   finished), the UAE's first humanoid showroom (28), this week's first GITEX robot show (visitors, not counted) = 208.
-#   Fairness chapter with our own maths (IFR 5 million factory robots; IDC ~25,000 humanoids in half a year): our count is
-#   surely too low, the target is mostly invisible robots, but no running total has been published.
-# NOT A DUPLICATE: no story in assets/stories or reserve is about robots. 00e city_ai = AI agents (software), 00p robotaxi =
-#   Cruise/robotaxi (one short stop here, different film), 00s drone_door = drones (s19 used the awards ceremony cheques;
-#   s21 uses only the robot-exhibit minutes of the DMO copy). Type = Dubai big-project/first-ever + a checkable promise
-#   (rule 54: airport 9.4K / taxi 6.7K / Amazon 5.3K).
-# PROOF (rule 59) - details work/s21/TOPIC.md:
-#   (a) latest: GITEX World RobotiX, first edition, Expo City (Dec 8-11 = this week); UAE's first humanoid showroom (The
-#       National, Nov 6); Robots Indoor Logistics Program at Dubai Future Week (Nov 20); intelligentcio 'rise of the robotic
-#       city' (Dec 8); Hamdan at GITEX (WAM, Dec 10).
-#   (b) demand, last 90 days (yt-dlp 2026-12-14, work/s21/yt_meta.txt): Next Univerz 'The Dark Side of Dubai's Futuristic
-#       Tech' 941,362; Sergi 'Dubai's New Robot Police Cars' 82,243; OTO Drive 'GITEX Global 2026 | Air Taxis, Driverless
-#       Cars, Robots & AI' 62,696 (4 days); LimX 'Meet Luna in the City of the Future' 61,661 on a 54K-sub channel;
-#       UAE EXPO MEDIA GITEX robot walk-throughs 9,006 / 8,862 / 8,797 on a 127-sub channel; Unitree H2-X 3.55M.
-#   (c) value: nobody has COUNTED Dubai's robots against Fazza's 200,000 promise; our counting rules, running total, the
-#       police 'quarter of the force' vs 36, the IFR/IDC maths and an honest 'too low' caveat.
-# TITLE A: 'Fazza Promised Dubai 200,000 Robots. So We Tried to Count Them'
-#   B (A/B): 'Dubai Police Said a Quarter of Its Force Would Be Robots. We Found 36'
-# THUMBNAIL: Hamdan shaking the silver robot's hand (gr MTZ0Jl9jq7Y @8.0) left; big counter '208 / 200,000' right; words
-#   'WE COUNTED', red tag 'FAZZA'S PROMISE'. Not built; rule 49 sweep.
-# EXPERIMENT to log when built: E-s21 'audit/count structure + running-total device (no America contrast)' vs s16-s20
-#   contrast spine; title A (promise+count) vs B (police number) via Studio A/B (rule 66); read 48 h / 7 d.
-# THE clip ids BELOW ARE PLANNED CUTS, NOT YET IN assets/clips.yaml: rc-<film>-<n>; film + seconds in work/s21/plan.json.
-#   'rc-sb-*' = Storyblocks shots still to fetch (query in plan.json).
-# STILL MISSING BEFORE ready: true -> list at the end of work/s21/TOPIC.md.
+# Story 21 'the robot count' (story builder 2026-12-15): Fazza promised Dubai 200,000 robots within ten years; we count
+# Built by work/s21/build.py - edit there, not here.
 id: robot_count
 title: Fazza Promised Dubai 200,000 Robots. So We Tried to Count Them
 thumbnail:
-  text: WE COUNTED
-  tag: FAZZA'S PROMISE
-  scene: clip:rc-gr-2@0.5
+  text: 200,000 ROBOTS?
+  tag: WE COUNTED
+  scene: clip:rc-fl-7@1.3
 mood: epic
 commons: false
 footage: .
-ready: false
+ready: true
 stock_min: 0.15
 stock_min_reason: 'owner rule 53(d): mostly real footage, Storyblocks only at relevant places, never two stock clips back to back. The non-Hamdan subjects are REAL official films: Dubai Future Labs robot
-  arms, the FIRST Global arena and promo, Dubai Police stands, the robotaxi, LimX Dynamics humanoid film in Dubai, GITEX halls. Stock = delivery robots, the robot villa, the showroom, factories, warehouses
-  and a tally counter only.'
+  arms, the FIRST Global arena and promo, Dubai Police stands, the robotaxi, the LimX Dynamics humanoid film in Dubai, GITEX halls. Stock = delivery robots, the robot villa, the showroom, factories, warehouses,
+  hospitals, counters and a few price / cleaning shots only.'
 description: 'Sheikh Hamdan (Fazza), Crown Prince of Dubai, launched the Dubai Robotics and Automation Program at Dubai Future Labs: 200,000 robots and 9% of Dubai''s economy within ten years. So we counted
   every robot working in Dubai that has a published number: Dubai Police, the driverless taxis, the delivery robots, the robot-built villa, the UAE''s first humanoid robot showroom and the new robot show
   at GITEX. Then the fair part: factory robots, global humanoid numbers and what the target really means. Facts from the Dubai Media Office, WAM, Dubai Future Foundation, Dubai Police, RTA, Dubai Municipality,
-  The National, Gulf News, Khaleej Times, IFR and IDC. Built from official videos of the Dubai Media Office, WAM, Dubai TV, Dubai Future Foundation and LimX Dynamics.'
+  The National, Gulf News, Khaleej Times, IFR and IDC. Built from official videos of the Dubai Media Office, WAM, Dubai TV, Al Ittihad, Dubai Police, Dubai Internet City, the Dubai Future Foundation and
+  LimX Dynamics (some via Rasgulla Reddy''s re-uploads of official footage), credited below. Stock footage of robots, factories, warehouses, counters and money is for illustration only.'
 tags:
 - Sheikh Hamdan
 - Fazza
@@ -67,383 +40,448 @@ sections:
     show:
     - clip:rc-gr-1
     - clip:rc-gr-2
-    - clip:rc-fl-1
-    - clip:rc-fl-2
-    - clip:rc-fi-1
-    - clip:rc-ra-1
-    - clip:rc-g2-1
-    - clip:rc-g0-1
-    - clip:rc-gp-1
-    - clip:rc-gi-1
-    - clip:rc-fg-1
-    - clip:rc-g6-1
-    - clip:rc-fw-1
-    - clip:rc-ai-1
-    - clip:rc-fl-3
+    - clip:rc-fl-7
+    - clip:rc-fl-10
+    - clip:rc-fi-6
+    - clip:rc-ra-13
+    - clip:rc-g2-10
+    - clip:rc-g0-5
+    - clip:rc-gp-4
+    - clip:rc-fg-10
+    - clip:rc-g0-63
+    - clip:rc-g6-11
+    - clip:rc-ai-3
+    - clip:rc-ai-17
+    - clip:rc-ai-35
     sfx: impact
-- beats:
   - say: He is Sheikh Hamdan, heir to the throne of Dubai. Most people call him Fazza.
     show:
-    - clip:rc-fl-4
-    - clip:rc-fi-2
+    - clip:rc-fi-8
+    - clip:rc-g0-58
+    - clip:rc-ra-10
     sfx: whoosh
   - say: He made that promise inside a workshop full of machines, called Dubai Future Labs.
     show:
-    - clip:rc-fi-3
-    - clip:rc-fl-5
-    - clip:rc-fl-6
+    - clip:rc-fi-1
+    - clip:rc-fl-4
+    - clip:rc-fl-2
+    fx: flash
   - say: Engineers walked him past robot arms, workbenches, and screens full of plans.
     show:
-    - clip:rc-fi-4
-    - clip:rc-fl-7
-    - clip:rc-fl-8
+    - clip:rc-fi-2
+    - sb-351913079
+    - clip:rc-fl-5
   - say: Then came the numbers. Two hundred thousand robots, for the city's services, its logistics, and its industry.
     show:
-    - clip:rc-fl-9
-    - clip:rc-fl-10
-    - clip:rc-fl-11
+    - clip:rc-fl-16
+    - clip:rc-fl-15
+    - clip:rc-fl-18
+    - clip:rc-g0-76
     sfx: impact
     fx: flash
   - say: In his own words, robots would grow into nine per cent of Dubai's entire economy, within ten years. And the city would rank among the top ten in the world for them.
     show:
     - clip:rc-fl-12
-    - clip:rc-fl-13
-    - clip:rc-fi-5
+    - clip:rc-fi-4
+    - clip:rc-g0-67
+    - clip:rc-fl-14
+    - clip:rc-g0-72
+    - clip:rc-g2-21
   - say: A new council, with people from government, business and the universities, would watch over the plan.
     show:
-    - clip:rc-fl-14
-    - clip:rc-fl-15
+    - clip:rc-fl-9
+    - clip:rc-fl-6
+    - clip:rc-g0-39
     sfx: impact
   - say: We like promises that come with numbers. Numbers can be checked. So we decided to count.
     show:
-    - clip:rc-fi-6
-    - clip:rc-fl-16
-  - say: Our rules were simple. A robot counts only if it is working in Dubai right now, and only if somebody has published the number.
+    - clip:rc-fi-5
+    - clip:rc-g0-83
+    - clip:rc-g0-52
+    fx: flash
+  - say: Our rules were simple. A robot counts only if it is a real machine, working in Dubai right now, and only if somebody has published the number.
     show:
-    - clip:rc-fl-17
-    - clip:rc-fi-7
-    - clip:rc-fl-18
+    - clip:rc-fl-11
+    - clip:rc-fi-3
+    - clip:rc-fl-8
+    - clip:rc-g0-92
   - say: Show robots at a fair do not count. They pack up and fly home when the fair is over.
     show:
-    - clip:rc-ff-1
-    - clip:rc-g6-2
+    - clip:rc-ff-4
+    - clip:rc-g6-13
+    - clip:rc-g6-15
+    - clip:rc-g0-8
+    sfx: whoosh
   - say: And the ten years? Not quite half of that time is gone.
     show:
-    - clip:rc-fl-19
-    - clip:rc-fl-20
+    - clip:rc-g0-45
+    - clip:rc-ra-44
     sfx: whoosh
     fx: flash
-- beats:
   - say: Robots have been crossing Fazza's path for a long time.
     show:
-    - clip:rc-ra-2
+    - clip:rc-ra-5
     - clip:rc-ra-3
     sfx: whoosh
   - say: At one awards day, a white robot stood waiting at the entrance, with 'Made in UAE' painted on its head.
     show:
     - clip:rc-ra-4
-    - clip:rc-ra-5
-    - clip:rc-ra-6
+    - clip:rc-ra-8
+    - clip:rc-ra-7
   - say: At the big tech fair, there was a self-driving wheelchair, and a robot dog trotting down the aisle.
     show:
-    - clip:rc-g0-2
-    - clip:rc-g0-3
-    - clip:rc-g0-4
+    - clip:rc-g0-91
+    - clip:rc-g0-61
+    - clip:rc-g0-98
   - say: He watched a robot arm that plays chess, and a stand where robots shoot basketball.
     show:
-    - clip:rc-ai-2
-    - clip:rc-ai-3
-    - clip:rc-gi-2
-    - clip:rc-gi-3
+    - clip:rc-ai-4
+    - clip:rc-ai-9
+    - clip:rc-ai-11
+    - clip:rc-ai-12
+    sfx: impact
   - say: And he opened a world robotics championship in Dubai, for teenagers from one hundred and ninety-one countries.
     show:
-    - clip:rc-fg-2
     - clip:rc-fg-3
-    - clip:rc-fg-4
-    - clip:rc-fg-5
+    - clip:rc-fg-2
+    - clip:rc-fg-15
+    - clip:rc-fg-16
     sfx: whoosh
     fx: flash
   - say: It was the first time the championship had ever left the Americas. About one and a half thousand young people came.
     show:
-    - clip:rc-fg-6
-    - clip:rc-fg-7
-    - clip:rc-fg-8
+    - clip:rc-fg-14
+    - clip:rc-fg-17
+    - clip:rc-g0-57
   - say: Their robots had one job. Pull plastic out of the ocean.
     show:
-    - clip:rc-ff-2
-    - clip:rc-fg-9
     - clip:rc-ff-3
+    - clip:rc-fg-h2
+    - sb-355101208
+    sfx: whoosh
   - say: So the interest is real. Now for the count. The total is coming up, stop by stop.
     show:
-    - clip:rc-ra-7
-    - clip:rc-fg-10
+    - clip:rc-ra-14
+    - clip:rc-g0-20
+    - clip:rc-ra-45
     sfx: impact
-- beats:
-  - say: Stop number one. The police.
+  - say: Stop number one on our count. The police.
     show:
-    - clip:rc-sb-1
-    - clip:rc-gd-1
+    - sb-348360970
+    - clip:rc-gd-2
     sfx: whoosh
     fx: flash
   - say: Dubai Police brought in the country's first police robot, and posted it in malls and tourist spots, including the Burj Khalifa area.
     show:
-    - clip:rc-gd-2
-    - clip:rc-gp-2
-    - clip:rc-sb-2
+    - clip:rc-gd-5
+    - clip:rc-gp-12
+    - sb-346815382
   - say: It was built in Barcelona, by a firm called PAL Robotics. People could tap a screen on its chest to report a crime, or pay a fine.
     show:
-    - clip:rc-gp-3
-    - clip:rc-gp-4
-    - clip:rc-gd-3
+    - clip:rc-gp-33
+    - clip:rc-gp-29
+    - clip:rc-gp-35
+    - clip:rc-gp-7
+    - clip:rc-g0-74
   - say: Then its chiefs went further. They said they wanted robots to make up around a quarter of the whole force, before the end of this decade.
     show:
-    - clip:rc-gp-5
-    - clip:rc-gp-6
-    - clip:rc-gd-4
+    - clip:rc-gp-13
+    - clip:rc-gp-25
+    - clip:rc-gd-6
+    sfx: impact
   - say: Fazza has toured the police stands at the city's tech fair more than once.
     show:
-    - clip:rc-gp-7
-    - clip:rc-gd-5
-  - say: He was shown drones, a police motorbike packed with cameras, and a glowing model of the whole city.
-    show:
-    - clip:rc-gp-8
-    - clip:rc-gp-9
-    - clip:rc-gp-10
-    - clip:rc-gp-11
-  - say: Today the force also has a self-driving patrol car, built with a local robotics company. It can pick out wanted people and number plates.
-    show:
-    - clip:rc-gp-12
-    - clip:rc-sb-3
-    - clip:rc-gp-13
-  - say: So how many robots does Dubai Police have now? By its own count, thirty-six.
-    show:
-    - clip:rc-gp-14
-    - clip:rc-gp-15
+    - clip:rc-gp-5
+    - clip:rc-gd-1
     sfx: impact
     fx: flash
-  - say: 'A quarter of the force was the dream. Thirty-six is the number. Running total: thirty-six.'
+  - say: He was shown drones, a police motorbike packed with cameras, and a glowing model of the whole city.
     show:
-    - clip:rc-gd-6
     - clip:rc-gp-16
-- beats:
+    - clip:rc-gp-9
+    - clip:rc-gp-30
+    - clip:rc-gp-1
+  - say: Today the force also has a self-driving patrol car, built with a local robotics company. It can pick out wanted people and number plates.
+    show:
+    - clip:rc-gd-3
+    - clip:rc-gp-36
+    - clip:rc-g0-11
+    - clip:rc-gp-45
+  - say: So how many robots does Dubai Police have now? By its own count, thirty-six.
+    show:
+    - clip:rc-g0-4
+    - clip:rc-g2-3
+    - clip:rc-g0-28
+    sfx: impact
+    fx: flash
+  - say: Then we read the small print. All thirty-six are software robots, programs that do paperwork inside computers. Not one of them can walk.
+    show:
+    - sb-347377820
+    - clip:rc-gp-20
+    - sb-358223229
+    - clip:rc-g2-4
+  - say: And the patrol machines out on the street? The force has not published how many are on duty.
+    show:
+    - sb-353485751
+    - clip:rc-g0-3
+    - sb-346987107
+    sfx: impact
+  - say: 'A quarter of the force was the dream. By our rules, this stop adds nothing. Running total: zero.'
+    show:
+    - clip:rc-gd-7
+    - clip:rc-g6-7
+    - clip:rc-gp-19
+    sfx: impact
   - say: Stop number two. The roads.
     show:
+    - clip:rc-rt-8
     - clip:rc-rt-1
-    - clip:rc-rt-2
     sfx: whoosh
     fx: flash
   - say: Fazza has stood at the open door of one of Dubai's driverless taxis, while engineers explained how it works.
     show:
+    - clip:rc-rt-2
     - clip:rc-rt-3
     - clip:rc-rt-4
-    - clip:rc-rt-5
   - say: By the transport authority's latest figures, the fleet had one hundred and forty-four cars. Only forty-eight were out working.
     show:
-    - clip:rc-rt-6
-    - clip:rc-rt-7
-    - clip:rc-rt-8
-  - say: In one month, they made more than seven and a half thousand passenger trips.
-    show:
+    - clip:rc-rt-5
+    - sb-353764020
     - clip:rc-rt-9
-    - clip:rc-g2-2
+    - clip:rc-ra-20
+  - say: Since the service began, they have made more than seven and a half thousand passenger trips. These days, about fifty a day.
+    show:
+    - clip:rc-rt-7
+    - clip:rc-ra-27
+    - clip:rc-ra-43
+    - clip:rc-g2-40
+    sfx: impact
   - say: We count every one of them. A car that drives itself is a robot on wheels.
     show:
-    - clip:rc-rt-10
+    - clip:rc-rt-6
+    - sb-346749018
     - clip:rc-rt-11
-  - say: 'Running total: one hundred and eighty.'
+  - say: 'Running total: one hundred and forty-four.'
     show:
-    - clip:rc-rt-12
-    - clip:rc-g2-3
+    - clip:rc-rt-10
+    - clip:rc-g2-13
     sfx: impact
-- beats:
+    fx: flash
   - say: Stop number three. Your front door.
     show:
-    - clip:rc-sb-4
-    - clip:rc-fw-2
+    - sb-347066691
+    - clip:rc-g0-46
     sfx: whoosh
     fx: flash
   - say: During Dubai Future Week, which Fazza attended, the city unveiled a plan for robots that carry deliveries inside buildings.
     show:
-    - clip:rc-fw-3
-    - clip:rc-fw-4
-    - clip:rc-fw-5
+    - clip:rc-fw-13
+    - clip:rc-fw-1
+    - clip:rc-g0-49
   - say: The courier stops at the entrance and hands the bag to a robot. The robot rides up and brings it to the door.
     show:
-    - clip:rc-sb-5
-    - clip:rc-fw-6
-    - clip:rc-sb-6
+    - sb-358020920
+    - clip:rc-g0-37
+    - sb-352625286
   - say: Eight firms signed up, including talabat, Keeta, Careem and noon.
     show:
-    - clip:rc-fw-7
-    - clip:rc-fw-8
-  - say: 'The first goal is one hundred buildings. But a goal is not a robot. Running total: still one hundred and eighty. The biggest jump is still waiting, two stops from here.'
+    - clip:rc-g0-21
+    - clip:rc-g0-41
+    sfx: whoosh
+  - say: 'The first goal is one hundred buildings. But a goal is not a robot. Running total: still one hundred and forty-four. The next jump is still waiting, two stops from here.'
     show:
-    - clip:rc-fw-9
-    - clip:rc-sb-7
-    - clip:rc-fw-10
+    - sb-347563570
+    - clip:rc-ra-28
+    - clip:rc-ai-24
+    - clip:rc-g0-27
+    - clip:rc-g0-60
     sfx: impact
-- beats:
   - say: Stop number four. The building site.
     show:
-    - clip:rc-ra-8
-    - clip:rc-sb-8
+    - sb-348549651
+    - clip:rc-ra-11
     sfx: whoosh
     fx: flash
   - say: Dubai's municipality has challenged builders to make the world's first home put up entirely by robots.
     show:
-    - clip:rc-ra-9
-    - clip:rc-sb-9
-    - clip:rc-ra-10
-  - say: More than twenty-five companies and universities joined in. In every report we found, that villa is still unfinished.
+    - clip:rc-ra-19
+    - clip:rc-ra-21
+    - sb-359204666
+  - say: More than twenty-five companies and universities joined in. In every report we found, that villa is still under construction.
     show:
-    - clip:rc-ra-11
-    - clip:rc-ra-12
-    - clip:rc-sb-10
-    - clip:rc-ra-13
-  - say: 'So, zero for now. Running total: one hundred and eighty. Remember that number, because the next stop changes it.'
+    - clip:rc-ra-16
+    - clip:rc-ra-22
+    - clip:rc-ra-31
+    - sb-351683610
+  - say: 'So, zero for now. Running total: one hundred and forty-four. Remember that number, because the next stop changes it.'
     show:
-    - clip:rc-ra-14
-    - clip:rc-ra-15
+    - clip:rc-ra-35
+    - clip:rc-ra-36
+    - sb-348713196
+    - clip:rc-g0-43
     sfx: impact
-- beats:
   - say: Stop number five. A shop window on Sheikh Zayed Road.
     show:
-    - clip:rc-sb-11
-    - clip:rc-g2-4
+    - sb-354775455
+    - clip:rc-g2-16
     sfx: whoosh
     fx: flash
   - say: Not long ago, the country's first showroom just for humanoid robots opened its doors.
     show:
     - clip:rc-lx-1
-    - clip:rc-g2-5
-    - clip:rc-sb-12
+    - clip:rc-g2-19
+    - sb-358058892
   - say: On opening day, its robots danced, and played football with children.
     show:
-    - clip:rc-g2-6
-    - clip:rc-sb-13
-    - clip:rc-lx-2
+    - clip:rc-g2-22
+    - sb-4839418
+    - clip:rc-lx-h2
   - say: Others are built to clean floors, inspect oil sites, or help with fire safety.
     show:
-    - clip:rc-g2-7
-    - clip:rc-lx-3
-  - say: Prices run from fifty thousand dirhams to three million. Or you can rent one, from under five thousand a month.
+    - clip:rc-g2-27
+    - clip:rc-fi-9
+    - clip:rc-lx-2
+    sfx: impact
+  - say: According to the showroom, prices run from fifty thousand dirhams to three million. Or you can rent one, from under five thousand a month.
     show:
-    - clip:rc-g2-8
-    - clip:rc-lx-4
-    - clip:rc-g2-9
+    - clip:rc-g2-31
+    - sb-352806682
+    - clip:rc-g2-35
+    - clip:rc-g2-29
+    sfx: impact
   - say: 'The founder put it like this: some robots cost as much as a sports car, some like a luxury car, and some like an ordinary one.'
     show:
-    - clip:rc-g2-10
-    - clip:rc-lx-5
-    - clip:rc-g2-11
-  - say: 'On that first day, twenty-eight robots stood on the floor. Twenty-eight, not twenty-eight thousand. Running total: two hundred and eight.'
+    - clip:rc-g2-37
+    - sb-352649236
+    - clip:rc-g2-39
+    - clip:rc-g2-32
+    fx: flash
+  - say: 'On that first day, twenty-eight robots stood on the floor. Twenty-eight, not twenty-eight thousand. Running total: one hundred and seventy-two.'
     show:
-    - clip:rc-lx-6
-    - clip:rc-g2-12
+    - clip:rc-g2-2
+    - sb-5153847
+    - clip:rc-g0-55
+    - clip:rc-g2-42
     sfx: impact
     fx: flash
-- beats:
-  - say: Stop number six. This very week, out at Expo City.
+  - say: Stop number six. Just days ago, out at Expo City.
     show:
-    - clip:rc-g6-3
+    - clip:rc-g6-1
     - clip:rc-g6-4
+    - clip:rc-g6-5
     sfx: whoosh
     fx: flash
   - say: For the first time, Dubai's giant tech show gave robots a stage of their own.
     show:
-    - clip:rc-g6-5
     - clip:rc-g6-6
-    - clip:rc-lx-7
+    - clip:rc-g6-8
+    - clip:rc-g0-84
   - say: Humanoids made in China were among the stars. Robots danced in the halls, and one visitor even rode a four-legged robot.
     show:
-    - clip:rc-g6-7
-    - clip:rc-sb-14
-    - clip:rc-g6-8
-    - clip:rc-lx-8
+    - clip:rc-g6-14
+    - sb-348969670
+    - clip:rc-g6-10
+    - clip:rc-lx-5
+    - clip:rc-g6-3
   - say: Fazza walked those halls too.
     show:
-    - clip:rc-g6-9
-    - clip:rc-g6-10
+    - clip:rc-g6-16
+    - clip:rc-g6-2
+    sfx: whoosh
   - say: He said Dubai wants more than to keep up with new technology. It wants to help lead it.
     show:
-    - clip:rc-g6-11
     - clip:rc-g6-12
-    - clip:rc-g6-13
-  - say: 'But remember our rule. Show robots go home. So they do not count. Running total: still two hundred and eight.'
+    - clip:rc-g6-18
+    - clip:rc-g6-19
+    - clip:rc-g0-77
+  - say: 'But remember our rule. Show robots go home, and the halls are left empty. So they do not count. Running total: still one hundred and seventy-two.'
     show:
-    - clip:rc-lx-9
-    - clip:rc-g6-14
-    - clip:rc-g6-15
+    - clip:rc-g6-17
+    - sb-348627750
+    - clip:rc-g0-82
+    - clip:rc-g2-9
     sfx: impact
-- beats:
   - say: So here is the answer. Every robot in Dubai we could count from published numbers.
     show:
-    - clip:rc-fl-21
-    - clip:rc-fi-8
+    - clip:rc-fl-3
+    - clip:rc-fi-7
+    - clip:rc-g0-42
     sfx: whoosh
-  - say: Two hundred and eight.
+    fx: flash
+  - say: 'Our count: one hundred and seventy-two.'
     show:
-    - clip:rc-ra-16
+    - sb-347414301
+    - clip:rc-ra-49
     sfx: impact
     fx: flash
-  - say: The promise was two hundred thousand. That is about one robot found, for every thousand promised.
+  - say: The promise was two hundred thousand. That is less than one robot found, for every thousand promised.
     show:
-    - clip:rc-ra-17
-    - clip:rc-sb-15
-    - clip:rc-ra-18
-  - say: 'Our own maths: to get there on a steady pace, Dubai would need about twenty thousand new robots, every single year.'
+    - clip:rc-ra-51
+    - clip:rc-ra-53
+    - clip:rc-ra-6
+  - say: 'Our own maths: on a steady pace over those ten years, Dubai would need about twenty thousand new robots, every single year.'
     show:
-    - clip:rc-ra-19
-    - clip:rc-ai-4
+    - clip:rc-ra-46
+    - sb-11012386
+    - clip:rc-ai-7
   - say: Now, to be fair. Our count is almost certainly far too low.
     show:
-    - clip:rc-ra-20
-    - clip:rc-ai-5
+    - clip:rc-ra-47
+    - clip:rc-ai-18
+    - clip:rc-g0-26
+    sfx: impact
+    fx: flash
   - say: Most of the world's robots are not humanoids in malls. They are arms bolted to factory floors, machines in warehouses, helpers in hospitals.
     show:
-    - clip:rc-sb-16
-    - clip:rc-ra-21
-    - clip:rc-sb-17
-    - clip:rc-ai-6
-    - clip:rc-sb-18
+    - sb-347046002
+    - clip:rc-g0-12
+    - sb-351806881
+    - clip:rc-ai-30
+    - sb-354596305
   - say: Nobody announces those in a press release.
     show:
-    - clip:rc-ai-7
-    - clip:rc-ra-22
+    - clip:rc-ai-31
+    - clip:rc-ra-24
   - say: Around the world, about five million factory robots are already at work. Dubai's target would be one in every twenty-five of them, in a single city.
     show:
-    - clip:rc-sb-19
-    - clip:rc-ai-8
-    - clip:rc-g0-5
-    - clip:rc-g0-6
+    - sb-4733830
+    - clip:rc-ai-36
+    - clip:rc-g0-65
+    - clip:rc-g0-66
+    sfx: whoosh
     fx: flash
-  - say: Humanoids are only just arriving. In the first half of this year, about twenty-five thousand were shipped across the whole planet.
+  - say: Humanoids are only just arriving. In the latest six months on record, about twenty-five thousand were shipped across the whole planet.
     show:
-    - clip:rc-lx-10
-    - clip:rc-sb-20
-    - clip:rc-ai-9
-  - say: That is more than five times the year before. Still, Dubai's target is eight times bigger than all of them put together.
+    - clip:rc-lx-3
+    - sb-352962523
+    - clip:rc-ai-14
+    - sb-10090022
+  - say: That is more than five times as many as twelve months earlier. Still, Dubai's target is eight times bigger than all of them put together.
     show:
-    - clip:rc-ai-10
-    - clip:rc-lx-11
-    - clip:rc-g0-7
+    - clip:rc-ai-6
+    - clip:rc-g0-51
+    - clip:rc-lx-4
+    - clip:rc-ai-16
+    sfx: whoosh
   - say: So the two hundred thousand was never really about robots you can see. It is mostly about the ones you never will.
     show:
-    - clip:rc-sb-21
-    - clip:rc-g0-8
-    - clip:rc-g2-13
+    - sb-351913356
+    - clip:rc-g0-70
+    - clip:rc-g2-6
     sfx: impact
   - say: And here is the problem. We could not find a running total from the programme itself. Not one.
     show:
-    - clip:rc-g0-9
-    - clip:rc-g2-14
+    - clip:rc-g0-71
+    - clip:rc-ai-8
+    - clip:rc-g0-16
+    - clip:rc-g0-54
+    fx: flash
   - say: A promise with a number deserves a count with a number.
     show:
-    - clip:rc-g0-10
-    - clip:rc-g2-15
+    - clip:rc-g0-75
+    - clip:rc-g2-20
     sfx: impact
     fx: flash
-- beats:
   - say: Think back to that silver robot, and the handshake.
     show:
     - clip:rc-gr-3
@@ -451,27 +489,36 @@ sections:
     sfx: whoosh
   - say: That robot was built for the cameras. The robots this plan needs will be dull. Bolted down, out of sight, working through the night.
     show:
-    - clip:rc-g2-16
-    - clip:rc-ra-23
-    - clip:rc-fl-22
+    - clip:rc-g2-28
+    - sb-5204347
+    - clip:rc-gp-17
+    - sb-353521214
   - say: Nobody will shake their hands. And that is exactly why somebody should count them.
     show:
-    - clip:rc-g0-11
-    - clip:rc-g0-12
-  - say: As we see it, Dubai can still get there. Less than half the time has passed, and the robot business is growing fast.
+    - clip:rc-g0-80
+    - clip:rc-g0-78
+    - clip:rc-g0-53
+  - say: As we see it, Dubai can still get there. Less than half the time has passed, the city keeps building, and the robot business is growing fast.
     show:
-    - clip:rc-fg-11
-    - clip:rc-fg-12
-    - clip:rc-fg-13
-  - say: But until the city publishes its own count, two hundred and eight is the only number on the table.
-    show:
-    - clip:rc-g2-17
-    - clip:rc-fl-23
-    - clip:rc-fl-24
+    - clip:rc-ra-32
+    - clip:rc-gp-21
+    - clip:rc-g0-44
+    - sb-354791977
     sfx: impact
+  - say: But until the city publishes its own count, one hundred and seventy-two is the only number on the table.
+    show:
+    - clip:rc-g2-24
+    - clip:rc-fl-1
+    - clip:rc-gp-3
+    - clip:rc-g2-23
+    sfx: impact
+    fx: flash
+- beats:
   - say: Have you seen a robot at work in Dubai? Tell us where in the comments, and we will add it to the count. And subscribe, so you are here on the day the real number comes out.
     show:
-    - clip:rc-g2-18
-    - clip:rc-g6-16
-    - clip:rc-ra-24
+    - clip:rc-gi-2
+    - clip:rc-gi-1
+    - clip:rc-gi-4
+    - clip:rc-gi-10
+    - clip:rc-gi-8
     sfx: whoosh

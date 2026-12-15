@@ -37474,3 +37474,1851 @@ clips:
     crop: [0.03, 0.03, 0.97, 0.97]
     note: two clocks story, 2.4 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
     credit: Etihad Rail official footage (re-uploaded by Rasgulla)
+  rc-gr-1:
+    match: 'surprised|thousand|counted|promise'
+    yt: MTZ0Jl9jq7Y
+    parts:
+    - [3.48, 6.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Al Bawaba Al Taqniya (GITEX news footage)
+  rc-gr-2:
+    match: 'surprised|thousand|counted|promise'
+    yt: MTZ0Jl9jq7Y
+    parts:
+    - [6.88, 10.12]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Al Bawaba Al Taqniya (GITEX news footage)
+  rc-fl-7:
+    match: 'surprised|thousand|counted|promise'
+    yt: Da9VPZtLDvA
+    parts:
+    - [43.68, 46.04]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 2.4 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-fl-10:
+    match: 'surprised|thousand|counted|promise'
+    yt: Da9VPZtLDvA
+    parts:
+    - [61.76, 65.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-fi-6:
+    match: 'surprised|thousand|counted|promise'
+    yt: OVjp7v-hEQ8
+    parts:
+    - [40.68, 43.92]
+    crop: [0.13, 0.0, 0.87, 0.74]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Al Ittihad, Uloom Al Dar (news footage)
+  rc-ra-13:
+    match: 'surprised|thousand|counted|promise'
+    yt: N_fZButceN0
+    parts:
+    - [37.32, 40.04]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 2.7 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-g2-10:
+    match: 'surprised|thousand|counted|promise'
+    yt: z_pnvavY6ds
+    parts:
+    - [30.72, 33.04]
+    crop: [0.02, 0.03, 0.88, 0.89]
+    note: robot count story, 2.3 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-g0-5:
+    match: 'surprised|thousand|counted|promise'
+    yt: NbXlCxScs9Y
+    parts:
+    - [13.68, 16.92]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-gp-4:
+    match: 'surprised|thousand|counted|promise'
+    yt: brc9FHBg7iM
+    parts:
+    - [19.96, 22.36]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 2.4 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  rc-fg-10:
+    match: 'surprised|thousand|counted|promise'
+    yt: 0NWonDkskvo
+    parts:
+    - [29.12, 32.96]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 3.8 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-g0-63:
+    match: 'surprised|thousand|counted|promise'
+    yt: NbXlCxScs9Y
+    parts:
+    - [198.56, 202.36]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.8 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g6-11:
+    match: 'surprised|thousand|counted|promise'
+    yt: 28Z-x4uG-kM
+    parts:
+    - [54.24, 57.76]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 3.5 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-ai-3:
+    match: 'surprised|thousand|counted|promise'
+    yt: _ZVnUAtx0KQ
+    parts:
+    - [6.88, 10.6]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.7 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-ai-17:
+    match: 'surprised|thousand|counted|promise'
+    yt: _ZVnUAtx0KQ
+    parts:
+    - [52.12, 54.48]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 2.4 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-ai-35:
+    match: 'surprised|thousand|counted|promise'
+    yt: _ZVnUAtx0KQ
+    parts:
+    - [124.16, 127.76]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.6 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-fi-8:
+    match: 'throne|sheikh|most|call'
+    yt: OVjp7v-hEQ8
+    parts:
+    - [46.96, 49.24]
+    crop: [0.13, 0.0, 0.87, 0.74]
+    note: robot count story, 2.3 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Al Ittihad, Uloom Al Dar (news footage)
+  rc-g0-58:
+    match: 'throne|sheikh|most|call'
+    yt: NbXlCxScs9Y
+    parts:
+    - [181.88, 185.36]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.5 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-ra-10:
+    match: 'throne|sheikh|most|call'
+    yt: N_fZButceN0
+    parts:
+    - [28.16, 31.6]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 3.4 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-fi-1:
+    match: 'machines|workshop|promise|called'
+    yt: OVjp7v-hEQ8
+    parts:
+    - [23.8, 27.4]
+    crop: [0.13, 0.0, 0.87, 0.74]
+    note: robot count story, 3.6 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Al Ittihad, Uloom Al Dar (news footage)
+  rc-fl-4:
+    match: 'machines|workshop|promise|called'
+    yt: Da9VPZtLDvA
+    parts:
+    - [32.88, 36.12]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-fl-2:
+    match: 'machines|workshop|promise|called'
+    yt: Da9VPZtLDvA
+    parts:
+    - [27.04, 29.32]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 2.3 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-fi-2:
+    match: 'workbenches|engineers|screens|walked'
+    yt: OVjp7v-hEQ8
+    parts:
+    - [27.56, 30.6]
+    crop: [0.13, 0.0, 0.87, 0.74]
+    note: robot count story, 3.0 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Al Ittihad, Uloom Al Dar (news footage)
+  rc-fl-5:
+    match: 'workbenches|engineers|screens|walked'
+    yt: Da9VPZtLDvA
+    parts:
+    - [36.28, 39.84]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 3.6 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-fl-16:
+    match: 'logistics|thousand|industry|services'
+    yt: Da9VPZtLDvA
+    parts:
+    - [81.28, 84.52]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-fl-15:
+    match: 'logistics|thousand|industry|services'
+    yt: Da9VPZtLDvA
+    parts:
+    - [78.64, 81.12]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 2.5 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-fl-18:
+    match: 'logistics|thousand|industry|services'
+    yt: Da9VPZtLDvA
+    parts:
+    - [87.76, 90.84]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 3.1 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-gp-3:
+    match: 'publishes|hundred|seventy|number'
+    yt: brc9FHBg7iM
+    parts:
+    - [16.2, 19.8]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 3.6 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  rc-fl-12:
+    match: 'economy|entire|within|world'
+    yt: Da9VPZtLDvA
+    parts:
+    - [68.56, 71.8]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-fi-4:
+    match: 'economy|entire|within|world'
+    yt: OVjp7v-hEQ8
+    parts:
+    - [34.2, 37.4]
+    crop: [0.13, 0.0, 0.87, 0.74]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Al Ittihad, Uloom Al Dar (news footage)
+  rc-g0-67:
+    match: 'economy|entire|within|world'
+    yt: NbXlCxScs9Y
+    parts:
+    - [212.68, 216.08]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.4 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-fl-14:
+    match: 'economy|entire|within|world'
+    yt: Da9VPZtLDvA
+    parts:
+    - [75.36, 78.48]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 3.1 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-fl-9:
+    match: 'universities|government|business|council'
+    yt: Da9VPZtLDvA
+    parts:
+    - [49.48, 52.72]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-fl-6:
+    match: 'universities|government|business|council'
+    yt: Da9VPZtLDvA
+    parts:
+    - [40.0, 43.52]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 3.5 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-gp-15:
+    match: 'universities|government|business|council'
+    yt: brc9FHBg7iM
+    parts:
+    - [55.2, 58.44]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  rc-fi-3:
+    match: 'published|somebody|working|machine'
+    yt: OVjp7v-hEQ8
+    parts:
+    - [30.76, 34.04]
+    crop: [0.13, 0.0, 0.87, 0.74]
+    note: robot count story, 3.3 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Al Ittihad, Uloom Al Dar (news footage)
+  rc-g0-83:
+    match: 'promises|checked|numbers|decided'
+    yt: NbXlCxScs9Y
+    parts:
+    - [272.52, 275.8]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.3 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g0-72:
+    match: 'economy|entire|within|world'
+    yt: NbXlCxScs9Y
+    parts:
+    - [236.84, 240.64]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.8 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-fl-11:
+    match: 'published|somebody|working|machine'
+    yt: Da9VPZtLDvA
+    parts:
+    - [65.16, 68.4]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-fi-5:
+    match: 'promises|checked|numbers|decided'
+    yt: OVjp7v-hEQ8
+    parts:
+    - [37.56, 40.52]
+    crop: [0.13, 0.0, 0.87, 0.74]
+    note: robot count story, 3.0 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Al Ittihad, Uloom Al Dar (news footage)
+  rc-fl-8:
+    match: 'published|somebody|working|machine'
+    yt: Da9VPZtLDvA
+    parts:
+    - [46.2, 49.32]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 3.1 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-g0-76:
+    match: 'logistics|thousand|industry|services'
+    yt: NbXlCxScs9Y
+    parts:
+    - [250.64, 254.44]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.8 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-ff-4:
+    match: 'count|over|home|show'
+    yt: exk0DZ6ntZw
+    parts:
+    - [42.52, 45.76]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Future Foundation (official film)
+  rc-g6-13:
+    match: 'count|over|home|show'
+    yt: 28Z-x4uG-kM
+    parts:
+    - [60.76, 64.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-g6-15:
+    match: 'count|over|home|show'
+    yt: 28Z-x4uG-kM
+    parts:
+    - [67.56, 70.8]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-g0-45:
+    match: 'quite|years|half|time'
+    yt: NbXlCxScs9Y
+    parts:
+    - [139.0, 142.24]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-ra-44:
+    match: 'quite|years|half|time'
+    yt: N_fZButceN0
+    parts:
+    - [179.48, 182.72]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-ra-5:
+    match: 'crossing|time|long|path'
+    yt: N_fZButceN0
+    parts:
+    - [12.68, 15.92]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-ra-3:
+    match: 'crossing|time|long|path'
+    yt: N_fZButceN0
+    parts:
+    - [5.88, 9.12]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-ra-4:
+    match: 'entrance|painted|waiting|awards'
+    yt: N_fZButceN0
+    parts:
+    - [9.28, 12.52]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-ra-8:
+    match: 'entrance|painted|waiting|awards'
+    yt: N_fZButceN0
+    parts:
+    - [21.96, 24.6]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 2.6 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-ra-7:
+    match: 'entrance|painted|waiting|awards'
+    yt: N_fZButceN0
+    parts:
+    - [19.48, 21.8]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 2.3 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-ra-45:
+    match: 'interest|coming|count|total'
+    yt: N_fZButceN0
+    parts:
+    - [182.88, 186.12]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-g0-91:
+    match: 'wheelchair|trotting|driving|aisle'
+    yt: NbXlCxScs9Y
+    parts:
+    - [298.64, 302.08]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.4 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g0-61:
+    match: 'wheelchair|trotting|driving|aisle'
+    yt: NbXlCxScs9Y
+    parts:
+    - [191.76, 195.0]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g0-98:
+    match: 'wheelchair|trotting|driving|aisle'
+    yt: NbXlCxScs9Y
+    parts:
+    - [322.48, 325.4]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 2.9 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-ai-4:
+    match: 'basketball|watched|where|shoot'
+    yt: _ZVnUAtx0KQ
+    parts:
+    - [10.76, 14.0]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-ai-9:
+    match: 'basketball|watched|where|shoot'
+    yt: _ZVnUAtx0KQ
+    parts:
+    - [25.04, 28.28]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-ai-11:
+    match: 'basketball|watched|where|shoot'
+    yt: _ZVnUAtx0KQ
+    parts:
+    - [31.84, 35.08]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-ai-12:
+    match: 'basketball|watched|where|shoot'
+    yt: _ZVnUAtx0KQ
+    parts:
+    - [35.24, 38.48]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-fg-3:
+    match: 'championship|countries|teenagers|robotics'
+    yt: 0NWonDkskvo
+    parts:
+    - [6.0, 8.56]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 2.6 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-fg-2:
+    match: 'championship|countries|teenagers|robotics'
+    yt: 0NWonDkskvo
+    parts:
+    - [2.6, 5.84]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-fg-15:
+    match: 'championship|countries|teenagers|robotics'
+    yt: 0NWonDkskvo
+    parts:
+    - [46.72, 49.96]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-fg-16:
+    match: 'championship|countries|teenagers|robotics'
+    yt: 0NWonDkskvo
+    parts:
+    - [50.12, 53.36]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-fg-14:
+    match: 'championship|americas|thousand|first'
+    yt: 0NWonDkskvo
+    parts:
+    - [43.32, 46.56]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-fg-17:
+    match: 'championship|americas|thousand|first'
+    yt: 0NWonDkskvo
+    parts:
+    - [53.52, 56.76]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-g0-57:
+    match: 'championship|americas|thousand|first'
+    yt: NbXlCxScs9Y
+    parts:
+    - [178.48, 181.72]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-ff-3:
+    match: 'plastic|ocean|pull'
+    yt: exk0DZ6ntZw
+    parts:
+    - [31.68, 34.28]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 2.6 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Future Foundation (official film)
+  rc-fg-h2:
+    match: 'plastic|ocean|pull'
+    yt: 0NWonDkskvo
+    parts:
+    - [159.52, 161.32]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 1.8 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-ra-14:
+    match: 'interest|coming|count|total'
+    yt: N_fZButceN0
+    parts:
+    - [40.2, 43.04]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 2.8 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-g0-20:
+    match: 'interest|coming|count|total'
+    yt: NbXlCxScs9Y
+    parts:
+    - [60.44, 63.68]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-ra-6:
+    match: 'thousand|promised|hundred|promise'
+    yt: N_fZButceN0
+    parts:
+    - [16.08, 19.32]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-gd-2:
+    match: 'police|number|count|stop'
+    yt: O5bSoRJ9_4c
+    parts:
+    - [6.36, 9.56]
+    crop: [0.08, 0.08, 1.0, 1.0]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Police (official footage)
+  rc-gd-5:
+    match: 'including|country|brought|khalifa'
+    yt: O5bSoRJ9_4c
+    parts:
+    - [16.52, 19.84]
+    crop: [0.08, 0.08, 1.0, 1.0]
+    note: robot count story, 3.3 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Police (official footage)
+  rc-gp-12:
+    match: 'including|country|brought|khalifa'
+    yt: brc9FHBg7iM
+    parts:
+    - [44.88, 48.24]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 3.4 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  rc-gp-33:
+    match: 'barcelona|robotics|called|screen'
+    yt: brc9FHBg7iM
+    parts:
+    - [113.92, 117.16]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  rc-gp-9:
+    match: 'motorbike|glowing|cameras|packed'
+    yt: brc9FHBg7iM
+    parts:
+    - [34.92, 37.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 3.0 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  rc-gd-3:
+    match: 'robotics|driving|company|plates'
+    yt: O5bSoRJ9_4c
+    parts:
+    - [9.72, 12.96]
+    crop: [0.08, 0.08, 1.0, 1.0]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Police (official footage)
+  rc-gp-13:
+    match: 'further|quarter|wanted|before'
+    yt: brc9FHBg7iM
+    parts:
+    - [48.4, 51.64]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  rc-gp-25:
+    match: 'further|quarter|wanted|before'
+    yt: brc9FHBg7iM
+    parts:
+    - [87.4, 91.16]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 3.8 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  rc-gd-6:
+    match: 'further|quarter|wanted|before'
+    yt: O5bSoRJ9_4c
+    parts:
+    - [20.0, 22.92]
+    crop: [0.08, 0.08, 1.0, 1.0]
+    note: robot count story, 2.9 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Police (official footage)
+  rc-gp-5:
+    match: 'toured|police|stands|tech'
+    yt: brc9FHBg7iM
+    parts:
+    - [22.52, 25.76]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  rc-gd-1:
+    match: 'toured|police|stands|tech'
+    yt: O5bSoRJ9_4c
+    parts:
+    - [3.48, 6.2]
+    crop: [0.08, 0.08, 1.0, 1.0]
+    note: robot count story, 2.7 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Police (official footage)
+  rc-gp-16:
+    match: 'motorbike|glowing|cameras|packed'
+    yt: brc9FHBg7iM
+    parts:
+    - [58.6, 61.84]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  rc-gp-29:
+    match: 'barcelona|robotics|called|screen'
+    yt: brc9FHBg7iM
+    parts:
+    - [101.72, 104.48]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 2.8 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  rc-gp-30:
+    match: 'motorbike|glowing|cameras|packed'
+    yt: brc9FHBg7iM
+    parts:
+    - [104.64, 106.96]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 2.3 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  rc-gp-1:
+    match: 'motorbike|glowing|cameras|packed'
+    yt: brc9FHBg7iM
+    parts:
+    - [9.4, 12.64]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  rc-gp-36:
+    match: 'robotics|driving|company|plates'
+    yt: brc9FHBg7iM
+    parts:
+    - [124.12, 127.0]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 2.9 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  rc-g0-11:
+    match: 'robotics|driving|company|plates'
+    yt: NbXlCxScs9Y
+    parts:
+    - [33.32, 36.56]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-gp-45:
+    match: 'robotics|driving|company|plates'
+    yt: brc9FHBg7iM
+    parts:
+    - [152.48, 154.76]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 2.3 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  rc-g0-4:
+    match: 'thirty|police|count|many'
+    yt: NbXlCxScs9Y
+    parts:
+    - [10.28, 13.52]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g2-3:
+    match: 'thirty|police|count|many'
+    yt: z_pnvavY6ds
+    parts:
+    - [7.32, 10.56]
+    crop: [0.02, 0.03, 0.88, 0.89]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-g2-4:
+    match: 'paperwork|computers|programs|software'
+    yt: z_pnvavY6ds
+    parts:
+    - [10.72, 13.96]
+    crop: [0.02, 0.03, 0.88, 0.89]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-g2-29:
+    match: 'according|showroom|thousand|million'
+    yt: z_pnvavY6ds
+    parts:
+    - [92.8, 96.36]
+    crop: [0.02, 0.03, 0.88, 0.89]
+    note: robot count story, 3.6 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-gp-20:
+    match: 'paperwork|computers|programs|software'
+    yt: brc9FHBg7iM
+    parts:
+    - [72.56, 75.8]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  rc-g0-3:
+    match: 'published|machines|patrol|street'
+    yt: NbXlCxScs9Y
+    parts:
+    - [6.88, 10.12]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g6-7:
+    match: 'nothing|quarter|running|force'
+    yt: 28Z-x4uG-kM
+    parts:
+    - [41.24, 44.48]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-gd-7:
+    match: 'nothing|quarter|running|force'
+    yt: O5bSoRJ9_4c
+    parts:
+    - [23.08, 25.48]
+    crop: [0.08, 0.08, 1.0, 1.0]
+    note: robot count story, 2.4 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Police (official footage)
+  rc-ra-27:
+    match: 'passenger|thousand|service|trips'
+    yt: N_fZButceN0
+    parts:
+    - [80.68, 83.92]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-gp-19:
+    match: 'nothing|quarter|running|force'
+    yt: brc9FHBg7iM
+    parts:
+    - [68.56, 72.4]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 3.8 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  rc-rt-8:
+    match: 'number|roads|stop'
+    yt: c1DXCydfgnk
+    parts:
+    - [42.85, 46.09]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  rc-rt-1:
+    match: 'number|roads|stop'
+    yt: c1DXCydfgnk
+    parts:
+    - [12.51, 15.75]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  rc-rt-2:
+    match: 'driverless|engineers|explained|stood'
+    yt: c1DXCydfgnk
+    parts:
+    - [15.91, 19.15]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  rc-rt-3:
+    match: 'driverless|engineers|explained|stood'
+    yt: c1DXCydfgnk
+    parts:
+    - [19.31, 22.55]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  rc-rt-4:
+    match: 'driverless|engineers|explained|stood'
+    yt: c1DXCydfgnk
+    parts:
+    - [22.71, 25.79]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 3.1 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  rc-rt-5:
+    match: 'transport|authority|hundred|working'
+    yt: c1DXCydfgnk
+    parts:
+    - [25.95, 28.89]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 2.9 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  rc-rt-9:
+    match: 'transport|authority|hundred|working'
+    yt: c1DXCydfgnk
+    parts:
+    - [53.05, 56.29]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  rc-ra-20:
+    match: 'transport|authority|hundred|working'
+    yt: N_fZButceN0
+    parts:
+    - [58.92, 62.16]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-rt-7:
+    match: 'passenger|thousand|service|trips'
+    yt: c1DXCydfgnk
+    parts:
+    - [32.45, 35.69]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  rc-gp-35:
+    match: 'barcelona|robotics|called|screen'
+    yt: brc9FHBg7iM
+    parts:
+    - [120.72, 123.96]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  rc-rt-6:
+    match: 'drives|wheels|itself|count'
+    yt: c1DXCydfgnk
+    parts:
+    - [29.05, 32.29]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  rc-rt-11:
+    match: 'drives|wheels|itself|count'
+    yt: c1DXCydfgnk
+    parts:
+    - [72.51, 75.75]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  rc-rt-10:
+    match: 'hundred|running|total|forty'
+    yt: c1DXCydfgnk
+    parts:
+    - [56.45, 59.69]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  rc-g2-13:
+    match: 'hundred|running|total|forty'
+    yt: z_pnvavY6ds
+    parts:
+    - [39.16, 42.4]
+    crop: [0.02, 0.03, 0.88, 0.89]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-ra-43:
+    match: 'passenger|thousand|service|trips'
+    yt: N_fZButceN0
+    parts:
+    - [176.08, 179.32]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-fw-13:
+    match: 'deliveries|buildings|attended|unveiled'
+    yt: ebydnHYdHCs
+    parts:
+    - [42.11, 44.59]
+    crop: [0.03, 0.1, 0.97, 0.805]
+    note: robot count story, 2.5 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-fw-1:
+    match: 'deliveries|buildings|attended|unveiled'
+    yt: ebydnHYdHCs
+    parts:
+    - [0.08, 3.72]
+    crop: [0.03, 0.1, 0.97, 0.805]
+    note: robot count story, 3.6 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-g0-46:
+    match: 'number|front|three|door'
+    yt: NbXlCxScs9Y
+    parts:
+    - [142.4, 145.64]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g0-39:
+    match: 'universities|government|business|council'
+    yt: NbXlCxScs9Y
+    parts:
+    - [120.32, 124.08]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.8 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g0-49:
+    match: 'deliveries|buildings|attended|unveiled'
+    yt: NbXlCxScs9Y
+    parts:
+    - [151.36, 154.52]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g0-37:
+    match: 'entrance|courier|brings|stops'
+    yt: NbXlCxScs9Y
+    parts:
+    - [113.8, 116.76]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.0 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g0-21:
+    match: 'including|talabat|careem|signed'
+    yt: NbXlCxScs9Y
+    parts:
+    - [63.84, 66.8]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.0 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g0-92:
+    match: 'published|somebody|working|machine'
+    yt: NbXlCxScs9Y
+    parts:
+    - [302.24, 305.92]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.7 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g0-41:
+    match: 'including|talabat|careem|signed'
+    yt: NbXlCxScs9Y
+    parts:
+    - [126.92, 129.84]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 2.9 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-ra-28:
+    match: 'buildings|hundred|waiting|running'
+    yt: N_fZButceN0
+    parts:
+    - [84.08, 87.0]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 2.9 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-g0-55:
+    match: 'thousand|hundred|seventy|running'
+    yt: NbXlCxScs9Y
+    parts:
+    - [171.68, 174.92]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-ra-11:
+    match: 'building|number|four|site'
+    yt: N_fZButceN0
+    parts:
+    - [31.76, 34.32]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 2.6 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-ra-19:
+    match: 'municipality|challenged|entirely|builders'
+    yt: N_fZButceN0
+    parts:
+    - [56.2, 58.76]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 2.6 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-ra-21:
+    match: 'municipality|challenged|entirely|builders'
+    yt: N_fZButceN0
+    parts:
+    - [62.32, 65.56]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-ra-16:
+    match: 'universities|construction|companies|twenty'
+    yt: N_fZButceN0
+    parts:
+    - [46.6, 49.76]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-ra-22:
+    match: 'universities|construction|companies|twenty'
+    yt: N_fZButceN0
+    parts:
+    - [65.72, 68.24]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 2.5 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-ra-31:
+    match: 'universities|construction|companies|twenty'
+    yt: N_fZButceN0
+    parts:
+    - [93.36, 96.28]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 2.9 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-ra-35:
+    match: 'remember|hundred|changes|because'
+    yt: N_fZButceN0
+    parts:
+    - [105.04, 108.04]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 3.0 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-ra-36:
+    match: 'remember|hundred|changes|because'
+    yt: N_fZButceN0
+    parts:
+    - [108.2, 111.44]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-ai-24:
+    match: 'buildings|hundred|waiting|running'
+    yt: _ZVnUAtx0KQ
+    parts:
+    - [72.84, 75.72]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 2.9 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g2-16:
+    match: 'number|sheikh|window|zayed'
+    yt: z_pnvavY6ds
+    parts:
+    - [49.36, 51.92]
+    crop: [0.02, 0.03, 0.88, 0.89]
+    note: robot count story, 2.6 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-lx-1:
+    match: 'showroom|humanoid|country|opened'
+    yt: pKExRswZR0Y
+    parts:
+    - [3.48, 6.59]
+    crop: [0.08, 0.06, 0.92, 0.9]
+    note: robot count story, 3.1 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: LimX Dynamics (company film)
+  rc-g2-19:
+    match: 'showroom|humanoid|country|opened'
+    yt: z_pnvavY6ds
+    parts:
+    - [58.76, 62.24]
+    crop: [0.02, 0.03, 0.88, 0.89]
+    note: robot count story, 3.5 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-g2-22:
+    match: 'children|football|opening|played'
+    yt: z_pnvavY6ds
+    parts:
+    - [70.2, 73.44]
+    crop: [0.02, 0.03, 0.88, 0.89]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-lx-h2:
+    match: 'children|football|opening|played'
+    yt: pKExRswZR0Y
+    parts:
+    - [43.9, 46.0]
+    crop: [0.1, 0.03, 0.9, 0.85]
+    note: robot count story, 2.1 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: LimX Dynamics (company film)
+  rc-g2-27:
+    match: 'inspect|safety|floors|others'
+    yt: z_pnvavY6ds
+    parts:
+    - [87.04, 90.08]
+    crop: [0.02, 0.03, 0.88, 0.89]
+    note: robot count story, 3.0 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-g0-27:
+    match: 'buildings|hundred|waiting|running'
+    yt: NbXlCxScs9Y
+    parts:
+    - [82.8, 85.64]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 2.8 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-lx-2:
+    match: 'inspect|safety|floors|others'
+    yt: pKExRswZR0Y
+    parts:
+    - [13.49, 16.67]
+    crop: [0.08, 0.06, 0.92, 0.9]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: LimX Dynamics (company film)
+  rc-g2-31:
+    match: 'according|showroom|thousand|million'
+    yt: z_pnvavY6ds
+    parts:
+    - [99.92, 103.16]
+    crop: [0.02, 0.03, 0.88, 0.89]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-g2-37:
+    match: 'ordinary|founder|sports|luxury'
+    yt: z_pnvavY6ds
+    parts:
+    - [118.96, 121.28]
+    crop: [0.02, 0.03, 0.88, 0.89]
+    note: robot count story, 2.3 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-g2-39:
+    match: 'ordinary|founder|sports|luxury'
+    yt: z_pnvavY6ds
+    parts:
+    - [124.12, 127.36]
+    crop: [0.02, 0.03, 0.88, 0.89]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-g2-40:
+    match: 'passenger|thousand|service|trips'
+    yt: z_pnvavY6ds
+    parts:
+    - [127.52, 131.08]
+    crop: [0.02, 0.03, 0.88, 0.89]
+    note: robot count story, 3.6 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-g2-2:
+    match: 'thousand|hundred|seventy|running'
+    yt: z_pnvavY6ds
+    parts:
+    - [3.92, 7.16]
+    crop: [0.02, 0.03, 0.88, 0.89]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-g0-60:
+    match: 'buildings|hundred|waiting|running'
+    yt: NbXlCxScs9Y
+    parts:
+    - [188.92, 191.6]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 2.7 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g2-21:
+    match: 'economy|entire|within|world'
+    yt: z_pnvavY6ds
+    parts:
+    - [66.24, 70.04]
+    crop: [0.02, 0.03, 0.88, 0.89]
+    note: robot count story, 3.8 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-g6-1:
+    match: 'number|days|expo|city'
+    yt: 28Z-x4uG-kM
+    parts:
+    - [20.48, 24.04]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 3.6 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-g6-4:
+    match: 'number|days|expo|city'
+    yt: 28Z-x4uG-kM
+    parts:
+    - [31.0, 34.04]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 3.0 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-g6-6:
+    match: 'stage|giant|first|tech'
+    yt: 28Z-x4uG-kM
+    parts:
+    - [37.84, 41.08]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-g6-8:
+    match: 'stage|giant|first|tech'
+    yt: 28Z-x4uG-kM
+    parts:
+    - [44.64, 47.28]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 2.6 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-lx-h3:
+    match: 'giant|first|stage|gave'
+    yt: pKExRswZR0Y
+    parts:
+    - [42.05, 43.75]
+    crop: [0.1, 0.03, 0.9, 0.85]
+    note: robot count story, 1.7 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: LimX Dynamics (company film)
+  rc-g6-14:
+    match: 'humanoids|visitor|legged|danced'
+    yt: 28Z-x4uG-kM
+    parts:
+    - [64.16, 67.4]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-g6-10:
+    match: 'humanoids|visitor|legged|danced'
+    yt: 28Z-x4uG-kM
+    parts:
+    - [50.84, 54.08]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-lx-5:
+    match: 'humanoids|visitor|legged|danced'
+    yt: pKExRswZR0Y
+    parts:
+    - [29.24, 31.92]
+    crop: [0.08, 0.06, 0.92, 0.9]
+    note: robot count story, 2.7 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: LimX Dynamics (company film)
+  rc-g6-3:
+    match: 'humanoids|visitor|legged|danced'
+    yt: 28Z-x4uG-kM
+    parts:
+    - [27.6, 30.84]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-g6-16:
+    match: 'walked|those|halls'
+    yt: 28Z-x4uG-kM
+    parts:
+    - [70.96, 74.04]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 3.1 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-g6-2:
+    match: 'walked|those|halls'
+    yt: 28Z-x4uG-kM
+    parts:
+    - [24.2, 27.44]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-g6-12:
+    match: 'technology|wants|keep|said'
+    yt: 28Z-x4uG-kM
+    parts:
+    - [57.92, 60.6]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 2.7 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-g6-18:
+    match: 'technology|wants|keep|said'
+    yt: 28Z-x4uG-kM
+    parts:
+    - [77.6, 80.24]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 2.6 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-g6-19:
+    match: 'technology|wants|keep|said'
+    yt: 28Z-x4uG-kM
+    parts:
+    - [80.4, 84.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 3.6 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-g6-17:
+    match: 'remember|hundred|seventy|running'
+    yt: 28Z-x4uG-kM
+    parts:
+    - [74.2, 77.44]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-g0-43:
+    match: 'remember|hundred|changes|because'
+    yt: NbXlCxScs9Y
+    parts:
+    - [132.76, 135.44]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 2.7 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g6-5:
+    match: 'number|days|expo|city'
+    yt: 28Z-x4uG-kM
+    parts:
+    - [34.2, 37.68]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 3.5 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-fl-3:
+    match: 'published|numbers|answer|count'
+    yt: Da9VPZtLDvA
+    parts:
+    - [29.48, 32.72]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-fi-7:
+    match: 'published|numbers|answer|count'
+    yt: OVjp7v-hEQ8
+    parts:
+    - [44.08, 46.8]
+    crop: [0.13, 0.0, 0.87, 0.74]
+    note: robot count story, 2.7 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Al Ittihad, Uloom Al Dar (news footage)
+  rc-fi-9:
+    match: 'inspect|safety|floors|others'
+    yt: OVjp7v-hEQ8
+    parts:
+    - [49.4, 52.04]
+    crop: [0.13, 0.0, 0.87, 0.74]
+    note: robot count story, 2.6 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Al Ittihad, Uloom Al Dar (news footage)
+  rc-ra-49:
+    match: 'hundred|seventy|count'
+    yt: N_fZButceN0
+    parts:
+    - [196.48, 199.72]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-ra-51:
+    match: 'thousand|promised|hundred|promise'
+    yt: N_fZButceN0
+    parts:
+    - [203.28, 206.52]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-ra-53:
+    match: 'thousand|promised|hundred|promise'
+    yt: N_fZButceN0
+    parts:
+    - [210.08, 213.32]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-ra-2:
+    match: 'thousand|promised|promise|hundred'
+    yt: N_fZButceN0
+    parts:
+    - [2.48, 5.72]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-ra-46:
+    match: 'thousand|twenty|steady|single'
+    yt: N_fZButceN0
+    parts:
+    - [186.28, 189.52]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-ai-7:
+    match: 'thousand|twenty|steady|single'
+    yt: _ZVnUAtx0KQ
+    parts:
+    - [19.04, 22.4]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.4 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-ra-47:
+    match: 'certainly|almost|count|fair'
+    yt: N_fZButceN0
+    parts:
+    - [189.68, 192.92]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-ai-18:
+    match: 'certainly|almost|count|fair'
+    yt: _ZVnUAtx0KQ
+    parts:
+    - [54.64, 57.88]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g0-82:
+    match: 'remember|hundred|seventy|running'
+    yt: NbXlCxScs9Y
+    parts:
+    - [269.76, 272.36]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 2.6 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-ai-30:
+    match: 'warehouses|humanoids|hospitals|machines'
+    yt: _ZVnUAtx0KQ
+    parts:
+    - [101.08, 104.32]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-ai-31:
+    match: 'announces|release|nobody|press'
+    yt: _ZVnUAtx0KQ
+    parts:
+    - [104.48, 107.72]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-ra-24:
+    match: 'announces|release|nobody|press'
+    yt: N_fZButceN0
+    parts:
+    - [71.4, 73.84]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 2.4 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-ai-36:
+    match: 'already|factory|million|twenty'
+    yt: _ZVnUAtx0KQ
+    parts:
+    - [127.92, 131.16]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g0-65:
+    match: 'already|factory|million|twenty'
+    yt: NbXlCxScs9Y
+    parts:
+    - [205.88, 209.12]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g0-66:
+    match: 'already|factory|million|twenty'
+    yt: NbXlCxScs9Y
+    parts:
+    - [209.28, 212.52]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-lx-3:
+    match: 'humanoids|thousand|arriving|shipped'
+    yt: pKExRswZR0Y
+    parts:
+    - [22.97, 25.98]
+    crop: [0.08, 0.06, 0.92, 0.9]
+    note: robot count story, 3.0 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: LimX Dynamics (company film)
+  rc-ai-14:
+    match: 'humanoids|thousand|arriving|shipped'
+    yt: _ZVnUAtx0KQ
+    parts:
+    - [42.04, 45.56]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.5 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-ai-6:
+    match: 'together|earlier|months|twelve'
+    yt: _ZVnUAtx0KQ
+    parts:
+    - [16.64, 18.88]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 2.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g0-42:
+    match: 'published|numbers|answer|count'
+    yt: NbXlCxScs9Y
+    parts:
+    - [130.0, 132.6]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 2.6 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-lx-4:
+    match: 'together|earlier|months|twelve'
+    yt: pKExRswZR0Y
+    parts:
+    - [26.14, 29.08]
+    crop: [0.08, 0.06, 0.92, 0.9]
+    note: robot count story, 2.9 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: LimX Dynamics (company film)
+  rc-g0-70:
+    match: 'thousand|hundred|really|mostly'
+    yt: NbXlCxScs9Y
+    parts:
+    - [223.04, 226.24]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g2-6:
+    match: 'thousand|hundred|really|mostly'
+    yt: z_pnvavY6ds
+    parts:
+    - [17.52, 20.76]
+    crop: [0.02, 0.03, 0.88, 0.89]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-g0-71:
+    match: 'programme|running|problem|itself'
+    yt: NbXlCxScs9Y
+    parts:
+    - [233.44, 236.68]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g0-12:
+    match: 'warehouses|humanoids|hospitals|machines'
+    yt: NbXlCxScs9Y
+    parts:
+    - [36.72, 39.28]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 2.6 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g0-75:
+    match: 'deserves|promise|number|count'
+    yt: NbXlCxScs9Y
+    parts:
+    - [247.88, 250.48]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 2.6 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g2-20:
+    match: 'deserves|promise|number|count'
+    yt: z_pnvavY6ds
+    parts:
+    - [62.4, 66.08]
+    crop: [0.02, 0.03, 0.88, 0.89]
+    note: robot count story, 3.7 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-gr-3:
+    match: 'handshake|silver|think|back'
+    yt: MTZ0Jl9jq7Y
+    parts:
+    - [10.28, 13.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Al Bawaba Al Taqniya (GITEX news footage)
+  rc-gr-4:
+    match: 'handshake|silver|think|back'
+    yt: MTZ0Jl9jq7Y
+    parts:
+    - [13.68, 16.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Al Bawaba Al Taqniya (GITEX news footage)
+  rc-g2-28:
+    match: 'through|working|cameras|bolted'
+    yt: z_pnvavY6ds
+    parts:
+    - [90.24, 92.64]
+    crop: [0.02, 0.03, 0.88, 0.89]
+    note: robot count story, 2.4 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-ai-8:
+    match: 'programme|running|problem|itself'
+    yt: _ZVnUAtx0KQ
+    parts:
+    - [22.56, 24.88]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 2.3 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g0-80:
+    match: 'somebody|exactly|nobody|should'
+    yt: NbXlCxScs9Y
+    parts:
+    - [263.36, 266.84]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.5 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g0-78:
+    match: 'somebody|exactly|nobody|should'
+    yt: NbXlCxScs9Y
+    parts:
+    - [258.16, 260.68]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 2.5 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g0-8:
+    match: 'count|over|home|show'
+    yt: NbXlCxScs9Y
+    parts:
+    - [22.72, 26.36]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.6 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g0-16:
+    match: 'programme|running|problem|itself'
+    yt: NbXlCxScs9Y
+    parts:
+    - [48.88, 51.2]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 2.3 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-ra-32:
+    match: 'building|business|growing|passed'
+    yt: N_fZButceN0
+    parts:
+    - [96.44, 98.68]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: robot count story, 2.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-g0-51:
+    match: 'together|earlier|months|twelve'
+    yt: NbXlCxScs9Y
+    parts:
+    - [158.08, 161.32]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g0-74:
+    match: 'barcelona|robotics|called|screen'
+    yt: NbXlCxScs9Y
+    parts:
+    - [244.2, 247.72]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.5 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g2-24:
+    match: 'publishes|hundred|seventy|number'
+    yt: z_pnvavY6ds
+    parts:
+    - [77.0, 80.24]
+    crop: [0.02, 0.03, 0.88, 0.89]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-fl-1:
+    match: 'publishes|hundred|seventy|number'
+    yt: Da9VPZtLDvA
+    parts:
+    - [23.88, 26.88]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: robot count story, 3.0 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV, Akhbar Al Emarat (news footage)
+  rc-gp-17:
+    match: 'through|working|cameras|bolted'
+    yt: brc9FHBg7iM
+    parts:
+    - [62.0, 65.0]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 3.0 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  rc-gp-21:
+    match: 'building|business|growing|passed'
+    yt: brc9FHBg7iM
+    parts:
+    - [75.96, 78.68]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 2.7 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  rc-gi-2:
+    match: 'subscribe|comments|number|where'
+    yt: 39HMqa94JZc
+    parts:
+    - [6.88, 9.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 3.0 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Internet City (official footage)
+  rc-gi-1:
+    match: 'subscribe|comments|number|where'
+    yt: 39HMqa94JZc
+    parts:
+    - [3.48, 6.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Internet City (official footage)
+  rc-gi-4:
+    match: 'subscribe|comments|number|where'
+    yt: 39HMqa94JZc
+    parts:
+    - [13.48, 16.72]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Internet City (official footage)
+  rc-gi-10:
+    match: 'subscribe|comments|number|where'
+    yt: 39HMqa94JZc
+    parts:
+    - [32.4, 35.64]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Internet City (official footage)
+  rc-gi-8:
+    match: 'subscribe|comments|number|where'
+    yt: 39HMqa94JZc
+    parts:
+    - [25.92, 28.64]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 2.7 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Internet City (official footage)
+  rc-g0-84:
+    match: 'stage|giant|first|tech'
+    yt: NbXlCxScs9Y
+    parts:
+    - [275.96, 279.4]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.4 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-gp-7:
+    match: 'barcelona|robotics|called|screen'
+    yt: brc9FHBg7iM
+    parts:
+    - [29.32, 31.88]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: robot count story, 2.6 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  rc-g2-35:
+    match: 'according|showroom|thousand|million'
+    yt: z_pnvavY6ds
+    parts:
+    - [112.68, 116.08]
+    crop: [0.02, 0.03, 0.88, 0.89]
+    note: robot count story, 3.4 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-g2-42:
+    match: 'thousand|hundred|seventy|running'
+    yt: z_pnvavY6ds
+    parts:
+    - [134.64, 138.08]
+    crop: [0.02, 0.03, 0.88, 0.89]
+    note: robot count story, 3.4 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-ai-16:
+    match: 'together|earlier|months|twelve'
+    yt: _ZVnUAtx0KQ
+    parts:
+    - [48.24, 51.96]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.7 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g0-77:
+    match: 'technology|wants|keep|said'
+    yt: NbXlCxScs9Y
+    parts:
+    - [254.6, 258.0]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.4 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g0-26:
+    match: 'certainly|almost|count|fair'
+    yt: NbXlCxScs9Y
+    parts:
+    - [79.36, 82.64]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.3 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g2-9:
+    match: 'remember|hundred|seventy|running'
+    yt: z_pnvavY6ds
+    parts:
+    - [27.2, 30.56]
+    crop: [0.02, 0.03, 0.88, 0.89]
+    note: robot count story, 3.4 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-g0-52:
+    match: 'promises|checked|numbers|decided'
+    yt: NbXlCxScs9Y
+    parts:
+    - [161.48, 164.72]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g0-88:
+    match: 'thirty|police|count|does'
+    yt: NbXlCxScs9Y
+    parts:
+    - [288.44, 291.68]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g2-32:
+    match: 'ordinary|founder|sports|luxury'
+    yt: z_pnvavY6ds
+    parts:
+    - [103.32, 106.56]
+    crop: [0.02, 0.03, 0.88, 0.89]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-g0-54:
+    match: 'programme|running|problem|itself'
+    yt: NbXlCxScs9Y
+    parts:
+    - [168.28, 171.52]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g0-28:
+    match: 'thirty|police|count|many'
+    yt: NbXlCxScs9Y
+    parts:
+    - [85.8, 89.04]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g0-44:
+    match: 'building|business|growing|passed'
+    yt: NbXlCxScs9Y
+    parts:
+    - [135.6, 138.84]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)
+  rc-g2-23:
+    match: 'publishes|hundred|seventy|number'
+    yt: z_pnvavY6ds
+    parts:
+    - [73.6, 76.84]
+    crop: [0.02, 0.03, 0.88, 0.89]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  rc-g0-53:
+    match: 'somebody|exactly|nobody|should'
+    yt: NbXlCxScs9Y
+    parts:
+    - [164.88, 168.12]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (news footage)

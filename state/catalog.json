@@ -20247,8 +20247,9 @@
  },
  "rulers of ajman fujairah and ras al khaimah offer condolences to sheikh hamdan on mansour bin ahmed": {
   "fails": 1,
-  "last_short": "2026-12-19",
+  "last_short": "2026-12-20",
   "long": "2026-10-28",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 28,
   "recut": true,
@@ -20309,7 +20310,7 @@
    ]
   ],
   "remix_reset": "2026-11-24",
-  "shorts_made": 2,
+  "shorts_made": 3,
   "shot_ranges": [
    [
     96.256,
@@ -20330,6 +20331,30 @@
    [
     89.82,
     91.47
+   ],
+   [
+    118.94,
+    121.27
+   ],
+   [
+    124.17999999999999,
+    126.07
+   ],
+   [
+    128.9,
+    130.54999999999998
+   ],
+   [
+    190.54,
+    192.07
+   ],
+   [
+    239.7,
+    242.30999999999997
+   ],
+   [
+    254.26,
+    256.07
    ]
   ],
   "video_len": 299

@@ -2366,7 +2366,7 @@
  },
  "hamdan bin mohammed approves dubai sports council s 4th sports events ranking system": {},
  "hamdan bin mohammed approves executive council s 2020 agenda unifies health insurance programmes": {
-  "last_short": "2026-11-22",
+  "last_short": "2026-12-18",
   "long": "2026-10-30",
   "montage_exhausted": true,
   "montage_used": 8,
@@ -2392,8 +2392,25 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    8.819999999999999,
+    12.71
+   ],
+   [
+    38.5,
+    42.230000000000004
+   ],
+   [
+    45.78,
+    49.510000000000005
+   ],
+   [
+    68.9,
+    71.83
+   ]
+  ],
   "video_len": 79
  },
  "hamdan bin mohammed approves higher committee for development citizens affairs new plan for developing model residential neighbourhoods for citizens in dubai": {
@@ -4793,8 +4810,11 @@
   "long": "2026-10-18"
  },
  "hamdan bin mohammed attends wedding receptions in al ain dubai": {
+  "exp": "E8-question",
+  "fails": 1,
   "last_short": "2026-12-17",
   "long": "2026-10-15",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 16,
   "recut": true,

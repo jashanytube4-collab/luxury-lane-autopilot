@@ -2146,6 +2146,7 @@
     465.413
    ]
   ],
+  "video_exhausted": true,
   "video_len": 494
  },
  "hamdan bin mohammed announces conclusion of phase one of dubai 10x": {
@@ -11411,7 +11412,7 @@
  "hamdan bin mohammed reviews the latest technologies and energy solutions at wetex 2019": {
   "exp": "E8-question",
   "fails": 1,
-  "last_short": "2026-12-19",
+  "last_short": "2026-12-20",
   "long_short": true,
   "montage_exhausted": true,
   "montage_used": 31,
@@ -11481,7 +11482,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 3,
+  "shorts_made": 4,
   "shot_ranges": [
    [
     20.774,
@@ -11514,6 +11515,22 @@
    [
     248.42,
     251.79
+   ],
+   [
+    0.186,
+    5.15
+   ],
+   [
+    214.8,
+    218.315
+   ],
+   [
+    300.144,
+    304.836
+   ],
+   [
+    314.599,
+    319.252
    ]
   ],
   "video_len": 342

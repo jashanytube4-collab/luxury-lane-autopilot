@@ -9143,7 +9143,7 @@
   "long": "2026-10-21"
  },
  "hamdan bin mohammed offers condolences on death of abdullah mohamed al masoud": {
-  "last_short": "2026-11-24",
+  "last_short": "2026-12-19",
   "long": "2026-10-16",
   "montage_exhausted": true,
   "montage_used": 8,
@@ -9169,8 +9169,17 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    28.1,
+    30.15
+   ],
+   [
+    19.860000000000003,
+    21.909999999999997
+   ]
+  ],
   "video_len": 64
  },
  "hamdan bin mohammed offers condolences on death of hamad al qasimi": {

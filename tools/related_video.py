@@ -41,10 +41,38 @@ def _box(page) -> str:
     return page.locator("ytcp-dropdown-trigger", has_text="Related video").first.inner_text()
 
 
+def state_title(long_id: str, ref: str = "origin/main") -> str:
+    """Title of a long from the day files (the autopilot writes it when it schedules the long); '' if not found."""
+    try:
+        names = subprocess.run(["git", "ls-tree", "--name-only", f"{ref}:state/days"], cwd=ROOT, capture_output=True,
+                               text=True, encoding="utf-8", check=True).stdout.split()
+    except subprocess.CalledProcessError:
+        return ""
+    for name in sorted(names, reverse=True)[:40]:          # newest days first
+        try:
+            txt = subprocess.run(["git", "show", f"{ref}:state/days/{name}"], cwd=ROOT, capture_output=True,
+                                 text=True, encoding="utf-8", check=True).stdout
+            slots = json.loads(txt).get("slots", [])
+        except (subprocess.CalledProcessError, ValueError):
+            continue
+        for s in slots:
+            if s.get("type") == "long" and s.get("video_id") == long_id and s.get("title"):
+                return s["title"]
+    return ""
+
+
 def long_title(page, long_id: str) -> str:
+    """The long's title. From the day files first: with a Studio title A/B test running the title box is gone and the
+    old selector read the DESCRIPTION instead (2026-12-15: 0 Shorts linked to IoCSXww7xZs)."""
+    t = state_title(long_id)
+    if t:
+        return t
     from tools.studio_tool import _go
     _go(page, f"https://studio.youtube.com/video/{long_id}/edit", 9000)
-    return page.locator("#title-textarea #textbox, ytcp-social-suggestions-textbox #textbox").first.inner_text().strip()
+    t = page.locator("#title-textarea #textbox").first.inner_text(timeout=10000).strip()
+    if not t or len(t) > 100:
+        raise RuntimeError(f"could not read the title of {long_id}")
+    return t
 
 
 def link(page, short_id: str, title: str) -> str:

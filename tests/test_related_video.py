@@ -13,3 +13,9 @@ def test_pick_every_one_links_all():
     shorts = [{"video_id": "x", "at": "1"}, {"video_id": "y", "at": "2"}]
     linked, control = pick(shorts, 1)
     assert len(linked) == 2 and control == []
+
+
+def test_state_title_reads_long_title_from_origin_day_files():
+    from tools.related_video import state_title
+    assert state_title("IoCSXww7xZs").startswith("Elon Musk Promised Dubai")
+    assert state_title("no-such-id") == ""

@@ -32,7 +32,7 @@ PROPS = ("lantern", "arm", "kraken_sketch", "stamp", "beak", "gull", "boot", "be
          "book", "kraken_engraving", "tear") + LAB.PROPS
 ACTIONS = ("approach", "island", "drag", "face", "fight", "shy")
 PARTS = ("eye_plate", "reveal")
-NEW = ("stage", "encounter", "anatomy", "cam_drop", "split", "timeline")
+NEW = ("stage", "encounter", "anatomy", "cam_drop", "split", "timeline", "icon")
 
 
 def supported(sc):
@@ -46,6 +46,8 @@ def supported(sc):
         return sc.get("part") in PARTS
     if k == "cam_drop":
         return sc.get("rig", "line_camera") in RIGS and sc.get("light", "none") in LIGHTS and sc.get("squid", "none") in SQUIDS
+    if k in ("split", "icon", "timeline"):
+        return FINFO.supported(sc)
     return k in F.SCENES and k not in NEW
 
 
@@ -1454,3 +1456,4 @@ F.SCENES.update(stage=s_stage, encounter=s_encounter, anatomy=s_anatomy, cam_dro
 
 from . import flat_sea as FSEA  # noqa: E402  (batch 3: encounter face/fight/shy + glow; imports this module)
 F.SCENES.update(glow=FSEA.s_glow)
+from . import flat_info as FINFO  # noqa: E402  (batch 4: split / icon / timeline)

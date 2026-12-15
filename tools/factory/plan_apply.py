@@ -155,7 +155,7 @@ def flat_scene(shot, without=(), supported=None):
     return sc, fell
 
 
-FLAT_NEW = ("stage", "encounter", "anatomy", "cam_drop", "glow", "split", "timeline")
+FLAT_NEW = ("stage", "encounter", "anatomy", "cam_drop", "glow", "split", "timeline", "icon")
 
 
 def plan_engine(plan, root=ROOT):

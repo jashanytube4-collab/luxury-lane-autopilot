@@ -4786,8 +4786,10 @@
   "long": "2026-10-22"
  },
  "hamdan bin mohammed attends wedding reception": {
-  "last_short": "2026-11-22",
+  "exp": "E8-question",
+  "last_short": "2026-12-18",
   "long": "2026-10-22",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 10,
   "recut": true,
@@ -4816,8 +4818,29 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    29.500000000000004,
+    33.900000000000006
+   ],
+   [
+    41.14,
+    45.07000000000001
+   ],
+   [
+    52.18,
+    54.790000000000006
+   ],
+   [
+    58.18,
+    62.58
+   ],
+   [
+    69.02,
+    71.59
+   ]
+  ],
   "video_len": 80
  },
  "hamdan bin mohammed attends wedding receptions": {

@@ -326,8 +326,15 @@
   },
   {
    "at": "2026-12-19T02:38:09+04:00",
-   "status": "open",
-   "type": "short"
+   "event": "montage",
+   "kind": "toon",
+   "seconds": 20.6,
+   "status": "scheduled",
+   "title": "Why The Defence Minister Ate Dinner With Young Recruits",
+   "toon_id": "fazza_recruits_iftar",
+   "type": "short",
+   "video_id": "QdIVw6fgiHs",
+   "voiced": true
   }
  ],
  "timezone": "Asia/Dubai"

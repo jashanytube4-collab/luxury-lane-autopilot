@@ -4883,7 +4883,7 @@
  "hamdan bin mohammed attends wedding receptions in al ain dubai": {
   "exp": "E8-question",
   "fails": 1,
-  "last_short": "2026-12-17",
+  "last_short": "2026-12-19",
   "long": "2026-10-15",
   "long_short": true,
   "montage_exhausted": true,
@@ -4922,7 +4922,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 1,
+  "shorts_made": 2,
   "shot_ranges": [
    [
     0.22,
@@ -4935,6 +4935,22 @@
    [
     29.820000000000004,
     31.949999999999996
+   ],
+   [
+    37.74,
+    40.75000000000001
+   ],
+   [
+    44.82,
+    48.71000000000001
+   ],
+   [
+    68.26,
+    71.39
+   ],
+   [
+    81.7,
+    83.99
    ]
   ],
   "video_len": 106

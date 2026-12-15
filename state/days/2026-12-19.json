@@ -94,8 +94,15 @@
   },
   {
    "at": "2026-12-19T11:55:21+04:00",
-   "status": "open",
-   "type": "short"
+   "event": "montage",
+   "kind": "toon",
+   "seconds": 22.7,
+   "status": "scheduled",
+   "title": "Prince Hamdan Chased A Trapped Oryx To Cut It Free",
+   "toon_id": "fazza_oryx_rescue",
+   "type": "short",
+   "video_id": "42oZ49ETWLI",
+   "voiced": true
   },
   {
    "at": "2026-12-19T12:42:01+04:00",

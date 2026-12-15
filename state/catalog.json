@@ -673,6 +673,7 @@
     223.23
    ]
   ],
+  "video_exhausted": true,
   "video_len": 253
  },
  "dubai crown prince in riyadh to attend king abdulaziz camel festival": {
@@ -5050,6 +5051,7 @@
     83.99
    ]
   ],
+  "video_exhausted": true,
   "video_len": 106
  },
  "hamdan bin mohammed attends workshop by rta titled connecting bridges": {
@@ -7401,6 +7403,7 @@
     77.39
    ]
   ],
+  "video_exhausted": true,
   "video_len": 92
  },
  "hamdan bin mohammed launches official operations of driverless taxi service in dubai": {
@@ -10009,7 +10012,7 @@
  },
  "hamdan bin mohammed opens crime prevention international conference": {
   "fails": 1,
-  "last_short": "2026-12-19",
+  "last_short": "2026-12-20",
   "long_short": true,
   "montage_exhausted": true,
   "montage_used": 35,
@@ -10079,7 +10082,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 1,
+  "shorts_made": 2,
   "shot_ranges": [
    [
     37.11,
@@ -10092,6 +10095,34 @@
    [
     103.702,
     107.001
+   ],
+   [
+    50.834,
+    53.363
+   ],
+   [
+    60.741,
+    63.295
+   ],
+   [
+    118.368,
+    120.494
+   ],
+   [
+    127.182,
+    129.146
+   ],
+   [
+    141.338,
+    145.892
+   ],
+   [
+    156.791,
+    158.86
+   ],
+   [
+    198.641,
+    200.405
    ]
   ],
   "video_len": 215

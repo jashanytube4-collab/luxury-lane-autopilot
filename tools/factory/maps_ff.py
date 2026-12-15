@@ -7,10 +7,13 @@ opening) and returns SFX events through the Scene (m_ping / m_thud / m_pan / m_d
   share: {icon: barrel, n, hi, at, build, hi_at}   n big barrels slide in one by one on a dark floor; at hi_at the last `hi` glow gold,
          the rest dim to grey (world outline faint behind). No text.
   fleet: {ships, at, dur, gate, bar}   top-down night sea tracking a fleet: `ships` supertankers in two columns cross a glowing gate,
-         each crossing lights one gold segment of a bar (m_ping). No numbers.
+         each crossing lights one gold segment of a bar (m_ping). No numbers. fleet_pass: + {pass, recover, recover_at}: only
+         `pass` segments light (fraction = half segment), the rest slow to a stop dark behind a red gate (m_thud), the camera slows;
+         at recover_at the queue creeps on towards `recover` segments.
   radar: {lat, lon, span, blips, sweep, at, lanes}   chart-plotter scope: cyan coastline of that view in a round screen, range
          rings + bearing ticks, rotating beam with afterglow, tanker blips with heading vectors on the two lanes (brighten as the
          beam passes, m_ping on three), dashed gold (out) / cyan (in) lanes, scanlines, slow 6 deg screen rotation.
+         radar_alarm: + alarm_at: blips freeze and turn red, the beam decays to a stop, the rim pulses red twice (m_thud).
   unfold: {lat, lon, span, panels, at, dur, rose, lanes}   the normal map of that view printed on a chart sheet on a dark desk;
          it opens panel by panel (perspective warp, crease shading, m_thud per panel), then a compass rose draws itself and the
          outbound (gold) / inbound (cyan) lanes ink in. Slow push-in.
@@ -43,6 +46,7 @@ LAND = (44, 46, 48)
 GOLD = (214, 170, 40)
 CYAN = (70, 205, 230)
 GREY = (110, 114, 120)
+RED = (205, 52, 48)
 OUT_LANE = [[26.1, 54.8], [26.4, 55.5], [26.55, 56.0], [26.5, 56.5], [26.2, 56.9], [25.7, 57.3]]    # Hormuz TSS outbound (lat, lon)
 IN_LANE = [[25.8, 57.4], [26.3, 57.0], [26.62, 56.55], [26.68, 56.0], [26.5, 55.4], [26.2, 54.7]]   # inbound
 _C = {}
@@ -364,6 +368,10 @@ def vlcc_tile(L=300, B=60, deck=GOLD):
 
 
 class Fleet(Kind):
+    """fleet_pass (v4 full 18f): keys pass (float), recover, recover_at - only floor(pass) ships cross + a half-lit segment, the
+    rest slow to a stop dark behind the gate (gate turns red); at recover_at the queue creeps on until `recover` segments are lit."""
+    LE = 140                                                # bow travel past the gate that fills one bar segment
+
     def __init__(self, scene, spec):
         super().__init__(scene, spec)
         p = self.p
@@ -374,67 +382,152 @@ class Fleet(Kind):
         self.rows = (395, 640)
         self.L = 350
         self.cross = [self.t0 + 0.1 + self.dur * i / self.n for i in range(self.n)]
+        self.pmode = p.get("pass") is not None
+        if self.pmode:
+            P = float(p["pass"])
+            self.stopA = self._stops(P)
+            self.ra = float(p["recover_at"]) if p.get("recover_at") is not None else None
+            self.stopB = self._stops(float(p.get("recover", P))) if self.ra is not None else self.stopA
+            self.t_block = self.cross[min(int(P), self.n - 1)]
+            ts = np.arange(0, self.d, 1 / 60)
+            self.cross = []
+            for i in range(self.n):                         # real crossing times (bow touches the gate) -> flash + ping
+                hit = [t for t in ts if self.pos(i, t) >= self.gate + 1]
+                self.cross.append(hit[0] if hit else None)
         for tc in self.cross:
-            self.ev(tc, "m_ping")
+            if tc is not None:
+                self.ev(tc, "m_ping")
         self.ev(0.05, "m_pan")
+        if self.pmode:
+            self.ev(self.t_block + 0.1, "m_thud")
         self.tile = vlcc_tile(self.L)
+        dark = self.tile.copy()
+        rgb_ = dark.convert("RGB").point(lambda v: int(v * 0.42))
+        dark = Image.merge("RGBA", (*rgb_.split(), self.tile.getchannel("A")))
+        self.dark = dark
         rng = np.random.default_rng(11)
         self.caps = rng.random((90, 3))
+
+    def _stops(self, c):
+        st = []
+        for i in range(self.n):
+            if i < int(c):
+                st.append(math.inf)
+            elif i == int(c) and c - int(c) > 1e-6:
+                st.append(self.gate + self.LE * (c - int(c)))
+            else:
+                ahead = st[i - 2] if i >= 2 else math.inf
+                st.append(ahead - (self.L + 70) if ahead < math.inf else self.gate - 30)
+        return st
+
+    @staticmethod
+    def _cap(x, stop):
+        """smooth stop: x unchanged until 150 px before `stop`, then eases in and never passes it (slope continuous)."""
+        if stop == math.inf:
+            return x
+        d = stop - x
+        return x if d > 150 else stop - 150 * math.exp((d - 150) / 150)
+
+    def pos(self, i, t):
+        free = self.gate + self.v * (t - self.t0 - 0.1 - self.dur * i / self.n)
+        if not self.pmode:
+            return free
+        pa = self._cap(free, self.stopA[i])
+        if self.ra is None or t <= self.ra:
+            return pa
+        u = t - self.ra
+        creep = 720 * (u * u / 0.6 if u < 0.3 else u - 0.15)
+        base = self._cap(self.gate + self.v * (self.ra - self.t0 - 0.1 - self.dur * i / self.n), self.stopA[i])
+        return max(pa, self._cap(base + creep, self.stopB[i]))
+
+    def speed_k(self, t):
+        """camera drift factor: full while the fleet runs, slows when the queue stops, picks up on recovery."""
+        if not self.pmode:
+            return 1.0
+        k = 1.0 - 0.82 * ease((t - self.t_block) / 0.5)
+        if self.ra is not None and t > self.ra:
+            k += 0.42 * ease((t - self.ra) / 0.4)
+        return k
+
+    def drift(self, t):
+        if not self.pmode:
+            return t * 260
+        us = np.linspace(0, max(t, 1e-6), 61)
+        r = np.array([self.speed_k(u) for u in us])
+        return 260 * float(np.sum((r[1:] + r[:-1]) / 2 * np.diff(us)))
 
     def frame(self, t):
         im = backdrop().copy()
         from .maps import data
-        drift = int((t * 260) % W)                          # camera tracks the fleet: the sea slides left
+        off = self.drift(t)
+        drift = int(off % W)                                 # camera tracks the fleet: the sea slides left
         nz = np.roll(data()["noise"], -drift, axis=1)
         sea = Image.fromarray(np.clip(nz * 60, 0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(3))
         tint = Image.new("RGBA", (W, H), (30, 70, 96, 255))
         im.paste(tint, (0, 0), sea.point(lambda v: int(v * 0.55)))
         d = ImageDraw.Draw(im)
         for cx_, cy_, cb in self.caps:                      # white-cap streaks drifting with the camera
-            x = (cx_ * W * 1.3 - t * 260) % (W + 200) - 100
+            x = (cx_ * W * 1.3 - off) % (W + 200) - 100
             y = cy_ * H
             d.line((x, y, x + 26 + 30 * cb, y), fill=(150, 190, 210, int(40 + 60 * cb)), width=2)
+        blk = 0.0
+        if self.pmode:                                      # gate turns red while the queue waits
+            blk = ease((t - self.t_block) / 0.3)
+            if self.ra is not None:
+                blk *= 1 - ease((t - self.ra - 0.2) / 0.5)
         gl = Image.new("RGBA", (W, H), (0, 0, 0, 0))        # glowing gate line
         gd = ImageDraw.Draw(gl)
-        flash = max((1 - (t - tc) / 0.3) for tc in self.cross if t >= tc) if any(t >= tc for tc in self.cross) else 0
-        flash = max(flash, 0)
+        hits = [tc for tc in self.cross if tc is not None and t >= tc]
+        flash = max(0.0, max(1 - (t - tc) / 0.3 for tc in hits)) if hits else 0
+        gc = mix(CYAN, RED, blk)
         for y in range(150, 860, 34):
-            gd.line((self.gate, y, self.gate, y + 20), fill=CYAN + (int(150 + 100 * flash),), width=7)
+            gd.line((self.gate, y, self.gate, y + 20), fill=gc + (int(150 + 100 * max(flash, blk * 0.8)),), width=7)
         im.alpha_composite(gl.filter(ImageFilter.GaussianBlur(5)))
         im.alpha_composite(gl)
-        wk = Image.new("RGBA", (W, H), (0, 0, 0, 0))        # wakes behind every ship
+        wk = Image.new("RGBA", (W, H), (0, 0, 0, 0))        # wakes behind every ship (fade when it stops)
         wd = ImageDraw.Draw(wk)
         boats = []
-        for i, tc in enumerate(self.cross):
-            bow = self.gate + self.v * (t - tc)
+        for i in range(self.n):
+            bow = self.pos(i, t)
             stern = bow - self.L
             if stern > W + 40 or bow < -40:
                 continue
+            spd = min(max((bow - self.pos(i, t - 1 / 30)) * 30 / self.v, 0.0), 1.0) if self.pmode else 1.0
             y = self.rows[i % 2] + (i // 2 % 2) * 26 - 13
+            wa = 0.15 + 0.85 * spd
             for k in range(6):
-                a = int(190 * (1 - k / 6))
+                a = int(190 * (1 - k / 6) * wa)
                 wd.line((stern - 40 - k * 60, y - 6 - k * 9, stern - k * 60, y - k * 5), fill=(220, 235, 245, a), width=3)
                 wd.line((stern - 40 - k * 60, y + 6 + k * 9, stern - k * 60, y + k * 5), fill=(220, 235, 245, a), width=3)
-            wd.line((stern - 260, y, stern, y), fill=(220, 235, 245, 110), width=18)
-            boats.append((stern, y, bow >= self.gate))
+            wd.line((stern - 260 * wa, y, stern, y), fill=(220, 235, 245, int(110 * wa)), width=18)
+            boats.append((stern, y, min(max(1 - spd / 0.35, 0.0), 1.0) if self.pmode else 0.0))
         im.alpha_composite(wk.filter(ImageFilter.GaussianBlur(3)))
-        for stern, y, crossed in boats:
+        for stern, y, dk in boats:
             sh = Image.new("RGBA", (self.L + 60, 120), (0, 0, 0, 0))
             ImageDraw.Draw(sh).rounded_rectangle((20, 30, self.L + 30, 90), 20, fill=(0, 0, 0, 120))
             im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10)), (int(stern - 14), int(y - 52)))
-            im.alpha_composite(self.tile, (int(stern - 10), int(y - self.tile.height // 2)))
-        if self.p.get("bar", True):                         # ten segments light as ships cross
+            tile = self.tile if dk <= 0 else Image.blend(self.tile, self.dark, dk)
+            im.alpha_composite(tile, (int(stern - 10), int(y - self.tile.height // 2)))
+        if self.p.get("bar", True):                         # one segment per ship that crosses
             bx0, bx1, by = 560, 1360, 928
             seg = (bx1 - bx0) / self.n
             bl = Image.new("RGBA", (W, H), (0, 0, 0, 0))
             bd = ImageDraw.Draw(bl)
             bd.rounded_rectangle((bx0 - 14, by - 14, bx1 + 6, by + 40), 12, fill=(6, 10, 16, 200))
-            for i, tc in enumerate(self.cross):
+            for i in range(self.n):
                 x = bx0 + i * seg
-                k = out_back((t - tc) / 0.25) if t >= tc else 0
-                c = mix((40, 46, 56), GOLD, min(k, 1))
-                hh = 26 * (0.6 + 0.4 * min(k, 1.2))
-                bd.rounded_rectangle((x, by + 13 - hh / 2, x + seg - 8, by + 13 + hh / 2), 6, fill=c + (255,))
+                if not self.pmode:
+                    tc = self.cross[i]
+                    k = out_back((t - tc) / 0.25) if t >= tc else 0
+                    c = mix((40, 46, 56), GOLD, min(k, 1))
+                    hh = 26 * (0.6 + 0.4 * min(k, 1.2))
+                    bd.rounded_rectangle((x, by + 13 - hh / 2, x + seg - 8, by + 13 + hh / 2), 6, fill=c + (255,))
+                    continue
+                fr = min(max((self.pos(i, t) - self.gate) / self.LE, 0.0), 1.0)
+                bd.rounded_rectangle((x, by + 13 - 8, x + seg - 8, by + 13 + 8), 6, fill=(40, 46, 56, 255))
+                if fr > 0.02:
+                    hh = 26 * (0.6 + 0.4 * min(out_back(min(fr * 1.4, 1.0)), 1.2))
+                    bd.rounded_rectangle((x, by + 13 - hh / 2, x + max((seg - 8) * fr, 12), by + 13 + hh / 2), 6, fill=GOLD + (255,))
             im.alpha_composite(bl)
         im = push_crop(im, 1.0 + 0.03 * ease(t / self.d))
         footer(im, self.src)
@@ -472,6 +565,7 @@ class Radar(Kind):
         p = self.p
         self.lat, self.lon, self.span = float(p.get("lat", 26.5)), float(p.get("lon", 56.3)), float(p.get("span", 2.6))
         self.t0, self.per = float(p.get("at", 0.0)), max(float(p.get("sweep", 2.2)), 0.6)
+        self.ta = float(p["alarm_at"]) if p.get("alarm_at") is not None else None     # radar_alarm: blips freeze red, beam stops
         self.R, self.c = 455, (W / 2, 515)
         self.f = view_xy(self.lat, self.lon, self.span, 0, 0, 2 * self.R)      # scope-local coords (centre 0, 0)
         yy, xx = np.mgrid[0:2 * self.R, 0:2 * self.R].astype(np.float32) - self.R
@@ -493,10 +587,23 @@ class Radar(Kind):
             passes.append(self.t0 + (a - self.beam0()) % (2 * math.pi) / (2 * math.pi) * self.per)
         last = -9.0
         for tb in sorted(passes):                                            # m_ping on up to 3, at least 0.45 s apart
+            if self.ta is not None and tb >= self.ta - 0.2:
+                continue
             if tb - last >= 0.45 and sum(1 for _, k in self.S.events if k == "m_ping") < 3:
                 self.ev(tb, "m_ping")
                 last = tb
         self.ev(0.05, "m_pan")
+        if self.ta is not None:
+            self.ev(self.ta, "m_thud")
+
+    def beam_t(self, t):
+        """beam clock: after alarm_at the sweep decays to a stop (continuous angle, tau 0.35 s)."""
+        if self.ta is None or t <= self.ta:
+            return t
+        return self.ta + 0.35 * (1 - math.exp(-(t - self.ta) / 0.35))
+
+    def alarm_k(self, t):
+        return 0.0 if self.ta is None else min(max((t - self.ta) / 0.25, 0.0), 1.0)
 
     def beam0(self):
         return -math.pi / 2                                                  # beam starts pointing north
@@ -560,28 +667,45 @@ class Radar(Kind):
         bd = ImageDraw.Draw(bez)
         bd.ellipse((cxs - R - 40, cys - R - 40, cxs + R + 40, cys + R + 40), fill=(20, 26, 34, 255), outline=(60, 70, 82, 255), width=3)
         bd.ellipse((cxs - R - 8, cys - R - 8, cxs + R + 8, cys + R + 8), fill=(8, 12, 16, 255))
+        ak = self.alarm_k(t)
         g = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        ImageDraw.Draw(g).ellipse((cxs - R - 30, cys - R - 30, cxs + R + 30, cys + R + 30), fill=CYAN + (60,))
+        ImageDraw.Draw(g).ellipse((cxs - R - 30, cys - R - 30, cxs + R + 30, cys + R + 30), fill=mix(CYAN, RED, ak) + (int(60 + 30 * ak),))
         im.alpha_composite(g.filter(ImageFilter.GaussianBlur(40)))
         im.alpha_composite(bez)
-        beam = self.beam0() + 2 * math.pi * max(t - self.t0, 0) / self.per
+        if self.ta is not None and t >= self.ta:                             # rim pulses red twice
+            rp = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            rd = ImageDraw.Draw(rp)
+            for k0 in (0.0, 0.55):
+                u = (t - self.ta - k0) / 0.5
+                if 0 <= u <= 1:
+                    r = R + 6 + 34 * u
+                    rd.ellipse((cxs - r, cys - r, cxs + r, cys + r), outline=RED + (int(255 * (1 - u)),), width=int(16 - 8 * u))
+            im.alpha_composite(rp.filter(ImageFilter.GaussianBlur(4)))
+            im.alpha_composite(rp)
+        tb = self.beam_t(t)
+        beam = self.beam0() + 2 * math.pi * max(tb - self.t0, 0) / self.per
         lag = (beam - self.theta) % (2 * math.pi)                           # afterglow wedge behind the beam
-        trail = np.clip(1 - lag / 1.6, 0, 1) ** 2 * self.inside
+        fade = 1.0 if self.ta is None or t <= self.ta else math.exp(-(t - self.ta) / 0.9)
+        trail = np.clip(1 - lag / 1.6, 0, 1) ** 2 * self.inside * fade
         A = (trail * 150).astype(np.uint8)
         sweep = Image.new("RGBA", (2 * R, 2 * R), CYAN + (0,))
         sweep.putalpha(Image.fromarray(A))
         scope = self.static.copy()
         scope.alpha_composite(sweep)
         sd = ImageDraw.Draw(scope)
-        sd.line((R, R, R + (R - 4) * math.cos(beam), R + (R - 4) * math.sin(beam)), fill=(190, 245, 255, 255), width=4)
+        sd.line((R, R, R + (R - 4) * math.cos(beam), R + (R - 4) * math.sin(beam)), fill=mix((190, 245, 255), (255, 120, 110), ak) + (255,), width=4)
+        tq = t if self.ta is None else min(t, self.ta)                       # alarm: blips freeze where they are
         for li, frac in self.blips:                                          # blips: bright when the beam has just passed
-            x, y, hd = self.blip_xy(li, frac, t)
+            x, y, hd = self.blip_xy(li, frac, tq)
             if x * x + y * y > (R - 20) ** 2:
                 continue
             a = math.atan2(y, x)
             since = ((beam - a) % (2 * math.pi)) / (2 * math.pi) * self.per
             b = 0.35 + 0.65 * math.exp(-since * 1.6)
             cc = GOLD if li == 0 else CYAN
+            if ak > 0:                                                       # every blip turns red and stays lit
+                cc = mix(cc, RED, ak)
+                b = b + (1.0 - b) * ak * (0.75 + 0.25 * math.cos((t - self.ta) * 9))
             px, py = x + R, y + R
             ca, sa = math.cos(hd), math.sin(hd)
             tri = [(px + 16 * ca, py + 16 * sa), (px - 10 * ca - 9 * sa, py - 10 * sa + 9 * ca), (px - 10 * ca + 9 * sa, py - 10 * sa - 9 * ca)]

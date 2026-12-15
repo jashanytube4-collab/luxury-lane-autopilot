@@ -34,6 +34,10 @@ SCENES = {
     "scroll": {"scroll": {"decades": ["1980s", "1990s", "2000s", "2010s", "2020s"], "at": 0.0, "dur": 2.8, "ships_per": 3,
                           "stop_at": "2020s"}},
     "funnel": {"funnel": {"sources": 6, "at": 0.0, "jam_at": 1.6}},
+    "fleet_pass": {"fleet": {"ships": 10, "at": 0.0, "dur": 2.8, "gate": True, "bar": True, "pass": 2.5, "recover": 4.5,
+                             "recover_at": 2.4}},
+    "radar_alarm": {"radar": {"lat": 26.5, "lon": 56.3, "span": 2.6, "blips": 10, "sweep": 1.8, "at": 0.0, "lanes": True,
+                              "alarm_at": 1.9}},
 }
 
 
@@ -183,3 +187,29 @@ def test_batch5_motion_and_story_beats():
     a0 = np.asarray(f.frame(1.0).convert("L"), dtype=np.float32)[700:1000, 600:1320]
     a1 = np.asarray(f.frame(2.95).convert("L"), dtype=np.float32)[700:1000, 600:1320]
     assert (a1 > 200).sum() < (a0 > 200).sum() * 0.3, "lower bulb must drain after the jam"
+
+
+def test_batch6_fleet_pass_radar_alarm_flow_shrink():
+    """v4 full 18f/21d/18e: fleet stops at 2.5 then recovers towards 4.5; radar freezes red after alarm_at; ribbon thins."""
+    S = maps.Scene(SCENES["fleet_pass"], PROF, 3.5, None, 0)
+    F = S.ff
+    fill = lambda t: [min(max((F.pos(i, t) - F.gate) / F.LE, 0), 1) for i in range(F.n)]
+    assert sum(fill(2.3)) == pytest.approx(2.5, abs=0.05)          # two and a half segments while the queue waits
+    assert sum(fill(3.46)) > 4.3 and sum(fill(3.46)) <= 4.5 + 1e-6  # recovery, never past `recover`
+    assert all(F.pos(i, 2.3) < F.gate for i in range(3, F.n))       # the rest wait behind the gate
+    assert F.drift(2.2) - F.drift(2.0) < 0.3 * 260 * 0.2             # camera slows with the queue
+    assert any(k == "m_thud" for _, k in S.events)
+    R = maps.Scene(SCENES["radar_alarm"], PROF, 3.2, None, 0)
+    r = R.ff
+    assert r.blip_xy(0, r.blips[0][1], min(3.0, r.ta)) == r.blip_xy(0, r.blips[0][1], min(2.5, r.ta))
+    assert r.beam_t(3.2) - r.beam_t(2.9) < 0.02 and r.beam_t(1.0) == 1.0
+    assert all(t < r.ta for t, k in R.events if k == "m_ping") and (1.9, "m_thud") in R.events
+    a = np.asarray(R.frame(2.6).convert("RGB"), np.int16)
+    red = (a[..., 0] > 150) & (a[..., 1] < 90) & (a[..., 2] < 90)
+    assert red.sum() > 800                                           # red blips + rim
+    from tools.factory.maps import flow_value
+    f = {"value": 21.6, "shrink_to": 5.1, "shrink_at": 0.9, "shrink_dur": 1.2}
+    assert flow_value(f, 0.5) == (21.6, 0.5)
+    v, trav = flow_value(f, 2.9)
+    assert v == pytest.approx(5.1) and 0.9 < trav < 2.9 - 1.0       # particles slowed after the shrink
+    assert flow_value({"value": 8}, 1.7) == (8.0, 1.7)

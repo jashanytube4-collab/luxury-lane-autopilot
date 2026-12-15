@@ -230,6 +230,23 @@ def dash_line(d, pts, fill, width, on=18, off=12, phase=0.0):
         pos = (pos + L) % (on + off)
 
 
+def flow_value(f, t):
+    """flow ribbon value at shot time t + particle travel time (integral of value/value0, so particles slow as it thins).
+    keys: value, shrink_to, shrink_at (shot time), shrink_dur."""
+    v0 = float(f.get("value", 50))
+    if "shrink_to" not in f:
+        return v0, t
+    v1, sa, sd = float(f["shrink_to"]), float(f.get("shrink_at", 1.0)), max(float(f.get("shrink_dur", 1.0)), 1e-3)
+
+    def v(u):
+        return v0 + (v1 - v0) * (1 - (1 - min(max((u - sa) / sd, 0.0), 1.0)) ** 3)   # ease-out cubic = same curve as the counter
+    if t <= sa:
+        return v0, t
+    us = np.linspace(sa, t, 33)
+    r = np.array([v(u) for u in us]) / max(v0, 1e-6)
+    return float(v(t)), sa + float(np.sum((r[1:] + r[:-1]) / 2 * np.diff(us)))
+
+
 def cum_len(pl):
     seg = np.hypot(*np.diff(pl, axis=0).T) if len(pl) > 1 else np.zeros(1)
     return np.concatenate([[0], np.cumsum(seg)])
@@ -871,7 +888,13 @@ class Scene:
                 continue
             cc = col(f.get("color", "gold"), GOLD)
             hi = tuple(min(255, int(v * 1.25 + 30)) for v in cc)
-            wv = 4 + 30 * float(f.get("value", 50)) / max(float(f.get("max", 100)), 1e-6)
+            v0, mx_ = float(f.get("value", 50)), max(float(f.get("max", 100)), 1e-6)
+            val, travel = flow_value(f, t)                          # flow_shrink: width eases value -> shrink_to, particles slow
+            wv = 4 + 30 * val / mx_
+            if val < v0 - 1e-6:                                     # ghost of the old width stays faint behind the thin ribbon
+                wg = 4 + 30 * v0 / mx_
+                k = min((v0 - val) / max(v0 - float(f.get("shrink_to", val)), 1e-6), 1.0)
+                ld.line(pts, fill=cc + (int(55 * k),), width=int(wg), joint="curve")
             gd.line([(x / 2, y / 2) for x, y in pts], fill=cc + (170,), width=max(int(wv * 0.9), 4), joint="curve")
             ld.line(pts, fill=(10, 12, 16, 220), width=int(wv + 6), joint="curve")
             ld.line(pts, fill=cc + (255,), width=int(wv), joint="curve")
@@ -886,9 +909,9 @@ class Scene:
             ld.polygon([tuple(tip), tuple(b_ - dv * 6 + nv * hw), tuple(b_ - dv * 6 - nv * hw)], fill=cc + (255,), outline=(10, 12, 16, 255))
             sub = np.array(pts, float)
             sl = cum_len(sub)
-            gap = 46 + wv
+            gap = 46 + 4 + 30 * v0 / mx_                         # fixed spacing (no jump while it thins)
             pr = max(1.6, wv * 0.16)
-            for s_ in np.arange((t * 140) % gap, sl[-1] - 10, gap):       # particles stream source -> tip
+            for s_ in np.arange((travel * 140) % gap, sl[-1] - 10, gap):  # particles stream source -> tip
                 q = self._along(sub, sl, s_)
                 ld.ellipse((q[0] - pr, q[1] - pr, q[0] + pr, q[1] + pr), fill=hi + (235,))
         im.alpha_composite(glow_l.filter(ImageFilter.GaussianBlur(7)).resize((W, H), Image.BILINEAR))

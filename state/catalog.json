@@ -8098,7 +8098,7 @@
   "shot_ranges": []
  },
  "hamdan bin mohammed meets with dubai gov t second line of leadership": {
-  "last_short": "2026-11-26",
+  "last_short": "2026-12-18",
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 23,
@@ -8152,8 +8152,21 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    0.958,
+    6.17
+   ],
+   [
+    101.862,
+    105.615
+   ],
+   [
+    119.296,
+    124.861
+   ]
+  ],
   "video_len": 239
  },
  "hamdan bin mohammed meets with dubai s supreme committee of crisis and disaster management reviews preparations for expo 2020 dubai": {

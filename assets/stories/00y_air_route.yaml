@@ -1,0 +1,471 @@
+# Story 24 'the first seat' (storywriter 2026-12-15) - DRAFT, ready: false. Built by work/s24/text.py --write: edit there.
+# TOPIC: Fazza posted the video of Dubai's first air taxi flight between two purpose-built stations (DXB -> Dubai Marina,
+#   32 km, ~10 min). SECOND-PERSON RIDE-ALONG: 'you' are the first paying passenger - book (Uber app) -> airport station
+#   -> aircraft -> the flight -> Marina station -> paying -> what is still missing; every step ends 'Real today?' (yes /
+#   not yet). Open loop: something flew beside the taxi the whole way - who? -> ch 10: Al Khaleej reported Fazza himself
+#   followed it in a helicopter (labelled; we cannot confirm who held the camera) + his own helicopter flights over Dubai.
+# NOT A DUPLICATE (sequel, new angle): 00k_flying_taxi = the HISTORY (first self-flying taxi, station construction, desert
+#   + Al Maktoum test flights). Here = the first real route between two finished stations, the passenger journey, the
+#   price question, what is still missing, and Fazza's camera. No 00k film windows (cross-story check 0); 00k-only scenes
+#   (Volocopter, Archer Midnight, station ground-breaking) are not shown.
+# PROOF (rule 59) - details work/s24/TOPIC.md: (a) latest: flight + Hamdan's post Dec 14 (Gulf News, The National,
+#   Asianet), Joby near-daily tests + Uber booking Dec 10 (Gulf News); (b) demand: APT 10.7K / Nepal Times 12.9K in one
+#   day, Joby's own Dubai film 21.5K, Goat Gains 4.3K (1K subs), State 2075 4.0K (2K subs), Let's Talk Joby 3.9K + 7.7K
+#   (1.2K subs), Detroit News 3.1K (6K subs); our own 00k 7.4K in 9 days (rule 54: taxi type = 5-9K);
+#   (c) value: the whole passenger journey with an honest 'real today?' check, the price myth (350 dirhams) vs what RTA
+#   actually said, the four missing approvals, and who flew beside the taxi.
+# TITLE A: 'Fazza Just Showed Dubai's First Real Air Taxi Trip. Airport to Marina in 10 Minutes'
+#   B (A/B): 'Who Was Flying Next to Dubai's First Air Taxi? Fazza's Video Has the Answer'
+# THUMBNAIL: Hamdan close in kandura (hv 6hALXgBxo0o @64-65.5) left; the Joby taxi over the Dubai skyline (ap FKyfvLzB55A
+#   @172-174) right; words '10 MINUTES', red tag 'DXB TO MARINA'. Not built; rule 49 sweep (00k used 'NO PILOT').
+# EXPERIMENT to log when built: E-s24 'second-person ride-along + real-today checks' vs s23 countdown / s22 device spines;
+#   title A (news + number) vs B (question) via Studio A/B (rule 66); read 48 h / 7 d.
+# THE clip ids BELOW ARE PLANNED CUTS, NOT YET IN assets/clips.yaml: sy-<film>-<n>; film + seconds in work/s24/plan.json.
+#   'sy-sb-*' = Storyblocks shots still to fetch (query in plan.json).
+# STILL MISSING BEFORE ready: true -> list in work/s24/TOPIC.md.
+id: air_route
+title: Fazza Just Showed Dubai's First Real Air Taxi Trip. Airport to Marina in 10 Minutes
+thumbnail:
+  text: 10 MINUTES
+  tag: DXB TO MARINA
+  scene: clip:sy-hv-1@0.8
+mood: epic
+commons: false
+footage: .
+ready: false
+stock_min: 0.15
+stock_min_reason: 'owner rule 53(d): mostly real footage, Storyblocks only at relevant places, never two stock clips back to back. Hamdan and every named event are REAL official films (WAM, Dubai Media
+  Office, Joby Aviation) plus pool video of the flight itself and the video Fazza posted (via AL Jadeed): the airport station visit, the Airshow, the Dubai Majlis, the Blue Line, the test flights. Stock
+  = phone booking, traffic, check-in, security, metro, creek, towers, sunrise/sunset, helicopter over the Palm, fog, banknotes, inspector, control tower only.'
+description: 'Sheikh Hamdan (Fazza), Crown Prince of Dubai, posted the video of Dubai''s first air taxi flight between two stations built for it: Dubai International Airport to Dubai Marina, 32 km in about
+  10 minutes. We take the trip step by step as the first paying passenger will: booking on Uber, the airport station he toured, the aircraft, the flight, the Marina station, the price (and the 350-dirham
+  myth), what is still missing, and who was flying beside the taxi. Facts from Gulf News, The National, WAM, the Dubai Media Office, Khaleej Times, Al Khaleej and the RTA. Built from official videos of
+  WAM, the Dubai Media Office and Joby Aviation, pool video of the flight, and AL Jadeed (the posted video).'
+tags:
+- Sheikh Hamdan
+- Fazza
+- Crown Prince of Dubai
+- Prince Hamdan
+- Dubai air taxi
+- flying taxi Dubai
+- Joby Aviation
+- Dubai Marina
+- DXB
+- vertiport
+- Uber air taxi
+- air taxi price
+- Dubai
+sections:
+- beats:
+  - say: Fazza has just posted a video with a single word under it. Dubai. It shows an electric air taxi flying from Dubai International Airport to Dubai Marina. Thirty-two kilometres in about ten minutes,
+      a trip that can take three quarters of an hour by car. But look closely, and the strangest thing in that video is not the taxi. It is the camera. Something was flying right beside it, the whole way.
+      Who was up there? Stay with us. The answer comes at the end, and it says a lot about the man.
+    show:
+    - clip:sy-hv-1
+    - clip:sy-as-1
+    - clip:sy-ao-1
+    - clip:sy-ao-2
+    - clip:sy-as-2
+    - clip:sy-ao-3
+    - clip:sy-bl-1
+    - clip:sy-ao-4
+    - clip:sy-as-3
+    - clip:sy-as-4
+    - clip:sy-ao-5
+    - clip:sy-hv-2
+    - clip:sy-ao-6
+    - clip:sy-as-5
+    - clip:sy-ao-7
+    - clip:sy-dm-1
+    - clip:sy-ao-8
+    sfx: impact
+- beats:
+  - say: The man who posted it is Sheikh Hamdan bin Mohammed, Crown Prince of Dubai. Millions know him simply as Fazza.
+    show:
+    - clip:sy-as-6
+    - clip:sy-ao-9
+    sfx: whoosh
+  - say: The aircraft belongs to Joby, an American company with the sole right to run Dubai's air taxis for six years.
+    show:
+    - clip:sy-ap-1
+    - clip:sy-jr-1
+    - clip:sy-ap-2
+  - say: On this flight, a pilot took it from a landing station beside the airport to a second station by the Marina.
+    show:
+    - clip:sy-ap-3
+    - clip:sy-ap-4
+    - clip:sy-ap-5
+  - say: Both stations were built from nothing, for this one job.
+    show:
+    - clip:sy-ap-6
+    - clip:sy-sb-1
+    - clip:sy-ap-7
+  - say: The company that built them says it is the first time an electric air taxi has flown between two stations made from the ground up for it.
+    show:
+    - clip:sy-ap-8
+    - clip:sy-ap-9
+    - clip:sy-hd-1
+    sfx: impact
+  - say: Dubai's transport chief called it an important new phase of the trials.
+    show:
+    - clip:sy-ap-10
+    - clip:sy-sb-2
+  - say: So instead of just watching the clip, let us take the trip ourselves. Step by step, the way the very first paying passenger will.
+    show:
+    - clip:sy-ap-11
+    - clip:sy-sb-3
+    - clip:sy-ap-12
+    sfx: whoosh
+  - say: And at every step, one honest question. Is this real today, or not yet?
+    show:
+    - clip:sy-ao-10
+    - clip:sy-ap-13
+    sfx: impact
+    fx: flash
+- beats:
+  - say: It starts on your phone.
+    show:
+    - clip:sy-sb-4
+    - clip:sy-dm-2
+    sfx: whoosh
+  - say: You will not need a special app. The rides will be booked through Uber, the same app you already use for cars.
+    show:
+    - clip:sy-hv-3
+    - clip:sy-sb-5
+    - clip:sy-jr-2
+  - say: One booking covers the whole trip, including a car to the station and another one waiting at the other end.
+    show:
+    - clip:sy-ap-14
+    - clip:sy-sb-6
+    - clip:sy-ap-15
+  - say: Fazza has already seen this part. When he toured the airport station, an Uber screen stood right beside the check-in desk.
+    show:
+    - clip:sy-hv-4
+    - clip:sy-hd-2
+    - clip:sy-hv-5
+  - say: So, real today? Not yet.
+    show:
+    - clip:sy-ao-11
+    sfx: impact
+    fx: flash
+  - say: The button is not live, and there is no launch date. Every flight so far has been a test, with nobody in the back.
+    show:
+    - clip:sy-jb-1
+    - clip:sy-ap-16
+    - clip:sy-jb-2
+- beats:
+  - say: Next, you head to the station.
+    show:
+    - clip:sy-ap-17
+    - clip:sy-ap-18
+    sfx: whoosh
+  - say: It sits right beside Dubai International, where about ninety-five million travellers pass through every year.
+    show:
+    - clip:sy-ap-19
+    - clip:sy-sb-7
+    - clip:sy-ap-20
+  - say: It is joined to the airport, to the Red Line metro station, and to a car park.
+    show:
+    - clip:sy-ap-21
+    - clip:sy-sb-8
+    - clip:sy-ap-22
+  - say: Inside, it works like a tiny airport. Check in, pass security, hear a quick safety talk, then head out to the aircraft.
+    show:
+    - clip:sy-sb-9
+    - clip:sy-hd-3
+    - clip:sy-sb-10
+    - clip:sy-hv-6
+  - say: Fazza walked these same halls when the building was finished.
+    show:
+    - clip:sy-hd-4
+    - clip:sy-hv-7
+  - say: He stopped at the route maps, and at the room where the aircraft are charged.
+    show:
+    - clip:sy-hd-5
+    - clip:sy-hv-8
+    - clip:sy-hd-6
+  - say: The building is meant to serve up to a hundred and seventy thousand travellers every year.
+    show:
+    - clip:sy-hd-7
+    - clip:sy-ap-23
+  - say: Real today? Yes. It is finished, and the UAE's aviation authority has certified it for commercial air taxi flights.
+    show:
+    - clip:sy-hv-9
+    - clip:sy-ap-24
+    - clip:sy-ao-12
+    sfx: impact
+    fx: flash
+- beats:
+  - say: Now you walk out onto the roof, and there it is.
+    show:
+    - clip:sy-ap-25
+    - clip:sy-ap-26
+    sfx: whoosh
+  - say: It looks like a cross between a helicopter and a small plane.
+    show:
+    - clip:sy-hd-8
+    - clip:sy-ap-27
+  - say: It has six propellers. For take-off, they point up, so it rises straight into the air.
+    show:
+    - clip:sy-ap-28
+    - clip:sy-ap-29
+    - clip:sy-ap-30
+  - say: Then they tilt forward, and it flies like a plane.
+    show:
+    - clip:sy-jb-3
+    - clip:sy-jb-4
+  - say: Its power comes from batteries, with no exhaust at all in the air.
+    show:
+    - clip:sy-sb-11
+    - clip:sy-jb-5
+  - say: One pilot sits up front, with room for four passengers behind.
+    show:
+    - clip:sy-ap-31
+    - clip:sy-jr-3
+  - say: At full speed it does roughly three hundred and twenty kilometres an hour, and Joby says a single charge is good for roughly one hundred and sixty kilometres.
+    show:
+    - clip:sy-jb-6
+    - clip:sy-jb-7
+    - clip:sy-jb-8
+  - say: Real today? The aircraft, yes. You, not yet.
+    show:
+    - clip:sy-jb-9
+    - clip:sy-hd-9
+    sfx: impact
+    fx: flash
+  - say: Right now there is one aircraft in Dubai, flown by two experienced test pilots. Nobody else is on board.
+    show:
+    - clip:sy-jr-4
+    - clip:sy-jb-10
+    - clip:sy-jr-5
+  - say: Before this flight, the team rehearsed everything. Pretend passengers walking through the station. Quick turnarounds. Fast charging. Even emergency drills.
+    show:
+    - clip:sy-ap-32
+    - clip:sy-ap-33
+    - clip:sy-ap-34
+    - clip:sy-sb-12
+    - clip:sy-ap-35
+  - say: They also flew it through the summer heat, above forty-three degrees.
+    show:
+    - clip:sy-jb-11
+    - clip:sy-jb-12
+- beats:
+  - say: Now, the part everyone came for. Lift-off.
+    show:
+    - clip:sy-ap-36
+    - clip:sy-ap-37
+    sfx: whoosh
+    fx: flash
+  - say: The taxi rises off the roof beside the airport, turns, and heads south-west across the city.
+    show:
+    - clip:sy-ap-38
+    - clip:sy-ap-39
+    - clip:sy-ap-40
+  - say: Below you is the Creek, where Dubai began.
+    show:
+    - clip:sy-ap-41
+    - clip:sy-sb-13
+  - say: Then the towers. Then Sheikh Zayed Road, the busiest road in the city.
+    show:
+    - clip:sy-ap-42
+    - clip:sy-sb-14
+    - clip:sy-ap-43
+  - say: Down there, the same trip takes about thirty-five minutes by car on a good day, and up to forty-five at rush hour.
+    show:
+    - clip:sy-sb-15
+    - clip:sy-ap-44
+    - clip:sy-sb-16
+  - say: Up here, it is about ten.
+    show:
+    - clip:sy-ap-45
+    sfx: impact
+  - say: Joby's manager in the UAE put it simply. You fly for ten to twelve minutes, and you charge for less than ten.
+    show:
+    - clip:sy-jb-13
+    - clip:sy-jr-6
+    - clip:sy-jb-14
+  - say: Remember that view. One person has been looking down at it for years, and we are coming back to him.
+    show:
+    - clip:sy-ao-13
+    - clip:sy-sb-17
+    - clip:sy-ao-14
+    sfx: impact
+- beats:
+  - say: Then the coast, the towers of the Marina, and a slow drop onto the second station.
+    show:
+    - clip:sy-sb-18
+    - clip:sy-ap-46
+    - clip:sy-ap-47
+    sfx: whoosh
+  - say: It stands next to the American University in Dubai, a short walk from Al Fardan Exchange metro station.
+    show:
+    - clip:sy-ap-48
+    - clip:sy-sb-19
+    - clip:sy-ap-49
+  - say: This one is built for about eighty-four thousand passengers a year.
+    show:
+    - clip:sy-ap-50
+    - clip:sy-ap-51
+  - say: It has a charger of its own, so the aircraft can be ready again in under a quarter of an hour.
+    show:
+    - clip:sy-ap-52
+    - clip:sy-sb-20
+    - clip:sy-ap-53
+  - say: From there, the metro can take you on. The same network Fazza keeps pushing further.
+    show:
+    - clip:sy-bl-2
+    - clip:sy-bl-3
+  - say: He has walked through the new Blue Line trains himself.
+    show:
+    - clip:sy-bl-4
+    - clip:sy-bl-5
+  - say: Real today? The station, yes. Landing there with a ticket in your hand, not yet.
+    show:
+    - clip:sy-ap-54
+    - clip:sy-bl-6
+    sfx: impact
+    fx: flash
+- beats:
+  - say: Which brings us to the step nobody has a number for. Paying.
+    show:
+    - clip:sy-sb-21
+    - clip:sy-as-7
+    sfx: whoosh
+  - say: Online, you will see a price of three hundred and fifty dirhams a seat. Be careful.
+    show:
+    - clip:sy-sb-22
+    - clip:sy-jb-15
+  - say: That figure is an old estimate. It is not an official fare.
+    show:
+    - clip:sy-jb-16
+    - clip:sy-jr-7
+    sfx: impact
+  - say: Joby has not announced any price for Dubai.
+    show:
+    - clip:sy-jr-8
+    - clip:sy-ap-55
+  - say: The most honest answer so far came from Dubai's transport authority. A senior official there said, 'We have not decided the price yet.'
+    show:
+    - clip:sy-ap-56
+    - clip:sy-ap-57
+    - clip:sy-ap-58
+  - say: He said it will be cheaper than taking a helicopter in Dubai today.
+    show:
+    - clip:sy-sb-23
+    - clip:sy-ap-59
+  - say: And he said the goal is that, after a few years, a ride costs almost the same as an Uber or Careem trip across the city.
+    show:
+    - clip:sy-ap-60
+    - clip:sy-sb-24
+    - clip:sy-ap-61
+  - say: In our view, this is the promise to watch. If it stays a luxury, it is a toy. If it gets close to a taxi fare, it changes how this city moves.
+    show:
+    - clip:sy-jb-17
+    - clip:sy-ao-15
+    - clip:sy-jb-18
+    sfx: impact
+- beats:
+  - say: So what still stands between you and that seat?
+    show:
+    - clip:sy-jb-19
+    - clip:sy-jb-20
+    sfx: whoosh
+  - say: Four things, according to the company.
+    show:
+    - clip:sy-jr-9
+  - say: Final approvals from the regulators. Sign-off on the aircraft itself, which is in its last stages with both the UAE and American aviation authorities.
+    show:
+    - clip:sy-sb-25
+    - clip:sy-jb-21
+    - clip:sy-sb-26
+    - clip:sy-jb-22
+  - say: Training for the pilots. And test flights with real passengers on board.
+    show:
+    - clip:sy-jr-10
+    - clip:sy-jb-23
+  - say: When it does start, it will start small. One aircraft, flying only in daylight, between sunrise and sunset.
+    show:
+    - clip:sy-sb-27
+    - clip:sy-jb-24
+    - clip:sy-sb-28
+  - say: A second aircraft is expected to arrive later.
+    show:
+    - clip:sy-jb-25
+    - clip:sy-jr-11
+  - say: Two more stations are still being built. One beside Dubai Mall, and one on Palm Jumeirah, at Atlantis The Royal.
+    show:
+    - clip:sy-jr-12
+    - clip:sy-sb-29
+    - clip:sy-jb-26
+  - say: And no launch date has been set. Joby's manager says the approvals, and safety, will decide it.
+    show:
+    - clip:sy-jb-27
+    - clip:sy-jb-28
+    - clip:sy-jr-13
+    sfx: impact
+- beats:
+  - say: Now, the question from the start. Who was flying beside the taxi?
+    show:
+    - clip:sy-ao-16
+    - clip:sy-jd-1
+    sfx: impact
+    fx: flash
+  - say: Look again at Fazza's video. The shots come from inside a helicopter, flying next to the taxi over the city.
+    show:
+    - clip:sy-jd-2
+    - clip:sy-jd-3
+    - clip:sy-jd-4
+  - say: Here is the answer, as it was reported. The Arabic newspaper Al Khaleej said it was Fazza himself, following the aircraft in a helicopter.
+    show:
+    - clip:sy-jd-5
+    - clip:sy-jd-6
+    - clip:sy-jd-7
+    sfx: whoosh
+  - say: We cannot confirm who was holding the camera. But it would not be the first time he took to the air to show his city.
+    show:
+    - clip:sy-jd-8
+    - clip:sy-jd-9
+  - say: Fazza has shared his own helicopter flights over Dubai again and again.
+    show:
+    - clip:sy-sb-30
+    - clip:sy-ao-17
+    - clip:sy-jd-10
+  - say: Over the Palm, he called it an alternate view of Dubai. Another time, the whole city lay under thick fog, with only the tallest towers poking through.
+    show:
+    - clip:sy-sb-31
+    - clip:sy-ao-18
+    - clip:sy-sb-32
+  - say: On one inspection flight, Khaleej Times reported, he was at the controls himself.
+    show:
+    - clip:sy-jd-11
+    - clip:sy-jd-12
+  - say: That is why this video matters. For years, that view from above belonged to him.
+    show:
+    - clip:sy-ao-19
+    - clip:sy-sb-33
+    - clip:sy-as-8
+    sfx: impact
+  - say: Now he is showing everyone else what they are about to see.
+    show:
+    - clip:sy-jd-13
+    - clip:sy-ao-20
+- beats:
+  - say: As we see it, the aircraft is ready, the stations are ready, and the route has been flown. What is missing is the paperwork, and the price.
+    show:
+    - clip:sy-ap-62
+    - clip:sy-jb-29
+    - clip:sy-ap-63
+    sfx: whoosh
+  - say: When both arrive, Dubai could be the first city where an ordinary passenger books a flying taxi on a phone. Not in a show. On a normal day.
+    show:
+    - clip:sy-ap-64
+    - clip:sy-jb-30
+    - clip:sy-ap-65
+    - clip:sy-jb-31
+    sfx: impact
+  - say: Would you take the very first flight, or wait until it has done a thousand? Drop your choice in the comments, then subscribe so you catch the day it opens.
+    show:
+    - clip:sy-ao-21
+    - clip:sy-ap-66
+    - clip:sy-ao-22
+    sfx: whoosh

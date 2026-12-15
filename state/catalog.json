@@ -2029,7 +2029,8 @@
   "long": "2026-10-21"
  },
  "hamdan bin mohammed and mohammed bin salman visit headquarters of expo 2020 dubai": {
-  "last_short": "2026-11-24",
+  "exp": "E8-question",
+  "last_short": "2026-12-18",
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 23,
@@ -2079,8 +2080,21 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    101.17999999999999,
+    103.99
+   ],
+   [
+    288.66,
+    293.06
+   ],
+   [
+    376.22,
+    378.83
+   ]
+  ],
   "video_len": 494
  },
  "hamdan bin mohammed announces conclusion of phase one of dubai 10x": {
@@ -9709,7 +9723,9 @@
   "video_len": 375
  },
  "hamdan bin mohammed opens crime prevention international conference": {
+  "fails": 1,
   "last_short": "2026-11-27",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 35,
   "recut": true,

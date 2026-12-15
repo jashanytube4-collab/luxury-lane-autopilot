@@ -12470,8 +12470,9 @@
   "video_len": 159
  },
  "hamdan bin mohammed visits art dubai": {
-  "last_short": "2026-11-26",
+  "last_short": "2026-12-19",
   "long": "2026-10-13",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 24,
   "recut": true,
@@ -12524,8 +12525,17 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    6.38,
+    8.63
+   ],
+   [
+    49.78,
+    51.510000000000005
+   ]
+  ],
   "video_len": 347
  },
  "hamdan bin mohammed visits aster pharmacy s distribution centre in dubai": {

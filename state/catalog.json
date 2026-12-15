@@ -201,7 +201,7 @@
  },
  "dubai crown prince attends 2015 final camel racing festival": {},
  "dubai crown prince attends al ketbi family wedding reception": {
-  "last_short": "2026-11-21",
+  "last_short": "2026-12-19",
   "long": "2026-10-27",
   "montage_exhausted": true,
   "montage_used": 10,
@@ -227,8 +227,17 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    31.447,
+    38.518
+   ],
+   [
+    58.772,
+    65.69
+   ]
+  ],
   "video_len": 102
  },
  "dubai crown prince attends al marri al falasi family wedding": {
@@ -362,6 +371,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 109
  },
  "dubai crown prince commends students selected for the hamdan bin mohammed scholarship programme": {

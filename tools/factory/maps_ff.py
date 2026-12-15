@@ -1213,6 +1213,14 @@ class Room(Kind):
         self.L, self.B, self.F = np.array((330.0, 560.0)), np.array((1080.0, 250.0)), np.array((640.0, 930.0))
         self.Hw = 300.0
         self.dv0, self.dv1 = 0.48, 0.66                     # door span on the east (B -> R) wall, in v units
+        self.queue = bool(p.get("queue", False))
+        self.bypass_at = float(p.get("bypass_at", -1.0))
+        self.nby = int(p.get("bypass", 0)) if self.bypass_at >= 0 else 0
+        if self.queue:                                      # 'back in the room': fully drawn on frame one, narrower door
+            self.dv0, self.dv1 = 0.535, 0.615
+            self.t0 -= 1.0
+            if self.door_at <= 0.05:
+                self.door_at = -1.0                         # already open
         self.ev(self.t0 + 0.05, "m_draw")
         self.ev(self.door_at, "m_thud")
         self.ev(self.door_at + 0.45, "m_pan")
@@ -1221,6 +1229,36 @@ class Room(Kind):
         self.tile = vlcc_tile(190, 38)
         self.route = [self.uv(*q) for q in ((54.6, 25.75), (55.9, 26.35), (56.45, 26.62))]   # sea route Ruwais -> Hormuz
         self.floor = self._floor()
+        if self.queue:
+            self.qtile = vlcc_tile(138, 30)
+            dc = (self.dv0 + self.dv1) / 2
+            way = [(1.30, dc), (0.97, dc)] + [self.uv(*q) for q in ((56.2, 26.62), (55.6, 26.35), (54.6, 26.0), (53.4, 26.35),
+                                                                     (52.2, 26.95), (51.1, 27.6), (50.2, 28.4), (49.35, 29.1),
+                                                                     (48.9, 29.5))]
+            uvp = dense_uv(way, 240)
+            self.q_uv = uvp
+            self.q_xy = np.array([self.P(*q) for q in uvp])
+            seg = np.hypot(*np.diff(self.q_xy, axis=0).T)
+            self.q_s = np.concatenate([[0.0], np.cumsum(seg)])
+            self.q_door = self._s_at_u(1.0)                 # arc length of the wall line from the far outside end
+        self.pipes = []
+        pipe_way = ([(49.7, 25.95), (49.0, 25.75), (48.2, 25.6), (47.5, 25.55), (46.6, 25.5)],      # Abqaiq -> west (East-West line)
+                    [(53.75, 24.05), (54.8, 24.35), (55.7, 24.75), (56.33, 25.12), (56.9, 25.0), (57.4, 24.95)])  # Habshan -> Fujairah
+        for i in range(self.nby):
+            uvp = dense_uv([self.uv(*q) for q in pipe_way[i % 2]], 120)
+            xy = np.array([self.P(*q) for q in uvp])
+            sl = np.concatenate([[0.0], np.cumsum(np.hypot(*np.diff(xy, axis=0).T))])
+            west = i % 2 == 0
+            j = int(np.argmax(uvp[:, 0] <= 0.0)) if west else int(np.argmax(uvp[:, 0] >= 1.0))
+            ta = self.bypass_at + i * 0.38
+            hit = ta + 0.55 * sl[j] / sl[-1]
+            self.pipes.append(dict(uv=uvp, xy=xy, s=sl, j=j, west=west, ta=ta, hit=hit))
+            self.ev(ta, "m_draw")
+            self.ev(hit, "m_thud")
+
+    def _s_at_u(self, u):
+        j = int(np.argmax(self.q_uv[:, 0] <= u))
+        return float(self.q_s[j])
 
     def P(self, u, v):
         return self.L + u * (self.B - self.L) + v * (self.F - self.L)
@@ -1328,6 +1366,14 @@ class Room(Kind):
         leaf = [tuple(dB), tuple(fpt), tuple(fpt - (0, dh)), tuple(dB - (0, dh))]
         od.polygon(leaf, fill=mix((30, 42, 58), (120, 92, 46), door) + (255,), outline=GOLD + (int(255 * draw_k),))
         im.alpha_composite(ov)
+        if self.queue:
+            self.draw_queue(im, t)
+            self.draw_pipes(im, t)
+            self.parapet(im)
+            self.draw_pipes(im, t, outside=True)
+            im = push_crop(im, 1.0 + 0.06 * ease(t / self.d))
+            footer(im, self.src)
+            return im
         mv = prog(t, self.door_at + 0.3, self.d - 0.02)     # the first tanker sails to the door and out into the light
         door_in = np.array((0.96, (self.dv0 + self.dv1) / 2))
         for i, (u, v) in enumerate(self.ports):
@@ -1361,6 +1407,138 @@ class Room(Kind):
         return im
 
 
+    def creep(self, t):
+        """queue advance in px: slow stop-and-go, never backwards."""
+        return 34.0 * t + 9.0 * math.sin(2.6 * t)
+
+    def draw_queue(self, im, t):
+        """n tankers nose-to-tail along the sea route, creeping to the narrow door; the lead squeezes out into the light."""
+        gap = self.qtile.width - 20 + 9                    # hull length + a short gap: nose to tail
+        s_lead = self.q_door + 0.55 * gap - self.creep(t)
+        for i in reversed(range(self.n)):
+            s_ = s_lead + i * gap
+            if s_ > self.q_s[-1] - 8:
+                continue
+            tail_a = 1 - prog(s_, self.q_s[-1] - 90, self.q_s[-1] - 8)   # the far end fades in, never pops
+            j = min(int(np.searchsorted(self.q_s, s_)), len(self.q_s) - 1)
+            j0 = max(j - 1, 0)
+            f = (s_ - self.q_s[j0]) / max(self.q_s[j] - self.q_s[j0], 1e-6)
+            c = self.q_xy[j0] + (self.q_xy[j] - self.q_xy[j0]) * f
+            u = self.q_uv[j0][0] + (self.q_uv[j][0] - self.q_uv[j0][0]) * f
+            ahead = self.q_xy[max(j0 - 6, 0)] - c        # bow points toward the door (lower s)
+            a = math.degrees(math.atan2(-ahead[1], ahead[0])) if np.hypot(*ahead) > 1 else 30.0
+            alpha = (1 - prog(u, 1.0, 1.12)) * tail_a
+            if alpha <= 0:
+                continue
+            col, ga = (GOLD, 80) if i == 0 else ((220, 70, 50), 60 + int(25 * math.sin(6 * t + i)))
+            soft_glow(im, c, 62, 26, col, int(ga * alpha), 12)
+            tl = self.qtile.rotate(a, resample=Image.BICUBIC, expand=True)
+            if alpha < 1:
+                tl.putalpha(tl.getchannel("A").point(lambda q_: int(q_ * alpha)))
+            im.alpha_composite(tl, (int(c[0] - tl.width / 2), int(c[1] - tl.height / 2)))
+
+    def parapet(self, im):
+        """low front walls (west + south edges) so a pipe has something to punch through on the near side."""
+        R = self.P(1, 1)
+        hp = 38.0
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        d = ImageDraw.Draw(lay)
+        for a, b in ((self.L, self.F), (self.F, R)):
+            d.polygon([tuple(a), tuple(b), (b[0], b[1] - hp), (a[0], a[1] - hp)], fill=(16, 28, 44, 150))
+            d.line([(a[0], a[1] - hp), (b[0], b[1] - hp)], fill=GOLD + (200,), width=3)
+        for k in (0.0, 1.0):
+            q = self.P(0, k)
+            d.line([tuple(q), (q[0], q[1] - hp)], fill=GOLD + (200,), width=3)
+        d.line([tuple(R), (R[0], R[1] - hp)], fill=GOLD + (200,), width=3)
+        im.alpha_composite(lay)
+
+    def draw_pipes(self, im, t, outside=False):
+        """bypass pipelines: a gold pipe grows from the producer, punches through a wall (cracks + dust), oil pulses outward.
+        inside pass = floor part (+ east-wall hole); outside pass (after the parapet) = west pipe beyond the near wall + its burst."""
+        from .maps import upto
+        for p_ in self.pipes:
+            k = prog(t, p_["ta"], p_["ta"] + 0.55)
+            if k <= 0:
+                continue
+            xy, sl, j, west = p_["xy"], p_["s"], p_["j"], p_["west"]
+            if not outside:                                 # pump station at the producer end pops in first
+                pk = out_back((t - p_["ta"]) / 0.3)
+                if pk > 0:
+                    x0_, y0_ = xy[0]
+                    r_ = 17 * min(pk, 1.2)
+                    soft_glow(im, (x0_, y0_), 30, 22, GOLD, 110, 8)
+                    ImageDraw.Draw(im).ellipse((x0_ - r_, y0_ - r_ * 0.6, x0_ + r_, y0_ + r_ * 0.6), fill=(16, 18, 22, 255),
+                                               outline=GOLD + (255,), width=4)
+                part, psl = xy[: j + 1], sl[: j + 1]
+            elif west:
+                part, psl = xy[j:], sl[j:]
+            else:
+                part, psl = xy[:0], sl[:0]                  # east pipe runs on behind the wall: hidden
+            head = sl[-1] * k
+            if len(part) > 1 and head > psl[0]:
+                pts = upto(part, psl - psl[0], min((head - psl[0]) / max(psl[-1] - psl[0], 1e-6), 1.0))
+                if len(pts) > 1:
+                    d = ImageDraw.Draw(im)
+                    d.line(pts, fill=(16, 18, 22, 255), width=21, joint="curve")
+                    d.line(pts, fill=GOLD + (255,), width=13, joint="curve")
+                    d.line(pts, fill=(255, 226, 130, 255), width=3, joint="curve")
+                    if k < 1 and head <= psl[-1]:
+                        soft_glow(im, pts[-1], 22, 22, (255, 230, 150), 200, 8)
+            if k >= 1:                                      # oil pulses flow out along the visible pipe
+                hi = len(xy) - 1 if (west and outside) else j
+                lo = j if (west and outside) else 0
+                if hi > lo:
+                    for m in range(3):
+                        f = ((t - p_["ta"] - 0.55) * 0.8 + m / 3) % 1
+                        px, py = xy[lo + int(f * (hi - lo))]
+                        ImageDraw.Draw(im).ellipse((px - 5, py - 5, px + 5, py + 5), fill=(255, 238, 170, 255))
+            dk = t - p_["hit"]
+            if dk < 0 or outside != west:                   # burst drawn once: west on the outside pass, east on the inside pass
+                continue
+            q = xy[j]
+            d = ImageDraw.Draw(im)
+            if not west:                                    # hole in the east wall base
+                d.ellipse((q[0] - 14, q[1] - 24, q[0] + 14, q[1] + 4), fill=(8, 10, 14, 255), outline=GOLD + (255,), width=3)
+            rng = np.random.default_rng(7 + j)
+            for a in rng.uniform(-2.9, -0.25, 6):           # cracks radiate up the wall
+                ln = rng.uniform(26, 58) * min(dk / 0.12, 1.0)
+                d.line([(q[0], q[1] - 10), (q[0] + math.cos(a) * ln, q[1] - 10 + math.sin(a) * ln)], fill=(150, 132, 96, 230), width=2)
+            if dk < 0.9:                                    # dust puff
+                g = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+                gd = ImageDraw.Draw(g)
+                for m in range(16):
+                    a = rng.uniform(0, 2 * math.pi)
+                    r_ = rng.uniform(60, 190) * (1 - math.exp(-dk * 4.5)) / 4.5 * 3
+                    px, py = q[0] + math.cos(a) * r_, q[1] - 10 + math.sin(a) * r_ * 0.6 - 30 * dk
+                    rad = 7 + 22 * dk
+                    gd.ellipse((px - rad, py - rad, px + rad, py + rad), fill=(196, 176, 140, int(150 * (1 - dk / 0.9))))
+                im.alpha_composite(g.filter(ImageFilter.GaussianBlur(5)))
+
+
+def soft_glow(im, c, rx, ry, col, a, blur):
+    """blurred ellipse composited from a small local patch (a full-frame blur per glow costs ~0.25 s)."""
+    pad = int(blur * 3)
+    w_, h_ = int(2 * rx + 2 * pad), int(2 * ry + 2 * pad)
+    g = Image.new("RGBA", (w_, h_), col + (0,))
+    ImageDraw.Draw(g).ellipse((pad, pad, pad + 2 * rx, pad + 2 * ry), fill=col + (int(a),))
+    g = g.filter(ImageFilter.GaussianBlur(blur))
+    x, y = int(c[0] - rx - pad), int(c[1] - ry - pad)
+    if x >= 0 and y >= 0 and x + w_ <= W and y + h_ <= H:
+        im.alpha_composite(g, (x, y))
+    else:                                               # partly off-frame: paste onto a full-frame layer (paste clips)
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        lay.paste(g, (x, y))
+        im.alpha_composite(lay)
+
+
+def dense_uv(way, n):
+    """resample a uv polyline to n points evenly by uv length."""
+    a = np.array(way, float)
+    sl = np.concatenate([[0.0], np.cumsum(np.hypot(*np.diff(a, axis=0).T))])
+    q = np.linspace(0, sl[-1], n)
+    return np.stack([np.interp(q, sl, a[:, 0]), np.interp(q, sl, a[:, 1])], 1)
+
+
 # ----------------------------------------------------------------------------- side-view supertanker cutaway (loading)
 def side_hull(x0, x1, deck, keel):
     """side profile of a tanker hull, stern at x0 (left), raked bow at x1."""
@@ -1376,6 +1554,7 @@ class Cutaway(Kind):
         self.nt = max(int(p.get("tanks", 5)), 1)
         self.t0, self.dur = float(p.get("at", 0.1)), float(p.get("dur", self.d * 0.8))
         self.jetty, self.cap = bool(p.get("jetty", True)), str(p.get("cap", "") or "")
+        self.lng = str(p.get("ship", "vlcc")).lower() == "lng"     # LNG carrier: spherical Moss tanks, icy fill, frost
         self.wl = 640                                       # waterline (screen y)
         self.arm_on = self.t0 + 0.45
         self.fill0 = self.arm_on + 0.08
@@ -1388,7 +1567,7 @@ class Cutaway(Kind):
         im = backdrop().copy()
         ox = -70 * ease(t / self.d)                          # camera tracks along the hull
         fullk = prog(t, self.fill0, self.fill0 + self.ft * self.nt)
-        sink = 46 * fullk
+        sink = (30 if self.lng else 46) * fullk
         x0, x1 = 300 + ox, 1600 + ox
         deck, keel = 430 + sink, 700 + sink
         tx, ty = 690 + ox * 0.6, 190
@@ -1423,9 +1602,13 @@ class Cutaway(Kind):
         hl.paste(Image.new("RGBA", (W, H), (150, 44, 38, 255)), (0, 0), ImageChops.multiply(red, hm))
         hd.line(hull + hull[:1], fill=(16, 18, 22, 255), width=4)
         ix0, ix1, iy0, iy1 = x0 + 190, x1 - 170, deck + 22, keel - 26   # the cut-away: cargo tanks
-        hd.rectangle((ix0 - 8, iy0 - 8, ix1 + 8, iy1 + 8), fill=(12, 16, 22, 255), outline=GOLD + (255,), width=3)
         tw = (ix1 - ix0) / self.nt
-        for i in range(self.nt):
+        if self.lng:                                        # cut-away band only as deep as the spheres (no empty void below)
+            iy1 = deck + min(tw * 0.44, 112) * 1.4 + 18
+        hd.rectangle((ix0 - 8, iy0 - 8, ix1 + 8, iy1 + 8), fill=(12, 16, 22, 255), outline=GOLD + (255,), width=3)
+        if self.lng:
+            self.moss(hl, t, ix0, tw, deck)
+        for i in range(self.nt if not self.lng else 0):
             a, b = ix0 + i * tw + 5, ix0 + (i + 1) * tw - 5
             k = ease((t - self.fill0 - i * self.ft) / self.ft)
             hd.rectangle((a, iy0, b, iy1), fill=(18, 24, 32, 255), outline=(120, 96, 30, 255), width=2)
@@ -1448,9 +1631,16 @@ class Cutaway(Kind):
         for j in range(7):
             y = keel - 30 - j * 22
             hd.line((dm, y, dm + 16, y), fill=(235, 235, 235, 255), width=3)
-        hd.line((ix0, deck, ix1, deck), fill=GOLD + (255,), width=3)
+        if not self.lng:
+            hd.line((ix0, deck, ix1, deck), fill=GOLD + (255,), width=3)
         im.alpha_composite(hl)
         mx, my = (ix0 + ix1) / 2 + 60, deck - 6             # loading arm swings from the tower down onto the manifold
+        if self.lng:                                        # LNG manifold sits in the V between the 2nd and 3rd dome
+            r_ = min(tw * 0.44, 112)
+            mx, my = ix0 + tw * (self.nt // 2), deck + r_ * 0.4 - r_ * 0.95
+            md = ImageDraw.Draw(im)
+            md.rectangle((mx - 22, my, mx + 22, deck), fill=(226, 228, 232, 255), outline=(16, 18, 22, 255), width=3)
+            md.rectangle((mx - 30, my - 8, mx + 30, my + 4), fill=GOLD + (255,), outline=(16, 18, 22, 255), width=2)
         ak = out_back((t - self.t0) / max(self.arm_on - self.t0, 0.1))
         far = (tx - 40, ty - 300)                           # parked: pointing up beside the tower
         tip = (far[0] + (mx - far[0]) * ak, far[1] + (my - far[1]) * ak)
@@ -1460,12 +1650,25 @@ class Cutaway(Kind):
         ad.line([(tx, ty), elbow, tip], fill=GOLD + (255,), width=9, joint="curve")
         ad.ellipse((tx - 12, ty - 12, tx + 12, ty + 12), fill=(236, 236, 236, 255))
         ad.ellipse((elbow[0] - 9, elbow[1] - 9, elbow[0] + 9, elbow[1] + 9), fill=(236, 236, 236, 255))
-        if self.arm_on <= t and fullk < 1:                  # oil pulses through the arm while loading
+        pulse = (225, 248, 255, 255) if self.lng else (255, 230, 140, 255)
+        if self.arm_on <= t and fullk < 1:                  # cargo pulses through the arm while loading
             ph = (t * 2.4) % 1
             for q in (ph, (ph + 0.5) % 1):
                 a_, b_, u = ((tx, ty), elbow, q * 2) if q < 0.5 else (elbow, tip, (q - 0.5) * 2)
                 px, py = a_[0] + (b_[0] - a_[0]) * u, a_[1] + (b_[1] - a_[1]) * u
-                ad.ellipse((px - 7, py - 7, px + 7, py + 7), fill=(255, 230, 140, 255))
+                ad.ellipse((px - 7, py - 7, px + 7, py + 7), fill=pulse)
+        if self.lng and t >= self.arm_on:                   # frost on the arm + manifold: cold vapour + sparkles
+            fr = prog(t, self.arm_on, self.arm_on + 1.2)
+            soft_glow(im, tip, 46, 26, (220, 240, 255), int(110 * fr * (0.8 + 0.2 * math.sin(t * 7))), 12)
+            rng = np.random.default_rng(3)
+            for m in range(14):
+                u = rng.uniform(0, 1)
+                a_, b_, uu = ((tx, ty), elbow, u * 2) if u < 0.5 else (elbow, tip, (u - 0.5) * 2)
+                if u > fr:                                  # frost creeps from the tower down to the ship
+                    continue
+                px, py = a_[0] + (b_[0] - a_[0]) * uu + rng.uniform(-8, 8), a_[1] + (b_[1] - a_[1]) * uu + rng.uniform(-8, 8)
+                tw_ = 0.5 + 0.5 * math.sin(t * rng.uniform(6, 11) + m)
+                sparkle(ad, px, py, 4 + 6 * tw_, (235, 250, 255, int(120 + 135 * tw_)))
         wa = Image.new("RGBA", (W, H), (0, 0, 0, 0))        # water in front: translucent so the cut-away stays readable
         wd = ImageDraw.Draw(wa)
         xs_ = list(range(0, W + 20, 20))
@@ -1480,6 +1683,49 @@ class Cutaway(Kind):
                 pill(im, ((ix0 + ix1) / 2, keel + 110), self.cap, 30, anchor="m", alpha=ca)
         footer(im, self.src)
         return im
+
+
+def sparkle(d, x, y, r, col):
+    """4-point frost star."""
+    d.line((x - r, y, x + r, y), fill=col, width=2)
+    d.line((x, y - r, x, y + r), fill=col, width=2)
+    d.ellipse((x - 2, y - 2, x + 2, y + 2), fill=col)
+
+
+def _moss(self, hl, t, ix0, tw, deck):
+    """LNG carrier: spherical Moss tanks (domes above the deck, cut away), each fills with icy LNG in turn, frost on the rims."""
+    hd = ImageDraw.Draw(hl)
+    r = min(tw * 0.44, 112)
+    cy = deck + r * 0.40                                  # the domes stand well above the deck (Moss silhouette)
+    hd.line((ix0 - 8, deck, ix0 + tw * self.nt + 8, deck), fill=(16, 18, 22, 255), width=4)
+    for i in range(self.nt):
+        cx = ix0 + (i + 0.5) * tw
+        hd.ellipse((cx - r - 14, cy - r - 14, cx + r + 14, cy + r + 14), fill=(226, 228, 232, 255), outline=(16, 18, 22, 255), width=4)
+        hd.ellipse((cx - r - 3, cy - r - 3, cx + r + 3, cy + r + 3), fill=(40, 46, 56, 255))
+        hd.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(14, 20, 28, 255), outline=GOLD + (255,), width=3)
+        hd.rectangle((cx - 9, cy - r - 30, cx + 9, cy - r - 12), fill=(226, 228, 232, 255), outline=(16, 18, 22, 255), width=2)
+        k = ease((t - self.fill0 - i * self.ft) / self.ft)
+        if k > 0:
+            lay = Image.new("RGBA", hl.size, (0, 0, 0, 0))
+            ld = ImageDraw.Draw(lay)
+            top = cy + r - 2 * r * k
+            wob = 4 * math.sin(t * 9 + i) * (1 - k)
+            ld.polygon([(cx - r, cy + r), (cx + r, cy + r), (cx + r, top + wob), (cx - r, top - wob)], fill=(196, 232, 248, 255))
+            ld.line((cx - r, top - wob, cx + r, top + wob), fill=(245, 253, 255, 255), width=3)
+            m = Image.new("L", hl.size, 0)
+            ImageDraw.Draw(m).ellipse((cx - r + 3, cy - r + 3, cx + r - 3, cy + r - 3), fill=255)
+            hl.paste(lay, (0, 0), ImageChops.multiply(lay.getchannel("A"), m))
+            hd = ImageDraw.Draw(hl)
+            hd.arc((cx - r * 0.72, cy - r * 0.72, cx + r * 0.72, cy + r * 0.72), 200, 250, fill=(255, 255, 255, 160), width=4)
+            rng = np.random.default_rng(11 + i)
+            for a in rng.uniform(math.pi * 1.05, math.pi * 1.95, 5):   # frost glints on the upper rim of a cold tank
+                if k < 0.35:
+                    break
+                tw_ = 0.5 + 0.5 * math.sin(t * 8 + a * 5)
+                sparkle(hd, cx + math.cos(a) * (r + 6), cy + math.sin(a) * (r + 6), 3 + 6 * tw_, (235, 250, 255, int(110 + 145 * tw_)))
+
+
+Cutaway.moss = _moss
 
 
 # ----------------------------------------------------------------------------- lineup: supertankers bow-to-stern across the strait

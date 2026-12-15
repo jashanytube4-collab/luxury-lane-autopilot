@@ -249,3 +249,28 @@ def test_batch7_globe_zoom_arcs_lanes_pins():
     assert np.array_equal(a(far), a(base))                       # pin behind the globe = not drawn
     assert np.abs(a(near) - a(maps.Scene({"globe": {"lat": 20, "from_lon": -79, "to_lon": -79, "at": 0, "dur": 1}},
                                          PROF, 1.0, None, 0))).sum() > 0
+
+
+def test_batch7b_cutaway_lng_and_room_queue_bypass():
+    """v4 full 9b/10a: LNG carrier fills icy (not gold) Moss spheres; room queue = 6 tankers fully drawn on frame one, 2 bypass pipes thud."""
+    lng = maps.Scene({"cutaway": {"ship": "lng", "tanks": 4, "at": 0.1, "dur": 2.6, "jetty": True, "cap": ""}}, PROF, 3.3, None, 0)
+    a = np.asarray(lng.frame(3.2).convert("RGB"), np.int16)
+    icy = (a[..., 2] > 230) & (a[..., 1] > 215) & (a[..., 0] > 170) & (a[..., 0] < 215)
+    gold = (a[..., 0] > 200) & (a[..., 1] > 150) & (a[..., 1] < 190) & (a[..., 2] < 60)
+    assert icy.sum() > 60000 and gold.sum() < 30000                  # four full icy spheres, no gold oil
+    try:
+        maps.data()
+    except Exception as e:  # noqa: BLE001
+        pytest.skip(f"Natural Earth not cached: {e}")
+    spec = {"at": 0.0, "door_at": 0.0, "tankers": 6, "queue": True, "bypass_at": 2.4, "bypass": 2, "floor": "gulf"}
+    S = maps.Scene({"room": spec}, PROF, 3.7, None, 0)
+    assert len(S.ff.pipes) == 2 and S.ff.pipes[0]["west"] and not S.ff.pipes[1]["west"]
+    thuds = sorted(t for t, k in S.events if k == "m_thud")
+    assert len(thuds) == 2 and 2.4 < thuds[0] < 3.0 < thuds[1] < 3.7     # one thud per wall punch, none for the open door
+    assert S.ff.creep(0.0) == 0 and all(S.ff.creep(t + 0.05) > S.ff.creep(t) for t in np.arange(0, 3.7, 0.05))
+    f0 = np.asarray(S.frame(0.0).convert("RGB"), np.int16)
+    f2 = np.asarray(S.frame(2.3).convert("RGB"), np.int16)
+    f3 = np.asarray(S.frame(3.6).convert("RGB"), np.int16)
+    g = lambda x: ((x[..., 0] > 190) & (x[..., 1] > 140) & (x[..., 2] < 90)).sum()
+    assert g(f0) > 0.8 * g(f2)                                       # room already drawn on frame one ('back in the room')
+    assert g(f3) > g(f2) + 2000                                      # gold pipes added

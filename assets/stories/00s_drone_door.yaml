@@ -1,0 +1,501 @@
+# Story 19 'drones at the door' (story builder 2026-12-14): Sheikh Hamdan placed the first order of Dubai's drone delivery
+# Built by work/s19/build.py - edit there, not here.
+id: drone_door
+title: Americans Are Protesting Amazon's Drones. Fazza Ordered Dubai's First One Himself
+thumbnail:
+  text: FOOD FROM THE SKY
+  tag: FAZZA ORDERED FIRST
+  scene: clip:dd-dm-15@0.8
+  scene_crop:
+  - 0.1
+  - 0.0
+  - 0.95
+  - 1.0
+mood: epic
+commons: false
+footage: .
+ready: true
+stock_min: 0.15
+stock_min_reason: 'owner rule 53(d): mostly real footage, Storyblocks only at relevant places, never two stock clips back to back, a Hamdan close between the America stock shots where the line allows. The
+  non-Hamdan subjects are REAL films: Keeta Drone (Dubai flights, lockers, control room, the villa drone at Dubai Future Week), the Fakeeh hospital medicine flight. Stock (15%+, the floor) = the America
+  lines (no official footage exists) and a few Dubai villa / heat / app / city shots.'
+description: 'Sheikh Hamdan (Fazza), Crown Prince of Dubai, placed the very first order of Dubai''s drone delivery system himself, at Dubai Silicon Oasis, with Keeta Drone from China''s Meituan. Long before
+  that he handed out the Drones for Good prizes, and launched the programme that wrote the zones and laws first. In America, Amazon''s drones hit a crane in Arizona and neighbours in Nampa, Idaho are protesting.
+  Dubai''s drones paused too, then came back with every route mapped. Next: villa doorsteps, with no start date announced yet. Facts from the Dubai Media Office, Dubai Future Foundation, The National, Gulf
+  News, Gulf Business, TradeArabia, DroneXL, East Idaho News and NBC News. Built from official videos of the Dubai Media Office and Keeta Drone, with news footage from Bloomberg Television, The National
+  and Gulf News, and Amazon''s own Prime Air films (credited below). Stock footage of American suburbs, Dubai villas and city scenes is for illustration only.'
+tags:
+- Sheikh Hamdan
+- Fazza
+- Crown Prince of Dubai
+- Prince Hamdan
+- drone delivery
+- Dubai drone delivery
+- Keeta Drone
+- Meituan
+- Amazon drone
+- Prime Air
+- Dubai Silicon Oasis
+- Dubai Future Week
+- Dubai
+sections:
+- beats:
+  - say: The Crown Prince of Dubai walks up to a white screen, and places an order. It will not come by car. It will come through the sky. In America, people protested outside a drone base. In Dubai, the
+      drones went quiet for a while. So why is Dubai getting ready to fly them to front doors? The answer is one rule Dubai wrote first. Stay with me, it comes at the end.
+    show:
+    - clip:dd-dm-5
+    - clip:dd-dl-2
+    - clip:dd-dl-3
+    - clip:dd-dm-20
+    - clip:dd-dl-16
+    - clip:dd-dm-15
+    - clip:dd-dm-16
+    - clip:dd-dl-21
+    - clip:dd-dl-18
+    - clip:dd-dl-11
+    - clip:dd-dm-7
+    - clip:dd-dl-14
+    - clip:dd-dl-12
+    - clip:dd-dm-13
+    - clip:dd-dl-h1
+    sfx: impact
+  - say: He is Sheikh Hamdan. Most people know him as Fazza.
+    show:
+    - clip:dd-ag-14
+    - clip:dd-ag-22
+    sfx: whoosh
+  - say: He is the heir to Dubai and the country's minister of defence.
+    show:
+    - clip:dd-nd-1
+    - clip:dd-ag-3
+    fx: flash
+  - say: He also chairs the Dubai Future Foundation.
+    show:
+    - clip:dd-fw-5
+    - clip:dd-fw-4
+  - say: Its job is simple to say and hard to do. Test tomorrow's ideas on today's streets.
+    show:
+    - clip:dd-fw-2
+    - clip:dd-fw-14
+    - sb-351922038
+  - say: And for a long time, one of those ideas has been flying machines.
+    show:
+    - clip:dd-tx-47
+    - clip:dd-tx-35
+    sfx: whoosh
+  - say: Before any shop in Dubai sent food by drone, he was handing out giant cheques for them.
+    show:
+    - clip:dd-ag-36
+    - clip:dd-ag-33
+  - say: The contest was called Drones for Good, with a twin prize for robots. More than a thousand entries came in, from one hundred and sixty five countries.
+    show:
+    - clip:dd-ag-1
+    - clip:dd-ag-25
+    - clip:dd-ag-2
+    - clip:dd-ag-8
+    - clip:dd-ag-28
+  - say: One winner was a device so light that a drone can carry it into a disaster zone.
+    show:
+    - clip:dd-ag-40
+    - sb-354226317
+    sfx: impact
+    fx: flash
+  - say: Once there, it builds a phone network for people who have lost every signal.
+    show:
+    - clip:dd-ag-6
+    - clip:dd-ag-41
+    - clip:dd-ag-42
+  - say: It came from Nokia. The prize was officially one million dollars.
+    show:
+    - clip:dd-ag-43
+    - clip:dd-ag-35
+  - say: Another winner from the UAE built a ring that a drone can fly out to a person who is drowning.
+    show:
+    - clip:dd-ag-31
+    - clip:dd-ag-32
+    - clip:dd-ag-30
+    sfx: whoosh
+  - say: A third team made robotic hands for people who lost theirs, for less than three thousand pounds.
+    show:
+    - clip:dd-ag-37
+    - clip:dd-ag-39
+    - clip:dd-ag-11
+  - say: Sheikh Hamdan listened to each team, his hand on his chin.
+    show:
+    - clip:dd-ag-48
+    - clip:dd-ag-50
+  - say: Notice what that contest asked. Not can a drone bring you a burger. Can a drone save a life?
+    show:
+    - clip:dd-ag-26
+    - clip:dd-ag-24
+    - clip:dd-ag-29
+    - clip:dd-ag-27
+    sfx: impact
+    fx: flash
+  - say: Later, he launched a programme with a very boring name. The Dubai Programme to Enable Drone Transportation.
+    show:
+    - clip:dd-tx-17
+    - clip:dd-tx-22
+    - clip:dd-dl-10
+  - say: But the idea behind it was not boring at all.
+    show:
+    - clip:dd-tx-44
+    - clip:dd-tx-15
+  - say: First, mark out zones where test drones can fly. Then write the laws they must follow.
+    show:
+    - sb-354790744
+    - clip:dd-tx-33
+    - clip:dd-tx-31
+    sfx: whoosh
+  - say: Hospitals, shops, airlines and the transport authority all signed up.
+    show:
+    - clip:dd-fw-13
+    - clip:dd-ag-45
+    - clip:dd-tx-59
+  - say: Remember that order. Zones and laws first, drones second. Everything else in this story hangs on it.
+    show:
+    - clip:dd-ag-10
+    - clip:dd-tx-46
+    - clip:dd-ag-15
+  - say: One of the first real tests was not food. It was medicine.
+    show:
+    - clip:dd-kd-3
+    - clip:dd-fk-3
+    sfx: impact
+    fx: flash
+  - say: A hospital in the same district flew medicine to patients' homes in a gated villa community nearby.
+    show:
+    - clip:dd-fk-h2
+    - sb-354777071
+    - clip:dd-fk-4
+  - say: The drone set down on the paving outside a front door, and a woman stepped out to collect her medicine.
+    show:
+    - clip:dd-fk-h1
+    - clip:dd-fk-1
+    - clip:dd-fk-2
+  - say: It was called the first drone delivery of medicine in the Middle East.
+    show:
+    - clip:dd-kd-1
+    - clip:dd-tn-1
+    sfx: whoosh
+  - say: Then came the day Sheikh Hamdan arrived at Dubai Silicon Oasis, a tech district on the edge of the desert.
+    show:
+    - clip:dd-dm-4
+    - clip:dd-dm-2
+    - sb-351922195
+  - say: With him were the head of Dubai's aviation authority, a minister, and the head of the transport authority.
+    show:
+    - clip:dd-dl-7
+    - clip:dd-dl-9
+    - clip:dd-dl-20
+  - say: Waiting for them was a Chinese company called Keeta Drone, the flying arm of the food app giant Meituan.
+    show:
+    - clip:dd-dl-15
+    - clip:dd-kc-2
+    - clip:dd-kf-1
+    - clip:dd-kc-6
+    sfx: impact
+    fx: flash
+  - say: Back home in China, its drones had already made more than four hundred thousand deliveries.
+    show:
+    - clip:dd-bb-1
+    - clip:dd-bb-3
+    - clip:dd-ky-1
+  - say: Dubai was its first stop outside greater China.
+    show:
+    - clip:dd-dm-1
+    - clip:dd-ky-h10
+  - say: Sheikh Hamdan stood at the screen and placed the very first order himself.
+    show:
+    - clip:dd-dm-10
+    - clip:dd-dm-h1
+    - clip:dd-dl-13
+    sfx: whoosh
+  - say: Then a yellow drone came in low over the villas.
+    show:
+    - clip:dd-dl-19
+    - clip:dd-dm-11
+  - say: It dropped into a tall locker at a university campus, one of the landing points.
+    show:
+    - clip:dd-dm-17
+    - clip:dd-kc-8
+    - clip:dd-kc-14
+  - say: Today, he said, we have reached a significant milestone, with operational readiness to start drone deliveries.
+    show:
+    - clip:dd-dm-19
+    - clip:dd-dm-18
+    - clip:dd-kc-13
+    - clip:dd-kc-15
+  - say: Dubai's aviation authority even gave a goal. Drone delivery for about a third of the city.
+    show:
+    - sb-349101840
+    - clip:dd-kc-16
+    sfx: whoosh
+    fx: flash
+  - say: For you, it works like this. You open the app and choose your food.
+    show:
+    - sb-10070398
+    - clip:dd-ko-7
+  - say: The app gives you a code and a time.
+    show:
+    - clip:dd-kc-10
+    - clip:dd-kc-12
+  - say: A drone lifts off, flies over the houses, and drops your bag into a locker.
+    show:
+    - clip:dd-ko-2
+    - clip:dd-ko-9
+    - clip:dd-ky-h9
+  - say: You type the code, the door opens, and your coffee is waiting inside.
+    show:
+    - clip:dd-ky-h7
+    - clip:dd-ko-10
+    - clip:dd-ko-8
+    sfx: whoosh
+  - say: That first drone had six rotors. It could lift a little over two kilos, and fly about three kilometres.
+    show:
+    - clip:dd-ko-11
+    - clip:dd-ko-12
+    - clip:dd-ko-4
+    - clip:dd-ko-3
+  - say: So what happened in the country that dreamed of this first?
+    show:
+    - sb-348622748
+    - clip:dd-az-2
+    fx: flash
+  - say: Amazon's boss revealed his plan for delivery drones on American television, long before Dubai's first order.
+    show:
+    - clip:dd-ax-1
+    - sb-347305678
+    - clip:dd-az-4
+    sfx: impact
+  - say: Since then, Amazon's drones have had a rough ride.
+    show:
+    - sb-348893388
+    - clip:dd-ax-6
+  - say: In Arizona, two of them flew into the arm of a construction crane.
+    show:
+    - sb-355293419
+    - clip:dd-ax-5
+  - say: Federal investigators were called in, and deliveries there stopped for a short time.
+    show:
+    - sb-352361330
+    - clip:dd-ax-9
+    sfx: whoosh
+  - say: And now, in a small city in Idaho called Nampa, the neighbours are angry.
+    show:
+    - sb-2314985
+    - clip:dd-au-6
+    - clip:dd-au-11
+  - say: Amazon's own flight data showed some homes averaging more than sixty drones a day passing close by.
+    show:
+    - sb-348588905
+    - clip:dd-az-3
+    - clip:dd-ax-16
+  - say: One neighbour filmed sixteen drones in fifteen minutes.
+    show:
+    - sb-10615328
+    - clip:dd-az-1
+    sfx: impact
+    fx: flash
+  - say: No one asked us, one resident said.
+    show:
+    - sb-7576133
+  - say: Another said, I can hear it in my house with the windows closed.
+    show:
+    - clip:dd-au-8
+    - sb-348713118
+  - say: More than forty people stood outside the drone base in protest. About two thousand signed a petition.
+    show:
+    - clip:dd-ax-14
+    - sb-351926043
+    - clip:dd-ax-4
+    - sb-352277919
+  - say: Amazon says the sound is minimal and short lived. It has raised its drones higher and spread out the routes.
+    show:
+    - clip:dd-ax-18
+    - clip:dd-au-5
+    - clip:dd-ax-7
+    sfx: impact
+  - say: Hold on to one detail from Nampa's city hall, because the answer hides inside it.
+    show:
+    - sb-4929896
+    - clip:dd-ax-22
+    - clip:dd-ax-12
+  - say: The city's permit for the drone base set no limit on noise. No limit on height. No limit on hours. And no limit on the number of flights.
+    show:
+    - clip:dd-ax-10
+    - clip:dd-ax-2
+    - clip:dd-ax-19
+    - clip:dd-au-13
+    - clip:dd-ax-17
+    fx: flash
+  - say: Dubai has had its own bumps. And this is the part the launch videos never show.
+    show:
+    - clip:dd-kc-3
+    - clip:dd-kc-4
+    - clip:dd-kc-5
+    sfx: whoosh
+  - say: For a while, the yellow drones over Silicon Oasis stopped flying.
+    show:
+    - clip:dd-dl-17
+    - clip:dd-kc-7
+  - say: The company has not said much about why.
+    show:
+    - clip:dd-kf-9
+    - clip:dd-kf-10
+  - say: But when they came back, they came back under stricter rules.
+    show:
+    - clip:dd-kg-1
+    - clip:dd-kg-3
+  - say: Dubai's aviation authority told the company to map out every single route in the sky.
+    show:
+    - sb-352367188
+    - clip:dd-kg-2
+    - clip:dd-dm-12
+    sfx: whoosh
+  - say: Each path had to be approved, away from restricted airspace, away from emergency routes, and away from other low-flying traffic.
+    show:
+    - sb-349353691
+    - clip:dd-tx-45
+    - clip:dd-tx-43
+    fx: flash
+  - say: Only then did the drones take off again, from a mall to lockers on the campus and at an office building.
+    show:
+    - clip:dd-kc-9
+    - clip:dd-ky-h3
+    - clip:dd-ky-h4
+    sfx: whoosh
+  - say: In some streets, a rider now carries the last stretch straight to the home.
+    show:
+    - sb-354992295
+    - clip:dd-ky-h8
+  - say: Back in China, the company says its drones have now made more than eight hundred and eighty thousand deliveries.
+    show:
+    - clip:dd-bb-4
+    - clip:dd-bb-2
+    - clip:dd-ky-2
+  - say: And it flies in six cities now. Five in China, and one in the desert. Dubai.
+    show:
+    - clip:dd-kg-7
+    - sb-11019920
+    sfx: impact
+  - say: Recently, Sheikh Hamdan opened Dubai Future Week, a festival of ideas for the human of the future.
+    show:
+    - clip:dd-fw-7
+    - clip:dd-fw-9
+    - clip:dd-fw-15
+    fx: flash
+  - say: He moved from stand to stand, stopping to talk with inventors and young graduates.
+    show:
+    - clip:dd-fw-10
+    - clip:dd-fw-11
+    - clip:dd-fw-8
+  - say: Outside, next to the Museum of the Future, a crowd looked up.
+    show:
+    - clip:dd-kf-15
+    - clip:dd-kf-4
+    sfx: whoosh
+  - say: A drone had just flown in with a package, from a villa community across the city.
+    show:
+    - clip:dd-kf-6
+    - clip:dd-kf-12
+    - clip:dd-kf-13
+  - say: This is the new plan. No locker. No kiosk. The drone comes to your house.
+    show:
+    - clip:dd-kf-14
+    - sb-354776202
+    - clip:dd-ky-h2
+  - say: It hovers about fifteen metres above your home, and lowers your order on a cable.
+    show:
+    - clip:dd-kf-8
+    - sb-1920411
+    sfx: impact
+  - say: It carries up to four and a half kilos, about the weight of a family dinner.
+    show:
+    - clip:dd-au-12
+    - sb-10949243
+    fx: flash
+  - say: That is about twice what the first drone could lift. And it flies almost seven times as far.
+    show:
+    - clip:dd-kg-h1
+    - clip:dd-kg-6
+    - clip:dd-kg-5
+    - clip:dd-kg-4
+  - say: It can fly twenty kilometres in one direction, and it can fly at night.
+    show:
+    - clip:dd-ky-h5
+    - clip:dd-ky-3
+    - clip:dd-ky-4
+    sfx: whoosh
+  - say: It has eight propellers, so it keeps flying if one fails, and a parachute if things go really wrong.
+    show:
+    - clip:dd-kg-9
+    - clip:dd-kg-10
+    - clip:dd-kg-8
+  - say: The first villas are planned in Nad Al Sheba and Sobha Hartland. But no start date has been announced yet.
+    show:
+    - sb-354791617
+    - clip:dd-kf-2
+    - clip:dd-tx-58
+  - say: And what about the delivery riders? We are not going to fully replace the human delivery, Keeta's manager said.
+    show:
+    - sb-354859839
+    - clip:dd-ky-h1
+    sfx: impact
+  - say: He sees drones helping in summer, when riders work in extreme heat.
+    show:
+    - sb-354569216
+    - clip:dd-dm-3
+    fx: flash
+  - say: So here is the answer I promised you.
+    show:
+    - clip:dd-tx-48
+  - say: In Nampa, the drones came first. Many neighbours say nobody warned them before the drones were over their roofs.
+    show:
+    - clip:dd-au-9
+    - sb-359452902
+    - clip:dd-au-7
+  - say: In Dubai, the order was the other way round.
+    show:
+    - clip:dd-tx-53
+    - clip:dd-tx-12
+    sfx: impact
+  - say: First the zones. Then the laws. And after the pause, every route in the sky drawn and approved before a single flight.
+    show:
+    - clip:dd-tx-55
+    - clip:dd-tx-52
+    - clip:dd-tx-51
+    - clip:dd-tx-27
+  - say: That is the rule. Draw the sky before you fill it.
+    show:
+    - clip:dd-tx-10
+    - clip:dd-tx-11
+  - say: To be fair, Dubai's real test has not happened yet.
+    show:
+    - clip:dd-tx-19
+    - clip:dd-tx-54
+    sfx: whoosh
+  - say: When the drones start hovering over family homes, people will judge them by one thing. How loud they are.
+    show:
+    - sb-348633073
+    - clip:dd-tx-16
+    fx: flash
+  - say: Sheikh Hamdan did not call that first order a finish line. He called it readiness.
+    show:
+    - clip:dd-tx-60
+    - clip:dd-ag-49
+    - clip:dd-ag-51
+  - say: And the next time a yellow drone comes over a Dubai villa, it might be carrying your dinner.
+    show:
+    - clip:dd-tx-2
+    - sb-354775973
+    - clip:dd-dm-14
+    sfx: impact
+- beats:
+  - say: Would you let a drone drop your dinner at your door? Yes or no, write it below, and subscribe so you see the first villa delivery when it lands.
+    show:
+    - clip:dd-ah-1
+    - clip:dd-ah-h1
+    - clip:dd-ah-5
+    - clip:dd-ah-h2
+    - clip:dd-ah-6

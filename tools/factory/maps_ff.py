@@ -694,6 +694,7 @@ class Fleet(Kind):
 
     def frame(self, t):
         im = backdrop().copy()
+        im.alpha_composite(stage_pool(W / 2, H * 0.42, 1250, 620, 150))       # stage light (graded YAVG >= 22, full v4 m018_5)
         from .maps import data
         off = self.drift(t)
         drift = int(off % W)                                 # camera tracks the fleet: the sea slides left

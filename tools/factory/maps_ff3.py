@@ -433,6 +433,7 @@ class Funnel(Kind):
     def frame(self, t):
         im = backdrop().copy()
         nx, ny = self.neck
+        im.alpha_composite(stage_pool(nx, ny, 1100, 760, 160))             # stage light (graded YAVG >= 22, full v4 m019_1)
         jk = prog(t, self.jam, self.jam + 0.22)
         shake = 7 * math.sin(t * 47) * min(max(t - self.jam - 0.2, 0) * 3, 1) * math.exp(-max(t - self.jam - 0.2, 0) * 0.6)
         glass = _layer()                                                    # hourglass glass + gold frame

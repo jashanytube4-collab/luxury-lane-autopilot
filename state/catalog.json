@@ -13840,8 +13840,9 @@
   "video_len": 137
  },
  "hamdan bin mohammed visits stands of government entities at gitex2019": {
-  "last_short": "2026-12-17",
+  "last_short": "2026-12-18",
   "long": "2026-10-31",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 39,
   "recut": true,
@@ -13914,7 +13915,7 @@
    ]
   ],
   "remix_reset": "2026-11-24",
-  "shorts_made": 1,
+  "shorts_made": 2,
   "shot_ranges": [
    [
     17.271,
@@ -13935,6 +13936,30 @@
    [
     204.054,
     207.377
+   ],
+   [
+    25.220000000000002,
+    27.389999999999997
+   ],
+   [
+    50.699999999999996,
+    52.75000000000001
+   ],
+   [
+    135.94,
+    138.02999999999997
+   ],
+   [
+    154.74,
+    157.19
+   ],
+   [
+    185.3,
+    188.39
+   ],
+   [
+    210.38,
+    212.23
    ]
   ],
   "video_len": 257

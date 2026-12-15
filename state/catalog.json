@@ -13391,7 +13391,7 @@
   "video_len": 260
  },
  "hamdan bin mohammed visits dubai international boat show": {
-  "last_short": "2026-11-25",
+  "last_short": "2026-12-19",
   "long": "2026-10-14",
   "montage_exhausted": true,
   "montage_used": 25,
@@ -13445,8 +13445,33 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    9.997,
+    12.808
+   ],
+   [
+    16.334,
+    18.184
+   ],
+   [
+    43.696,
+    49.548
+   ],
+   [
+    79.888,
+    81.986
+   ],
+   [
+    225.562,
+    228.659
+   ],
+   [
+    252.372,
+    254.592
+   ]
+  ],
   "video_len": 263
  },
  "hamdan bin mohammed visits dubai sports council": {

@@ -17155,10 +17155,11 @@
   "video_len": 51
  },
  "international space station mission carrying first emirati astronaut launched successfully": {
-  "last_short": "2026-12-19",
+  "last_short": "2026-12-20",
   "long": "2026-10-22",
   "montage_exhausted": true,
   "montage_used": 18,
+  "photo_short": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -17201,7 +17202,7 @@
    ]
   ],
   "remix_reset": "2026-11-24",
-  "shorts_made": 2,
+  "shorts_made": 3,
   "shot_ranges": [
    [
     0.906,
@@ -17236,6 +17237,7 @@
     195.79
    ]
   ],
+  "video_exhausted": true,
   "video_len": 233
  },
  "khaled bin mohamed bin zayed and hamdan bin mohammed bin rashid witness announcement of high speed train project linking abu dhabi dubai": {

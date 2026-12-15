@@ -4,6 +4,10 @@ noise, land (44,46,48), gold borders, cyan/teal/red accents, Montserrat labels).
 opening) and returns SFX events through the Scene (m_ping / m_thud / m_pan / m_draw).
 
   globe: {lat, from_lon, to_lon, at, dur, zoom_end, pulse:{lat, lon, at, n}}  orthographic globe spins from_lon -> to_lon, then pushes in
+         + zoom_from (radius eases zoom_from -> zoom_end over the whole shot), arcs [{lat, lon, at}] (gold great circles leap from
+         the pulse spot with a head glow, lifted off the surface, m_ping on landing, oil dots travel along), lanes: true (world sea
+         lanes glow cyan with flowing traffic dots, the Gulf/Hormuz run gold + brightest), pins [{name, lat, lon, at}] (cyan pin
+         + name pill pop, fade with the limb so only the visible side shows).
   share: {icon: barrel, n, hi, at, build, hi_at}   n big barrels slide in one by one on a dark floor; at hi_at the last `hi` glow gold,
          the rest dim to grey (world outline faint behind). No text.
   fleet: {ships, at, dur, gate, bar}   top-down night sea tracking a fleet: `ships` supertankers in two columns cross a glowing gate,
@@ -129,6 +133,63 @@ class Kind:
             self.S.events.append((float(t), k))
 
 
+# ----------------------------------------------------------------------------- globe helpers (arcs / lanes)
+HORMUZ = (26.57, 56.25)
+ARC_GROW = 0.55
+
+
+def _lin(t, a, dur):
+    return min(max((t - a) / max(dur, 1e-6), 0.0), 1.0)
+
+
+def _vec(lat, lon):
+    la, lo = math.radians(lat), math.radians(lon)
+    return np.array([math.cos(la) * math.cos(lo), math.cos(la) * math.sin(lo), math.sin(la)])
+
+
+def gc_pts(a, b, n):
+    """n (lat, lon) points on the great circle a -> b (slerp) + the central angle."""
+    va, vb = _vec(*a), _vec(*b)
+    ang = math.acos(max(-1.0, min(1.0, float(va @ vb))))
+    s = np.linspace(0, 1, n)[:, None]
+    if ang < 1e-6:
+        v = np.repeat(va[None], n, 0)
+    else:
+        v = (np.sin((1 - s) * ang) * va + np.sin(s * ang) * vb) / math.sin(ang)
+    lat = np.degrees(np.arcsin(np.clip(v[:, 2], -1, 1)))
+    lon = np.degrees(np.arctan2(v[:, 1], v[:, 0]))
+    return np.stack([lat, lon], 1), ang
+
+
+def dense(wp, step=2.0):
+    """densify a waypoint list along great circles (~step deg apart)."""
+    out = []
+    for a, b in zip(wp[:-1], wp[1:]):
+        _, ang = gc_pts(a, b, 2)
+        n = max(2, int(math.degrees(ang) / step) + 1)
+        pts, _ = gc_pts(a, b, n)
+        out.extend(pts[:-1].tolist())
+    out.append(list(wp[-1]))
+    return np.array(out)
+
+
+# main world sea lanes (lat, lon waypoints through open water); hot = the Gulf / Hormuz run, drawn brightest
+WORLD_LANES = [
+    ([(29.4, 48.6), (27.6, 50.6), (26.4, 53.5), (26.3, 55.2), (26.57, 56.25), (25.6, 57.4), (23.6, 59.6), (21.5, 62.0)], True),
+    ([(21.5, 62.0), (14.5, 53.0), (12.4, 45.5), (12.6, 43.4), (15.0, 41.8), (20.0, 38.4), (27.0, 34.4), (29.9, 32.6), (31.6, 32.3),
+      (33.4, 27.0), (36.0, 16.0), (37.3, 10.5), (37.2, 2.0), (35.95, -5.6), (37.0, -10.5), (44.0, -10.5), (48.6, -6.0),
+      (50.2, -1.0), (51.6, 2.6), (53.8, 4.8)], False),
+    ([(21.5, 62.0), (16.0, 68.0), (9.0, 75.2), (5.6, 80.6), (5.8, 88.0), (6.2, 95.2), (3.6, 99.6), (1.3, 103.8), (4.5, 107.5),
+      (11.5, 111.0), (19.0, 114.8), (25.0, 120.5), (30.5, 123.5), (33.6, 128.5), (34.2, 134.0), (34.8, 139.8)], False),
+    ([(23.6, 59.6), (12.0, 56.0), (-5.0, 52.0), (-20.0, 51.0), (-31.0, 33.0), (-35.6, 20.0), (-33.5, 15.5), (-22.0, 7.0),
+      (-5.0, -8.0), (14.0, -21.0), (30.0, -16.5), (37.0, -10.5)], False),
+    ([(48.6, -6.0), (46.5, -25.0), (43.0, -50.0), (40.3, -71.5)], False),
+    ([(36.0, -6.5), (31.0, -40.0), (22.0, -64.0), (17.0, -73.5), (9.4, -79.9)], False),
+    ([(8.8, -79.5), (8.0, -88.0), (15.0, -100.0), (23.0, -110.0), (33.5, -118.5)], False),
+    ([(34.8, 139.8), (40.0, 158.0), (46.0, 180.0), (47.5, -160.0), (44.0, -138.0), (35.0, -122.0)], False),
+]
+
+
 # ----------------------------------------------------------------------------- globe
 class Globe(Kind):
     def __init__(self, scene, spec):
@@ -140,23 +201,167 @@ class Globe(Kind):
         self.zoom_end = float(p.get("zoom_end", 1.8))
         self.pl = p.get("pulse") or {}
         self.R0 = 400
+        self.zoom_from = p.get("zoom_from")
         self.ev(self.t0 + 0.05, "m_pan")
         if self.pl:
             self.ev(float(self.pl.get("at", 1.5)), "m_ping")
         self.stars = np.random.default_rng(7).random((140, 3))
+        o = (float(self.pl.get("lat", HORMUZ[0])), float(self.pl.get("lon", HORMUZ[1]))) if self.pl else HORMUZ
+        self.arcs = []                                      # globe_arcs: lifted great circles leaping from the origin
+        for a in p.get("arcs") or []:
+            pts, ang = gc_pts(o, (float(a["lat"]), float(a["lon"])), 90)
+            at = float(a.get("at", 0.5))
+            self.arcs.append({"pts": pts, "at": at, "h": 0.12 + 0.2 * ang / math.pi})
+            self.ev(at + ARC_GROW, "m_ping")
+        if self.arcs:
+            self.ev(self.arcs[0]["at"], "m_draw")
+        self.lanes = []                                     # globe_lanes: world shipping lanes (densified great circles)
+        if p.get("lanes"):
+            for wp, hot in WORLD_LANES:
+                self.lanes.append((dense(wp), hot))
+            self.lane_at = float(p.get("lanes_at", 0.15)) if not isinstance(p.get("lanes"), dict) else float(p["lanes"].get("at", 0.15))
+            self.ev(self.lane_at, "m_draw")
+        self.pins = [dict(q) for q in p.get("pins") or []]  # globe_pins: pop only while on the visible side
+        for q in self.pins:
+            self.ev(float(q.get("at", 0.5)), "m_ping")
 
-    def proj(self, lon, lat, lon0, R, cx, cy):
+    def proj(self, lon, lat, lon0, R, cx, cy, alt=None):
         lam, phi = np.radians(lon - lon0), np.radians(lat)
         cs = math.sin(self.lat0) * np.sin(phi) + math.cos(self.lat0) * np.cos(phi) * np.cos(lam)
-        x = R * np.cos(phi) * np.sin(lam)
-        y = R * (math.cos(self.lat0) * np.sin(phi) - math.sin(self.lat0) * np.cos(phi) * np.cos(lam))
+        Rr = R if alt is None else R * (1 + alt)
+        x = Rr * np.cos(phi) * np.sin(lam)
+        y = Rr * (math.cos(self.lat0) * np.sin(phi) - math.sin(self.lat0) * np.cos(phi) * np.cos(lam))
         return x + cx, cy - y, cs
+
+    def radius(self, t):
+        if self.zoom_from is not None:                      # pull / push over the whole shot
+            k = ease((t - self.t0) / max(self.d - self.t0, 0.1))
+            return self.R0 * (float(self.zoom_from) + (self.zoom_end - float(self.zoom_from)) * k), 0.0
+        zk = ease((t - (self.t0 + self.dur * 0.55)) / max(self.d - (self.t0 + self.dur * 0.55), 0.1))
+        return self.R0 * (1 + (self.zoom_end - 1) * zk), zk
+
+    def _segments(self, pts_ll, lon0, R, cx, cy, alt=None):
+        """visible screen runs of a (lat, lon) polyline; a lifted point behind the globe still shows outside the disc."""
+        x, y, cs = self.proj(pts_ll[:, 1], pts_ll[:, 0], lon0, R, cx, cy, alt)
+        vis = cs > 0
+        if alt is not None:
+            vis = vis | (np.hypot(x - cx, y - cy) > R + 1)
+        runs, cur = [], []
+        for a, b, v in zip(x.tolist(), y.tolist(), vis):
+            if v:
+                cur.append((a, b))
+            elif cur:
+                runs.append(cur)
+                cur = []
+        if cur:
+            runs.append(cur)
+        return runs, x, y, cs, vis
+
+    def draw_lanes(self, im, t, lon0, R, cx, cy):
+        k = _lin(t, self.lane_at, 1.1)
+        if k <= 0:
+            return
+        glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        sharp = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        gd, sd = ImageDraw.Draw(glow), ImageDraw.Draw(sharp)
+        for pts, hot in self.lanes:
+            n = max(2, int(len(pts) * ease(k)))
+            runs, x, y, cs, vis = self._segments(pts[:n], lon0, R, cx, cy)
+            col = GOLD if hot else CYAN
+            for r in runs:
+                if len(r) > 1:
+                    gd.line(r, fill=col + (190 if hot else 150,), width=12 if hot else 8)
+                    sd.line(r, fill=col + (255 if hot else 225,), width=5 if hot else 3)
+            m = len(pts)                                    # traffic: bright dots flowing along every lane
+            sp = 0.07 if hot else 0.045
+            for j in range(6 if hot else 3):
+                f = (t * sp + j / (6 if hot else 3) + (0.37 * len(pts) % 1)) % 1.0
+                i = int(f * (m - 1))
+                if i < n and vis[i]:
+                    r0 = 4.5 if hot else 3.2
+                    sd.ellipse((x[i] - r0, y[i] - r0, x[i] + r0, y[i] + r0), fill=(255, 240, 200, 255) if hot else (200, 245, 255, 235))
+        im.alpha_composite(glow.filter(ImageFilter.GaussianBlur(5)))
+        im.alpha_composite(sharp)
+
+    def draw_arcs(self, im, t, lon0, R, cx, cy):
+        glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        sharp = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        gd, sd = ImageDraw.Draw(glow), ImageDraw.Draw(sharp)
+        for a in self.arcs:
+            k = _lin(t, a["at"], ARC_GROW)
+            if k <= 0:
+                continue
+            pts = a["pts"]
+            m = len(pts)
+            n = max(2, int(m * ease(k)))
+            s = np.linspace(0, 1, m)
+            alt = a["h"] * np.sin(np.pi * s)
+            runs, x, y, cs, vis = self._segments(pts[:n], lon0, R, cx, cy, alt[:n])
+            for r in runs:
+                if len(r) > 1:
+                    gd.line(r, fill=GOLD + (190,), width=12)
+                    sd.line(r, fill=GOLD + (255,), width=4)
+            hx, hy = x[n - 1], y[n - 1]
+            if k < 1 and vis[n - 1]:                        # head glow while it leaps
+                gd.ellipse((hx - 16, hy - 16, hx + 16, hy + 16), fill=(255, 230, 150, 230))
+                sd.ellipse((hx - 5, hy - 5, hx + 5, hy + 5), fill=(255, 250, 230, 255))
+            if k >= 1:
+                el = t - a["at"] - ARC_GROW
+                if vis[-1] and cs[-1] > 0:                  # landing ring + oil dots travelling along the arc
+                    rr = 6 + 34 * min(el / 0.7, 1)
+                    sd.ellipse((hx - rr, hy - rr, hx + rr, hy + rr), outline=GOLD + (int(255 * max(0, 1 - el / 0.7)),), width=3)
+                    sd.ellipse((hx - 6, hy - 6, hx + 6, hy + 6), fill=GOLD + (255,))
+                for j in range(2):
+                    f = (el * 0.55 + j * 0.5) % 1.0
+                    i = int(f * (m - 1))
+                    if vis[i]:
+                        sd.ellipse((x[i] - 4, y[i] - 4, x[i] + 4, y[i] + 4), fill=(255, 244, 210, 255))
+        im.alpha_composite(glow.filter(ImageFilter.GaussianBlur(6)))
+        im.alpha_composite(sharp)
+
+    def draw_pins(self, im, t, lon0, R, cx, cy):
+        from .maps import MONT, font
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        d = ImageDraw.Draw(lay)
+        f = font(MONT, 28)
+        avoid = None                                        # never cover the gold pulse on the target
+        if self.pl:
+            ax, ay, acs = self.proj(np.array([float(self.pl["lon"])]), np.array([float(self.pl["lat"])]), lon0, R, cx, cy)
+            if acs[0] > 0:
+                avoid = (float(ax[0]), float(ay[0]))
+        for q in self.pins:
+            el = t - float(q.get("at", 0.5))
+            if el < 0:
+                continue
+            x, y, cs = self.proj(np.array([float(q["lon"])]), np.array([float(q["lat"])]), lon0, R, cx, cy)
+            a = min(1.0, max(0.0, (cs[0] - 0.12) / 0.18))
+            if a <= 0:
+                continue
+            x, y = float(x[0]), float(y[0])
+            sc = out_back(min(el / 0.35, 1))
+            r = 9 * sc
+            k = min(el / 0.8, 1)
+            rr = 10 + 40 * k
+            d.ellipse((x - rr, y - rr, x + rr, y + rr), outline=CYAN + (int(230 * a * (1 - k)),), width=3)
+            d.ellipse((x - r - 3, y - r - 3, x + r + 3, y + r + 3), fill=(8, 10, 14, int(220 * a)))
+            d.ellipse((x - r, y - r, x + r, y + r), fill=CYAN + (int(255 * a),))
+            name = str(q.get("name", "")).upper()
+            if name and el > 0.12:
+                la = a * min((el - 0.12) / 0.25, 1)
+                tw = d.textlength(name, font=f)
+                right = x + 26 + tw + 28 < W - 20 and q.get("side") != "l"
+                if right and avoid and x + 22 - 50 < avoid[0] < x + 22 + tw + 28 + 50 and abs(avoid[1] - y) < 60:
+                    right = x - 22 - tw - 28 < 20
+                x0 = x + 22 if right else x - 22 - tw - 28
+                d.rectangle((x0, y - 22, x0 + tw + 28, y + 18), fill=(8, 10, 14, int(215 * la)))
+                d.rectangle((x0, y + 14, x0 + tw + 28, y + 18), fill=CYAN + (int(255 * la),))
+                d.text((x0 + 14, y - 3), name, font=f, fill=(245, 245, 245, int(255 * la)), anchor="lm")
+        im.alpha_composite(lay)
 
     def frame(self, t):
         e = ease((t - self.t0) / max(self.dur, 0.1))
         lon0 = self.lon_a + (self.lon_b - self.lon_a) * e
-        zk = ease((t - (self.t0 + self.dur * 0.55)) / max(self.d - (self.t0 + self.dur * 0.55), 0.1))
-        R = self.R0 * (1 + (self.zoom_end - 1) * zk)
+        R, zk = self.radius(t)
         cx, cy = W / 2, 500 + 60 * zk
         im = backdrop().copy()
         d = ImageDraw.Draw(im)
@@ -225,6 +430,10 @@ class Globe(Kind):
         shade = Image.new("RGBA", (W, H), LAND + (255,))
         im.paste(shade, (0, 0), land)
         im.alpha_composite(border)
+        if self.lanes:
+            self.draw_lanes(im, t, lon0, R, cx, cy)
+        if self.arcs:
+            self.draw_arcs(im, t, lon0, R, cx, cy)
         if self.pl:                                         # gold rings on the target when it faces us
             px, py, cs = self.proj(np.array([float(self.pl["lon"])]), np.array([float(self.pl["lat"])]), lon0, R, cx, cy)
             if cs[0] > 0.2:
@@ -240,6 +449,8 @@ class Globe(Kind):
                     rd.ellipse((px[0] - rr, py[0] - rr, px[0] + rr, py[0] + rr), outline=GOLD + (int(255 * (1 - k)),), width=4)
                 rd.ellipse((px[0] - 7, py[0] - 7, px[0] + 7, py[0] + 7), fill=GOLD + (255,))
                 im.alpha_composite(rl.filter(ImageFilter.GaussianBlur(0.6)))
+        if self.pins:
+            self.draw_pins(im, t, lon0, R, cx, cy)
         footer(im, self.src)
         return im
 

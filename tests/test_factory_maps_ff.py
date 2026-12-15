@@ -38,6 +38,10 @@ SCENES = {
                              "recover_at": 2.4}},
     "radar_alarm": {"radar": {"lat": 26.5, "lon": 56.3, "span": 2.6, "blips": 10, "sweep": 1.8, "at": 0.0, "lanes": True,
                               "alarm_at": 1.9}},
+    "globe_ext": {"globe": {"lat": 25, "from_lon": 40, "to_lon": 95, "at": 0.0, "dur": 2.6, "zoom_from": 1.6, "zoom_end": 1.0,
+                            "arcs": [{"lat": 35, "lon": 105, "at": 0.3}, {"lat": 48, "lon": 10, "at": 0.6}], "lanes": True,
+                            "pins": [{"name": "Suez Canal", "lat": 30.0, "lon": 32.55, "at": 0.4}],
+                            "pulse": {"lat": 26.57, "lon": 56.25, "at": 0.1, "n": 2}}, "src": "Natural Earth"},
 }
 
 
@@ -213,3 +217,35 @@ def test_batch6_fleet_pass_radar_alarm_flow_shrink():
     v, trav = flow_value(f, 2.9)
     assert v == pytest.approx(5.1) and 0.9 < trav < 2.9 - 1.0       # particles slowed after the shrink
     assert flow_value({"value": 8}, 1.7) == (8.0, 1.7)
+
+
+def test_batch7_globe_zoom_arcs_lanes_pins():
+    """v4 full 8c/21b/23a: radius pulls zoom_from -> zoom_end, arcs land with pings, lanes + pins draw, pins hide on the far side."""
+    try:
+        maps.data()
+    except Exception as e:  # noqa: BLE001
+        pytest.skip(f"Natural Earth not cached: {e}")
+    S = maps.Scene(SCENES["globe_ext"], PROF, 3.0, None, 0)
+    G = S.ff
+    assert G.radius(0.0)[0] == pytest.approx(640) and G.radius(3.0)[0] == pytest.approx(400)
+    pings = sorted(t for t, k in S.events if k == "m_ping")
+    assert pytest.approx(0.3 + 0.55) in pings and pytest.approx(0.6 + 0.55) in pings
+    assert any(k == "m_draw" for _, k in S.events)
+    lo = np.asarray(S.frame(2.0).convert("RGB"), np.int16)
+    gold = (lo[..., 0] > 200) & (lo[..., 1] > 150) & (lo[..., 2] < 120)
+    assert gold.sum() > 1500                                     # arcs + hot Gulf lane
+    plain = maps.Scene({"globe": {k: v for k, v in SCENES["globe_ext"]["globe"].items() if k not in ("arcs", "lanes", "pins")}},
+                       PROF, 3.0, None, 0)
+    assert np.abs(lo - np.asarray(plain.frame(2.0).convert("RGB"), np.int16)).mean() > 0.5
+    from tools.factory.maps_ff import gc_pts
+    pts, ang = gc_pts((0, 0), (0, 90), 3)
+    assert ang == pytest.approx(np.pi / 2) and pts[1] == pytest.approx([0, 45])
+    far = maps.Scene({"globe": {"lat": 20, "from_lon": 56, "to_lon": 56, "at": 0, "dur": 1,
+                                "pins": [{"name": "Panama Canal", "lat": 9.1, "lon": -79.7, "at": 0.0}]}}, PROF, 1.0, None, 0)
+    near = maps.Scene({"globe": {"lat": 20, "from_lon": -79, "to_lon": -79, "at": 0, "dur": 1,
+                                 "pins": [{"name": "Panama Canal", "lat": 9.1, "lon": -79.7, "at": 0.0}]}}, PROF, 1.0, None, 0)
+    base = maps.Scene({"globe": {"lat": 20, "from_lon": 56, "to_lon": 56, "at": 0, "dur": 1}}, PROF, 1.0, None, 0)
+    a = lambda sc: np.asarray(sc.frame(0.8).convert("RGB"), np.int16)
+    assert np.array_equal(a(far), a(base))                       # pin behind the globe = not drawn
+    assert np.abs(a(near) - a(maps.Scene({"globe": {"lat": 20, "from_lon": -79, "to_lon": -79, "at": 0, "dur": 1}},
+                                         PROF, 1.0, None, 0))).sum() > 0

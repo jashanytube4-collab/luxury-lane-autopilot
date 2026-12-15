@@ -805,7 +805,12 @@ def synth_sfx(events, total, path: Path, sr=48000):
         bank.update(maps.sfx_bank(sr))
     except Exception:  # noqa: BLE001
         pass
+    missing = sorted({k for _, k in events if k not in bank})
+    if missing:  # a typo in one scene must not kill a finished render; the sound is skipped and named
+        print(f"WARN synth_sfx: unknown sfx {','.join(missing)} skipped", flush=True)
     for tm, kind in events:
+        if kind not in bank:
+            continue
         s = bank[kind]; i = int(max(tm, 0) * sr)
         out[i:i + len(s)] += s[:len(out) - i]
     out = np.clip(out, -1, 1)

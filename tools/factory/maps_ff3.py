@@ -417,7 +417,7 @@ class Funnel(Kind):
         self.ph = rng.random((self.ns, self.per))
         self.spread = np.clip(rng.normal(0, 1, (self.ns, self.per)), -1.4, 1.4)
         self.ev(self.t0 + 0.02, "m_draw")
-        self.ev(self.jam, "m_whoosh")
+        self.ev(self.jam, "m_pan")
         self.ev(self.jam + 0.22, "m_thud")
 
     def src_x(self, i):

@@ -32,8 +32,10 @@
  "crown prince of dubai inaugurates the hamdan smart station for simulation and training": {
   "last_short": "2026-12-17",
   "long": "2026-10-31",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 11,
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -75,6 +77,7 @@
     178.26999999999998
    ]
   ],
+  "video_exhausted": true,
   "video_len": 413
  },
  "crown prince offers condolences to al adab family": {
@@ -7369,7 +7372,7 @@
  },
  "hamdan bin mohammed meets first batch of female cadets graduating from dubai police academy": {
   "fails": 1,
-  "last_short": "2026-12-17",
+  "last_short": "2026-12-18",
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 19,
@@ -7407,7 +7410,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 1,
+  "shorts_made": 2,
   "shot_ranges": [
    [
     26.818,
@@ -7428,6 +7431,14 @@
    [
     169.868,
     174.03
+   ],
+   [
+    57.5,
+    59.11000000000001
+   ],
+   [
+    146.26,
+    148.54999999999998
    ]
   ],
   "video_len": 191
@@ -11204,6 +11215,7 @@
   "long_short": true,
   "montage_exhausted": true,
   "montage_used": 16,
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -11261,6 +11273,7 @@
     24.99
    ]
   ],
+  "video_exhausted": true,
   "video_len": 149
  },
  "hamdan bin mohammed tours dubai airshow 2023": {
@@ -12359,8 +12372,10 @@
   "fails": 1,
   "last_short": "2026-12-17",
   "long": "2026-10-31",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 9,
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -12402,6 +12417,7 @@
     62.357
    ]
   ],
+  "video_exhausted": true,
   "video_len": 62
  },
  "hamdan bin mohammed visits dp world s facilities inspects operations of jebel ali port": {
@@ -12686,6 +12702,7 @@
     57.667
    ]
   ],
+  "video_exhausted": true,
   "video_len": 191
  },
  "hamdan bin mohammed visits dubai chamber of commerce and industry": {
@@ -19604,6 +19621,7 @@
   "long_short": true,
   "montage_exhausted": true,
   "montage_used": 8,
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -19645,6 +19663,7 @@
     75.39
    ]
   ],
+  "video_exhausted": true,
   "video_len": 97
  },
  "third edition of dubai ride takes thousands of cycling enthusiasts on an exhilarating bike ride experience around city s iconic landmarks": {

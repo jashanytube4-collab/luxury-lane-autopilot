@@ -7,7 +7,8 @@ Registered into flat.SCENES at import. One look: channel water + flat sets, dark
             island_hump fog candle book kraken_engraving tear
   encounter {actors: [squid, ship], action: approach|island|drag, depth}
   anatomy   {animal: squid, part: eye_plate|reveal}
-  cam_drop  {rig: line_camera, light: none, squid: none, depth_to}
+  cam_drop  {rig: line_camera|sub|medusa|rov, light: none|white|dim|red|flash|white_to_off, lure, squid: none|approach|attack|flee|
+             watch|grab|rise|follow|shadow|pass, depth_to, types: [sweep, far, small, rec, subscribe]}
 supported(scene) -> False for kinds / variants not built yet (plan_apply then uses the shot's fallback)."""
 import math
 import random
@@ -43,7 +44,7 @@ def supported(sc):
     if k == "anatomy":
         return sc.get("part") in PARTS
     if k == "cam_drop":
-        return sc.get("rig", "line_camera") == "line_camera" and sc.get("light", "none") == "none" and sc.get("squid", "none") == "none"
+        return sc.get("rig", "line_camera") in RIGS and sc.get("light", "none") in LIGHTS and sc.get("squid", "none") in SQUIDS
     return k in F.SCENES and k not in NEW
 
 
@@ -889,7 +890,8 @@ def s_anatomy(sc, ctx):
 
 
 # ----------------------------------------------------------------------------- cam_drop (line camera descending)
-def s_cam_drop(sc, ctx):
+def _cam_drop_line(sc, ctx):
+    """the pilot's plain line camera (no light, no squid) - kept pixel-identical to the approved pilot."""
     to = float(sc.get("depth_to", 1000))
     d = ctx.d
     ppm = 2.4
@@ -937,6 +939,454 @@ def s_cam_drop(sc, ctx):
                 F.T(im, f"{m:,} M", gx + 22, yy, 28, F.MUTED, 1, "l", F.MONT, 2)
         F.T(im, f"{int(cur):,}", W * .3, H * .78, 150, F.INK, 1, "r", F.ANTON)
         F.T(im, "M DOWN", W * .3 + 20, H * .8, 40, GOLD, 1, "l", F.MONT, 5)
+    return .35, ctx.idx, frame
+
+
+# ----------------------------------------------------------------------------- cam_drop v5 (rigs, lights, lure, squid moves)
+RIGS = ("line_camera", "sub", "medusa", "rov")
+LIGHTS = ("none", "white", "dim", "red", "flash", "white_to_off")
+SQUIDS = ("none", "approach", "attack", "flee", "watch", "grab", "rise", "follow", "shadow", "pass")
+CONE = {"white": ((214, 238, 246), 150, .30), "dim": ((160, 200, 212), 84, .20), "red": ((236, 52, 44), 128, .26),
+        "flash": ((240, 248, 252), 176, .36), "white_to_off": ((214, 238, 246), 150, .30)}
+LENS = {"line_camera": (104, 61), "sub": (146, 64), "rov": (156, 32), "medusa": (98, 46)}
+RIG_S = 1.4                                                    # rigs are drawn 1.4x their design size (fill a 1080p frame)
+LURE = (120, 205, 255)
+
+
+def _cone(light, length, ang_deg):
+    """soft light wedge from its origin (0, oy) pointing right, rotated by ang_deg; half resolution, blurred, cached."""
+    L = int(length) // 2
+    key = ("cone", light, L)
+    if key not in _C:
+        col, a, ang = CONE[light]
+        hh = int(L * math.tan(ang)) + 30
+        mg = int(L * .3)
+        im = Image.new("RGBA", (L, 2 * (hh + mg)), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        oy = hh + mg
+        for i in range(12):                                   # widest + faintest first, narrow bright core last
+            f = 1 - i / 12
+            h = math.tan(ang * f) * L
+            d.polygon([(0, oy), (L, oy - h), (L, oy + h)], fill=col + (int(a * (.12 + .88 * i / 11)),))
+        fade = Image.linear_gradient("L").rotate(90, expand=True).resize((L, im.height))   # bright at the lamp, fading out
+        fade = fade.point(lambda v: int(255 - v * .62))
+        from PIL import ImageChops
+        im.putalpha(ImageChops.multiply(im.getchannel("A"), fade))
+        _C[key] = (im.filter(ImageFilter.GaussianBlur(9)), oy)
+    q = round(ang_deg * 2) / 2
+    rk = ("conerot", light, L, q)
+    if rk not in _C:
+        base, oy = _C[key]
+        _C[rk] = base.rotate(-q, resample=Image.BICUBIC, center=(0, oy)) if abs(q) > .01 else base
+    return _C[rk], _C[key][1]
+
+
+def _paste_cone(im, light, lx, ly, ang, m, steady=True):
+    if m <= .01:
+        return
+    half, oy = _cone(light, W * 1.25, ang)
+    fk = ("conefull", light, round(ang * 2) / 2)
+    if steady and fk in _C:
+        full = _C[fk]
+    else:
+        full = half.resize((half.width * 2, half.height * 2), Image.BILINEAR)
+        if steady:
+            _C[fk] = full
+    F.blit(im, full, lx, ly - oy * 2, min(m, 1.0))
+    col = CONE[light][0]
+    pen = Pen(im, (lx - 90, ly - 90, lx + 90, ly + 90))                                # hot spot at the lamp
+    pen.ell(lx, ly, 80, fill=col + (int(40 * m),))
+    pen.ell(lx, ly, 44, fill=col + (int(80 * m),))
+    pen.flush()
+
+
+class _Scaled:
+    """Pen proxy that scales every point / radius / width about (ox, oy) - rigs keep their design numbers."""
+    def __init__(self, pen, ox, oy, s):
+        self.pen, self.ox, self.oy, self.s = pen, ox, oy, s
+
+    def _p(self, x, y):
+        return self.ox + (x - self.ox) * self.s, self.oy + (y - self.oy) * self.s
+
+    def poly(self, pts, fill):
+        self.pen.poly([self._p(*q) for q in pts], fill)
+
+    def line(self, pts, fill, width):
+        self.pen.line([self._p(*q) for q in pts], fill, width * self.s)
+
+    def ell(self, cx, cy, rx, ry=None, fill=None, outline=None, width=1):
+        x, y = self._p(cx, cy)
+        self.pen.ell(x, y, rx * self.s, None if ry is None else ry * self.s, fill=fill, outline=outline, width=width * self.s)
+
+
+def _light_level(light, t, d):
+    if light == "flash":                                      # strobe: a bright pop every 0.6 s, a faint cone between (never black)
+        ph = t % .6
+        return max(.16, math.exp(-ph / .07))
+    if light == "white_to_off":
+        off = d * .5
+        if t < off:
+            return 1.0
+        if t < off + .36:
+            return 1.0 if int((t - off) / .07) % 2 == 0 else .12
+        return 0.0
+    return 1.0
+
+
+def _rig_line(pen, rx, ry, t):
+    pen.line([(rx + math.sin(t * 1.4) * -10, 0), (rx, ry - 60)], (210, 214, 210), 3)
+    pen.poly([(rx - 70, ry - 60), (rx + 70, ry - 60), (rx + 70, ry + 50), (rx - 70, ry + 50)], (232, 176, 40))
+    pen.poly([(rx - 58, ry - 48), (rx + 58, ry - 48), (rx + 58, ry + 38), (rx - 58, ry + 38)], (46, 54, 62))
+    pen.ell(rx + 72, ry - 5, 34, fill=(30, 36, 42))
+    pen.ell(rx + 72, ry - 5, 24, fill=(14, 20, 30))
+    pen.ell(rx + 64, ry - 14, 7, fill=(140, 200, 230))
+    pen.poly([(rx + 40, ry + 50), (rx + 100, ry + 50), (rx + 100, ry + 72), (rx + 40, ry + 72)], (70, 78, 84))   # strobe head
+    pen.ell(rx + 102, ry + 61, 10, fill=(236, 244, 246))
+    if int(t * 2) % 2 == 0:
+        pen.ell(rx - 40, ry - 30, 7, fill=(230, 60, 50))
+    return (rx + 104, ry + 61), None
+
+
+def _rig_sub(pen, rx, ry, t):
+    Y = (232, 176, 40)
+    pen.ell(rx - 125, ry, 66, fill=Y)
+    pen.poly([(rx - 125, ry - 66), (rx + 90, ry - 66), (rx + 90, ry + 66), (rx - 125, ry + 66)], Y)
+    pen.poly([(rx - 70, ry - 66), (rx - 40, ry - 112), (rx + 26, ry - 112), (rx + 40, ry - 66)], (222, 228, 226))   # sail
+    pen.line([(rx - 180, ry + 8), (rx + 90, ry + 8)], (150, 104, 24), 6)
+    pen.ell(rx + 92, ry - 4, 70, fill=(222, 228, 226))
+    pen.ell(rx + 98, ry - 4, 56, fill=(20, 34, 44))                                   # viewport
+    pen.ell(rx + 80, ry - 26, 12, fill=(150, 210, 232))
+    for j, yy in enumerate((ry - 34, ry + 28)):                                       # portholes
+        pen.ell(rx - 60 + j * 70, yy if j else ry - 30, 13, fill=(24, 36, 46))
+    pen.poly([(rx + 70, ry + 52), (rx + 140, ry + 52), (rx + 140, ry + 76), (rx + 70, ry + 76)], (70, 78, 84))   # lamp bar
+    pen.ell(rx + 142, ry + 64, 13, fill=(236, 244, 246))
+    hx, hy = rx - 196, ry                                                             # thruster + spinning blades
+    pen.ell(hx, hy, 26, fill=(70, 78, 84))
+    for k in range(3):
+        a = t * 11 + k * 2.09
+        pen.line([(hx - 18, hy), (hx - 18 + 6 * math.cos(a), hy + 34 * math.sin(a))], (180, 190, 194), 6)
+    if int(t * 2) % 2 == 0:
+        pen.ell(rx - 20, ry - 120, 6, fill=(230, 60, 50))
+    return (rx + 146, ry + 64), None
+
+
+def _rig_rov(pen, rx, ry, t):
+    pen.line(cubic((rx - 110, ry - 92), (rx - 200, ry - 260), (rx - 330, ry - 320), (rx - 380 + 20 * math.sin(t), -20), 24),
+             (230, 196, 70), 5)                                                         # tether to the ship
+    pen.poly([(rx - 150, ry - 92), (rx + 110, ry - 92), (rx + 110, ry - 30), (rx - 150, ry - 30)], (232, 176, 40))   # float block
+    pen.line([(rx - 150, ry - 61), (rx + 110, ry - 61)], (196, 140, 30), 3)
+    for x0, x1, y0, y1 in ((rx - 150, rx - 136, ry - 30, ry + 64), (rx + 96, rx + 110, ry - 30, ry + 64),
+                           (rx - 150, rx + 110, ry + 50, ry + 64), (rx - 150, rx + 110, ry + 4, ry + 14)):
+        pen.poly([(x0, y0), (x1, y0), (x1, y1), (x0, y1)], (128, 138, 142))           # open frame
+    for xx in (rx - 120, rx + 70):
+        pen.ell(xx, ry + 76, 18, fill=(50, 58, 64))
+        pen.line([(xx - 14, ry + 76), (xx + 14, ry + 76 + 10 * math.sin(t * 13 + xx))], (170, 180, 184), 4)
+    pen.ell(rx - 20, ry + 30, 26, fill=(60, 66, 72))                                  # manipulator arm stub
+    pen.line([(rx - 4, ry + 40), (rx + 60, ry + 92), (rx + 96, ry + 86)], (150, 160, 164), 8)
+    pen.ell(rx + 128, ry - 6, 30, fill=(30, 36, 42))
+    pen.ell(rx + 128, ry - 6, 20, fill=(14, 20, 30))
+    pen.ell(rx + 121, ry - 13, 6, fill=(140, 200, 230))
+    pen.poly([(rx + 100, ry + 22), (rx + 150, ry + 22), (rx + 150, ry + 42), (rx + 100, ry + 42)], (70, 78, 84))
+    pen.ell(rx + 152, ry + 32, 11, fill=(236, 244, 246))
+    return (rx + 156, ry + 32), None
+
+
+def _rig_medusa(pen, rx, ry, t, light):
+    pen.line([(rx + 6 * math.sin(t * .8), 0), (rx, ry - 186)], (210, 214, 210), 3)
+    pen.ell(rx, ry - 150, 38, fill=(232, 176, 40))                                    # buoy
+    pen.ell(rx - 12, ry - 162, 10, fill=(250, 214, 120))
+    pen.line([(rx, ry - 112), (rx, ry - 30)], (128, 138, 142), 6)
+    pen.ell(rx - 110, ry, 30, fill=(196, 204, 206))                                   # camera housing (white cylinder)
+    pen.poly([(rx - 110, ry - 30), (rx + 70, ry - 30), (rx + 70, ry + 30), (rx - 110, ry + 30)], (196, 204, 206))
+    pen.line([(rx - 60, ry - 30), (rx - 60, ry + 30)], (150, 158, 160), 3)
+    pen.ell(rx + 76, ry, 30, fill=(30, 36, 42))
+    pen.ell(rx + 80, ry, 20, fill=(14, 20, 30))
+    pen.ell(rx + 74, ry - 7, 6, fill=(140, 200, 230))
+    pen.ell(rx - 98, ry + 70, 22, fill=(58, 64, 70))                                  # battery
+    pen.poly([(rx - 98, ry + 48), (rx + 20, ry + 48), (rx + 20, ry + 92), (rx - 98, ry + 92)], (58, 64, 70))
+    pen.poly([(rx + 40, ry + 34), (rx + 92, ry + 34), (rx + 92, ry + 58), (rx + 40, ry + 58)], (70, 78, 84))   # lamp
+    pen.ell(rx + 94, ry + 46, 11, fill=(236, 90, 80) if light == "red" else (236, 244, 246))
+    lx, ly = rx + 340 + 6 * math.sin(t * .9), ry + 120 + 4 * math.sin(t * 1.3)        # e-jelly on its arm
+    pen.line([(rx + 20, ry + 92), (rx + 160, ry + 112), (lx - 30, ly)], (128, 138, 142), 5)
+    return (rx + 98, ry + 46), (lx, ly)
+
+
+def _lure(pen, x, y, t, a=1.0):
+    """e-jelly: a pinwheel of blue-white lights chasing round a ring (the alarm of a jellyfish being eaten)."""
+    pulse = .7 + .3 * math.sin(t * 6)
+    pen.ell(x, y, 118, fill=LURE + (int(16 * a * pulse),))
+    pen.ell(x, y, 74, fill=LURE + (int(30 * a * pulse),))
+    for i in range(14):
+        ang = i * 2 * math.pi / 14 + t * 3.2
+        b = .2 + .8 * max(0.0, math.cos(i * 2 * math.pi / 14 - t * 9)) ** 4
+        px, py = x + 36 * math.cos(ang), y + 36 * math.sin(ang)
+        pen.ell(px, py, 5 + 5 * b, fill=LURE + (int(255 * a * b),))
+    pen.ell(x, y, 9, fill=(220, 240, 255, int(220 * a)))
+
+
+def _shade(sp, f):
+    from PIL import ImageEnhance
+    out = ImageEnhance.Brightness(sp).enhance(f)
+    out.putalpha(sp.getchannel("A"))
+    return out
+
+
+def _squid_draw(im, L, k, cx, cy, lit, a=1.0, flip=False, rot=0, sil=False):
+    """squid sprite (base length L, scale k) centred on (cx, cy): dark body + lit body on top; a faint eye glint when dim."""
+    sp, meta = F.sprite("squid", int(L), flip)
+    if abs(k - 1) > .005:
+        sp = sp.resize((max(int(sp.width * k), 4), max(int(sp.height * k), 4)), Image.BILINEAR)
+    ex, ey = meta["eye"][0] * k, meta["eye"][1] * k
+    if rot:
+        w0, h0 = sp.size
+        sp = sp.rotate(rot, resample=Image.BICUBIC, expand=True)
+        r = math.radians(rot)                                                          # eye position after the CCW turn
+        dx, dy = ex - w0 / 2, ey - h0 / 2
+        ex, ey = sp.width / 2 + dx * math.cos(r) + dy * math.sin(r), sp.height / 2 - dx * math.sin(r) + dy * math.cos(r)
+    x, y = cx - sp.width / 2, cy - sp.height / 2
+    if sil:
+        dk = Image.new("RGBA", sp.size, (6, 12, 18, 255))
+        dk.putalpha(sp.getchannel("A"))
+        F.blit(im, dk.filter(ImageFilter.GaussianBlur(9)), x, y, a * .85)
+        return x + ex, y + ey
+    F.blit(im, _shade(sp, .32), x, y, a)
+    if lit > .02:
+        F.blit(im, sp, x, y, a * min(lit, 1))
+    if lit < .7 and a > .1:
+        F.glow_dot(im, x + ex, y + ey, 9 * max(k, .5), (150, 210, 235), a * (1 - lit) * .9)
+    return x + ex, y + ey
+
+
+def _head(L, k, cx, cy, flip=False):
+    """arm base (front of the head) of a centred squid sprite."""
+    w, h = 1.05 * L * k, .34 * L * k
+    hx = .44 * L * k
+    return (cx - w / 2 + (w - hx if flip else hx), cy - h / 2 + .17 * L * k)
+
+
+def _grab_arms(pen, base, target, g, k, t, wrap):
+    for s_ in (-1, 1):
+        mx = (base[0] + target[0]) / 2
+        pts = cubic(base, (mx, base[1] + s_ * 60 * k), (mx, target[1] - s_ * 40 * k), (target[0], target[1] + s_ * 10), 24)
+        tentacle(pen, grow(pts, g), 18 * k, 6 * k, side=s_)
+    if wrap > 0:
+        r = 30 * k + 6 * math.sin(t * 14)
+        pen.ell(target[0], target[1], r, outline=SQ, width=10 * k)
+
+
+def _rec(im, t):
+    x0 = W * .64
+    pen = Pen(im, (x0 - 10, 30, x0 + 400, 110))
+    pen.poly([(x0, 40), (x0 + 380, 40), (x0 + 380, 100), (x0, 100)], (4, 10, 16, 150))
+    if int(t * 1.6) % 2 == 0:
+        pen.ell(x0 + 32, 70, 12, fill=(230, 50, 46))
+    pen.flush()
+    F.T(im, "REC", x0 + 56, 70, 32, F.INK, 1, "l", F.MONT, 4)
+    s = int(t * 25)
+    F.T(im, f"00:{(s // 25) // 60:02d}:{(s // 25) % 60:02d}:{s % 25:02d}", x0 + 160, 70, 26, F.MUTED, 1, "l", F.MONT, 2)
+
+
+def _subscribe(im, t, t0):
+    q = prog(t, t0, t0 + .4)
+    if q <= 0:
+        return
+    s = 1 + .18 * math.sin(math.pi * min(q, 1)) * (1 - q)                              # pop with a little overshoot
+    cx, cy, w, h = W / 2, H * .84, 470 * s, 96 * s
+    pen = Pen(im, (cx - w / 2 - 20, cy - h / 2 - 20, cx + w / 2 + 20, cy + h / 2 + 20))
+    pen.poly([(cx - w / 2 + h / 2, cy - h / 2), (cx + w / 2 - h / 2, cy - h / 2), (cx + w / 2 - h / 2, cy + h / 2), (cx - w / 2 + h / 2, cy + h / 2)],
+             (204, 32, 32, int(240 * ease(q))))
+    pen.ell(cx - w / 2 + h / 2, cy, h / 2, fill=(204, 32, 32, int(240 * ease(q))))
+    pen.ell(cx + w / 2 - h / 2, cy, h / 2, fill=(204, 32, 32, int(240 * ease(q))))
+    bx, by = cx + w / 2 - 62 * s, cy                                                   # bell rings after the pop
+    sw = 14 * math.sin((t - t0) * 16) * math.exp(-max(t - t0 - .4, 0) * 2) if t > t0 + .4 else 0
+    pen.poly([(bx - 20 * s + sw * .3, by + 16 * s), (bx - 14 * s, by - 10 * s), (bx + sw * .2, by - 22 * s), (bx + 14 * s, by - 10 * s),
+              (bx + 20 * s + sw * .3, by + 16 * s)], (250, 222, 140, int(255 * ease(q))))
+    pen.ell(bx + sw * .4, by + 22 * s, 6 * s, fill=(250, 222, 140, int(255 * ease(q))))
+    pen.flush()
+    F.T(im, "SUBSCRIBE", cx - 40 * s, cy + 2, int(44 * s), (255, 255, 255), ease(q), "mm", F.MONT, 5)
+
+
+def s_cam_drop(sc, ctx):
+    rig, light, act = sc.get("rig", "line_camera"), sc.get("light", "none"), sc.get("squid", "none")
+    if rig == "line_camera" and light == "none" and act == "none":
+        return _cam_drop_line(sc, ctx)
+    types = set(sc.get("types") or ())
+    to = float(sc.get("depth_to", 800))
+    d = ctx.d
+    ppm = 2.4
+    lure_on = bool(sc.get("lure")) or rig == "medusa" and act in ("approach", "grab", "rise", "pass")
+    L = W * (.22 if "small" in types or act == "rise" else .26 if "far" in types else .40)
+    rx, ry = W * (.2 if rig != "line_camera" else .24), H * (.4 if rig == "medusa" else .45)
+    sR = RIG_S
+    ev = ctx.events
+    ev.append((.05, "bubbles"))
+    if light == "flash":
+        ev.append((.02, "ping"))
+    if light == "white_to_off":
+        ev.append((d * .5, "ping"))
+    hit = d * .3 + .35
+    if act == "attack":
+        ev.append((hit, "impact"))
+    if act == "grab":
+        ev.append((d * .5 + .25, "impact"))
+    if act == "flee":
+        ev.append((d * .38, "whoosh"))
+    if act == "shadow":
+        ev.append((d * .25, "whoosh"))
+    if "subscribe" in types:
+        ev.append((d * .45, "ping"))
+    rnd = random.Random(ctx.idx * 7 + 3)
+    ink = [(rnd.uniform(-60, 60), rnd.uniform(-40, 40), rnd.uniform(.6, 1.2)) for _ in range(8)]
+
+    def frame(t, im):
+        bob = math.sin(t * 1.1) * 6
+        _lens0 = (rx + LENS[rig][0] * sR, ry + bob + LENS[rig][1] * sR)                 # same point the rig function returns
+        cur = to - 50 + 50 * ease(prog(t, 0, d))
+        ImageDraw.Draw(im, "RGBA").rectangle((0, 0, W, H), fill=(2, 8, 14, 118))
+        lit_m = _light_level(light, t, d) if light != "none" else 0.0
+        ang = (8 * math.sin(t * 1.25) if "sweep" in types else 0) + (4 if rig == "medusa" else 0)
+        if act == "shadow":                                                            # something far bigger cuts through our beam
+            _paste_cone(im, light, *_lens0, ang, lit_m, True)
+            if light == "red":
+                ImageDraw.Draw(im, "RGBA").rectangle((0, 0, W, H), fill=(80, 6, 10, 44))
+            sx = W * 1.0 - W * 1.0 * prog(t, 0, d)
+            _squid_draw(im, W * 1.1, 1.0, sx, H * .7 + math.sin(t * .6) * 20, 0, .95, sil=True)
+        pen = ImageDraw.Draw(im, "RGBA")
+        sway = math.sin(t * 1.3)
+        snow_dx = -260 if act == "follow" else 0
+        for j in range(70):                                                            # marine snow: drifting (or streaming past a moving sub)
+            h1 = (j * 7919) % 10007
+            x = (h1 * 13 % W + snow_dx * t * (.6 + j % 4 * .25)) % W
+            yy = (h1 * 7 % H - t * (18 + j % 5 * 6)) % H
+            ln = 26 if act == "follow" else 4 + j % 3 * 2
+            pen.line([(x, yy), (x + (ln if act == "follow" else 0), yy + (0 if act == "follow" else ln))], fill=(190, 225, 235, 50 + j % 4 * 22), width=2)
+        gx = W * .915                                                                  # depth gauge at the right edge (slow, we are already deep)
+        pen.line([(gx, 0), (gx, H)], fill=(90, 120, 132), width=2)
+        m0 = int((cur - 300) // 50) * 50
+        for m in range(max(m0, 0), int(cur + 320), 50):
+            yy = H * .47 + (m - cur) * ppm
+            if -20 < yy < H + 20:
+                pen.line([(gx - (26 if m % 100 == 0 else 12), yy), (gx, yy)], fill=(150, 176, 186), width=3)
+        ryb = ry + bob
+        pen0 = Pen(im, (max(rx - 480 * sR, 0), 0, min(rx + 560 * sR, W), min(ryb + 240 * sR, H)))
+        pen = _Scaled(pen0, rx, ryb, sR)
+        if rig == "sub":
+            lens, lpos = _rig_sub(pen, rx, ryb, t)
+        elif rig == "rov":
+            lens, lpos = _rig_rov(pen, rx, ryb, t)
+        elif rig == "medusa":
+            lens, lpos = _rig_medusa(pen, rx, ryb, t, light)
+        else:
+            lens, lpos = _rig_line(pen, rx, ryb, t)
+        bait = None
+        if rig == "line_camera" and act == "attack":                                    # bait hanging under the camera
+            bait = (rx + 220 + 6 * sway, ryb + 120)
+            pen.line([(rx + 40, ryb + 50), (bait[0] - 30, bait[1])], (190, 196, 196), 3)
+            pen.poly([(bait[0] - 34, bait[1]), (bait[0] + 10, bait[1] - 16), (bait[0] + 34, bait[1]), (bait[0] + 10, bait[1] + 16)], (186, 196, 204))
+            pen.poly([(bait[0] - 34, bait[1]), (bait[0] - 54, bait[1] - 14), (bait[0] - 54, bait[1] + 14)], (160, 170, 178))
+        pen0.flush()
+        lens, lpos, bait = [None if q is None else pen._p(*q) for q in (lens, lpos, bait)]
+        target = lpos or bait or (lens[0] + 400, lens[1] + 40)
+        # ---- squid (behind the light so the beam washes over it)
+        if act != "none" and act != "shadow":
+            k, cx, cy, lit, a, flip, rot = 1.0, W * .7, H * .5, .9, 1.0, False, 0
+            head_t = None
+            if act == "approach":
+                p = ease(prog(t, .1, d * .85))
+                k0, k1 = (.5, .7) if "far" in types else (.6, 1.0)
+                k = k0 + (k1 - k0) * p
+                stop = 140 if "far" in types else 40
+                cx = W * 1.15 + (target[0] + L * k * .5 + stop - W * 1.15) * p
+                cy = target[1] + 150 * (1 - p) + 10
+                lit = .35 + .6 * p
+                if light == "white_to_off":                                            # it only comes in once our lights are off
+                    p = ease(prog(t, d * .55, d))
+                    cx = W * 1.12 + (target[0] + L * .5 + 60 - W * 1.12) * p
+                    cy = target[1] + 120 * (1 - p)
+                    lit, a = .18, .4 + .6 * p
+            elif act == "attack":
+                lunge = ease(prog(t, d * .3, hit))
+                k = .55 + .45 * lunge
+                cx0, cy0 = W * .8, target[1] - 160
+                cx1, cy1 = target[0] + L * k * .5 - 10, target[1] + 6
+                cx, cy = cx0 + (cx1 - cx0) * lunge, cy0 + (cy1 - cy0) * lunge
+                if t > hit:
+                    cx += 8 * math.sin(t * 30) * math.exp(-(t - hit) * 3)
+                lit = .45 + .5 * lunge
+            elif act == "flee":
+                go = prog(t, d * .38, d * .38 + .55)
+                cx = W * .66 + 1200 * go ** 2 + math.sin(t * 1.5) * 10
+                cy = target[1] - 40 - 260 * go ** 2
+                lit = .95
+            elif act == "watch":
+                fade = ease(prog(t, d * .55, d * .85))
+                k = .5
+                cx, cy = W * .74 + 160 * fade, lens[1] - 150 + math.sin(t * .9) * 10
+                lit, a = .3, 1 - fade
+            elif act == "grab":
+                p = ease(prog(t, .1, d * .45))
+                k = .7 + .3 * p
+                cx = W * 1.1 + (target[0] + L * k * .5 + 90 - W * 1.1) * p
+                cy = target[1] + 90 * (1 - p)
+                lit = .4 + .5 * p
+                head_t = prog(t, d * .5, d * .5 + .25)
+            elif act == "rise":
+                p = ease(prog(t, .05, d * .9))
+                rot = 90
+                cx = target[0] + 150
+                cy = H + L * .6 - (H + L * .6 - (target[1] + 40)) * p
+                lit = .55 + .4 * p
+            elif act == "follow":
+                k = .72
+                cx, cy = W * .6 + math.sin(t * .5) * 40, lens[1] + 250 + math.sin(t * .9) * 18
+                lit = .4
+            elif act == "pass":
+                p = prog(t, 0, d)
+                k = .85
+                cx = W * 1.2 - W * 1.15 * p
+                cy = target[1] - 30 + math.sin(t * .8) * 16
+                lit = .9
+            _squid_draw(im, L, k, cx, cy, lit, a, flip, rot)
+            if act == "flee" and t > d * .38:                                          # ink cloud left behind
+                s_ = t - d * .38
+                pen = Pen(im)
+                for ox, oy, sz in ink:
+                    r = (20 + 110 * ease(min(s_ / 1.1, 1))) * sz
+                    pen.ell(W * .62 + ox * (1 + s_), target[1] - 40 + oy * (1 + s_), r, fill=(14, 6, 10, int(235 * max(0, 1 - s_ / 3.5))))
+                pen.flush()
+            if act == "attack" and t > d * .3 + .2:
+                pen = Pen(im)
+                base = _head(L, k, cx, cy)
+                _grab_arms(pen, base, bait, ease(prog(t, d * .3 + .2, hit + .1)), k, t, t > hit)
+                pen.flush()
+            if act == "grab" and head_t and head_t > 0:
+                pen = Pen(im)
+                base = _head(L, k, cx, cy)
+                _grab_arms(pen, base, target, ease(head_t), k, t, head_t >= 1)
+                pen.flush()
+        if lit_m > 0 and act != "shadow":
+            _paste_cone(im, light, lens[0], lens[1], ang, lit_m, "sweep" not in types)
+            if light == "flash" and lit_m > .6:                                        # the strobe lifts the whole water for a beat
+                ImageDraw.Draw(im, "RGBA").rectangle((0, 0, W, H), fill=(220, 236, 240, int(34 * lit_m)))
+        if light == "red" and act != "shadow":
+            ImageDraw.Draw(im, "RGBA").rectangle((0, 0, W, H), fill=(80, 6, 10, 44))
+        if lpos:
+            pen = Pen(im, (lpos[0] - 130, lpos[1] - 130, lpos[0] + 130, lpos[1] + 130))
+            grabbed = act == "grab" and prog(t, d * .5, d * .5 + .25) >= 1
+            _lure(pen, lpos[0], lpos[1], t * (2.2 if grabbed else 1), (.55 + .45 * abs(math.sin(t * 9)) if grabbed else 1.0) if lure_on else .22)
+            pen.flush()
+        pen = Pen(im, (lens[0] - 24, lens[1] - 24, lens[0] + 24, lens[1] + 24))
+        pen.ell(lens[0], lens[1], 16, fill=(255, 255, 255, int(255 * max(lit_m, .25))))
+        pen.flush()
+        for m in range(max(m0, 0), int(cur + 320), 100):
+            yy = H * .47 + (m - cur) * ppm
+            if -20 < yy < H + 20:
+                F.T(im, f"{m:,} M", gx + 22, yy, 28, F.MUTED, 1, "l", F.MONT, 2)
+        F.T(im, f"{int(cur):,} M", W * .05, H * .9, 72, F.INK, 1, "l", F.ANTON)
+        if "rec" in types:
+            _rec(im, t)
+        if "subscribe" in types:
+            _subscribe(im, t, d * .45)
     return .35, ctx.idx, frame
 
 

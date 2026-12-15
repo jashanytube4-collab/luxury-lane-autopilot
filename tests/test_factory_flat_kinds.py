@@ -89,3 +89,50 @@ def test_cam_word():
     assert PA.cam_word("pan-r: move: whole world") == "pan-r"
     assert PA.cam_word("pull back from the sketch") == "pull"
     assert PA.cam_word("push down with the rig") == "push"
+
+
+def test_cam_drop_v5_rigs_lights_and_squid_moves():
+    """cam_drop v5 (2026-12-16): sub / medusa / rov rigs, light cones, e-jelly lure and squid moves are built, draw a full picture
+    from frame one, and the old plain line camera keeps its pilot path."""
+    for rig in ("line_camera", "sub", "medusa", "rov"):
+        for light in ("white", "dim", "red", "flash", "white_to_off"):
+            assert supported({"kind": "cam_drop", "rig": rig, "light": light, "squid": "approach"})
+    assert not supported({"kind": "cam_drop", "rig": "bathysphere"})
+    assert not supported({"kind": "cam_drop", "rig": "sub", "squid": "dance"})
+    scenes = [
+        {"kind": "cam_drop", "rig": "sub", "light": "white", "squid": "flee", "depth_to": 800, "types": ["sweep"]},
+        {"kind": "cam_drop", "rig": "medusa", "light": "red", "lure": True, "squid": "grab", "depth_to": 700, "types": ["rec"]},
+        {"kind": "cam_drop", "rig": "rov", "light": "dim", "squid": "approach", "depth_to": 600},
+        {"kind": "cam_drop", "rig": "medusa", "light": "red", "lure": True, "squid": "shadow", "depth_to": 900},
+        {"kind": "cam_drop", "rig": "line_camera", "light": "flash", "squid": "attack", "depth_to": 900},
+    ]
+    for sc in scenes:
+        im, base, _ = _frame(sc, 0.0, 3.4)
+        assert _changed(im, base) > F.W * F.H * .2, sc
+        a, _, _ = _frame(sc, 0.4, 3.4)
+        b, _, _ = _frame(sc, 2.6, 3.4)
+        assert _changed(a, b) > 0, sc                          # it moves
+
+
+def test_cam_drop_v5_sounds_and_light_switch():
+    _, _, ctx = _frame({"kind": "cam_drop", "rig": "line_camera", "light": "flash", "squid": "attack", "depth_to": 900}, 0.0, 3.4)
+    names = [n for _, n in ctx.events]
+    assert "impact" in names and "ping" in names               # the strike + the strobe
+    _, _, ctx = _frame({"kind": "cam_drop", "rig": "sub", "light": "white", "squid": "flee"}, 0.0, 3.6)
+    assert any(n == "whoosh" for _, n in ctx.events)
+    from tools.factory.flat_kinds import _light_level
+    assert _light_level("white_to_off", 0.5, 3.6) == 1.0 and _light_level("white_to_off", 3.4, 3.6) == 0.0
+    assert min(_light_level("flash", t / 30, 3.0) for t in range(90)) > .1   # the strobe never goes fully black
+
+
+def test_cam_drop_plain_line_camera_unchanged():
+    from tools.factory import flat_kinds as K
+    sc = {"kind": "cam_drop", "rig": "line_camera", "depth_to": 1000}
+    ctx = F.Ctx(PROF, 1, 0, 3.0)
+    assert K.s_cam_drop(sc, ctx)[0] == K._cam_drop_line(sc, F.Ctx(PROF, 1, 0, 3.0))[0]
+    a, _, _ = _frame(sc, 1.2)
+    ctx2 = F.Ctx(PROF, 1, 0, 3.0)
+    depth, seed, fr = K._cam_drop_line(sc, ctx2)
+    b = F.backdrop(1.2, depth, seed)
+    fr(1.2, b)
+    assert _changed(a, b) == 0

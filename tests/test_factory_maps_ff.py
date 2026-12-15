@@ -274,3 +274,37 @@ def test_batch7b_cutaway_lng_and_room_queue_bypass():
     g = lambda x: ((x[..., 0] > 190) & (x[..., 1] > 140) & (x[..., 2] < 90)).sum()
     assert g(f0) > 0.8 * g(f2)                                       # room already drawn on frame one ('back in the room')
     assert g(f3) > g(f2) + 2000                                      # gold pipes added
+
+
+def test_batch8_zone_daynight_unfold_alarm():
+    """v4 full 6d/16b zone (sea-only hatched area, grows), 18d daynight (night side dark, moves west), 18a unfold alarm rings."""
+    try:
+        maps.data()
+    except Exception as e:  # noqa: BLE001
+        pytest.skip(f"Natural Earth not cached: {e}")
+    red = lambda x: ((x[..., 0] > 70) & (x[..., 0] > x[..., 1] * 1.8) & (x[..., 0] > x[..., 2] * 1.6)).sum()
+    zone = [{"pts": [[26.95, 56.5], [26.0, 57.2], [25.2, 55.6], [25.6, 52.8], [27.2, 51.5], [26.9, 54.2]], "color": "red", "at": 0.1,
+             "grow": 1.6}]
+    S = maps.Scene({"view": {"lat": 26.4, "lon": 54.5, "span": 7}, "zone": zone, "names": False}, PROF, 2.8, None, 0)
+    assert (0.1, "m_draw") in S.events
+    r = [red(np.asarray(S.frame(t).convert("RGB"), np.int16)) for t in (0.05, 0.9, 2.6)]
+    assert r[0] < 2000 < r[1] < r[2]                                   # spreads from its first point
+    land = np.asarray(S.last_mask) > 200
+    a = np.asarray(S.frame(2.6).convert("RGB"), np.int16)
+    assert red(a * land[..., None]) < 0.03 * r[2]                      # sea only
+    band = maps.Scene({"view": {"lat": 26.62, "lon": 56.4, "span": 1.3}, "names": False,
+                       "zone": [{"pts": [[26.55, 56.2], [26.65, 56.6]], "color": "red", "at": 0.0, "width": 0.08, "grow": 1.2}]},
+                      PROF, 2.6, None, 0)
+    assert red(np.asarray(band.frame(2.5).convert("RGB"), np.int16)) > 3 * red(np.asarray(band.frame(0.3).convert("RGB"), np.int16))
+    D = maps.Scene({"view": {"lat": 26.55, "lon": 56.35, "span": 2.0}, "daynight": {"at": 0.0, "dur": 2.9, "cycles": 3}, "names": False},
+                   PROF, 3.0, None, 0)
+    cols = lambda t: np.asarray(D.frame(t).convert("L"), np.float32)[300:700].mean(0)
+    c1, c2 = cols(1.0), cols(1.1)
+    assert c1.max() - c1.min() > 12                                    # a visible day / night split across the screen
+    lag = max(range(-200, 1), key=lambda k: np.corrcoef(c1[400:1500], c2[400 + k:1500 + k])[0, 1])
+    assert lag < -20                                                   # the terminator travels east -> west
+    U = maps.Scene({"unfold": {"lat": 26.6, "lon": 55.2, "span": 9, "panels": 4, "at": 0.0, "dur": 1.2, "rose": True, "lanes": False,
+                               "alarm_at": 1.4}}, PROF, 3.0, None, 0)
+    assert (1.4, "m_thud") in U.events and len(U.ff.alarms) == 5
+    a1, a2 = (np.asarray(U.frame(t).convert("RGB"), np.int16) for t in (1.35, 2.6))
+    assert red(a2) > red(a1) + 3000                                    # rings + red sheet edge after alarm_at

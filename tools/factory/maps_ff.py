@@ -21,6 +21,8 @@ opening) and returns SFX events through the Scene (m_ping / m_thud / m_pan / m_d
   unfold: {lat, lon, span, panels, at, dur, rose, lanes}   the normal map of that view printed on a chart sheet on a dark desk;
          it opens panel by panel (perspective warp, crease shading, m_thud per panel), then a compass rose draws itself and the
          outbound (gold) / inbound (cyan) lanes ink in. Slow push-in.
+         unfold_alarm: + alarm_at (+ alarms [[lat, lon], ..], default 5 Gulf / strait spots): once the sheet lies flat, red alarm
+         rings flash at the spots one after another and keep beating, the sheet takes a faint red edge glow (m_thud, m_ping).
   tilt: {pitch, yaw_from, yaw_to, relief}   WRAPS the normal map scene (Scene.map_frame): the map lies like a 3D table (pitch deg),
          the view orbits yaw_from -> yaw_to, hazy horizon over the far edge; relief: land gets a dark extrusion edge + a light sweep.
   room: {at, door_at, tankers, floor: gulf}   isometric room in gold line work, the Gulf outline faint on its navy floor, tankers at
@@ -54,6 +56,14 @@ RED = (205, 52, 48)
 OUT_LANE = [[26.1, 54.8], [26.4, 55.5], [26.55, 56.0], [26.5, 56.5], [26.2, 56.9], [25.7, 57.3]]    # Hormuz TSS outbound (lat, lon)
 IN_LANE = [[25.8, 57.4], [26.3, 57.0], [26.62, 56.55], [26.68, 56.0], [26.5, 55.4], [26.2, 54.7]]   # inbound
 _C = {}
+ALARM_SPOTS = [[26.57, 56.25], [26.5, 52.6], [25.0, 57.3], [25.95, 54.4], [27.2, 51.2]]   # strait, mid Gulf, Gulf of Oman, off Dubai, north Gulf (all open water)
+ALARM_GAP = 0.18
+
+
+def wpts_xy(pts, cx, cy, z, sx, sy):
+    """[[lat, lon], ..] -> screen xy of the normal map camera (cx, cy, z, sx, sy)."""
+    from .maps import merc
+    return [((merc(a, b)[0] - cx) * z + sx, (merc(a, b)[1] - cy) * z + sy) for a, b in pts]
 
 
 def kind_of(sc):
@@ -982,6 +992,15 @@ class Unfold(Kind):
             wp = smooth(wpts(lane), 10)
             return np.column_stack([((wp[:, 0] - cx) * z + sx) * kx, ((wp[:, 1] - cy) * z + sy) * ky])
         self.lanes = [to_sheet(OUT_LANE), to_sheet(IN_LANE)]
+        self.ta = float(p["alarm_at"]) if p.get("alarm_at") is not None else None
+        if self.ta is not None:
+            self.ta = max(self.ta, self.t_ink)                              # rings only on the flat sheet
+            spots = p.get("alarms") or ALARM_SPOTS
+            self.alarms = np.array(wpts_xy(spots, cx, cy, z, sx, sy), np.float64) * [kx, ky]   # sheet px
+            self.ev(self.ta, "m_thud")
+            for j in (2, 4):
+                if j < len(spots):
+                    self.ev(self.ta + ALARM_GAP * j, "m_ping")
 
     def _sheet(self):
         key = ("unfold", self.p.get("lat"), self.p.get("lon"), self.p.get("span"))
@@ -1083,10 +1102,41 @@ class Unfold(Kind):
             if self.p.get("rose", True):
                 self.rose(od, t - self.t_ink)
             im.alpha_composite(ov)
+        if self.ta is not None and t >= self.ta:
+            self.alarm(im, t - self.ta)
         ko = ease((t - self.t0) / max(self.dur, 0.1))                       # starts close on the folded sheet, pulls out as it opens,
         im = push_crop(im, 1.45 - 0.45 * ko + 0.07 * ease((t - self.t_ink) / max(self.d - self.t_ink, 0.1)))   # then a slow push-in
         footer(im, self.src)
         return im
+
+    def alarm(self, im, el):
+        """red alarm rings: spot j lights at j * ALARM_GAP (dot pops out_back), then beats every 0.7 s with two expanding rings;
+        the sheet edge glows faint red, pulsing with the first spot."""
+        gl = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        gd = ImageDraw.Draw(gl)
+        ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        od = ImageDraw.Draw(ov)
+        beat = 0.5 + 0.5 * math.cos(2 * math.pi * el / 0.7)
+        ek = ease(el / 0.4)
+        gd.rectangle((self.x0 - 6, self.y0 - 6, self.x0 + self.SW + 6, self.y0 + self.SH + 6), outline=RED + (int((90 + 90 * beat) * ek),), width=18)
+        for j, (x, y) in enumerate(self.alarms):
+            e = el - ALARM_GAP * j
+            if e <= 0:
+                continue
+            x, y = x + self.x0, y + self.y0
+            p = out_back(min(e / 0.3, 1.0))
+            for k in range(2):                                              # two rings per beat, 0.35 s apart
+                ph = ((e - 0.35 * k) % 0.7) / 0.7 if e >= 0.35 * k else None
+                if ph is None:
+                    continue
+                r = 16 + 74 * ease(ph)
+                a = int(235 * (1 - ph) ** 1.4)
+                od.ellipse((x - r, y - r, x + r, y + r), outline=(240, 70, 60, a), width=5)
+            r = 13 * p
+            gd.ellipse((x - 34, y - 34, x + 34, y + 34), fill=RED + (int(150 * min(p, 1) * (0.6 + 0.4 * beat)),))
+            od.ellipse((x - r, y - r, x + r, y + r), fill=(240, 70, 60, 255), outline=(255, 235, 230, 255), width=3)
+        im.alpha_composite(gl.filter(ImageFilter.GaussianBlur(14)))
+        im.alpha_composite(ov)
 
     def rose(self, d, el):
         """compass rose bottom-left of the sheet: ring draws round, then the 8 points pop out, slight spin settles."""

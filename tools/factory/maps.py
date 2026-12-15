@@ -29,7 +29,13 @@ A beat carries  "scene": {...} | [{...},{...}]  (shown one after another, option
           beside the map (map shifts left like panel); the first `hi` icons gold, the rest grey, label lands under it (m_thud)
   chart:  {"title":"..","kind":"line|bars","series":[[x 0-1,y 0-1],..] | "bars":[{"label":"A","value":12}],"marks":[{"x":0.55,"label":"INCIDENT"}],
            "at":0.6,"dur":2.4,"real":false}   panel-sized box; the gold line builds left->right with glow + area fill, marks drop a dashed
-          vertical + pill when the line reaches them (m_ping); footer ILLUSTRATIVE unless real: true"""
+          vertical + pill when the line reaches them (m_ping); footer ILLUSTRATIVE unless real: true
+  zone:   [{"pts":[[lat,lon],..],"color":"red","at":0.3,"hatch":true,"grow":0.9,"width":0.03,"sea_only":true}]   translucent area on
+          its own RGBA layer: 2 pts = band along the line (`width` deg wide), >= 3 pts = polygon; grows from its first point over
+          `grow` s (band extends, polygon spreads as a soft circle), drifting diagonal hatch, dashed bright edge, slow breathing;
+          sea_only keeps it off the land (m_draw at `at`)
+  daynight: {"at":0,"dur":2.9,"cycles":3}   a soft day/night terminator sweeps east -> west across the map `cycles` times: night side
+          deep blue with warm coast lights, day side a faint warm wash; a small sun rides the day side and a moon the night side"""
 import json
 import math
 import re
@@ -138,6 +144,13 @@ def find(name):
         if n in c["names"]:
             return c
     raise KeyError("unknown country: " + str(name))
+
+
+def _xy_sum():
+    """x + y per pixel (int32, cached) for drifting diagonal hatch."""
+    if "xy" not in _G:
+        _G["xy"] = (np.arange(W, dtype=np.int32)[None, :] + np.arange(H, dtype=np.int32)[:, None])
+    return _G["xy"]
 
 
 def haversine(a, b):
@@ -419,6 +432,9 @@ class Scene:
         if self.card:
             for i in range(len(self.card["items"])):
                 self.events.append((0.3 + i * 0.6, "m_ping"))
+        self.zones = [dict(z_, t=self.at(z_, 0.8, "m_draw")) for z_ in sc.get("zone", [])]
+        self.daynight = dict(sc["daynight"]) if sc.get("daynight") else None
+        self._lights = None
         self.text = sc.get("text")
         self.dim = 0.62 if (self.card or self.text) else 0.0
         self.disputed = any(f.get("style") == "disputed" for f in self.fills_raw())
@@ -562,6 +578,10 @@ class Scene:
         for text, (lx, ly), a, f in lab:
             if 40 < lx < W - 40 and 70 < ly < 850:
                 pill(im, (lx, ly), text, 34, alpha=min(a, 1), anchor="m", under=col(f.get("color", "red")))
+        if self.daynight:
+            self.draw_daynight(im, t, cx, cy, z, sx, sy)
+        if self.zones:
+            self.draw_zones(im, t, cx, cy, z, sx, sy)
         # fronts
         glowl = Image.new("RGBA", (W // 2, H // 2), (0, 0, 0, 0))
         gd = ImageDraw.Draw(glowl)
@@ -751,6 +771,114 @@ class Scene:
         elif self.sc.get("src"):
             pill(im, (40, 1048), "SOURCE: " + self.sc["src"].upper(), 20, fill=(8, 10, 14, 200), under=None, fg=(190, 195, 205))
         return im
+
+    # --- zone (hatched area / band) + day-night sweep --------------------------------
+    def draw_zones(self, im, t, cx, cy, z, sx, sy):
+        sea = None
+        for zn in self.zones:
+            a = ease((t - zn["t"]) / 0.35)
+            if a <= 0:
+                continue
+            g = ease((t - zn["t"]) / max(float(zn.get("grow", 0.9)), 0.05))
+            wp = np.array(wpts(zn["pts"]), np.float64)
+            pl = np.column_stack([(wp[:, 0] - cx) * z + sx, (wp[:, 1] - cy) * z + sy])
+            m = Image.new("L", (W, H), 0)
+            md = ImageDraw.Draw(m)
+            if len(pl) == 2:                                     # band along a line, extends from its first point
+                wpx = max(float(zn.get("width", 0.03)) / 360.0 * z, 6.0)
+                p0, p1 = pl[0], pl[0] + (pl[1] - pl[0]) * max(g, 0.02)
+                dv = (p1 - p0) / max(np.hypot(*(p1 - p0)), 1e-6)
+                nv = np.array([-dv[1], dv[0]]) * wpx / 2
+                quad = [tuple(p0 + nv), tuple(p1 + nv), tuple(p1 - nv), tuple(p0 - nv)]
+                md.polygon(quad, fill=255)
+                edges = [[tuple(p0 + nv), tuple(p1 + nv)], [tuple(p0 - nv), tuple(p1 - nv)]]
+            else:                                                # polygon, spreads from its first point as a soft circle
+                ring = [tuple(q) for q in pl.tolist()]
+                md.polygon(ring, fill=255)
+                edges = [ring + ring[:1]]
+                if g < 1:
+                    rmax = float(np.hypot(*(pl - pl[0]).T).max()) + 40
+                    rv = Image.new("L", (W, H), 0)
+                    r = rmax * g
+                    ImageDraw.Draw(rv).ellipse((pl[0][0] - r, pl[0][1] - r, pl[0][0] + r, pl[0][1] + r), fill=255)
+                    m = ImageChops.multiply(m, rv.filter(ImageFilter.GaussianBlur(28)))
+            e = Image.new("L", (W, H), 0)
+            ed = ImageDraw.Draw(e)
+            for eg in edges:
+                dash_line(ed, eg, 255, 4, 22, 12, t * 40)
+            if len(pl) > 2 and g < 1:
+                e = ImageChops.multiply(e, m.point(lambda v: 255 if v > 60 else v * 4))
+            if zn.get("sea_only", True) and getattr(self, "last_mask", None) is not None:
+                if sea is None:
+                    sea = ImageChops.invert(self.last_mask.filter(ImageFilter.GaussianBlur(2)))
+                m = ImageChops.multiply(m, sea)
+                e = ImageChops.multiply(e, sea)
+            mf = np.asarray(m, np.float32) / 255.0
+            breath = 0.88 + 0.12 * math.sin(t * 2 * math.pi / 1.6)
+            alpha = mf * 0.30
+            if zn.get("hatch", True):
+                st = ((_xy_sum() + int(t * 36)) % 26) < 9
+                alpha = alpha + mf * st * 0.34
+            alpha = np.maximum(alpha * breath, np.asarray(e, np.float32) / 255.0 * 0.95) * a
+            cc = col(zn.get("color", "red"), PALETTE["red"])
+            lay = Image.new("RGBA", (W, H), cc + (0,))
+            lay.putalpha(Image.fromarray(np.clip(alpha * 255, 0, 255).astype(np.uint8)))
+            im.alpha_composite(lay)
+
+    def draw_daynight(self, im, t, cx, cy, z, sx, sy):
+        dn = self.daynight
+        t0, dur = float(dn.get("at", 0.0)), max(float(dn.get("dur", self.d)), 0.2)
+        cyc = float(dn.get("cycles", 1))
+        fade = ease((t - t0) / 0.3)
+        if fade <= 0:
+            return
+        u = cyc * min(max((t - t0) / dur, 0.0), 1.0) + 0.15      # starts with the sun up over the middle-left, dusk coming from the east
+        x = np.arange(W, dtype=np.float32) / W
+        c = np.cos(2 * math.pi * (x + u))                          # +1 = midnight, -1 = noon; pattern moves west as u grows
+        night = np.clip((c + 0.25) / 0.9, 0, 1)
+        night = night * night * (3 - 2 * night)                    # soft terminator ~0.2 W wide
+        day = np.clip((-c - 0.2) / 0.8, 0, 1)
+        row = lambda v: Image.fromarray(np.clip(v * 255, 0, 255).astype(np.uint8)[None, :]).resize((W, H), Image.BILINEAR)
+        lay = Image.new("RGBA", (W, H), (6, 12, 38, 0))
+        lay.putalpha(row(night * 0.62 * fade))
+        im.alpha_composite(lay)
+        warm = Image.new("RGBA", (W, H), (255, 196, 120, 0))
+        warm.putalpha(row(day * 0.10 * fade))
+        im.alpha_composite(warm)
+        if self._lights is None:                                   # coast lights: land pixels near the shore, kept in world coords
+            m = np.asarray(self.last_mask, np.uint8)
+            inner = np.asarray(self.last_mask.filter(ImageFilter.MinFilter(9)).filter(ImageFilter.GaussianBlur(10)), np.uint8)
+            yy, xx = np.nonzero((m > 128) & (inner < 200))
+            rng = np.random.default_rng(self.idx * 7 + 3)
+            k = rng.choice(len(xx), size=min(260, len(xx)), replace=False) if len(xx) else np.array([], int)
+            self._lights = (np.column_stack([cx + (xx[k] - sx) / z, cy + (yy[k] - sy) / z]), rng.random(len(k)), rng.random(len(k)))
+        wp, ph, sz = self._lights
+        d = ImageDraw.Draw(im, "RGBA")
+        if len(wp):
+            px = (wp[:, 0] - cx) * z + sx
+            py = (wp[:, 1] - cy) * z + sy
+            for i in range(len(px)):
+                if not (0 <= px[i] < W and 0 <= py[i] < H):
+                    continue
+                n = night[int(px[i])] * fade
+                if n < 0.25:
+                    continue
+                tw = 0.75 + 0.25 * math.sin(t * 9 + ph[i] * 6.28)
+                a = int(255 * min((n - 0.25) / 0.5, 1) * tw)
+                r = 1.2 + 1.3 * sz[i]
+                d.ellipse((px[i] - r * 2.6, py[i] - r * 2.6, px[i] + r * 2.6, py[i] + r * 2.6), fill=(255, 190, 90, a // 6))
+                d.ellipse((px[i] - r, py[i] - r, px[i] + r, py[i] + r), fill=(255, 226, 150, a))
+        for k, is_sun in ((0.5, True), (0.0, False)):               # sun at noon (phase .5), moon at midnight (phase 0)
+            xs = ((k - u) % 1.0) * W
+            for x_ in (xs, xs - W, xs + W):
+                if -60 < x_ < W + 60:
+                    y_ = 120 + 40 * (abs(x_ - W / 2) / (W / 2)) ** 2   # a shallow arc across the sky
+                    if is_sun:
+                        for rr, aa in ((54, 40), (40, 70), (26, 255)):
+                            d.ellipse((x_ - rr, y_ - rr, x_ + rr, y_ + rr), fill=(255, 214, 120, int(aa * fade)))
+                    else:
+                        d.ellipse((x_ - 22, y_ - 22, x_ + 22, y_ + 22), fill=(226, 232, 245, int(235 * fade)))
+                        d.ellipse((x_ - 10, y_ - 28, x_ + 30, y_ + 14), fill=(14, 22, 44, int(235 * fade)))
 
     # --- movers (icons sailing along a path) ------------------------------------
     MOVER_HULL = [(24, 0), (16, -7), (-20, -7), (-23, -4), (-23, 4), (-20, 7), (16, 7)]

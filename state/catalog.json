@@ -5524,8 +5524,10 @@
   "long": "2026-10-27"
  },
  "hamdan bin mohammed crowns winner of global teacher prize": {
-  "last_short": "2026-11-22",
+  "exp": "E8-question",
+  "last_short": "2026-12-19",
   "long": "2026-10-31",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 8,
   "recut": true,
@@ -5550,8 +5552,25 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    15.86,
+    17.509999999999998
+   ],
+   [
+    58.86,
+    60.95
+   ],
+   [
+    145.22,
+    149.62
+   ],
+   [
+    244.98,
+    247.35
+   ]
+  ],
   "video_len": 307
  },
  "hamdan bin mohammed crowns winners of maktoum bin rashid cup at al marmoum s camel racing festival": {

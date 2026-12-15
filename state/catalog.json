@@ -561,8 +561,9 @@
   "video_len": 171
  },
  "dubai crown prince honours winners of hamdan bin mohammed award for innovation in projects management": {
-  "last_short": "2026-12-18",
+  "last_short": "2026-12-19",
   "long": "2026-10-30",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 24,
   "recut": true,
@@ -615,7 +616,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 2,
+  "shorts_made": 3,
   "shot_ranges": [
    [
     6.173,
@@ -644,6 +645,22 @@
    [
     236.241,
     238.586
+   ],
+   [
+    142.58,
+    145.19
+   ],
+   [
+    150.9,
+    153.79
+   ],
+   [
+    157.98,
+    162.38
+   ],
+   [
+    220.85999999999999,
+    223.23
    ]
   ],
   "video_len": 253

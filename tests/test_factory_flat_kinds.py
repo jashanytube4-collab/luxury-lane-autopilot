@@ -54,7 +54,8 @@ def test_stamp_prop_adds_impact_sound():
 def test_supported_variants():
     assert supported({"kind": "encounter", "action": "drag"})
     assert not supported({"kind": "encounter", "action": "sonar"})
-    assert not supported({"kind": "stage", "bg": "lab", "figures": [], "props": []})
+    assert supported({"kind": "stage", "bg": "lab", "figures": [], "props": []})
+    assert not supported({"kind": "stage", "bg": "kitchen", "figures": [], "props": []})
     assert not supported({"kind": "glow"})
     assert supported({"kind": "ocean"})
 

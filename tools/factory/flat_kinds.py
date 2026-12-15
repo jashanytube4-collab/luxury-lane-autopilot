@@ -16,6 +16,7 @@ import random
 from PIL import Image, ImageDraw, ImageFilter
 
 from . import flat as F
+from . import flat_lab as LAB
 from .tech import font, ease, prog
 
 W, H = F.W, F.H
@@ -25,10 +26,10 @@ SIL = (12, 17, 22)
 PARCH, INKC = (216, 200, 166), (82, 54, 32)
 _C = {}
 
-BGS = ("deck", "whaler_deck", "shore", "cabin", "page")
-POSES = ("stand", "point", "look", "dismiss", "cut", "write")
+BGS = ("deck", "whaler_deck", "shore", "cabin", "page", "lab")
+POSES = ("stand", "point", "look", "dismiss", "cut", "write", "read", "think", "shrug", "sit", "hold", "stand_f")
 PROPS = ("lantern", "arm", "kraken_sketch", "stamp", "beak", "gull", "boot", "belly", "beak_pile", "island_hump", "fog", "candle",
-         "book", "kraken_engraving", "tear")
+         "book", "kraken_engraving", "tear") + LAB.PROPS
 ACTIONS = ("approach", "island", "drag")
 PARTS = ("eye_plate", "reveal")
 NEW = ("stage", "encounter", "anatomy", "cam_drop", "glow", "split", "timeline")
@@ -149,14 +150,27 @@ def _dirv(theta, s):
 def figure(pen, x, fy, h, pose, t, flip=False, col=SIL, hat=None, k=0):
     s = -1 if flip else 1
     bob = math.sin(t * 2.1 + k) * h * .006
-    hip = (x, fy - .47 * h + bob)
-    sh = (x + s * .012 * h, fy - .775 * h + bob)
-    head = (x + s * .022 * h, fy - .885 * h + bob)
+    drop = .2 * h if pose == "sit" else 0                     # seated: body lower, thighs forward on a stool
+    shr = .025 * h * max(0.0, math.sin(t * 2.6 + k)) ** 3 if pose == "shrug" else 0
+    hip = (x, fy - .47 * h + bob + drop)
+    sh = (x + s * .012 * h, fy - .775 * h + bob + drop - shr)
+    head = (x + s * .022 * h, fy - .885 * h + bob + drop - shr * .5)
     step = math.sin(t * 1.3 + k) * .006 * h
-    pen.line([hip, (x - .05 * h + step, fy)], col, .078 * h)
-    pen.line([hip, (x + .055 * h - step, fy)], col, .078 * h)
-    pen.ell(x - .05 * h + step + s * .02 * h, fy - .012 * h, .045 * h, .022 * h, fill=col)
-    pen.ell(x + .055 * h - step + s * .02 * h, fy - .012 * h, .045 * h, .022 * h, fill=col)
+    if pose == "sit":
+        pen.poly([(x - .09 * h, hip[1] + .03 * h), (x + .09 * h, hip[1] + .03 * h), (x + .07 * h, hip[1] + .06 * h), (x - .07 * h, hip[1] + .06 * h)], col)
+        pen.line([(x, hip[1] + .05 * h), (x - .06 * h, fy), (x, hip[1] + .05 * h), (x + .06 * h, fy)], col, .018 * h)   # stool legs
+        for o in (-.012, .02):
+            kn = (x + s * .2 * h, hip[1] + o * h)
+            pen.line([(hip[0], hip[1] + o * h), kn, (kn[0], fy)], col, .074 * h)
+            pen.ell(kn[0] + s * .03 * h, fy - .012 * h, .045 * h, .022 * h, fill=col)
+    else:
+        pen.line([hip, (x - .05 * h + step, fy)], col, .078 * h)
+        pen.line([hip, (x + .055 * h - step, fy)], col, .078 * h)
+        pen.ell(x - .05 * h + step + s * .02 * h, fy - .012 * h, .045 * h, .022 * h, fill=col)
+        pen.ell(x + .055 * h - step + s * .02 * h, fy - .012 * h, .045 * h, .022 * h, fill=col)
+    if pose == "stand_f":                                     # longer hair to the shoulders + a bun
+        pen.ell(head[0] - s * .03 * h, head[1] + .035 * h, .07 * h, .1 * h, fill=col)
+        pen.ell(head[0] - s * .07 * h, head[1] - .04 * h, .04 * h, fill=col)
     pen.poly([(sh[0] - .078 * h, sh[1] - .01 * h), (sh[0] + .078 * h, sh[1] - .01 * h), (hip[0] + .088 * h, hip[1] + .07 * h),
               (hip[0] - .088 * h, hip[1] + .07 * h)], col)
     pen.ell(head[0], head[1], .072 * h, fill=col)
@@ -180,6 +194,17 @@ def figure(pen, x, fy, h, pose, t, flip=False, col=SIL, hat=None, k=0):
         front, back, tool = (sw, 18), (sw - 14, 26), "spade"
     elif pose == "write":
         front, back, tool = (58, 52 + 8 * math.sin(t * 9 + k)), (-4, 4), "quill"
+    elif pose == "read":
+        front, back, tool = (48, 72 + 2 * w8), (38, 82), "paper"
+    elif pose == "think":                                     # hand to the chin, the other arm across the belly; small taps
+        front, back = (26, 148 + 6 * max(0.0, math.sin(t * 4 + k))), (8, 36)
+    elif pose == "shrug":
+        lift = 28 * max(0.0, math.sin(t * 2.6 + k)) ** 3
+        front, back = (34 + lift * .4, 96 + lift), (-34 - lift * .4, -96 - lift)
+    elif pose == "sit":
+        front, back = (64 + 2 * w8, 34), (52, 40)
+    elif pose == "hold":
+        front, back = (62 + 3 * w8, 58), (-8, 4)
     for (a, b), wd in ((back, .05), (front, .056)):
         ux, uy = _dirv(a, s)
         el = (sh[0] + ux * .27 * h, sh[1] + uy * .27 * h)
@@ -195,6 +220,9 @@ def figure(pen, x, fy, h, pose, t, flip=False, col=SIL, hat=None, k=0):
                      (168, 174, 178))
         if (a, b) == front and tool == "quill":
             pen.line([hd, (hd[0] + s * .03 * h, hd[1] - .1 * h)], (226, 222, 208), .012 * h)
+        if (a, b) == front and tool == "paper":
+            pen.poly([(hd[0] - s * .1 * h, hd[1] - .11 * h), (hd[0] + s * .04 * h, hd[1] - .13 * h), (hd[0] + s * .05 * h, hd[1] + .04 * h),
+                      (hd[0] - s * .09 * h, hd[1] + .06 * h)], (214, 202, 172))
 
 
 # ----------------------------------------------------------------------------- sailing ship sprite (period hull, three masts)
@@ -419,6 +447,9 @@ def s_stage(sc, ctx):
         ev = {"stamp": "impact", "rise": "splash", "wash": "wave", "pile": "impact", "tear": "scratch", "rise_sink": "splash"}.get(p.get("anim"))
         if ev and at > .05:
             ctx.events.append((at, ev))
+    if bg == "lab":
+        ctx.events.extend(LAB.events(props))
+        ctx.events.extend((float(f["at"]) + .1, "impact") for f in figs if float(f.get("at", 0)) > .05)
     hat = "cap" if bg in ("deck", "whaler_deck", "shore") else None
     deck = bg in ("deck", "whaler_deck")
 
@@ -434,6 +465,13 @@ def s_stage(sc, ctx):
         sc_ = float(p.get("scale", 1))
         a = 1.0 if at <= .05 else ease(prog(u, 0, .35))
         pen = Pen(im)
+        if name in LAB.PROPS:
+            if layer == ("back" if name in LAB.WALL else "front"):
+                post = LAB.draw(name, pen, im, p, t, u, x, y, sc_, props, figs, Pen, figure)
+                pen.flush(a)
+                if post:
+                    post()
+            return
         if name == "arm" and layer == "back":
             if deck:
                 g = ease(prog(u, 0, 1.3)) if anim == "rise" else 1
@@ -627,6 +665,11 @@ def s_stage(sc, ctx):
                     im.paste(_glow(int(.12 * W), int(.84 * H), 360, (255, 150, 70), "try"), (0, 0), _glow(int(.12 * W), int(.84 * H), 360, (255, 150, 70), "try"))
                 for p in props:
                     draw_prop(im, p, t, "mid")
+        elif bg == "lab":
+            im.paste(LAB.lab_static(Pen), (0, 0))
+            LAB.lamp(im, Pen, t, .85 + .15 * math.sin(t * 11) if "lamp" in motion else 1)
+            for p in props:
+                draw_prop(im, p, t, "back")
         elif bg == "cabin":
             st = _cabin_static()
             im.paste(st, (0, 0), st)
@@ -645,12 +688,27 @@ def s_stage(sc, ctx):
             F.blit(im, _glow(int(.3 * W), int(.3 * H), 700, (255, 190, 110), "study"), 0, 0, fl)
         fp = Pen(im)
         n = len(figs)
+        late = []
         for k, f in enumerate(figs):
-            hh = {"cabin": .56, "page": .62}.get(bg, .4) * H
-            fy = {"cabin": .97 * H, "page": 1.02 * H, "shore": .9 * H}.get(bg, .93 * H)
+            hh = {"cabin": .56, "page": .62, "lab": LAB.FIG_H}.get(bg, .4) * H
+            fy = {"cabin": .97 * H, "page": 1.02 * H, "shore": .9 * H, "lab": LAB.FIG_Y * H}.get(bg, .93 * H)
+            fa = float(f.get("at", 0))
+            if fa > .05:                                      # steps in from the side: slide + fade on its own pen
+                if t < fa:
+                    continue
+                e = ease(prog(t - fa, 0, .45))
+                late.append((f, k, hh, fy, (1 - e) * 140 * (-1 if f.get("flip") else 1), e))
+                continue
             figure(fp, f.get("x", .5) * W, fy + (6 * math.sin(t * .9) if "rock" in motion else 0), hh, f.get("pose", "stand"), t,
                    bool(f.get("flip")), hat=f.get("hat", "mitre" if bg == "page" and f.get("pose") == "write" else hat), k=k * 1.7 + n)
         fp.flush()
+        for f, k, hh, fy, dx, e in late:
+            lp = Pen(im)
+            figure(lp, f.get("x", .5) * W - dx, fy, hh, f.get("pose", "stand"), t, bool(f.get("flip")), hat=f.get("hat", hat), k=k * 1.7 + n)
+            lp.flush(e)
+        if bg == "lab":
+            st = LAB.bench_front(Pen)
+            im.paste(st, (0, 0), st)
         if bg == "page":
             pen = Pen(im, (0, int(.7 * H), W, H))
             pen.poly([(0, .72 * H), (W, .72 * H), (W, H), (0, H)], (82, 60, 42))
@@ -658,7 +716,7 @@ def s_stage(sc, ctx):
             pen.flush()
         for p in props:
             draw_prop(im, p, t, "front")
-    return .3 if bg in ("cabin", "page") else .25, ctx.idx, frame
+    return .3 if bg in ("cabin", "page", "lab") else .25, ctx.idx, frame
 
 
 # ----------------------------------------------------------------------------- encounter (side cross-section at the surface)

@@ -11271,7 +11271,7 @@
  "hamdan bin mohammed reviews the latest technologies and energy solutions at wetex 2019": {
   "exp": "E8-question",
   "fails": 1,
-  "last_short": "2026-12-18",
+  "last_short": "2026-12-19",
   "long_short": true,
   "montage_exhausted": true,
   "montage_used": 31,
@@ -11341,7 +11341,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 2,
+  "shorts_made": 3,
   "shot_ranges": [
    [
     20.774,
@@ -11362,6 +11362,18 @@
    [
     256.14,
     258.55
+   ],
+   [
+    200.34,
+    202.07
+   ],
+   [
+    240.98,
+    244.42999999999998
+   ],
+   [
+    248.42,
+    251.79
    ]
   ],
   "video_len": 342

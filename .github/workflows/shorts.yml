@@ -108,7 +108,7 @@ jobs:
           if [ -n "$MAX_VIDEOS" ]; then ARGS="$ARGS -n $MAX_VIDEOS"; fi
           if [ "$TEST_EPISODE" = "true" ] && [ "$DRY_RUN" = "true" ]; then ARGS="$ARGS --force-episode"; fi
           # resource log every 3 min, so a killed run shows whether disk or memory ran out
-          ( while true; do echo "RES $(date -u +%H:%M) disk=$(df -h / | awk 'NR==2{print $4}') free_mb=$(free -m | awk 'NR==2{print $7}') swap_used=$(free -m | awk 'NR==3{print $3}') work=$(du -sh work 2>/dev/null | cut -f1)"; sleep 180; done ) &
+          ( while true; do echo "RES $(date -u +%H:%M) disk=$(df -h / | awk 'NR==2{print $4}') free_mb=$(free -m | awk 'NR==2{print $7}') swap_used=$(free -m | awk 'NR==3{print $3}') work=$(du -sh work 2>/dev/null | cut -f1) shm=$(du -sh /dev/shm 2>/dev/null | cut -f1) top=$(ps -eo rss=,comm= --sort=-rss | head -3 | awk '{printf "%s:%dM ", $2, $1/1024}')"; sleep 180; done ) &
           python -m lane.pipeline $ARGS
 
       - name: Attach test videos

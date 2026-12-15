@@ -40,6 +40,22 @@ from .youtube import AuthError, QuotaError, YouTube, key_tag
 log = logging.getLogger("lane.pipeline")
 
 RUN_BUDGET_MIN = 320       # stop starting new videos after this many minutes (GitHub's job limit is 360)
+# Stop starting new videos when the runner's available memory drops below this (MB). Two runs (Dec 14-15) were killed
+# mid-run by the runner (no log, rest of the day lost) after memory fell ~1.8 GB per video; a clean stop keeps the
+# state and the next scheduled run carries on.
+MEM_FLOOR_MB = int(os.environ.get("LANE_MEM_FLOOR_MB", "3500"))
+
+
+def mem_available_mb() -> int | None:
+    """MemAvailable from /proc/meminfo (Linux runners); None elsewhere."""
+    try:
+        with open("/proc/meminfo", encoding="ascii") as f:
+            for line in f:
+                if line.startswith("MemAvailable:"):
+                    return int(line.split()[1]) // 1024
+    except (OSError, ValueError, IndexError):
+        return None
+    return None
 REMIX = "<remix>"           # pseudo event key: old footage re-cut into short new pieces (Studio.make_montage remix=True)
 TOON = "<toon>"                  # pseudo event key: animated cartoon Short (lane/toon.py), needs no footage
 MONTAGE = "<montage>"       # pseudo event key: the montage fallback after the real candidates (Studio.make_montage)
@@ -105,6 +121,19 @@ class Runner:
 
     def over_budget(self) -> bool:
         return time.monotonic() - self.started > RUN_BUDGET_MIN * 60
+
+    def low_memory(self) -> bool:
+        """True when the runner is close to running out of memory: stop cleanly instead of being killed."""
+        import gc
+        gc.collect()
+        free = mem_available_mb()
+        if free is None or free >= MEM_FLOOR_MB:
+            return False
+        if not getattr(self, "_low_mem_noted", False):
+            self._low_mem_noted = True
+            self.report.note(f"Stopping early: only {free} MB memory left (floor {MEM_FLOOR_MB} MB); "
+                             f"{self.made} video(s) made, the next run continues")
+        return True
 
     # ---- setup ---------------------------------------------------------------------------------------
     def connect(self) -> None:
@@ -929,7 +958,7 @@ class Runner:
                 slot["status"] = "missed"
                 self.state.save_day(date_s, plan)
                 continue
-            if self.over_budget() or (self.args.max is not None and self.made >= self.args.max):
+            if self.over_budget() or self.low_memory() or (self.args.max is not None and self.made >= self.args.max):
                 return False
             if slot["type"] == "long":
                 ok = self.fill_long(day, slot, plan)

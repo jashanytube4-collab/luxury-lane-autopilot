@@ -1,6 +1,7 @@
 import pytest
 
-from tools import ab_thumb
+pytest.importorskip("playwright")  # CI self-test has no playwright
+from tools import ab_thumb  # noqa: E402
 
 
 def test_title_test_rejects_empty_and_too_long_titles():

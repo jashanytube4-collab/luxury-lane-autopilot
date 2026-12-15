@@ -22,7 +22,7 @@ import math
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
-from .maps_ff import CYAN, GOLD, H, LAND, W, Kind, backdrop, footer, push_crop, side_hull, vlcc_tile
+from .maps_ff import CYAN, GOLD, H, LAND, W, Kind, backdrop, footer, push_crop, side_hull, stage_pool, vlcc_tile
 from .tech import ease, mix, out_back, prog
 
 RED = (214, 64, 52)
@@ -73,6 +73,7 @@ class Ticker(Kind):
 
     def _screen(self, w, h, lit=1.0):
         s = Image.new("RGBA", (w, h), (10, 20, 30, 255))
+        s.alpha_composite(stage_pool(w / 2, h * 0.45, w * 0.8, h * 0.8, int(110 + 60 * lit), size=(w, h)))   # lit glass
         d = ImageDraw.Draw(s)
         for x in range(30, w, 70):
             d.line((x, 30, x, h - 30), fill=(26, 44, 58, 255), width=1)
@@ -98,6 +99,7 @@ class Ticker(Kind):
     def frame(self, t):
         font, ANTON, MONT = _fonts()
         im = backdrop().copy()
+        im.alpha_composite(stage_pool(W / 2, 520, 1150, 640, 170))          # stage light (graded YAVG >= 22)
         ox = -60 * ease(t / self.d)                                    # slow dolly along the wall
         wall = _layer()
         im.alpha_composite(self._side(420, 560, t, 0), (int(20 + ox * 0.6), 250))

@@ -85,6 +85,21 @@ def make(scene):
 
 
 # ----------------------------------------------------------------------------- shared look
+def stage_pool(cx, cy, rx, ry, alpha=150, col=(46, 92, 118), size=None):
+    """soft teal-navy light pool (RGBA, cached) placed behind dark stages so the channel grade does not crush a shot
+    below shot_ok's YAVG 22 (2026-12-15 full v4: donut, radar, ticker wall, live-vs-price split)."""
+    w, h = size or (W, H)
+    key = ("pool", int(cx), int(cy), int(rx), int(ry), int(alpha), tuple(col), w, h)
+    if key not in _C:
+        yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+        a = np.exp(-1.6 * (((xx - cx) / rx) ** 2 + ((yy - cy) / ry) ** 2))
+        st = np.zeros((h, w, 4), np.uint8)
+        st[..., 0], st[..., 1], st[..., 2] = col
+        st[..., 3] = np.clip(a * alpha, 0, 255).astype(np.uint8)
+        _C[key] = Image.fromarray(st, "RGBA")
+    return _C[key]
+
+
 def backdrop():
     """navy vertical gradient + the map noise + soft vignette (same sea as the map)."""
     if "bg" in _C:
@@ -884,6 +899,7 @@ class Radar(Kind):
         R = self.R
         im = backdrop().copy()
         cxs, cys = self.c
+        im.alpha_composite(stage_pool(cxs, cys, 980, 700, 170))           # stage light (graded YAVG >= 22)
         bez = Image.new("RGBA", (W, H), (0, 0, 0, 0))                        # bezel + glow
         bd = ImageDraw.Draw(bez)
         bd.ellipse((cxs - R - 40, cys - R - 40, cxs + R + 40, cys + R + 40), fill=(20, 26, 34, 255), outline=(60, 70, 82, 255), width=3)

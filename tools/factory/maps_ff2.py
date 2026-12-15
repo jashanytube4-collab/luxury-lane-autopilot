@@ -19,6 +19,7 @@ import math
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
+from .maps_ff import stage_pool
 from .maps_ff import CYAN, GOLD, GREY, H, IN_LANE, LAND, OUT_LANE, W, Kind, _C, backdrop, barrel_tile, footer, lane_pts, \
     lonlat_polys, push_crop, view_xy, vlcc_tile
 from .tech import ease, mix, out_back, prog
@@ -613,6 +614,7 @@ class Split(Kind):
                 left.alpha_composite(tile, (int(q[0] - r), int(q[1] - r)))
         im.paste(push_crop_part(left, 1.0 + 0.05 * ease(t / self.d)), (0, 0))
         rp = Image.new("RGBA", (960, H), (6, 12, 18, 255))           # right panel: trading screen
+        rp.alpha_composite(stage_pool(480, 520, 640, 560, 175, size=(960, H)))   # stage light (graded YAVG >= 22)
         d = ImageDraw.Draw(rp)
         for x in range(40, 960, 80):
             d.line((x, 140, x, 940), fill=(30, 48, 60, 255), width=1)

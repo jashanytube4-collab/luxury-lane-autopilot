@@ -1,0 +1,524 @@
+# Story 23 'the sports exam' (storywriter 2026-12-15) - DRAFT, ready: false. Built by work/s23/text.py --write: edit there.
+# TOPIC: Fazza launched the World Sports Cities Index (first of its kind; 860+ cities -> 160 -> 50; seven tests, 22
+#   measures; Nielsen surveys, Loughborough + CAA method, Dubai Sports Council final sign-off; results at the World
+#   Sports Summit in Dubai). COUNTDOWN 7 -> 1 through the seven tests, each told through ONE Fazza scene (FIFA meeting,
+#   Sheikh Zayed Road ride/run, sports-economy plan, his own training films, Government Games final with his team F3,
+#   school visit + endurance world title), a referee interlude ('who marks the exam?'), then test 1 = the open-loop
+#   answer: community participation, the test money cannot buy (Fitness Challenge 786,000 -> 3 million; but the plan
+#   counts 1.6 million regular players, target 2.6 million = 'the other eleven months').
+# NOT A DUPLICATE: no story in assets/stories or reserve is about the index, the Government Games or a sports-city
+#   ranking. 00c_dubai_run (Dubai Run boy) + reserve r05_run = the run itself (here one line, new numbers, no shared
+#   film windows); r03_windsor = an endurance race in England (here the world-title line only); 07_true_or_fake +
+#   000a_india mention the cricket finals (here one line, new words).
+# PROOF (rule 59) - details work/s23/TOPIC.md: (a) latest: index launched Dec 9 (WAM / Gulf News / Gulf Today), Fitness
+#   Challenge 10th edition closed with 3 million+ (WAM, Dec 3), Dubai Run record 310,000+; (b) demand: Dubai Run outliers
+#   (Dubai Streets Walker 95,975; asianetnews 20,623; Nice Jr 18,545), Fazza fitness fan videos 7.8-15K, channel E7
+#   first-ever type 4-9K; index itself has no YouTube coverage yet (= first mover, but weak search); (c) value: the
+#   seven tests explained + who marks the exam + the 30-days-vs-the-year answer nobody gives.
+# TITLE A: 'Fazza Launched the World's First Ranking of Sports Cities. Can Dubai Pass Its Own Test?'
+#   B (A/B): '860 Cities Entered Fazza's New World Ranking. Only 50 Made the List'
+# THUMBNAIL: Hamdan in the black team shirt at the Government Games (gf l3_3JCeCmlA @6-8) left; a gold trophy with '#1?'
+#   right; words 'WHO WINS?', red tag '860 CITIES'. Not built; rule 49 sweep.
+# EXPERIMENT to log when built: E-s23 'countdown structure (7 -> 1) + referee interlude' vs the s21 audit / s22 device
+#   spines; title A (question + first-ever) vs B (big number) via Studio A/B (rule 66); read 48 h / 7 d.
+# THE clip ids BELOW ARE PLANNED CUTS, NOT YET IN assets/clips.yaml: sx-<film>-<n>; film + seconds in work/s23/plan.json.
+#   'sx-sb-*' = Storyblocks shots still to fetch (query in plan.json).
+# STILL MISSING BEFORE ready: true -> list in work/s23/TOPIC.md.
+id: sports_exam
+title: Fazza Launched the World's First Ranking of Sports Cities. Can Dubai Pass Its Own Test?
+thumbnail:
+  text: WHO WINS?
+  tag: 860 CITIES
+  scene: clip:sx-gf-1@1.0
+mood: epic
+commons: false
+footage: .
+ready: false
+stock_min: 0.15
+stock_min_reason: 'owner rule 53(d): mostly real footage, Storyblocks only at relevant places, never two stock clips back to back. Hamdan and every named event are REAL official films (Dubai Media Office,
+  WAM, YAS TV, Gulf News): the Government Games launch and final, a school visit, the Fitness Challenge opening, the World Equestrian Games, the World Sports Summit, the Dubai Ride. Stock = globe, stadiums,
+  cricket, survey, data screens, runners, gyms, padel, kids football, hotel, calendar only.'
+description: 'Sheikh Hamdan (Fazza), Crown Prince of Dubai, has launched the World Sports Cities Index, the first ranking of its kind: more than 860 cities checked, 50 on the final list, seven tests. We
+  count down all seven, from big events and infrastructure to the sports economy, digital media, governance and talent, ask who marks the exam, and end on the one test money cannot buy. With the Government
+  Games, the Dubai Fitness Challenge and Fazza''s endurance world title. Facts from WAM, the Dubai Media Office, Gulf News, Gulf Today, Emirates 24|7 and The National. Built from official videos of the
+  Dubai Media Office, WAM and YAS TV, and Gulf News.'
+tags:
+- Sheikh Hamdan
+- Fazza
+- Crown Prince of Dubai
+- Prince Hamdan
+- World Sports Cities Index
+- Dubai Fitness Challenge
+- Dubai Run
+- Government Games
+- World Sports Summit
+- Dubai sport
+- Sheikh Hamdan endurance
+- best sports city
+- Dubai
+sections:
+- beats:
+  - say: Fazza has just launched something no city has tried before. A world ranking of sports cities. More than eight hundred and sixty cities were checked. Only fifty made the final list. Seven tests
+      decide who wins, and the city that wrote those tests is his own. But one of the seven is a test that no amount of money can buy. Which one? Stay with us, because the last test on our list is that
+      one, and Fazza has been training for it for years.
+    show:
+    - clip:sx-gl-1
+    - clip:sx-eq-1
+    - clip:sx-fs-1
+    - clip:sx-gf-1
+    - clip:sx-wa-1
+    - clip:sx-gg-1
+    - clip:sx-ya-1
+    - clip:sx-gl-2
+    - clip:sx-ya-2
+    - clip:sx-fs-2
+    - clip:sx-gf-2
+    - clip:sx-gg-2
+    - clip:sx-ya-3
+    - clip:sx-gf-3
+    - clip:sx-fs-3
+    - clip:sx-fs-4
+    sfx: impact
+- beats:
+  - say: His full name is Sheikh Hamdan bin Mohammed, the heir to Dubai. Fans everywhere just call him Fazza.
+    show:
+    - clip:sx-ya-4
+    - clip:sx-gl-3
+    - clip:sx-gf-4
+    sfx: whoosh
+  - say: And he is not a prince who watches sport from a box.
+    show:
+    - clip:sx-gg-3
+    - clip:sx-eq-2
+  - say: He has ridden one hundred and sixty kilometres on horseback in a single day.
+    show:
+    - clip:sx-eq-3
+    - clip:sx-sb-1
+    - clip:sx-eq-4
+  - say: He has raced an obstacle course in the sand with a team of government workers.
+    show:
+    - clip:sx-gf-5
+    - clip:sx-gf-6
+    - clip:sx-gf-7
+  - say: So when he says Dubai will judge the sports cities of the world, people listen.
+    show:
+    - clip:sx-gl-4
+    - clip:sx-sb-2
+    - clip:sx-gl-5
+    sfx: impact
+  - say: He calls it the first index of its kind.
+    show:
+    - clip:sx-ya-5
+    - clip:sx-wa-2
+  - say: And he says the goal is for sport to do more for the growth of cities, and for the happiness and wellbeing of people around the world.
+    show:
+    - clip:sx-gl-6
+    - clip:sx-fc-1
+    - clip:sx-gl-7
+  - say: Here is how the exam works.
+    show:
+    - clip:sx-gl-8
+    sfx: whoosh
+    fx: flash
+  - say: Researchers started with more than eight hundred and sixty cities. They cut that to about one hundred and sixty. Then, after five rounds, to just fifty.
+    show:
+    - clip:sx-sb-3
+    - clip:sx-gl-9
+    - clip:sx-sb-4
+    - clip:sx-gl-10
+  - say: Every one of those fifty is marked on seven tests, made of twenty-two separate measures.
+    show:
+    - clip:sx-gl-11
+    - clip:sx-sb-5
+    - clip:sx-gl-12
+  - say: The results fill a report of one hundred and fifty pages, with a world map you can click through.
+    show:
+    - clip:sx-gl-13
+    - clip:sx-gl-14
+  - say: The results will be revealed at the World Sports Summit in Dubai. The five best cities will be honoured on stage.
+    show:
+    - clip:sx-wa-3
+    - clip:sx-sb-6
+    - clip:sx-wa-4
+    sfx: impact
+  - say: So we went through all seven tests, and put them in order. From the one Dubai should find easiest, to the one we think it will find hardest. As we see it, this is the countdown.
+    show:
+    - clip:sx-ya-6
+    - clip:sx-gg-4
+    - clip:sx-ya-7
+    sfx: whoosh
+- beats:
+  - say: Test number seven. Big events.
+    show:
+    - clip:sx-sb-7
+    - clip:sx-wa-5
+    sfx: impact
+    fx: flash
+  - say: Can a city bring the world's best athletes, and the world's biggest crowds, to one place?
+    show:
+    - clip:sx-sb-8
+    - clip:sx-gf-8
+  - say: Dubai has made a habit of it. Fazza is the patron of the World Sports Summit itself.
+    show:
+    - clip:sx-wa-6
+    - clip:sx-wa-7
+  - say: Its first edition drew more than one thousand five hundred athletes and sports officials.
+    show:
+    - clip:sx-fc-2
+    - clip:sx-sb-9
+  - say: On the sidelines, he sat down with the president of FIFA, the body that runs world football.
+    show:
+    - clip:sx-wa-8
+    - clip:sx-wa-9
+  - say: Cricket fans know this city too. India has lifted the Champions Trophy in a Dubai final, and beaten Pakistan in an Asia Cup final on the very same ground.
+    show:
+    - clip:sx-sb-10
+    - clip:sx-ya-8
+  - say: And the body that governs world cricket keeps its headquarters right here.
+    show:
+    - clip:sx-ya-9
+    - clip:sx-sb-11
+  - say: On events, as we see it, Dubai walks in as one of the favourites.
+    show:
+    - clip:sx-ya-10
+    sfx: impact
+- beats:
+  - say: Test number six. Infrastructure.
+    show:
+    - clip:sx-gn-1
+    - clip:sx-gg-5
+    sfx: whoosh
+    fx: flash
+  - say: Stadiums, tracks, pools and parks. Somewhere to play, and a way to get there.
+    show:
+    - clip:sx-gg-6
+    - clip:sx-sb-12
+    - clip:sx-gg-7
+    - clip:sx-sb-13
+  - say: Dubai has done something most cities would never dare. It closes its biggest highway, Sheikh Zayed Road, and hands it to the public.
+    show:
+    - clip:sx-gn-2
+    - clip:sx-gg-8
+    - clip:sx-gn-3
+  - say: One morning it belongs to cyclists, riding under the towers in the early light.
+    show:
+    - clip:sx-gn-4
+    - clip:sx-gg-9
+    - clip:sx-gn-5
+  - say: Another morning, more than three hundred and ten thousand runners filled it. A record.
+    show:
+    - clip:sx-sb-14
+    - clip:sx-gg-10
+    - clip:sx-gn-6
+    sfx: impact
+  - say: Even the Government Games were held on a whole course built out of the sand, with walls, ramps and rope climbs.
+    show:
+    - clip:sx-gg-11
+    - clip:sx-gg-12
+    - clip:sx-gg-13
+    - clip:sx-gg-14
+  - say: Building things is what this city does best. Remember that, because the last test on our list is the exact opposite.
+    show:
+    - clip:sx-gg-15
+    - clip:sx-sb-15
+    - clip:sx-gg-16
+- beats:
+  - say: Test number five. The sports economy.
+    show:
+    - clip:sx-sb-16
+    - clip:sx-gl-15
+    sfx: whoosh
+    fx: flash
+  - say: Does sport create jobs, fill hotels and bring money into the city?
+    show:
+    - clip:sx-gl-16
+    - clip:sx-sb-17
+    - clip:sx-gl-17
+  - say: Dubai's own sports plan puts a number on it.
+    show:
+    - clip:sx-gl-18
+    - clip:sx-sb-18
+    - clip:sx-gl-19
+  - say: The plan says sport adds about ten billion dirhams a year to the city's economy.
+    show:
+    - clip:sx-sb-19
+    - clip:sx-gl-20
+  - say: The target is more than eighteen billion. Almost double. And still, we have not reached the test money cannot buy.
+    show:
+    - clip:sx-gl-21
+    - clip:sx-gl-22
+    sfx: impact
+  - say: That plan has seventy-five separate initiatives inside it. This is a city that treats sport like a business, and a serious one.
+    show:
+    - clip:sx-gl-23
+    - clip:sx-gl-24
+    - clip:sx-gl-25
+- beats:
+  - say: Test number four. Digital media and innovation.
+    show:
+    - clip:sx-sb-20
+    - clip:sx-ya-11
+    sfx: whoosh
+    fx: flash
+  - say: How a city shows its sport to the world, and how new ideas reach the field.
+    show:
+    - clip:sx-sb-21
+    - clip:sx-ya-12
+  - say: Here, Dubai has an unfair advantage. Its Crown Prince films his own training and shares it with millions of followers.
+    show:
+    - clip:sx-ya-13
+    - clip:sx-fc-3
+    - clip:sx-ya-14
+  - say: When the Fitness Challenge opened, skydivers dropped into the park with flags.
+    show:
+    - clip:sx-fc-4
+    - clip:sx-fc-5
+  - say: But wait. Before test number three, there is a question you may already be asking.
+    show:
+    - clip:sx-ya-15
+    - clip:sx-gl-26
+    sfx: impact
+  - say: If Dubai wrote the exam, who marks it?
+    show:
+    - clip:sx-sb-22
+    - clip:sx-gl-27
+    sfx: whoosh
+    fx: flash
+  - say: Here is what the organisers say. The surveys were run by Nielsen, the research company.
+    show:
+    - clip:sx-sb-23
+    - clip:sx-gl-28
+  - say: The method and the weights were set by Loughborough University and the agency CAA, and they check the results.
+    show:
+    - clip:sx-gl-29
+    - clip:sx-sb-24
+    - clip:sx-gl-30
+  - say: But the final sign-off belongs to the Dubai Sports Council and its partners.
+    show:
+    - clip:sx-gl-31
+    - clip:sx-gl-32
+  - say: As we see it, that is a fair thing to question. When the list comes out, watch where Dubai lands, and watch who is above it. Now, back to the countdown.
+    show:
+    - clip:sx-gl-33
+    - clip:sx-ya-16
+    sfx: impact
+- beats:
+  - say: Test number three. Governance and policy.
+    show:
+    - clip:sx-gl-34
+    - clip:sx-gl-35
+    sfx: whoosh
+    fx: flash
+  - say: Does the government plan for sport, and does it practise what it preaches?
+    show:
+    - clip:sx-gl-36
+    - clip:sx-gl-37
+  - say: Fazza answered that in his own way. He launched the Government Games, and Dubai's officials called it the first of its kind in the world.
+    show:
+    - clip:sx-gl-38
+    - clip:sx-gl-39
+    - clip:sx-gl-40
+  - say: Teams from across the government, racing each other in public.
+    show:
+    - clip:sx-gg-17
+    - clip:sx-gf-9
+    - clip:sx-gg-18
+  - say: And he did not just hand out the medals.
+    show:
+    - clip:sx-gf-10
+    - clip:sx-gf-11
+    sfx: impact
+  - say: He pulled on a black team shirt, walked the course with his teammates, and studied every obstacle.
+    show:
+    - clip:sx-gf-12
+    - clip:sx-gf-13
+    - clip:sx-gf-14
+  - say: His team, F3, did not just reach the final. They won it.
+    show:
+    - clip:sx-gf-15
+    - clip:sx-gf-16
+    - clip:sx-gf-17
+    sfx: impact
+  - say: Under the lights, the teams hauled ropes, climbed walls and carried each other over the line.
+    show:
+    - clip:sx-gf-18
+    - clip:sx-gf-19
+    - clip:sx-gf-20
+    - clip:sx-gf-21
+  - say: A government that races its own staff in public is sending a message. Sport here is policy, not a hobby.
+    show:
+    - clip:sx-gf-22
+    - clip:sx-gf-23
+- beats:
+  - say: Test number two. Clubs and talent.
+    show:
+    - clip:sx-fs-5
+    - clip:sx-fs-6
+    sfx: whoosh
+    fx: flash
+  - say: Does a city grow its own champions, or only rent them?
+    show:
+    - clip:sx-sb-25
+    - clip:sx-fs-7
+  - say: This is harder. Talent takes years, coaches and clubs on every corner.
+    show:
+    - clip:sx-fs-8
+    - clip:sx-fs-9
+  - say: Fazza walked into a school to watch children get ready for the Fitness Challenge.
+    show:
+    - clip:sx-fs-10
+    - clip:sx-fs-11
+    - clip:sx-fs-12
+  - say: Step classes on the field. Judo on the mats. A football game in the shade.
+    show:
+    - clip:sx-fs-13
+    - clip:sx-fs-14
+    - clip:sx-fs-15
+  - say: He stopped to talk with the teachers, and chatted with the students.
+    show:
+    - clip:sx-fs-16
+    - clip:sx-fs-17
+    - clip:sx-fs-18
+  - say: He knows what talent costs, because he is one.
+    show:
+    - clip:sx-fs-19
+    - clip:sx-eq-5
+    sfx: impact
+  - say: He has raced for the Emirates at the World Equestrian Games, the biggest horse event on the planet.
+    show:
+    - clip:sx-eq-6
+    - clip:sx-eq-7
+    - clip:sx-eq-8
+  - say: Endurance races start in the dark, and run until the horses and riders are almost spent.
+    show:
+    - clip:sx-eq-9
+    - clip:sx-eq-10
+    - clip:sx-eq-11
+  - say: And at one of those Games, he finished the full endurance course in just over eight hours, and came home world champion.
+    show:
+    - clip:sx-fs-20
+    - clip:sx-sb-26
+    - clip:sx-gf-24
+    sfx: impact
+    fx: flash
+  - say: The title had belonged to his own father before him.
+    show:
+    - clip:sx-ya-17
+    - clip:sx-fs-21
+  - say: But one champion is not a sports city. The index wants thousands of them coming up through clubs.
+    show:
+    - clip:sx-fs-22
+    - clip:sx-sb-27
+    - clip:sx-fs-23
+    - clip:sx-fs-24
+- beats:
+  - say: And so, test number one. The one we promised. The test no amount of money can buy.
+    show:
+    - clip:sx-fs-25
+    - clip:sx-gf-25
+    sfx: impact
+    fx: flash
+  - say: Community participation.
+    show:
+    - clip:sx-fc-6
+    sfx: whoosh
+  - say: It asks something very simple. How many ordinary people actually play sport? Not watch it. Play it.
+    show:
+    - clip:sx-fc-7
+    - clip:sx-sb-28
+    - clip:sx-fc-8
+  - say: You cannot build that. You cannot sign it in a contract. People have to choose it, every single week.
+    show:
+    - clip:sx-fc-9
+    - clip:sx-sb-29
+    - clip:sx-fs-26
+  - say: This is the test Fazza started on long before any index existed.
+    show:
+    - clip:sx-ya-18
+    - clip:sx-fc-10
+  - say: He created the Dubai Fitness Challenge with one goal. To make Dubai one of the most active cities in the world.
+    show:
+    - clip:sx-fc-11
+    - clip:sx-ya-19
+    - clip:sx-fc-12
+    sfx: impact
+  - say: The idea is simple. Thirty minutes of exercise a day, for thirty days.
+    show:
+    - clip:sx-sb-30
+    - clip:sx-fs-27
+  - say: At the first edition, seven hundred and eighty-six thousand people took part.
+    show:
+    - clip:sx-fc-13
+    - clip:sx-fs-28
+  - say: By the tenth, it was more than three million. Almost four times as many.
+    show:
+    - clip:sx-fc-14
+    - clip:sx-sb-31
+    - clip:sx-fc-15
+    sfx: impact
+    fx: flash
+  - say: Over the whole decade, that adds up to around twenty million people moving with him.
+    show:
+    - clip:sx-fc-16
+    - clip:sx-gg-19
+    - clip:sx-fc-17
+  - say: So is that a pass? Here is the twist.
+    show:
+    - clip:sx-gg-20
+    - clip:sx-ya-20
+    sfx: whoosh
+  - say: The challenge lasts thirty days. The exam measures the whole year.
+    show:
+    - clip:sx-sb-32
+    - clip:sx-gg-21
+  - say: Dubai's own sports plan counts about one point six million people who are active in sport. In a city of almost five million, that is roughly one in three.
+    show:
+    - clip:sx-fc-18
+    - clip:sx-sb-33
+    - clip:sx-gf-26
+  - say: The target is two point six million. More than half the city.
+    show:
+    - clip:sx-ya-21
+    - clip:sx-gg-22
+    sfx: impact
+  - say: There it is. The test that money cannot buy is the other eleven months of the year.
+    show:
+    - clip:sx-ya-22
+    - clip:sx-ya-23
+    sfx: impact
+    fx: flash
+  - say: Stadiums can be built. Events can be won. But a city only passes test number one when people keep moving after the music stops.
+    show:
+    - clip:sx-sb-34
+    - clip:sx-gf-27
+    - clip:sx-gg-23
+- beats:
+  - say: As we see it, Dubai should score high on events, on infrastructure and on money.
+    show:
+    - clip:sx-gg-24
+    - clip:sx-gn-7
+    - clip:sx-sb-35
+    sfx: whoosh
+  - say: Its real exam is the one Fazza set it himself, years before anyone handed out marks.
+    show:
+    - clip:sx-ya-24
+    - clip:sx-gf-28
+  - say: He keeps showing up for it. On a horse. On a highway. In a school playground. On an obstacle course at night.
+    show:
+    - clip:sx-eq-12
+    - clip:sx-gn-8
+    - clip:sx-fs-29
+    - clip:sx-gf-29
+    sfx: impact
+  - say: When the fifty cities are revealed, the question is not only where Dubai ranks. It is whether three million people who moved for a month will keep going for a year.
+    show:
+    - clip:sx-ya-25
+    - clip:sx-sb-36
+    - clip:sx-fc-19
+    - clip:sx-gg-25
+  - say: Which city do you think will top the list? Put your guess in the comments before the results are out, and subscribe so you can see if you called it.
+    show:
+    - clip:sx-ya-26
+    - clip:sx-gl-41
+    - clip:sx-gg-26
+    sfx: whoosh

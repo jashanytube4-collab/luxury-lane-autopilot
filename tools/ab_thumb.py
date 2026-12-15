@@ -1,6 +1,7 @@
 """Start a Studio 'Test and compare' THUMBNAIL test on a video (owner rule 66: A/B test the thumbnail of every long).
 
     python -m tools.ab_thumb <video id> <thumb2.jpg> [<thumb3.jpg>] [--dry]
+    python -m tools.ab_thumb <video id> --title "Title 2" ["Title 3"] [--dry]     TITLE test instead (Title only)
 
 Thumbnail 1 is the video's current thumbnail (Studio fills it in). Runs in the hidden Studio browser (never a window on
 the owner's screen). --dry fills the dialog and screenshots it but does not press Set test / Save. Studio picks the
@@ -72,8 +73,50 @@ def run(vid: str, thumbs: list[Path], dry: bool = False) -> str:
             ctx.close()
 
 
+def run_title(vid: str, titles: list[str], dry: bool = False) -> str:
+    """Title-only test: title 1 is the video's current title; titles 2 (and 3) are typed into the dialog."""
+    for t in titles:
+        if not t.strip() or len(t) > 100:
+            raise SystemExit(f"title must be 1-100 characters: {t!r}")
+    SHOTS.mkdir(parents=True, exist_ok=True)
+    with sync_playwright() as p:
+        ctx, page = _open(p)
+        try:
+            _go(page, f"https://studio.youtube.com/video/{vid}/edit", 9000)
+            page.get_by_text("A/B Testing").first.click(timeout=10000)
+            page.wait_for_timeout(4000)
+            page.get_by_text("Title only", exact=True).first.click(timeout=10000)
+            page.wait_for_timeout(3000)
+            dlg = page.locator("tp-yt-paper-dialog, ytcp-dialog").last
+            for i, t in enumerate(titles, start=2):       # boxes 'Add title 2' / 'Add title 3' (seen 2026-12-15)
+                box = dlg.locator(f"#textbox[aria-label='Add title {i}']").first
+                box.click(timeout=10000)
+                box.fill(t)
+                page.wait_for_timeout(1500)
+            page.screenshot(path=str(SHOTS / f"abtitle_{vid}_filled.png"))
+            if "2nd title is required" in dlg.inner_text():
+                raise SystemExit(f"title 2 did not land (see {SHOTS / f'abtitle_{vid}_filled.png'})")
+            if dry:
+                return f"dry run: dialog filled, nothing saved ({SHOTS / f'abtitle_{vid}_filled.png'})"
+            page.get_by_role("button", name="Set test").click(timeout=10000)
+            page.wait_for_timeout(6000)
+            page.get_by_role("button", name="Save").first.click(timeout=10000)   # the test only starts after Save
+            page.wait_for_timeout(8000)
+            _go(page, f"https://studio.youtube.com/video/{vid}/edit", 9000)
+            page.screenshot(path=str(SHOTS / f"abtitle_{vid}_after.png"))
+            body = page.locator("body").inner_text()
+            ok = "A/B Testing titles" in body and all(t in body for t in titles)
+            return ("title test set" if ok else "saved, but the title test is not visible") + \
+                f" (check {SHOTS / f'abtitle_{vid}_after.png'})"
+        finally:
+            ctx.close()
+
+
 if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if a != "--dry"]
+    if len(args) >= 3 and args[1] == "--title":
+        print(run_title(args[0], args[2:4], dry="--dry" in sys.argv))
+        raise SystemExit(0)
     if len(args) < 2:
         raise SystemExit(__doc__)
     print(run(args[0], [Path(a) for a in args[1:3]], dry="--dry" in sys.argv))

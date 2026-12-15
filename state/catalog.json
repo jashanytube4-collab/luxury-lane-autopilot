@@ -2456,6 +2456,7 @@
     71.83
    ]
   ],
+  "video_exhausted": true,
   "video_len": 79
  },
  "hamdan bin mohammed approves higher committee for development citizens affairs new plan for developing model residential neighbourhoods for citizens in dubai": {
@@ -9841,7 +9842,7 @@
  },
  "hamdan bin mohammed opens crime prevention international conference": {
   "fails": 1,
-  "last_short": "2026-11-27",
+  "last_short": "2026-12-19",
   "long_short": true,
   "montage_exhausted": true,
   "montage_used": 35,
@@ -9911,8 +9912,21 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    37.11,
+    46.98
+   ],
+   [
+    67.909,
+    70.485
+   ],
+   [
+    103.702,
+    107.001
+   ]
+  ],
   "video_len": 215
  },
  "hamdan bin mohammed opens dubai al ain road improvement project": {

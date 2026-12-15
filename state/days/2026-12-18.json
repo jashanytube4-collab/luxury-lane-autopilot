@@ -141,8 +141,15 @@
   },
   {
    "at": "2026-12-18T16:11:14+04:00",
-   "status": "open",
-   "type": "short"
+   "event": "montage",
+   "kind": "toon",
+   "seconds": 19.9,
+   "status": "scheduled",
+   "title": "Prince Hamdan Rode Dubai's First Taxi With No Driver",
+   "toon_id": "fazza_robotaxi_ride",
+   "type": "short",
+   "video_id": "enCh9OTbXAQ",
+   "voiced": true
   },
   {
    "at": "2026-12-18T16:51:32+04:00",

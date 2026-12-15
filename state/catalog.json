@@ -2130,7 +2130,7 @@
   "video_exhausted": true
  },
  "hamdan bin mohammed approves dff s three year strategic plan": {
-  "last_short": "2026-12-17",
+  "last_short": "2026-12-18",
   "montage_exhausted": true,
   "montage_used": 40,
   "recut": true,
@@ -2215,7 +2215,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 1,
+  "shorts_made": 2,
   "shot_ranges": [
    [
     39.14,
@@ -2232,6 +2232,18 @@
    [
     191.66,
     194.07
+   ],
+   [
+    143.395,
+    151.895
+   ],
+   [
+    184.041,
+    187.901
+   ],
+   [
+    196.943,
+    199.329
    ]
   ],
   "video_len": 306
@@ -2913,6 +2925,7 @@
     165.138
    ]
   ],
+  "video_exhausted": true,
   "video_len": 432
  },
  "hamdan bin mohammed attends day 1 of gov games": {

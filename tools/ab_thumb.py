@@ -12,7 +12,10 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 
-from playwright.sync_api import sync_playwright
+def sync_playwright():  # lazy: CI self-test has no playwright
+    from playwright.sync_api import sync_playwright as _sp
+    return _sp()
+
 
 from tools.studio_tool import SHOTS, _go, _open
 

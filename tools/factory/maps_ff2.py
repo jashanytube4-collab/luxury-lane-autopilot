@@ -327,6 +327,15 @@ class Donut(Kind):
         for r, i in enumerate(order):
             self.go[i] = self.peel + 0.4 + 0.06 * r
         self.paths = {}
+        # stage light: soft teal-navy pool behind the ring so the shot is not crushed dark by the channel grade
+        # (2026-12-15 full v4: m008_1 graded YAVG 19.8 < shot_ok's 22)
+        yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+        r2 = ((xx - self.c[0]) / 760.0) ** 2 + ((yy - self.c[1]) / 560.0) ** 2
+        a = np.exp(-1.6 * r2)
+        st = np.zeros((H, W, 4), np.uint8)
+        st[..., 0], st[..., 1], st[..., 2] = 46, 92, 118
+        st[..., 3] = np.clip(a * 150, 0, 255).astype(np.uint8)
+        self.stage = Image.fromarray(st, "RGBA")
         self.ev(self.t0, "m_draw")
         self.ev(self.peel, "m_ping")
         self.ev(self.peel + 0.4, "m_pan")
@@ -355,6 +364,7 @@ class Donut(Kind):
     def frame(self, t):
         from .maps_ff import Share
         im = backdrop().copy()
+        im.alpha_composite(self.stage)
         im.alpha_composite(push_crop(Share.world(None), 1.02 + 0.04 * ease(t / self.d)))
         lit = prog(t, self.peel, self.peel + 0.35)
         if self.gap:                                                # the strait: two walls with a narrow gap on the right

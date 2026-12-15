@@ -2882,7 +2882,7 @@
   "long": "2026-10-17"
  },
  "hamdan bin mohammed attends al muhairi al rumaithi family wedding": {
-  "last_short": "2026-12-19",
+  "last_short": "2026-12-20",
   "long": "2026-10-27",
   "long_short": true,
   "montage_exhausted": true,
@@ -2905,7 +2905,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 1,
+  "shorts_made": 2,
   "shot_ranges": [
    [
     70.34,
@@ -2914,6 +2914,14 @@
    [
     56.78,
     59.230000000000004
+   ],
+   [
+    86.42,
+    89.07
+   ],
+   [
+    89.46,
+    91.59
    ]
   ],
   "video_len": 183
@@ -5276,6 +5284,8 @@
   "video_len": 122
  },
  "hamdan bin mohammed chairs executive council meeting approves updated school fees framework": {
+  "exp": "E8-question",
+  "fails": 1,
   "last_short": "2026-12-19",
   "long": "2026-10-30",
   "montage_exhausted": true,
@@ -5607,6 +5617,7 @@
   "long_short": true,
   "montage_exhausted": true,
   "montage_used": 8,
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -5648,6 +5659,7 @@
     247.35
    ]
   ],
+  "video_exhausted": true,
   "video_len": 307
  },
  "hamdan bin mohammed crowns winners of maktoum bin rashid cup at al marmoum s camel racing festival": {

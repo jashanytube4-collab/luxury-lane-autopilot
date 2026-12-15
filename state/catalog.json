@@ -2722,6 +2722,7 @@
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 12,
+  "no_hamdan": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -2779,6 +2780,7 @@
     485.3
    ]
   ],
+  "video_exhausted": true,
   "video_len": 494
  },
  "hamdan bin mohammed attends 2024 edition of dubai majlis": {
@@ -12600,7 +12602,7 @@
   "video_len": 159
  },
  "hamdan bin mohammed visits art dubai": {
-  "last_short": "2026-12-19",
+  "last_short": "2026-12-20",
   "long": "2026-10-13",
   "long_short": true,
   "montage_exhausted": true,
@@ -12655,7 +12657,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 1,
+  "shorts_made": 2,
   "shot_ranges": [
    [
     6.38,
@@ -12664,6 +12666,18 @@
    [
     49.78,
     51.510000000000005
+   ],
+   [
+    11.86,
+    13.67
+   ],
+   [
+    72.74,
+    75.59
+   ],
+   [
+    151.1,
+    153.79
    ]
   ],
   "video_len": 347

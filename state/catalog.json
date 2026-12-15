@@ -5199,7 +5199,7 @@
   "video_len": 122
  },
  "hamdan bin mohammed chairs executive council meeting approves updated school fees framework": {
-  "last_short": "2026-11-22",
+  "last_short": "2026-12-19",
   "long": "2026-10-30",
   "montage_exhausted": true,
   "montage_used": 15,
@@ -5237,8 +5237,21 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    0.22,
+    2.95
+   ],
+   [
+    33.5,
+    36.470000000000006
+   ],
+   [
+    39.9,
+    42.230000000000004
+   ]
+  ],
   "video_len": 114
  },
  "hamdan bin mohammed chairs higher committee for development and citizens affairs meeting": {

@@ -82,8 +82,15 @@
   },
   {
    "at": "2026-12-19T11:12:36+04:00",
-   "status": "open",
-   "type": "short"
+   "event": "montage",
+   "kind": "toon",
+   "seconds": 18.0,
+   "status": "scheduled",
+   "title": "Prince Hamdan's 1.1 Billion Dirham Gift For Top Students",
+   "toon_id": "fazza_scholarships",
+   "type": "short",
+   "video_id": "mmQItloKkcU",
+   "voiced": true
   },
   {
    "at": "2026-12-19T11:55:21+04:00",

@@ -16292,7 +16292,7 @@ sb-351909990:
   text_graphic: false
 sb-351913356:
   arab_people: null
-  desc: 'Stock: robot arm working in a laboratory'
+  desc: 'Stock: a white robot arm works on its own in a laboratory'
   people: false
   tags:
   - machine
@@ -22757,7 +22757,7 @@ sb-355182841:
   - restaurant
 sb-351683610:
   arab_people: null
-  desc: 'Stock: cranes working on a city construction site'
+  desc: 'Stock: a building site with concrete frames, seen from the air'
   people: false
   tags:
   - building
@@ -23703,7 +23703,7 @@ sb-353764054:
   - traffic
 sb-347563570:
   arab_people: null
-  desc: 'Stock: tall tower under construction in Dubai'
+  desc: 'Stock: a tall tower under construction in Dubai'
   people: false
   tags:
   - building
@@ -33079,7 +33079,7 @@ sb-349101527:
   - water
 sb-354861428:
   arab_people: null
-  desc: 'Stock: Abu Dhabi from above, time lapse'
+  desc: 'Stock: Abu Dhabi, capital city of a Gulf state, from above, time lapse'
   people: false
   tags:
   - aerial
@@ -33180,7 +33180,7 @@ sb-349023243:
   - machine
 sb-351913079:
   arab_people: null
-  desc: 'Stock: a robot arm is programmed from a laptop on a lab bench (hands only)'
+  desc: 'Stock: a robot arm is programmed from a laptop on a lab bench'
   people: true
   tags:
   - coding
@@ -48131,7 +48131,7 @@ sb-348552886:
   - business
 sb-353764020:
   arab_people: null
-  desc: 'Stock: top-down drone shot of a white self-driving car moving through a city, its sensors drawn as rings'
+  desc: 'Stock: a self-driving car moves through a city, seen from above, its sensors drawn as rings'
   people: false
   tags:
   - aerial
@@ -57351,7 +57351,7 @@ clip:dd-ah-6:
   - robot
 sb-349269748:
   arab_people: null
-  desc: 'Stock: the California State Capitol in Sacramento from the air'
+  desc: 'Stock: the California State Capitol in Sacramento, America, from the air'
   people: false
   tags:
   - aerial
@@ -57438,7 +57438,7 @@ sb-347659005:
   - valley
 sb-352749087:
   arab_people: null
-  desc: 'Stock: rows of crops in American fields from the air'
+  desc: 'Stock: rows of crops on American farm land from the air'
   people: false
   tags:
   - aerial
@@ -57466,7 +57466,7 @@ sb-347658957:
   - peaks
 sb-4154290:
   arab_people: null
-  desc: 'Stock: a concrete viaduct under construction with scaffolding'
+  desc: 'Stock: a concrete viaduct under construction with scaffolding, no track on it yet'
   people: false
   tags:
   - building
@@ -57504,7 +57504,7 @@ sb-358790608:
   - track
 sb-358790620:
   arab_people: null
-  desc: 'Stock: a rail construction bed from the air, still without track'
+  desc: 'Stock: a new rail bed beside the fields from the air, still without its track'
   people: false
   tags:
   - aerial
@@ -57533,7 +57533,7 @@ sb-11124471:
   - suit
 sb-352077756:
   arab_people: null
-  desc: 'Stock: hands in a suit work a calculator over a notebook, an hourly bill'
+  desc: 'Stock: hands in a suit work a calculator over a notebook, adding up money, an hourly bill'
   people: true
   tags:
   - bill
@@ -57582,7 +57582,7 @@ sb-354767365:
   - tram
 sb-354767369:
   arab_people: null
-  desc: 'Stock: a Dubai tram station with its gold shell from the air, time lapse'
+  desc: 'Stock: a Dubai tram station beside a gold metro shell, from the air, time lapse: the line runs with no overhead wires'
   people: false
   tags:
   - aerial
@@ -57610,7 +57610,7 @@ sb-11019530:
   - western
 sb-354789832:
   arab_people: null
-  desc: 'Stock: a Dubai highway interchange from the air'
+  desc: 'Stock: a Dubai highway interchange full of cars, from the air'
   people: false
   tags:
   - aerial
@@ -57762,3 +57762,2842 @@ clip:dd-ah-h2:
   tags:
   - award
   - robot
+clip:tc-er-42:
+  arab_people: true
+  desc: 'Prince Hamdan opens the Etihad Rail station in Dubai: the platform, the ticket machines, the driver''s cab and a passenger seat'
+  hamdan: 0.85
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-dr-5:
+  arab_people: true
+  desc: 'Prince Hamdan opens the Etihad Rail station in Dubai: the platform, the ticket machines, the driver''s cab and a passenger seat'
+  hamdan: 0.85
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-er-11:
+  arab_people: true
+  desc: 'Prince Hamdan opens the Etihad Rail station in Dubai: the platform, the ticket machines, the driver''s cab and a passenger seat'
+  hamdan: 0.85
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-es-4:
+  arab_people: true
+  desc: 'Prince Hamdan opens the Etihad Rail station in Dubai: the platform, the ticket machines, the driver''s cab and a passenger seat'
+  hamdan: 0.85
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-ef-7:
+  arab_people: true
+  desc: 'Prince Hamdan opens the Etihad Rail station in Dubai: the platform, the ticket machines, the driver''s cab and a passenger seat'
+  hamdan: 0.85
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-er-19:
+  arab_people: true
+  desc: 'Prince Hamdan opens the Etihad Rail station in Dubai: the platform, the ticket machines, the driver''s cab and a passenger seat'
+  hamdan: 0.85
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-dr-16:
+  arab_people: true
+  desc: 'Prince Hamdan opens the Etihad Rail station in Dubai: the platform, the ticket machines, the driver''s cab and a passenger seat'
+  hamdan: 0.85
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-er-13:
+  arab_people: true
+  desc: 'Prince Hamdan opens the Etihad Rail station in Dubai: the platform, the ticket machines, the driver''s cab and a passenger seat'
+  hamdan: 0.85
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-dr-6:
+  arab_people: true
+  desc: 'Prince Hamdan opens the Etihad Rail station in Dubai: the platform, the ticket machines, the driver''s cab and a passenger seat'
+  hamdan: 0.85
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-dr-17:
+  arab_people: true
+  desc: 'Prince Hamdan opens the Etihad Rail station in Dubai: the platform, the ticket machines, the driver''s cab and a passenger seat'
+  hamdan: 0.85
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-er-15:
+  arab_people: true
+  desc: 'Prince Hamdan opens the Etihad Rail station in Dubai: the platform, the ticket machines, the driver''s cab and a passenger seat'
+  hamdan: 0.85
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-dr-14:
+  arab_people: true
+  desc: 'Prince Hamdan opens the Etihad Rail station in Dubai: the platform, the ticket machines, the driver''s cab and a passenger seat'
+  hamdan: 0.85
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-rs-58:
+  arab_people: true
+  desc: Prince Hamdan lays the cornerstone of the Route 2020 metro line in a dark hall full of light and shakes hands with the builders
+  hamdan: 0.85
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-ri-57:
+  arab_people: true
+  desc: 'Prince Hamdan tours the finished Route 2020 metro line: the stations, the gates and the front window of a train'
+  hamdan: 0.85
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-ri-13:
+  arab_people: true
+  desc: 'Prince Hamdan tours the finished Route 2020 metro line: the stations, the gates and the front window of a train'
+  hamdan: 0.85
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-rs-65:
+  arab_people: true
+  desc: 'The Route 2020 metro line ceremony: the officials, the station models, the route animation and the builders'
+  hamdan: 0.0
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-ri-25:
+  arab_people: true
+  desc: 'Prince Hamdan tours the finished Route 2020 metro line: the stations, the gates and the front window of a train'
+  hamdan: 0.85
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-rs-13:
+  arab_people: true
+  desc: Prince Hamdan lays the cornerstone of the Route 2020 metro line in a dark hall full of light and shakes hands with the builders
+  hamdan: 0.85
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-rs-25:
+  arab_people: true
+  desc: Prince Hamdan lays the cornerstone of the Route 2020 metro line in a dark hall full of light and shakes hands with the builders
+  hamdan: 0.85
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-rs-14:
+  arab_people: true
+  desc: Prince Hamdan lays the cornerstone of the Route 2020 metro line in a dark hall full of light and shakes hands with the builders
+  hamdan: 0.85
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-rs-34:
+  arab_people: true
+  desc: 'The Route 2020 metro line ceremony: the officials, the station models, the route animation and the builders'
+  hamdan: 0.0
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-rs-20:
+  arab_people: true
+  desc: Prince Hamdan lays the cornerstone of the Route 2020 metro line in a dark hall full of light and shakes hands with the builders
+  hamdan: 0.85
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-rs-28:
+  arab_people: true
+  desc: Prince Hamdan lays the cornerstone of the Route 2020 metro line in a dark hall full of light and shakes hands with the builders
+  hamdan: 0.85
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-rs-40:
+  arab_people: true
+  desc: Prince Hamdan lays the cornerstone of the Route 2020 metro line in a dark hall full of light and shakes hands with the builders
+  hamdan: 0.85
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-ri-23:
+  arab_people: true
+  desc: 'The finished Route 2020 metro line: the metro trains, the stations and the officials on the tour'
+  hamdan: 0.0
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-ri-51:
+  arab_people: true
+  desc: 'The finished Route 2020 metro line: the metro trains, the stations and the officials on the tour'
+  hamdan: 0.0
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-mp-h5:
+  arab_people: true
+  desc: 'Dubai Metro opening photos: Sheikh Mohammed rides the first train, the crowded carriages, the viaduct and a train at a station'
+  hamdan: 0.0
+  people: true
+  tags:
+  - first
+  - metro
+  - passenger
+  - sheikh
+  - viaduct
+clip:tc-ri-16:
+  arab_people: true
+  desc: 'Prince Hamdan tours the finished Route 2020 metro line: the stations, the gates and the front window of a train'
+  hamdan: 0.85
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-ri-19:
+  arab_people: true
+  desc: 'Prince Hamdan tours the finished Route 2020 metro line: the stations, the gates and the front window of a train'
+  hamdan: 0.85
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-rs-72:
+  arab_people: true
+  desc: Prince Hamdan lays the cornerstone of the Route 2020 metro line in a dark hall full of light and shakes hands with the builders
+  hamdan: 0.85
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-mp-1:
+  arab_people: true
+  desc: 'Dubai Metro opening photos: Sheikh Mohammed rides the first train, the crowded carriages, the viaduct and a train at a station'
+  hamdan: 0.0
+  people: true
+  tags:
+  - first
+  - metro
+  - passenger
+  - sheikh
+  - viaduct
+clip:tc-rs-70:
+  arab_people: true
+  desc: 'The Route 2020 metro line ceremony: the officials, the station models, the route animation and the builders'
+  hamdan: 0.0
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-rs-83:
+  arab_people: true
+  desc: Prince Hamdan lays the cornerstone of the Route 2020 metro line in a dark hall full of light and shakes hands with the builders
+  hamdan: 0.85
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-rs-78:
+  arab_people: true
+  desc: Prince Hamdan lays the cornerstone of the Route 2020 metro line in a dark hall full of light and shakes hands with the builders
+  hamdan: 0.85
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-mp-h2:
+  arab_people: true
+  desc: 'Dubai Metro opening photos: Sheikh Mohammed rides the first train, the crowded carriages, the viaduct and a train at a station'
+  hamdan: 0.0
+  people: true
+  tags:
+  - first
+  - metro
+  - passenger
+  - sheikh
+  - viaduct
+clip:tc-ri-22:
+  arab_people: true
+  desc: 'The finished Route 2020 metro line: the metro trains, the stations and the officials on the tour'
+  hamdan: 0.0
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-ri-15:
+  arab_people: true
+  desc: 'The finished Route 2020 metro line: the metro trains, the stations and the officials on the tour'
+  hamdan: 0.0
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-rs-48:
+  arab_people: true
+  desc: Prince Hamdan lays the cornerstone of the Route 2020 metro line in a dark hall full of light and shakes hands with the builders
+  hamdan: 0.85
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-ri-10:
+  arab_people: true
+  desc: 'Prince Hamdan tours the finished Route 2020 metro line: the stations, the gates and the front window of a train'
+  hamdan: 0.85
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-mp-h3:
+  arab_people: true
+  desc: 'Dubai Metro opening photos: Sheikh Mohammed rides the first train, the crowded carriages, the viaduct and a train at a station'
+  hamdan: 0.0
+  people: true
+  tags:
+  - first
+  - metro
+  - passenger
+  - sheikh
+  - viaduct
+clip:tc-ri-47:
+  arab_people: true
+  desc: 'The finished Route 2020 metro line: the metro trains, the stations and the officials on the tour'
+  hamdan: 0.0
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-ri-6:
+  arab_people: true
+  desc: 'The finished Route 2020 metro line: the metro trains, the stations and the officials on the tour'
+  hamdan: 0.0
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-rg-1:
+  arab_people: true
+  desc: Prince Hamdan tours the finished Route 2020 metro line
+  hamdan: 0.85
+  people: true
+  tags:
+  - metro
+  - station
+  - train
+  - viaduct
+clip:tc-rs-9:
+  arab_people: true
+  desc: 'The Route 2020 metro line ceremony: the officials, the station models, the route animation and the builders'
+  hamdan: 0.0
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-rg-17:
+  arab_people: true
+  desc: Prince Hamdan tours the finished Route 2020 metro line
+  hamdan: 0.85
+  people: true
+  tags:
+  - metro
+  - station
+  - train
+  - viaduct
+clip:tc-rs-22:
+  arab_people: true
+  desc: Prince Hamdan lays the cornerstone of the Route 2020 metro line in a dark hall full of light and shakes hands with the builders
+  hamdan: 0.85
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-rs-27:
+  arab_people: true
+  desc: 'The Route 2020 metro line ceremony: the officials, the station models, the route animation and the builders'
+  hamdan: 0.0
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-rs-35:
+  arab_people: true
+  desc: 'The Route 2020 metro line ceremony: the officials, the station models, the route animation and the builders'
+  hamdan: 0.0
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-rg-8:
+  arab_people: true
+  desc: Prince Hamdan tours the finished Route 2020 metro line
+  hamdan: 0.85
+  people: true
+  tags:
+  - metro
+  - station
+  - train
+  - viaduct
+clip:tc-rs-18:
+  arab_people: true
+  desc: 'The Route 2020 metro line ceremony: the officials, the station models, the route animation and the builders'
+  hamdan: 0.0
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-rs-41:
+  arab_people: true
+  desc: Prince Hamdan lays the cornerstone of the Route 2020 metro line in a dark hall full of light and shakes hands with the builders
+  hamdan: 0.85
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-rs-42:
+  arab_people: true
+  desc: Prince Hamdan lays the cornerstone of the Route 2020 metro line in a dark hall full of light and shakes hands with the builders
+  hamdan: 0.85
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-rs-45:
+  arab_people: true
+  desc: Prince Hamdan lays the cornerstone of the Route 2020 metro line in a dark hall full of light and shakes hands with the builders
+  hamdan: 0.85
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-rs-81:
+  arab_people: true
+  desc: Prince Hamdan lays the cornerstone of the Route 2020 metro line in a dark hall full of light and shakes hands with the builders
+  hamdan: 0.85
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-rs-68:
+  arab_people: true
+  desc: 'The Route 2020 metro line ceremony: the officials, the station models, the route animation and the builders'
+  hamdan: 0.0
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-rs-46:
+  arab_people: true
+  desc: 'The Route 2020 metro line ceremony: the officials, the station models, the route animation and the builders'
+  hamdan: 0.0
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-rs-74:
+  arab_people: true
+  desc: 'The Route 2020 metro line ceremony: the officials, the station models, the route animation and the builders'
+  hamdan: 0.0
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-rs-55:
+  arab_people: true
+  desc: Prince Hamdan lays the cornerstone of the Route 2020 metro line in a dark hall full of light and shakes hands with the builders
+  hamdan: 0.85
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-rs-50:
+  arab_people: true
+  desc: Prince Hamdan lays the cornerstone of the Route 2020 metro line in a dark hall full of light and shakes hands with the builders
+  hamdan: 0.85
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-rs-60:
+  arab_people: true
+  desc: 'The Route 2020 metro line ceremony: the officials, the station models, the route animation and the builders'
+  hamdan: 0.0
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-rs-77:
+  arab_people: true
+  desc: Prince Hamdan lays the cornerstone of the Route 2020 metro line in a dark hall full of light and shakes hands with the builders
+  hamdan: 0.85
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-rs-79:
+  arab_people: true
+  desc: Prince Hamdan lays the cornerstone of the Route 2020 metro line in a dark hall full of light and shakes hands with the builders
+  hamdan: 0.85
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-rs-82:
+  arab_people: true
+  desc: Prince Hamdan lays the cornerstone of the Route 2020 metro line in a dark hall full of light and shakes hands with the builders
+  hamdan: 0.85
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-ri-5:
+  arab_people: true
+  desc: 'Prince Hamdan tours the finished Route 2020 metro line: the stations, the gates and the front window of a train'
+  hamdan: 0.85
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-ri-14:
+  arab_people: true
+  desc: 'Prince Hamdan tours the finished Route 2020 metro line: the stations, the gates and the front window of a train'
+  hamdan: 0.85
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-ri-48:
+  arab_people: true
+  desc: 'Prince Hamdan tours the finished Route 2020 metro line: the stations, the gates and the front window of a train'
+  hamdan: 0.85
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-ri-3:
+  arab_people: true
+  desc: 'The finished Route 2020 metro line: the metro trains, the stations and the officials on the tour'
+  hamdan: 0.0
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-bn-4:
+  arab_people: true
+  desc: Prince Hamdan inspects the new Dubai Metro Blue Line train, the driver's cab, the rail inspection lab and the creek works
+  hamdan: 0.85
+  people: true
+  tags:
+  - blue
+  - bridge
+  - creek
+  - inspection
+  - line
+  - metro
+  - train
+clip:tc-rg-7:
+  arab_people: true
+  desc: 'The Route 2020 metro line: trains on the viaduct and the stations'
+  hamdan: 0.0
+  people: true
+  tags:
+  - metro
+  - station
+  - train
+  - viaduct
+clip:tc-ri-18:
+  arab_people: true
+  desc: 'The finished Route 2020 metro line: the metro trains, the stations and the officials on the tour'
+  hamdan: 0.0
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-rg-9:
+  arab_people: true
+  desc: 'The Route 2020 metro line: trains on the viaduct and the stations'
+  hamdan: 0.0
+  people: true
+  tags:
+  - metro
+  - station
+  - train
+  - viaduct
+clip:tc-rg-15:
+  arab_people: true
+  desc: 'The Route 2020 metro line: trains on the viaduct and the stations'
+  hamdan: 0.0
+  people: true
+  tags:
+  - metro
+  - station
+  - train
+  - viaduct
+clip:tc-rs-75:
+  arab_people: true
+  desc: 'The Route 2020 metro line ceremony: the officials, the station models, the route animation and the builders'
+  hamdan: 0.0
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-ri-36:
+  arab_people: true
+  desc: 'Prince Hamdan tours the finished Route 2020 metro line: the stations, the gates and the front window of a train'
+  hamdan: 0.85
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-rs-44:
+  arab_people: true
+  desc: Prince Hamdan lays the cornerstone of the Route 2020 metro line in a dark hall full of light and shakes hands with the builders
+  hamdan: 0.85
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-ri-11:
+  arab_people: true
+  desc: 'Prince Hamdan tours the finished Route 2020 metro line: the stations, the gates and the front window of a train'
+  hamdan: 0.85
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-rg-4:
+  arab_people: true
+  desc: Prince Hamdan tours the finished Route 2020 metro line
+  hamdan: 0.85
+  people: true
+  tags:
+  - metro
+  - station
+  - train
+  - viaduct
+clip:tc-ri-43:
+  arab_people: true
+  desc: 'Prince Hamdan tours the finished Route 2020 metro line: the stations, the gates and the front window of a train'
+  hamdan: 0.85
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-ri-37:
+  arab_people: true
+  desc: 'Prince Hamdan tours the finished Route 2020 metro line: the stations, the gates and the front window of a train'
+  hamdan: 0.85
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-rg-14:
+  arab_people: true
+  desc: Prince Hamdan tours the finished Route 2020 metro line
+  hamdan: 0.85
+  people: true
+  tags:
+  - metro
+  - station
+  - train
+  - viaduct
+clip:tc-rg-3:
+  arab_people: true
+  desc: Prince Hamdan tours the finished Route 2020 metro line
+  hamdan: 0.85
+  people: true
+  tags:
+  - metro
+  - station
+  - train
+  - viaduct
+clip:tc-rg-10:
+  arab_people: true
+  desc: Prince Hamdan tours the finished Route 2020 metro line
+  hamdan: 0.85
+  people: true
+  tags:
+  - metro
+  - station
+  - train
+  - viaduct
+clip:tc-ri-7:
+  arab_people: true
+  desc: 'Prince Hamdan tours the finished Route 2020 metro line: the stations, the gates and the front window of a train'
+  hamdan: 0.85
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-rs-52:
+  arab_people: true
+  desc: Prince Hamdan lays the cornerstone of the Route 2020 metro line in a dark hall full of light and shakes hands with the builders
+  hamdan: 0.85
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-rs-6:
+  arab_people: true
+  desc: Prince Hamdan lays the cornerstone of the Route 2020 metro line in a dark hall full of light and shakes hands with the builders
+  hamdan: 0.85
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-ri-53:
+  arab_people: true
+  desc: 'Prince Hamdan tours the finished Route 2020 metro line: the stations, the gates and the front window of a train'
+  hamdan: 0.85
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-rs-17:
+  arab_people: true
+  desc: Prince Hamdan lays the cornerstone of the Route 2020 metro line in a dark hall full of light and shakes hands with the builders
+  hamdan: 0.85
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-ri-61:
+  arab_people: true
+  desc: 'Prince Hamdan tours the finished Route 2020 metro line: the stations, the gates and the front window of a train'
+  hamdan: 0.85
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-ri-45:
+  arab_people: true
+  desc: 'Prince Hamdan tours the finished Route 2020 metro line: the stations, the gates and the front window of a train'
+  hamdan: 0.85
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-bn-10:
+  arab_people: true
+  desc: Prince Hamdan inspects the new Dubai Metro Blue Line train, the driver's cab, the rail inspection lab and the creek works
+  hamdan: 0.85
+  people: true
+  tags:
+  - blue
+  - bridge
+  - creek
+  - inspection
+  - line
+  - metro
+  - train
+clip:tc-wl-n1:
+  arab_people: null
+  desc: 'The new Etihad Rail stations in the western desert: the train crossing the dunes, the departures board, the ticket machine and the view from the window'
+  hamdan: 0.0
+  people: false
+  tags:
+  - desert
+  - rail
+  - station
+  - ticket
+  - train
+  - window
+clip:tc-ef-1:
+  arab_people: true
+  desc: 'The opening of the Etihad Rail station in Dubai: the President of the UAE on the first train, the platform, the trains, the network map and the ticket hall'
+  hamdan: 0.0
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-ri-38:
+  arab_people: true
+  desc: 'Prince Hamdan tours the finished Route 2020 metro line: the stations, the gates and the front window of a train'
+  hamdan: 0.85
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-rs-62:
+  arab_people: true
+  desc: 'The Route 2020 metro line ceremony: the officials, the station models, the route animation and the builders'
+  hamdan: 0.0
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-bn-13:
+  arab_people: true
+  desc: Prince Hamdan inspects the new Dubai Metro Blue Line train, the driver's cab, the rail inspection lab and the creek works
+  hamdan: 0.85
+  people: true
+  tags:
+  - blue
+  - bridge
+  - creek
+  - inspection
+  - line
+  - metro
+  - train
+clip:tc-er-17:
+  arab_people: true
+  desc: 'The opening of the Etihad Rail station in Dubai: the President of the UAE on the first train, the platform, the trains, the network map and the ticket hall'
+  hamdan: 0.0
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-es-2:
+  arab_people: true
+  desc: 'The opening of the Etihad Rail station in Dubai: the President of the UAE on the first train, the platform, the trains, the network map and the ticket hall'
+  hamdan: 0.0
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-hs-1:
+  arab_people: true
+  desc: 'The announcement of the Abu Dhabi to Dubai high-speed train: the rail depot, the route map, the officials and the carriage'
+  hamdan: 0.0
+  people: true
+  tags:
+  - map
+  - speed
+  - train
+clip:tc-er-27:
+  arab_people: true
+  desc: 'The opening of the Etihad Rail station in Dubai: the President of the UAE on the first train, the platform, the trains, the network map and the ticket hall'
+  hamdan: 0.0
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-wl-h5:
+  arab_people: null
+  desc: 'The new Etihad Rail stations in the western desert: the train crossing the dunes, the departures board, the ticket machine and the view from the window'
+  hamdan: 0.0
+  people: false
+  tags:
+  - desert
+  - rail
+  - station
+  - ticket
+  - train
+  - window
+clip:tc-er-28:
+  arab_people: true
+  desc: 'The opening of the Etihad Rail station in Dubai: the President of the UAE on the first train, the platform, the trains, the network map and the ticket hall'
+  hamdan: 0.0
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-er-21:
+  arab_people: true
+  desc: 'The opening of the Etihad Rail station in Dubai: the President of the UAE on the first train, the platform, the trains, the network map and the ticket hall'
+  hamdan: 0.0
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-hs-7:
+  arab_people: true
+  desc: 'The announcement of the Abu Dhabi to Dubai high-speed train: the rail depot, the route map, the officials and the carriage'
+  hamdan: 0.0
+  people: true
+  tags:
+  - map
+  - speed
+  - train
+clip:tc-ec-13:
+  arab_people: true
+  desc: 'The opening of the Etihad Rail station in Dubai: the President of the UAE on the first train, the platform, the trains, the network map and the ticket hall'
+  hamdan: 0.0
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-er-22:
+  arab_people: true
+  desc: 'The opening of the Etihad Rail station in Dubai: the President of the UAE on the first train, the platform, the trains, the network map and the ticket hall'
+  hamdan: 0.0
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-rs-31:
+  arab_people: true
+  desc: 'The Route 2020 metro line ceremony: the officials, the station models, the route animation and the builders'
+  hamdan: 0.0
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-mr-h1:
+  arab_people: null
+  desc: 'Etihad Rail passenger train: the view from the window, a viaduct and tunnel in the Hajar mountains, the speed screen'
+  hamdan: 0.0
+  people: false
+  tags:
+  - mountains
+  - speed
+  - train
+  - viaduct
+  - window
+clip:tc-mr-1:
+  arab_people: null
+  desc: 'Etihad Rail passenger train: the view from the window, a viaduct and tunnel in the Hajar mountains, the speed screen'
+  hamdan: 0.0
+  people: false
+  tags:
+  - mountains
+  - speed
+  - train
+  - viaduct
+  - window
+clip:tc-dr-13:
+  arab_people: true
+  desc: 'The opening of the Etihad Rail station in Dubai: the President of the UAE on the first train, the platform, the trains, the network map and the ticket hall'
+  hamdan: 0.0
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-ec-2:
+  arab_people: true
+  desc: 'The opening of the Etihad Rail station in Dubai: the President of the UAE on the first train, the platform, the trains, the network map and the ticket hall'
+  hamdan: 0.0
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-er-30:
+  arab_people: true
+  desc: 'Prince Hamdan opens the Etihad Rail station in Dubai: the platform, the ticket machines, the driver''s cab and a passenger seat'
+  hamdan: 0.85
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-es-18:
+  arab_people: true
+  desc: 'Prince Hamdan opens the Etihad Rail station in Dubai: the platform, the ticket machines, the driver''s cab and a passenger seat'
+  hamdan: 0.85
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-er-31:
+  arab_people: true
+  desc: 'Prince Hamdan opens the Etihad Rail station in Dubai: the platform, the ticket machines, the driver''s cab and a passenger seat'
+  hamdan: 0.85
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-er-35:
+  arab_people: true
+  desc: 'Prince Hamdan opens the Etihad Rail station in Dubai: the platform, the ticket machines, the driver''s cab and a passenger seat'
+  hamdan: 0.85
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-ep-14:
+  arab_people: true
+  desc: 'The opening of the Etihad Rail station in Dubai: the President of the UAE on the first train, the platform, the trains, the network map and the ticket hall'
+  hamdan: 0.0
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-dr-15:
+  arab_people: true
+  desc: 'The opening of the Etihad Rail station in Dubai: the President of the UAE on the first train, the platform, the trains, the network map and the ticket hall'
+  hamdan: 0.0
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-es-9:
+  arab_people: true
+  desc: 'Prince Hamdan opens the Etihad Rail station in Dubai: the platform, the ticket machines, the driver''s cab and a passenger seat'
+  hamdan: 0.85
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-ef-13:
+  arab_people: true
+  desc: 'The opening of the Etihad Rail station in Dubai: the President of the UAE on the first train, the platform, the trains, the network map and the ticket hall'
+  hamdan: 0.0
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-er-23:
+  arab_people: true
+  desc: 'The opening of the Etihad Rail station in Dubai: the President of the UAE on the first train, the platform, the trains, the network map and the ticket hall'
+  hamdan: 0.0
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-wl-n5:
+  arab_people: null
+  desc: 'The new Etihad Rail stations in the western desert: the train crossing the dunes, the departures board, the ticket machine and the view from the window'
+  hamdan: 0.0
+  people: false
+  tags:
+  - desert
+  - rail
+  - station
+  - ticket
+  - train
+  - window
+clip:tc-ri-50:
+  arab_people: true
+  desc: 'The finished Route 2020 metro line: the metro trains, the stations and the officials on the tour'
+  hamdan: 0.0
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-ri-52:
+  arab_people: true
+  desc: 'The finished Route 2020 metro line: the metro trains, the stations and the officials on the tour'
+  hamdan: 0.0
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-ri-9:
+  arab_people: true
+  desc: 'The finished Route 2020 metro line: the metro trains, the stations and the officials on the tour'
+  hamdan: 0.0
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-wl-2:
+  arab_people: null
+  desc: 'The new Etihad Rail stations in the western desert: the train crossing the dunes, the departures board, the ticket machine and the view from the window'
+  hamdan: 0.0
+  people: false
+  tags:
+  - desert
+  - rail
+  - station
+  - ticket
+  - train
+  - window
+clip:tc-wl-h1:
+  arab_people: null
+  desc: 'The new Etihad Rail stations in the western desert: the train crossing the dunes, the departures board, the ticket machine and the view from the window'
+  hamdan: 0.0
+  people: false
+  tags:
+  - desert
+  - rail
+  - station
+  - ticket
+  - train
+  - window
+clip:tc-hs-3:
+  arab_people: true
+  desc: Prince Hamdan stands beside Abu Dhabi's crown prince as the high-speed train project is announced, and sits in a passenger carriage
+  hamdan: 0.85
+  people: true
+  tags:
+  - map
+  - speed
+  - train
+clip:tc-hs-5:
+  arab_people: true
+  desc: Prince Hamdan stands beside Abu Dhabi's crown prince as the high-speed train project is announced, and sits in a passenger carriage
+  hamdan: 0.85
+  people: true
+  tags:
+  - map
+  - speed
+  - train
+clip:tc-hs-6:
+  arab_people: true
+  desc: 'The announcement of the Abu Dhabi to Dubai high-speed train: the rail depot, the route map, the officials and the carriage'
+  hamdan: 0.0
+  people: true
+  tags:
+  - map
+  - speed
+  - train
+clip:tc-hs-10:
+  arab_people: true
+  desc: Prince Hamdan stands beside Abu Dhabi's crown prince as the high-speed train project is announced, and sits in a passenger carriage
+  hamdan: 0.85
+  people: true
+  tags:
+  - map
+  - speed
+  - train
+clip:tc-hs-11:
+  arab_people: true
+  desc: Prince Hamdan stands beside Abu Dhabi's crown prince as the high-speed train project is announced, and sits in a passenger carriage
+  hamdan: 0.85
+  people: true
+  tags:
+  - map
+  - speed
+  - train
+clip:tc-ad-h1:
+  arab_people: null
+  desc: 'Abu Dhabi Media Office film of the planned high-speed train: renders of the train, the stations and the route map'
+  hamdan: 0.0
+  people: false
+  tags:
+  - map
+  - route
+  - speed
+  - station
+  - train
+clip:tc-hs-9:
+  arab_people: true
+  desc: 'The announcement of the Abu Dhabi to Dubai high-speed train: the rail depot, the route map, the officials and the carriage'
+  hamdan: 0.0
+  people: true
+  tags:
+  - map
+  - speed
+  - train
+clip:tc-ad-3:
+  arab_people: null
+  desc: 'Abu Dhabi Media Office film of the planned high-speed train: renders of the train, the stations and the route map'
+  hamdan: 0.0
+  people: false
+  tags:
+  - map
+  - route
+  - speed
+  - station
+  - train
+clip:tc-hs-14:
+  arab_people: true
+  desc: Prince Hamdan stands beside Abu Dhabi's crown prince as the high-speed train project is announced, and sits in a passenger carriage
+  hamdan: 0.85
+  people: true
+  tags:
+  - map
+  - speed
+  - train
+clip:tc-hs-13:
+  arab_people: true
+  desc: Prince Hamdan stands beside Abu Dhabi's crown prince as the high-speed train project is announced, and sits in a passenger carriage
+  hamdan: 0.85
+  people: true
+  tags:
+  - map
+  - speed
+  - train
+clip:tc-hs-15:
+  arab_people: true
+  desc: Prince Hamdan stands beside Abu Dhabi's crown prince as the high-speed train project is announced, and sits in a passenger carriage
+  hamdan: 0.85
+  people: true
+  tags:
+  - map
+  - speed
+  - train
+clip:tc-hs-8:
+  arab_people: true
+  desc: 'The announcement of the Abu Dhabi to Dubai high-speed train: the rail depot, the route map, the officials and the carriage'
+  hamdan: 0.0
+  people: true
+  tags:
+  - map
+  - speed
+  - train
+clip:tc-ad-1:
+  arab_people: null
+  desc: 'Abu Dhabi Media Office film of the planned high-speed train: renders of the train, the stations and the route map'
+  hamdan: 0.0
+  people: false
+  tags:
+  - map
+  - route
+  - speed
+  - station
+  - train
+clip:tc-ad-2:
+  arab_people: null
+  desc: 'Abu Dhabi Media Office film of the planned high-speed train: renders of the train, the stations and the route map'
+  hamdan: 0.0
+  people: false
+  tags:
+  - map
+  - route
+  - speed
+  - station
+  - train
+clip:tc-bl-13:
+  arab_people: true
+  desc: 'The Dubai Metro Blue Line: the new train design, the rail inspection system building, the creek bridge works and the route map'
+  hamdan: 0.0
+  people: true
+  tags:
+  - blue
+  - bridge
+  - creek
+  - inspection
+  - line
+  - map
+  - metro
+  - train
+clip:tc-bl-3:
+  arab_people: true
+  desc: 'The Dubai Metro Blue Line: the new train design, the rail inspection system building, the creek bridge works and the route map'
+  hamdan: 0.0
+  people: true
+  tags:
+  - blue
+  - bridge
+  - creek
+  - inspection
+  - line
+  - map
+  - metro
+  - train
+clip:tc-bn-15:
+  arab_people: true
+  desc: 'The Dubai Metro Blue Line: the new train on the creek bank, the cab, the rail inspection lab and the bridge works in Dubai Creek'
+  hamdan: 0.0
+  people: true
+  tags:
+  - blue
+  - bridge
+  - creek
+  - inspection
+  - line
+  - metro
+  - train
+clip:tc-bl-11:
+  arab_people: true
+  desc: 'The Dubai Metro Blue Line: the new train design, the rail inspection system building, the creek bridge works and the route map'
+  hamdan: 0.0
+  people: true
+  tags:
+  - blue
+  - bridge
+  - creek
+  - inspection
+  - line
+  - map
+  - metro
+  - train
+clip:tc-bl-14:
+  arab_people: true
+  desc: 'The Dubai Metro Blue Line: the new train design, the rail inspection system building, the creek bridge works and the route map'
+  hamdan: 0.0
+  people: true
+  tags:
+  - blue
+  - bridge
+  - creek
+  - inspection
+  - line
+  - map
+  - metro
+  - train
+clip:tc-bl-1:
+  arab_people: true
+  desc: 'The Dubai Metro Blue Line: the new train design, the rail inspection system building, the creek bridge works and the route map'
+  hamdan: 0.0
+  people: true
+  tags:
+  - blue
+  - bridge
+  - creek
+  - inspection
+  - line
+  - map
+  - metro
+  - train
+clip:tc-bl-9:
+  arab_people: true
+  desc: Prince Hamdan inspects the new Dubai Metro Blue Line train, the rail inspection lab and the works
+  hamdan: 0.85
+  people: true
+  tags:
+  - blue
+  - bridge
+  - creek
+  - inspection
+  - line
+  - map
+  - metro
+  - train
+clip:tc-bl-10:
+  arab_people: true
+  desc: Prince Hamdan inspects the new Dubai Metro Blue Line train, the rail inspection lab and the works
+  hamdan: 0.85
+  people: true
+  tags:
+  - blue
+  - bridge
+  - creek
+  - inspection
+  - line
+  - map
+  - metro
+  - train
+clip:tc-bn-17:
+  arab_people: true
+  desc: Prince Hamdan inspects the new Dubai Metro Blue Line train, the driver's cab, the rail inspection lab and the creek works
+  hamdan: 0.85
+  people: true
+  tags:
+  - blue
+  - bridge
+  - creek
+  - inspection
+  - line
+  - metro
+  - train
+clip:tc-bl-4:
+  arab_people: true
+  desc: 'The Dubai Metro Blue Line: the new train design, the rail inspection system building, the creek bridge works and the route map'
+  hamdan: 0.0
+  people: true
+  tags:
+  - blue
+  - bridge
+  - creek
+  - inspection
+  - line
+  - map
+  - metro
+  - train
+clip:tc-bl-7:
+  arab_people: true
+  desc: Prince Hamdan inspects the new Dubai Metro Blue Line train, the rail inspection lab and the works
+  hamdan: 0.85
+  people: true
+  tags:
+  - blue
+  - bridge
+  - creek
+  - inspection
+  - line
+  - map
+  - metro
+  - train
+clip:tc-bn-14:
+  arab_people: true
+  desc: 'The Dubai Metro Blue Line: the new train on the creek bank, the cab, the rail inspection lab and the bridge works in Dubai Creek'
+  hamdan: 0.0
+  people: true
+  tags:
+  - blue
+  - bridge
+  - creek
+  - inspection
+  - line
+  - metro
+  - train
+clip:tc-bl-2:
+  arab_people: true
+  desc: 'The Dubai Metro Blue Line: the new train design, the rail inspection system building, the creek bridge works and the route map'
+  hamdan: 0.0
+  people: true
+  tags:
+  - blue
+  - bridge
+  - creek
+  - inspection
+  - line
+  - map
+  - metro
+  - train
+clip:tc-bl-12:
+  arab_people: true
+  desc: 'The Dubai Metro Blue Line: the new train design, the rail inspection system building, the creek bridge works and the route map'
+  hamdan: 0.0
+  people: true
+  tags:
+  - blue
+  - bridge
+  - creek
+  - inspection
+  - line
+  - map
+  - metro
+  - train
+clip:tc-bl-5:
+  arab_people: true
+  desc: 'The Dubai Metro Blue Line: the new train design, the rail inspection system building, the creek bridge works and the route map'
+  hamdan: 0.0
+  people: true
+  tags:
+  - blue
+  - bridge
+  - creek
+  - inspection
+  - line
+  - map
+  - metro
+  - train
+clip:tc-bn-19:
+  arab_people: true
+  desc: 'The Dubai Metro Blue Line: the new train on the creek bank, the cab, the rail inspection lab and the bridge works in Dubai Creek'
+  hamdan: 0.0
+  people: true
+  tags:
+  - blue
+  - bridge
+  - creek
+  - inspection
+  - line
+  - metro
+  - train
+clip:tc-rs-39:
+  arab_people: true
+  desc: Prince Hamdan lays the cornerstone of the Route 2020 metro line in a dark hall full of light and shakes hands with the builders
+  hamdan: 0.85
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-rs-4:
+  arab_people: true
+  desc: 'The Route 2020 metro line ceremony: the officials, the station models, the route animation and the builders'
+  hamdan: 0.0
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-rg-6:
+  arab_people: true
+  desc: 'The Route 2020 metro line: trains on the viaduct and the stations'
+  hamdan: 0.0
+  people: true
+  tags:
+  - metro
+  - station
+  - train
+  - viaduct
+clip:tc-mp-h4:
+  arab_people: true
+  desc: 'Dubai Metro opening photos: Sheikh Mohammed rides the first train, the crowded carriages, the viaduct and a train at a station'
+  hamdan: 0.0
+  people: true
+  tags:
+  - first
+  - metro
+  - passenger
+  - sheikh
+  - viaduct
+clip:tc-rs-51:
+  arab_people: true
+  desc: 'The Route 2020 metro line ceremony: the officials, the station models, the route animation and the builders'
+  hamdan: 0.0
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-er-6:
+  arab_people: true
+  desc: 'The opening of the Etihad Rail station in Dubai: the President of the UAE on the first train, the platform, the trains, the network map and the ticket hall'
+  hamdan: 0.0
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-ad-h2:
+  arab_people: null
+  desc: 'Abu Dhabi Media Office film of the planned high-speed train: renders of the train, the stations and the route map'
+  hamdan: 0.0
+  people: false
+  tags:
+  - map
+  - route
+  - speed
+  - station
+  - train
+clip:tc-rs-21:
+  arab_people: true
+  desc: Prince Hamdan lays the cornerstone of the Route 2020 metro line in a dark hall full of light and shakes hands with the builders
+  hamdan: 0.85
+  people: true
+  tags:
+  - ceremony
+  - line
+  - metro
+  - model
+  - route
+  - station
+  - stone
+clip:tc-dr-7:
+  arab_people: true
+  desc: 'The opening of the Etihad Rail station in Dubai: the President of the UAE on the first train, the platform, the trains, the network map and the ticket hall'
+  hamdan: 0.0
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-bn-16:
+  arab_people: true
+  desc: 'The Dubai Metro Blue Line: the new train on the creek bank, the cab, the rail inspection lab and the bridge works in Dubai Creek'
+  hamdan: 0.0
+  people: true
+  tags:
+  - blue
+  - bridge
+  - creek
+  - inspection
+  - line
+  - metro
+  - train
+clip:tc-rg-5:
+  arab_people: true
+  desc: 'The Route 2020 metro line: trains on the viaduct and the stations'
+  hamdan: 0.0
+  people: true
+  tags:
+  - metro
+  - station
+  - train
+  - viaduct
+clip:tc-ri-21:
+  arab_people: true
+  desc: 'The finished Route 2020 metro line: the metro trains, the stations and the officials on the tour'
+  hamdan: 0.0
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-er-44:
+  arab_people: true
+  desc: 'The opening of the Etihad Rail station in Dubai: the President of the UAE on the first train, the platform, the trains, the network map and the ticket hall'
+  hamdan: 0.0
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-er-40:
+  arab_people: true
+  desc: 'The opening of the Etihad Rail station in Dubai: the President of the UAE on the first train, the platform, the trains, the network map and the ticket hall'
+  hamdan: 0.0
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-dr-9:
+  arab_people: true
+  desc: 'The opening of the Etihad Rail station in Dubai: the President of the UAE on the first train, the platform, the trains, the network map and the ticket hall'
+  hamdan: 0.0
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-wl-h3:
+  arab_people: null
+  desc: 'The new Etihad Rail stations in the western desert: the train crossing the dunes, the departures board, the ticket machine and the view from the window'
+  hamdan: 0.0
+  people: false
+  tags:
+  - desert
+  - rail
+  - station
+  - ticket
+  - train
+  - window
+clip:tc-er-1:
+  arab_people: true
+  desc: 'The opening of the Etihad Rail station in Dubai: the President of the UAE on the first train, the platform, the trains, the network map and the ticket hall'
+  hamdan: 0.0
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-er-7:
+  arab_people: true
+  desc: 'The opening of the Etihad Rail station in Dubai: the President of the UAE on the first train, the platform, the trains, the network map and the ticket hall'
+  hamdan: 0.0
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-er-4:
+  arab_people: true
+  desc: 'The opening of the Etihad Rail station in Dubai: the President of the UAE on the first train, the platform, the trains, the network map and the ticket hall'
+  hamdan: 0.0
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-er-3:
+  arab_people: true
+  desc: 'The opening of the Etihad Rail station in Dubai: the President of the UAE on the first train, the platform, the trains, the network map and the ticket hall'
+  hamdan: 0.0
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-ef-3:
+  arab_people: true
+  desc: 'The opening of the Etihad Rail station in Dubai: the President of the UAE on the first train, the platform, the trains, the network map and the ticket hall'
+  hamdan: 0.0
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-er-8:
+  arab_people: true
+  desc: 'Prince Hamdan opens the Etihad Rail station in Dubai: the platform, the ticket machines, the driver''s cab and a passenger seat'
+  hamdan: 0.85
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-dr-3:
+  arab_people: true
+  desc: 'Prince Hamdan opens the Etihad Rail station in Dubai: the platform, the ticket machines, the driver''s cab and a passenger seat'
+  hamdan: 0.85
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-er-9:
+  arab_people: true
+  desc: 'Prince Hamdan opens the Etihad Rail station in Dubai: the platform, the ticket machines, the driver''s cab and a passenger seat'
+  hamdan: 0.85
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-ri-46:
+  arab_people: true
+  desc: 'The finished Route 2020 metro line: the metro trains, the stations and the officials on the tour'
+  hamdan: 0.0
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-mp-h1:
+  arab_people: true
+  desc: 'Prince Hamdan '
+  hamdan: 0.85
+  people: true
+  tags:
+  - first
+  - metro
+  - passenger
+  - sheikh
+  - viaduct
+clip:tc-dr-18:
+  arab_people: true
+  desc: 'The opening of the Etihad Rail station in Dubai: the President of the UAE on the first train, the platform, the trains, the network map and the ticket hall'
+  hamdan: 0.0
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-er-12:
+  arab_people: true
+  desc: 'The opening of the Etihad Rail station in Dubai: the President of the UAE on the first train, the platform, the trains, the network map and the ticket hall'
+  hamdan: 0.0
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-wl-h2:
+  arab_people: null
+  desc: 'The new Etihad Rail stations in the western desert: the train crossing the dunes, the departures board, the ticket machine and the view from the window'
+  hamdan: 0.0
+  people: false
+  tags:
+  - desert
+  - rail
+  - station
+  - ticket
+  - train
+  - window
+clip:tc-ec-3:
+  arab_people: true
+  desc: 'Prince Hamdan opens the Etihad Rail station in Dubai: the platform, the ticket machines, the driver''s cab and a passenger seat'
+  hamdan: 0.85
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-wl-h6:
+  arab_people: null
+  desc: 'The new Etihad Rail stations in the western desert: the train crossing the dunes, the departures board, the ticket machine and the view from the window'
+  hamdan: 0.0
+  people: false
+  tags:
+  - desert
+  - rail
+  - station
+  - ticket
+  - train
+  - window
+clip:tc-er-34:
+  arab_people: true
+  desc: 'The opening of the Etihad Rail station in Dubai: the President of the UAE on the first train, the platform, the trains, the network map and the ticket hall'
+  hamdan: 0.0
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-wl-h4:
+  arab_people: null
+  desc: 'The new Etihad Rail stations in the western desert: the train crossing the dunes, the departures board, the ticket machine and the view from the window'
+  hamdan: 0.0
+  people: false
+  tags:
+  - desert
+  - rail
+  - station
+  - ticket
+  - train
+  - window
+clip:tc-bn-2:
+  arab_people: true
+  desc: Prince Hamdan inspects the new Dubai Metro Blue Line train, the driver's cab, the rail inspection lab and the creek works
+  hamdan: 0.85
+  people: true
+  tags:
+  - blue
+  - bridge
+  - creek
+  - inspection
+  - line
+  - metro
+  - train
+clip:tc-wl-h8:
+  arab_people: null
+  desc: 'The new Etihad Rail stations in the western desert: the train crossing the dunes, the departures board, the ticket machine and the view from the window'
+  hamdan: 0.0
+  people: false
+  tags:
+  - desert
+  - rail
+  - station
+  - ticket
+  - train
+  - window
+clip:tc-wl-h7:
+  arab_people: null
+  desc: 'The new Etihad Rail stations in the western desert: the train crossing the dunes, the departures board, the ticket machine and the view from the window'
+  hamdan: 0.0
+  people: false
+  tags:
+  - desert
+  - rail
+  - station
+  - ticket
+  - train
+  - window
+clip:tc-bn-20:
+  arab_people: true
+  desc: Prince Hamdan inspects the new Dubai Metro Blue Line train, the driver's cab, the rail inspection lab and the creek works
+  hamdan: 0.85
+  people: true
+  tags:
+  - blue
+  - bridge
+  - creek
+  - inspection
+  - line
+  - metro
+  - train
+clip:tc-er-2:
+  arab_people: true
+  desc: 'The opening of the Etihad Rail station in Dubai: the President of the UAE on the first train, the platform, the trains, the network map and the ticket hall'
+  hamdan: 0.0
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-ri-20:
+  arab_people: true
+  desc: 'The finished Route 2020 metro line: the metro trains, the stations and the officials on the tour'
+  hamdan: 0.0
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-ri-60:
+  arab_people: true
+  desc: 'The finished Route 2020 metro line: the metro trains, the stations and the officials on the tour'
+  hamdan: 0.0
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-ri-1:
+  arab_people: true
+  desc: 'The finished Route 2020 metro line: the metro trains, the stations and the officials on the tour'
+  hamdan: 0.0
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-wl-1:
+  arab_people: null
+  desc: 'The new Etihad Rail stations in the western desert: the train crossing the dunes, the departures board, the ticket machine and the view from the window'
+  hamdan: 0.0
+  people: false
+  tags:
+  - desert
+  - rail
+  - station
+  - ticket
+  - train
+  - window
+clip:tc-ep-11:
+  arab_people: true
+  desc: 'The opening of the Etihad Rail station in Dubai: the President of the UAE on the first train, the platform, the trains, the network map and the ticket hall'
+  hamdan: 0.0
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-hq-5:
+  arab_people: true
+  desc: 'The Abu Dhabi to Dubai high-speed train project: the train, the carriage and the station model'
+  hamdan: 0.0
+  people: true
+  tags:
+  - model
+  - speed
+  - station
+  - train
+clip:tc-hq-2:
+  arab_people: true
+  desc: 'The Abu Dhabi to Dubai high-speed train project: the train, the carriage and the station model'
+  hamdan: 0.0
+  people: true
+  tags:
+  - model
+  - speed
+  - station
+  - train
+clip:tc-hq-h2:
+  arab_people: true
+  desc: 'The Abu Dhabi to Dubai high-speed train project: the train, the carriage and the station model'
+  hamdan: 0.0
+  people: true
+  tags:
+  - model
+  - speed
+  - station
+  - train
+clip:tc-ri-2:
+  arab_people: true
+  desc: 'The finished Route 2020 metro line: the metro trains, the stations and the officials on the tour'
+  hamdan: 0.0
+  people: true
+  tags:
+  - gates
+  - line
+  - metro
+  - station
+  - train
+clip:tc-rg-16:
+  arab_people: true
+  desc: 'The Route 2020 metro line: trains on the viaduct and the stations'
+  hamdan: 0.0
+  people: true
+  tags:
+  - metro
+  - station
+  - train
+  - viaduct
+clip:tc-wl-n9:
+  arab_people: null
+  desc: 'The new Etihad Rail stations in the western desert: the train crossing the dunes, the departures board, the ticket machine and the view from the window'
+  hamdan: 0.0
+  people: false
+  tags:
+  - desert
+  - rail
+  - station
+  - ticket
+  - train
+  - window
+clip:tc-wl-n7:
+  arab_people: null
+  desc: 'The new Etihad Rail stations in the western desert: the train crossing the dunes, the departures board, the ticket machine and the view from the window'
+  hamdan: 0.0
+  people: false
+  tags:
+  - desert
+  - rail
+  - station
+  - ticket
+  - train
+  - window
+clip:tc-er-16:
+  arab_people: true
+  desc: 'The opening of the Etihad Rail station in Dubai: the President of the UAE on the first train, the platform, the trains, the network map and the ticket hall'
+  hamdan: 0.0
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train
+clip:tc-hq-7:
+  arab_people: true
+  desc: Prince Hamdan stands beside Abu Dhabi's crown prince at the high-speed train project, in the carriage and at the station model
+  hamdan: 0.85
+  people: true
+  tags:
+  - model
+  - speed
+  - station
+  - train
+sb-355101208:
+  arab_people: null
+  desc: 'Stock: a plastic bottle floating in the sea'
+  people: false
+  tags:
+  - bottle
+  - ocean
+  - plastic
+  - pollution
+  - sea
+sb-348360970:
+  arab_people: null
+  desc: 'Stock: a hand clicks a tally counter, counting one by one'
+  people: true
+  tags:
+  - count
+  - counter
+  - counting
+  - tally
+  faces: false
+sb-346815382:
+  arab_people: true
+  desc: 'Stock: a service robot greets families in a shopping street at night'
+  people: true
+  tags:
+  - mall
+  - robot
+  - service
+  - shoppers
+sb-358223229:
+  arab_people: null
+  desc: 'Stock: software robots, gear icons of automated paperwork over a laptop'
+  people: true
+  tags:
+  - automation
+  - computer
+  - paperwork
+  - robots
+  - software
+  faces: false
+sb-358020920:
+  arab_people: null
+  desc: 'Stock: the front door of an apartment with a keypad lock'
+  people: false
+  tags:
+  - apartment
+  - building
+  - delivery
+  - door
+  - front
+sb-347066691:
+  arab_people: null
+  desc: 'Stock: a delivery bag at a building door is picked up'
+  people: true
+  tags:
+  - bag
+  - courier
+  - delivery
+  - door
+  - handover
+  faces: false
+sb-352625286:
+  arab_people: null
+  desc: 'Stock: a delivery robot rides a lift and rolls out'
+  people: false
+  tags:
+  - building
+  - delivery
+  - elevator
+  - lift
+  - robot
+sb-348713196:
+  arab_people: null
+  desc: 'Stock: a mechanical counter rolls up to one hundred and forty-four'
+  people: false
+  tags:
+  - count
+  - counter
+  - number
+  - total
+sb-348549651:
+  arab_people: null
+  desc: 'Stock: a robot arm prints a concrete wall layer by layer'
+  people: false
+  tags:
+  - building
+  - concrete
+  - construction
+  - printer
+  - robot
+  - wall
+sb-359204666:
+  arab_people: null
+  desc: 'Stock: an animation of a house printed by a robot crane'
+  people: false
+  tags:
+  - animation
+  - construction
+  - house
+  - printed
+  - robot
+  - villa
+sb-354791977:
+  arab_people: null
+  desc: 'Stock: the edge of Dubai from the air, empty plots and new buildings'
+  people: false
+  tags:
+  - aerial
+  - construction
+  - dubai
+  - plots
+  - villa
+sb-354775455:
+  arab_people: null
+  desc: 'Stock: Sheikh Zayed Road and Dubai Marina towers at night, time lapse'
+  people: false
+  tags:
+  - dubai
+  - night
+  - road
+  - sheikh
+  - traffic
+  - zayed
+sb-358058892:
+  arab_people: null
+  desc: 'Stock: small humanoid robots dance on a lit stage'
+  people: false
+  tags:
+  - dance
+  - display
+  - humanoid
+  - robots
+  - show
+sb-4839418:
+  arab_people: null
+  desc: 'Stock: a small robot plays football with a ball on a toy pitch'
+  people: false
+  tags:
+  - ball
+  - football
+  - play
+  - robot
+sb-352806682:
+  arab_people: null
+  desc: 'Stock: UAE dirham banknotes'
+  people: false
+  tags:
+  - banknotes
+  - cost
+  - dirham
+  - money
+  - price
+sb-352649236:
+  arab_people: null
+  desc: 'Stock: a black sports car on display'
+  people: false
+  tags:
+  - car
+  - luxury
+  - price
+  - sports
+  - supercar
+sb-348969670:
+  arab_people: null
+  desc: 'Stock: a four-legged robot dog walks'
+  people: false
+  tags:
+  - dog
+  - four
+  - legged
+  - quadruped
+  - robot
+sb-347414301:
+  arab_people: null
+  desc: 'Stock: a mechanical counter rolls up to one hundred and seventy-two'
+  people: false
+  tags:
+  - count
+  - counter
+  - number
+  - reveal
+  - total
+sb-347046002:
+  arab_people: null
+  desc: 'Stock: orange robot arms working in a car factory'
+  people: false
+  tags:
+  - arms
+  - car
+  - factory
+  - industrial
+  - robot
+sb-351806881:
+  arab_people: null
+  desc: 'Stock: driverless robot carts carry boxes through a warehouse'
+  people: false
+  tags:
+  - boxes
+  - logistics
+  - robots
+  - warehouse
+sb-354596305:
+  arab_people: null
+  desc: 'Stock: a surgical robot in a hospital operating room'
+  people: false
+  tags:
+  - hospital
+  - medical
+  - robot
+  - surgery
+sb-4733830:
+  arab_people: null
+  desc: 'Stock: a red robot arm welds car parts on a production line'
+  people: false
+  tags:
+  - arm
+  - factory
+  - production
+  - robot
+  - welding
+sb-352962523:
+  arab_people: null
+  desc: 'Stock: rows of humanoid robots standing in a factory hall'
+  people: false
+  tags:
+  - factory
+  - humanoid
+  - production
+  - robots
+  - rows
+sb-353521214:
+  arab_people: null
+  desc: 'Stock: a yellow robot arm works in an automated factory'
+  people: false
+  tags:
+  - arm
+  - automated
+  - factory
+  - industry
+  - robot
+sb-5204347:
+  arab_people: null
+  desc: 'Stock: a robot gripper picks parts on a production line, close up'
+  people: false
+  tags:
+  - factory
+  - gripper
+  - line
+  - production
+  - robot
+sb-353485751:
+  arab_people: null
+  desc: 'Stock: a small delivery robot rolls along a city pavement at night'
+  people: false
+  tags:
+  - delivery
+  - night
+  - patrol
+  - pavement
+  - robot
+  - street
+sb-346987107:
+  arab_people: null
+  desc: 'Stock: a six-wheeled delivery robot drives along a quiet street'
+  people: false
+  tags:
+  - delivery
+  - road
+  - robot
+  - self-driving
+  - street
+sb-346749018:
+  arab_people: null
+  desc: 'Stock: a car drives itself, hands off the wheel, the screen tracks the road'
+  people: false
+  tags:
+  - autopilot
+  - car
+  - robotaxi
+  - self-driving
+  - wheel
+sb-348627750:
+  arab_people: null
+  desc: 'Stock: a huge empty exhibition hall'
+  people: false
+  tags:
+  - empty
+  - exhibition
+  - fair
+  - gone
+  - hall
+sb-11012386:
+  arab_people: null
+  desc: 'Stock: a hand works out sums on a calculator'
+  people: true
+  tags:
+  - calculator
+  - maths
+  - numbers
+  - sums
+  faces: false
+sb-347377820:
+  arab_people: null
+  desc: 'Stock: a magnifying glass moves across the page of a book'
+  people: true
+  tags:
+  - glass
+  - looking
+  - magnifying
+  - print
+  - search
+  - small
+  faces: false
+sb-10090022:
+  arab_people: null
+  desc: 'Stock: a humanoid robot stacks boxes in a warehouse'
+  people: false
+  tags:
+  - boxes
+  - humanoid
+  - robot
+  - warehouse
+  - work
+sb-5153847:
+  arab_people: null
+  desc: 'Stock: a white humanoid robot stands in a room'
+  people: false
+  tags:
+  - humanoid
+  - robot
+  - standing
+  - white
+clip:tc-ec-20:
+  arab_people: true
+  desc: 'Prince Hamdan opens the Etihad Rail station in Dubai: the platform, the ticket machines, the driver''s cab and a passenger seat'
+  hamdan: 0.85
+  people: true
+  tags:
+  - passenger
+  - platform
+  - president
+  - rail
+  - station
+  - ticket
+  - train

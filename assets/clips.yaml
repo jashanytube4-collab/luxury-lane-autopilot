@@ -35810,3 +35810,1667 @@ clips:
     crop: [0.03, 0.03, 0.97, 0.97]
     note: drone door story, 1.6 s, scan cut (work/s19/scan.py), logos/captions cropped, by Rocky 2026-12-14
     credit: Dubai Media Office / UAE Drones for Good Award (official footage)
+  tc-er-42:
+    match: 'officially|passenger|platform|surprise'
+    yt: hLJZDPa3xfQ
+    parts:
+    - [138.44, 141.6]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail (official footage)
+  tc-dr-5:
+    match: 'officially|passenger|platform|surprise'
+    yt: rdCpB-JagGY
+    parts:
+    - [24.05, 27.35]
+    crop: [0.03, 0.1, 0.97, 0.805]
+    note: two clocks story, 3.3 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-er-11:
+    match: 'officially|passenger|platform|surprise'
+    yt: hLJZDPa3xfQ
+    parts:
+    - [39.92, 42.2]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 2.3 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail (official footage)
+  tc-es-4:
+    match: 'officially|passenger|platform|surprise'
+    yt: sLbpJwKOR3U
+    parts:
+    - [18.29, 21.84]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 3.6 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail official footage (re-uploaded by Rasgulla)
+  tc-ef-7:
+    match: 'officially|passenger|platform|surprise'
+    yt: FhNFKiWBd1E
+    parts:
+    - [28.16, 31.84]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 3.7 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail official footage (re-uploaded by Rasgulla)
+  tc-er-19:
+    match: 'officially|passenger|platform|surprise'
+    yt: hLJZDPa3xfQ
+    parts:
+    - [64.32, 66.8]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 2.5 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail (official footage)
+  tc-dr-16:
+    match: 'officially|passenger|platform|surprise'
+    yt: rdCpB-JagGY
+    parts:
+    - [58.15, 61.39]
+    crop: [0.03, 0.1, 0.97, 0.805]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-er-13:
+    match: 'officially|passenger|platform|surprise'
+    yt: hLJZDPa3xfQ
+    parts:
+    - [45.76, 49.2]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 3.4 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail (official footage)
+  tc-dr-6:
+    match: 'officially|passenger|platform|surprise'
+    yt: rdCpB-JagGY
+    parts:
+    - [27.51, 30.79]
+    crop: [0.03, 0.1, 0.97, 0.805]
+    note: two clocks story, 3.3 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-dr-17:
+    match: 'officially|passenger|platform|surprise'
+    yt: rdCpB-JagGY
+    parts:
+    - [61.55, 64.55]
+    crop: [0.03, 0.1, 0.97, 0.805]
+    note: two clocks story, 3.0 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-er-15:
+    match: 'officially|passenger|platform|surprise'
+    yt: hLJZDPa3xfQ
+    parts:
+    - [52.76, 55.48]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 2.7 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail (official footage)
+  tc-dr-14:
+    match: 'officially|passenger|platform|surprise'
+    yt: rdCpB-JagGY
+    parts:
+    - [51.88, 55.45]
+    crop: [0.03, 0.1, 0.97, 0.805]
+    note: two clocks story, 3.6 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-58:
+    match: 'sheikh|heir|call|most'
+    yt: rfHQeH7ISo8
+    parts:
+    - [237.48, 240.72]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-ri-57:
+    match: 'sheikh|heir|call|most'
+    yt: lLT9Uky8nl0
+    parts:
+    - [230.92, 234.52]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 3.6 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-ri-13:
+    match: 'something|railways|official|turning'
+    yt: lLT9Uky8nl0
+    parts:
+    - [70.72, 73.96]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-65:
+    match: 'something|railways|official|turning'
+    yt: rfHQeH7ISo8
+    parts:
+    - [259.48, 262.72]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-ri-25:
+    match: 'something|railways|official|turning'
+    yt: lLT9Uky8nl0
+    parts:
+    - [110.6, 113.84]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-13:
+    match: 'starts|became|number|clock'
+    yt: rfHQeH7ISo8
+    parts:
+    - [38.28, 41.52]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-25:
+    match: 'starts|became|number|clock'
+    yt: rfHQeH7ISo8
+    parts:
+    - [119.84, 123.08]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-14:
+    match: 'america|starts|number|clock'
+    yt: rfHQeH7ISo8
+    parts:
+    - [41.68, 44.92]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-34:
+    match: 'california|bullet|voters|said'
+    yt: rfHQeH7ISo8
+    parts:
+    - [148.64, 151.56]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 2.9 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-20:
+    match: 'francisco|promise|sounded|angeles'
+    yt: rfHQeH7ISo8
+    parts:
+    - [86.92, 89.84]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 2.9 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-28:
+    match: 'supposed|dollars|billion|thirty'
+    yt: rfHQeH7ISo8
+    parts:
+    - [129.52, 132.64]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 3.1 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-40:
+    match: 'starting|promises|clock|year'
+    yt: rfHQeH7ISo8
+    parts:
+    - [178.96, 182.32]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 3.4 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-ri-23:
+    match: 'starting|promises|clock|year'
+    yt: lLT9Uky8nl0
+    parts:
+    - [103.4, 107.04]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 3.6 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-ri-51:
+    match: 'straight|station|bridge|works'
+    yt: lLT9Uky8nl0
+    parts:
+    - [208.48, 211.08]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 2.6 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-mp-h5:
+    match: 'driving|nobody|first|metro'
+    yt: v-nEx-rv71s
+    parts:
+    - [92.0, 95.0]
+    crop: [0.08, 0.04, 0.86, 0.82]
+    note: two clocks story, 3.0 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Metro (official photos)
+  tc-ri-16:
+    match: 'driving|nobody|first|metro'
+    yt: lLT9Uky8nl0
+    parts:
+    - [80.92, 84.16]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-ri-19:
+    match: 'everyone|believed'
+    yt: lLT9Uky8nl0
+    parts:
+    - [91.12, 93.92]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 2.8 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-72:
+    match: 'everyone|believed'
+    yt: rfHQeH7ISo8
+    parts:
+    - [282.28, 285.72]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 3.4 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-mp-1:
+    match: 'conflicting|opinions|mohammed|sheikh'
+    yt: v-nEx-rv71s
+    parts:
+    - [23.88, 27.12]
+    crop: [0.08, 0.04, 0.86, 0.82]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Metro (official photos)
+  tc-rs-70:
+    match: 'conflicting|opinions|mohammed|sheikh'
+    yt: rfHQeH7ISo8
+    parts:
+    - [276.48, 278.72]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 2.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-83:
+    match: 'conflicting|opinions|mohammed|sheikh'
+    yt: rfHQeH7ISo8
+    parts:
+    - [315.64, 318.12]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 2.5 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-78:
+    match: 'questionable|documents|dollars|through'
+    yt: rfHQeH7ISo8
+    parts:
+    - [301.08, 304.32]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-mp-h2:
+    match: 'passenger|mohammed|himself|opening'
+    yt: v-nEx-rv71s
+    parts:
+    - [52.0, 55.0]
+    crop: [0.08, 0.04, 0.86, 0.82]
+    note: two clocks story, 3.0 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Metro (official photos)
+  tc-ri-22:
+    match: 'passenger|mohammed|himself|opening'
+    yt: lLT9Uky8nl0
+    parts:
+    - [100.6, 103.24]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 2.6 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-ri-15:
+    match: 'conflicting|opinions|mohammed|sheikh'
+    yt: lLT9Uky8nl0
+    parts:
+    - [77.52, 80.76]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-48:
+    match: 'passenger|remember|matters|first'
+    yt: rfHQeH7ISo8
+    parts:
+    - [204.84, 208.48]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 3.6 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-ri-10:
+    match: 'passenger|remember|matters|first'
+    yt: lLT9Uky8nl0
+    parts:
+    - [35.0, 37.96]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 3.0 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-mp-h3:
+    match: 'passengers|carried|billion|night'
+    yt: v-nEx-rv71s
+    parts:
+    - [72.0, 75.0]
+    crop: [0.08, 0.04, 0.86, 0.82]
+    note: two clocks story, 3.0 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Metro (official photos)
+  tc-ri-47:
+    match: 'passengers|carried|billion|night'
+    yt: lLT9Uky8nl0
+    parts:
+    - [190.56, 192.88]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 2.3 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-ri-6:
+    match: 'passenger|mohammed|himself|opening'
+    yt: lLT9Uky8nl0
+    parts:
+    - [22.68, 25.92]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rg-1:
+    match: 'flagged|climbed|aboard|first'
+    yt: gw2YyVOdpKY
+    parts:
+    - [8.64, 12.16]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: two clocks story, 3.5 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-9:
+    match: 'flagged|climbed|aboard|first'
+    yt: rfHQeH7ISo8
+    parts:
+    - [26.16, 29.36]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rg-17:
+    match: 'overhead|passes|wires|look'
+    yt: gw2YyVOdpKY
+    parts:
+    - [78.52, 81.76]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-22:
+    match: 'switched|beneath|ground|comes'
+    yt: rfHQeH7ISo8
+    parts:
+    - [93.84, 96.52]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 2.7 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-27:
+    match: 'overhead|builder|length|called'
+    yt: rfHQeH7ISo8
+    parts:
+    - [126.48, 129.36]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 2.9 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-35:
+    match: 'overhead|builder|length|called'
+    yt: rfHQeH7ISo8
+    parts:
+    - [162.52, 165.76]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rg-8:
+    match: 'carried|wearing|anyway|whole'
+    yt: gw2YyVOdpKY
+    parts:
+    - [31.08, 34.32]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-18:
+    match: 'california|shovel|ground|showed'
+    yt: rfHQeH7ISo8
+    parts:
+    - [71.16, 74.4]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-41:
+    match: 'stone|came|next'
+    yt: rfHQeH7ISo8
+    parts:
+    - [182.48, 185.88]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 3.4 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-42:
+    match: 'stone|first|metro|light'
+    yt: rfHQeH7ISo8
+    parts:
+    - [186.04, 189.28]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-45:
+    match: 'stone|first|metro|light'
+    yt: rfHQeH7ISo8
+    parts:
+    - [196.24, 198.8]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 2.6 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-81:
+    match: 'washington|stretch|dollars|federal'
+    yt: rfHQeH7ISo8
+    parts:
+    - [310.64, 313.0]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 2.4 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-68:
+    match: 'stretch|world|fair|line'
+    yt: rfHQeH7ISo8
+    parts:
+    - [269.68, 272.92]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-46:
+    match: 'stretch|world|fair|line'
+    yt: rfHQeH7ISo8
+    parts:
+    - [198.96, 202.2]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-74:
+    match: 'stretch|world|fair|line'
+    yt: rfHQeH7ISo8
+    parts:
+    - [288.36, 291.6]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-55:
+    match: 'kilometres|stations|dirhams|fifteen'
+    yt: rfHQeH7ISo8
+    parts:
+    - [226.92, 230.52]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 3.6 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-50:
+    match: 'kilometres|stations|dirhams|fifteen'
+    yt: rfHQeH7ISo8
+    parts:
+    - [211.68, 214.08]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 2.4 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-60:
+    match: 'kilometres|stations|dirhams|fifteen'
+    yt: rfHQeH7ISo8
+    parts:
+    - [244.04, 246.96]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 2.9 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-77:
+    match: 'companies|build|hands|shook'
+    yt: rfHQeH7ISo8
+    parts:
+    - [297.88, 300.92]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 3.0 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-79:
+    match: 'companies|build|hands|shook'
+    yt: rfHQeH7ISo8
+    parts:
+    - [304.48, 307.72]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-82:
+    match: 'companies|build|hands|shook'
+    yt: rfHQeH7ISo8
+    parts:
+    - [313.16, 315.48]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 2.3 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-ri-5:
+    match: 'standing|stations|watching|walking'
+    yt: lLT9Uky8nl0
+    parts:
+    - [18.96, 22.52]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 3.6 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-ri-14:
+    match: 'standing|stations|watching|walking'
+    yt: lLT9Uky8nl0
+    parts:
+    - [74.12, 77.36]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-ri-48:
+    match: 'standing|stations|watching|walking'
+    yt: lLT9Uky8nl0
+    parts:
+    - [193.04, 196.28]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-ri-3:
+    match: 'carried|wearing|anyway|whole'
+    yt: lLT9Uky8nl0
+    parts:
+    - [5.84, 9.44]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 3.6 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-bn-4:
+    match: 'california|shovel|ground|showed'
+    yt: ChQT_kthjCk
+    parts:
+    - [50.08, 53.32]
+    crop: [0.1, 0.0, 0.9, 0.8]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai TV (news footage)
+  tc-rg-7:
+    match: 'before|opened|world|ready'
+    yt: gw2YyVOdpKY
+    parts:
+    - [27.2, 30.92]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: two clocks story, 3.7 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-ri-18:
+    match: 'before|opened|world|ready'
+    yt: lLT9Uky8nl0
+    parts:
+    - [87.72, 90.96]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rg-9:
+    match: 'before|opened|world|ready'
+    yt: gw2YyVOdpKY
+    parts:
+    - [34.48, 37.04]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: two clocks story, 2.6 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rg-15:
+    match: 'moving|clock|kept'
+    yt: gw2YyVOdpKY
+    parts:
+    - [59.16, 61.84]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: two clocks story, 2.7 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-75:
+    match: 'moving|clock|kept'
+    yt: rfHQeH7ISo8
+    parts:
+    - [291.76, 294.0]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 2.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-ri-36:
+    match: 'california|clock|other|check'
+    yt: lLT9Uky8nl0
+    parts:
+    - [152.56, 155.8]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-44:
+    match: 'california|farmland|building|viaducts'
+    yt: rfHQeH7ISo8
+    parts:
+    - [192.84, 196.08]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-ri-11:
+    match: 'california|farmland|building|viaducts'
+    yt: lLT9Uky8nl0
+    parts:
+    - [38.12, 40.76]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 2.6 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rg-4:
+    match: 'estimates|dollars|hundred|promise'
+    yt: gw2YyVOdpKY
+    parts:
+    - [17.56, 20.6]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: two clocks story, 3.0 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-ri-43:
+    match: 'estimates|dollars|hundred|promise'
+    yt: lLT9Uky8nl0
+    parts:
+    - [176.92, 180.16]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-ri-37:
+    match: 'washington|stretch|dollars|federal'
+    yt: lLT9Uky8nl0
+    parts:
+    - [155.96, 159.0]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 3.0 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rg-14:
+    match: 'officials|dollars|federal|fifteen'
+    yt: gw2YyVOdpKY
+    parts:
+    - [56.48, 59.0]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: two clocks story, 2.5 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rg-3:
+    match: 'officials|dollars|federal|fifteen'
+    yt: gw2YyVOdpKY
+    parts:
+    - [14.84, 17.4]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: two clocks story, 2.6 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rg-10:
+    match: 'bakersfield|francisco|stretch|angeles'
+    yt: gw2YyVOdpKY
+    parts:
+    - [37.2, 40.44]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-ri-7:
+    match: 'bakersfield|francisco|stretch|angeles'
+    yt: lLT9Uky8nl0
+    parts:
+    - [26.08, 29.32]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-52:
+    match: 'published|watchdog|project|report'
+    yt: rfHQeH7ISo8
+    parts:
+    - [217.44, 219.96]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 2.5 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-6:
+    match: 'questionable|documents|dollars|through'
+    yt: rfHQeH7ISo8
+    parts:
+    - [16.6, 19.4]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 2.8 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-ri-53:
+    match: 'million|around|single|former'
+    yt: lLT9Uky8nl0
+    parts:
+    - [214.64, 217.88]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-17:
+    match: 'california|licensed|contract|dollars'
+    yt: rfHQeH7ISo8
+    parts:
+    - [68.52, 71.0]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 2.5 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-ri-61:
+    match: 'california|licensed|contract|dollars'
+    yt: lLT9Uky8nl0
+    parts:
+    - [250.96, 253.76]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 2.8 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-ri-45:
+    match: 'consultants|resigned|already|earlier'
+    yt: lLT9Uky8nl0
+    parts:
+    - [183.72, 186.96]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-bn-10:
+    match: 'everyone|cheapest|message|holding'
+    yt: ChQT_kthjCk
+    parts:
+    - [95.6, 98.88]
+    crop: [0.1, 0.0, 0.9, 0.8]
+    note: two clocks story, 3.3 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai TV (news footage)
+  tc-wl-n1:
+    match: 'emirates|tickets|ticket|lawyer'
+    yt: zVILo01sLAY
+    parts:
+    - [61.65, 64.95]
+    crop: [0.08, 0.1, 0.92, 0.89]
+    note: two clocks story, 3.3 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Emirates News Agency WAM (news footage)
+  tc-ef-1:
+    match: 'emirates|tickets|ticket|lawyer'
+    yt: FhNFKiWBd1E
+    parts:
+    - [9.54, 12.78]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail official footage (re-uploaded by Rasgulla)
+  tc-ri-38:
+    match: 'california|earthquake|mountains|harder'
+    yt: lLT9Uky8nl0
+    parts:
+    - [159.16, 162.56]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 3.4 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-62:
+    match: 'difference|american|decide|faster'
+    yt: rfHQeH7ISo8
+    parts:
+    - [250.52, 253.76]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-bn-13:
+    match: 'difference|american|decide|faster'
+    yt: ChQT_kthjCk
+    parts:
+    - [105.84, 109.04]
+    crop: [0.1, 0.0, 0.9, 0.8]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai TV (news footage)
+  tc-er-17:
+    match: 'passenger|building|surprise|country'
+    yt: hLJZDPa3xfQ
+    parts:
+    - [58.32, 60.76]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 2.4 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail (official footage)
+  tc-es-2:
+    match: 'passenger|building|surprise|country'
+    yt: sLbpJwKOR3U
+    parts:
+    - [12.25, 15.49]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail official footage (re-uploaded by Rasgulla)
+  tc-hs-1:
+    match: 'something|meanwhile|emirates|longer'
+    yt: u62AlZ38S6I
+    parts:
+    - [0.08, 2.32]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: two clocks story, 2.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-er-27:
+    match: 'something|meanwhile|emirates|longer'
+    yt: hLJZDPa3xfQ
+    parts:
+    - [90.84, 94.08]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail (official footage)
+  tc-wl-h5:
+    match: 'something|meanwhile|emirates|longer'
+    yt: zVILo01sLAY
+    parts:
+    - [119.4, 121.9]
+    crop: [0.08, 0.1, 0.92, 0.89]
+    note: two clocks story, 2.5 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Emirates News Agency WAM (news footage)
+  tc-er-28:
+    match: 'kilometres|national|fujairah|hundred'
+    yt: hLJZDPa3xfQ
+    parts:
+    - [94.24, 97.12]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 2.9 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail (official footage)
+  tc-er-21:
+    match: 'kilometres|national|fujairah|hundred'
+    yt: hLJZDPa3xfQ
+    parts:
+    - [70.68, 74.52]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 3.8 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail (official footage)
+  tc-hs-7:
+    match: 'containers|building|started|freight'
+    yt: u62AlZ38S6I
+    parts:
+    - [24.95, 27.89]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: two clocks story, 2.9 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-ec-13:
+    match: 'chairman|together|network|sheikh'
+    yt: cqYGFoNlWHw
+    parts:
+    - [47.29, 49.75]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 2.5 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail official footage (re-uploaded by Rasgulla)
+  tc-er-22:
+    match: 'chairman|together|network|sheikh'
+    yt: hLJZDPa3xfQ
+    parts:
+    - [74.68, 76.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 2.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail (official footage)
+  tc-rs-31:
+    match: 'chairman|together|network|sheikh'
+    yt: rfHQeH7ISo8
+    parts:
+    - [139.56, 142.8]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-mr-h1:
+    match: 'kilometres|passengers|hundred|came'
+    yt: 8EWwXNyUxKo
+    parts:
+    - [33.5, 37.5]
+    crop: [0.1, 0.1, 1.0, 1.0]
+    note: two clocks story, 4.0 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail official footage (re-uploaded by Rasgulla)
+  tc-mr-1:
+    match: 'kilometres|passengers|hundred|came'
+    yt: 8EWwXNyUxKo
+    parts:
+    - [16.15, 19.39]
+    crop: [0.1, 0.1, 1.0, 1.0]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail official footage (re-uploaded by Rasgulla)
+  tc-dr-13:
+    match: 'trips|takes|dhabi|hour'
+    yt: rdCpB-JagGY
+    parts:
+    - [48.98, 51.72]
+    crop: [0.03, 0.1, 0.97, 0.805]
+    note: two clocks story, 2.7 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-ec-2:
+    match: 'trips|takes|dhabi|hour'
+    yt: cqYGFoNlWHw
+    parts:
+    - [13.71, 17.0]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 3.3 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail official footage (re-uploaded by Rasgulla)
+  tc-er-30:
+    match: 'national|railway|driver|bullet'
+    yt: hLJZDPa3xfQ
+    parts:
+    - [100.68, 103.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail (official footage)
+  tc-es-18:
+    match: 'machines|stopped|opening|ticket'
+    yt: sLbpJwKOR3U
+    parts:
+    - [64.5, 68.17]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 3.7 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail official footage (re-uploaded by Rasgulla)
+  tc-er-31:
+    match: 'machines|stopped|opening|ticket'
+    yt: hLJZDPa3xfQ
+    parts:
+    - [104.08, 107.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail (official footage)
+  tc-er-35:
+    match: 'passenger|explained|listened|beside'
+    yt: hLJZDPa3xfQ
+    parts:
+    - [117.04, 119.6]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 2.6 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail (official footage)
+  tc-ep-14:
+    match: 'passenger|explained|listened|beside'
+    yt: pw-IPU26I8M
+    parts:
+    - [53.16, 56.4]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail official footage (re-uploaded by Rasgulla)
+  tc-dr-15:
+    match: 'passenger|explained|listened|beside'
+    yt: rdCpB-JagGY
+    parts:
+    - [55.61, 57.99]
+    crop: [0.03, 0.1, 0.97, 0.805]
+    note: two clocks story, 2.4 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-es-9:
+    match: 'dirhams|tickets|dollars|thirty'
+    yt: sLbpJwKOR3U
+    parts:
+    - [35.37, 38.59]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail official footage (re-uploaded by Rasgulla)
+  tc-ef-13:
+    match: 'thousand|tickets|hundred|service'
+    yt: FhNFKiWBd1E
+    parts:
+    - [47.98, 50.75]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 2.8 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail official footage (re-uploaded by Rasgulla)
+  tc-er-23:
+    match: 'thousand|tickets|hundred|service'
+    yt: hLJZDPa3xfQ
+    parts:
+    - [77.08, 80.04]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 3.0 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail (official footage)
+  tc-wl-n5:
+    match: 'thousand|tickets|hundred|service'
+    yt: zVILo01sLAY
+    parts:
+    - [81.85, 83.55]
+    crop: [0.08, 0.1, 0.92, 0.89]
+    note: two clocks story, 1.7 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Emirates News Agency WAM (news footage)
+  tc-ri-50:
+    match: 'straight|station|bridge|works'
+    yt: lLT9Uky8nl0
+    parts:
+    - [198.96, 202.2]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-ri-52:
+    match: 'straight|station|bridge|works'
+    yt: lLT9Uky8nl0
+    parts:
+    - [211.24, 214.48]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-ri-9:
+    match: 'passengers|carried|billion|night'
+    yt: lLT9Uky8nl0
+    parts:
+    - [31.88, 34.84]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 3.0 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-wl-2:
+    match: 'stations|western|growing|desert'
+    yt: zVILo01sLAY
+    parts:
+    - [66.56, 69.24]
+    crop: [0.08, 0.1, 0.92, 0.89]
+    note: two clocks story, 2.7 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Emirates News Agency WAM (news footage)
+  tc-wl-h1:
+    match: 'stations|western|growing|desert'
+    yt: zVILo01sLAY
+    parts:
+    - [0.9, 3.8]
+    crop: [0.08, 0.1, 0.92, 0.89]
+    note: two clocks story, 2.9 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Emirates News Agency WAM (news footage)
+  tc-hs-3:
+    match: 'already|comes|shown|next'
+    yt: u62AlZ38S6I
+    parts:
+    - [11.91, 15.09]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-hs-5:
+    match: 'already|comes|shown|next'
+    yt: u62AlZ38S6I
+    parts:
+    - [18.55, 21.59]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: two clocks story, 3.0 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-hs-6:
+    match: 'announced|standing|watched|beside'
+    yt: u62AlZ38S6I
+    parts:
+    - [21.75, 24.79]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: two clocks story, 3.0 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-hs-10:
+    match: 'announced|standing|watched|beside'
+    yt: u62AlZ38S6I
+    parts:
+    - [34.38, 37.59]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-hs-11:
+    match: 'announced|standing|watched|beside'
+    yt: u62AlZ38S6I
+    parts:
+    - [37.75, 40.65]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: two clocks story, 2.9 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-ad-h1:
+    match: 'kilometres|hundred|minutes|thirty'
+    yt: 8W_g-i-29cs
+    parts:
+    - [10.0, 13.0]
+    crop: [0.08, 0.02, 0.86, 0.8]
+    note: two clocks story, 3.0 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Abu Dhabi Media Office (official footage)
+  tc-hs-9:
+    match: 'kilometres|hundred|minutes|thirty'
+    yt: u62AlZ38S6I
+    parts:
+    - [31.45, 34.22]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: two clocks story, 2.8 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-ad-3:
+    match: 'kilometres|hundred|minutes|thirty'
+    yt: 8W_g-i-29cs
+    parts:
+    - [62.88, 65.4]
+    crop: [0.08, 0.02, 0.86, 0.8]
+    note: two clocks story, 2.5 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Abu Dhabi Media Office (official footage)
+  tc-hs-14:
+    match: 'carriages|passenger|through|inside'
+    yt: u62AlZ38S6I
+    parts:
+    - [47.68, 50.39]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: two clocks story, 2.7 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-hs-13:
+    match: 'carriage|through|talked|depot'
+    yt: u62AlZ38S6I
+    parts:
+    - [44.05, 47.52]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: two clocks story, 3.5 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-hs-15:
+    match: 'carriage|through|talked|depot'
+    yt: u62AlZ38S6I
+    parts:
+    - [50.55, 53.05]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: two clocks story, 2.5 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-hs-8:
+    match: 'stations|islands|jaddaf|beside'
+    yt: u62AlZ38S6I
+    parts:
+    - [28.05, 31.29]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-ad-1:
+    match: 'construction|started|ridden|nobody'
+    yt: 8W_g-i-29cs
+    parts:
+    - [22.72, 25.08]
+    crop: [0.08, 0.02, 0.86, 0.8]
+    note: two clocks story, 2.4 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Abu Dhabi Media Office (official footage)
+  tc-ad-2:
+    match: 'construction|started|ridden|nobody'
+    yt: 8W_g-i-29cs
+    parts:
+    - [47.88, 51.12]
+    crop: [0.08, 0.02, 0.86, 0.8]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Abu Dhabi Media Office (official footage)
+  tc-bl-13:
+    match: 'inspected|called|inside|trains'
+    yt: QsSJ5n_fi7Y
+    parts:
+    - [58.08, 60.95]
+    crop: [0.03, 0.1, 0.97, 0.805]
+    note: two clocks story, 2.9 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-bl-3:
+    match: 'inspected|called|inside|trains'
+    yt: QsSJ5n_fi7Y
+    parts:
+    - [5.88, 8.85]
+    crop: [0.03, 0.1, 0.97, 0.805]
+    note: two clocks story, 3.0 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-bn-15:
+    match: 'inspected|called|inside|trains'
+    yt: ChQT_kthjCk
+    parts:
+    - [121.28, 124.68]
+    crop: [0.1, 0.0, 0.9, 0.8]
+    note: two clocks story, 3.4 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai TV (news footage)
+  tc-bl-11:
+    match: 'inspected|called|inside|trains'
+    yt: QsSJ5n_fi7Y
+    parts:
+    - [42.08, 45.22]
+    crop: [0.03, 0.1, 0.97, 0.805]
+    note: two clocks story, 3.1 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-bl-14:
+    match: 'hundred|twelve|carry|each'
+    yt: QsSJ5n_fi7Y
+    parts:
+    - [61.11, 64.75]
+    crop: [0.03, 0.1, 0.97, 0.805]
+    note: two clocks story, 3.6 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-bl-1:
+    match: 'hundred|twelve|carry|each'
+    yt: QsSJ5n_fi7Y
+    parts:
+    - [0.08, 2.85]
+    crop: [0.03, 0.1, 0.97, 0.805]
+    note: two clocks story, 2.8 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-bl-9:
+    match: 'children|wireless|charging|carriage'
+    yt: QsSJ5n_fi7Y
+    parts:
+    - [35.71, 38.52]
+    crop: [0.03, 0.1, 0.97, 0.805]
+    note: two clocks story, 2.8 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-bl-10:
+    match: 'children|wireless|charging|carriage'
+    yt: QsSJ5n_fi7Y
+    parts:
+    - [38.68, 41.92]
+    crop: [0.03, 0.1, 0.97, 0.805]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-bn-17:
+    match: 'children|wireless|charging|carriage'
+    yt: ChQT_kthjCk
+    parts:
+    - [128.12, 131.36]
+    crop: [0.1, 0.0, 0.9, 0.8]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai TV (news footage)
+  tc-bl-4:
+    match: 'automatically|checks|system|rails'
+    yt: QsSJ5n_fi7Y
+    parts:
+    - [9.01, 12.25]
+    crop: [0.03, 0.1, 0.97, 0.805]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-bl-7:
+    match: 'automatically|checks|system|rails'
+    yt: QsSJ5n_fi7Y
+    parts:
+    - [28.65, 32.15]
+    crop: [0.03, 0.1, 0.97, 0.805]
+    note: two clocks story, 3.5 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-bn-14:
+    match: 'automatically|checks|system|rails'
+    yt: ChQT_kthjCk
+    parts:
+    - [109.2, 111.52]
+    crop: [0.1, 0.0, 0.9, 0.8]
+    note: two clocks story, 2.3 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai TV (news footage)
+  tc-bl-2:
+    match: 'already|bridge|water|begun'
+    yt: QsSJ5n_fi7Y
+    parts:
+    - [3.01, 5.72]
+    crop: [0.03, 0.1, 0.97, 0.805]
+    note: two clocks story, 2.7 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-bl-12:
+    match: 'already|bridge|water|begun'
+    yt: QsSJ5n_fi7Y
+    parts:
+    - [45.38, 48.55]
+    crop: [0.03, 0.1, 0.97, 0.805]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-bl-5:
+    match: 'third|close|built|line'
+    yt: QsSJ5n_fi7Y
+    parts:
+    - [12.41, 15.85]
+    crop: [0.03, 0.1, 0.97, 0.805]
+    note: two clocks story, 3.4 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-bn-19:
+    match: 'third|close|built|line'
+    yt: ChQT_kthjCk
+    parts:
+    - [140.36, 143.92]
+    crop: [0.1, 0.0, 0.9, 0.8]
+    note: two clocks story, 3.6 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai TV (news footage)
+  tc-rs-39:
+    match: 'clocks|both|stop'
+    yt: rfHQeH7ISo8
+    parts:
+    - [176.48, 178.8]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 2.3 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rs-4:
+    match: 'clocks|both|stop'
+    yt: rfHQeH7ISo8
+    parts:
+    - [9.8, 13.04]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rg-6:
+    match: 'national|railway|driver|bullet'
+    yt: gw2YyVOdpKY
+    parts:
+    - [24.16, 27.04]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: two clocks story, 2.9 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-mp-h4:
+    match: 'national|railway|driver|bullet'
+    yt: v-nEx-rv71s
+    parts:
+    - [82.0, 85.0]
+    crop: [0.08, 0.04, 0.86, 0.82]
+    note: two clocks story, 3.0 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Metro (official photos)
+  tc-rs-51:
+    match: 'national|railway|driver|bullet'
+    yt: rfHQeH7ISo8
+    parts:
+    - [214.24, 217.28]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 3.0 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-er-6:
+    match: 'passenger|president|surprise|mohamed'
+    yt: hLJZDPa3xfQ
+    parts:
+    - [22.6, 25.84]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail (official footage)
+  tc-ad-h2:
+    match: 'national|railway|driver|bullet'
+    yt: 8W_g-i-29cs
+    parts:
+    - [31.4, 33.9]
+    crop: [0.08, 0.02, 0.86, 0.8]
+    note: two clocks story, 2.5 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Abu Dhabi Media Office (official footage)
+  tc-rs-21:
+    match: 'passengers|california|climbing|viaducts'
+    yt: rfHQeH7ISo8
+    parts:
+    - [90.0, 93.68]
+    crop: [0.12, 0.01, 0.88, 0.77]
+    note: two clocks story, 3.7 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-dr-7:
+    match: 'different|starting|finish|year'
+    yt: rdCpB-JagGY
+    parts:
+    - [30.95, 33.45]
+    crop: [0.03, 0.1, 0.97, 0.805]
+    note: two clocks story, 2.5 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-bn-16:
+    match: 'different|starting|finish|year'
+    yt: ChQT_kthjCk
+    parts:
+    - [124.84, 127.96]
+    crop: [0.1, 0.0, 0.9, 0.8]
+    note: two clocks story, 3.1 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai TV (news footage)
+  tc-rg-5:
+    match: 'deciding|course|minute|helps'
+    yt: gw2YyVOdpKY
+    parts:
+    - [20.76, 24.0]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-ri-21:
+    match: 'deciding|course|minute|helps'
+    yt: lLT9Uky8nl0
+    parts:
+    - [97.36, 100.44]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 3.1 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-er-44:
+    match: 'passenger|surprise|promised|station'
+    yt: hLJZDPa3xfQ
+    parts:
+    - [145.16, 147.48]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 2.3 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail (official footage)
+  tc-er-40:
+    match: 'passenger|surprise|promised|station'
+    yt: hLJZDPa3xfQ
+    parts:
+    - [132.08, 135.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail (official footage)
+  tc-dr-9:
+    match: 'passenger|surprise|promised|station'
+    yt: rdCpB-JagGY
+    parts:
+    - [37.01, 39.35]
+    crop: [0.03, 0.1, 0.97, 0.805]
+    note: two clocks story, 2.3 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-wl-h3:
+    match: 'passenger|president|surprise|mohamed'
+    yt: zVILo01sLAY
+    parts:
+    - [86.95, 90.35]
+    crop: [0.08, 0.1, 0.92, 0.89]
+    note: two clocks story, 3.4 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Emirates News Agency WAM (news footage)
+  tc-er-1:
+    match: 'passenger|president|surprise|mohamed'
+    yt: hLJZDPa3xfQ
+    parts:
+    - [6.88, 9.48]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 2.6 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail (official footage)
+  tc-er-7:
+    match: 'passenger|president|surprise|mohamed'
+    yt: hLJZDPa3xfQ
+    parts:
+    - [26.0, 29.16]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail (official footage)
+  tc-er-4:
+    match: 'passenger|capital|himself|station'
+    yt: hLJZDPa3xfQ
+    parts:
+    - [16.36, 19.6]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail (official footage)
+  tc-er-3:
+    match: 'passenger|capital|himself|station'
+    yt: hLJZDPa3xfQ
+    parts:
+    - [12.56, 16.2]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 3.6 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail (official footage)
+  tc-ef-3:
+    match: 'passenger|capital|himself|station'
+    yt: FhNFKiWBd1E
+    parts:
+    - [15.46, 18.34]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 2.9 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail official footage (re-uploaded by Rasgulla)
+  tc-er-8:
+    match: 'celebration|president|special|greeted'
+    yt: hLJZDPa3xfQ
+    parts:
+    - [29.32, 32.56]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail (official footage)
+  tc-dr-3:
+    match: 'celebration|president|special|greeted'
+    yt: rdCpB-JagGY
+    parts:
+    - [11.41, 14.65]
+    crop: [0.03, 0.1, 0.97, 0.805]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-er-9:
+    match: 'celebration|president|special|greeted'
+    yt: hLJZDPa3xfQ
+    parts:
+    - [32.72, 35.96]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail (official footage)
+  tc-ri-46:
+    match: 'passenger|remember|father|metro'
+    yt: lLT9Uky8nl0
+    parts:
+    - [187.12, 190.4]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 3.3 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-mp-h1:
+    match: 'passenger|remember|father|metro'
+    yt: v-nEx-rv71s
+    parts:
+    - [42.0, 45.0]
+    crop: [0.08, 0.04, 0.86, 0.82]
+    note: two clocks story, 3.0 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Metro (official photos)
+  tc-dr-18:
+    match: 'openings|leaders|first|chose'
+    yt: rdCpB-JagGY
+    parts:
+    - [64.71, 68.32]
+    crop: [0.03, 0.1, 0.97, 0.805]
+    note: two clocks story, 3.6 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-er-12:
+    match: 'openings|leaders|first|chose'
+    yt: hLJZDPa3xfQ
+    parts:
+    - [42.36, 45.6]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail (official footage)
+  tc-wl-h2:
+    match: 'officially|dirhams|comfort|ticket'
+    yt: zVILo01sLAY
+    parts:
+    - [59.65, 61.55]
+    crop: [0.08, 0.1, 0.92, 0.89]
+    note: two clocks story, 1.9 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Emirates News Agency WAM (news footage)
+  tc-ec-3:
+    match: 'officially|dirhams|comfort|ticket'
+    yt: cqYGFoNlWHw
+    parts:
+    - [17.16, 19.63]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 2.5 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail official footage (re-uploaded by Rasgulla)
+  tc-wl-h6:
+    match: 'officially|dirhams|comfort|ticket'
+    yt: zVILo01sLAY
+    parts:
+    - [98.45, 104.0]
+    crop: [0.08, 0.1, 0.92, 0.89]
+    note: two clocks story, 5.5 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Emirates News Agency WAM (news footage)
+  tc-er-34:
+    match: 'officially|dirhams|comfort|ticket'
+    yt: hLJZDPa3xfQ
+    parts:
+    - [113.72, 116.88]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail (official footage)
+  tc-wl-h4:
+    match: 'officially|dirhams|comfort|ticket'
+    yt: zVILo01sLAY
+    parts:
+    - [115.9, 117.85]
+    crop: [0.08, 0.1, 0.92, 0.89]
+    note: two clocks story, 1.9 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Emirates News Agency WAM (news footage)
+  tc-bn-2:
+    match: 'stone|first|metro|light'
+    yt: ChQT_kthjCk
+    parts:
+    - [43.72, 46.96]
+    crop: [0.1, 0.0, 0.9, 0.8]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai TV (news footage)
+  tc-wl-h8:
+    match: 'everyone|cheapest|message|holding'
+    yt: zVILo01sLAY
+    parts:
+    - [94.1, 98.15]
+    crop: [0.08, 0.1, 0.92, 0.89]
+    note: two clocks story, 4.1 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Emirates News Agency WAM (news footage)
+  tc-wl-h7:
+    match: 'everyone|cheapest|message|holding'
+    yt: zVILo01sLAY
+    parts:
+    - [105.85, 108.25]
+    crop: [0.08, 0.1, 0.92, 0.89]
+    note: two clocks story, 2.4 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Emirates News Agency WAM (news footage)
+  tc-bn-20:
+    match: x
+    yt: ChQT_kthjCk
+    parts:
+    - [144.08, 147.32]
+    crop: [0.1, 0.0, 0.9, 0.8]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai TV (news footage)
+  tc-er-2:
+    match: 'because|faster|works|trust'
+    yt: hLJZDPa3xfQ
+    parts:
+    - [9.64, 12.4]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 2.8 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail (official footage)
+  tc-ri-20:
+    match: 'because|faster|works|trust'
+    yt: lLT9Uky8nl0
+    parts:
+    - [94.08, 97.2]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 3.1 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-ri-60:
+    match: 'because|faster|works|trust'
+    yt: lLT9Uky8nl0
+    parts:
+    - [247.56, 250.8]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-ri-1:
+    match: 'consultants|resigned|already|earlier'
+    yt: lLT9Uky8nl0
+    parts:
+    - [0.08, 3.04]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 3.0 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-wl-1:
+    match: 'picking|built|still|ahead'
+    yt: zVILo01sLAY
+    parts:
+    - [9.76, 13.32]
+    crop: [0.08, 0.1, 0.92, 0.89]
+    note: two clocks story, 3.6 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Emirates News Agency WAM (news footage)
+  tc-ep-11:
+    match: 'picking|built|still|ahead'
+    yt: pw-IPU26I8M
+    parts:
+    - [43.4, 46.64]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail official footage (re-uploaded by Rasgulla)
+  tc-hq-5:
+    match: 'subscribe|comments|answer|catch'
+    yt: soqDVAqgB1M
+    parts:
+    - [40.82, 43.9]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: two clocks story, 3.1 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office official footage (re-uploaded by Group Fazza)
+  tc-hq-2:
+    match: 'subscribe|comments|answer|drive'
+    yt: soqDVAqgB1M
+    parts:
+    - [15.26, 18.37]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: two clocks story, 3.1 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office official footage (re-uploaded by Group Fazza)
+  tc-hq-h2:
+    match: 'subscribe|comments|answer|catch'
+    yt: soqDVAqgB1M
+    parts:
+    - [56.15, 59.2]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: two clocks story, 3.1 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office official footage (re-uploaded by Group Fazza)
+  tc-ri-2:
+    match: 'because|faster|works|trust'
+    yt: lLT9Uky8nl0
+    parts:
+    - [3.2, 5.68]
+    crop: [0.02, 0.13, 0.82, 0.93]
+    note: two clocks story, 2.5 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-rg-16:
+    match: 'starting|promises|clock|year'
+    yt: gw2YyVOdpKY
+    parts:
+    - [71.48, 74.72]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: two clocks story, 3.2 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office (official footage)
+  tc-wl-n9:
+    match: 'trips|takes|dhabi|hour'
+    yt: zVILo01sLAY
+    parts:
+    - [112.25, 114.3]
+    crop: [0.08, 0.1, 0.92, 0.89]
+    note: two clocks story, 2.0 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Emirates News Agency WAM (news footage)
+  tc-wl-n7:
+    match: 'everyone|cheapest|message|holding'
+    yt: zVILo01sLAY
+    parts:
+    - [108.45, 110.5]
+    crop: [0.08, 0.1, 0.92, 0.89]
+    note: two clocks story, 2.0 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Emirates News Agency WAM (news footage)
+  tc-er-16:
+    match: 'thousand|tickets|hundred|service'
+    yt: hLJZDPa3xfQ
+    parts:
+    - [55.64, 58.16]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 2.5 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail (official footage)
+  tc-hq-7:
+    match: 'subscribe|comments|answer|catch'
+    yt: soqDVAqgB1M
+    parts:
+    - [47.69, 50.37]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: two clocks story, 2.7 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Dubai Media Office official footage (re-uploaded by Group Fazza)
+  tc-ec-20:
+    match: x
+    yt: cqYGFoNlWHw
+    parts:
+    - [68.79, 71.21]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: two clocks story, 2.4 s, scan cut (work/s20/scan.py), logos/captions cropped, by Rocky 2026-12-14
+    credit: Etihad Rail official footage (re-uploaded by Rasgulla)

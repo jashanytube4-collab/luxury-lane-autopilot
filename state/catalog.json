@@ -4950,8 +4950,10 @@
   "long": "2026-10-30"
  },
  "hamdan bin mohammed chairs executive council meeting": {
+  "exp": "E8-question",
   "last_short": "2026-11-22",
   "long": "2026-10-30",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 23,
   "recut": true,
@@ -4998,6 +5000,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 141
  },
  "hamdan bin mohammed chairs executive council meeting approves e commerce strategy": {
@@ -10346,6 +10349,7 @@
   "video_exhausted": true
  },
  "hamdan bin mohammed receives mourners on death of mansour bin ahmed": {
+  "exp": "E8-question",
   "last_short": "2026-11-25",
   "long": "2026-10-31",
   "montage_exhausted": true,
@@ -10414,6 +10418,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 480
  },
  "hamdan bin mohammed receives ramadan well wishers": {
@@ -15917,7 +15922,10 @@
   "video_len": 30
  },
  "ig:faz3:17876650414451103": {
+  "long_short": true,
+  "no_hamdan": true,
   "recycled": "2026-12-13",
+  "video_exhausted": true,
   "video_len": 111
  },
  "ig:faz3:17877439837506083": {
@@ -16274,7 +16282,9 @@
   "video_len": 58
  },
  "ig:faz3:17961928462304103": {
+  "no_hamdan": true,
   "recycled": "2026-12-13",
+  "video_exhausted": true,
   "video_len": 39
  },
  "ig:faz3:17965870492468052": {
@@ -16341,7 +16351,10 @@
   "video_exhausted": true
  },
  "ig:faz3:17988697726262611": {
+  "long_short": true,
+  "no_hamdan": true,
   "recycled": "2026-12-13",
+  "video_exhausted": true,
   "video_len": 105
  },
  "ig:faz3:18003232787824720": {
@@ -17067,7 +17080,8 @@
   "video_len": 287
  },
  "mohamed bin zayed offers condolences to hamdan bin mohammed on mansour bin ahmed al thani": {
-  "last_short": "2026-11-27",
+  "exp": "E8-question",
+  "last_short": "2026-12-18",
   "long": "2026-10-28",
   "montage_exhausted": true,
   "montage_used": 9,
@@ -17097,8 +17111,21 @@
    ]
   ],
   "remix_reset": "2026-11-24",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    154.3,
+    155.82999999999998
+   ],
+   [
+    131.18,
+    134.98999999999998
+   ],
+   [
+    128.34,
+    130.79
+   ]
+  ],
   "video_len": 189
  },
  "mohammad bin salman receives hamdan bin mohammed": {
@@ -19746,6 +19773,7 @@
   "video_len": 120
  },
  "rulers of ajman fujairah and ras al khaimah offer condolences to sheikh hamdan on mansour bin ahmed": {
+  "fails": 1,
   "last_short": "2026-12-01",
   "long": "2026-10-28",
   "montage_exhausted": true,

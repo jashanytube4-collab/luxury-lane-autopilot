@@ -11240,6 +11240,8 @@
   "video_len": 68
  },
  "hamdan bin mohammed reviews the latest technologies and energy solutions at wetex 2019": {
+  "exp": "E8-question",
+  "fails": 1,
   "last_short": "2026-12-18",
   "long_short": true,
   "montage_exhausted": true,
@@ -19978,7 +19980,7 @@
  },
  "rulers of ajman fujairah and ras al khaimah offer condolences to sheikh hamdan on mansour bin ahmed": {
   "fails": 1,
-  "last_short": "2026-12-18",
+  "last_short": "2026-12-19",
   "long": "2026-10-28",
   "montage_exhausted": true,
   "montage_used": 28,
@@ -20040,7 +20042,7 @@
    ]
   ],
   "remix_reset": "2026-11-24",
-  "shorts_made": 1,
+  "shorts_made": 2,
   "shot_ranges": [
    [
     96.256,
@@ -20057,6 +20059,10 @@
    [
     233.447,
     236.653
+   ],
+   [
+    89.82,
+    91.47
    ]
   ],
   "video_len": 299

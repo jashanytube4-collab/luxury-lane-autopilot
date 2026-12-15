@@ -5041,6 +5041,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 78
  },
  "hamdan bin mohammed chairs executive council meeting approves series of economic stimulus policies": {
@@ -11062,7 +11063,8 @@
   "video_len": 68
  },
  "hamdan bin mohammed reviews the latest technologies and energy solutions at wetex 2019": {
-  "last_short": "2026-12-17",
+  "last_short": "2026-12-18",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 31,
   "recut": true,
@@ -11131,7 +11133,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 1,
+  "shorts_made": 2,
   "shot_ranges": [
    [
     20.774,
@@ -11144,6 +11146,14 @@
    [
     158.945,
     162.801
+   ],
+   [
+    186.78,
+    191.18
+   ],
+   [
+    256.14,
+    258.55
    ]
   ],
   "video_len": 342

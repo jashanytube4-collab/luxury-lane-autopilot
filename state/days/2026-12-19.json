@@ -168,8 +168,15 @@
   },
   {
    "at": "2026-12-19T16:29:47+04:00",
-   "status": "open",
-   "type": "short"
+   "event": "montage",
+   "kind": "toon",
+   "seconds": 22.6,
+   "status": "scheduled",
+   "title": "A Delivery Driver Moved Two Blocks. Then The Crown Prince Called",
+   "toon_id": "fazza_delivery_hero",
+   "type": "short",
+   "video_id": "otYDcD-BcEA",
+   "voiced": true
   },
   {
    "at": "2026-12-19T17:18:58+04:00",

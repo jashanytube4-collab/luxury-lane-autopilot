@@ -5829,7 +5829,7 @@
   "video_len": 385
  },
  "hamdan bin mohammed honors winners of dubai appreciation award for community service": {
-  "last_short": "2026-11-25",
+  "last_short": "2026-12-18",
   "long": "2026-11-02",
   "montage_exhausted": true,
   "montage_used": 39,
@@ -5907,8 +5907,17 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    16.694,
+    21.649
+   ],
+   [
+    204.269,
+    215.802
+   ]
+  ],
   "video_len": 239
  },
  "hamdan bin mohammed honors winners of mohammed bin rashid creative sports award": {
@@ -17043,6 +17052,7 @@
   "remix_reset": "2026-11-24",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 180
  },
  "king salman held talks with mohamed bin zayed in presence of hamdan bin mohammed": {

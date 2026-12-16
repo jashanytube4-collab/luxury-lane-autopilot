@@ -3379,11 +3379,13 @@
   "fails": 1,
   "last_short": "2026-12-04",
   "no_video_until": "2026-12-16",
+  "photo_exhausted": true,
   "photo_short": true,
   "recut": true,
   "recycled": "2026-12-13",
   "shorts_made": 0,
-  "shot_ranges": []
+  "shot_ranges": [],
+  "video_exhausted": true
  },
  "hamdan bin mohammed attends dubai metaverse assembly at the museum of the future": {
   "last_short": "2026-11-21",
@@ -9234,7 +9236,7 @@
   "long": "2026-10-21"
  },
  "hamdan bin mohammed offers condolences on death of abdullah mohamed al masoud": {
-  "last_short": "2026-12-19",
+  "last_short": "2026-12-20",
   "long": "2026-10-16",
   "montage_exhausted": true,
   "montage_used": 8,
@@ -9260,7 +9262,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 1,
+  "shorts_made": 2,
   "shot_ranges": [
    [
     28.1,
@@ -9269,6 +9271,18 @@
    [
     19.860000000000003,
     21.909999999999997
+   ],
+   [
+    36.14,
+    37.870000000000005
+   ],
+   [
+    38.26,
+    39.99
+   ],
+   [
+    45.06,
+    47.11000000000001
    ]
   ],
   "video_len": 64
@@ -11190,7 +11204,9 @@
  "hamdan bin mohammed reviews new metro train design rail inspection initiatives and blue line progress": {
   "long_short": true,
   "no_video_until": "2026-12-16",
-  "recycled": "2026-12-13"
+  "photo_exhausted": true,
+  "recycled": "2026-12-13",
+  "video_exhausted": true
  },
  "hamdan bin mohammed reviews newly completed air taxi station near dubai international airport the first facility of its kind in the world": {
   "fails": 1,

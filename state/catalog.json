@@ -238,6 +238,7 @@
     65.69
    ]
   ],
+  "video_exhausted": true,
   "video_len": 102
  },
  "dubai crown prince attends al marri al falasi family wedding": {
@@ -4229,7 +4230,7 @@
  },
  "hamdan bin mohammed attends health chain forum": {
   "fails": 1,
-  "last_short": "2026-12-19",
+  "last_short": "2026-12-20",
   "long": "2026-10-14",
   "montage_exhausted": true,
   "montage_used": 21,
@@ -4275,7 +4276,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 1,
+  "shorts_made": 2,
   "shot_ranges": [
    [
     40.06,
@@ -4288,6 +4289,30 @@
    [
     77.26,
     79.71
+   ],
+   [
+    86.212,
+    89.556
+   ],
+   [
+    125.145,
+    126.805
+   ],
+   [
+    193.12,
+    194.855
+   ],
+   [
+    202.228,
+    205.19
+   ],
+   [
+    208.877,
+    211.989
+   ],
+   [
+    217.883,
+    220.32
    ]
   ],
   "video_len": 249

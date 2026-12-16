@@ -39322,3 +39322,1901 @@ clips:
     crop: [0.05, 0.07, 0.95, 0.97]
     note: robot count story, 3.2 s, scan cut (work/s21/scan.py), logos/captions cropped, by Rocky 2026-12-15
     credit: Emirates News Agency WAM (news footage)
+  nt-mh-47p6-49p5:
+    match: 'government|yourself|followed|history'
+    yt: noKBLiWXPYc
+    parts:
+    - [47.6, 49.5]
+    crop: [0.08, 0.0, 0.85, 0.77]
+    note: budget note story, 1.9 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV (news footage)
+  nt-ph-58-60:
+    match: 'government|yourself|followed|history'
+    yt: 7kv6-JVg58c
+    parts:
+    - [58.0, 60.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-127p7-129p6:
+    match: 'government|yourself|followed|history'
+    yt: -S5SwjV6qMI
+    parts:
+    - [127.7, 129.6]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 1.9 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ch-7p6-9p5:
+    match: 'government|yourself|followed|history'
+    yt: giySacB5h74
+    parts:
+    - [7.6, 9.5]
+    crop: [0.01, 0.05, 0.82, 0.86]
+    note: budget note story, 1.9 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-54-56:
+    match: 'government|yourself|followed|history'
+    yt: 7kv6-JVg58c
+    parts:
+    - [54.0, 56.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-109p6-111p5:
+    match: 'government|yourself|followed|history'
+    yt: 7kv6-JVg58c
+    parts:
+    - [109.6, 111.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 1.9 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-300-302:
+    match: 'government|yourself|followed|history'
+    yt: -S5SwjV6qMI
+    parts:
+    - [300.0, 302.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ch-24-26:
+    match: 'government|yourself|followed|history'
+    yt: giySacB5h74
+    parts:
+    - [24.0, 26.0]
+    crop: [0.01, 0.05, 0.82, 0.86]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-248-250:
+    match: 'government|yourself|followed|history'
+    yt: -S5SwjV6qMI
+    parts:
+    - [248.0, 250.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-158-160:
+    match: 'government|yourself|followed|history'
+    yt: 7kv6-JVg58c
+    parts:
+    - [158.0, 160.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-398-400:
+    match: 'government|yourself|followed|history'
+    yt: -S5SwjV6qMI
+    parts:
+    - [398.0, 400.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-mh-133p7-135p6:
+    match: 'government|yourself|followed|history'
+    yt: noKBLiWXPYc
+    parts:
+    - [133.7, 135.6]
+    crop: [0.08, 0.0, 0.85, 0.77]
+    note: budget note story, 1.9 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV (news footage)
+  nt-zh-371p9-373p8:
+    match: 'government|yourself|followed|history'
+    yt: -S5SwjV6qMI
+    parts:
+    - [371.9, 373.8]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 1.9 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-mh-148-152:
+    match: 'millions|sheikh|simply|centre'
+    yt: noKBLiWXPYc
+    parts:
+    - [148.0, 152.0]
+    crop: [0.08, 0.0, 0.85, 0.77]
+    note: budget note story, 4.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV (news footage)
+  nt-mh-104p6-106p8:
+    match: 'millions|sheikh|simply|centre'
+    yt: noKBLiWXPYc
+    parts:
+    - [104.6, 106.8]
+    crop: [0.08, 0.0, 0.85, 0.77]
+    note: budget note story, 2.2 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV (news footage)
+  nt-zh-406-408:
+    match: 'millions|sheikh|simply|centre'
+    yt: -S5SwjV6qMI
+    parts:
+    - [406.0, 408.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ek-42-43p6:
+    match: 'government|executive|council|steers'
+    yt: Wkdw0nvoW4M
+    parts:
+    - [42.0, 43.6]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 1.6 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-xe-53p31-55p09:
+    match: 'government|executive|council|steers'
+    yt: BXbDKlrsW-Y
+    parts:
+    - [53.31, 55.09]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 1.8 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Akhbar Al Emarat (news footage)
+  nt-ec-6-8:
+    match: 'government|executive|council|steers'
+    yt: sSLT_iAexHQ
+    parts:
+    - [6.0, 8.0]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ek-7p4-9:
+    match: 'government|executive|council|steers'
+    yt: Wkdw0nvoW4M
+    parts:
+    - [7.4, 9.0]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 1.6 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ap-34-35p5-s79:
+    match: 'signature|mohammed|father|sheikh'
+    yt: fGEM_-h_64w
+    parts:
+    - [34.0, 35.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 1.5 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15, gentle slow motion 0.79x (official film seconds all used elsewhere)
+    credit: Dubai TV (news footage)
+    speed: 0.79
+  nt-ap-35p5-37-s79:
+    match: 'signature|mohammed|father|sheikh'
+    yt: fGEM_-h_64w
+    parts:
+    - [35.5, 37.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 1.5 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15, gentle slow motion 0.79x (official film seconds all used elsewhere)
+    credit: Dubai TV (news footage)
+    speed: 0.79
+  nt-mh-83p79-85p45:
+    match: 'financial|ambitions|roadmap|called'
+    yt: noKBLiWXPYc
+    parts:
+    - [83.79, 85.45]
+    crop: [0.08, 0.0, 0.85, 0.77]
+    note: budget note story, 1.7 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV (news footage)
+  nt-zh-158-159p5:
+    match: 'financial|ambitions|roadmap|called'
+    yt: -S5SwjV6qMI
+    parts:
+    - [158.0, 159.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 1.5 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-25p6-27p5:
+    match: 'picture|hard|size'
+    yt: 7kv6-JVg58c
+    parts:
+    - [25.6, 27.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 1.9 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-mh-38-40p6:
+    match: 'budget|bigger|three|third'
+    yt: noKBLiWXPYc
+    parts:
+    - [38.0, 40.6]
+    crop: [0.08, 0.0, 0.85, 0.77]
+    note: budget note story, 2.6 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV (news footage)
+  nt-zh-151p4-155p4:
+    match: 'building|billion|hundred|budget'
+    yt: -S5SwjV6qMI
+    parts:
+    - [151.4, 155.4]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 4.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-120p53-123p57:
+    match: 'building|billion|hundred|budget'
+    yt: -S5SwjV6qMI
+    parts:
+    - [120.53, 123.57]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 3.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-156-158:
+    match: 'thousand|hundred|second|single'
+    yt: -S5SwjV6qMI
+    parts:
+    - [156.0, 158.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-44-46:
+    match: 'thousand|hundred|started|already'
+    yt: 7kv6-JVg58c
+    parts:
+    - [44.0, 46.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-95p5-98p5:
+    match: 'thousand|hundred|started|already'
+    yt: 7kv6-JVg58c
+    parts:
+    - [95.5, 98.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 3.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-88p72-90p88:
+    match: 'thousand|hundred|started|already'
+    yt: 7kv6-JVg58c
+    parts:
+    - [88.72, 90.88]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.2 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-29p5-33p1:
+    match: 'residents|thousand|between|million'
+    yt: -S5SwjV6qMI
+    parts:
+    - [29.5, 33.1]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 3.6 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-38-40:
+    match: 'residents|thousand|between|million'
+    yt: -S5SwjV6qMI
+    parts:
+    - [38.0, 40.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-43p6-46p44:
+    match: 'residents|thousand|between|million'
+    yt: -S5SwjV6qMI
+    parts:
+    - [43.6, 46.44]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.8 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-59p55-61p89:
+    match: 'residents|thousand|between|million'
+    yt: -S5SwjV6qMI
+    parts:
+    - [59.55, 61.89]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.3 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-51p7-54p4:
+    match: 'anything|numbers|meaning|shrink'
+    yt: -S5SwjV6qMI
+    parts:
+    - [51.7, 54.4]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.7 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-102-104:
+    match: 'anything|numbers|meaning|shrink'
+    yt: 7kv6-JVg58c
+    parts:
+    - [102.0, 104.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-123p17-125p11:
+    match: 'anything|numbers|meaning|shrink'
+    yt: 7kv6-JVg58c
+    parts:
+    - [123.17, 125.11]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 1.9 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ap-131p4-133p8:
+    match: 'hundred|picture|budget|single'
+    yt: fGEM_-h_64w
+    parts:
+    - [131.4, 133.8]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.4 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV (news footage)
+  nt-ek-39p7-41p5:
+    match: 'exactly|first|piece|split'
+    yt: Wkdw0nvoW4M
+    parts:
+    - [39.7, 41.5]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 1.8 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-155p26-156p86:
+    match: 'exactly|first|piece|split'
+    yt: 7kv6-JVg58c
+    parts:
+    - [155.26, 156.86]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 1.6 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-77p45-79p35:
+    match: 'exactly|first|piece|split'
+    yt: 7kv6-JVg58c
+    parts:
+    - [77.45, 79.35]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 1.9 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-mh-142p4-146p4:
+    match: 'question|remember|answer|twist'
+    yt: noKBLiWXPYc
+    parts:
+    - [142.4, 146.4]
+    crop: [0.08, 0.0, 0.85, 0.77]
+    note: budget note story, 4.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV (news footage)
+  nt-mh-111p3-114p14:
+    match: 'question|remember|answer|twist'
+    yt: noKBLiWXPYc
+    parts:
+    - [111.3, 114.14]
+    crop: [0.08, 0.0, 0.85, 0.77]
+    note: budget note story, 2.8 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV (news footage)
+  nt-ph-116p4-120p4:
+    match: 'question|remember|answer|twist'
+    yt: 7kv6-JVg58c
+    parts:
+    - [116.4, 120.4]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 4.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-130-132p5:
+    match: 'building|fifty|goes|half'
+    yt: -S5SwjV6qMI
+    parts:
+    - [130.0, 132.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.5 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ap-56p6-58-s70:
+    match: 'infrastructure|investors|companies|official'
+    yt: fGEM_-h_64w
+    parts:
+    - [56.6, 58.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 1.4 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15, gentle slow motion 0.7x (official film seconds all used elsewhere)
+    credit: Dubai TV (news footage)
+    speed: 0.7
+  nt-wm-41p89-44p51:
+    match: 'infrastructure|investors|companies|official'
+    yt: oJiobEGAglU
+    parts:
+    - [41.89, 44.51]
+    crop: [0.11, 0.12, 0.89, 0.9]
+    note: budget note story, 2.6 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (official footage)
+  nt-wm-28-30p24:
+    match: 'infrastructure|investors|companies|official'
+    yt: oJiobEGAglU
+    parts:
+    - [28.0, 30.24]
+    crop: [0.11, 0.12, 0.89, 0.9]
+    note: budget note story, 2.2 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (official footage)
+  nt-ma-37p9-39p6-s83:
+    match: 'infrastructure|investors|companies|official'
+    yt: 9vXc4kOQ6S8
+    parts:
+    - [37.9, 39.6]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 1.7 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15, gentle slow motion 0.83x (official film seconds all used elsewhere)
+    credit: Dubai Media Office (official footage)
+    speed: 0.83
+  nt-wm-9p6-12:
+    match: 'travellers|anywhere|finished|hundred'
+    yt: oJiobEGAglU
+    parts:
+    - [9.6, 12.0]
+    crop: [0.11, 0.12, 0.89, 0.9]
+    note: budget note story, 2.4 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (official footage)
+  nt-wm-81p5-83p9:
+    match: 'travellers|anywhere|finished|hundred'
+    yt: oJiobEGAglU
+    parts:
+    - [81.5, 83.9]
+    crop: [0.11, 0.12, 0.89, 0.9]
+    note: budget note story, 2.4 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (official footage)
+  nt-ap-71-72p6-s70:
+    match: 'studying|through|reviews|design'
+    yt: fGEM_-h_64w
+    parts:
+    - [71.0, 72.6]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 1.6 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15, gentle slow motion 0.7x (official film seconds all used elsewhere)
+    credit: Dubai TV (news footage)
+    speed: 0.7
+  nt-ap-91p5-94p1:
+    match: 'studying|through|reviews|design'
+    yt: fGEM_-h_64w
+    parts:
+    - [91.5, 94.1]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.6 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV (news footage)
+  nt-bw-27p03-28p37:
+    match: 'metro'
+    yt: qkNR6ArESfc
+    parts:
+    - [27.03, 28.37]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 1.3 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-xe-56p76-58p9:
+    match: 'officially|executive|approved|council'
+    yt: BXbDKlrsW-Y
+    parts:
+    - [56.76, 58.9]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.1 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Akhbar Al Emarat (news footage)
+  nt-xe-71p45-74p17:
+    match: 'officially|executive|approved|council'
+    yt: BXbDKlrsW-Y
+    parts:
+    - [71.45, 74.17]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.7 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Akhbar Al Emarat (news footage)
+  nt-xe-60p6-62p9:
+    match: 'officially|executive|approved|council'
+    yt: BXbDKlrsW-Y
+    parts:
+    - [60.6, 62.9]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.3 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Akhbar Al Emarat (news footage)
+  nt-bw-23p16-25p47:
+    match: 'building|studied|trains|walked'
+    yt: qkNR6ArESfc
+    parts:
+    - [23.16, 25.47]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 2.3 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-bw-3p38-5p36:
+    match: 'building|studied|trains|walked'
+    yt: qkNR6ArESfc
+    parts:
+    - [3.38, 5.36]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ma-8p6-10p1-s70:
+    match: 'economists|emirates|winners|airport'
+    yt: 9vXc4kOQ6S8
+    parts:
+    - [8.6, 10.1]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 1.5 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15, gentle slow motion 0.7x (official film seconds all used elsewhere)
+    credit: Dubai Media Office (official footage)
+    speed: 0.7
+  nt-wm-64p72-67p28:
+    match: 'economists|emirates|winners|airport'
+    yt: oJiobEGAglU
+    parts:
+    - [64.72, 67.28]
+    crop: [0.11, 0.12, 0.89, 0.9]
+    note: budget note story, 2.6 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (official footage)
+  nt-wm-0p31-2p33:
+    match: 'economists|emirates|winners|airport'
+    yt: oJiobEGAglU
+    parts:
+    - [0.31, 2.33]
+    crop: [0.11, 0.12, 0.89, 0.9]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (official footage)
+  nt-ma-31p1-33p6:
+    match: 'economists|emirates|winners|airport'
+    yt: 9vXc4kOQ6S8
+    parts:
+    - [31.1, 33.6]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 2.5 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-wm-19p03-21p41:
+    match: 'government|companies|business|together'
+    yt: oJiobEGAglU
+    parts:
+    - [19.03, 21.41]
+    crop: [0.11, 0.12, 0.89, 0.9]
+    note: budget note story, 2.4 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (official footage)
+  nt-ma-17p1-20p1:
+    match: 'government|companies|business|together'
+    yt: 9vXc4kOQ6S8
+    parts:
+    - [17.1, 20.1]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 3.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ma-10p2-12-s76:
+    match: 'government|companies|business|together'
+    yt: 9vXc4kOQ6S8
+    parts:
+    - [10.2, 12.0]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 1.8 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15, gentle slow motion 0.76x (official film seconds all used elsewhere)
+    credit: Dubai Media Office (official footage)
+    speed: 0.76
+  nt-ma-25p4-28p3:
+    match: 'government|companies|business|together'
+    yt: 9vXc4kOQ6S8
+    parts:
+    - [25.4, 28.3]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 2.9 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-mh-136-139:
+    match: 'question|bigger|answer|pays'
+    yt: noKBLiWXPYc
+    parts:
+    - [136.0, 139.0]
+    crop: [0.08, 0.0, 0.85, 0.77]
+    note: budget note story, 3.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV (news footage)
+  nt-mh-100p37-102p51:
+    match: 'question|bigger|answer|pays'
+    yt: noKBLiWXPYc
+    parts:
+    - [100.37, 102.51]
+    crop: [0.08, 0.0, 0.85, 0.77]
+    note: budget note story, 2.1 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV (news footage)
+  nt-ph-140-142:
+    match: 'question|bigger|answer|pays'
+    yt: 7kv6-JVg58c
+    parts:
+    - [140.0, 142.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-64-66:
+    match: 'twenty|health'
+    yt: -S5SwjV6qMI
+    parts:
+    - [64.0, 66.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-34p8-37p5:
+    match: 'development|hospitals|clinics|schools'
+    yt: -S5SwjV6qMI
+    parts:
+    - [34.8, 37.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.7 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-13p77-15p91:
+    match: 'development|hospitals|clinics|schools'
+    yt: -S5SwjV6qMI
+    parts:
+    - [13.77, 15.91]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.1 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-40-42:
+    match: 'development|hospitals|clinics|schools'
+    yt: -S5SwjV6qMI
+    parts:
+    - [40.0, 42.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-66-68:
+    match: 'walking|through|centres|himself'
+    yt: -S5SwjV6qMI
+    parts:
+    - [66.0, 68.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-76-78:
+    match: 'walking|through|centres|himself'
+    yt: -S5SwjV6qMI
+    parts:
+    - [76.0, 78.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-80-82:
+    match: 'walking|through|centres|himself'
+    yt: -S5SwjV6qMI
+    parts:
+    - [80.0, 82.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-92-94:
+    match: 'walking|through|centres|himself'
+    yt: -S5SwjV6qMI
+    parts:
+    - [92.0, 94.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-108-110:
+    match: 'questioned|paperwork|through|stopped'
+    yt: -S5SwjV6qMI
+    parts:
+    - [108.0, 110.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-116-118:
+    match: 'questioned|paperwork|through|stopped'
+    yt: -S5SwjV6qMI
+    parts:
+    - [116.0, 118.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-164-166:
+    match: 'questioned|paperwork|through|stopped'
+    yt: -S5SwjV6qMI
+    parts:
+    - [164.0, 166.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-168-170:
+    match: 'questioned|paperwork|through|stopped'
+    yt: -S5SwjV6qMI
+    parts:
+    - [168.0, 170.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-210-212:
+    match: 'ambulances|outside|climbed|panels'
+    yt: -S5SwjV6qMI
+    parts:
+    - [210.0, 212.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-220-222:
+    match: 'ambulances|outside|climbed|panels'
+    yt: -S5SwjV6qMI
+    parts:
+    - [220.0, 222.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-238-240:
+    match: 'ambulances|outside|climbed|panels'
+    yt: -S5SwjV6qMI
+    parts:
+    - [238.0, 240.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-276-278:
+    match: 'ambulances|outside|climbed|panels'
+    yt: -S5SwjV6qMI
+    parts:
+    - [276.0, 278.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-dh-5p8-8p2:
+    match: 'outpatients|hospital|building|another'
+    yt: L9wEWIXtakM
+    parts:
+    - [5.8, 8.2]
+    crop: [0.01, 0.0, 0.77, 0.76]
+    note: budget note story, 2.4 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-dh-10p11-12p09:
+    match: 'outpatients|hospital|building|another'
+    yt: L9wEWIXtakM
+    parts:
+    - [10.11, 12.09]
+    crop: [0.01, 0.0, 0.77, 0.76]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-dh-104-106p4:
+    match: 'outpatients|hospital|building|another'
+    yt: L9wEWIXtakM
+    parts:
+    - [104.0, 106.4]
+    crop: [0.01, 0.0, 0.77, 0.76]
+    note: budget note story, 2.4 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-dh-141p8-144p2:
+    match: 'outpatients|hospital|building|another'
+    yt: L9wEWIXtakM
+    parts:
+    - [141.8, 144.2]
+    crop: [0.01, 0.0, 0.77, 0.76]
+    note: budget note story, 2.4 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ch-9p9-13p7:
+    match: 'something|hospital|alone|miss'
+    yt: giySacB5h74
+    parts:
+    - [9.9, 13.7]
+    crop: [0.01, 0.05, 0.82, 0.86]
+    note: budget note story, 3.8 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ch-0p24-2p9:
+    match: 'something|hospital|alone|miss'
+    yt: giySacB5h74
+    parts:
+    - [0.24, 2.9]
+    crop: [0.01, 0.05, 0.82, 0.86]
+    note: budget note story, 2.7 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ch-3p3-6p3:
+    match: 'foundation|integrated|presided|hospital'
+    yt: giySacB5h74
+    parts:
+    - [3.3, 6.3]
+    crop: [0.01, 0.05, 0.82, 0.86]
+    note: budget note story, 3.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ch-39p9-41p6-s77:
+    match: 'foundation|integrated|presided|hospital'
+    yt: giySacB5h74
+    parts:
+    - [39.9, 41.6]
+    crop: [0.01, 0.05, 0.82, 0.86]
+    note: budget note story, 1.7 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15, gentle slow motion 0.77x (official film seconds all used elsewhere)
+    credit: Dubai Media Office (official footage)
+    speed: 0.77
+  nt-ch-42-45:
+    match: 'foundation|integrated|presided|hospital'
+    yt: giySacB5h74
+    parts:
+    - [42.0, 45.0]
+    crop: [0.01, 0.05, 0.82, 0.86]
+    note: budget note story, 3.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ch-78p13-80p43:
+    match: 'foundation|integrated|presided|hospital'
+    yt: giySacB5h74
+    parts:
+    - [78.13, 80.43]
+    crop: [0.01, 0.05, 0.82, 0.86]
+    note: budget note story, 2.3 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ch-45p4-49p3:
+    match: 'radiotherapy|planned|hundred|sixteen'
+    yt: giySacB5h74
+    parts:
+    - [45.4, 49.3]
+    crop: [0.01, 0.05, 0.82, 0.86]
+    note: budget note story, 3.9 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ch-49p7-53p6:
+    match: 'radiotherapy|planned|hundred|sixteen'
+    yt: giySacB5h74
+    parts:
+    - [49.7, 53.6]
+    crop: [0.01, 0.05, 0.82, 0.86]
+    note: budget note story, 3.9 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ch-82p55-85p17:
+    match: 'radiotherapy|planned|hundred|sixteen'
+    yt: giySacB5h74
+    parts:
+    - [82.55, 85.17]
+    crop: [0.01, 0.05, 0.82, 0.86]
+    note: budget note story, 2.6 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ch-60-62p5:
+    match: 'donations|belongs|charity|service'
+    yt: giySacB5h74
+    parts:
+    - [60.0, 62.5]
+    crop: [0.01, 0.05, 0.82, 0.86]
+    note: budget note story, 2.5 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ch-55p59-57p65:
+    match: 'donations|belongs|charity|service'
+    yt: giySacB5h74
+    parts:
+    - [55.59, 57.65]
+    crop: [0.01, 0.05, 0.82, 0.86]
+    note: budget note story, 2.1 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ch-63p4-65p9:
+    match: 'donations|belongs|charity|service'
+    yt: giySacB5h74
+    parts:
+    - [63.4, 65.9]
+    crop: [0.01, 0.05, 0.82, 0.86]
+    note: budget note story, 2.5 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ch-26-27p5-s81:
+    match: 'donations|belongs|charity|service'
+    yt: giySacB5h74
+    parts:
+    - [26.0, 27.5]
+    crop: [0.01, 0.05, 0.82, 0.86]
+    note: budget note story, 1.5 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15, gentle slow motion 0.81x (official film seconds all used elsewhere)
+    credit: Dubai Media Office (official footage)
+    speed: 0.81
+  nt-ph-0-2:
+    match: 'twenty|safety'
+    yt: 7kv6-JVg58c
+    parts:
+    - [0.0, 2.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-2-4:
+    match: 'security|keeping|justice|budget'
+    yt: 7kv6-JVg58c
+    parts:
+    - [2.0, 4.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-4p4-8p3:
+    match: 'security|keeping|justice|budget'
+    yt: 7kv6-JVg58c
+    parts:
+    - [4.4, 8.3]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 3.9 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-32p14-34p86:
+    match: 'security|keeping|justice|budget'
+    yt: 7kv6-JVg58c
+    parts:
+    - [32.14, 34.86]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.7 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-136p16-138p28:
+    match: 'security|keeping|justice|budget'
+    yt: 7kv6-JVg58c
+    parts:
+    - [136.16, 138.28]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.1 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-69p3-71p6:
+    match: 'technology|security|systems|covers'
+    yt: 7kv6-JVg58c
+    parts:
+    - [69.3, 71.6]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.3 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-39p35-41p25:
+    match: 'technology|security|systems|covers'
+    yt: 7kv6-JVg58c
+    parts:
+    - [39.35, 41.25]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 1.9 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-82-84:
+    match: 'technology|security|systems|covers'
+    yt: 7kv6-JVg58c
+    parts:
+    - [82.0, 84.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-86-87p5:
+    match: 'technology|security|systems|covers'
+    yt: 7kv6-JVg58c
+    parts:
+    - [86.0, 87.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 1.5 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-16-18p1:
+    match: 'headquarters|officers|police|hands'
+    yt: 7kv6-JVg58c
+    parts:
+    - [16.0, 18.1]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.1 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-19p1-20p86:
+    match: 'headquarters|officers|police|hands'
+    yt: 7kv6-JVg58c
+    parts:
+    - [19.1, 20.86]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 1.8 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-22-24p1:
+    match: 'headquarters|officers|police|hands'
+    yt: 7kv6-JVg58c
+    parts:
+    - [22.0, 24.1]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.1 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-27p9-30:
+    match: 'headquarters|officers|police|hands'
+    yt: 7kv6-JVg58c
+    parts:
+    - [27.9, 30.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.1 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-52-54:
+    match: 'control|screens|walked|rooms'
+    yt: 7kv6-JVg58c
+    parts:
+    - [52.0, 54.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-72-74:
+    match: 'control|screens|walked|rooms'
+    yt: 7kv6-JVg58c
+    parts:
+    - [72.0, 74.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-84-86:
+    match: 'control|screens|walked|rooms'
+    yt: 7kv6-JVg58c
+    parts:
+    - [84.0, 86.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-130-131p5:
+    match: 'commanders|listened|outside'
+    yt: 7kv6-JVg58c
+    parts:
+    - [130.0, 131.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 1.5 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-132-134:
+    match: 'commanders|listened|outside'
+    yt: 7kv6-JVg58c
+    parts:
+    - [132.0, 134.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-160-162:
+    match: 'commanders|listened|outside'
+    yt: 7kv6-JVg58c
+    parts:
+    - [160.0, 162.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-186-188:
+    match: 'commanders|listened|outside'
+    yt: 7kv6-JVg58c
+    parts:
+    - [186.0, 188.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-193p6-196p6:
+    match: 'companies|families|because|safety'
+    yt: 7kv6-JVg58c
+    parts:
+    - [193.6, 196.6]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 3.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-208-210:
+    match: 'companies|families|because|safety'
+    yt: 7kv6-JVg58c
+    parts:
+    - [208.0, 210.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-203p87-206p25:
+    match: 'companies|families|because|safety'
+    yt: 7kv6-JVg58c
+    parts:
+    - [203.87, 206.25]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.4 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ai-0-2:
+    match: 'smallest|leaves|ideas|piece'
+    yt: z61zx5ms_SE
+    parts:
+    - [0.0, 2.0]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ai-4-5p5-s85:
+    match: 'smallest|leaves|ideas|piece'
+    yt: z61zx5ms_SE
+    parts:
+    - [4.0, 5.5]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 1.5 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15, gentle slow motion 0.85x (official film seconds all used elsewhere)
+    credit: Dubai Media Office (official footage)
+    speed: 0.85
+  nt-ai-2p2-3p8-s74:
+    match: 'intelligence|artificial|government|research'
+    yt: z61zx5ms_SE
+    parts:
+    - [2.2, 3.8]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 1.6 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15, gentle slow motion 0.74x (official film seconds all used elsewhere)
+    credit: Dubai Media Office (official footage)
+    speed: 0.74
+  nt-ai-20p9-22p8-s87:
+    match: 'intelligence|artificial|government|research'
+    yt: z61zx5ms_SE
+    parts:
+    - [20.9, 22.8]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 1.9 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15, gentle slow motion 0.87x (official film seconds all used elsewhere)
+    credit: Dubai Media Office (official footage)
+    speed: 0.87
+  nt-ai-12-14-s91:
+    match: 'stopping|festival|walked|after'
+    yt: z61zx5ms_SE
+    parts:
+    - [12.0, 14.0]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15, gentle slow motion 0.91x (official film seconds all used elsewhere)
+    credit: Dubai Media Office (official footage)
+    speed: 0.91
+  nt-ai-29p5-31p1-s73:
+    match: 'billion|sounds|alone|first'
+    yt: z61zx5ms_SE
+    parts:
+    - [29.5, 31.1]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 1.6 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15, gentle slow motion 0.73x (official film seconds all used elsewhere)
+    credit: Dubai Media Office (official footage)
+    speed: 0.73
+  nt-wm-31-33p2:
+    match: 'billion|sounds|alone|first'
+    yt: oJiobEGAglU
+    parts:
+    - [31.0, 33.2]
+    crop: [0.11, 0.12, 0.89, 0.9]
+    note: budget note story, 2.2 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (official footage)
+  nt-ai-14-15p5-s72:
+    match: 'stopping|festival|walked|after'
+    yt: z61zx5ms_SE
+    parts:
+    - [14.0, 15.5]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 1.5 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15, gentle slow motion 0.72x (official film seconds all used elsewhere)
+    credit: Dubai Media Office (official footage)
+    speed: 0.72
+  nt-ai-15p9-18p4:
+    match: 'billion|sounds|alone|first'
+    yt: z61zx5ms_SE
+    parts:
+    - [15.9, 18.4]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 2.5 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ca-22p8-24p8-s70:
+    match: 'stopping|festival|walked|after'
+    yt: ej9FtoiX44o
+    parts:
+    - [22.8, 24.8]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15, gentle slow motion 0.7x (official film seconds all used elsewhere)
+    credit: Dubai Media Office (official footage)
+    speed: 0.7
+  nt-ca-8-10:
+    match: 'building|another|awards|handed'
+    yt: ej9FtoiX44o
+    parts:
+    - [8.0, 10.0]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ca-42-44:
+    match: 'building|another|awards|handed'
+    yt: ej9FtoiX44o
+    parts:
+    - [42.0, 44.0]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ca-46-48:
+    match: 'building|another|awards|handed'
+    yt: ej9FtoiX44o
+    parts:
+    - [46.0, 48.0]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-mh-57p7-60p4:
+    match: 'safety|twenty|fifty|ideas'
+    yt: noKBLiWXPYc
+    parts:
+    - [57.7, 60.4]
+    crop: [0.08, 0.0, 0.85, 0.77]
+    note: budget note story, 2.7 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV (news footage)
+  nt-mh-91p44-93p43:
+    match: 'safety|twenty|fifty|ideas'
+    yt: noKBLiWXPYc
+    parts:
+    - [91.44, 93.43]
+    crop: [0.08, 0.0, 0.85, 0.77]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV (news footage)
+  nt-mh-42p63-44p93:
+    match: 'safety|twenty|fifty|ideas'
+    yt: noKBLiWXPYc
+    parts:
+    - [42.63, 44.93]
+    crop: [0.08, 0.0, 0.85, 0.77]
+    note: budget note story, 2.3 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV (news footage)
+  nt-zh-142-144p7:
+    match: 'safety|twenty|fifty|ideas'
+    yt: -S5SwjV6qMI
+    parts:
+    - [142.0, 144.7]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.7 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-142-143p5:
+    match: 'safety|twenty|fifty|ideas'
+    yt: 7kv6-JVg58c
+    parts:
+    - [142.0, 143.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 1.5 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-wm-2p8-5p2:
+    match: 'safety|twenty|fifty|ideas'
+    yt: oJiobEGAglU
+    parts:
+    - [2.8, 5.2]
+    crop: [0.11, 0.12, 0.89, 0.9]
+    note: budget note story, 2.4 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (official footage)
+  nt-ec-15-16p9:
+    match: 'hiding|catch|small|print'
+    yt: sSLT_iAexHQ
+    parts:
+    - [15.0, 16.9]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 1.9 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ec-13-14p6-s74:
+    match: 'nineteen|hundred|billion|expects'
+    yt: sSLT_iAexHQ
+    parts:
+    - [13.0, 14.6]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 1.6 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15, gentle slow motion 0.74x (official film seconds all used elsewhere)
+    credit: Dubai Media Office (official footage)
+    speed: 0.74
+  nt-ec-27p8-29p2-s70:
+    match: 'nineteen|hundred|billion|expects'
+    yt: sSLT_iAexHQ
+    parts:
+    - [27.8, 29.2]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 1.4 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15, gentle slow motion 0.7x (official film seconds all used elsewhere)
+    credit: Dubai Media Office (official footage)
+    speed: 0.7
+  nt-zh-176p4-180:
+    match: 'nineteen|hundred|billion|expects'
+    yt: -S5SwjV6qMI
+    parts:
+    - [176.4, 180.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 3.6 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-190p56-193p44:
+    match: 'nineteen|hundred|billion|expects'
+    yt: -S5SwjV6qMI
+    parts:
+    - [190.56, 193.44]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.9 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-198p45-200p83:
+    match: 'nineteen|hundred|billion|expects'
+    yt: -S5SwjV6qMI
+    parts:
+    - [198.45, 200.83]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.4 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-333p6-335p9:
+    match: 'hundred|ninety|coming|going'
+    yt: -S5SwjV6qMI
+    parts:
+    - [333.6, 335.9]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.3 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-324p9-328p8:
+    match: 'billion|three|point|four'
+    yt: -S5SwjV6qMI
+    parts:
+    - [324.9, 328.8]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 3.9 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-318p7-320p77:
+    match: 'billion|three|point|four'
+    yt: -S5SwjV6qMI
+    parts:
+    - [318.7, 320.77]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.1 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ma-44-46-s70:
+    match: 'economists|shortfall|emirates|several'
+    yt: 9vXc4kOQ6S8
+    parts:
+    - [44.0, 46.0]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15, gentle slow motion 0.7x (official film seconds all used elsewhere)
+    credit: Dubai Media Office (official footage)
+    speed: 0.7
+  nt-wm-13p13-16p11:
+    match: 'economists|shortfall|emirates|several'
+    yt: oJiobEGAglU
+    parts:
+    - [13.13, 16.11]
+    crop: [0.11, 0.12, 0.89, 0.9]
+    note: budget note story, 3.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (official footage)
+  nt-ma-46-48-s70:
+    match: 'economists|shortfall|emirates|several'
+    yt: 9vXc4kOQ6S8
+    parts:
+    - [46.0, 48.0]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15, gentle slow motion 0.7x (official film seconds all used elsewhere)
+    credit: Dubai Media Office (official footage)
+    speed: 0.7
+  nt-zh-100-102p6:
+    match: 'government|reading|simple|chosen'
+    yt: -S5SwjV6qMI
+    parts:
+    - [100.0, 102.6]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.6 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-104p12-106p04:
+    match: 'government|reading|simple|chosen'
+    yt: -S5SwjV6qMI
+    parts:
+    - [104.12, 106.04]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 1.9 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-363p7-366p3:
+    match: 'government|reading|simple|chosen'
+    yt: -S5SwjV6qMI
+    parts:
+    - [363.7, 366.3]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.6 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ec-19p8-22p1:
+    match: 'spending|careful|finance|already'
+    yt: sSLT_iAexHQ
+    parts:
+    - [19.8, 22.1]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 2.3 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-183p3-186p6:
+    match: 'spending|careful|finance|already'
+    yt: -S5SwjV6qMI
+    parts:
+    - [183.3, 186.6]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 3.3 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-226p25-228p63:
+    match: 'spending|careful|finance|already'
+    yt: -S5SwjV6qMI
+    parts:
+    - [226.25, 228.63]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.4 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-400p4-404p7:
+    match: 'question|spending|coming|answer'
+    yt: -S5SwjV6qMI
+    parts:
+    - [400.4, 404.7]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 4.3 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-359p35-362p27:
+    match: 'question|spending|coming|answer'
+    yt: -S5SwjV6qMI
+    parts:
+    - [359.35, 362.27]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.9 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-355p03-357p37:
+    match: 'question|spending|coming|answer'
+    yt: -S5SwjV6qMI
+    parts:
+    - [355.03, 357.37]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.3 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-145p54-147p58:
+    match: 'income|flip|pays|over'
+    yt: 7kv6-JVg58c
+    parts:
+    - [145.54, 147.58]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ma-14-16-s99:
+    match: 'hundred|looking|arrived|budget'
+    yt: 9vXc4kOQ6S8
+    parts:
+    - [14.0, 16.0]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15, gentle slow motion 0.99x (official film seconds all used elsewhere)
+    credit: Dubai Media Office (official footage)
+    speed: 0.99
+  nt-wm-46p11-48p87:
+    match: 'hundred|looking|arrived|budget'
+    yt: oJiobEGAglU
+    parts:
+    - [46.11, 48.87]
+    crop: [0.11, 0.12, 0.89, 0.9]
+    note: budget note story, 2.8 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (official footage)
+  nt-wm-75p19-77p37:
+    match: 'hundred|looking|arrived|budget'
+    yt: oJiobEGAglU
+    parts:
+    - [75.19, 77.37]
+    crop: [0.11, 0.12, 0.89, 0.9]
+    note: budget note story, 2.2 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (official footage)
+  nt-ec-11p3-13-s84:
+    match: 'hundred|looking|arrived|budget'
+    yt: sSLT_iAexHQ
+    parts:
+    - [11.3, 13.0]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 1.7 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15, gentle slow motion 0.84x (official film seconds all used elsewhere)
+    credit: Dubai Media Office (official footage)
+    speed: 0.84
+  nt-wm-50p09-53p93:
+    match: 'licences|hotels|fifty|seven'
+    yt: oJiobEGAglU
+    parts:
+    - [50.09, 53.93]
+    crop: [0.11, 0.12, 0.89, 0.9]
+    note: budget note story, 3.8 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (official footage)
+  nt-zh-419p7-422p4:
+    match: 'salaries|thirty|taxes|came'
+    yt: -S5SwjV6qMI
+    parts:
+    - [419.7, 422.4]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.7 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ma-34-36-s72:
+    match: 'investments|government|fields|mostly'
+    yt: 9vXc4kOQ6S8
+    parts:
+    - [34.0, 36.0]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15, gentle slow motion 0.72x (official film seconds all used elsewhere)
+    credit: Dubai Media Office (official footage)
+    speed: 0.72
+  nt-wm-5p35-8p21:
+    match: 'investments|government|fields|mostly'
+    yt: oJiobEGAglU
+    parts:
+    - [5.35, 8.21]
+    crop: [0.11, 0.12, 0.89, 0.9]
+    note: budget note story, 2.9 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (official footage)
+  nt-zh-379p8-383p2:
+    match: 'investments|brings|think|thing'
+    yt: -S5SwjV6qMI
+    parts:
+    - [379.8, 383.2]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 3.4 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-346p73-349p15:
+    match: 'investments|brings|think|thing'
+    yt: -S5SwjV6qMI
+    parts:
+    - [346.73, 349.15]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.4 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-383p6-386:
+    match: 'investments|brings|think|thing'
+    yt: -S5SwjV6qMI
+    parts:
+    - [383.6, 386.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.4 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-173p5-176:
+    match: 'everywhere|these|small|fees'
+    yt: -S5SwjV6qMI
+    parts:
+    - [173.5, 176.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.5 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-46-48:
+    match: 'everywhere|these|small|fees'
+    yt: 7kv6-JVg58c
+    parts:
+    - [46.0, 48.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-150p05-151p87:
+    match: 'everywhere|these|small|fees'
+    yt: 7kv6-JVg58c
+    parts:
+    - [150.05, 151.87]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 1.8 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-425p4-428p7:
+    match: 'department|takes|price|cent'
+    yt: -S5SwjV6qMI
+    parts:
+    - [425.4, 428.7]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 3.3 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-429p1-433p7:
+    match: 'officially|normally|tourism|called'
+    yt: -S5SwjV6qMI
+    parts:
+    - [429.1, 433.7]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 4.6 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ma-12-14-s70:
+    match: 'business|register|millions|licence'
+    yt: 9vXc4kOQ6S8
+    parts:
+    - [12.0, 14.0]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15, gentle slow motion 0.7x (official film seconds all used elsewhere)
+    credit: Dubai Media Office (official footage)
+    speed: 0.7
+  nt-ma-20p5-22p7-s71:
+    match: 'business|register|millions|licence'
+    yt: 9vXc4kOQ6S8
+    parts:
+    - [20.5, 22.7]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 2.2 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15, gentle slow motion 0.71x (official film seconds all used elsewhere)
+    credit: Dubai Media Office (official footage)
+    speed: 0.71
+  nt-ph-62p9-66:
+    match: 'businesses|visitors|numbers|answer'
+    yt: 7kv6-JVg58c
+    parts:
+    - [62.9, 66.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 3.1 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-112p8-116:
+    match: 'already|hotel|notes|slept'
+    yt: 7kv6-JVg58c
+    parts:
+    - [112.8, 116.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 3.2 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-396-398:
+    match: 'explains|whole|plan'
+    yt: -S5SwjV6qMI
+    parts:
+    - [396.0, 398.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-352p57-353p99:
+    match: 'explains|whole|plan'
+    yt: -S5SwjV6qMI
+    parts:
+    - [352.57, 353.99]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 1.4 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-4-7p4:
+    match: 'without|coming|income|richer'
+    yt: -S5SwjV6qMI
+    parts:
+    - [4.0, 7.4]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 3.4 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-213p6-218p1:
+    match: 'railways|runways|built|roads'
+    yt: -S5SwjV6qMI
+    parts:
+    - [213.6, 218.1]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 4.5 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-242p8-247p2:
+    match: 'economies|economic|economy|double'
+    yt: -S5SwjV6qMI
+    parts:
+    - [242.8, 247.2]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 4.4 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-234p14-236p98:
+    match: 'economies|economic|economy|double'
+    yt: -S5SwjV6qMI
+    parts:
+    - [234.14, 236.98]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.8 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ch-89p13-92p59:
+    match: 'economies|economic|economy|double'
+    yt: giySacB5h74
+    parts:
+    - [89.13, 92.59]
+    crop: [0.01, 0.05, 0.82, 0.86]
+    note: budget note story, 3.5 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-366p8-371p2:
+    match: 'economies|economic|economy|double'
+    yt: -S5SwjV6qMI
+    parts:
+    - [366.8, 371.2]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 4.4 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-410-412:
+    match: 'showing|budget|public|world'
+    yt: -S5SwjV6qMI
+    parts:
+    - [410.0, 412.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-210-212:
+    match: 'showing|budget|public|world'
+    yt: 7kv6-JVg58c
+    parts:
+    - [210.0, 212.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-216-217p88:
+    match: 'showing|budget|public|world'
+    yt: 7kv6-JVg58c
+    parts:
+    - [216.0, 217.88]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 1.9 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-436-438p3:
+    match: 'showing|budget|public|world'
+    yt: -S5SwjV6qMI
+    parts:
+    - [436.0, 438.3]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.3 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-440-444p9:
+    match: 'residents|thousand|hundred|roughly'
+    yt: -S5SwjV6qMI
+    parts:
+    - [440.0, 444.9]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 4.9 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-182p49-184p75:
+    match: 'million|video|spent|time'
+    yt: 7kv6-JVg58c
+    parts:
+    - [182.49, 184.75]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.3 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-190p81-192p59:
+    match: 'million|video|spent|time'
+    yt: 7kv6-JVg58c
+    parts:
+    - [190.81, 192.59]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 1.8 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-445p3-448p7:
+    match: 'million|video|spent|time'
+    yt: -S5SwjV6qMI
+    parts:
+    - [445.3, 448.7]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 3.4 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-pf-18p6-21p4:
+    match: 'subscribe|hundred|budget|bigger'
+    yt: FNgjFV3F3lM
+    parts:
+    - [18.6, 21.4]
+    crop: [0.12, 0.0, 1.0, 0.88]
+    note: budget note story, 2.8 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Police (official footage)
+  nt-wm-56p25-58p59:
+    match: 'subscribe|hundred|budget|bigger'
+    yt: oJiobEGAglU
+    parts:
+    - [56.25, 58.59]
+    crop: [0.11, 0.12, 0.89, 0.9]
+    note: budget note story, 2.3 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (official footage)
+  nt-pf-28-30p8:
+    match: 'subscribe|hundred|budget|bigger'
+    yt: FNgjFV3F3lM
+    parts:
+    - [28.0, 30.8]
+    crop: [0.12, 0.0, 1.0, 0.88]
+    note: budget note story, 2.8 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Police (official footage)
+  nt-pf-35p2-38:
+    match: 'subscribe|hundred|budget|bigger'
+    yt: FNgjFV3F3lM
+    parts:
+    - [35.2, 38.0]
+    crop: [0.12, 0.0, 1.0, 0.88]
+    note: budget note story, 2.8 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Police (official footage)
+  nt-pf-45p2-48:
+    match: 'subscribe|hundred|budget|bigger'
+    yt: FNgjFV3F3lM
+    parts:
+    - [45.2, 48.0]
+    crop: [0.12, 0.0, 1.0, 0.88]
+    note: budget note story, 2.8 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Police (official footage)
+  nt-ap-92-94:
+    match: x
+    yt: fGEM_-h_64w
+    parts:
+    - [92.0, 94.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV (news footage)
+  nt-zh-148p8-150p7:
+    match: 'government|yourself|followed|history'
+    yt: -S5SwjV6qMI
+    parts:
+    - [148.8, 150.7]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 1.9 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-321p6-323p5:
+    match: 'government|yourself|followed|history'
+    yt: -S5SwjV6qMI
+    parts:
+    - [321.6, 323.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 1.9 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ch-73p88-75p78:
+    match: 'millions|sheikh|simply|centre'
+    yt: giySacB5h74
+    parts:
+    - [73.88, 75.78]
+    crop: [0.01, 0.05, 0.82, 0.86]
+    note: budget note story, 1.9 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ec-3p9-5:
+    match: 'financial|ambitions|roadmap|called'
+    yt: sSLT_iAexHQ
+    parts:
+    - [3.9, 5.0]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 1.1 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-wm-38p3-41p4:
+    match: 'building|billion|hundred|budget'
+    yt: oJiobEGAglU
+    parts:
+    - [38.3, 41.4]
+    crop: [0.11, 0.12, 0.89, 0.9]
+    note: budget note story, 3.1 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (official footage)
+  nt-wm-60p8-64:
+    match: 'hundred|million|spread|spends'
+    yt: oJiobEGAglU
+    parts:
+    - [60.8, 64.0]
+    crop: [0.11, 0.12, 0.89, 0.9]
+    note: budget note story, 3.2 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (official footage)
+  nt-ph-92p6-94p8:
+    match: 'exactly|first|piece|split'
+    yt: 7kv6-JVg58c
+    parts:
+    - [92.6, 94.8]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.2 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-mh-63p3-66p8:
+    match: 'financial|ambitions|roadmap|called'
+    yt: noKBLiWXPYc
+    parts:
+    - [63.3, 66.8]
+    crop: [0.08, 0.0, 0.85, 0.77]
+    note: budget note story, 3.5 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai TV (news footage)
+  nt-ph-169p4-172p72:
+    match: 'businesses|visitors|numbers|answer'
+    yt: 7kv6-JVg58c
+    parts:
+    - [169.4, 172.72]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 3.3 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-176p28-179p4:
+    match: 'businesses|visitors|numbers|answer'
+    yt: 7kv6-JVg58c
+    parts:
+    - [176.28, 179.4]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 3.1 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-197p56-199p76:
+    match: 'exactly|first|piece|split'
+    yt: 7kv6-JVg58c
+    parts:
+    - [197.56, 199.76]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.2 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-wm-77p7-81p2:
+    match: 'international|announced|contracts|projects'
+    yt: oJiobEGAglU
+    parts:
+    - [77.7, 81.2]
+    crop: [0.11, 0.12, 0.89, 0.9]
+    note: budget note story, 3.5 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (official footage)
+  nt-wm-25p52-27p52-s75:
+    match: 'international|announced|contracts|projects'
+    yt: oJiobEGAglU
+    parts:
+    - [25.52, 27.52]
+    crop: [0.11, 0.12, 0.89, 0.9]
+    note: budget note story, 2.0 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15, gentle slow motion 0.75x (official film seconds all used elsewhere)
+    credit: Emirates News Agency WAM (official footage)
+    speed: 0.75
+  nt-wm-69p39-73p17:
+    match: 'international|announced|contracts|projects'
+    yt: oJiobEGAglU
+    parts:
+    - [69.39, 73.17]
+    crop: [0.11, 0.12, 0.89, 0.9]
+    note: budget note story, 3.8 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Emirates News Agency WAM (official footage)
+  nt-ec-2p2-3p8:
+    match: 'officially|executive|approved|council'
+    yt: sSLT_iAexHQ
+    parts:
+    - [2.2, 3.8]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 1.6 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ma-0p8-3:
+    match: 'government|companies|business|together'
+    yt: 9vXc4kOQ6S8
+    parts:
+    - [0.8, 3.0]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: budget note story, 2.2 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ch-18p6-20p4:
+    match: 'something|hospital|alone|miss'
+    yt: giySacB5h74
+    parts:
+    - [18.6, 20.4]
+    crop: [0.01, 0.05, 0.82, 0.86]
+    note: budget note story, 1.8 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ch-20p68-22p18:
+    match: 'something|hospital|alone|miss'
+    yt: giySacB5h74
+    parts:
+    - [20.68, 22.18]
+    crop: [0.01, 0.05, 0.82, 0.86]
+    note: budget note story, 1.5 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-164p38-166p58:
+    match: 'twenty|safety'
+    yt: 7kv6-JVg58c
+    parts:
+    - [164.38, 166.58]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.2 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-zh-139p16-141p06:
+    match: 'question|spending|coming|answer'
+    yt: -S5SwjV6qMI
+    parts:
+    - [139.16, 141.06]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 1.9 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-218p5-220p7:
+    match: 'income|flip|pays|over'
+    yt: 7kv6-JVg58c
+    parts:
+    - [218.5, 220.7]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.2 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-172p96-175p16:
+    match: 'businesses|visitors|numbers|answer'
+    yt: 7kv6-JVg58c
+    parts:
+    - [172.96, 175.16]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.2 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)
+  nt-ph-200p64-202p84:
+    match: 'million|video|spent|time'
+    yt: 7kv6-JVg58c
+    parts:
+    - [200.64, 202.84]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: budget note story, 2.2 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
+    credit: Dubai Media Office (official footage)

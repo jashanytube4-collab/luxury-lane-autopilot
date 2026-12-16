@@ -203,8 +203,8 @@ def convert(plan, timing=None, files=None, root=ROOT, fit=None, length=None, wit
                     fallbacks.append(s["id"])
             else:
                 sc = scene_for(s, without)
-                if sc.get("stage"):
-                    sc["cam"] = cam_word(s.get("cam"))                  # full-frame stage moves its own camera (maps_stage)
+                if sc.get("stage") or sc.get("explainer") or sc.get("doc"):
+                    sc["cam"] = cam_word(s.get("cam"))                  # full-frame kinds move their own camera (maps_stage/_explain)
                 sc["camera_from"] = dict(s["cam_from"]) if s.get("cam_from") else camera_from(sc["view"], s.get("cam", ""), bool(sc.get("panel") or sc.get("grid") or sc.get("chart")), fit)
             sc["w"] = round(w, 3)
             scenes.append(sc)

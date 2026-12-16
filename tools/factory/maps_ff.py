@@ -47,7 +47,8 @@ W, H = 1920, 1080
 KINDS = ("globe", "share", "fleet", "radar", "unfold", "tilt", "room", "cutaway", "lineup", "section",
          "road", "donut", "split", "pipe",          # batch 4 lives in maps_ff2
          "ticker", "gauge", "scroll", "funnel",     # batch 5 lives in maps_ff3
-         "stage")                                   # Boardroom Wars period sets live in maps_stage
+         "stage",                                   # Boardroom Wars period sets live in maps_stage
+         "explainer", "doc")                        # Boardroom Wars motion graphics + documents live in maps_explain
 NAVY_A, NAVY_B = (6, 11, 19), (14, 27, 41)
 LAND = (44, 46, 48)
 GOLD = (214, 170, 40)
@@ -84,6 +85,9 @@ def make(scene):
     if k == "stage":
         from . import maps_stage
         return maps_stage.make(scene, k)
+    if k in ("explainer", "doc"):
+        from . import maps_explain
+        return maps_explain.make(scene, k)
     return {"globe": Globe, "share": Share, "fleet": Fleet, "radar": Radar, "unfold": Unfold, "tilt": Tilt, "room": Room,
             "cutaway": Cutaway, "lineup": Lineup, "section": Section}[k](scene, scene.sc[k])
 

@@ -14584,6 +14584,7 @@
  },
  "hamdan bin mohammed visits stands of government entities at gitex2019": {
   "exp": "E8-question",
+  "fails": 1,
   "last_short": "2026-12-20",
   "long": "2026-10-31",
   "long_short": true,
@@ -14726,6 +14727,7 @@
     240.58999999999997
    ]
   ],
+  "video_exhausted": true,
   "video_len": 257
  },
  "hamdan bin mohammed visits the dubai ai festival": {
@@ -20564,7 +20566,7 @@
  },
  "rulers of ajman fujairah and ras al khaimah offer condolences to sheikh hamdan on mansour bin ahmed": {
   "fails": 1,
-  "last_short": "2026-12-20",
+  "last_short": "2026-12-21",
   "long": "2026-10-28",
   "long_short": true,
   "montage_exhausted": true,
@@ -20627,7 +20629,7 @@
    ]
   ],
   "remix_reset": "2026-11-24",
-  "shorts_made": 3,
+  "shorts_made": 4,
   "shot_ranges": [
    [
     96.256,
@@ -20672,6 +20674,14 @@
    [
     254.26,
     256.07
+   ],
+   [
+    243.98,
+    246.58999999999997
+   ],
+   [
+    81.06,
+    82.95
    ]
   ],
   "video_len": 299

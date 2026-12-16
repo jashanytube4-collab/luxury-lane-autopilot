@@ -472,16 +472,14 @@ beats:
         bg: library_hall
         light: lamp
         figures:
-        - pose: walk
-          x: 0.3
-        - pose: walk
-          x: 0.45
-        - pose: walk
-          x: 0.6
-          flip: true
         - pose: stand
-          x: 0.8
-          flip: true
+          x: 0.24
+        - pose: walk
+          x: 0.44
+        - pose: walk
+          x: 0.56
+        - pose: walk
+          x: 0.68
         props:
         - name: door
           x: 0.92

@@ -443,7 +443,7 @@
   "video_len": 62
  },
  "dubai crown prince hands over hamdan bin mohammed program for smart government flag to dubai police": {
-  "last_short": "2026-11-24",
+  "last_short": "2026-12-20",
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 26,
@@ -497,8 +497,21 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    42.023,
+    45.828
+   ],
+   [
+    57.138,
+    63.077
+   ],
+   [
+    183.986,
+    189.166
+   ]
+  ],
   "video_len": 232
  },
  "dubai crown prince holds minute s silence to honour martyrs on commemoration day": {

@@ -43,7 +43,7 @@ def supported(sc):
     if k == "encounter":
         return sc.get("action") in ACTIONS
     if k == "anatomy":
-        return sc.get("part") in PARTS
+        return sc.get("part") in PARTS or sc.get("part") in FANAT.PARTS
     if k == "cam_drop":
         return sc.get("rig", "line_camera") in RIGS and sc.get("light", "none") in LIGHTS and sc.get("squid", "none") in SQUIDS
     if k in ("split", "icon", "timeline"):
@@ -874,6 +874,10 @@ def _skin(key, w, h):
 
 def s_anatomy(sc, ctx):
     part = sc.get("part", "eye_plate")
+    if part in FANAT.PARTS:                                                  # batch 5 parts (flat_anat.py)
+        out = FANAT.PARTS[part](sc, ctx)
+        ctx.events[:] = [(te, F.SFX_MAP.get(n, n)) for te, n in ctx.events]  # drip/click/sonar/chop/alarm -> bank sounds
+        return out
     d = ctx.d
     if part == "eye_plate":
         ctx.events.append((max(min(1.45, d - .6), .5), "impact"))
@@ -1457,3 +1461,4 @@ F.SCENES.update(stage=s_stage, encounter=s_encounter, anatomy=s_anatomy, cam_dro
 from . import flat_sea as FSEA  # noqa: E402  (batch 3: encounter face/fight/shy + glow; imports this module)
 F.SCENES.update(glow=FSEA.s_glow)
 from . import flat_info as FINFO  # noqa: E402  (batch 4: split / icon / timeline)
+from . import flat_anat as FANAT  # noqa: E402  (batch 5: anatomy parts)

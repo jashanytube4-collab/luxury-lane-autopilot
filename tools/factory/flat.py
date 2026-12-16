@@ -14,6 +14,7 @@ A beat may carry "scene": {...} or a list [{...},{...}] shown one after another 
   text  {"text":"You would *never* see it coming"}
 animals: blue_whale sperm_whale orca shark fish squid diver bus ship"""
 import math
+import os
 import subprocess
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter, ImageOps
@@ -811,6 +812,23 @@ def render_scene(sc, prof, idx, chap, d, out: Path, nframes, trans=None):
     return ctx.events
 
 
+def scene_events(sc, prof, idx, chap, d):
+    """The SFX events render_scene would return, without drawing a frame (scene setup only appends events)."""
+    ctx = Ctx(prof, idx, chap, d)
+    SCENES[sc["kind"]](sc, ctx)
+    for k, nm in enumerate(sc.get("sfx", [])[:2]):
+        ctx.events.append((.02 if k == 0 else max(.4, d * .45), SFX_MAP.get(nm, "ping")))
+    return ctx.events
+
+
+def _resumable(sp: Path, nf):
+    """A shot file left by a crashed run is reused only if it is complete (right length) and passes shot QA."""
+    if not sp.exists() or sp.stat().st_size < 10000:
+        return False
+    _, _, length = core.probe(str(sp))
+    return bool(length) and abs(length - nf / FPS) < 1.5 / FPS and core.shot_ok(sp)
+
+
 OLD_KINDS = ("ocean", "depth", "scale", "bars", "pin", "cards", "big", "text")
 # z0, z1, side: side +-2 = full lateral slide (pans), +-1 = the old small drift
 CAMS = {"push": (1.0, 1.10, 1), "pull": (1.10, 1.0, -1), "fly": (1.0, 1.14, 0), "pan-l": (1.07, 1.07, -2), "pan-r": (1.07, 1.07, 2)}
@@ -957,6 +975,8 @@ def plan_shots(beats, timing, prof, work: Path, broll=()):
             if sc.get("clip"):                             # real footage (owner 2026-12-14: real deep-sea clips mixed in)
                 render_clip(sc, prof, nf / FPS, sp)
                 evs = [(0.0, SFX_MAP.get(n, "whoosh")) for n in (sc.get("sfx") or ["whoosh"])[:1]]
+            elif os.environ.get("FACTORY_RESUME") and _resumable(sp, nf):    # crash relaunch: keep finished animated shots
+                evs = scene_events(sc, prof, bi * 3 + si, chap, nf / FPS)
             else:
                 evs = render_scene(sc, prof, bi * 3 + si, chap, nf / FPS, sp, nf, trans)
             if not sc.get("_t0"):                          # a continued close-up must not replay the wide shot's sounds
@@ -982,7 +1002,9 @@ def render_clip(sc, prof, d, out: Path):
     if not w or not length:
         raise ValueError(f"flat clip unreadable: {src}")
     start = max(0.0, min(float(sc.get("start", 0)), length - d - 0.1))
-    gp = dict(prof, grade=f"{CLIP_GRADE},{prof['grade']}")
+    lift = float(sc.get("lift") or 0)                  # very dark sources (10-bit deep-sea footage) would grade to near-black
+    pre = f"eq=gamma={lift:.2f}," if lift > 0 else ""
+    gp = dict(prof, grade=f"{pre}{CLIP_GRADE},{prof['grade']}")
     core.cut_clip(src, start, d, out, gp, None, w / h)
     if not core.shot_ok(out):
         raise ValueError(f"flat clip failed shot QA: {src}")

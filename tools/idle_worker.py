@@ -38,6 +38,11 @@ def _lock_alive() -> bool:
     return lock.exists() and time.time() - lock.stat().st_mtime < 6 * 3600
 
 
+def _is_pack(p: Path) -> bool:
+    """A real script pack: not '_private', not a backup copy like 'slug.pre_r5.json' / 'slug.bak.json'."""
+    return not p.stem.startswith("_") and "." not in p.stem
+
+
 def _packs_fair(jobs: list) -> list:
     """Unrendered packs, channels with the fewest finished videos first (all channels progress, not A-Z)."""
     out = ROOT / "factory" / "out"
@@ -46,7 +51,9 @@ def _packs_fair(jobs: list) -> list:
         if not f.parent.name.startswith("_"):
             done[f.parent.parent.name] = done.get(f.parent.parent.name, 0) + 1
     rank, seen = [], {}
-    for p in sorted(p for p in (ROOT / "factory" / "scripts").glob("*/*.json") if not p.stem.startswith("_")):
+    # 2026-12-17: a backup 'giant-squid-v3.pre_r5.json' was queued as a new pack and re-rendered old content into the live
+    # giant-squid-v3 folder while the real render assembled (corrupt final). Dotted stems are backups, never packs.
+    for p in sorted(p for p in (ROOT / "factory" / "scripts").glob("*/*.json") if _is_pack(p)):
         ch = p.parent.name
         k = 0 if (out / ch / p.stem / "final.mp4").exists() else seen.setdefault(ch, 0)
         if not (out / ch / p.stem / "final.mp4").exists():

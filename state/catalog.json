@@ -13491,8 +13491,9 @@
   "video_len": 154
  },
  "hamdan bin mohammed visits dubai hospital": {
-  "last_short": "2026-11-26",
+  "last_short": "2026-12-20",
   "long": "2026-10-14",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 31,
   "recut": true,
@@ -13557,8 +13558,21 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    31.3,
+    33.95
+   ],
+   [
+    85.9,
+    87.63
+   ],
+   [
+    114.38,
+    118.78
+   ]
+  ],
   "video_len": 260
  },
  "hamdan bin mohammed visits dubai international boat show": {

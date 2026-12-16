@@ -232,8 +232,17 @@
   },
   {
    "at": "2026-12-20T21:14:37+04:00",
-   "status": "open",
-   "type": "short"
+   "event": "hamdan bin mohammed visits dubai hospital",
+   "exp": [
+    "EXP-D-long"
+   ],
+   "kind": "narrated",
+   "seconds": 23.1,
+   "status": "scheduled",
+   "title": "Prince Hamdan's Eyes Shine With Pride 🤍",
+   "type": "short",
+   "video_id": "BU665UnhHgc",
+   "voiced": true
   },
   {
    "at": "2026-12-20T22:01:56+04:00",

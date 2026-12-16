@@ -5,7 +5,9 @@ Registered into flat.SCENES at import. One look: channel water + flat sets, dark
              props: [{name, x, y, at, anim, scale, text}], motion: [rock|wave|lamp|ink|drip]}
             poses: stand point look dismiss cut write; props: lantern arm kraken_sketch stamp beak gull boot belly beak_pile
             island_hump fog candle book kraken_engraving tear
-  encounter {actors: [squid, ship], action: approach|island|drag|face|fight|shy, depth}   (face/fight/shy + glow: flat_sea.py)
+  encounter {actors: [squid, ship], action: approach|island|drag|face|fight|shy, depth}   (face/fight/shy + glow: flat_sea.py;
+             swim surface haul tear wrap chop flee glide pair grab bite eat loom sonar shake noise strobe tear_free come_alive
+             alarm turn rise guide_out many handful vanish sink: flat_enc.py)
   anatomy   {animal: squid, part: eye_plate|reveal}
   cam_drop  {rig: line_camera|sub|medusa|rov, light: none|white|dim|red|flash|white_to_off, lure, squid: none|approach|attack|flee|
              watch|grab|rise|follow|shadow|pass, depth_to, types: [sweep, far, small, rec, subscribe]}
@@ -27,7 +29,7 @@ PARCH, INKC = (216, 200, 166), (82, 54, 32)
 _C = {}
 
 BGS = ("deck", "whaler_deck", "shore", "cabin", "page", "lab")
-POSES = ("stand", "point", "look", "dismiss", "cut", "write", "read", "think", "shrug", "sit", "hold", "stand_f")
+POSES = ("stand", "point", "look", "dismiss", "cut", "write", "read", "think", "shrug", "sit", "hold", "stand_f", "chop", "heave")
 PROPS = ("lantern", "arm", "kraken_sketch", "stamp", "beak", "gull", "boot", "belly", "beak_pile", "island_hump", "fog", "candle",
          "book", "kraken_engraving", "tear") + LAB.PROPS
 ACTIONS = ("approach", "island", "drag", "face", "fight", "shy")
@@ -41,7 +43,7 @@ def supported(sc):
         return (sc.get("bg") in BGS and all(f.get("pose", "stand") in POSES for f in sc.get("figures", []))
                 and all(p.get("name") in PROPS for p in sc.get("props", [])))
     if k == "encounter":
-        return sc.get("action") in ACTIONS
+        return sc.get("action") in ACTIONS or sc.get("action") in FENC.ACTIONS
     if k == "anatomy":
         return sc.get("part") in PARTS or sc.get("part") in FANAT.PARTS
     if k == "cam_drop":
@@ -149,7 +151,7 @@ def _dirv(theta, s):
     return s * math.sin(r), math.cos(r)
 
 
-def figure(pen, x, fy, h, pose, t, flip=False, col=SIL, hat=None, k=0):
+def figure(pen, x, fy, h, pose, t, flip=False, col=SIL, hat=None, k=0, swing=0.0):
     s = -1 if flip else 1
     bob = math.sin(t * 2.1 + k) * h * .006
     drop = .2 * h if pose == "sit" else 0                     # seated: body lower, thighs forward on a stool
@@ -207,6 +209,10 @@ def figure(pen, x, fy, h, pose, t, flip=False, col=SIL, hat=None, k=0):
         front, back = (64 + 2 * w8, 34), (52, 40)
     elif pose == "hold":
         front, back = (62 + 3 * w8, 58), (-8, 4)
+    elif pose == "chop":                                      # hatchet raised behind the head (swing 0) -> down on the gunwale (1)
+        front, back, tool = (168 - 128 * swing, 8 + 14 * swing), (40, 30), "hatchet"
+    elif pose == "heave":                                     # both hands forward and low on a rope, leaning back
+        front, back = (52 + 4 * w8, 18), (44 + 4 * w8, 22)
     for (a, b), wd in ((back, .05), (front, .056)):
         ux, uy = _dirv(a, s)
         el = (sh[0] + ux * .27 * h, sh[1] + uy * .27 * h)
@@ -220,6 +226,13 @@ def figure(pen, x, fy, h, pose, t, flip=False, col=SIL, hat=None, k=0):
             pen.line([(hd[0] - ex * .12 * h, hd[1] - ey * .12 * h), tip], (96, 80, 62), .02 * h)
             pen.poly([tip, (tip[0] + ex * .1 * h + s * .03 * h, tip[1] + ey * .1 * h), (tip[0] + ex * .1 * h - s * .03 * h, tip[1] + ey * .1 * h)],
                      (168, 174, 178))
+        if (a, b) == front and tool == "hatchet":
+            ex, ey = _dirv(a + b, s)
+            tip = (hd[0] + ex * .26 * h, hd[1] + ey * .26 * h)
+            pen.line([(hd[0] - ex * .04 * h, hd[1] - ey * .04 * h), tip], (110, 84, 58), .028 * h)
+            nx, ny = -ey, ex
+            pen.poly([(tip[0] - ex * .09 * h, tip[1] - ey * .09 * h), tip, (tip[0] + nx * .1 * h, tip[1] + ny * .1 * h),
+                      (tip[0] - ex * .11 * h + nx * .12 * h, tip[1] - ey * .11 * h + ny * .12 * h)], (190, 196, 200))
         if (a, b) == front and tool == "quill":
             pen.line([hd, (hd[0] + s * .03 * h, hd[1] - .1 * h)], (226, 222, 208), .012 * h)
         if (a, b) == front and tool == "paper":
@@ -755,6 +768,8 @@ def s_encounter(sc, ctx):
     act = sc.get("action", "approach")
     if act in FSEA.ACTIONS:
         return FSEA.ACTIONS[act](sc, ctx)
+    if act in FENC.ACTIONS:
+        return FENC.ACTIONS[act](sc, ctx)
     d = ctx.d
     ship, sm = F.sprite("sailship", int(W * {"approach": .46, "island": .16, "drag": .4}.get(act, .4)))
     rnd = random.Random(ctx.idx)
@@ -1462,3 +1477,4 @@ from . import flat_sea as FSEA  # noqa: E402  (batch 3: encounter face/fight/shy
 F.SCENES.update(glow=FSEA.s_glow)
 from . import flat_info as FINFO  # noqa: E402  (batch 4: split / icon / timeline)
 from . import flat_anat as FANAT  # noqa: E402  (batch 5: anatomy parts)
+from . import flat_enc as FENC  # noqa: E402  (batch 6: the remaining encounter moves)

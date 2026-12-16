@@ -53,7 +53,8 @@ def test_stamp_prop_adds_impact_sound():
 
 def test_supported_variants():
     assert supported({"kind": "encounter", "action": "drag"})
-    assert not supported({"kind": "encounter", "action": "sonar"})
+    assert supported({"kind": "encounter", "action": "sonar"})           # built in flat_enc (batch 6)
+    assert not supported({"kind": "encounter", "action": "nope"})
     assert supported({"kind": "stage", "bg": "lab", "figures": [], "props": []})
     assert not supported({"kind": "stage", "bg": "kitchen", "figures": [], "props": []})
     assert supported({"kind": "glow"})                       # built in flat_sea (batch 3)
@@ -80,7 +81,7 @@ def test_plan_apply_flat_scene_and_fallback():
             "fallback": {"kind": "ocean", "animal": "squid", "cap": "DRAGGED UNDER"}}
     sc, fell = PA.flat_scene(shot, (), supported)
     assert not fell and sc["pill"] == "DRAGGED UNDER" and sc["cam"] == "pan-l" and sc["sfx"] == ["creak", "splash"] and "types" not in sc
-    sc, fell = PA.flat_scene(dict(shot, scene=dict(shot["scene"], action="sonar")), (), supported)
+    sc, fell = PA.flat_scene(dict(shot, scene=dict(shot["scene"], action="nope")), (), supported)
     assert fell and sc["kind"] == "ocean" and sc["cam"] == "pan-l"
     sc, fell = PA.flat_scene(shot, ("encounter",), supported)
     assert fell and sc["kind"] == "ocean"

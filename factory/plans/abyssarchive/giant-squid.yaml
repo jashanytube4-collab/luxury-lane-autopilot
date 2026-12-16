@@ -1,29 +1,23 @@
-# FABLE PLAN v2 - abyssarchive / giant-squid  (2026-12-14 IST, Claude Fable 5.1; built by work/factory_fable/abyssarchive/make_v2.py)
-# STEP 1 LOOK of the Dec-2 render (work/factory_fable/abyssarchive/look_giant_squid.md + look/sheet_01..37.jpg): FAIL - 37 of 71 beats are word
-# screens (57 % of runtime), 15 near-black gaps (17.6 s), one squid pose held up to 17 s, people only as identical diver icons, 1 cut per 7.8 s.
-# OWNER RULES applied: animation-first in ONE consistent Abyss Archive style (flat engine, no Storyblocks on flat channels - addendum 14:05),
-# RICH (new animated idea every 3-5 s, >= 6 animation types per minute, layered motion, SFX on every cut), zero word-only screens, zero black.
-# Script = the Dec-2 pack word for word (facts re-checked below); on-screen year chips added where the sentence names an event.
 channel: abyssarchive
-slug: giant-squid
+slug: giant-squid-v3
 title: The Sea Monster Nobody Could Film Alive
-standard: 'ANIMATION-FIRST, RICH, one consistent Abyss Archive style: dark teal water gradient + light rays + marine snow on every shot, flat vector animals and people
-  (silhouette figures with simple limb motion), Montserrat labels / Anton numbers, gold accent #e8b04a, one red accent for the squid. 0 stock clips, 0 word-only screens,
-  0 black or near-black seconds (water depth capped at 0.85 unless a bright subject fills the frame), every shot 2.5-5.5 s with its own camera move (push / pull /
-  pan-l / pan-r, never the same twice in a row), a new animated idea every 3-5 s, >= 3 content types in every 10 s window and >= 6 animation types per minute (tools/factory/plan_variety.py
-  as planned AND --without the kinds flat.py has not built yet), label <= 4 words as a small pill, SFX on every cut, music bed with risers into reveals (sections
-  below). People the audience relates to in 30 shots (sailors, bishop, Steenstrup, Alecton crew, fishermen + boy, Moses Harvey, whalers, Kubodera, Widder, O''Shea,
-  the Toyama diver, visitors).'
+standard: 'ANIMATION-FIRST, RICH, one consistent Abyss Archive style: dark teal water gradient + light rays + marine snow on every shot, flat vector animals and people (silhouette
+  figures with simple limb motion), Montserrat labels / Anton numbers, gold accent #e8b04a, one red accent for the squid. real clips 10-30 % of runtime (graded to the channel
+  teal look, every clip shows its sentence), 0 word-only screens, 0 black or near-black seconds (water depth capped at 0.85 unless a bright subject fills the frame), every
+  shot 2.5-5.5 s with its own camera move (push / pull / pan-l / pan-r, never the same twice in a row), a new animated idea every 3-5 s, >= 3 content types in every 10 s window
+  and >= 6 animation types per minute (tools/factory/plan_variety.py as planned AND --without the kinds flat.py has not built yet), label <= 4 words as a small pill, SFX on
+  every cut, music bed with risers into reveals (sections below). People the audience relates to in 30 shots (sailors, bishop, Steenstrup, Alecton crew, fishermen + boy, Moses
+  Harvey, whalers, Kubodera, Widder, O''Shea, the Toyama diver, visitors).'
 style:
-  palette: 'water top (26,84,104) -> deep (6,18,30) by depth (flat.water), ink text (228,234,238), muted (132,156,168), accent gold #e8b04a, squid red (flat sprite),
-    e-jelly / plankton blue-white (170,220,255), red light wash (120,20,20) for Medusa shots'
+  palette: 'water top (26,84,104) -> deep (6,18,30) by depth (flat.water), ink text (228,234,238), muted (132,156,168), accent gold #e8b04a, squid red (flat sprite), e-jelly
+    / plankton blue-white (170,220,255), red light wash (120,20,20) for Medusa shots'
   fonts: Montserrat-ExtraBold labels and pills, Anton-Regular big numbers (flat.py defaults)
   lines: callout lines 3 px muted with a 10 px dot at the subject, rulers dashed 3 px with end ticks, routes dotted gold 4 px drawing on
-  camera: 'every shot carries `cam`: push / pull / pan-l / pan-r (flat render_scene z 1.0-1.06 becomes 1.0-1.10 for push/pull and a 6 % lateral slide for pans); the
-    hook (0a) flies from the moonlit surface down the hull (cam text ''fly in'')'
-  figures: 'flat silhouette people in the sprite style (head circle, torso, two arms, two legs), ~0.22 H tall on deck shots, poses: point look dismiss cut read write
-    lecture sit shoot throw row boy chop kneel hold photo taste think shrug stand stand_f cheer lower film pipette measure arms_crossed; one arm or the torso moves
-    in every pose; never photos, never emoji'
+  camera: 'every shot carries `cam`: push / pull / pan-l / pan-r (flat render_scene z 1.0-1.06 becomes 1.0-1.10 for push/pull and a 6 % lateral slide for pans); the hook (0a)
+    flies from the moonlit surface down the hull (cam text ''fly in'')'
+  figures: 'flat silhouette people in the sprite style (head circle, torso, two arms, two legs), ~0.22 H tall on deck shots, poses: point look dismiss cut read write lecture
+    sit shoot throw row boy chop kneel hold photo taste think shrug stand stand_f cheer lower film pipette measure arms_crossed; one arm or the torso moves in every pose; never
+    photos, never emoji'
   stock: 'channel policy for flat channels: none (owner addendum 2026-12-13 14:05); the 20 licensed Dec-2 clips in factory/stock/abyssarchive stay unused'
 audio:
   sections:
@@ -41,14 +35,12 @@ audio:
     mood: lift / reveal (found)
   - from_beat: 64
     mood: resolve + open question
-  sfx_bank: 'existing: ping bubbles whoosh impact; requested (procedural, tools/factory/flat.py sfx_bank): creak splash wave drip scratch page flash rope tear chop
-    shot hum sonar alarm click riser thud; fallback map: creak/rope/tear/chop/shot/click -> impact, splash/wave/drip/hum/alarm -> bubbles, scratch/page/flash/sonar/riser
-    -> ping'
+  sfx_bank: 'existing: ping bubbles whoosh impact; requested (procedural, tools/factory/flat.py sfx_bank): creak splash wave drip scratch page flash rope tear chop shot hum
+    sonar alarm click riser thud; fallback map: creak/rope/tear/chop/shot/click -> impact, splash/wave/drip/hum/alarm -> bubbles, scratch/page/flash/sonar/riser -> ping'
 facts_checked:
 - Architeuthis named by Japetus Steenstrup, 1857 (chip 1857).
 - Alecton encounter off Tenerife, 30 Nov 1861; tail piece brought back; report to the French Academy (chip 1861).
-- 'Portugal Cove, Newfoundland, Oct 1873: two fishermen + a boy (Tom Piccot) cut ~19 ft (~6 m) of tentacle; Moses Harvey''s bathtub photograph later in 1873 (chip
-  1873).'
+- 'Portugal Cove, Newfoundland, Oct 1873: two fishermen + a boy (Tom Piccot) cut ~19 ft (~6 m) of tentacle; Moses Harvey''s bathtub photograph later in 1873 (chip 1873).'
 - 'Length: longest reliably measured ~12-13 m total; mantle ~2 m; heaviest females ~275 kg (Smithsonian Ocean).'
 - Eyes ~27 cm; glow-trail detection >120 m (Nilsson et al. 2012) - on screen >120 M; the voice says 'more than a hundred metres'.
 - 'Kubodera & Mori 2005: first live photos 30 Sep 2004, ~900 m, Ogasawara; >500 photos; ~5.5 m tentacle left (chip 2004).'
@@ -67,48 +59,56 @@ pilot:
   - cam_drop
   - cam
   - pin_extras
-  must_pass: python -m tools.factory.plan_variety factory/plans/abyssarchive/giant-squid.yaml --timing work/factory_fable/abyssarchive/narration-timing.json --beats
-    8 (0 faults); render beats 0-7 with the new kinds; Fable LOOKs 1 frame/s (0 black, 0 word-only, every shot matches its sentence) before the owner sees it
-  note: with every new kind falling back the pilot renders on today's flat.py but looks like the rejected cut (ocean / pin / depth / big only) - that fallback mode
-    is the proof the engine work is needed, not a release path
+  must_pass: python -m tools.factory.plan_variety factory/plans/abyssarchive/giant-squid.yaml --timing work/factory_fable/abyssarchive/narration-timing.json --beats 8 (0 faults);
+    render beats 0-7 with the new kinds; Fable LOOKs 1 frame/s (0 black, 0 word-only, every shot matches its sentence) before the owner sees it
+  note: with every new kind falling back the pilot renders on today's flat.py but looks like the rejected cut (ocean / pin / depth / big only) - that fallback mode is the proof
+    the engine work is needed, not a release path
+  r3: '2026-12-14 20:18 owner 20:06 fixes: 22 shots (was 20) / 5 real clips ~14 s (21%) graded by flat.render_clip; no label/cap/title that repeats the voice (plan + plan_apply.strip_echo);
+    no burned word captions (core); dropped the second shore, second page (MYTH stamp) and the slow squid hold; deck only in beats 0 and 5'
 engine_needs:
   plan_apply flat (P0, tools/factory/plan_apply.py): 'turn a flat plan into a pack: each shot -> one entry of the beat''s scene list with w = its seconds, keys kind/cam/label/chip/sfx
     copied, fallback swapped in for --without kinds (same rule as maps); pack name giant-squid-v2.json'
-  cam (P0, flat.py render_scene): 'shot key cam: push | pull | pan-l | pan-r -> zoom 1.0->1.10 (push), 1.10->1.0 (pull), 6 % lateral slide (pans) over the whole shot
-    with ease in-out; replaces the fixed idx-based 1.0/1.06 alternation; `label` on any kind = small pill top-left (<= 4 words), `chip` = tiny year/role pill under
-    it'
+  cam (P0, flat.py render_scene): 'shot key cam: push | pull | pan-l | pan-r -> zoom 1.0->1.10 (push), 1.10->1.0 (pull), 6 % lateral slide (pans) over the whole shot with ease
+    in-out; replaces the fixed idx-based 1.0/1.06 alternation; `label` on any kind = small pill top-left (<= 4 words), `chip` = tiny year/role pill under it'
   stage (P0, flat.py): 'scene {bg: deck|boat|shore|cabin|lab|page|parlour|bathtub|photo|academy|whaler_deck|kitchen|museum|sub_interior, light: night|day|fog|lamp|red|sepia|flash,
-    figures: [{pose, x, flip, name}], props: [{name, x, y, at, anim, scale, text}], motion: [rock|wave|lamp|ink|flash|drip|tilt|blink|develop]} - a flat set drawn
-    in the channel palette (deck rail + mast, boat hull, shoreline with rolling wave, desk + candle, page with ink lines), silhouette figures with one moving limb
-    per pose, props as simple vector shapes that animate per `anim` (rise, swing, stamp, tear, flip, write, fly, flash, measure, handover, turn, pile, wash, circle,
-    rise_sink, flicker, ink, draw, pop, slide, strobe, payout, burst, approach, play, static, spin, develop); background water keeps drifting behind every set'
-  encounter (P0, flat.py): 'scene {actors: [squid|ship|boat|sub|whale|fish|shark|jelly|diver|line|light|colossal|squid], action, depth, glow, label} - two actors
-    with a scripted interaction: approach (arms rise toward a hull), island (mantle as an island beside a tiny ship, submerges), drag (arms wrap the ship and pull
-    it under the surface line), surface (squid floating beside a hull, tiny figures at the rail), haul (rope loop + heave), tear (body splits, tail stays), flee/glide/swim/face/come_alive/vanish/sink/many/handful/pair
-    (one-actor moves), grab/bite/eat (arm wraps a fish, beak slices it), loom/chase/fight/shake/sonar (whale vs squid), alarm/rescue (jelly pinwheel, hunter rushes
-    in), noise (propeller rings), shy (retreat from a light cone), guide/guide_out (diver''s hand on the mantle), tear_free (line + ink cloud), wrap (arms round a
-    submarine). Arms are drawn as tapering bezier strokes that move; suckers as dots'
-  anatomy (P1, flat.py): 'scene {animal, part, inset, label} - the sprite large with a callout line + dot at the part and an optional inset circle (zoom) that animates:
-    eye_plate/eye_plate2 (plate overlay matches the eye), eye_compare (three circles grow), eye_red (white beam -> flinch, red beam -> none), eye_dark (pupil widens,
-    scans), eye_radar (sonar sweep), reveal (engraving -> silhouette morph), beak/beak_parrot/beak_sizes, ruler/tentacle_tips/mantle (dashed ruler + ticks), tentacle_stretch,
-    arms_count (arms light 1-8, tentacles gold 2), club, sucker_teeth (rotating tooth ring), brain_ring/throat/pieces/too_big (ring + tube + flowing bites, red pulse),
-    hearts (three pulsing), blood (drop splits red/blue), ammonium (bubbles fill, body lifts), whale_jaw, scars, stomach, dna_merge (three helices merge)'
+    figures: [{pose, x, flip, name}], props: [{name, x, y, at, anim, scale, text}], motion: [rock|wave|lamp|ink|flash|drip|tilt|blink|develop]} - a flat set drawn in the channel
+    palette (deck rail + mast, boat hull, shoreline with rolling wave, desk + candle, page with ink lines), silhouette figures with one moving limb per pose, props as simple
+    vector shapes that animate per `anim` (rise, swing, stamp, tear, flip, write, fly, flash, measure, handover, turn, pile, wash, circle, rise_sink, flicker, ink, draw, pop,
+    slide, strobe, payout, burst, approach, play, static, spin, develop); background water keeps drifting behind every set'
+  encounter (P0, flat.py): 'scene {actors: [squid|ship|boat|sub|whale|fish|shark|jelly|diver|line|light|colossal|squid], action, depth, glow, label} - two actors with a scripted
+    interaction: approach (arms rise toward a hull), island (mantle as an island beside a tiny ship, submerges), drag (arms wrap the ship and pull it under the surface line),
+    surface (squid floating beside a hull, tiny figures at the rail), haul (rope loop + heave), tear (body splits, tail stays), flee/glide/swim/face/come_alive/vanish/sink/many/handful/pair
+    (one-actor moves), grab/bite/eat (arm wraps a fish, beak slices it), loom/chase/fight/shake/sonar (whale vs squid), alarm/rescue (jelly pinwheel, hunter rushes in), noise
+    (propeller rings), shy (retreat from a light cone), guide/guide_out (diver''s hand on the mantle), tear_free (line + ink cloud), wrap (arms round a submarine). Arms are
+    drawn as tapering bezier strokes that move; suckers as dots'
+  anatomy (P1, flat.py): 'scene {animal, part, inset, label} - the sprite large with a callout line + dot at the part and an optional inset circle (zoom) that animates: eye_plate/eye_plate2
+    (plate overlay matches the eye), eye_compare (three circles grow), eye_red (white beam -> flinch, red beam -> none), eye_dark (pupil widens, scans), eye_radar (sonar sweep),
+    reveal (engraving -> silhouette morph), beak/beak_parrot/beak_sizes, ruler/tentacle_tips/mantle (dashed ruler + ticks), tentacle_stretch, arms_count (arms light 1-8, tentacles
+    gold 2), club, sucker_teeth (rotating tooth ring), brain_ring/throat/pieces/too_big (ring + tube + flowing bites, red pulse), hearts (three pulsing), blood (drop splits
+    red/blue), ammonium (bubbles fill, body lifts), whale_jaw, scars, stomach, dna_merge (three helices merge)'
   cam_drop (P1, flat.py): 'scene {rig: line_camera|sub|medusa|rov, light: none|white|red|dim|flash|white_to_off, lure, squid: none|approach|attack|flee|watch|grab|rise|follow|shadow|pass,
-    depth_to, label} - a rig descends on a line (or a sub/ROV with a light cone) while depth ticks slide past; the light cone is a soft polygon (white = bright wide,
-    red = dim narrow with a red wash, flash = strobes); the lure is a small pinwheel of blue-white dots that spins; the squid enters per `squid`; REC corner when
-    the plan says rec; `subscribe` draws a pill with a bell that pops (70a)'
-  glow (P1, flat.py): scene {actor, trail, flashes, ruler, label} - dark water (depth 0.8) with `flashes` plankton dots that flash when the actor passes; trail =
-    a fading glowing wake along the actor's path; ruler = dashed line from a glowing eye bottom-left to the trail with the label; never below depth 0.85
-  pin_extras (P1, flat.py s_pin): 'pin keys: route [[lon,lat],..] dotted gold path drawing on, mover ship|sub icon moving along the route, dots (links between pins
-    draw in pin order), pulse (expanding rings on each pin), cam_push (zoom 1.0->1.12 toward the pins'' centre), chip (year pill under the title), ocean_fill (oceans
-    shade in, land stays) - 68a'
-  split (P2, flat.py): scene {left, right, label} - two half-frame panels with a 4 px gold divider that wipes in; each half hosts a mini scene (engraving, squid,
-    light_cone)
-  timeline (P2, flat.py): 'scene {from, to, marks: [{y, icon, label}], label} - a strip across the centre third scrolling right->left, year ticks, icon + label pop
-    at each mark'
+    depth_to, label} - a rig descends on a line (or a sub/ROV with a light cone) while depth ticks slide past; the light cone is a soft polygon (white = bright wide, red =
+    dim narrow with a red wash, flash = strobes); the lure is a small pinwheel of blue-white dots that spins; the squid enters per `squid`; REC corner when the plan says rec;
+    `subscribe` draws a pill with a bell that pops (70a)'
+  glow (P1, flat.py): scene {actor, trail, flashes, ruler, label} - dark water (depth 0.8) with `flashes` plankton dots that flash when the actor passes; trail = a fading glowing
+    wake along the actor's path; ruler = dashed line from a glowing eye bottom-left to the trail with the label; never below depth 0.85
+  pin_extras (P1, flat.py s_pin): 'pin keys: route [[lon,lat],..] dotted gold path drawing on, mover ship|sub icon moving along the route, dots (links between pins draw in
+    pin order), pulse (expanding rings on each pin), cam_push (zoom 1.0->1.12 toward the pins'' centre), chip (year pill under the title), ocean_fill (oceans shade in, land
+    stays) - 68a'
+  split (P2, flat.py): scene {left, right, label} - two half-frame panels with a 4 px gold divider that wipes in; each half hosts a mini scene (engraving, squid, light_cone)
+  timeline (P2, flat.py): 'scene {from, to, marks: [{y, icon, label}], label} - a strip across the centre third scrolling right->left, year ticks, icon + label pop at each
+    mark'
   cards icons (P2): 'cards accept icon: hourglass|pair|counter instead of an animal (64a)'
   sfx (P1, flat.py sfx_bank): see audio.sfx_bank; unknown names map to the fallback until built
   music_sections (P1, mixer): plan audio.sections -> music energy per section with a riser into each; fallback = one bed
+  v4targets (P1, flat.py / flat_kinds.py): 'FACTORY-TARGETS-03 2026-12-15: sprite ''tentacle'' (MAKERS: long tapering arm, sucker row, torn end; used by scale 17b + stage prop
+    49b); scale item label may be any short pill; anatomy part eye_far (35b: eye bottom-left, far glowing trail, dashed ruler with ticks, no number); glow pov (35c: round vignette,
+    blur -> focus on the trail); encounter action strobe (48b: camera POV, white-teal flash every ~0.3 s freezes a new pose, never black between); stage props tentacle(stretch)
+    + tape(unroll), pose measure; ocean zoom_out N (68b: continuous pull from full-frame squid to one glowing dot); split left/right kinds ''squid'' with `what` (34c fish dark
+    vs lit). Until built these fall back (scale/bars/depth/ocean render today).'
+  v5 targets (2026-12-16): 'new flat variants used by make_v5targets.py (each has an ocean fallback): encounter view below + action tear (13a), encounter action chop (17a),
+    rise (58b), turn (54c); anatomy part tentacle_specimen (18a); timeline photo strip (18c); icon kind: doughnut_straw (27c), three_hearts (29a), beak_pile + counter (39b),
+    dna_barcodes (62b0); split left/right variants (28b, 29b, 59c, 63a); glow what=alarm (53c); stage bg harbour (60b); footage shots take start + grade'
 needs_index:
   encounter:
   - 0a
@@ -261,13 +261,15 @@ needs_index:
   split:
   - 57a
   - 67b
-stock: none (animation-first; flat channel)
+stock: 'real clips (licensed Storyblocks, factory/stock/abyssarchive/): 0b=ship/354245595.mp4, 2a=squid/352523489.mp4, 2c=whale/352103949.mp4, 4a=whale/349277094.mp4, 7b=museum/353007571.mp4,
+  10a=ship/9125156.mp4, 14b=museum/358163263.mp4, 24b=squid/353315145.mp4, 34b=jelly/354982546.mp4, 38a=whale/11079908.mp4, 40c=whale/358089513.mp4, 45a=ship/355320891.mp4,
+  46a=rov/359264642.mp4, 47c=deep/355185928.mp4, 53a=jelly/346719430.mp4, 61a=lab/352115568.mp4, 65a=museum/348845925.mp4, 68a=ocean/349196176.mp4'
 beats:
 - i: 0
   text: For hundreds of years, sailors swore that something enormous lived in the deep. Arms as thick as a man. Eyes the size of plates.
   shots:
   - id: 0a
-    dur: 3.6
+    dur: 3.0
     kind: encounter
     scene:
       kind: encounter
@@ -277,7 +279,6 @@ beats:
       action: approach
       depth: 0.3
       glow: false
-      label: THE SAILORS SWORE
       types:
       - encounter
       - approach
@@ -299,8 +300,24 @@ beats:
       types:
       - animal
       - glow
+    atype: encounter_ship
   - id: 0b
-    dur: 3.6
+    dur: 2.6
+    kind: footage
+    src: factory/stock/abyssarchive/ship/354245595.mp4
+    start: 2.6
+    label: none
+    cam: hold (clip moves)
+    sfx: impact
+    do: 'REAL: storm-black sea, lightning over the swell - the sailors'' world (graded teal)'
+    scene:
+      kind: footage
+      types:
+      - footage
+      - real
+    atype: real_clip
+  - id: 0c
+    dur: 2.8
     kind: stage
     scene:
       kind: stage
@@ -327,7 +344,6 @@ beats:
         anim: rise
       motion:
       - rock
-      label: ARMS THICK AS A MAN
       types:
       - stage
       - figures
@@ -346,7 +362,8 @@ beats:
       dir: 1
       types:
       - animal
-  - id: 0c
+    atype: stage_deck
+  - id: 0d
     dur: rest
     kind: anatomy
     scene:
@@ -374,6 +391,7 @@ beats:
       types:
       - animal
       - label
+    atype: anatomy_eye
 - i: 1
   text: Scientists called it a sailor's tale. And yet, the bodies kept washing up.
   shots:
@@ -399,7 +417,6 @@ beats:
         anim: stamp
       motion:
       - lamp
-      label: A SAILOR'S TALE
       types:
       - stage
       - figures
@@ -419,6 +436,7 @@ beats:
       hl: 0
       types:
       - cards
+    atype: stage_indoor
   - id: 1b
     dur: rest
     kind: stage
@@ -445,7 +463,6 @@ beats:
         anim: circle
       motion:
       - wave
-      label: THE BODIES KEPT COMING
       types:
       - stage
       - figures
@@ -467,57 +484,27 @@ beats:
       - animal
       - school
       - diver
+    atype: stage_shore
 - i: 2
   text: Rotting arms on beaches. Huge beaks inside the bellies of whales. Something real was down there, and nobody had ever seen it alive in its home.
   shots:
   - id: 2a
-    dur: 3.6
-    kind: stage
+    dur: 2.8
+    kind: footage
+    src: factory/stock/abyssarchive/squid/352523489.mp4
+    start: 1.2
+    label: none
+    cam: hold (clip moves)
+    sfx: splash
+    do: 'REAL: a dead-looking squid drifting at the surface, limp red arms (rotting arms)'
     scene:
-      kind: stage
-      bg: shore
-      light: day
-      figures:
-      - pose: look
-        x: 0.22
-      props:
-      - name: arm
-        x: 0.55
-        y: 0.68
-        at: 0
-        scale: 2.2
-      - name: boot
-        x: 0.35
-        y: 0.78
-        at: 1.2
-      motion:
-      - drip
-      - wave
-      label: ROTTING ARMS
+      kind: footage
       types:
-      - stage
-      - figures
-      - props
-      - drip
-      - wave
-    cam: push onto the suckers
-    sfx: drip
-    do: close on the beached arm, suckers in a row, a boot steps in beside it for scale
-    fallback:
-      kind: ocean
-      animal: fish
-      school: true
-      diver: true
-      cap: ROTTING ARMS
-      len: 0.2
-      depth: 0.2
-      dir: -1
-      types:
-      - animal
-      - school
-      - diver
+      - footage
+      - real
+    atype: real_clip
   - id: 2b
-    dur: 3.6
+    dur: 3.0
     kind: stage
     scene:
       kind: stage
@@ -540,7 +527,6 @@ beats:
         anim: pile
       motion:
       - rock
-      label: BEAKS INSIDE WHALES
       types:
       - stage
       - figures
@@ -559,13 +545,28 @@ beats:
       dir: 1
       types:
       - animal
+    atype: stage_deck
   - id: 2c
+    dur: 2.6
+    kind: footage
+    src: factory/stock/abyssarchive/whale/352103949.mp4
+    start: 3.0
+    label: none
+    cam: hold (clip moves)
+    sfx: wave
+    do: 'REAL: sperm whale back at the surface - the whales that eat giant squid'
+    scene:
+      kind: footage
+      types:
+      - footage
+      - real
+    atype: real_clip
+  - id: 2d
     dur: rest
     kind: ocean
     scene:
       kind: ocean
       animal: squid
-      cap: NEVER SEEN ALIVE
       len: 0.62
       y: 0.5
       depth: 0.6
@@ -577,9 +578,10 @@ beats:
       - animal
       - glow
       - label
-    cam: pull back as the squid fades into the dark
+    cam: pull back as the red squid glides out into the dark
     sfx: ping
     do: the red squid at depth, eye glowing, drifts back into the dark; name plate
+    atype: ocean
 - i: 3
   text: This is the story of how we finally found it, and why it took so long.
   shots:
@@ -588,7 +590,6 @@ beats:
     kind: pin
     scene:
       kind: pin
-      title: HOW WE *FOUND* IT
       region: &id001
       - -170
       - -58
@@ -621,11 +622,11 @@ beats:
     do: the trail of evidence across the world (five pins, dotted links)
     fallback:
       kind: pin
-      title: HOW WE *FOUND* IT
       region: *id001
       pins: *id002
       types:
       - pins
+    atype: pin
   - id: 3b
     dur: rest
     kind: cam_drop
@@ -636,7 +637,6 @@ beats:
       lure: false
       squid: none
       depth_to: 1000
-      label: WHY IT TOOK SO LONG
       types:
       - rig
       - gauge
@@ -654,16 +654,31 @@ beats:
       types:
       - gauge
       - animal
+    atype: camdrop_line_camera
 - i: 4
   text: To find it, we have to go down. Past the sunlight, past the twilight, into water where almost no light ever reaches.
   shots:
   - id: 4a
-    dur: 3.0
+    dur: 2.8
+    kind: footage
+    src: factory/stock/abyssarchive/whale/349277094.mp4
+    start: 2.0
+    label: none
+    cam: hold (clip moves)
+    sfx: bubbles
+    do: 'REAL: a sperm whale tips its tail and dives - the hunters that go down to the giant squid'
+    scene:
+      kind: footage
+      types:
+      - footage
+      - real
+    atype: real_clip
+  - id: 4b
+    dur: 2.8
     kind: ocean
     scene:
       kind: ocean
       animal: fish
-      cap: PAST THE SUNLIGHT
       len: 0.22
       y: 0.5
       depth: 0.1
@@ -677,24 +692,7 @@ beats:
     cam: pan-l with the fish
     sfx: bubbles
     do: sunlit water, a fish school passes, the diver (YOU) descends
-  - id: 4b
-    dur: 3.0
-    kind: ocean
-    scene:
-      kind: ocean
-      animal: fish
-      cap: THE TWILIGHT ZONE
-      len: 0.2
-      y: 0.5
-      depth: 0.6
-      dir: -1
-      glow: true
-      types:
-      - animal
-      - glow
-    cam: push into the glow
-    sfx: ping
-    do: one lone fish with a glowing eye in dim blue water
+    atype: ocean
   - id: 4c
     dur: rest
     kind: depth
@@ -703,11 +701,7 @@ beats:
       to: 1000
       marks:
       - d: 200
-        t: SUNLIGHT FADES
-      - d: 650
-        t: TWILIGHT ENDS
-      - d: 1000
-        t: ALMOST NO LIGHT
+        t: 1% OF LIGHT LEFT
       animal: squid
       label: GIANT SQUID
       types:
@@ -716,15 +710,15 @@ beats:
     cam: pull as the gauge counts down
     sfx: bubbles
     do: depth gauge counts to 1,000 m, the squid appears at the bottom mark
+    atype: depth
 - i: 5
   text: Norwegian sailors had a name for the monster. They called it the kraken, a beast so big it could be mistaken for an island.
   shots:
   - id: 5a
-    dur: 3.2
+    dur: 3.0
     kind: pin
     scene:
       kind: pin
-      title: NORWEGIAN *SAILORS*
       region: &id003
       - -5
       - 55
@@ -753,11 +747,11 @@ beats:
     do: map of Norway, a small ship sails out along a drawn route
     fallback:
       kind: pin
-      title: NORWEGIAN *SAILORS*
       region: *id003
       pins: *id004
       types:
       - pins
+    atype: pin
   - id: 5b
     dur: 3.0
     kind: stage
@@ -782,7 +776,6 @@ beats:
         at: 0
       motion:
       - rock
-      label: THE KRAKEN
       types:
       - stage
       - figures
@@ -801,6 +794,7 @@ beats:
       dir: 1
       types:
       - animal
+    atype: stage_deck
   - id: 5c
     dur: rest
     kind: encounter
@@ -812,7 +806,6 @@ beats:
       action: island
       depth: 0.15
       glow: false
-      label: MISTAKEN FOR AN ISLAND
       types:
       - encounter
       - island
@@ -833,11 +826,12 @@ beats:
       types:
       - animal
       - glow
+    atype: encounter_ship
 - i: 6
   text: A bishop in Norway even wrote about it in a book of natural history, and warned that it could drag a ship under the waves.
   shots:
   - id: 6a
-    dur: 3.5
+    dur: 3.8
     kind: stage
     scene:
       kind: stage
@@ -863,7 +857,6 @@ beats:
         anim: ink
       motion:
       - ink
-      label: A BISHOP'S WARNING
       types:
       - stage
       - figures
@@ -883,6 +876,7 @@ beats:
       hl: 0
       types:
       - cards
+    atype: stage_page
   - id: 6b
     dur: rest
     kind: encounter
@@ -894,7 +888,6 @@ beats:
       action: drag
       depth: 0.3
       glow: false
-      label: DRAGGED UNDER
       types:
       - encounter
       - drag
@@ -915,64 +908,18 @@ beats:
       types:
       - animal
       - glow
+    atype: encounter_ship
 - i: 7
   text: Most of that was myth. But the myth had a real animal hiding inside it.
   shots:
   - id: 7a
-    dur: 3.2
-    kind: stage
-    scene:
-      kind: stage
-      bg: page
-      light: lamp
-      figures: []
-      props:
-      - name: kraken_engraving
-        x: 0.5
-        y: 0.45
-        at: 0
-      - name: stamp
-        x: 0.5
-        y: 0.45
-        at: 1.0
-        anim: stamp
-        text: MYTH
-      - name: tear
-        x: 0.5
-        y: 0.45
-        at: 2.4
-        anim: tear
-      motion:
-      - ink
-      label: MOSTLY MYTH
-      types:
-      - stage
-      - figures
-      - props
-      - ink
-    cam: pull back from the stamped page
-    sfx: thud
-    do: the engraving gets a red MYTH stamp, then the page tears away
-    fallback:
-      kind: cards
-      title: MOSTLY MYTH
-      cards:
-      - animal: diver
-        label: Mostly
-      - animal: squid
-        label: Myth
-      hl: 0
-      types:
-      - cards
-  - id: 7b
-    dur: rest
+    dur: 3.6
     kind: anatomy
     scene:
       kind: anatomy
       animal: squid
       part: reveal
       inset: false
-      label: A REAL ANIMAL INSIDE
       types:
       - callout
       - reveal
@@ -988,10 +935,25 @@ beats:
       y: 0.5
       depth: 0.6
       dir: -1
-      label: REVEAL
       types:
       - animal
       - label
+    atype: anatomy_body
+  - id: 7b
+    dur: rest
+    kind: footage
+    src: factory/stock/abyssarchive/museum/353007571.mp4
+    start: 1.0
+    label: none
+    cam: hold (clip moves)
+    sfx: riser+ping
+    do: 'REAL: the full-size giant squid model under a museum roof - the real animal'
+    scene:
+      kind: footage
+      types:
+      - footage
+      - real
+    atype: real_clip
 - i: 8
   text: A Danish zoologist named Japetus Steenstrup studied the old reports and a huge beak that had washed ashore.
   shots:
@@ -1038,6 +1000,7 @@ beats:
       hl: 0
       types:
       - cards
+    atype: stage_indoor
   - id: 8b
     dur: rest
     kind: anatomy
@@ -1066,6 +1029,7 @@ beats:
       types:
       - animal
       - label
+    atype: anatomy_body
 - i: 9
   text: He gave the animal a scientific name, Architeuthis. It means chief squid.
   shots:
@@ -1111,6 +1075,7 @@ beats:
       hl: 0
       types:
       - cards
+    atype: stage_page
   - id: 9b
     dur: rest
     kind: encounter
@@ -1144,41 +1109,26 @@ beats:
       - animal
       - glow
       - school
+    atype: encounter_swim
 - i: 10
   text: Then came a close encounter the world could not ignore.
   shots:
   - id: 10a
     dur: rest
-    kind: encounter
+    kind: footage
+    src: factory/stock/abyssarchive/ship/9125156.mp4
+    start: 3.0
+    label: none
+    cam: hold (clip moves)
+    sfx: wave
+    do: 'REAL: an old tall ship drifting on open sea - the age of the Alecton'
+    grade: channel teal grade (same LUT as the pilot clips)
     scene:
-      kind: encounter
-      actors:
-      - squid
-      - ship
-      action: surface
-      depth: 0.1
-      glow: false
-      label: A CLOSE ENCOUNTER
+      kind: footage
       types:
-      - encounter
-      - surface
-      - ship
-      - day
-    cam: pan-l from the ship to the squid
-    sfx: riser
-    do: 'daylight surface: a squid floats ahead of a steam warship'
-    fallback:
-      kind: ocean
-      animal: squid
-      cap: A CLOSE ENCOUNTER
-      len: 0.62
-      y: 0.5
-      depth: 0.1
-      dir: 1
-      glow: true
-      types:
-      - animal
-      - glow
+      - footage
+      - real
+    atype: real_clip
 - i: 11
   text: Off the Canary Islands, a French warship named the Alecton found a giant squid floating at the surface.
   shots:
@@ -1222,6 +1172,7 @@ beats:
       pins: *id006
       types:
       - pins
+    atype: pin
   - id: 11b
     dur: rest
     kind: encounter
@@ -1254,6 +1205,7 @@ beats:
       types:
       - animal
       - glow
+    atype: encounter_ship
 - i: 12
   text: The crew shot at it, threw harpoons, and tried to haul it aboard with a rope.
   shots:
@@ -1304,6 +1256,7 @@ beats:
       dir: 1
       types:
       - animal
+    atype: stage_deck
   - id: 12b
     dur: rest
     kind: encounter
@@ -1336,6 +1289,7 @@ beats:
       types:
       - animal
       - glow
+    atype: encounter_ship
 - i: 13
   text: But the body tore apart under its own weight. All they brought home was a piece of the tail.
   shots:
@@ -1346,18 +1300,19 @@ beats:
       kind: encounter
       actors:
       - squid
-      - ship
+      view: below
       action: tear
-      depth: 0.15
-      glow: false
-      label: IT TORE APART
+      surface: hull_silhouette
+      depth: 0.35
       types:
       - encounter
       - tear
-      - rope
+      - sink
+      - silhouette
     cam: pull as the body falls
     sfx: tear+splash
-    do: the lifted body tears under its own weight, pieces sink, only the tail fin stays on the rope
+    do: 'from under the water: the hull is a dark shape on the bright surface, the rope noose bites the soft body, it tears, pieces sink past camera, only the tail fin rises
+      in the noose'
     fallback:
       kind: ocean
       animal: squid
@@ -1370,6 +1325,7 @@ beats:
       types:
       - animal
       - glow
+    atype: encounter_below
   - id: 13b
     dur: rest
     kind: stage
@@ -1413,6 +1369,7 @@ beats:
       dir: -1
       types:
       - animal
+    atype: stage_deck
 - i: 14
   text: Their report reached the French Academy of Sciences, and soon a famous writer put the creature into a novel.
   shots:
@@ -1464,52 +1421,23 @@ beats:
       hl: 0
       types:
       - cards
+    atype: stage_indoor
   - id: 14b
     dur: rest
-    kind: stage
+    kind: footage
+    src: factory/stock/abyssarchive/museum/358163263.mp4
+    start: 1.0
+    label: none
+    cam: hold (clip moves)
+    sfx: whoosh
+    do: 'REAL: old book pages flip - the novel the creature went into'
+    grade: channel teal grade (same LUT as the pilot clips)
     scene:
-      kind: stage
-      bg: page
-      light: lamp
-      figures:
-      - pose: write
-        x: 0.3
-      props:
-      - name: lamp
-        x: 0.2
-        y: 0.3
-        at: 0
-      - name: book
-        x: 0.62
-        y: 0.5
-        at: 0
-      - name: squid_sketch
-        x: 0.62
-        y: 0.5
-        at: 0.5
-        anim: ink
-      motion:
-      - ink
-      label: A FAMOUS WRITER
+      kind: footage
       types:
-      - stage
-      - figures
-      - props
-      - ink
-    cam: pan-r to the page
-    sfx: scratch
-    do: a writer at a lamp-lit desk; the quill adds tentacles to a squid sketch
-    fallback:
-      kind: cards
-      title: A FAMOUS WRITER
-      cards:
-      - animal: diver
-        label: Famous
-      - animal: squid
-        label: Writer
-      hl: 0
-      types:
-      - cards
+      - footage
+      - real
+    atype: real_clip
 - i: 15
   text: In Jules Verne's Twenty Thousand Leagues Under the Sea, a giant squid attacks Captain Nemo's submarine.
   shots:
@@ -1559,6 +1487,7 @@ beats:
       hl: 0
       types:
       - cards
+    atype: stage_page
   - id: 15b
     dur: rest
     kind: encounter
@@ -1591,6 +1520,7 @@ beats:
       types:
       - animal
       - glow
+    atype: encounter_ship
 - i: 16
   text: Then in Newfoundland, two fishermen and a boy in a small boat were attacked by a giant squid.
   shots:
@@ -1626,6 +1556,7 @@ beats:
       pins: *id008
       types:
       - pins
+    atype: pin
   - id: 16b
     dur: rest
     kind: stage
@@ -1672,6 +1603,7 @@ beats:
       dir: -1
       types:
       - animal
+    atype: stage_deck
 - i: 17
   text: The boy grabbed a hatchet and chopped off a piece of tentacle nearly six metres long. The squid let go and vanished.
   shots:
@@ -1679,40 +1611,20 @@ beats:
     dur: 3.0
     kind: stage
     scene:
-      kind: stage
-      bg: boat
-      light: day
-      figures:
-      - pose: chop
-        x: 0.55
-      - pose: row
-        x: 0.35
-      props:
-      - name: arm
-        x: 0.8
-        y: 0.5
-        at: 0
-      - name: hatchet
-        x: 0.6
-        y: 0.4
-        at: 0.2
-        anim: swing
-      - name: spray
-        x: 0.8
-        y: 0.5
-        at: 0.9
-        anim: burst
-      motion:
-      - rock
-      label: THE HATCHET
+      kind: encounter
+      actors:
+      - squid
+      - boat
+      action: chop
+      depth: 0.2
       types:
-      - stage
-      - figures
-      - props
-      - rock
+      - encounter
+      - chop
+      - spray
+      - boat
     cam: push onto the swing
     sfx: chop
-    do: the boy swings a hatchet at the arm on the gunwale, spray
+    do: 'water level, wide: the boy in the rowboat swings the hatchet, the arm on the gunwale is cut, spray and the squid recoils'
     fallback:
       kind: ocean
       animal: ship
@@ -1723,22 +1635,28 @@ beats:
       dir: 1
       types:
       - animal
+    atype: encounter_ship
   - id: 17b
     dur: 2.8
-    kind: big
+    kind: scale
     scene:
-      kind: big
-      big: 6
-      prefix: '~'
-      suffix: ' M'
-      caption: OF *TENTACLE* CUT OFF
-      animal: squid
-      depth: 0.5
+      kind: scale
+      items:
+      - animal: tentacle
+        m: 6
+        label: THE CUT PIECE
+        hl: true
+      - animal: diver
+        m: 1.5
+        label: A BOY
       types:
+      - scale
+      - ruler
       - counter
-    cam: pull back from the number
-    sfx: impact
-    do: big ~6 M counts up, faint squid behind
+    cam: pull as the ruler draws
+    sfx: chop+whoosh
+    do: the cut tentacle piece (sucker row, torn end) slides in flat; a boy-sized figure below it; rulers draw and count up - the piece is four boys long. No title.
+    atype: scale
   - id: 17c
     dur: rest
     kind: encounter
@@ -1770,47 +1688,38 @@ beats:
       types:
       - animal
       - glow
+    atype: encounter_ship
 - i: 18
-  text: A local minister, Moses Harvey, kept that tentacle, and soon he photographed a whole giant squid draped over his bathtub. It was one of the first photos ever
-    taken of one.
+  text: A local minister, Moses Harvey, kept that tentacle, and soon he photographed a whole giant squid draped over his bathtub. It was one of the first photos ever taken
+    of one.
   shots:
   - id: 18a
     dur: 3.6
-    kind: stage
+    kind: anatomy
     scene:
-      kind: stage
-      bg: parlour
-      light: lamp
-      figures:
-      - pose: hold
-        x: 0.4
-      props:
-      - name: tentacle_coil
-        x: 0.55
-        y: 0.55
-        at: 0
-      motion:
-      - lamp
-      label: MOSES HARVEY
+      kind: anatomy
+      animal: squid
+      part: tentacle_specimen
+      inset: false
       types:
-      - stage
-      - figures
-      - props
-      - lamp
-    cam: push onto the coil
-    sfx: thud
-    do: Moses Harvey holds up the coiled tentacle piece in a parlour
+      - specimen
+      - suckers
+      - lamp_glint
+      - tag
+    cam: push along the coiled tentacle
+    sfx: ping
+    do: 'close-up: the 5.8 m tentacle coiled in a brine tub, sucker rows glint under a lamp, a paper tag swings on string'
     fallback:
-      kind: cards
-      title: MOSES HARVEY
-      cards:
-      - animal: diver
-        label: Moses
-      - animal: squid
-        label: Harvey
-      hl: 0
+      kind: ocean
+      animal: squid
+      cap: THE TENTACLE
+      len: 0.62
+      y: 0.5
+      depth: 0.7
+      dir: 1
       types:
-      - cards
+      - animal
+    atype: anatomy_body
   - id: 18b
     dur: 3.8
     kind: stage
@@ -1861,48 +1770,38 @@ beats:
       hl: 0
       types:
       - cards
+    atype: stage_indoor
   - id: 18c
     dur: rest
-    kind: stage
+    kind: timeline
     scene:
-      kind: stage
-      bg: photo
-      light: sepia
-      figures: []
-      props:
-      - name: photo_frame
-        x: 0.5
-        y: 0.5
-        at: 0
-        anim: develop
-      - name: squid_draped
-        x: 0.5
-        y: 0.5
-        at: 0
-      motion:
-      - develop
-      label: ONE OF THE FIRST PHOTOS
+      kind: timeline
+      items:
+      - year: 1873
+        icon: camera
+      - year: 1874
+        icon: photo_squid
+      hl: 1
       types:
-      - stage
-      - figures
-      - props
+      - timeline
+      - photo
+      - flash
       - develop
-    cam: pull as the photo develops
-    sfx: ping
-    do: the same scene develops inside a sepia photo frame
+      style: film
+    cam: pull back along the strip
+    sfx: flash+ping
+    do: a film strip scrolls; the bathtub photo frame develops from white to sepia and pins as one of the first photos of a whole giant squid
     fallback:
-      kind: cards
-      title: ONE OF THE FIRST PHOTOS
-      cards:
-      - animal: diver
-        label: One
-      - animal: squid
-        label: The
-      - animal: ship
-        label: First
-      hl: 0
+      kind: ocean
+      animal: squid
+      cap: FIRST PHOTOS
+      len: 0.62
+      y: 0.5
+      depth: 0.7
+      dir: 1
       types:
-      - cards
+      - animal
+    atype: timeline
 - i: 19
   text: So what is this animal, really? Let's measure it properly, without the sailors' exaggeration.
   shots:
@@ -1936,6 +1835,7 @@ beats:
       types:
       - animal
       - glow
+    atype: encounter_swim
   - id: 19b
     dur: rest
     kind: anatomy
@@ -1964,6 +1864,7 @@ beats:
       types:
       - animal
       - label
+    atype: anatomy_body
 - i: 20
   text: The longest reliably measured giant squid reach about twelve to thirteen metres, from the tip of the body to the end of the two long feeding tentacles.
   shots:
@@ -1987,6 +1888,7 @@ beats:
     cam: pull as the rows build
     sfx: whoosh
     do: 'scale rows: squid 13 m and a diver 1.8 m, rulers draw'
+    atype: scale
   - id: 20b
     dur: rest
     kind: anatomy
@@ -2016,6 +1918,7 @@ beats:
       types:
       - animal
       - label
+    atype: anatomy_body
 - i: 21
   text: That is as long as a city bus. But most of that length is the two thin tentacles, which can stretch like elastic.
   shots:
@@ -2039,6 +1942,7 @@ beats:
     cam: pan-l across the rows
     sfx: whoosh
     do: squid 13 m over a city bus 12 m
+    atype: scale
   - id: 21b
     dur: 3.0
     kind: anatomy
@@ -2067,6 +1971,7 @@ beats:
       types:
       - animal
       - label
+    atype: anatomy_body
   - id: 21c
     dur: rest
     kind: ocean
@@ -2085,6 +1990,7 @@ beats:
     cam: pull wide
     sfx: ping
     do: wide squid, name plate on the tentacles
+    atype: ocean
 - i: 22
   text: The body itself, the mantle, is about two metres long. Females grow much bigger than males.
   shots:
@@ -2116,6 +2022,7 @@ beats:
       types:
       - animal
       - label
+    atype: anatomy_body
   - id: 22b
     dur: rest
     kind: encounter
@@ -2147,6 +2054,7 @@ beats:
       types:
       - animal
       - glow
+    atype: encounter_swim
 - i: 23
   text: The heaviest females weigh around two hundred and seventy-five kilos, more than three grown men.
   shots:
@@ -2170,6 +2078,7 @@ beats:
     cam: pull as the bars grow
     sfx: whoosh+impact
     do: 'bars: female squid 275 kg vs one man 80 kg'
+    atype: bars
   - id: 23b
     dur: rest
     kind: stage
@@ -2177,13 +2086,7 @@ beats:
       kind: stage
       bg: lab
       light: lamp
-      figures:
-      - pose: stand
-        x: 0.62
-      - pose: stand
-        x: 0.7
-      - pose: stand
-        x: 0.78
+      figures: []
       props:
       - name: balance
         x: 0.5
@@ -2218,11 +2121,12 @@ beats:
       hl: 0
       types:
       - cards
+    atype: stage_indoor
 - i: 24
   text: It has eight arms covered in suckers, and two tentacles with wide clubs at the end.
   shots:
   - id: 24a
-    dur: 3.0
+    dur: 2.7
     kind: anatomy
     scene:
       kind: anatomy
@@ -2249,34 +2153,23 @@ beats:
       types:
       - animal
       - label
+    atype: anatomy_body
   - id: 24b
     dur: rest
-    kind: anatomy
+    kind: footage
+    src: factory/stock/abyssarchive/squid/353315145.mp4
+    start: 1.0
+    label: none
+    cam: hold (clip moves)
+    sfx: bubbles
+    do: 'REAL: a living squid faces camera, arms and tentacles hanging below - the same 8 + 2 body plan'
+    grade: channel teal grade (same LUT as the pilot clips)
     scene:
-      kind: anatomy
-      animal: squid
-      part: club
-      inset: true
-      label: THE CLUBS
+      kind: footage
       types:
-      - callout
-      - club
-      - inset
-    cam: pan-l to the club
-    sfx: thud
-    do: inset zoom on a wide tentacle club with suckers
-    fallback:
-      kind: ocean
-      animal: squid
-      cap: THE CLUBS
-      len: 0.66
-      y: 0.5
-      depth: 0.6
-      dir: 1
-      label: CLUB
-      types:
-      - animal
-      - label
+      - footage
+      - real
+    atype: real_clip
 - i: 25
   text: And every sucker is ringed with tiny sharp teeth, so whatever it grabs cannot slip away.
   shots:
@@ -2309,6 +2202,7 @@ beats:
       types:
       - animal
       - label
+    atype: anatomy_body
   - id: 25b
     dur: rest
     kind: encounter
@@ -2341,6 +2235,7 @@ beats:
       - animal
       - glow
       - school
+    atype: encounter_fight
 - i: 26
   text: In the middle of the arms sits a hard beak, shaped like a parrot's, strong enough to slice through fish.
   shots:
@@ -2373,6 +2268,7 @@ beats:
       types:
       - animal
       - label
+    atype: anatomy_body
   - id: 26b
     dur: rest
     kind: encounter
@@ -2406,6 +2302,7 @@ beats:
       - animal
       - glow
       - school
+    atype: encounter_fight
 - i: 27
   text: And here is the strange part. Its brain is shaped like a ring, and its throat runs right through the middle of it.
   shots:
@@ -2439,6 +2336,7 @@ beats:
       types:
       - animal
       - glow
+    atype: encounter_swim
   - id: 27b
     dur: 3.0
     kind: anatomy
@@ -2467,34 +2365,32 @@ beats:
       types:
       - animal
       - label
+    atype: anatomy_body
   - id: 27c
     dur: rest
-    kind: anatomy
+    kind: icon
     scene:
-      kind: anatomy
-      animal: squid
-      part: throat
-      inset: false
-      label: THROAT THROUGH THE BRAIN
+      kind: icon
+      icon: doughnut_straw
       types:
-      - callout
-      - throat
-      - flow
-    cam: pan-l along the tube
-    sfx: bubbles
-    do: the throat tube runs red through the ring; a swallowed bite travels along it
+      - icon
+      - analogy
+      - draw
+      - pop
+    cam: pan-l across the plate
+    sfx: pop+ping
+    do: 'analogy: a doughnut (the brain) on a plate, a straw (the throat) threads through its hole, a bite slides down the straw'
     fallback:
       kind: ocean
       animal: squid
-      cap: THROAT THROUGH THE BRAIN
-      len: 0.66
+      cap: LIKE A DOUGHNUT
+      len: 0.62
       y: 0.5
-      depth: 0.6
-      dir: -1
-      label: THROAT
+      depth: 0.7
+      dir: 1
       types:
       - animal
-      - label
+    atype: icon
 - i: 28
   text: So the beak and a rough, toothed tongue must cut every meal into small pieces. Swallow something too big, and it could hurt its own brain.
   shots:
@@ -2531,35 +2427,38 @@ beats:
       - animal
       - glow
       - school
+    atype: encounter_fight
   - id: 28b
     dur: 3.2
-    kind: anatomy
+    kind: split
     scene:
-      kind: anatomy
-      animal: squid
-      part: pieces
-      inset: false
-      label: SMALL PIECES ONLY
+      kind: split
+      left:
+        kind: squid
+        what: small bites slide through the ring, green tick
+      right:
+        kind: squid
+        what: one big lump jams in the ring, ring flashes red
       types:
-      - callout
-      - pieces
-      - flow
+      - split
+      - compare
       - ticks
-    cam: pull back
-    sfx: ping
-    do: small pieces pass through the ring one by one, each gets a green tick
+      - alarm
+      mode: ring_jam
+    cam: pull back from the ticks to the jam
+    sfx: ping+thud
+    do: 'split: left small pieces slip through the brain ring with green ticks; right a big lump stretches the ring red'
     fallback:
       kind: ocean
       animal: squid
-      cap: SMALL PIECES ONLY
-      len: 0.66
+      cap: SMALL VS BIG
+      len: 0.62
       y: 0.5
-      depth: 0.6
-      dir: -1
-      label: PIECES
+      depth: 0.7
+      dir: 1
       types:
       - animal
-      - label
+    atype: split
   - id: 28c
     dur: rest
     kind: anatomy
@@ -2588,66 +2487,66 @@ beats:
       types:
       - animal
       - label
+    atype: anatomy_body
 - i: 29
   text: It has three hearts and blue blood, because its blood carries oxygen with copper instead of iron.
   shots:
   - id: 29a
     dur: 3.2
-    kind: anatomy
+    kind: icon
     scene:
-      kind: anatomy
-      animal: squid
-      part: hearts
-      inset: false
-      label: THREE HEARTS
+      kind: icon
+      icon: three_hearts
       types:
-      - callout
-      - hearts
+      - icon
       - pulse
-      - xray
-    cam: push into the body
-    sfx: thud+thud+thud
-    do: x-ray squid, three hearts pulse in turn, blue vessels fill
+      - count
+      - flow
+    cam: pull back as the hearts beat
+    sfx: thud
+    do: three heart icons beat one after another (1-2-3 counter pips), blue pulses run out along vessel lines; beside them a single human heart beats once
     fallback:
       kind: ocean
       animal: squid
       cap: THREE HEARTS
-      len: 0.66
+      len: 0.62
       y: 0.5
-      depth: 0.6
-      dir: -1
-      label: HEARTS
+      depth: 0.7
+      dir: 1
       types:
       - animal
-      - label
+    atype: icon
   - id: 29b
     dur: rest
-    kind: anatomy
+    kind: split
     scene:
-      kind: anatomy
-      animal: squid
-      part: blood
-      inset: false
-      label: COPPER, NOT IRON
+      kind: split
+      left:
+        kind: drop
+        what: a red drop with an iron atom orbit
+      right:
+        kind: drop
+        what: a blue drop with a copper atom orbit
       types:
-      - callout
-      - blood
       - split
-    cam: pull back
-    sfx: ping
-    do: 'a blood drop splits: iron red vs copper blue; the drop turns blue'
+      - compare
+      - drop
+      - atom
+      mode: blood
+    cam: push into the blue drop
+    sfx: bubbles+ping
+    do: 'split: red iron blood drop vs blue copper blood drop; the squid''s drop turns blue'
     fallback:
       kind: ocean
       animal: squid
-      cap: COPPER, NOT IRON
-      len: 0.66
+      cap: Fe / Cu
+      len: 0.62
       y: 0.5
-      depth: 0.6
+      depth: 0.7
       dir: 1
-      label: BLOOD
       types:
       - animal
-      - label
+    atype: split
 - i: 30
   text: Its flesh is full of ammonium, which is lighter than seawater. That lets it hang in the deep without swimming, but it makes the meat taste bitter.
   shots:
@@ -2680,6 +2579,7 @@ beats:
       types:
       - animal
       - label
+    atype: anatomy_body
   - id: 30b
     dur: 3.3
     kind: ocean
@@ -2698,6 +2598,7 @@ beats:
     cam: push slowly
     sfx: ping
     do: the squid hangs motionless while a fish school drifts past
+    atype: ocean
   - id: 30c
     dur: rest
     kind: stage
@@ -2740,6 +2641,7 @@ beats:
       hl: 0
       types:
       - cards
+    atype: stage_indoor
 - i: 31
   text: Then there are the eyes. The giant squid and its cousin, the colossal squid, have the largest eyes in the animal kingdom.
   shots:
@@ -2773,6 +2675,7 @@ beats:
       types:
       - animal
       - glow
+    atype: encounter_swim
   - id: 31b
     dur: 3.0
     kind: cards
@@ -2792,6 +2695,7 @@ beats:
     cam: pan-r across the cards
     sfx: whoosh
     do: 'three cards build: giant squid, colossal squid (cousin), blue whale'
+    atype: cards
   - id: 31c
     dur: rest
     kind: anatomy
@@ -2820,25 +2724,30 @@ beats:
       types:
       - animal
       - label
+    atype: anatomy_eye
 - i: 32
   text: About twenty-seven centimetres across. As big as a dinner plate, in an animal that lives where it is almost totally dark.
   shots:
   - id: 32a
     dur: 3.0
-    kind: big
+    kind: bars
     scene:
-      kind: big
-      big: 27
-      prefix: '~'
-      suffix: ' CM'
-      caption: 'ACROSS: ONE *EYE*'
-      animal: squid
-      depth: 0.75
+      kind: bars
+      unit: CM
+      items:
+      - label: Giant squid eye
+        value: 27
+      - label: Your eye
+        value: 2.4
+      hl:
+      - 0
       types:
+      - bars
       - counter
-    cam: push on the number
-    sfx: impact
-    do: big ~27 CM counts up
+    cam: push as the bars grow
+    sfx: whoosh+impact
+    do: 'two bars grow: the squid''s eye 27 cm towers over your own eye 2.4 cm (human eyeball ~24 mm). No title.'
+    atype: bars
   - id: 32b
     dur: 2.8
     kind: anatomy
@@ -2868,6 +2777,7 @@ beats:
       types:
       - animal
       - label
+    atype: anatomy_eye
   - id: 32c
     dur: rest
     kind: ocean
@@ -2886,6 +2796,7 @@ beats:
     cam: pull into the dark
     sfx: ping
     do: the squid at the dark limit, only the eye glow bright (depth capped at .85 so the frame is never black)
+    atype: ocean
 - i: 33
   text: Why would you need eyes that big in the dark? For a long time, nobody knew.
   shots:
@@ -2941,6 +2852,7 @@ beats:
       hl: 0
       types:
       - cards
+    atype: stage_indoor
   - id: 33b
     dur: rest
     kind: anatomy
@@ -2969,6 +2881,7 @@ beats:
       types:
       - animal
       - label
+    atype: anatomy_eye
 - i: 34
   text: Then a team of scientists worked it out. The deep is not perfectly black. Tiny animals flash with light when something big pushes past them.
   shots:
@@ -3018,48 +2931,42 @@ beats:
       hl: 0
       types:
       - cards
+    atype: stage_indoor
   - id: 34b
-    dur: 3.6
-    kind: glow
-    scene:
-      kind: glow
-      trail: false
-      flashes: 80
-      label: NOT PERFECTLY BLACK
-      types:
-      - flashes
-    cam: push into the dark
+    dur: rest
+    kind: footage
+    src: factory/stock/abyssarchive/jelly/354982546.mp4
+    start: 6.0
+    label: none
+    cam: hold (clip moves)
     sfx: ping
-    do: dark water, tiny plankton flashes pop
-    fallback:
-      kind: ocean
-      animal: fish
-      cap: NOT PERFECTLY BLACK
-      len: 0.2
-      y: 0.5
-      depth: 0.8
-      dir: 1
-      glow: true
-      school: true
+    do: 'REAL: a small comb jelly glimmers with light in black water'
+    grade: channel teal grade (same LUT as the pilot clips)
+    scene:
+      kind: footage
       types:
-      - animal
-      - glow
-      - school
+      - footage
+      - real
+    atype: real_clip
   - id: 34c
     dur: rest
-    kind: glow
+    kind: split
     scene:
-      kind: glow
-      actor: fish
-      trail: false
-      flashes: 90
-      label: TINY ANIMALS FLASH
+      kind: split
+      left:
+        kind: squid
+        what: a fish glides through dark water, invisible
+      right:
+        kind: squid
+        what: the same fish, outlined by the plankton flashes it sets off
       types:
+      - split
+      - compare
       - flashes
-      - actor
-    cam: pull wide
-    sfx: bubbles
-    do: a fish pushes through and the plankton flashes around it
+      mode: flash_fish
+    cam: pan-r from the dark half to the lit half
+    sfx: bubbles+ping
+    do: 'split: left a fish moving through black-teal water you can barely see; right the same fish lit up by the plankton it disturbs - movement gives it away. No label.'
     fallback:
       kind: ocean
       animal: fish
@@ -3072,6 +2979,7 @@ beats:
       types:
       - animal
       - glow
+    atype: split
 - i: 35
   text: A diving sperm whale leaves a faint glowing trail behind it. Huge eyes can spot that glow from more than a hundred metres away.
   shots:
@@ -3083,12 +2991,11 @@ beats:
       actor: sperm_whale
       trail: true
       flashes: 60
-      label: A GLOWING TRAIL
       types:
       - flashes
       - trail
       - actor
-    cam: pan-l with the dive
+    cam: drift down with the diving whale
     sfx: whoosh
     do: a sperm whale dives diagonally leaving a glowing wake
     fallback:
@@ -3103,25 +3010,24 @@ beats:
       types:
       - animal
       - glow
+    atype: glow
   - id: 35b
     dur: 3.0
-    kind: glow
+    kind: anatomy
     scene:
-      kind: glow
-      actor: sperm_whale
-      trail: true
-      flashes: 60
-      ruler: '>100 M'
-      label: SEEN FROM 100 M
+      kind: anatomy
+      animal: squid
+      part: eye_far
+      inset: false
       types:
-      - flashes
-      - trail
-      - actor
+      - callout
+      - eye_far
       - ruler
-      - eye
-    cam: push from the eye to the trail
-    sfx: ping
-    do: a dashed ruler from a glowing squid eye (bottom left) to the trail
+      - counter
+    cam: pull from the eye to the far trail
+    sfx: sonar+ping
+    do: the squid's eye bottom-left; far top-right a thin glowing whale trail; a dashed ruler draws from eye to trail while tick marks count past (no number text); the pupil
+      narrows on the trail
     fallback:
       kind: ocean
       animal: sperm_whale
@@ -3134,22 +3040,25 @@ beats:
       types:
       - animal
       - glow
+    atype: anatomy_eye
   - id: 35c
     dur: rest
-    kind: big
+    kind: glow
     scene:
-      kind: big
-      big: 120
-      prefix: '>'
-      suffix: ' M'
-      caption: THE EYE SPOTS THE *GLOW*
-      animal: squid
-      depth: 0.8
+      kind: glow
+      actor: sperm_whale
+      trail: true
+      pov: true
+      flashes: 40
       types:
-      - counter
-    cam: pull back
-    sfx: impact
-    do: big >120 M counts up (Nilsson 2012)
+      - glow
+      - pov
+      - focus
+      - vignette
+    cam: push slowly (eye focusing)
+    sfx: hum+riser
+    do: 'the squid''s view: round soft vignette, everything blurred dark; far away the whale''s glowing trail sharpens into focus as the eye adjusts - the early warning'
+    atype: glow
 - i: 36
   text: So these eyes are not mainly for hunting. They are an early warning system, built to see the one animal that hunts them.
   shots:
@@ -3166,7 +3075,7 @@ beats:
       - callout
       - eye_radar
       - sweep
-    cam: push into the eye
+    cam: slow drift as the sonar arc sweeps
     sfx: sonar
     do: a sweeping sonar arc radiates from the eye
     fallback:
@@ -3181,6 +3090,7 @@ beats:
       types:
       - animal
       - label
+    atype: anatomy_eye
   - id: 36b
     dur: 3.0
     kind: encounter
@@ -3211,6 +3121,7 @@ beats:
       types:
       - animal
       - glow
+    atype: encounter_swim
   - id: 36c
     dur: rest
     kind: ocean
@@ -3230,6 +3141,7 @@ beats:
     cam: pull wide
     sfx: thud
     do: the sperm whale reveal with name plate
+    atype: ocean
 - i: 37
   text: That hunter is the sperm whale, the largest predator with teeth on the planet.
   shots:
@@ -3253,6 +3165,7 @@ beats:
     cam: push as the rows build
     sfx: whoosh
     do: 'scale: sperm whale 16 m over a diver'
+    atype: scale
   - id: 37b
     dur: rest
     kind: anatomy
@@ -3282,30 +3195,26 @@ beats:
       types:
       - animal
       - label
+    atype: anatomy_body
 - i: 38
   text: It dives a thousand metres or more, holds its breath for up to an hour, and hunts in total darkness using sound.
   shots:
   - id: 38a
-    dur: 3.6
-    kind: depth
+    dur: rest
+    kind: footage
+    src: factory/stock/abyssarchive/whale/11079908.mp4
+    start: 2.5
+    label: none
+    cam: hold (clip moves)
+    sfx: splash+bubbles
+    do: 'REAL: a sperm whale arches, lifts its tail and dives from the surface'
+    grade: channel teal grade (same LUT as the pilot clips)
     scene:
-      kind: depth
-      to: 2000
-      marks:
-      - d: 200
-        t: SUNLIGHT FADES
-      - d: 1000
-        t: GIANT SQUID ZONE
-      - d: 2000
-        t: SPERM WHALE DIVES
-      animal: sperm_whale
-      label: ONE BREATH, ONE HOUR
+      kind: footage
       types:
-      - gauge
-      - animal
-    cam: pull as the gauge runs
-    sfx: bubbles
-    do: depth gauge to 2,000 m, the whale at the bottom mark
+      - footage
+      - real
+    atype: real_clip
   - id: 38b
     dur: rest
     kind: encounter
@@ -3335,11 +3244,12 @@ beats:
       dir: 1
       types:
       - animal
+    atype: encounter_swim
 - i: 39
   text: Whalers who cut open sperm whales found squid beaks in their stomachs, sometimes thousands of them, mostly from smaller squid, but some from giants.
   shots:
   - id: 39a
-    dur: 3.4
+    dur: 2.6
     kind: stage
     scene:
       kind: stage
@@ -3384,35 +3294,66 @@ beats:
       dir: -1
       types:
       - animal
+    atype: stage_deck
   - id: 39b
-    dur: rest
-    kind: anatomy
+    dur: 2.7
+    kind: icon
     scene:
-      kind: anatomy
-      animal: squid
-      part: beak_sizes
-      inset: false
-      label: SOME FROM GIANTS
+      kind: icon
+      icon: beak_pile
+      counter:
+      - 0
+      - 1000
       types:
-      - callout
-      - beak_sizes
-      - row
+      - icon
+      - pile
       - counter
-    cam: pull back along the row
-    sfx: impact+thud
-    do: a row of small beaks builds while a counter ticks past 1,000 BEAKS, then one huge beak slides in at the end
+      - pour
+    cam: push into the growing heap
+    sfx: impact+ping
+    do: beak icons pour out of a whale-stomach outline into a heap while a small counter runs into the thousands
     fallback:
       kind: ocean
       animal: squid
-      cap: SOME FROM GIANTS
-      len: 0.66
+      cap: BEAKS
+      len: 0.62
       y: 0.5
-      depth: 0.6
+      depth: 0.7
       dir: 1
-      label: BEAK SIZES
       types:
       - animal
-      - label
+    atype: icon
+  - id: 39c
+    dur: rest
+    kind: bars
+    scene:
+      kind: bars
+      title: BEAKS FOUND
+      items:
+      - label: Small squid
+        value: 95
+      - label: Giant squid
+        value: 5
+      hl:
+      - 1
+      types:
+      - bars
+      - compare
+      - slide
+    cam: pull back as the bars grow
+    sfx: whoosh+thud
+    do: 'bars: a tall stack of small-squid beaks, a short stack of giant beaks (share is illustrative, no number spoken); one huge beak slides in on top of the short stack'
+    fallback:
+      kind: ocean
+      animal: squid
+      cap: MOSTLY SMALL
+      len: 0.62
+      y: 0.5
+      depth: 0.7
+      dir: 1
+      types:
+      - animal
+    atype: bars
 - i: 40
   text: Beaks are too hard to digest, so they pile up. That is how we know these whales eat the giants.
   shots:
@@ -3445,6 +3386,7 @@ beats:
       types:
       - animal
       - label
+    atype: anatomy_body
   - id: 40b
     dur: 2.6
     kind: stage
@@ -3471,7 +3413,7 @@ beats:
       - name: magnifier
         x: 0.5
         y: 0.5
-        at: 0.8
+        at: 0.25
       motion:
       - lamp
       label: PROOF IN THE PILE
@@ -3496,34 +3438,23 @@ beats:
       hl: 0
       types:
       - cards
+    atype: stage_indoor
   - id: 40c
     dur: rest
-    kind: encounter
+    kind: footage
+    src: factory/stock/abyssarchive/whale/358089513.mp4
+    start: 5.0
+    label: none
+    cam: hold (clip moves)
+    sfx: wave
+    do: 'REAL: a pod of sperm whales swims in deep blue water seen from above'
+    grade: channel teal grade (same LUT as the pilot clips)
     scene:
-      kind: encounter
-      actors:
-      - whale
-      - squid
-      action: chase
-      depth: 0.75
-      glow: false
-      label: WHALES EAT GIANTS
+      kind: footage
       types:
-      - encounter
-      - chase
-    cam: pull wide
-    sfx: whoosh
-    do: the whale chases the squid into the dark
-    fallback:
-      kind: ocean
-      animal: sperm_whale
-      cap: WHALES EAT GIANTS
-      len: 0.62
-      y: 0.5
-      depth: 0.75
-      dir: 1
-      types:
-      - animal
+      - footage
+      - real
+    atype: real_clip
 - i: 41
   text: And the whales carry the scars. Round marks on their heads, left by toothed suckers fighting back.
   shots:
@@ -3556,6 +3487,7 @@ beats:
       types:
       - animal
       - label
+    atype: anatomy_body
   - id: 41b
     dur: rest
     kind: encounter
@@ -3585,6 +3517,7 @@ beats:
       dir: 1
       types:
       - animal
+    atype: encounter_fight
 - i: 42
   text: A big male sperm whale is around sixteen metres long and more than a hundred times heavier than any giant squid. This is not a fair fight.
   shots:
@@ -3611,22 +3544,28 @@ beats:
     cam: pull as the rows build
     sfx: whoosh
     do: 'scale: whale 16 m, squid 13 m, diver'
+    atype: scale
   - id: 42b
     dur: 3.0
-    kind: big
+    kind: bars
     scene:
-      kind: big
-      big: 100
-      prefix: '>'
-      suffix: X
-      caption: HEAVIER THAN ANY *GIANT SQUID*
-      animal: sperm_whale
-      depth: 0.5
+      kind: bars
+      unit: KG
+      items:
+      - label: Hunter
+        value: 41000
+      - label: Prey
+        value: 275
+      hl:
+      - 1
       types:
+      - bars
       - counter
-    cam: push on the number
-    sfx: impact
-    do: big >100X counts up
+      - compare
+    cam: push up as the bars rise
+    sfx: whoosh+impact
+    do: 'two bars: the hunter (big male sperm whale ~41 t) shoots up past the frame top, the prey (heaviest giant squid ~275 kg) stays a sliver - ~150x. No title.'
+    atype: bars
   - id: 42c
     dur: rest
     kind: encounter
@@ -3656,6 +3595,7 @@ beats:
       dir: -1
       types:
       - animal
+    atype: encounter_fight
 - i: 43
   text: Nobody has ever filmed the two fighting. That battle still happens in the dark, unseen.
   shots:
@@ -3688,6 +3628,7 @@ beats:
       types:
       - gauge
       - animal
+    atype: camdrop_line_camera
   - id: 43b
     dur: rest
     kind: encounter
@@ -3718,6 +3659,7 @@ beats:
       dir: 1
       types:
       - animal
+    atype: encounter_fight
 - i: 44
   text: For more than a century after it got its name, the giant squid was known only from dead bodies and pieces in whale stomachs.
   shots:
@@ -3730,7 +3672,7 @@ beats:
       to: 1960
       marks:
       - y: 1857
-        icon: beak
+        icon: book
         label: Named
       - y: 1861
         icon: ship
@@ -3738,16 +3680,17 @@ beats:
       - y: 1873
         icon: hatchet
         label: Hatchet
-      - y: 1873
+      - y: 1874
         icon: photo
         label: Bathtub photo
-      - y: 1960
+      - y: 1957
         icon: beak
-        label: Still only bodies
+        label: +100 years
       label: A CENTURY OF BODIES
       types:
       - timeline
       - icons
+      style: axis
     cam: pan-l as the strip scrolls
     sfx: ping
     do: a timeline strip scrolls; icons pop at each year
@@ -3764,6 +3707,7 @@ beats:
       hl: 0
       types:
       - cards
+    atype: timeline
   - id: 44b
     dur: rest
     kind: stage
@@ -3819,11 +3763,28 @@ beats:
       - animal
       - school
       - diver
+    atype: stage_shore
 - i: 45
   text: Expeditions went looking. Big budgets, submarines, bright lights. They found nothing.
   shots:
   - id: 45a
-    dur: 3.6
+    dur: 2.6
+    kind: footage
+    src: factory/stock/abyssarchive/ship/355320891.mp4
+    start: 1.0
+    label: none
+    cam: hold (clip moves)
+    sfx: wave
+    do: 'REAL: a research ship''s deck and crane seen through a cabin window - expeditions at sea'
+    grade: channel teal grade (same LUT as the pilot clips)
+    scene:
+      kind: footage
+      types:
+      - footage
+      - real
+    atype: real_clip
+  - id: 45b
+    dur: 2.7
     kind: cam_drop
     scene:
       kind: cam_drop
@@ -3852,7 +3813,8 @@ beats:
       types:
       - gauge
       - animal
-  - id: 45b
+    atype: camdrop_sub
+  - id: 45c
     dur: rest
     kind: stage
     scene:
@@ -3896,44 +3858,28 @@ beats:
       dir: 1
       types:
       - animal
+    atype: stage_deck
 - i: 46
   text: The problem may have been the lights. Bright white lamps and noisy engines probably scared it away long before a camera got close.
   shots:
   - id: 46a
-    dur: 3.2
-    kind: cam_drop
+    dur: 3.5
+    kind: footage
+    src: factory/stock/abyssarchive/rov/359264642.mp4
+    start: 0.0
+    label: none
+    cam: hold (clip moves)
+    sfx: hum+ping
+    do: 'REAL: a deep-sea submersible hovers with its lamps burning in the dark'
+    grade: channel teal grade (same LUT as the pilot clips)
     scene:
-      kind: cam_drop
-      rig: sub
-      light: white
-      lure: false
-      squid: flee
-      depth_to: 800
-      label: SCARED BY THE LIGHTS
+      kind: footage
       types:
-      - rig
-      - gauge
-      - light_cone
-      - squid_flee
-      - sweep
-    cam: pan-r with the lamp cone
-    sfx: whoosh
-    do: the lamp cone approaches, a squid silhouette at its edge jets away before the light reaches it
-    fallback:
-      kind: depth
-      to: 800
-      marks:
-      - d: 200
-        t: SUNLIGHT FADES
-      - d: 800
-        t: SCARED BY THE LIGH
-      animal: squid
-      label: SCARED BY THE LIGHTS
-      types:
-      - gauge
-      - animal
+      - footage
+      - real
+    atype: real_clip
   - id: 46b
-    dur: 3.0
+    dur: 2.8
     kind: encounter
     scene:
       kind: encounter
@@ -3963,6 +3909,7 @@ beats:
       types:
       - animal
       - glow
+    atype: encounter_ship
   - id: 46c
     dur: rest
     kind: cam_drop
@@ -3996,6 +3943,7 @@ beats:
       types:
       - gauge
       - animal
+    atype: camdrop_sub
 - i: 47
   text: A Japanese zoologist, Tsunemi Kubodera, tried something simpler. He lowered a camera on a long line, with bait, near islands far south of Tokyo.
   shots:
@@ -4044,8 +3992,9 @@ beats:
       dir: 1
       types:
       - animal
+    atype: stage_deck
   - id: 47b
-    dur: 3.0
+    dur: 2.7
     kind: pin
     scene:
       kind: pin
@@ -4086,35 +4035,23 @@ beats:
       pins: *id010
       types:
       - pins
+    atype: pin
   - id: 47c
     dur: rest
-    kind: cam_drop
-    scene:
-      kind: cam_drop
-      rig: line_camera
-      light: none
-      lure: false
-      squid: none
-      depth_to: 900
-      label: A CAMERA ON A LINE
-      types:
-      - rig
-      - gauge
-      - bait
-    cam: pan-l down the line
+    kind: footage
+    src: factory/stock/abyssarchive/deep/355185928.mp4
+    start: 2.0
+    label: none
+    cam: hold (clip moves)
     sfx: bubbles
-    do: the baited rig sinks on its line, depth ticks run
-    fallback:
-      kind: depth
-      to: 900
-      marks:
-      - d: 200
-        t: SUNLIGHT FADES
-      - d: 900
-        t: A CAMERA ON A LINE
+    do: 'REAL: looking up at the bright surface from below as the light fades - the line going down'
+    grade: channel teal grade (same LUT as the pilot clips)
+    scene:
+      kind: footage
       types:
-      - gauge
-      - animal
+      - footage
+      - real
+    atype: real_clip
 - i: 48
   text: About nine hundred metres down, a giant squid attacked the bait. The camera snapped more than five hundred photos as it fought to get free.
   shots:
@@ -4151,22 +4088,27 @@ beats:
       types:
       - gauge
       - animal
+    atype: camdrop_line_camera
   - id: 48b
     dur: 3.0
-    kind: big
+    kind: encounter
     scene:
-      kind: big
-      big: 500
-      prefix: '>'
-      suffix: ''
-      caption: '*PHOTOS* SNAPPED'
-      animal: squid
+      kind: encounter
+      actors:
+      - squid
+      action: strobe
       depth: 0.85
+      glow: true
       types:
-      - counter
-    cam: pull back
-    sfx: flash
-    do: big >500 counts up while flash strobes pop behind
+      - encounter
+      - strobe
+      - pov
+      - fight
+    cam: locked camera POV, small shake on each flash
+    sfx: flash+flash+flash
+    do: 'the camera''s POV: strobe flashes every ~0.3 s, each flash catches the struggling squid in a new pose (2-frame white-teal flash, dark between = water at 0.85, never
+      black); a tiny frame counter ticks in the corner, no words'
+    atype: encounter_swim
   - id: 48c
     dur: rest
     kind: stage
@@ -4205,6 +4147,7 @@ beats:
       hl: 0
       types:
       - cards
+    atype: stage_photo
 - i: 49
   text: After hours of struggle, it tore itself free and swam away, leaving behind a tentacle about five and a half metres long.
   shots:
@@ -4240,23 +4183,42 @@ beats:
       types:
       - animal
       - glow
+    atype: encounter_fight
   - id: 49b
     dur: rest
-    kind: big
+    kind: stage
     scene:
-      kind: big
-      big: 5.5
-      prefix: '~'
-      suffix: ' M'
-      caption: OF *TENTACLE* LEFT ON THE LINE
-      animal: squid
-      depth: 0.8
+      kind: stage
+      bg: boat
+      light: day
+      figures:
+      - pose: lower
+        x: 0.28
+      - pose: measure
+        x: 0.62
+        flip: true
+      props:
+      - name: tentacle
+        x: 0.45
+        y: 0.62
+        at: 0
+        anim: stretch
+      - name: tape
+        x: 0.45
+        y: 0.7
+        at: 0.5
+        anim: unroll
+      motion:
+      - rock
       types:
-      - counter
-      dec: 1
-    cam: pull back
-    sfx: impact
-    do: big ~5.5 M, the tentacle hangs from the line behind
+      - stage
+      - figures
+      - props
+      - measure
+    cam: pan-r along the tentacle
+    sfx: rope+splash
+    do: on the research boat two crew lay the recovered tentacle along the deck; a measuring tape unrolls beside it, longer than the crew are tall (no number text)
+    atype: stage_deck
 - i: 50
   text: For the first time, a living giant squid had been photographed in its own home. But photos were not enough. People wanted to see it move.
   shots:
@@ -4290,7 +4252,7 @@ beats:
       - figures
       - props
       - flash
-    cam: pan-l over the photo
+    cam: pull back from the photo
     sfx: flash
     do: a photo frame with the live squid at the bait; a newspaper slides in; chip 2004
     chip: '2004'
@@ -4307,6 +4269,7 @@ beats:
       hl: 0
       types:
       - cards
+    atype: stage_photo
   - id: 50b
     dur: 3.6
     kind: stage
@@ -4316,14 +4279,16 @@ beats:
       light: lamp
       figures:
       - pose: sit
-        x: 0.3
-      - pose: point
-        x: 0.5
+        x: 0.22
+      - pose: hold
+        x: 0.66
+        flip: true
       - pose: sit
-        x: 0.7
+        x: 0.84
         flip: true
       props:
       - name: table_photo
+        scale: 0.85
         x: 0.5
         y: 0.6
         at: 0
@@ -4356,6 +4321,7 @@ beats:
       hl: 0
       types:
       - cards
+    atype: stage_indoor
   - id: 50c
     dur: rest
     kind: encounter
@@ -4386,6 +4352,7 @@ beats:
       types:
       - animal
       - glow
+    atype: encounter_swim
 - i: 51
   text: Kubodera later teamed up with two other squid hunters, the American deep-sea biologist Edith Widder and the New Zealand scientist Steve O'Shea.
   shots:
@@ -4400,12 +4367,15 @@ beats:
       - pose: stand
         x: 0.3
         name: KUBODERA
+        at: 0.15
       - pose: stand_f
         x: 0.5
         name: WIDDER
+        at: 0.75
       - pose: stand
         x: 0.7
         name: O'SHEA
+        at: 1.35
       props:
       - name: name_chip
         x: 0.3
@@ -4443,14 +4413,19 @@ beats:
       hl: 0
       types:
       - cards
+    atype: stage_indoor
   - id: 51b
     dur: rest
     kind: pin
     scene:
       kind: pin
       title: JAPAN, USA, *NEW ZEALAND*
-      region: *id001
-      pins: &id011
+      region: &id011
+      - -170
+      - -58
+      - 180
+      - 75
+      pins: &id012
       - lon: 140
         lat: 36
         label: JAPAN
@@ -4470,10 +4445,11 @@ beats:
     fallback:
       kind: pin
       title: JAPAN, USA, *NEW ZEALAND*
-      region: *id001
-      pins: *id011
+      region: *id011
+      pins: *id012
       types:
       - pins
+    atype: pin
 - i: 52
   text: Widder had a theory. Many deep animals cannot see red light. So her camera, called Medusa, used only dim red light that a squid would not notice.
   shots:
@@ -4495,7 +4471,7 @@ beats:
         at: 0
       - name: spectrum_bar
         x: 0.6
-        y: 0.25
+        y: 0.32
         at: 0.6
         anim: draw
       motion:
@@ -4520,6 +4496,7 @@ beats:
       hl: 0
       types:
       - cards
+    atype: stage_indoor
   - id: 52b
     dur: 3.4
     kind: anatomy
@@ -4548,6 +4525,7 @@ beats:
       types:
       - animal
       - label
+    atype: anatomy_eye
   - id: 52c
     dur: rest
     kind: cam_drop
@@ -4578,40 +4556,26 @@ beats:
       types:
       - gauge
       - animal
+    atype: camdrop_medusa
 - i: 53
-  text: Then she added a lure that copies a glowing jellyfish. When that jellyfish is attacked, it flashes like a burglar alarm, calling bigger hunters to eat its
-    attacker.
+  text: Then she added a lure that copies a glowing jellyfish. When that jellyfish is attacked, it flashes like a burglar alarm, calling bigger hunters to eat its attacker.
   shots:
   - id: 53a
-    dur: 3.4
-    kind: cam_drop
-    scene:
-      kind: cam_drop
-      rig: medusa
-      light: red
-      lure: true
-      squid: none
-      depth_to: 700
-      label: THE E-JELLY LURE
-      types:
-      - rig
-      - gauge
-      - light_cone
-      - lure
-    cam: push onto the lure
+    dur: rest
+    kind: footage
+    src: factory/stock/abyssarchive/jelly/346719430.mp4
+    start: 6.0
+    label: none
+    cam: hold (clip moves)
     sfx: ping
-    do: the e-jelly lure below the rig lights in a blue pinwheel
-    fallback:
-      kind: depth
-      to: 700
-      marks:
-      - d: 200
-        t: SUNLIGHT FADES
-      - d: 700
-        t: THE E-JELLY LURE
+    do: 'REAL: glowing jellyfish drift in blue water - the animal her lure copies'
+    grade: channel teal grade (same LUT as the pilot clips)
+    scene:
+      kind: footage
       types:
-      - gauge
-      - animal
+      - footage
+      - real
+    atype: real_clip
   - id: 53b
     dur: 3.4
     kind: encounter
@@ -4645,43 +4609,37 @@ beats:
       - animal
       - glow
       - school
+    atype: encounter_swim
   - id: 53c
     dur: rest
-    kind: encounter
+    kind: glow
     scene:
-      kind: encounter
-      actors:
-      - jelly
-      - fish
-      - shark
-      action: rescue
-      depth: 0.8
-      glow: false
-      label: CALLING BIGGER HUNTERS
+      kind: glow
+      what: alarm
       types:
-      - encounter
-      - rescue
-      - rush
-    cam: pull wide
-    sfx: whoosh+thud
-    do: a bigger hunter rushes to the flashing light and takes the attacker
+      - glow
+      - pulse
+      - lunge
+      - silhouette
+    cam: pull back as the shape lunges
+    sfx: riser+impact
+    do: 'black water: the pinwheel alarm ring pulses, a big silhouette lunges into the light and the small attacker''s outline vanishes'
     fallback:
       kind: ocean
-      animal: shark
-      cap: CALLING BIGGER HUNTERS
+      animal: squid
+      cap: BURGLAR ALARM
       len: 0.62
       y: 0.5
-      depth: 0.8
-      dir: -1
-      school: true
+      depth: 0.7
+      dir: 1
       types:
       - animal
-      - school
+    atype: glow
 - i: 54
   text: Her idea was simple. A big predator like the giant squid would come to that alarm, looking for a meal.
   shots:
   - id: 54a
-    dur: 3.6
+    dur: 3.0
     kind: stage
     scene:
       kind: stage
@@ -4723,8 +4681,9 @@ beats:
       hl: 0
       types:
       - cards
+    atype: stage_indoor
   - id: 54b
-    dur: rest
+    dur: 2.8
     kind: cam_drop
     scene:
       kind: cam_drop
@@ -4757,6 +4716,36 @@ beats:
       types:
       - gauge
       - animal
+    atype: camdrop_medusa
+  - id: 54c
+    dur: rest
+    kind: encounter
+    scene:
+      kind: encounter
+      actors:
+      - squid
+      action: turn
+      depth: 0.7
+      glow: true
+      types:
+      - encounter
+      - eye
+      - flash
+      - turn
+    cam: push to the eye
+    sfx: ping
+    do: 'close: blue flashes reflect in the squid''s huge eye, its arms flare and it turns toward the light'
+    fallback:
+      kind: ocean
+      animal: squid
+      cap: TOWARD THE LIGHT
+      len: 0.62
+      y: 0.5
+      depth: 0.7
+      dir: 1
+      types:
+      - animal
+    atype: encounter_swim
 - i: 55
   text: It worked. Off the same Japanese islands, Widder's camera caught a giant squid in the dark.
   shots:
@@ -4766,12 +4755,12 @@ beats:
     scene:
       kind: pin
       title: SAME *ISLANDS*
-      region: &id012
+      region: &id013
       - 125
       - 18
       - 155
       - 42
-      pins: &id013
+      pins: &id014
       - lon: 142.2
         lat: 27.1
         label: OGASAWARA
@@ -4788,10 +4777,11 @@ beats:
     fallback:
       kind: pin
       title: SAME *ISLANDS*
-      region: *id012
-      pins: *id013
+      region: *id013
+      pins: *id014
       types:
       - pins
+    atype: pin
   - id: 55b
     dur: rest
     kind: cam_drop
@@ -4826,6 +4816,7 @@ beats:
       types:
       - gauge
       - animal
+    atype: camdrop_medusa
 - i: 56
   text: Then Kubodera, inside a small submarine, followed one between about six and nine hundred metres down, and filmed it face to face, shining silver and gold.
   shots:
@@ -4879,6 +4870,7 @@ beats:
       hl: 0
       types:
       - cards
+    atype: stage_indoor
   - id: 56b
     dur: 2.6
     kind: cam_drop
@@ -4911,6 +4903,7 @@ beats:
       types:
       - gauge
       - animal
+    atype: camdrop_sub
   - id: 56c
     dur: rest
     kind: encounter
@@ -4941,6 +4934,7 @@ beats:
       types:
       - animal
       - glow
+    atype: encounter_swim
 - i: 57
   text: The sailors' monster was real. And it was not a monster at all. It was a shy animal that had been hiding from our lights.
   shots:
@@ -4959,6 +4953,7 @@ beats:
       types:
       - split
       - compare
+      mode: engraving_real
     cam: push on the divider
     sfx: thud
     do: 'split: left the old engraving of a ship dragged under, right the real animal'
@@ -4974,6 +4969,7 @@ beats:
       types:
       - animal
       - glow
+    atype: split
   - id: 57b
     dur: 3.6
     kind: encounter
@@ -5005,6 +5001,7 @@ beats:
       types:
       - animal
       - glow
+    atype: encounter_swim
   - id: 57c
     dur: rest
     kind: cam_drop
@@ -5038,22 +5035,22 @@ beats:
       types:
       - gauge
       - animal
+    atype: camdrop_sub
 - i: 58
-  text: Later, Widder and a colleague used the same trick in the Gulf of Mexico. A young giant squid, about three metres long, rose out of the dark and grabbed at
-    the lure.
+  text: Later, Widder and a colleague used the same trick in the Gulf of Mexico. A young giant squid, about three metres long, rose out of the dark and grabbed at the lure.
   shots:
   - id: 58a
-    dur: 3.4
+    dur: 2.8
     kind: pin
     scene:
       kind: pin
       title: THE *GULF OF MEXICO*
-      region: &id014
+      region: &id015
       - -100
       - 15
       - -75
       - 35
-      pins: &id015
+      pins: &id016
       - lon: -88.4
         lat: 28.3
         label: THE LURE
@@ -5070,12 +5067,42 @@ beats:
     fallback:
       kind: pin
       title: THE *GULF OF MEXICO*
-      region: *id014
-      pins: *id015
+      region: *id015
+      pins: *id016
       types:
       - pins
+    atype: pin
   - id: 58b
-    dur: 3.4
+    dur: 2.8
+    kind: encounter
+    scene:
+      kind: encounter
+      actors:
+      - squid
+      action: rise
+      depth: 0.85
+      glow: false
+      types:
+      - encounter
+      - rise
+      - silhouette
+      - red_light
+    cam: pull back as it rises
+    sfx: riser
+    do: 'dim red water: a smaller squid shape rises from the black below, arms trailing'
+    fallback:
+      kind: ocean
+      animal: squid
+      cap: OUT OF THE DARK
+      len: 0.62
+      y: 0.5
+      depth: 0.7
+      dir: 1
+      types:
+      - animal
+    atype: encounter_swim
+  - id: 58c
+    dur: 2.8
     kind: cam_drop
     scene:
       kind: cam_drop
@@ -5108,7 +5135,8 @@ beats:
       types:
       - gauge
       - animal
-  - id: 58c
+    atype: camdrop_medusa
+  - id: 58d
     dur: rest
     kind: scale
     scene:
@@ -5128,11 +5156,12 @@ beats:
     cam: pull as the rulers draw
     sfx: whoosh
     do: 'scale: the young squid ~3 m over a diver'
+    atype: scale
 - i: 59
   text: It was the first giant squid ever filmed in American waters. The same trick had worked on opposite sides of the world.
   shots:
   - id: 59a
-    dur: 3.6
+    dur: 3.2
     kind: stage
     scene:
       kind: stage
@@ -5173,14 +5202,15 @@ beats:
       dir: -1
       types:
       - animal
+    atype: stage_deck
   - id: 59b
-    dur: rest
+    dur: 3.0
     kind: pin
     scene:
       kind: pin
       title: OPPOSITE *SIDES* OF THE WORLD
-      region: *id001
-      pins: &id016
+      region: *id011
+      pins: &id017
       - lon: 142.2
         lat: 27.1
         label: JAPAN
@@ -5199,16 +5229,48 @@ beats:
       - - -88.4
         - 28.3
       pulse: true
-    cam: pull to the whole world
+    cam: drift along the arc
     sfx: ping
     do: an arc draws between Japan and the Gulf, both pins pulse
     fallback:
       kind: pin
       title: OPPOSITE *SIDES* OF THE WORLD
-      region: *id001
-      pins: *id016
+      region: *id011
+      pins: *id017
       types:
       - pins
+    atype: pin
+  - id: 59c
+    dur: rest
+    kind: split
+    scene:
+      kind: split
+      left:
+        kind: squid
+        what: 'Japan: red-lit squid wraps the lure, REC corner'
+      right:
+        kind: squid
+        what: 'Gulf of Mexico: young squid grabs the lure, REC corner'
+      types:
+      - split
+      - compare
+      - rec
+      - lure
+      mode: lure_two
+    cam: pan-r from Japan to the Gulf
+    sfx: ping+ping
+    do: 'split: the two lure moments side by side, Japan left, Gulf right'
+    fallback:
+      kind: ocean
+      animal: squid
+      cap: SAME TRICK
+      len: 0.62
+      y: 0.5
+      depth: 0.7
+      dir: 1
+      types:
+      - animal
+    atype: split
 - i: 60
   text: One giant squid even swam into a shallow harbour in Japan. A diver filmed it up close, then gently guided it back toward deeper water.
   shots:
@@ -5218,12 +5280,12 @@ beats:
     scene:
       kind: pin
       title: '*TOYAMA BAY*, JAPAN'
-      region: &id017
+      region: &id018
       - 125
       - 25
       - 150
       - 45
-      pins: &id018
+      pins: &id019
       - lon: 137.2
         lat: 36.8
         label: TOYAMA BAY
@@ -5239,42 +5301,54 @@ beats:
     fallback:
       kind: pin
       title: '*TOYAMA BAY*, JAPAN'
-      region: *id017
-      pins: *id018
+      region: *id018
+      pins: *id019
       types:
       - pins
+    atype: pin
   - id: 60b
     dur: 3.4
-    kind: encounter
+    kind: stage
     scene:
-      kind: encounter
-      actors:
-      - squid
-      - diver
-      action: guide
-      depth: 0.1
-      glow: false
-      label: A DIVER, UP CLOSE
+      kind: stage
+      bg: harbour
+      light: day
+      figures:
+      - pose: film
+        x: 0.55
+        name: diver
+      props:
+      - name: squid_red
+        x: 0.45
+        y: 0.7
+        at: 0
+        anim: drift
+      - name: boat
+        x: 0.15
+        y: 0.35
+        at: 0
+        anim: rock
+      motion:
+      - wave
       types:
-      - encounter
-      - guide
+      - stage
+      - figures
+      - props
       - harbour
-      - day
-    cam: pan-r along the wall
-    sfx: bubbles
-    do: shallow sunlit water by a harbour wall, a diver with a camera beside the squid
+    cam: pan-r along the harbour wall
+    sfx: wave+ping
+    do: 'from the quay: clear shallow harbour water, moored boats, a red giant squid drifting near the wall, a diver films it'
     fallback:
       kind: ocean
       animal: squid
-      cap: A DIVER, UP CLOSE
+      cap: TOYAMA BAY
       len: 0.62
       y: 0.5
-      depth: 0.1
+      depth: 0.7
       dir: 1
-      glow: true
       types:
       - animal
-      - glow
+    atype: stage_shore
   - id: 60c
     dur: rest
     kind: encounter
@@ -5306,55 +5380,26 @@ beats:
       types:
       - animal
       - glow
+    atype: encounter_ship
 - i: 61
   text: Genetic tests on giant squid from many oceans gave another surprise. They are all one single species.
   shots:
   - id: 61a
-    dur: 3.6
-    kind: stage
-    scene:
-      kind: stage
-      bg: lab
-      light: lamp
-      figures:
-      - pose: pipette
-        x: 0.35
-      props:
-      - name: tubes
-        x: 0.55
-        y: 0.62
-        at: 0
-      - name: screen
-        x: 0.75
-        y: 0.4
-        at: 0
-      - name: dna_screen
-        x: 0.75
-        y: 0.4
-        at: 0.4
-        anim: spin
-      motion:
-      - lamp
-      label: GENETIC TESTS
-      types:
-      - stage
-      - figures
-      - props
-      - lamp
-    cam: push onto the screen
+    dur: 4.0
+    kind: footage
+    src: factory/stock/abyssarchive/lab/352115568.mp4
+    start: 4.0
+    label: none
+    cam: hold (clip moves)
     sfx: ping
-    do: a scientist pipettes into tubes; a DNA helix spins on a screen
-    fallback:
-      kind: cards
-      title: GENETIC TESTS
-      cards:
-      - animal: diver
-        label: Genetic
-      - animal: squid
-        label: Tests
-      hl: 0
+    do: 'REAL: a row of pipettes fills sample tubes in a genetics lab'
+    grade: channel teal grade (same LUT as the pilot clips)
+    scene:
+      kind: footage
       types:
-      - cards
+      - footage
+      - real
+    atype: real_clip
   - id: 61b
     dur: rest
     kind: anatomy
@@ -5383,17 +5428,18 @@ beats:
       types:
       - animal
       - label
+    atype: anatomy_body
 - i: 62
   text: Squid caught thousands of kilometres apart turned out to be almost identical in their DNA, as if one huge population drifts through every ocean.
   shots:
   - id: 62a
-    dur: 3.6
+    dur: 2.7
     kind: pin
     scene:
       kind: pin
       title: THOUSANDS OF *KM* APART
-      region: *id001
-      pins: &id019
+      region: *id011
+      pins: &id020
       - lon: 140
         lat: 36
         label: JAPAN
@@ -5419,10 +5465,36 @@ beats:
     fallback:
       kind: pin
       title: THOUSANDS OF *KM* APART
-      region: *id001
-      pins: *id019
+      region: *id011
+      pins: *id020
       types:
       - pins
+    atype: pin
+  - id: 62b0
+    dur: 2.6
+    kind: icon
+    scene:
+      kind: icon
+      icon: dna_barcodes
+      types:
+      - icon
+      - compare
+      - scan
+      - match
+    cam: pull back from the barcodes
+    sfx: ping
+    do: five DNA barcode strips (one per ocean pin colour) slide in under each other; a scan line shows them almost identical
+    fallback:
+      kind: ocean
+      animal: squid
+      cap: ALMOST IDENTICAL
+      len: 0.62
+      y: 0.5
+      depth: 0.7
+      dir: 1
+      types:
+      - animal
+    atype: icon
   - id: 62b
     dur: rest
     kind: encounter
@@ -5455,39 +5527,41 @@ beats:
       - animal
       - glow
       - school
+    atype: encounter_swim
 - i: 63
   text: Its heavier cousin, the colossal squid, was filmed alive in the deep only much later. And that one was a baby, about thirty centimetres long.
   shots:
   - id: 63a
     dur: 3.4
-    kind: encounter
+    kind: split
     scene:
-      kind: encounter
-      actors:
-      - colossal
-      action: swim
-      depth: 0.75
-      glow: true
-      label: THE COLOSSAL SQUID
+      kind: split
+      left:
+        kind: squid
+        what: 'giant squid: long slim body, very long tentacles'
+      right:
+        kind: squid
+        what: 'colossal squid: wide heavy mantle, short thick arms with hooks'
       types:
-      - encounter
-      - swim
-      - bulky
-    cam: pull as it passes
-    sfx: whoosh
-    do: a bulkier squid (bigger mantle, shorter arms) passes
+      - split
+      - compare
+      - outline
+      - weight
+      mode: giant_colossal
+    cam: pan-r from the giant to the colossal
+    sfx: whoosh+thud
+    do: 'split: the slim giant squid vs the bulky colossal squid, the colossal one sinks lower (heavier)'
     fallback:
       kind: ocean
       animal: squid
-      cap: THE COLOSSAL SQUID
+      cap: THE COUSIN
       len: 0.62
       y: 0.5
-      depth: 0.75
+      depth: 0.7
       dir: 1
-      glow: true
       types:
       - animal
-      - glow
+    atype: split
   - id: 63b
     dur: 3.0
     kind: cam_drop
@@ -5523,6 +5597,7 @@ beats:
       types:
       - gauge
       - animal
+    atype: camdrop_rov
   - id: 63c
     dur: rest
     kind: scale
@@ -5543,6 +5618,7 @@ beats:
     cam: pan-r along the rulers
     sfx: whoosh
     do: 'scale: a 30 cm baby against a diver'
+    atype: scale
 - i: 64
   text: We still do not know how long a giant squid lives, how it finds a mate, or how many are out there.
   shots:
@@ -5565,6 +5641,7 @@ beats:
     cam: push across the cards
     sfx: whoosh
     do: 'three cards: lifespan, mating, how many (icons hourglass / pair / counter requested as P2)'
+    atype: cards
   - id: 64b
     dur: rest
     kind: encounter
@@ -5595,56 +5672,58 @@ beats:
       types:
       - animal
       - glow
+    atype: encounter_swim
 - i: 65
   text: Most of what we know still comes from dead animals. Only a handful have ever been seen alive in the dark.
   shots:
   - id: 65a
-    dur: 3.6
-    kind: stage
+    dur: 3.5
+    kind: footage
+    src: factory/stock/abyssarchive/museum/348845925.mp4
+    start: 1.0
+    label: none
+    cam: hold (clip moves)
+    sfx: hum
+    do: 'REAL: museum shelves of animals preserved in jars - knowledge from the dead'
+    grade: channel teal grade (same LUT as the pilot clips)
     scene:
-      kind: stage
-      bg: museum
-      light: lamp
-      figures:
-      - pose: look
-        x: 0.25
-      - pose: look
-        x: 0.8
-        flip: true
-      props:
-      - name: tank
-        x: 0.52
-        y: 0.5
-        at: 0
-      - name: squid_preserved
-        x: 0.52
-        y: 0.5
-        at: 0
-      motion:
-      - lamp
-      label: MOSTLY FROM THE DEAD
+      kind: footage
       types:
-      - stage
-      - figures
-      - props
-      - lamp
-    cam: pan-r along the tank
-    sfx: thud
-    do: a preserved squid in a long glass tank, visitors look
-    fallback:
-      kind: cards
-      title: MOSTLY FROM THE DEAD
-      cards:
-      - animal: diver
-        label: Mostly
-      - animal: squid
-        label: From
-      - animal: ship
-        label: The
-      hl: 0
-      types:
-      - cards
+      - footage
+      - real
+    atype: real_clip
   - id: 65b
+    dur: 2.5
+    kind: bars
+    scene:
+      kind: bars
+      title: HOW WE KNOW
+      items:
+      - label: Dead specimens
+        value: 95
+      - label: Seen alive
+        value: 5
+      hl:
+      - 1
+      types:
+      - bars
+      - compare
+      - icons
+    cam: pull back as the bars grow
+    sfx: whoosh
+    do: 'bars of tiny squid icons: a tall stack of dead specimens, a short stack of live sightings (illustrative)'
+    fallback:
+      kind: ocean
+      animal: squid
+      cap: DEAD VS ALIVE
+      len: 0.62
+      y: 0.5
+      depth: 0.7
+      dir: 1
+      types:
+      - animal
+    atype: bars
+  - id: 65c
     dur: rest
     kind: encounter
     scene:
@@ -5674,6 +5753,7 @@ beats:
       types:
       - animal
       - glow
+    atype: encounter_swim
 - i: 66
   text: So here is what the deep has taught us. One. The monster was real, but it was never really a monster. Just shy.
   shots:
@@ -5696,6 +5776,7 @@ beats:
     cam: pull as the cards build
     sfx: whoosh
     do: three recap cards build
+    atype: cards
   - id: 66b
     dur: 3.0
     kind: encounter
@@ -5728,6 +5809,7 @@ beats:
       types:
       - animal
       - glow
+    atype: encounter_ship
   - id: 66c
     dur: rest
     kind: encounter
@@ -5738,6 +5820,7 @@ beats:
       - light
       action: shy
       depth: 0.6
+      light_from: top
       glow: true
       label: JUST SHY
       types:
@@ -5759,6 +5842,7 @@ beats:
       types:
       - animal
       - glow
+    atype: encounter_swim
 - i: 67
   text: Two. Our own bright lights were the reason we could not find it for so long.
   shots:
@@ -5795,6 +5879,7 @@ beats:
       types:
       - gauge
       - animal
+    atype: camdrop_sub
   - id: 67b
     dur: rest
     kind: split
@@ -5812,6 +5897,7 @@ beats:
       types:
       - split
       - compare
+      mode: cones
     cam: pull on the divider
     sfx: ping
     do: 'split: white cone empty on the left, red cone with the squid close on the right'
@@ -5827,45 +5913,46 @@ beats:
       types:
       - animal
       - glow
+    atype: split
 - i: 68
   text: Three. The ocean is so big and so dark that a thirteen metre animal could hide from us for centuries.
   shots:
   - id: 68a
-    dur: 3.0
-    kind: pin
+    dur: rest
+    kind: footage
+    src: factory/stock/abyssarchive/ocean/349196176.mp4
+    start: 2.0
+    label: none
+    cam: hold (clip moves)
+    sfx: wave
+    do: 'REAL: flying low over endless open ocean'
+    grade: channel teal grade (same LUT as the pilot clips)
     scene:
-      kind: pin
-      title: 'THREE: THE *OCEAN* IS HUGE'
-      region: *id001
-      pins: &id020 []
+      kind: footage
       types:
-      - pins
-    cam: 'pan-r: move to the whole world as the oceans shade in'
-    sfx: riser
-    do: world map, all ocean area shades in while land stays dark (ocean_fill requested as pin extra)
-    fallback:
-      kind: pin
-      title: 'THREE: THE *OCEAN* IS HUGE'
-      region: *id001
-      pins: *id020
-      types:
-      - pins
+      - footage
+      - real
+    atype: real_clip
   - id: 68b
     dur: 2.5
-    kind: big
+    kind: ocean
     scene:
-      kind: big
-      big: 13
-      prefix: ''
-      suffix: ' M'
-      caption: HID FOR *CENTURIES*
+      kind: ocean
       animal: squid
-      depth: 0.7
+      len: 0.5
+      y: 0.5
+      depth: 0.75
+      dir: -1
+      glow: true
+      zoom_out: 40
       types:
-      - counter
-    cam: push on the number
-    sfx: impact
-    do: big 13 M
+      - animal
+      - zoom_out
+      - scale
+    cam: pull hard (zoom out x40)
+    sfx: hum+whoosh
+    do: the 13 m squid fills the frame, the camera pulls out and out until it is one faint glowing dot in an endless dark ocean - big animal, bigger hiding place
+    atype: ocean
   - id: 68c
     dur: rest
     kind: encounter
@@ -5896,6 +5983,7 @@ beats:
       types:
       - animal
       - glow
+    atype: encounter_swim
 - i: 69
   text: And if something that big stayed hidden that long, what else is still down there, waiting for the right light?
   shots:
@@ -5933,6 +6021,7 @@ beats:
       types:
       - gauge
       - animal
+    atype: camdrop_medusa
   - id: 69b
     dur: rest
     kind: glow
@@ -5962,6 +6051,7 @@ beats:
       - animal
       - glow
       - school
+    atype: glow
 - i: 70
   text: Subscribe to Abyss Archive, and we will keep looking.
   shots:
@@ -5999,3 +6089,13 @@ beats:
       types:
       - gauge
       - animal
+    atype: camdrop_medusa
+targets:
+  avg_max: 3.3
+  min_types: 12
+  max_share: 0.15
+  max_map_run: 2
+  clip_share:
+  - 0.1
+  - 0.3
+  no_echo: true

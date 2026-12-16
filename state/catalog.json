@@ -6890,6 +6890,7 @@
   "video_len": 451
  },
  "hamdan bin mohammed initiates 3 year countdown for dubai government s transition to fully digital paperless services": {
+  "exp": "E8-question",
   "last_short": "2026-11-24",
   "montage_exhausted": true,
   "montage_used": 42,
@@ -6969,6 +6970,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 262
  },
  "hamdan bin mohammed inspects progress of shindagha bridge project": {
@@ -12858,7 +12860,7 @@
   "video_len": 43
  },
  "hamdan bin mohammed visits dental exhibition in dubai": {
-  "last_short": "2026-11-25",
+  "last_short": "2026-12-20",
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 22,
@@ -12912,8 +12914,21 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    44.379999999999995,
+    47.910000000000004
+   ],
+   [
+    100.62,
+    103.91
+   ],
+   [
+    96.82,
+    100.23
+   ]
+  ],
   "video_len": 196
  },
  "hamdan bin mohammed visits department of economic development": {

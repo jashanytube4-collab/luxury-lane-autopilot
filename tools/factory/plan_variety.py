@@ -41,7 +41,8 @@ CONTENT = {"fill": "highlight", "stages": "highlight", "pins": "pins", "arrows":
            "donut": "donut", "pipe": "pipe_section", "gauge": "gauge", "scroll": "timeline_scroll", "funnel": "funnel",
            "zone": "zone", "daynight": "daynight"}
 FULLFRAME = ("globe", "share", "radar", "room", "cutaway", "lineup", "section", "tilt", "ticker", "headline", "split", "road", "fleet", "unfold",
-             "donut", "pipe", "gauge", "scroll", "funnel")
+             "donut", "pipe", "gauge", "scroll", "funnel",
+             "stage", "explainer", "doc", "portrait")  # Boardroom Wars full-frame sets / motion graphics / papers / portrait cards
 WORD_ONLY = ("card", "text")
 WINDOW, MIN_TYPES, MINUTE, MIN_PER_MINUTE = 10.0, 3, 60.0, 6
 
@@ -98,14 +99,32 @@ def all_types(shot, scene):
     return out
 
 
+def _field(v, key):
+    """Text of a dict field, or a plain string/number (flat engine) itself."""
+    if isinstance(v, dict):
+        return v.get(key, "")
+    return v if isinstance(v, (str, int, float)) else ""
+
+
 def scene_texts(sc):
     """On-screen words that are not place names: chips, big numbers, grid / panel / chart labels, ruler labels."""
-    out = [c.get("text", "") for c in sc.get("chips") or ()]
+    out = [_field(c, "text") for c in sc.get("chips") or ()]
     big = sc.get("big") or {}
-    out += [big.get("text", ""), big.get("sub", "")]
+    if isinstance(big, dict):  # maps engine: {text, sub}
+        out += [big.get("text", ""), big.get("sub", "")]
+    else:  # flat engine: big = number, prefix/suffix/caption beside it
+        out += [f"{sc.get('prefix', '')}{big}{sc.get('suffix', '')}", sc.get("caption", "")]
     for k, f in (("grid", "label"), ("panel", "title"), ("panel", "caption"), ("chart", "title")):
-        out.append((sc.get(k) or {}).get(f, ""))
-    out += [a.get("label", "") for a in sc.get("arrows") or ()] + [r.get("label", "") for r in sc.get("ruler") or ()]
+        out.append(_field(sc.get(k) or {}, f) if isinstance(sc.get(k), dict) else "")
+    for k in ("arrows", "ruler"):
+        v = sc.get(k) or ()
+        out += [_field(a, "label") for a in (v if isinstance(v, list) else [v])]
+    for k, fs in (("stage", ("label",)), ("explainer", ("label",)), ("street", ("label",)), ("portrait", ("role",)),
+                  ("doc", ("title", "label", "amount"))):  # full-frame kinds (Boardroom Wars): pills, titles, roles
+        v = sc.get(k)
+        if isinstance(v, dict):
+            out += [_field(v, f) for f in fs]
+            out += [str(c) for c in (v.get("chips") or []) + (v.get("lines") or []) if k in ("explainer", "doc")]
     return [str(x) for x in out if x]
 
 
@@ -169,7 +188,12 @@ def table(plan, timing=None, beats=None, without=()):
         for s, w in zip(b["shots"], weights(b["shots"], bd)):
             clip = s.get("kind") == "footage"
             sc = {} if clip else effective_scene(s, without)
-            base = "clip" if clip else next((k for k in FULLFRAME if sc.get(k)), "map")
+            if clip:
+                base = "clip"
+            elif "kind" in sc:  # flat engine: the scene kind is the backdrop; only `pin` (world map) is a base map
+                base = "map" if sc["kind"] == "pin" else str(sc["kind"])
+            else:
+                base = next((k for k in FULLFRAME if sc.get(k)), "map")
             rows.append({"id": s["id"], "start": round(t, 2), "dur": round(w, 2), "cam": cam_class(s),
                          "content": {"clip"} if clip else content_types(sc),
                          "types": {"clip"} if clip else all_types(s, sc), "view": sc.get("view"), "sfx": str(s.get("sfx") or ""),

@@ -104,3 +104,20 @@ def test_owner_v4_targets():
     assert not any(c == "ECHO" and w == "0d" for c, w, _ in faults)          # a ruler without text never echoes
     _, fb = plan_variety.check(plan, [{"i": 0, "duration": 11.65, "words": [0] * 6}], without=("globe",))
     assert not {"MAP_RUN", "ECHO"} & {c for c, _, _ in fb}                   # targets are judged as planned only
+
+
+def test_boardroom_fullframe_kinds_and_their_labels():
+    """Boardroom Wars stage / explainer / doc / portrait scenes are full-frame (not base maps) and their pills, titles,
+    roles and lines count for the narration-echo target."""
+    said = "Morgan locked the door of the library"
+    plan = {"channel": "boardroomwars", "slug": "t", "targets": {"max_map_run": 2, "no_echo": True}, "beats": [{"i": 0, "text": said, "shots": [
+        _shot("0a", 3.0, {"view": V, "pins": [dict(HZ, name="X")]}, "push in", atype="map"),
+        _shot("0b", 3.0, {"view": V, "stage": {"bg": "door", "label": "THE LOCKED DOOR"}}, "pull back", atype="stage"),
+        _shot("0c", 3.0, {"view": V, "explainer": {"name": "key_pocket", "chips": ["LIBRARY"]}}, "drift", atype="fx"),
+        _shot("0d", 3.0, {"view": V, "doc": {"kind": "pledge", "lines": ["$25,000,000"]}}, "pan-l", atype="doc"),
+    ]}]}
+    rows, faults = plan_variety.check(plan, [{"i": 0, "duration": 12.0, "words": [0] * 7}])
+    assert [r["base"] for r in rows] == ["map", "stage", "explainer", "doc"]
+    assert not [f for f in faults if f[0] == "MAP_RUN"]
+    echo = sorted(f[1] for f in faults if f[0] == "ECHO")
+    assert echo == ["0b", "0c"]

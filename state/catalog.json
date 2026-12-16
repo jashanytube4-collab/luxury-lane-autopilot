@@ -3866,7 +3866,7 @@
  "hamdan bin mohammed attends graduation ceremony at hbmsu": {
   "exp": "E8-question",
   "fails": 1,
-  "last_short": "2026-12-20",
+  "last_short": "2026-12-21",
   "long": "2026-10-14",
   "long_short": true,
   "montage_exhausted": true,
@@ -3893,7 +3893,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 1,
+  "shorts_made": 2,
   "shot_ranges": [
    [
     45.46,
@@ -3906,6 +3906,14 @@
    [
     157.22,
     158.70999999999998
+   ],
+   [
+    165.18,
+    167.26999999999998
+   ],
+   [
+    163.1,
+    164.79
    ]
   ],
   "video_len": 211

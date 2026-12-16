@@ -3852,6 +3852,7 @@
   "video_len": 246
  },
  "hamdan bin mohammed attends graduation ceremony at hbmsu": {
+  "fails": 1,
   "last_short": "2026-11-21",
   "long": "2026-10-14",
   "montage_exhausted": true,
@@ -5977,6 +5978,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 98
  },
  "hamdan bin mohammed goes on first test ride of cruise autonomous electric vehicle in jumeirah 1": {
@@ -8295,11 +8297,14 @@
  },
  "hamdan bin mohammed meets with apple ceo": {
   "long": "2026-10-31",
+  "long_short": true,
   "montage_exhausted": true,
+  "photo_exhausted": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-11-20",
+  "video_exhausted": true,
   "video_len": 154
  },
  "hamdan bin mohammed meets with astronaut sultan al neyadi and zayed ambition 2 team": {
@@ -8429,11 +8434,14 @@
  },
  "hamdan bin mohammed meets with cisco ceo": {
   "long": "2026-10-31",
+  "long_short": true,
   "montage_exhausted": true,
+  "photo_exhausted": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-11-20",
+  "video_exhausted": true,
   "video_len": 154
  },
  "hamdan bin mohammed meets with co founder and ceo of colossal biosciences": {
@@ -12687,7 +12695,7 @@
   "video_len": 57
  },
  "hamdan bin mohammed visits area 2071 reviews dubai 10x initiative projects": {
-  "last_short": "2026-11-26",
+  "last_short": "2026-12-20",
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 25,
@@ -12737,8 +12745,25 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    14.659999999999998,
+    19.06
+   ],
+   [
+    70.22,
+    72.91
+   ],
+   [
+    100.66,
+    102.42999999999999
+   ],
+   [
+    105.74,
+    108.03
+   ]
+  ],
   "video_len": 159
  },
  "hamdan bin mohammed visits art dubai": {

@@ -6147,8 +6147,9 @@
   "video_len": 385
  },
  "hamdan bin mohammed honors winners of dubai appreciation award for community service": {
-  "last_short": "2026-12-20",
+  "last_short": "2026-12-21",
   "long": "2026-11-02",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 39,
   "recut": true,
@@ -6225,7 +6226,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 3,
+  "shorts_made": 4,
   "shot_ranges": [
    [
     16.694,
@@ -6258,6 +6259,22 @@
    [
     185.971,
     199.352
+   ],
+   [
+    40.98,
+    43.830000000000005
+   ],
+   [
+    73.62,
+    77.03
+   ],
+   [
+    90.82,
+    93.51
+   ],
+   [
+    107.02,
+    111.42
    ]
   ],
   "video_len": 239

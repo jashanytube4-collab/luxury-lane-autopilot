@@ -225,8 +225,42 @@ def _ship(L):
     return im.resize((cw // S, ch // S), Image.LANCZOS), {"eye": (L * .5, L * .2), "fy": L * .2}
 
 
+def _tentacle(L):
+    """a severed squid arm (Abyss Archive scale shot: 'chopped off a piece of tentacle nearly six metres long'):
+    thin wavy tip on the left, thick cut end on the right with pale flesh, a sucker row along the underside."""
+    L = int(L)
+    cw, ch = int(L * 1.03) * S, int(L * 0.18) * S
+    LL, cy = L * S, int(L * 0.09) * S
+    red, dk, sk = (178, 52, 52, 255), (120, 32, 36, 255), (232, 196, 170, 255)
+    im = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    n = 90
+    pts = []
+    for i in range(n + 1):
+        u = i / n
+        x = (.015 + .97 * u) * LL
+        y = cy + .03 * LL * math.sin(u * 5.2 + .6) * (1 - .7 * u)
+        r = (.004 + .034 * u ** .8) * LL
+        pts.append((x, y, r))
+    for x, y, r in pts:                                    # dark rim
+        d.ellipse((x - r - S, y - r - S, x + r + S, y + r + S), fill=dk)
+    for x, y, r in pts:
+        d.ellipse((x - r, y - r, x + r, y + r), fill=red)
+    for i in range(8, n - 3, 4):                           # sucker row on the underside, bigger toward the cut
+        x, y, r = pts[i]
+        sr = max(r * .3, 1.5 * S)
+        sx, sy = x, y + r * .62
+        d.ellipse((sx - sr, sy - sr, sx + sr, sy + sr), fill=sk)
+        d.ellipse((sx - sr * .45, sy - sr * .45, sx + sr * .45, sy + sr * .45), fill=dk)
+    x, y, r = pts[-1]                                      # clean cut: pale flesh face
+    d.ellipse((x - r * .45, y - r, x + r * .45, y + r), fill=sk)
+    d.ellipse((x - r * .22, y - r * .55, x + r * .22, y + r * .55), fill=(214, 150, 140, 255))
+    return im.resize((cw // S, ch // S), Image.LANCZOS), {"eye": (.97 * L, .09 * L), "fy": .09 * L}
+
+
 MAKERS = {"blue_whale": lambda L: _cetacean(L, "blue_whale"), "sperm_whale": lambda L: _cetacean(L, "sperm_whale"),
-          "orca": lambda L: _cetacean(L, "orca"), "shark": _shark, "fish": _fish, "squid": _squid, "diver": _diver, "bus": _bus, "ship": _ship}
+          "orca": lambda L: _cetacean(L, "orca"), "shark": _shark, "fish": _fish, "squid": _squid, "diver": _diver, "bus": _bus, "ship": _ship,
+          "tentacle": _tentacle}
 
 
 def sprite(name, L, flip=False):
@@ -744,7 +778,7 @@ def render_scene(sc, prof, idx, chap, d, out: Path, nframes, trans=None):
     try:
         for i in range(nframes):
             t = i / FPS
-            im = backdrop(t, depth, seed)
+            im = backdrop(t, depth, seed).convert("RGBA")    # new kinds (flat_sea/enc/info/set/lab) alpha_composite onto it; tests already pass RGBA
             frame(t + toff + lead, im)                        # video opens on a full picture, not an empty fade-in frame
             e = ease(t / max(d, .1))
             zz = z0 + (z1 - z0) * e

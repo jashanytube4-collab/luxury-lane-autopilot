@@ -363,7 +363,7 @@ def enc_shy(sc, ctx):
         else:
             lx, ly, ang = W * .02, H * .44, 4.0
         K._paste_cone(im, "white", lx, ly, ang, 1.0, True)
-        go = ease(prog(t, d * .22, d))
+        go = ease(prog(t, d * .22, d)) * float(sc.get("go_max", 1))   # go_max < 1: cut while it is still half in the light
         if top:
             cx0, cy0, cx1, cy1 = W * .44, H * .56, W * 1.02, H * .98
         else:

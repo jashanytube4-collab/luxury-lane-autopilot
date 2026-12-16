@@ -1134,8 +1134,8 @@ def enc_vanish(sc, ctx):
 
     def frame(t, im):
         im.alpha_composite(S._pool(W * .45, H * .5, 900, (50, 120, 140), 100))
-        fade = ease(prog(t, d * .1, d * .55))
-        eyef = 1 - .85 * ease(prog(t, d * .62, d * .95))
+        fade = ease(prog(t, d * .1, d * .55)) * float(sc.get("fade_max", 1))   # fade_max < 1: body stays visible (r5: no one-dot ends)
+        eyef = 1 - .85 * ease(prog(t, d * .62, d * .95)) * float(sc.get("fade_max", 1))
         cx = W * .52 - 40 * prog(t, 0, d)
         eye, _ = squid(im, L, cx, H * .52 + 8 * math.sin(t), .9 * (1 - fade), a=1 - fade * .97)
         S.soft_glow(im, eye[0], eye[1], 22, (170, 230, 250), eyef * (.3 + .7 * fade))
@@ -1152,7 +1152,7 @@ def enc_sink(sc, ctx):
     ctx.events += [(.1, "bubbles"), (d * .6, "ping")]
 
     def frame(t, im):
-        p = ease(prog(t, 0, d))
+        p = ease(prog(t, 0, d)) * float(sc.get("sink_max", 1))      # sink_max < 1: still in sight at the cut
         im.alpha_composite(S._pool(W * .45, H * .3 + H * .4 * p, 900, (50, 120, 140), int(110 - 20 * p)))
         k = 1 - .78 * p
         eye, _ = squid(im, L * k, W * .45, H * .3 + H * .45 * p, .9 * (1 - p), a=1 - .75 * p, rot=-10)

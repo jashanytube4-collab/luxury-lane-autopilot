@@ -704,11 +704,82 @@ def s_cards(sc, ctx):
             on = k == hl
             dd.rounded_rectangle((x, y, x + cw_, y + chh), 18, fill=(255, 255, 255, int(14 * a)),
                                  outline=(ctx.acc if on else (60, 92, 106)) + (int(255 * a),), width=3)
-            sp, _ = sprite(c["animal"], cw_ - 90)
-            blit(im, sp, x + 45, y + chh / 2 - sp.height / 2 - 20 + math.sin(t * .8 + k) * 6, a)
-            T(im, c["label"].upper(), x + cw_ / 2, y + chh - 72, fit(c["label"].upper(), 42, cw_ - 36, 4), INK, a, "mm", MONT, 4)
+            lab = (c.get("label") or "").upper()
+            cy = y + chh / 2 - (20 if lab else 0) + math.sin(t * .8 + k) * 6
+            if c.get("icon"):
+                card_icon(im, c["icon"], x, y + (0 if lab else 30), cw_, chh - (70 if lab else 30), t, a, ctx.acc, k)
+            else:
+                sp, _ = sprite(c["animal"], cw_ - 90, bool(c.get("flip")))
+                dx = -60 * ease(prog(t, .9 + k * .35, 2.2 + k * .35)) if c.get("move") == "back" else 0
+                blit(im, sp, x + 45 + dx, cy - sp.height / 2, a)
+            if lab:
+                T(im, lab, x + cw_ / 2, y + chh - 72, fit(lab, 42, cw_ - 36, 4), INK, a, "mm", MONT, 4)
             T(im, f"{k + 1:02d}", x + cw_ / 2, y + chh - 30, 22, ctx.acc if on else DIM, a, "mm", MONT, 3)
     return .3, ctx.idx, frame
+
+
+CARD_ICONS = ("hourglass", "pair", "count", "lamp", "ocean")
+
+
+def card_icon(im, name, x, y, w, h, t, a, acc, k=0):
+    """Word-free pictures for s_cards (owner 2026-12-14: no narration-echo text): each one moves.
+    hourglass = sand running down; pair = two squid drifting toward each other, gold '?' between; count = squid silhouettes
+    popping in on a grid, a gold '?' counter; lamp = a diver's light beam sweeping, a squid backing out of it; ocean = a vast
+    dark sea under a wave line, one faint eye glow far down."""
+    cx, cy = x + w / 2, y + h / 2
+    dd = ImageDraw.Draw(im, "RGBA")
+    A = int(255 * a)
+    if name == "hourglass":
+        hw, hh = 120, 170
+        dd.line([(cx - hw, cy - hh), (cx + hw, cy - hh)], fill=INK + (A,), width=8)
+        dd.line([(cx - hw, cy + hh), (cx + hw, cy + hh)], fill=INK + (A,), width=8)
+        dd.line([(cx - hw + 14, cy - hh), (cx - 12, cy), (cx - hw + 14, cy + hh)], fill=INK + (A,), width=5)
+        dd.line([(cx + hw - 14, cy - hh), (cx + 12, cy), (cx + hw - 14, cy + hh)], fill=INK + (A,), width=5)
+        f = .15 + .7 * ((t * .25) % 1)                                  # share of sand already fallen
+        top = (1 - f) * (hh - 20)
+        wt = (hw - 24) * top / hh
+        dd.polygon([(cx - wt, cy - top), (cx + wt, cy - top), (cx, cy - 6)], fill=acc + (A,))
+        bot = f * (hh - 30)
+        dd.polygon([(cx - (hw - 24) * bot / hh - 10, cy + hh - 4), (cx + (hw - 24) * bot / hh + 10, cy + hh - 4),
+                    (cx, cy + hh - 4 - bot)], fill=acc + (A,))
+        dd.line([(cx, cy - 4), (cx, cy + hh - 6 - bot)], fill=acc + (int(A * .8),), width=4)
+    elif name == "pair":
+        sp, _ = sprite("squid", int(w * .52))
+        sp2, _ = sprite("squid", int(w * .52), True)
+        g = ease(prog(t, 0, 2.5))
+        blit(im, sp2, x + 6 + 40 * g - 40, cy - sp.height - 40 + math.sin(t) * 6, a)
+        blit(im, sp, x + w - sp.width - 6 - 40 * g + 40, cy + 40 + math.sin(t + 1) * 6, a)
+        T(im, "?", cx, cy, 120, acc, a * ease(prog(t, .6, 1.2)), "mm", ANTON)
+    elif name == "count":
+        sp, _ = sprite("squid", 112)
+        for j in range(9):
+            q = ease(prog(t, .3 + j * .18, .6 + j * .18))
+            gx, gy = x + 36 + (j % 3) * 124, y + 50 + (j // 3) * 92
+            blit(im, sp, gx, gy, a * q * (.5 if j != 4 else 1))
+        T(im, "?", cx, y + h - 110, 150, acc, a * ease(prog(t, 1.4, 2.0)), "mm", ANTON)
+    elif name == "lamp":
+        dv, _ = sprite("diver", int(w * .42))
+        dx, dy = x + 20, cy - dv.height / 2 - 40
+        blit(im, dv, dx, dy, a)
+        ang = math.radians(8 * math.sin(t * 1.3))
+        ox, oy = dx + dv.width, dy + dv.height / 2
+        L = w * .62
+        pts = [(ox, oy)] + [(ox + L * math.cos(ang + s_), oy + L * math.sin(ang + s_)) for s_ in (-.32, .32)]
+        dd.polygon(pts, fill=(236, 244, 248, int(70 * a)))
+        sq, _ = sprite("squid", int(w * .38), True)
+        back = ease(prog(t, .5, 2.6))
+        blit(im, sq, x + w * .5 + back * 70, cy + 70 + back * 40, a * (1 - .45 * back))
+    elif name == "ocean":
+        wy = y + 120
+        for j in range(5):                                              # deeper = darker bands
+            dd.rectangle((x + 8, wy + j * (h - 140) / 5, x + w - 8, wy + (j + 1) * (h - 140) / 5),
+                         fill=(30 - j * 5, 90 - j * 14, 110 - j * 16, int(200 * a)))
+        pts = [(x + 8 + i * (w - 16) / 24, wy + 10 * math.sin(i * .8 + t * 2)) for i in range(25)]
+        dd.line(pts, fill=INK + (A,), width=4)
+        gx, gy = cx + 60 * math.sin(t * .5), y + h - 70
+        glow_dot(im, gx, gy, 14 + 4 * math.sin(t * 3), acc, a * ease(prog(t, .6, 1.4)))
+    else:
+        raise ValueError(f"card icon {name!r} not in {CARD_ICONS}")
 
 
 def s_big(sc, ctx):

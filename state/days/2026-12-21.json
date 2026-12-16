@@ -61,12 +61,21 @@
   },
   {
    "at": "2026-12-21T10:04:48+04:00",
-   "status": "open",
-   "type": "short"
+   "event": "hamdan bin mohammed chairs executive council meeting approves updated school fees framework",
+   "exp": [
+    "EXP-D-long"
+   ],
+   "kind": "narrated",
+   "seconds": 12.2,
+   "status": "scheduled",
+   "title": "Prince Hamdan Reimagines Global Education For Every Child 🌍",
+   "type": "short",
+   "video_id": "SU11c8v7k5U",
+   "voiced": true
   },
   {
    "at": "2026-12-21T10:46:37+04:00",
-   "status": "open",
+   "status": "skipped",
    "type": "short"
   },
   {
@@ -161,7 +170,7 @@
   },
   {
    "at": "2026-12-21T23:59:39+04:00",
-   "status": "skipped",
+   "status": "open",
    "type": "short"
   },
   {

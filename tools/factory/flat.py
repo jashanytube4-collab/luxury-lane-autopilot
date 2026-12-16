@@ -29,6 +29,30 @@ RED = (224, 69, 43)
 S = 2                                                  # sprite supersampling
 _SP, _BG, _RAYS, _LAND = {}, {}, {}, {}
 
+_PIL_DRAW = getattr(ImageDraw.Draw, "_pil_draw", ImageDraw.Draw)
+
+
+def _draw_blending(im, mode=None):
+    """ImageDraw.Draw that BLENDS translucent ink on a scene frame (frame_canvas() marks it). PIL replaces the pixels
+    (alpha included) when drawing on an RGBA image, and convert('RGB') then shows the raw ink: since the frames became RGBA
+    (8c15071) every full-frame wash in the RGB-era kinds wiped the picture (abyss giant-squid-v3 Medusa red-light shots =
+    flat dark red, glow shots = one dot). Only marked frames change; sprite layers keep PIL's normal replace behaviour."""
+    d = _PIL_DRAW(im, mode)
+    if getattr(im, "_blend_draw", False) and im.mode == "RGBA":
+        d.draw = Image.core.draw(im.im, 1)
+    return d
+
+
+_draw_blending._pil_draw = _PIL_DRAW
+ImageDraw.Draw = _draw_blending
+
+
+def frame_canvas(t, depth, seed):
+    """the RGBA scene frame every kind draws on (backdrop + blending ImageDraw)"""
+    im = backdrop(t, depth, seed).convert("RGBA")
+    im._blend_draw = True
+    return im
+
 
 def rgb(h):
     h = h.lstrip("#")
@@ -779,7 +803,7 @@ def render_scene(sc, prof, idx, chap, d, out: Path, nframes, trans=None):
     try:
         for i in range(nframes):
             t = i / FPS
-            im = backdrop(t, depth, seed).convert("RGBA")    # new kinds (flat_sea/enc/info/set/lab) alpha_composite onto it; tests already pass RGBA
+            im = frame_canvas(t, depth, seed)                 # new kinds (flat_sea/enc/info/set/lab) alpha_composite onto it; tests already pass RGBA
             frame(t + toff + lead, im)                        # video opens on a full picture, not an empty fade-in frame
             e = ease(t / max(d, .1))
             zz = z0 + (z1 - z0) * e

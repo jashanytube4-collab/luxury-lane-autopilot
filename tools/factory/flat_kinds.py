@@ -40,8 +40,8 @@ NEW = ("stage", "encounter", "anatomy", "cam_drop", "split", "timeline", "icon")
 def supported(sc):
     k = sc.get("kind")
     if k == "stage":
-        return (sc.get("bg") in BGS and all(f.get("pose", "stand") in POSES for f in sc.get("figures", []))
-                and all(p.get("name") in PROPS for p in sc.get("props", [])))
+        return (sc.get("bg") in BGS + FSET.BGS and all(f.get("pose", "stand") in POSES + FSET.POSES for f in sc.get("figures", []))
+                and all(p.get("name") in PROPS + FSET.PROPS for p in sc.get("props", [])))
     if k == "encounter":
         return sc.get("action") in ACTIONS or sc.get("action") in FENC.ACTIONS
     if k == "anatomy":
@@ -152,6 +152,8 @@ def _dirv(theta, s):
 
 
 def figure(pen, x, fy, h, pose, t, flip=False, col=SIL, hat=None, k=0, swing=0.0):
+    if pose in FSET.POSES:                                    # batch 7 poses (flat_set.py)
+        return FSET.figure(pen, x, fy, h, pose, t, flip, col, hat, k, swing)
     s = -1 if flip else 1
     bob = math.sin(t * 2.1 + k) * h * .006
     drop = .2 * h if pose == "sit" else 0                     # seated: body lower, thighs forward on a stool
@@ -462,10 +464,11 @@ def s_stage(sc, ctx):
         ev = {"stamp": "impact", "rise": "splash", "wash": "wave", "pile": "impact", "tear": "scratch", "rise_sink": "splash"}.get(p.get("anim"))
         if ev and at > .05:
             ctx.events.append((at, ev))
+    ctx.events.extend(FSET.events(props, figs))
     if bg == "lab":
         ctx.events.extend(LAB.events(props))
         ctx.events.extend((float(f["at"]) + .1, "impact") for f in figs if float(f.get("at", 0)) > .05)
-    hat = "cap" if bg in ("deck", "whaler_deck", "shore") else None
+    hat = "cap" if bg in ("deck", "whaler_deck", "shore", "boat") else None
     deck = bg in ("deck", "whaler_deck")
 
     def P(p):
@@ -479,6 +482,10 @@ def s_stage(sc, ctx):
         x, y = P(p)
         sc_ = float(p.get("scale", 1))
         a = 1.0 if at <= .05 else ease(prog(u, 0, .35))
+        if name in FSET.PROPS or (bg in FSET.BGS and name == "arm"):
+            if layer == FSET.layer(name, bg):
+                FSET.draw(name, im, p, t, u, x, y, sc_, props, figs, bg, a)
+            return
         pen = Pen(im)
         if name in LAB.PROPS:
             if layer == ("back" if name in LAB.WALL else "front"):
@@ -680,6 +687,10 @@ def s_stage(sc, ctx):
                     im.paste(_glow(int(.12 * W), int(.84 * H), 360, (255, 150, 70), "try"), (0, 0), _glow(int(.12 * W), int(.84 * H), 360, (255, 150, 70), "try"))
                 for p in props:
                     draw_prop(im, p, t, "mid")
+        elif bg in FSET.BGS:
+            FSET.background(bg, im, t, motion, light)
+            for p in props:
+                draw_prop(im, p, t, "back")
         elif bg == "lab":
             im.paste(LAB.lab_static(Pen), (0, 0))
             LAB.lamp(im, Pen, t, .85 + .15 * math.sin(t * 11) if "lamp" in motion else 1)
@@ -704,9 +715,11 @@ def s_stage(sc, ctx):
         fp = Pen(im)
         n = len(figs)
         late = []
-        for k, f in enumerate(figs):
-            hh = {"cabin": .56, "page": .62, "lab": LAB.FIG_H}.get(bg, .4) * H
-            fy = {"cabin": .97 * H, "page": 1.02 * H, "shore": .9 * H, "lab": LAB.FIG_Y * H}.get(bg, .93 * H)
+        for k, f in enumerate(figs if bg != "harbour" else []):          # harbour: the diver is drawn with the squid
+            hh = {"cabin": .56, "page": .62, "lab": LAB.FIG_H, **{b: v[0] for b, v in FSET.FIG.items()}}.get(bg, .4) * H
+            fy = {"cabin": .97 * H, "page": 1.02 * H, "shore": .9 * H, "lab": LAB.FIG_Y * H, **{b: v[1] * H for b, v in FSET.FIG.items()}}.get(bg, .93 * H)
+            if bg == "boat":
+                fy += 6 * math.sin(t * 1.1 + .7)
             fa = float(f.get("at", 0))
             if fa > .05:                                      # steps in from the side: slide + fade on its own pen
                 if t < fa:
@@ -714,13 +727,16 @@ def s_stage(sc, ctx):
                 e = ease(prog(t - fa, 0, .45))
                 late.append((f, k, hh, fy, (1 - e) * 140 * (-1 if f.get("flip") else 1), e))
                 continue
-            figure(fp, f.get("x", .5) * W, fy + (6 * math.sin(t * .9) if "rock" in motion else 0), hh, f.get("pose", "stand"), t,
-                   bool(f.get("flip")), hat=f.get("hat", "mitre" if bg == "page" and f.get("pose") == "write" else hat), k=k * 1.7 + n)
+            figure(fp, f.get("x", .5) * W, fy + (6 * math.sin(t * .9) if "rock" in motion and bg != "boat" else 0), hh, f.get("pose", "stand"), t,
+                   bool(f.get("flip")), hat=f.get("hat", "mitre" if bg == "page" and f.get("pose") == "write" else hat), k=k * 1.7 + n,
+                   swing=float(f.get("phase", 0)))
         fp.flush()
         for f, k, hh, fy, dx, e in late:
             lp = Pen(im)
             figure(lp, f.get("x", .5) * W - dx, fy, hh, f.get("pose", "stand"), t, bool(f.get("flip")), hat=f.get("hat", hat), k=k * 1.7 + n)
             lp.flush(e)
+        if bg in FSET.BGS:
+            FSET.front(bg, im, t, motion, figs)
         if bg == "lab":
             st = LAB.bench_front(Pen)
             im.paste(st, (0, 0), st)
@@ -1478,3 +1494,4 @@ F.SCENES.update(glow=FSEA.s_glow)
 from . import flat_info as FINFO  # noqa: E402  (batch 4: split / icon / timeline)
 from . import flat_anat as FANAT  # noqa: E402  (batch 5: anatomy parts)
 from . import flat_enc as FENC  # noqa: E402  (batch 6: the remaining encounter moves)
+from . import flat_set as FSET  # noqa: E402  (batch 7: the last stage sets, poses and props)

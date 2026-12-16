@@ -203,7 +203,7 @@ def convert(plan, timing=None, files=None, root=ROOT, fit=None, length=None, wit
                     fallbacks.append(s["id"])
             else:
                 sc = scene_for(s, without)
-                if sc.get("stage") or sc.get("explainer") or sc.get("doc"):
+                if sc.get("stage") or sc.get("explainer") or sc.get("doc") or sc.get("portrait") or sc.get("street"):
                     sc["cam"] = cam_word(s.get("cam"))                  # full-frame kinds move their own camera (maps_stage/_explain)
                 sc["camera_from"] = dict(s["cam_from"]) if s.get("cam_from") else camera_from(sc["view"], s.get("cam", ""), bool(sc.get("panel") or sc.get("grid") or sc.get("chart")), fit)
             sc["w"] = round(w, 3)
@@ -246,6 +246,8 @@ def main(argv):
         base_path, out = pack_paths(plan["channel"], plan["slug"])
         base = json.loads(base_path.read_text(encoding="utf-8"))
         base.update(slug=out.stem, title=plan["title"], beats=beats[:n])
+        if plan.get("engine"):
+            base["engine"] = plan["engine"]
         out.write_text(json.dumps(base, ensure_ascii=False, indent=1), encoding="utf-8")
         print(f"written {out} (metadata from {base_path.name})")
     return 0

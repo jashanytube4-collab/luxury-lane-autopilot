@@ -137,6 +137,32 @@ def data():
     return _G
 
 
+_PAL = {}
+
+
+def palette_remap(im, pal):
+    """recolour the base map (sea + land + graticule, before any overlay) by luminance into a channel palette:
+    pal = {"sea": [dark, light], "land": [r, g, b]} - sea pixels (Y < ~38) run dark->light, land (Y ~46) lands on `land`,
+    anything brighter keeps rising toward ivory. Cached LUTs; ~10 ms a frame."""
+    key = json.dumps(pal, sort_keys=True)
+    if key not in _PAL:
+        sea0, sea1 = pal.get("sea", [[24, 18, 12], [46, 36, 24]])
+        land = pal.get("land", [58, 48, 36])
+        stops = [(0, (12, 9, 6)), (12, tuple(sea0)), (34, tuple(sea1)), (46, tuple(land)), (120, (150, 126, 92)), (255, (236, 228, 210))]
+        luts = [[], [], []]
+        for v in range(256):
+            for (a, ca), (b, cb) in zip(stops[:-1], stops[1:]):
+                if a <= v <= b:
+                    k = (v - a) / max(b - a, 1)
+                    for ch in range(3):
+                        luts[ch].append(int(ca[ch] + (cb[ch] - ca[ch]) * k))
+                    break
+        _PAL[key] = luts
+    luts = _PAL[key]
+    L = im.convert("L")
+    return Image.merge("RGB", [L.point(luts[c]) for c in range(3)])
+
+
 def find(name):
     n = str(name).lower()
     d = data()["c"]
@@ -498,7 +524,10 @@ class Scene:
         landc = np.zeros((H, W, 3), np.float32) + np.array(LAND, np.float32)
         landc += (D["noise"][:, :, None] - 0.5) * 16
         land = Image.fromarray(np.clip(landc, 0, 255).astype(np.uint8))
-        im = Image.composite(land, sea, mask).convert("RGBA")
+        im = Image.composite(land, sea, mask)
+        if self.prof.get("map_palette"):                           # channel paper look (Boardroom Wars: umber, not navy)
+            im = palette_remap(im, self.prof["map_palette"])
+        im = im.convert("RGBA")
         # fills
         ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         od = ImageDraw.Draw(ov)
@@ -1552,4 +1581,9 @@ def sfx_bank(sr):
     for i in range(w):
         s += a[i] * (xs[i] - s); y[i] = s
     pan = 0.22 * y * np.sin(np.linspace(0, np.pi, w)) ** 2 / (np.abs(y).max() + 1e-6)
-    return {"m_draw": draw, "m_ping": ping, "m_thud": thud, "m_pan": pan}
+    h = int(0.16 * sr)                                   # hoof on a cobbled street: wooden knock + a short gritty scuff
+    th = np.arange(h) / sr
+    knock = np.sin(2 * np.pi * np.cumsum(420 - 1200 * th) / sr) * np.exp(-th * 60)
+    grit = np.convolve(rng.standard_normal(h), np.ones(4) / 4, "same") * np.exp(-th * 45)
+    hoof = ((0.7 * knock + 0.25 * grit) / (np.abs(0.7 * knock + 0.25 * grit).max() + 1e-6) * 0.3).astype(np.float32)
+    return {"m_draw": draw, "m_ping": ping, "m_thud": thud, "m_pan": pan, "m_hoof": hoof}

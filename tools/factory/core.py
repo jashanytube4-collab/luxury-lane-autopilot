@@ -887,6 +887,8 @@ def pick_music(prof):
 def build(pack_path, preview=0):
     pack = json.loads(Path(pack_path).read_text(encoding="utf-8"))
     prof = profile(pack["channel"])
+    if pack.get("engine"):                     # a rebuilt pack may use another engine than the channel's older videos
+        prof["engine"] = pack["engine"]        # (Boardroom Wars v3 = maps kinds; its v1 packs stay docu)
     work = ROOT / "factory" / "out" / pack["channel"] / pack["slug"]
     (work / "tts").mkdir(parents=True, exist_ok=True)
     beats = pack["beats"][:preview] if preview else pack["beats"]

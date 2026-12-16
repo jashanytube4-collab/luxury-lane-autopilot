@@ -29,5 +29,24 @@
  "thumb": {
   "strip": "BOARDROOM WARS",
   "style": "dark boardroom, ONE plot prop (gavel/torn contract), top line statement + red -$N BILLION, gold vs crimson, silhouettes or PD portraits, never living-person caricature"
+ },
+ "map_palette": {
+  "sea": [
+   [
+    26,
+    20,
+    14
+   ],
+   [
+    44,
+    34,
+    23
+   ]
+  ],
+  "land": [
+   72,
+   58,
+   40
+  ]
  }
 }

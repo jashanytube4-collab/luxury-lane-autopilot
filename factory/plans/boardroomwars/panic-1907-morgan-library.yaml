@@ -1,4 +1,5 @@
 channel: boardroomwars
+engine: maps
 slug: panic-1907-morgan-library
 title: The Night J.P. Morgan Locked Bankers In His Library To Stop The Panic Of 1907
 standard: 'ANIMATED ARCHIVE, RICH: one consistent Boardroom Wars style (dark umber/ink paper, gold #c9a227, crimson for losses, ivory text, Montserrat labels / Anton numbers),
@@ -131,7 +132,7 @@ beats:
       view:
         lat: 40.73
         lon: -73.99
-        span: 0.6
+        span: 2.4
       names: false
       pins:
       - name: MORGAN LIBRARY
@@ -374,12 +375,13 @@ beats:
       view: *id002
       names: false
       portrait:
+        file: morgan_steichen_1903.jpg
         q: J. P. Morgan portrait Edward Steichen 1903
         name: J. PIERPONT MORGAN
         role: age 70
         side: l
         frame: oval
-        must: Morgan's face, Steichen 1903 or a Bain photo
+        must: Morgan's face, Steichen 1903 (PD)
         at: 0.05
       types:
       - portrait
@@ -728,11 +730,11 @@ beats:
         color: gold
         at: 0.1
       timeline:
-      - label: 1907 THE PANIC
+      - label: 1907 PANIC
         at: 0.3
-      - label: 1908 A COMMISSION
+      - label: 1908 INQUIRY
         at: 1.3
-      - label: 1913 FEDERAL RESERVE
+      - label: 1913 THE FED
         at: 2.3
       timeline_large: true
     cam: push in slowly
@@ -787,11 +789,13 @@ beats:
       view: *id002
       names: false
       portrait:
-        q: F. Augustus Heinze Bain
+        file: heinze_1904.jpg
+        q: F. Augustus Heinze 1904
+        role: age 37
         name: F. AUGUSTUS HEINZE
         side: r
         frame: oval
-        must: Heinze's face (Bain News Service, PD)
+        must: Heinze's face (1904 photo, PD)
         at: 0.05
       types:
       - portrait

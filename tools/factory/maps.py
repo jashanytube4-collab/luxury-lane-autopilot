@@ -338,7 +338,7 @@ class Scene:
         self.items = {}
         self.build()
         self.close = self.cam1[2] < 0.03                      # ~11 deg wide or less: viewers need names to orient
-        self.name_pts = self.interior_names() if (sc.get("names", True) or self.close) else []
+        self.name_pts = self.interior_names() if ((sc.get("names", True) or self.close) and sc.get("names") != "never") else []   # never = no auto country names even close up
         from . import maps_ff                                 # full-frame kinds (globe / share / fleet ...) draw the whole frame
         self.ff = maps_ff.make(self)
 
@@ -582,7 +582,7 @@ class Scene:
                     bd.line([tuple(q) for q in scr(r).tolist()], fill=(70, 130, 165, 150), width=2 if ww < 0.1 else 1)
         # names
         done = set()
-        if self.sc.get("names", True):
+        if self.sc.get("names", True) and self.sc.get("names") != "never":
             best = {}
             for c, pl, bb in vis:
                 best[id(c)] = max(best.get(id(c), 0), float(pl[:, 0].max() - pl[:, 0].min()))
@@ -595,7 +595,7 @@ class Scene:
                         bd.text((mx, my), c["label"], font=f, fill=(150, 156, 164, 130), anchor="mm")
                         done.add(id(c))
         if self.name_pts:
-            done = done if self.sc.get("names", True) else set()
+            done = done if (self.sc.get("names", True) and self.sc.get("names") != "never") else set()
             filled = {lb[0] for lb in lab}
             for c, (wx, wy) in self.name_pts:            # close-up: centre off screen -> interior point
                 if id(c) in done or c["label"] in filled:

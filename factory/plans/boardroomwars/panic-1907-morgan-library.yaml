@@ -133,29 +133,29 @@ beats:
         lat: 40.73
         lon: -73.99
         span: 2.4
-      names: false
+      names: never
       pins:
       - name: MORGAN LIBRARY
         lat: 40.7492
         lon: -73.9815
         dir: r
-        at: 1.0
+        at: 0.55
       pulse:
       - lat: 40.7492
         lon: -73.9815
         color: gold
-        at: 1.2
+        at: 0.8
         n: 3
       weather:
         snow: true
       chips: []
-    cam: fly from the whole United States down into Manhattan at night, snow drifting
+    cam: fly from the north-east seaboard down into Manhattan at night
     cut: hard
     sfx: riser + thud
     cam_from:
-      lat: 38
-      lon: -96
-      span: 60
+      lat: 41.2
+      lon: -75.5
+      span: 11
     id: 0a
     atype: map
   - kind: map
@@ -315,7 +315,6 @@ beats:
         figures:
         - pose: cards
           x: 0.5
-          name: MORGAN
         props:
         - name: cards
           x: 0.5
@@ -720,7 +719,7 @@ beats:
   - kind: map
     dur: rest
     scene:
-      view: &id003
+      view: &id004
         lat: 38
         lon: -96
         span: 60
@@ -749,21 +748,31 @@ beats:
     dur: rest
     scene:
       view:
-        lat: 46
-        lon: -112.5
-        span: 9
+        lat: 42.6
+        lon: -93.5
+        span: 44
       names: false
       pins:
       - name: BUTTE, MONTANA
         lat: 46.0038
         lon: -112.5348
         dir: r
-        at: 0.3
+        at: 0.25
+      - name: WALL STREET
+        lat: 40.7069
+        lon: -74.0113
+        dir: l
+        at: 0.5
       pulse:
       - lat: 46.0038
         lon: -112.5348
         color: orange
-        at: 0.5
+        at: 0.45
+        n: 2
+      - lat: 40.7069
+        lon: -74.0113
+        color: gold
+        at: 3.1
         n: 2
       chips: []
       timeline:
@@ -771,13 +780,46 @@ beats:
         at: 0.2
       - label: NOV 2 THE DOOR
         at: 1.6
-    cam: fly west from New York to the copper mines
+      arrows:
+      - pts: &id003
+        - - 46.0038
+          - -112.5348
+        - - 45.6
+          - -104.0
+        - - 43.6
+          - -93.0
+        - - 41.9
+          - -87.6
+        - - 41.3
+          - -80.0
+        - - 40.7
+          - -74.0
+        label: ''
+        color: orange
+        at: 0.9
+        dur: 1.7
+      movers:
+      - icon: dot
+        pts: *id003
+        n: 4
+        period: 2.6
+        color: orange
+        at: 1.6
+        loop: true
+        size: 1.2
+      types:
+      - pins
+      - route
+      - movers
+      - pulse
+      - timeline
+    cam: fly west from New York out to the copper mines
     cut: hard
     sfx: riser + ping
     cam_from:
-      lat: 42
-      lon: -90
-      span: 60
+      lat: 41.6
+      lon: -81.0
+      span: 24
     id: 6a
     atype: map
 - i: 7
@@ -1259,7 +1301,7 @@ beats:
   - kind: map
     dur: rest
     scene:
-      view: *id003
+      view: *id004
       names: false
       fill:
       - c: United States of America
@@ -1284,7 +1326,7 @@ beats:
   - kind: map
     dur: rest
     scene:
-      view: *id003
+      view: *id004
       names: false
       explainer:
         name: empty_chair
@@ -1299,7 +1341,7 @@ beats:
     needs:
     - explainer
     fallback:
-      view: *id003
+      view: *id004
       names: false
       pins:
       - name: NO LENDER OF LAST RESO
@@ -2239,7 +2281,7 @@ beats:
   - kind: map
     dur: rest
     scene:
-      view: &id004
+      view: &id005
         lat: 40.708
         lon: -74.01
         span: 0.1
@@ -2275,7 +2317,7 @@ beats:
     needs:
     - street
     fallback:
-      view: *id004
+      view: *id005
       names: false
       pins:
       - name: TRUST CO. OF AMERICA
@@ -2729,7 +2771,7 @@ beats:
   - kind: map
     dur: rest
     scene:
-      view: &id005
+      view: &id006
         lat: 39.5
         lon: -76.5
         span: 14
@@ -2923,7 +2965,7 @@ beats:
   - kind: map
     dur: rest
     scene:
-      view: *id004
+      view: *id005
       names: false
       street:
         area: downtown
@@ -2963,7 +3005,7 @@ beats:
     needs:
     - street
     fallback:
-      view: *id004
+      view: *id005
       names: false
       pins:
       - name: STOCK EXCHANGE
@@ -5313,7 +5355,7 @@ beats:
   - kind: map
     dur: rest
     scene:
-      view: *id005
+      view: *id006
       names: false
       pins:
       - name: NEW YORK
@@ -5598,7 +5640,7 @@ beats:
   - kind: map
     dur: rest
     scene:
-      view: *id003
+      view: *id004
       names: false
       fill:
       - c: United States of America
@@ -6470,7 +6512,7 @@ beats:
   - kind: map
     dur: rest
     scene:
-      view: *id003
+      view: *id004
       names: false
       fill:
       - c: United States of America
@@ -6825,7 +6867,7 @@ beats:
   - kind: map
     dur: rest
     scene:
-      view: *id003
+      view: *id004
       names: false
       pins:
       - name: BOSTON

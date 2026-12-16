@@ -41220,3 +41220,1152 @@ clips:
     crop: [0.11, 0.0, 0.89, 0.78]
     note: budget note story, 2.2 s, hand-planned window (work/s22/script.py), logos/captions cropped, by Rocky 2026-12-15
     credit: Dubai Media Office (official footage)
+  ar-ao-12-15p1:
+    match: 'today|real'
+    yt: 42Kwg3k_k6I
+    parts:
+    - [12.0, 15.1]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: air route story, 3.1 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Dubai Media Office (official footage)
+  ar-jd-12-13p5-s70:
+    match: 'question|beside|flying|start'
+    yt: jHf3PPhUUSA
+    parts:
+    - [12.0, 13.5]
+    crop: [0.0, 0.18, 0.82, 1.0]
+    note: air route story, 1.5 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16, gentle slow motion 0.7x (official film seconds all used elsewhere)
+    credit: AL Jadeed KSA (news report with the video Sheikh Hamdan posted)
+    speed: 0.7
+  ar-jd-36-38-s70:
+    match: 'helicopter|inside|flying|again'
+    yt: jHf3PPhUUSA
+    parts:
+    - [36.0, 38.0]
+    crop: [0.0, 0.18, 0.82, 1.0]
+    note: air route story, 2.0 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16, gentle slow motion 0.7x (official film seconds all used elsewhere)
+    credit: AL Jadeed KSA (news report with the video Sheikh Hamdan posted)
+    speed: 0.7
+  ar-jd-38-40-s70:
+    match: 'helicopter|following|newspaper|aircraft'
+    yt: jHf3PPhUUSA
+    parts:
+    - [38.0, 40.0]
+    crop: [0.0, 0.18, 0.82, 1.0]
+    note: air route story, 2.0 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16, gentle slow motion 0.7x (official film seconds all used elsewhere)
+    credit: AL Jadeed KSA (news report with the video Sheikh Hamdan posted)
+    speed: 0.7
+  ar-jd-32p5-34-s70:
+    match: 'holding|confirm|camera|cannot'
+    yt: jHf3PPhUUSA
+    parts:
+    - [32.5, 34.0]
+    crop: [0.0, 0.18, 0.82, 1.0]
+    note: air route story, 1.5 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16, gentle slow motion 0.7x (official film seconds all used elsewhere)
+    credit: AL Jadeed KSA (news report with the video Sheikh Hamdan posted)
+    speed: 0.7
+  ar-jd-40-42-s70:
+    match: 'holding|confirm|camera|cannot'
+    yt: jHf3PPhUUSA
+    parts:
+    - [40.0, 42.0]
+    crop: [0.0, 0.18, 0.82, 1.0]
+    note: air route story, 2.0 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16, gentle slow motion 0.7x (official film seconds all used elsewhere)
+    credit: AL Jadeed KSA (news report with the video Sheikh Hamdan posted)
+    speed: 0.7
+  ar-jd-189p33-191p93:
+    match: 'holding|confirm|camera|cannot'
+    yt: jHf3PPhUUSA
+    parts:
+    - [189.33, 191.93]
+    crop: [0.0, 0.18, 0.82, 1.0]
+    note: air route story, 2.6 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: AL Jadeed KSA (news report with the video Sheikh Hamdan posted)
+  ar-jd-197p7-199p73:
+    match: 'holding|confirm|camera|cannot'
+    yt: jHf3PPhUUSA
+    parts:
+    - [197.7, 199.73]
+    crop: [0.0, 0.18, 0.82, 1.0]
+    note: air route story, 2.0 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: AL Jadeed KSA (news report with the video Sheikh Hamdan posted)
+  ar-jd-16-18-s70:
+    match: 'inspection|reported|controls|khaleej'
+    yt: jHf3PPhUUSA
+    parts:
+    - [16.0, 18.0]
+    crop: [0.0, 0.18, 0.82, 1.0]
+    note: air route story, 2.0 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16, gentle slow motion 0.7x (official film seconds all used elsewhere)
+    credit: AL Jadeed KSA (news report with the video Sheikh Hamdan posted)
+    speed: 0.7
+  ar-jd-18-20-s70:
+    match: 'inspection|reported|controls|khaleej'
+    yt: jHf3PPhUUSA
+    parts:
+    - [18.0, 20.0]
+    crop: [0.0, 0.18, 0.82, 1.0]
+    note: air route story, 2.0 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16, gentle slow motion 0.7x (official film seconds all used elsewhere)
+    credit: AL Jadeed KSA (news report with the video Sheikh Hamdan posted)
+    speed: 0.7
+  ar-jd-42-43p5-s70:
+    match: 'everyone|showing|else'
+    yt: jHf3PPhUUSA
+    parts:
+    - [42.0, 43.5]
+    crop: [0.0, 0.18, 0.82, 1.0]
+    note: air route story, 1.5 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16, gentle slow motion 0.7x (official film seconds all used elsewhere)
+    credit: AL Jadeed KSA (news report with the video Sheikh Hamdan posted)
+    speed: 0.7
+  ar-hv-64p6-66:
+    match: x
+    yt: 6hALXgBxo0o
+    parts:
+    - [64.6, 66.0]
+    crop: [0.1, 0.1, 0.9, 0.9]
+    note: air route story, 1.4 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Emirates News Agency WAM (official footage)
+  ar-as-47p6-50p2:
+    match: 'strangest|something|closely|camera'
+    yt: OgZM6VPYdi4
+    parts:
+    - [47.6, 50.2]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 2.6 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Dubai Media Office (official footage)
+  ar-gx-70p8-73p2:
+    match: 'strangest|something|closely|camera'
+    yt: 28Z-x4uG-kM
+    parts:
+    - [70.8, 73.2]
+    crop: [0.12, 0.0, 0.89, 0.77]
+    note: air route story, 2.4 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  ar-ao-84-86p4:
+    match: 'strangest|something|closely|camera'
+    yt: 42Kwg3k_k6I
+    parts:
+    - [84.0, 86.4]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: air route story, 2.4 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Dubai Media Office (official footage)
+  ar-gx-77p9-80p3:
+    match: 'strangest|something|closely|camera'
+    yt: 28Z-x4uG-kM
+    parts:
+    - [77.9, 80.3]
+    crop: [0.12, 0.0, 0.89, 0.77]
+    note: air route story, 2.4 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  ar-gs-84-86p5:
+    match: 'mohammed|millions|posted|simply'
+    yt: 9qpDFHviACg
+    parts:
+    - [84.0, 86.5]
+    crop: [0.16, 0.09, 0.84, 0.77]
+    note: air route story, 2.5 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  ar-jb-158p39-161p49:
+    match: 'aircraft|american|company|belongs'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [158.39, 161.49]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 3.1 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-jb-729p13-733p73:
+    match: 'aircraft|american|company|belongs'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [729.13, 733.73]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 4.6 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-jb-277p92-282p12:
+    match: 'landing|airport|station|flight'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [277.92, 282.12]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 4.2 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-jb-481p26-483p76:
+    match: 'stations|nothing|built|both'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [481.26, 483.76]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 2.5 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-jb-381p52-386p22:
+    match: 'stations|electric|company|between'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [381.52, 386.22]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 4.7 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-jb-543p42-546p62:
+    match: 'stations|electric|company|between'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [543.42, 546.62]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 3.2 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-jb-723p13-726p03:
+    match: 'transport|important|called|trials'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [723.13, 726.03]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 2.9 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-jb-146p89-150p29:
+    match: 'passenger|ourselves|watching|instead'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [146.89, 150.29]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 3.4 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-jb-287p42-291p32:
+    match: 'question|honest|today|real'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [287.42, 291.32]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 3.9 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-ap-35p12-39p22:
+    match: 'manager|minutes|twelve|simply'
+    yt: FKyfvLzB55A
+    parts:
+    - [35.12, 39.22]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: air route story, 4.1 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Detroit News (pool video of the flights)
+  ar-hv-86-89p3:
+    match: 'airport|already|station|beside'
+    yt: 6hALXgBxo0o
+    parts:
+    - [86.0, 89.3]
+    crop: [0.1, 0.1, 0.9, 0.9]
+    note: air route story, 3.3 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Emirates News Agency WAM (official footage)
+  ar-ao-19p79-21p65:
+    match: 'today|real'
+    yt: 42Kwg3k_k6I
+    parts:
+    - [19.79, 21.65]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: air route story, 1.9 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Dubai Media Office (official footage)
+  ar-jk-71p93-73p73:
+    match: 'station|next|head'
+    yt: 5SZGO-Ergrw
+    parts:
+    - [71.93, 73.73]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 1.8 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-hd-56p5-59p8:
+    match: 'security|aircraft|airport|safety'
+    yt: Cpt8CGUz-3A
+    parts:
+    - [56.5, 59.8]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 3.3 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Dubai Media Office (official footage)
+  ar-hd-27p4-30:
+    match: 'aircraft|stopped|charged|route'
+    yt: Cpt8CGUz-3A
+    parts:
+    - [27.4, 30.0]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 2.6 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Dubai Media Office (official footage)
+  ar-hd-50p2-52p2:
+    match: 'aircraft|stopped|charged|route'
+    yt: Cpt8CGUz-3A
+    parts:
+    - [50.2, 52.2]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 2.0 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Dubai Media Office (official footage)
+  ar-sh-22p45-25p85:
+    match: 'travellers|building|thousand|seventy'
+    yt: gP-QTPTr-V8
+    parts:
+    - [22.45, 25.85]
+    crop: [0.05, 0.1, 0.87, 0.92]
+    note: air route story, 3.4 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Sharjah24 News (footage of the visit)
+  ar-jb-688p63-692p43:
+    match: 'propellers|straight|point|rises'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [688.63, 692.43]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 3.8 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-jb-641p43-645p63:
+    match: 'forward|plane|flies|tilt'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [641.43, 645.63]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 4.2 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-jb-700p63-703p83:
+    match: 'passengers|behind|pilot|front'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [700.63, 703.83]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 3.2 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-jb-435p27-438p37:
+    match: 'aircraft|today|real'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [435.27, 438.37]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 3.1 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-jb-651p43-655p53:
+    match: 'experienced|aircraft|pilots|nobody'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [651.43, 655.53]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 4.1 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-jb-302p74-306p04:
+    match: 'turnarounds|passengers|everything|rehearsed'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [302.74, 306.04]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 3.3 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-jb-579p39-583p29:
+    match: 'degrees|through|summer|forty'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [579.39, 583.29]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 3.9 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-j3-63p34-68p04:
+    match: 'everyone|part|came|lift'
+    yt: 5RpqYuce6Ao
+    parts:
+    - [63.34, 68.04]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 4.7 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-ap-74p39-78p59:
+    match: 'airport|across|beside|heads'
+    yt: FKyfvLzB55A
+    parts:
+    - [74.39, 78.59]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: air route story, 4.2 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Detroit News (pool video of the flights)
+  ar-jr-118p43-121p53:
+    match: 'here'
+    yt: v0PFTJVvLg0
+    parts:
+    - [118.43, 121.53]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 3.1 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-ao-144-148p1:
+    match: 'remember|looking|coming|person'
+    yt: 42Kwg3k_k6I
+    parts:
+    - [144.0, 148.1]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: air route story, 4.1 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Dubai Media Office (official footage)
+  ar-jy-99p62-102p12:
+    match: 'passengers|thousand|eighty|built'
+    yt: ypljIob6hz0
+    parts:
+    - [99.62, 102.12]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 2.5 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-j2-43p32-45p82:
+    match: 'passengers|thousand|eighty|built'
+    yt: BDNo3VYiOcs
+    parts:
+    - [43.32, 45.82]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 2.5 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-bl-37p5-40p1:
+    match: 'himself|through|trains|walked'
+    yt: qkNR6ArESfc
+    parts:
+    - [37.5, 40.1]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: air route story, 2.6 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Dubai Media Office (official footage)
+  ar-bl-20-22p5:
+    match: 'himself|through|trains|walked'
+    yt: qkNR6ArESfc
+    parts:
+    - [20.0, 22.5]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: air route story, 2.5 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Dubai Media Office (official footage)
+  ar-bl-57p6-61p9:
+    match: 'landing|station|ticket|today'
+    yt: qkNR6ArESfc
+    parts:
+    - [57.6, 61.9]
+    crop: [0.03, 0.14, 0.97, 0.845]
+    note: air route story, 4.3 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Dubai Media Office (official footage)
+  ar-j3-82p73-85p73:
+    match: 'paying|brings|nobody|number'
+    yt: 5RpqYuce6Ao
+    parts:
+    - [82.73, 85.73]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 3.0 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-jy-44p25-47p05:
+    match: 'estimate|official|figure|fare'
+    yt: ypljIob6hz0
+    parts:
+    - [44.25, 47.05]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 2.8 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-dd-34p45-36p45:
+    match: 'announced|price|joby'
+    yt: eQSM9Jix0B0
+    parts:
+    - [34.45, 36.45]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: air route story, 2.0 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: DD India (news report with the video Sheikh Hamdan posted)
+  ar-ap-69p05-72p45:
+    match: 'transport|authority|official|decided'
+    yt: FKyfvLzB55A
+    parts:
+    - [69.05, 72.45]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: air route story, 3.4 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Detroit News (pool video of the flights)
+  ar-ap-241p09-244p49:
+    match: 'transport|authority|official|decided'
+    yt: FKyfvLzB55A
+    parts:
+    - [241.09, 244.49]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: air route story, 3.4 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Detroit News (pool video of the flights)
+  ar-jr-72p22-74p92:
+    match: 'helicopter|cheaper|taking|today'
+    yt: v0PFTJVvLg0
+    parts:
+    - [72.22, 74.92]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 2.7 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-ap-153p04-156p24:
+    match: 'almost|careem|across|costs'
+    yt: FKyfvLzB55A
+    parts:
+    - [153.04, 156.24]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: air route story, 3.2 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Detroit News (pool video of the flights)
+  ar-ap-148p4-152p6:
+    match: 'promise|changes|luxury|moves'
+    yt: FKyfvLzB55A
+    parts:
+    - [148.4, 152.6]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: air route story, 4.2 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Detroit News (pool video of the flights)
+  ar-jr-51p33-53p83:
+    match: 'between|stands|still|seat'
+    yt: v0PFTJVvLg0
+    parts:
+    - [51.33, 53.83]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 2.5 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-dd-29p98-31p88:
+    match: 'according|company|things|four'
+    yt: eQSM9Jix0B0
+    parts:
+    - [29.98, 31.88]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: air route story, 1.9 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: DD India (news report with the video Sheikh Hamdan posted)
+  ar-jr-21p1-25p4:
+    match: 'authorities|regulators|approvals|aircraft'
+    yt: v0PFTJVvLg0
+    parts:
+    - [21.1, 25.4]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 4.3 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-j2-10p74-13p74:
+    match: 'passengers|training|flights|pilots'
+    yt: BDNo3VYiOcs
+    parts:
+    - [10.74, 13.74]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 3.0 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-jr-121p94-124p94:
+    match: 'passengers|training|flights|pilots'
+    yt: v0PFTJVvLg0
+    parts:
+    - [121.94, 124.94]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 3.0 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-jr-66p85-69p05:
+    match: 'aircraft|expected|arrive|second'
+    yt: v0PFTJVvLg0
+    parts:
+    - [66.85, 69.05]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 2.2 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-jr-89p63-91p79:
+    match: 'aircraft|expected|arrive|second'
+    yt: v0PFTJVvLg0
+    parts:
+    - [89.63, 91.79]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 2.2 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-ao-178-180p1:
+    match: 'question|beside|flying|start'
+    yt: 42Kwg3k_k6I
+    parts:
+    - [178.0, 180.1]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: air route story, 2.1 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Dubai Media Office (official footage)
+  ar-ao-193p09-195p17:
+    match: 'question|beside|flying|start'
+    yt: 42Kwg3k_k6I
+    parts:
+    - [193.09, 195.17]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: air route story, 2.1 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Dubai Media Office (official footage)
+  ar-jd-24p18-26p56-s70:
+    match: 'helicopter|inside|flying|again'
+    yt: jHf3PPhUUSA
+    parts:
+    - [24.18, 26.56]
+    crop: [0.0, 0.18, 0.82, 1.0]
+    note: air route story, 2.4 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16, gentle slow motion 0.7x (official film seconds all used elsewhere)
+    credit: AL Jadeed KSA (news report with the video Sheikh Hamdan posted)
+    speed: 0.7
+  ar-jd-227-229p6:
+    match: 'helicopter|inside|flying|again'
+    yt: jHf3PPhUUSA
+    parts:
+    - [227.0, 229.6]
+    crop: [0.0, 0.18, 0.82, 1.0]
+    note: air route story, 2.6 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: AL Jadeed KSA (news report with the video Sheikh Hamdan posted)
+  ar-jd-222p2-224p8:
+    match: 'helicopter|following|newspaper|aircraft'
+    yt: jHf3PPhUUSA
+    parts:
+    - [222.2, 224.8]
+    crop: [0.0, 0.18, 0.82, 1.0]
+    note: air route story, 2.6 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: AL Jadeed KSA (news report with the video Sheikh Hamdan posted)
+  ar-hv-47p5-49p7:
+    match: 'helicopter|flights|shared|again'
+    yt: 6hALXgBxo0o
+    parts:
+    - [47.5, 49.7]
+    crop: [0.1, 0.1, 0.9, 0.9]
+    note: air route story, 2.2 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Emirates News Agency WAM (official footage)
+  ar-jd-48p08-50p21-s70:
+    match: 'helicopter|flights|shared|again'
+    yt: jHf3PPhUUSA
+    parts:
+    - [48.08, 50.21]
+    crop: [0.0, 0.18, 0.82, 1.0]
+    note: air route story, 2.1 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16, gentle slow motion 0.7x (official film seconds all used elsewhere)
+    credit: AL Jadeed KSA (news report with the video Sheikh Hamdan posted)
+    speed: 0.7
+  ar-ao-131p1-135p5:
+    match: 'alternate|tallest|through|another'
+    yt: 42Kwg3k_k6I
+    parts:
+    - [131.1, 135.5]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: air route story, 4.4 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Dubai Media Office (official footage)
+  ar-jd-205p73-208p13:
+    match: 'inspection|reported|controls|khaleej'
+    yt: jHf3PPhUUSA
+    parts:
+    - [205.73, 208.13]
+    crop: [0.0, 0.18, 0.82, 1.0]
+    note: air route story, 2.4 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: AL Jadeed KSA (news report with the video Sheikh Hamdan posted)
+  ar-gx-26p5-29p3:
+    match: 'answer|posted|single|under'
+    yt: 28Z-x4uG-kM
+    parts:
+    - [26.5, 29.3]
+    crop: [0.12, 0.0, 0.89, 0.77]
+    note: air route story, 2.8 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  ar-as-37p5-40p3:
+    match: 'answer|posted|single|under'
+    yt: OgZM6VPYdi4
+    parts:
+    - [37.5, 40.3]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 2.8 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Dubai Media Office (official footage)
+  ar-gx-37-39p7:
+    match: 'answer|posted|single|under'
+    yt: 28Z-x4uG-kM
+    parts:
+    - [37.0, 39.7]
+    crop: [0.12, 0.0, 0.89, 0.77]
+    note: air route story, 2.7 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  ar-ao-112p6-115p3:
+    match: 'answer|posted|single|under'
+    yt: 42Kwg3k_k6I
+    parts:
+    - [112.6, 115.3]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: air route story, 2.7 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Dubai Media Office (official footage)
+  ar-gx-53-55p7:
+    match: 'answer|posted|single|under'
+    yt: 28Z-x4uG-kM
+    parts:
+    - [53.0, 55.7]
+    crop: [0.12, 0.0, 0.89, 0.77]
+    note: air route story, 2.7 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  ar-gx-50-52p7:
+    match: 'answer|posted|single|under'
+    yt: 28Z-x4uG-kM
+    parts:
+    - [50.0, 52.7]
+    crop: [0.12, 0.0, 0.89, 0.77]
+    note: air route story, 2.7 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  ar-jb-561p92-564p82:
+    match: 'transport|important|called|trials'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [561.92, 564.82]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 2.9 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-jb-489p26-492p66:
+    match: 'passenger|ourselves|watching|instead'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [489.26, 492.66]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 3.4 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-jb-547p92-551p82:
+    match: 'question|honest|today|real'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [547.92, 551.82]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 3.9 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-jb-518p76-523p06:
+    match: 'international|travellers|million|through'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [518.76, 523.06]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 4.3 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-dd-41p28-44p78:
+    match: 'airport|station|joined|metro'
+    yt: eQSM9Jix0B0
+    parts:
+    - [41.28, 44.78]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: air route story, 3.5 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: DD India (news report with the video Sheikh Hamdan posted)
+  ar-jb-313p74-317p54:
+    match: 'propellers|straight|point|rises'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [313.74, 317.54]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 3.8 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-jb-426p77-429p77:
+    match: 'batteries|exhaust|power|comes'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [426.77, 429.77]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 3.0 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-jb-656p43-659p53:
+    match: 'aircraft|today|real'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [656.43, 659.53]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 3.1 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-jb-417p77-421p07:
+    match: 'turnarounds|passengers|everything|rehearsed'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [417.77, 421.07]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 3.3 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-dd-23p25-25p75:
+    match: 'everyone|part|came|lift'
+    yt: eQSM9Jix0B0
+    parts:
+    - [23.25, 25.75]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: air route story, 2.5 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: DD India (news report with the video Sheikh Hamdan posted)
+  ar-j3-21p55-25p25:
+    match: 'busiest|towers|sheikh|zayed'
+    yt: 5RpqYuce6Ao
+    parts:
+    - [21.55, 25.25]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 3.7 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-jy-108p75-111p55:
+    match: 'aircraft|charger|quarter|again'
+    yt: ypljIob6hz0
+    parts:
+    - [108.75, 111.55]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 2.8 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-ap-215p38-218p98:
+    match: 'hundred|dirhams|careful|online'
+    yt: FKyfvLzB55A
+    parts:
+    - [215.38, 218.98]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: air route story, 3.6 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Detroit News (pool video of the flights)
+  ar-j3-26p59-29p39:
+    match: 'estimate|official|figure|fare'
+    yt: 5RpqYuce6Ao
+    parts:
+    - [26.59, 29.39]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 2.8 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-j2-52p95-56p35:
+    match: 'aircraft|daylight|between|sunrise'
+    yt: BDNo3VYiOcs
+    parts:
+    - [52.95, 56.35]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 3.4 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-jr-144p26-147p46:
+    match: 'jumeirah|atlantis|stations|beside'
+    yt: v0PFTJVvLg0
+    parts:
+    - [144.26, 147.46]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 3.2 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-jr-159p77-162p97:
+    match: 'jumeirah|atlantis|stations|beside'
+    yt: v0PFTJVvLg0
+    parts:
+    - [159.77, 162.97]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 3.2 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-jr-154p27-158p87:
+    match: 'approvals|manager|launch|decide'
+    yt: v0PFTJVvLg0
+    parts:
+    - [154.27, 158.87]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 4.6 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-dd-18p65-20p35:
+    match: 'everyone|showing|else'
+    yt: eQSM9Jix0B0
+    parts:
+    - [18.65, 20.35]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: air route story, 1.7 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: DD India (news report with the video Sheikh Hamdan posted)
+  ar-j3-13p58-17p58:
+    match: 'passenger|ordinary|normal|arrive'
+    yt: 5RpqYuce6Ao
+    parts:
+    - [13.58, 17.58]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 4.0 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-j3-74p64-78p64:
+    match: 'subscribe|thousand|comments|choice'
+    yt: 5RpqYuce6Ao
+    parts:
+    - [74.64, 78.64]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 4.0 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-as-41-43p4:
+    match: 'strangest|something|closely|camera'
+    yt: OgZM6VPYdi4
+    parts:
+    - [41.0, 43.4]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 2.4 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Dubai Media Office (official footage)
+  ar-gs-45p5-47p8:
+    match: 'mohammed|millions|posted|simply'
+    yt: 9qpDFHviACg
+    parts:
+    - [45.5, 47.8]
+    crop: [0.16, 0.09, 0.84, 0.77]
+    note: air route story, 2.3 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  ar-ao-182p5-184p8:
+    match: 'mohammed|millions|posted|simply'
+    yt: 42Kwg3k_k6I
+    parts:
+    - [182.5, 184.8]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: air route story, 2.3 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Dubai Media Office (official footage)
+  ar-hd-37p5-39p8:
+    match: 'mohammed|millions|posted|simply'
+    yt: Cpt8CGUz-3A
+    parts:
+    - [37.5, 39.8]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 2.3 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Dubai Media Office (official footage)
+  ar-hv-106-110:
+    match: 'already|special|through|booked'
+    yt: 6hALXgBxo0o
+    parts:
+    - [106.0, 110.0]
+    crop: [0.1, 0.1, 0.9, 0.9]
+    note: air route story, 4.0 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Emirates News Agency WAM (official footage)
+  ar-hv-13p5-17p6:
+    match: 'including|booking|station|waiting'
+    yt: 6hALXgBxo0o
+    parts:
+    - [13.5, 17.6]
+    crop: [0.1, 0.1, 0.9, 0.9]
+    note: air route story, 4.1 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Emirates News Agency WAM (official footage)
+  ar-ao-51-54p3:
+    match: 'airport|already|station|beside'
+    yt: 42Kwg3k_k6I
+    parts:
+    - [51.0, 54.3]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: air route story, 3.3 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Dubai Media Office (official footage)
+  ar-hd-20-21p9:
+    match: 'aircraft|stopped|charged|route'
+    yt: Cpt8CGUz-3A
+    parts:
+    - [20.0, 21.9]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 1.9 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Dubai Media Office (official footage)
+  ar-hd-12-14p9:
+    match: 'commercial|authority|certified|aviation'
+    yt: Cpt8CGUz-3A
+    parts:
+    - [12.0, 14.9]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 2.9 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Dubai Media Office (official footage)
+  ar-hd-53-55p9:
+    match: 'commercial|authority|certified|aviation'
+    yt: Cpt8CGUz-3A
+    parts:
+    - [53.0, 55.9]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 2.9 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Dubai Media Office (official footage)
+  ar-jb-66p6-69:
+    match: 'helicopter|between|plane|small'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [66.6, 69.0]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 2.4 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-jb-694p63-697p23:
+    match: 'helicopter|between|plane|small'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [694.63, 697.23]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 2.6 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-jb-359p34-363p04:
+    match: 'kilometres|hundred|roughly|twenty'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [359.34, 363.04]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 3.7 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-jb-72p39-76p09:
+    match: 'kilometres|hundred|roughly|twenty'
+    yt: 1fhdf5Tj4SE
+    parts:
+    - [72.39, 76.09]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 3.7 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-gs-64p5-68p7:
+    match: 'university|american|exchange|station'
+    yt: 9qpDFHviACg
+    parts:
+    - [64.5, 68.7]
+    crop: [0.16, 0.09, 0.84, 0.77]
+    note: air route story, 4.2 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  ar-gs-74p5-78:
+    match: 'further|pushing|network|keeps'
+    yt: 9qpDFHviACg
+    parts:
+    - [74.5, 78.0]
+    crop: [0.16, 0.09, 0.84, 0.77]
+    note: air route story, 3.5 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  ar-ap-99p85-101p85:
+    match: 'announced|price|joby'
+    yt: FKyfvLzB55A
+    parts:
+    - [99.85, 101.85]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: air route story, 2.0 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Detroit News (pool video of the flights)
+  ar-ap-245p59-248p79:
+    match: 'almost|careem|across|costs'
+    yt: FKyfvLzB55A
+    parts:
+    - [245.59, 248.79]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: air route story, 3.2 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Detroit News (pool video of the flights)
+  ar-ap-178p63-182p83:
+    match: 'promise|changes|luxury|moves'
+    yt: FKyfvLzB55A
+    parts:
+    - [178.63, 182.83]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: air route story, 4.2 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Detroit News (pool video of the flights)
+  ar-ao-23p5-25p9:
+    match: 'helicopter|inside|flying|again'
+    yt: 42Kwg3k_k6I
+    parts:
+    - [23.5, 25.9]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: air route story, 2.4 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Dubai Media Office (official footage)
+  ar-ao-81p5-83p2:
+    match: 'everyone|showing|else'
+    yt: 42Kwg3k_k6I
+    parts:
+    - [81.5, 83.2]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: air route story, 1.7 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Dubai Media Office (official footage)
+  ar-ap-1p15-4p65:
+    match: 'paperwork|aircraft|stations|missing'
+    yt: FKyfvLzB55A
+    parts:
+    - [1.15, 4.65]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: air route story, 3.5 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Detroit News (pool video of the flights)
+  ar-ap-236p65-240p15:
+    match: 'paperwork|aircraft|stations|missing'
+    yt: FKyfvLzB55A
+    parts:
+    - [236.65, 240.15]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: air route story, 3.5 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Detroit News (pool video of the flights)
+  ar-gs-40p5-44p5:
+    match: 'subscribe|thousand|comments|choice'
+    yt: 9qpDFHviACg
+    parts:
+    - [40.5, 44.5]
+    crop: [0.16, 0.09, 0.84, 0.77]
+    note: air route story, 4.0 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  ar-jy-29p85-31p45:
+    match: 'starts|phone'
+    yt: ypljIob6hz0
+    parts:
+    - [29.85, 31.45]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 1.6 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-j2-24p38-28p28:
+    match: 'launch|nobody|button|flight'
+    yt: BDNo3VYiOcs
+    parts:
+    - [24.38, 28.28]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 3.9 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-ao-151-154p3:
+    match: 'security|aircraft|airport|safety'
+    yt: 42Kwg3k_k6I
+    parts:
+    - [151.0, 154.3]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: air route story, 3.3 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Dubai Media Office (official footage)
+  ar-hv-29p5-34:
+    match: 'building|finished|walked|halls'
+    yt: 6hALXgBxo0o
+    parts:
+    - [29.5, 34.0]
+    crop: [0.1, 0.1, 0.9, 0.9]
+    note: air route story, 4.5 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Emirates News Agency WAM (official footage)
+  ar-j3-88p7-93p1:
+    match: 'minutes|thirty|forty|takes'
+    yt: 5RpqYuce6Ao
+    parts:
+    - [88.7, 93.1]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 4.4 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-gs-69-72p5:
+    match: 'station|towers|marina|second'
+    yt: 9qpDFHviACg
+    parts:
+    - [69.0, 72.5]
+    crop: [0.16, 0.09, 0.84, 0.77]
+    note: air route story, 3.5 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  ar-ap-192p64-196p14:
+    match: 'further|pushing|network|keeps'
+    yt: FKyfvLzB55A
+    parts:
+    - [192.64, 196.14]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: air route story, 3.5 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Detroit News (pool video of the flights)
+  ar-jy-81p48-83p38:
+    match: 'according|company|things|four'
+    yt: ypljIob6hz0
+    parts:
+    - [81.48, 83.38]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 1.9 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Joby Aviation (company film)
+  ar-jd-122p92-124p52-s70:
+    match: 'helicopter|following|newspaper|aircraft'
+    yt: jHf3PPhUUSA
+    parts:
+    - [122.92, 124.52]
+    crop: [0.0, 0.18, 0.82, 1.0]
+    note: air route story, 1.6 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16, gentle slow motion 0.7x (official film seconds all used elsewhere)
+    credit: AL Jadeed KSA (news report with the video Sheikh Hamdan posted)
+    speed: 0.7
+  ar-ao-94-96p3:
+    match: 'helicopter|following|newspaper|aircraft'
+    yt: 42Kwg3k_k6I
+    parts:
+    - [94.0, 96.3]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: air route story, 2.3 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Dubai Media Office (official footage)
+  ar-jd-150-154p2-s70:
+    match: 'belonged|matters|years|above'
+    yt: jHf3PPhUUSA
+    parts:
+    - [150.0, 154.2]
+    crop: [0.0, 0.18, 0.82, 1.0]
+    note: air route story, 4.2 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16, gentle slow motion 0.7x (official film seconds all used elsewhere)
+    credit: AL Jadeed KSA (news report with the video Sheikh Hamdan posted)
+    speed: 0.7
+  ar-gx-40-42p8:
+    match: 'international|kilometres|quarters|electric'
+    yt: 28Z-x4uG-kM
+    parts:
+    - [40.0, 42.8]
+    crop: [0.12, 0.0, 0.89, 0.77]
+    note: air route story, 2.8 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  ar-as-44-46p8:
+    match: 'international|kilometres|quarters|electric'
+    yt: OgZM6VPYdi4
+    parts:
+    - [44.0, 46.8]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 2.8 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Dubai Media Office (official footage)
+  ar-gx-56-58p8:
+    match: 'international|kilometres|quarters|electric'
+    yt: 28Z-x4uG-kM
+    parts:
+    - [56.0, 58.8]
+    crop: [0.12, 0.0, 0.89, 0.77]
+    note: air route story, 2.8 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  ar-as-65-67p8:
+    match: 'international|kilometres|quarters|electric'
+    yt: OgZM6VPYdi4
+    parts:
+    - [65.0, 67.8]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 2.8 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Dubai Media Office (official footage)
+  ar-as-9-11p8:
+    match: 'international|kilometres|quarters|electric'
+    yt: OgZM6VPYdi4
+    parts:
+    - [9.0, 11.8]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: air route story, 2.8 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16
+    credit: Dubai Media Office (official footage)
+  ar-jd-184p35-185p85-s70:
+    match: 'helicopter|flights|shared|again'
+    yt: jHf3PPhUUSA
+    parts:
+    - [184.35, 185.85]
+    crop: [0.0, 0.18, 0.82, 1.0]
+    note: air route story, 1.5 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16, gentle slow motion 0.7x (official film seconds all used elsewhere)
+    credit: AL Jadeed KSA (news report with the video Sheikh Hamdan posted)
+    speed: 0.7

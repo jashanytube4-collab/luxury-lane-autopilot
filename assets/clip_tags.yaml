@@ -17255,6 +17255,10 @@ sb-352806687:
   - gold
   - money
   - note
+  - pay
+  - paying
+  - payment
+  - price
   - silver
   - uae
   - wallet
@@ -66010,3 +66014,2018 @@ clip:nt-ph-200p64-202p84:
   - police
   - room
   - security
+sb-347331495:
+  arab_people: null
+  desc: 'Stock: an air traffic control tower at an airport with a plane flying past, the regulators of the sky'
+  people: false
+  tags:
+  - airport
+  - authority
+  - aviation
+  - control
+  - plane
+  - regulators
+  - tower
+sb-354327942:
+  arab_people: null
+  desc: 'Stock: travellers with suitcases walking through an airport arrivals hall'
+  people: true
+  tags:
+  - airport
+  - arrivals
+  - hall
+  - passengers
+  - suitcases
+  - travellers
+  faces: false
+sb-358052384:
+  arab_people: null
+  desc: 'Stock: two travellers with suitcases walk out of an airport, seen from behind'
+  people: true
+  tags:
+  - airport
+  - arrivals
+  - passengers
+  - suitcases
+  - traveller
+  - travellers
+  faces: false
+sb-347567307:
+  arab_people: null
+  desc: 'Stock: a hand holds a phone with a ride app on the back seat of a car'
+  people: true
+  tags:
+  - app
+  - booking
+  - car
+  - hand
+  - phone
+  - ride
+  - smartphone
+  faces: false
+sb-6914310:
+  arab_people: null
+  desc: 'Stock: a phone tapped on a card machine, paying through an app'
+  people: true
+  tags:
+  - app
+  - hand
+  - pay
+  - paying
+  - payment
+  - phone
+  - uber
+  faces: false
+sb-352803671:
+  arab_people: null
+  desc: 'Stock: a taxi driver steers through Dubai traffic, seen from the back seat'
+  people: true
+  tags:
+  - car
+  - careem
+  - driving
+  - dubai
+  - ride
+  - taxi
+  - traffic
+  - uber
+  faces: false
+sb-351922303:
+  arab_people: null
+  desc: 'Stock: a Dubai Metro station with its golden curved roof beside Sheikh Zayed Road'
+  people: false
+  tags:
+  - dubai
+  - line
+  - metro
+  - railway
+  - red
+  - station
+sb-353663126:
+  arab_people: null
+  desc: 'Stock: a traveller holds a passport and boarding pass at an airport check-in hall, hands only'
+  people: true
+  tags:
+  - airport
+  - boarding
+  - check
+  - hall
+  - pass
+  - passport
+  - traveller
+  faces: false
+sb-351990566:
+  arab_people: null
+  desc: 'Stock: an electric car charging, the cable plugged in, close-up'
+  people: false
+  tags:
+  - batteries
+  - battery
+  - cable
+  - charger
+  - charging
+  - electric
+  - power
+sb-353442258:
+  arab_people: null
+  desc: 'Stock: an electric car on charge, the plug in its socket, close-up'
+  people: false
+  tags:
+  - battery
+  - cable
+  - charger
+  - charging
+  - electric
+  - plug
+  - power
+sb-348460693:
+  arab_people: null
+  desc: 'Stock: a hand fills in a pre-flight checklist in a cockpit, a tablet beside it'
+  people: true
+  tags:
+  - aircraft
+  - checklist
+  - cockpit
+  - drills
+  - emergency
+  - inspector
+  - pilot
+  - tablet
+  faces: false
+sb-354023445:
+  arab_people: null
+  desc: 'Stock: an official stamps a document at a desk, the approval and sign-off'
+  people: true
+  tags:
+  - aircraft
+  - approval
+  - desk
+  - document
+  - official
+  - sign
+  - stamp
+  faces: false
+sb-2957081:
+  arab_people: null
+  desc: 'Stock: the towers of Downtown Dubai and Business Bay from high above'
+  people: false
+  tags:
+  - aerial
+  - city
+  - downtown
+  - dubai
+  - skyline
+  - towers
+  - view
+sb-347548818:
+  arab_people: null
+  desc: 'Stock: hands scrolling a phone, reading the news online'
+  people: true
+  tags:
+  - browser
+  - hands
+  - news
+  - online
+  - phone
+  - price
+  - scrolling
+  - smartphone
+  faces: false
+sb-354386436:
+  arab_people: null
+  desc: 'Stock: the Burj Al Arab and the Dubai coast seen from a helicopter high above'
+  people: false
+  tags:
+  - aerial
+  - city
+  - coast
+  - dubai
+  - flights
+  - helicopter
+  - over
+  - view
+sb-358032550:
+  arab_people: null
+  desc: 'Stock: the Dubai towers poking out of a thick sea of fog, from the air'
+  people: false
+  tags:
+  - aerial
+  - city
+  - dubai
+  - fog
+  - morning
+  - skyline
+  - thick
+  - towers
+sb-354568767:
+  arab_people: null
+  desc: 'Stock: a helicopter pilot flies over the Dubai skyline, seen from behind'
+  people: true
+  tags:
+  - above
+  - dubai
+  - flight
+  - helicopter
+  - pilot
+  - sky
+  - skyline
+  - view
+  faces: false
+clip:ar-ao-12-15p1:
+  arab_people: true
+  desc: 'The Dubai Airshow stands: jets, models and screens'
+  hamdan: 0.0
+  people: true
+  tags:
+  - aircraft
+  - airshow
+  - aviation
+  - jets
+  - stands
+clip:ar-jd-12-13p5-s70:
+  arab_people: null
+  desc: 'The video of the first Dubai air taxi flight as it was posted online: the view from a helicopter beside the air taxi over Dubai Marina and the city'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - city
+  - dubai
+  - flight
+  - helicopter
+  - marina
+  - taxi
+  - view
+clip:ar-jd-36-38-s70:
+  arab_people: null
+  desc: 'The video of the first Dubai air taxi flight as it was posted online: the view from a helicopter beside the air taxi over Dubai Marina and the city'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - city
+  - dubai
+  - flight
+  - helicopter
+  - marina
+  - taxi
+  - view
+clip:ar-jd-38-40-s70:
+  arab_people: null
+  desc: 'The video of the first Dubai air taxi flight as it was posted online: the view from a helicopter beside the air taxi over Dubai Marina and the city'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - city
+  - dubai
+  - flight
+  - helicopter
+  - marina
+  - taxi
+  - view
+clip:ar-jd-32p5-34-s70:
+  arab_people: false
+  desc: 'Inside a helicopter beside the air taxi: a man in a headset looks out over Dubai'
+  hamdan: 0.0
+  people: true
+  tags:
+  - air
+  - city
+  - dubai
+  - headset
+  - helicopter
+  - taxi
+  - view
+clip:ar-jd-40-42-s70:
+  arab_people: null
+  desc: 'The video of the first Dubai air taxi flight as it was posted online: the view from a helicopter beside the air taxi over Dubai Marina and the city'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - city
+  - dubai
+  - flight
+  - helicopter
+  - marina
+  - taxi
+  - view
+clip:ar-jd-189p33-191p93:
+  arab_people: null
+  desc: 'The video of the first Dubai air taxi flight as it was posted online: the view from a helicopter beside the air taxi over Dubai Marina and the city'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - city
+  - dubai
+  - flight
+  - helicopter
+  - marina
+  - taxi
+  - view
+clip:ar-jd-197p7-199p73:
+  arab_people: null
+  desc: 'The video of the first Dubai air taxi flight as it was posted online: the view from a helicopter beside the air taxi over Dubai Marina and the city'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - city
+  - dubai
+  - flight
+  - helicopter
+  - marina
+  - taxi
+  - view
+clip:ar-jd-16-18-s70:
+  arab_people: null
+  desc: 'The video of the first Dubai air taxi flight as it was posted online: the view from a helicopter beside the air taxi over Dubai Marina and the city'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - city
+  - dubai
+  - flight
+  - helicopter
+  - marina
+  - taxi
+  - view
+clip:ar-jd-18-20-s70:
+  arab_people: null
+  desc: 'The video of the first Dubai air taxi flight as it was posted online: the view from a helicopter beside the air taxi over Dubai Marina and the city'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - city
+  - dubai
+  - flight
+  - helicopter
+  - marina
+  - taxi
+  - view
+clip:ar-jd-42-43p5-s70:
+  arab_people: null
+  desc: 'The video of the first Dubai air taxi flight as it was posted online: the view from a helicopter beside the air taxi over Dubai Marina and the city'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - city
+  - dubai
+  - flight
+  - helicopter
+  - marina
+  - taxi
+  - view
+clip:ar-hv-64p6-66:
+  arab_people: true
+  desc: 'Prince Hamdan tours the finished Dubai air taxi station at the airport: the check-in desk with the Uber sign, the charging room and the landing pad'
+  hamdan: 0.85
+  people: true
+  tags:
+  - air
+  - aircraft
+  - airport
+  - charging
+  - station
+  - taxi
+clip:ar-as-47p6-50p2:
+  arab_people: true
+  desc: 'Prince Hamdan tours the Dubai Airshow: the aircraft and the jet engines on show'
+  hamdan: 0.85
+  people: true
+  tags:
+  - aircraft
+  - airport
+  - airshow
+  - aviation
+  - engine
+clip:ar-gx-70p8-73p2:
+  arab_people: true
+  desc: Prince Hamdan walks through the GITEX technology show with his team
+  hamdan: 0.85
+  people: true
+  tags:
+  - show
+  - stands
+  - technology
+  - visitors
+clip:ar-ao-84-86p4:
+  arab_people: true
+  desc: 'Prince Hamdan visits the stands of the Dubai Airshow: the jets, the models and the screens'
+  hamdan: 0.85
+  people: true
+  tags:
+  - aircraft
+  - airshow
+  - aviation
+  - jets
+  - stands
+clip:ar-gx-77p9-80p3:
+  arab_people: true
+  desc: Prince Hamdan walks through the GITEX technology show with his team
+  hamdan: 0.85
+  people: true
+  tags:
+  - show
+  - stands
+  - technology
+  - visitors
+clip:ar-gs-84-86p5:
+  arab_people: true
+  desc: Prince Hamdan stands with Joby and transport officials in front of the model of the first air taxi station
+  hamdan: 0.85
+  people: true
+  tags:
+  - air
+  - aircraft
+  - model
+  - officials
+  - station
+  - taxi
+clip:ar-jb-158p39-161p49:
+  arab_people: null
+  desc: 'Joby Aviation test flights: the electric air taxi tilting its propellers over the desert at sunset'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - desert
+  - electric
+  - flight
+  - taxi
+clip:ar-jb-729p13-733p73:
+  arab_people: null
+  desc: 'Joby Aviation test flights: the electric air taxi tilting its propellers over the desert at sunset'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - desert
+  - electric
+  - flight
+  - taxi
+clip:ar-jb-277p92-282p12:
+  arab_people: null
+  desc: 'Joby Aviation test flights: the electric air taxi tilting its propellers over the desert at sunset'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - desert
+  - electric
+  - flight
+  - taxi
+clip:ar-jb-481p26-483p76:
+  arab_people: null
+  desc: 'Joby Aviation test flights: the electric air taxi tilting its propellers over the desert at sunset'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - desert
+  - electric
+  - flight
+  - taxi
+clip:ar-jb-381p52-386p22:
+  arab_people: null
+  desc: 'Joby Aviation test flights: the electric air taxi tilting its propellers over the desert at sunset'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - desert
+  - electric
+  - flight
+  - taxi
+clip:ar-jb-543p42-546p62:
+  arab_people: null
+  desc: 'Joby Aviation test flights: the electric air taxi tilting its propellers over the desert at sunset'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - desert
+  - electric
+  - flight
+  - taxi
+clip:ar-jb-723p13-726p03:
+  arab_people: null
+  desc: 'Joby Aviation test flights: the electric air taxi tilting its propellers over the desert at sunset'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - desert
+  - electric
+  - flight
+  - taxi
+clip:ar-jb-146p89-150p29:
+  arab_people: null
+  desc: 'Joby Aviation test flights: the electric air taxi tilting its propellers over the desert at sunset'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - desert
+  - electric
+  - flight
+  - taxi
+clip:ar-jb-287p42-291p32:
+  arab_people: null
+  desc: 'Joby Aviation test flights: the electric air taxi tilting its propellers over the desert at sunset'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - desert
+  - electric
+  - flight
+  - taxi
+clip:ar-ap-35p12-39p22:
+  arab_people: null
+  desc: 'The first air taxi flights between the Dubai airport station and Dubai Marina: the aircraft over the city, the approach and the landing on the pad'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - airport
+  - city
+  - dubai
+  - flight
+  - landing
+  - pad
+  - station
+  - taxi
+clip:ar-hv-86-89p3:
+  arab_people: true
+  desc: 'Prince Hamdan tours the finished Dubai air taxi station at the airport: the check-in desk with the Uber sign, the charging room and the landing pad'
+  hamdan: 0.85
+  people: true
+  tags:
+  - air
+  - aircraft
+  - airport
+  - charging
+  - station
+  - taxi
+clip:ar-ao-19p79-21p65:
+  arab_people: true
+  desc: 'The Dubai Airshow stands: jets, models and screens'
+  hamdan: 0.0
+  people: true
+  tags:
+  - aircraft
+  - airshow
+  - aviation
+  - jets
+  - stands
+clip:ar-jk-71p93-73p73:
+  arab_people: null
+  desc: 'Joby test flights at the Dubai airports: the air taxi taking off and landing, and the cockpit view'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - cockpit
+  - flight
+  - pilot
+  - runway
+  - taxi
+clip:ar-hd-56p5-59p8:
+  arab_people: true
+  desc: 'Prince Hamdan tours the Dubai air taxi station at the airport: the route map, the charging room and the landing pad'
+  hamdan: 0.85
+  people: true
+  tags:
+  - air
+  - aircraft
+  - airport
+  - charging
+  - map
+  - station
+  - taxi
+clip:ar-hd-27p4-30:
+  arab_people: true
+  desc: 'Prince Hamdan tours the Dubai air taxi station at the airport: the route map, the charging room and the landing pad'
+  hamdan: 0.85
+  people: true
+  tags:
+  - air
+  - aircraft
+  - airport
+  - charging
+  - map
+  - station
+  - taxi
+clip:ar-hd-50p2-52p2:
+  arab_people: true
+  desc: 'Prince Hamdan tours the Dubai air taxi station at the airport: the route map, the charging room and the landing pad'
+  hamdan: 0.85
+  people: true
+  tags:
+  - air
+  - aircraft
+  - airport
+  - charging
+  - map
+  - station
+  - taxi
+clip:ar-sh-22p45-25p85:
+  arab_people: true
+  desc: 'The Dubai air taxi station at the airport: the entrance sign, the route map, the charging room, the landing pad and the aircraft'
+  hamdan: 0.0
+  people: true
+  tags:
+  - air
+  - aircraft
+  - airport
+  - charging
+  - map
+  - station
+  - taxi
+clip:ar-jb-688p63-692p43:
+  arab_people: null
+  desc: 'Joby Aviation test flights: the electric air taxi tilting its propellers over the desert at sunset'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - desert
+  - electric
+  - flight
+  - taxi
+clip:ar-jb-641p43-645p63:
+  arab_people: null
+  desc: 'Joby Aviation test flights: the electric air taxi tilting its propellers over the desert at sunset'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - desert
+  - electric
+  - flight
+  - taxi
+clip:ar-jb-700p63-703p83:
+  arab_people: null
+  desc: 'Joby Aviation test flights: the electric air taxi tilting its propellers over the desert at sunset'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - desert
+  - electric
+  - flight
+  - taxi
+clip:ar-jb-435p27-438p37:
+  arab_people: null
+  desc: 'Joby Aviation test flights: the electric air taxi tilting its propellers over the desert at sunset'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - desert
+  - electric
+  - flight
+  - taxi
+clip:ar-jb-651p43-655p53:
+  arab_people: null
+  desc: 'Joby Aviation test flights: the electric air taxi tilting its propellers over the desert at sunset'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - desert
+  - electric
+  - flight
+  - taxi
+clip:ar-jb-302p74-306p04:
+  arab_people: null
+  desc: 'Joby Aviation test flights: the electric air taxi tilting its propellers over the desert at sunset'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - desert
+  - electric
+  - flight
+  - taxi
+clip:ar-jb-579p39-583p29:
+  arab_people: null
+  desc: 'Joby Aviation test flights: the electric air taxi tilting its propellers over the desert at sunset'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - desert
+  - electric
+  - flight
+  - taxi
+clip:ar-j3-63p34-68p04:
+  arab_people: null
+  desc: 'Joby Aviation''s electric air taxi in flight: the aircraft, its propellers, the cockpit and the pilots'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - cockpit
+  - electric
+  - flight
+  - pilot
+  - taxi
+clip:ar-ap-74p39-78p59:
+  arab_people: null
+  desc: 'The first air taxi flights between the Dubai airport station and Dubai Marina: the aircraft over the city, the approach and the landing on the pad'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - airport
+  - city
+  - dubai
+  - flight
+  - landing
+  - pad
+  - station
+  - taxi
+clip:ar-jr-118p43-121p53:
+  arab_people: null
+  desc: 'Joby''s air taxi at the Dubai Airshow: the aircraft and the stand'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - airshow
+  - stand
+  - taxi
+clip:ar-ao-144-148p1:
+  arab_people: true
+  desc: 'The Dubai Airshow stands: jets, models and screens'
+  hamdan: 0.0
+  people: true
+  tags:
+  - aircraft
+  - airshow
+  - aviation
+  - jets
+  - stands
+clip:ar-jy-99p62-102p12:
+  arab_people: null
+  desc: 'Joby''s first Dubai test flights: the air taxi hovering, landing and flying over the desert, the pilots and the ground crew'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - desert
+  - electric
+  - flight
+  - pilot
+  - taxi
+clip:ar-j2-43p32-45p82:
+  arab_people: null
+  desc: 'Joby Aviation''s electric air taxi in flight: the aircraft, its propellers, the cockpit and the pilots'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - cockpit
+  - electric
+  - flight
+  - pilot
+  - taxi
+clip:ar-bl-37p5-40p1:
+  arab_people: true
+  desc: Prince Hamdan inspects the new Dubai Metro Blue Line and its new trains
+  hamdan: 0.85
+  people: true
+  tags:
+  - blue
+  - construction
+  - line
+  - metro
+  - train
+clip:ar-bl-20-22p5:
+  arab_people: true
+  desc: Prince Hamdan inspects the new Dubai Metro Blue Line and its new trains
+  hamdan: 0.85
+  people: true
+  tags:
+  - blue
+  - construction
+  - line
+  - metro
+  - train
+clip:ar-bl-57p6-61p9:
+  arab_people: true
+  desc: Prince Hamdan inspects the new Dubai Metro Blue Line and its new trains
+  hamdan: 0.85
+  people: true
+  tags:
+  - blue
+  - construction
+  - line
+  - metro
+  - train
+clip:ar-j3-82p73-85p73:
+  arab_people: null
+  desc: 'Joby Aviation''s electric air taxi in flight: the aircraft, its propellers, the cockpit and the pilots'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - cockpit
+  - electric
+  - flight
+  - pilot
+  - taxi
+clip:ar-jy-44p25-47p05:
+  arab_people: null
+  desc: 'Joby''s first Dubai test flights: the air taxi hovering, landing and flying over the desert, the pilots and the ground crew'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - desert
+  - electric
+  - flight
+  - pilot
+  - taxi
+clip:ar-dd-34p45-36p45:
+  arab_people: null
+  desc: 'The video of the first Dubai air taxi flight as it was posted online: the air taxi over the Dubai skyline, the airport and the metro, and the view from the helicopter beside it'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - airport
+  - city
+  - dubai
+  - flight
+  - helicopter
+  - metro
+  - skyline
+  - taxi
+  - view
+clip:ar-ap-69p05-72p45:
+  arab_people: null
+  desc: 'The first air taxi flights between the Dubai airport station and Dubai Marina: the aircraft over the city, the approach and the landing on the pad'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - airport
+  - city
+  - dubai
+  - flight
+  - landing
+  - pad
+  - station
+  - taxi
+clip:ar-ap-241p09-244p49:
+  arab_people: null
+  desc: 'The first air taxi flights between the Dubai airport station and Dubai Marina: the aircraft over the city, the approach and the landing on the pad'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - airport
+  - city
+  - dubai
+  - flight
+  - landing
+  - pad
+  - station
+  - taxi
+clip:ar-jr-72p22-74p92:
+  arab_people: null
+  desc: 'Joby''s air taxi at the Dubai Airshow: the aircraft and the stand'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - airshow
+  - stand
+  - taxi
+clip:ar-ap-153p04-156p24:
+  arab_people: null
+  desc: 'The first air taxi flights between the Dubai airport station and Dubai Marina: the aircraft over the city, the approach and the landing on the pad'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - airport
+  - city
+  - dubai
+  - flight
+  - landing
+  - pad
+  - station
+  - taxi
+clip:ar-ap-148p4-152p6:
+  arab_people: null
+  desc: 'The first air taxi flights between the Dubai airport station and Dubai Marina: the aircraft over the city, the approach and the landing on the pad'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - airport
+  - city
+  - dubai
+  - flight
+  - landing
+  - pad
+  - station
+  - taxi
+clip:ar-jr-51p33-53p83:
+  arab_people: null
+  desc: 'Joby''s air taxi at the Dubai Airshow: the aircraft and the stand'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - airshow
+  - stand
+  - taxi
+clip:ar-dd-29p98-31p88:
+  arab_people: null
+  desc: 'The video of the first Dubai air taxi flight as it was posted online: the air taxi over the Dubai skyline, the airport and the metro, and the view from the helicopter beside it'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - airport
+  - city
+  - dubai
+  - flight
+  - helicopter
+  - metro
+  - skyline
+  - taxi
+  - view
+clip:ar-jr-21p1-25p4:
+  arab_people: null
+  desc: 'Joby''s air taxi at the Dubai Airshow: the aircraft and the stand'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - airshow
+  - stand
+  - taxi
+clip:ar-j2-10p74-13p74:
+  arab_people: null
+  desc: 'Joby Aviation''s electric air taxi in flight: the aircraft, its propellers, the cockpit and the pilots'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - cockpit
+  - electric
+  - flight
+  - pilot
+  - taxi
+clip:ar-jr-121p94-124p94:
+  arab_people: null
+  desc: 'Joby''s air taxi at the Dubai Airshow: the aircraft and the stand'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - airshow
+  - stand
+  - taxi
+clip:ar-jr-66p85-69p05:
+  arab_people: null
+  desc: 'Joby''s air taxi at the Dubai Airshow: the aircraft and the stand'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - airshow
+  - stand
+  - taxi
+clip:ar-jr-89p63-91p79:
+  arab_people: null
+  desc: 'Joby''s air taxi at the Dubai Airshow: the aircraft and the stand'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - airshow
+  - stand
+  - taxi
+clip:ar-ao-178-180p1:
+  arab_people: true
+  desc: 'The Dubai Airshow stands: jets, models and screens'
+  hamdan: 0.0
+  people: true
+  tags:
+  - aircraft
+  - airshow
+  - aviation
+  - jets
+  - stands
+clip:ar-ao-193p09-195p17:
+  arab_people: true
+  desc: 'The Dubai Airshow stands: jets, models and screens'
+  hamdan: 0.0
+  people: true
+  tags:
+  - aircraft
+  - airshow
+  - aviation
+  - jets
+  - stands
+clip:ar-jd-24p18-26p56-s70:
+  arab_people: null
+  desc: 'The video of the first Dubai air taxi flight as it was posted online: the view from a helicopter beside the air taxi over Dubai Marina and the city'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - city
+  - dubai
+  - flight
+  - helicopter
+  - marina
+  - taxi
+  - view
+clip:ar-jd-227-229p6:
+  arab_people: null
+  desc: 'The video of the first Dubai air taxi flight as it was posted online: the view from a helicopter beside the air taxi over Dubai Marina and the city'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - city
+  - dubai
+  - flight
+  - helicopter
+  - marina
+  - taxi
+  - view
+clip:ar-jd-222p2-224p8:
+  arab_people: null
+  desc: 'The video of the first Dubai air taxi flight as it was posted online: the view from a helicopter beside the air taxi over Dubai Marina and the city'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - city
+  - dubai
+  - flight
+  - helicopter
+  - marina
+  - taxi
+  - view
+clip:ar-hv-47p5-49p7:
+  arab_people: true
+  desc: 'Prince Hamdan tours the finished Dubai air taxi station at the airport: the check-in desk with the Uber sign, the charging room and the landing pad'
+  hamdan: 0.85
+  people: true
+  tags:
+  - air
+  - aircraft
+  - airport
+  - charging
+  - station
+  - taxi
+clip:ar-jd-48p08-50p21-s70:
+  arab_people: null
+  desc: 'The video of the first Dubai air taxi flight as it was posted online: the view from a helicopter beside the air taxi over Dubai Marina and the city'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - city
+  - dubai
+  - flight
+  - helicopter
+  - marina
+  - taxi
+  - view
+clip:ar-ao-131p1-135p5:
+  arab_people: true
+  desc: 'The Dubai Airshow stands: jets, models and screens'
+  hamdan: 0.0
+  people: true
+  tags:
+  - aircraft
+  - airshow
+  - aviation
+  - jets
+  - stands
+clip:ar-jd-205p73-208p13:
+  arab_people: null
+  desc: 'The video of the first Dubai air taxi flight as it was posted online: the view from a helicopter beside the air taxi over Dubai Marina and the city'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - city
+  - dubai
+  - flight
+  - helicopter
+  - marina
+  - taxi
+  - view
+clip:ar-gx-26p5-29p3:
+  arab_people: true
+  desc: Prince Hamdan walks through the GITEX technology show with his team
+  hamdan: 0.85
+  people: true
+  tags:
+  - show
+  - stands
+  - technology
+  - visitors
+clip:ar-as-37p5-40p3:
+  arab_people: true
+  desc: 'Prince Hamdan tours the Dubai Airshow: the aircraft and the jet engines on show'
+  hamdan: 0.85
+  people: true
+  tags:
+  - aircraft
+  - airport
+  - airshow
+  - aviation
+  - engine
+clip:ar-gx-37-39p7:
+  arab_people: true
+  desc: Prince Hamdan walks through the GITEX technology show with his team
+  hamdan: 0.85
+  people: true
+  tags:
+  - show
+  - stands
+  - technology
+  - visitors
+clip:ar-ao-112p6-115p3:
+  arab_people: true
+  desc: 'Prince Hamdan visits the stands of the Dubai Airshow: the jets, the models and the screens'
+  hamdan: 0.85
+  people: true
+  tags:
+  - aircraft
+  - airshow
+  - aviation
+  - jets
+  - stands
+clip:ar-gx-53-55p7:
+  arab_people: true
+  desc: Prince Hamdan walks through the GITEX technology show with his team
+  hamdan: 0.85
+  people: true
+  tags:
+  - show
+  - stands
+  - technology
+  - visitors
+clip:ar-gx-50-52p7:
+  arab_people: true
+  desc: Prince Hamdan walks through the GITEX technology show with his team
+  hamdan: 0.85
+  people: true
+  tags:
+  - show
+  - stands
+  - technology
+  - visitors
+clip:ar-jb-561p92-564p82:
+  arab_people: null
+  desc: 'Joby Aviation test flights: the electric air taxi tilting its propellers over the desert at sunset'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - desert
+  - electric
+  - flight
+  - taxi
+clip:ar-jb-489p26-492p66:
+  arab_people: null
+  desc: 'Joby Aviation test flights: the electric air taxi tilting its propellers over the desert at sunset'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - desert
+  - electric
+  - flight
+  - taxi
+clip:ar-jb-547p92-551p82:
+  arab_people: null
+  desc: 'Joby Aviation test flights: the electric air taxi tilting its propellers over the desert at sunset'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - desert
+  - electric
+  - flight
+  - taxi
+clip:ar-jb-518p76-523p06:
+  arab_people: null
+  desc: 'Joby Aviation test flights: the electric air taxi tilting its propellers over the desert at sunset'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - desert
+  - electric
+  - flight
+  - taxi
+clip:ar-dd-41p28-44p78:
+  arab_people: null
+  desc: 'The video of the first Dubai air taxi flight as it was posted online: the air taxi over the Dubai skyline, the airport and the metro, and the view from the helicopter beside it'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - airport
+  - city
+  - dubai
+  - flight
+  - helicopter
+  - metro
+  - skyline
+  - taxi
+  - view
+clip:ar-jb-313p74-317p54:
+  arab_people: null
+  desc: 'Joby Aviation test flights: the electric air taxi tilting its propellers over the desert at sunset'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - desert
+  - electric
+  - flight
+  - taxi
+clip:ar-jb-426p77-429p77:
+  arab_people: null
+  desc: 'Joby Aviation test flights: the electric air taxi tilting its propellers over the desert at sunset'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - desert
+  - electric
+  - flight
+  - taxi
+clip:ar-jb-656p43-659p53:
+  arab_people: null
+  desc: 'Joby Aviation test flights: the electric air taxi tilting its propellers over the desert at sunset'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - desert
+  - electric
+  - flight
+  - taxi
+clip:ar-jb-417p77-421p07:
+  arab_people: null
+  desc: 'Joby Aviation test flights: the electric air taxi tilting its propellers over the desert at sunset'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - desert
+  - electric
+  - flight
+  - taxi
+clip:ar-dd-23p25-25p75:
+  arab_people: null
+  desc: 'The video of the first Dubai air taxi flight as it was posted online: the air taxi over the Dubai skyline, the airport and the metro, and the view from the helicopter beside it'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - airport
+  - city
+  - dubai
+  - flight
+  - helicopter
+  - metro
+  - skyline
+  - taxi
+  - view
+clip:ar-j3-21p55-25p25:
+  arab_people: null
+  desc: 'Joby Aviation''s electric air taxi in flight: the aircraft, its propellers, the cockpit and the pilots'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - cockpit
+  - electric
+  - flight
+  - pilot
+  - taxi
+clip:ar-jy-108p75-111p55:
+  arab_people: null
+  desc: 'Joby''s first Dubai test flights: the air taxi hovering, landing and flying over the desert, the pilots and the ground crew'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - desert
+  - electric
+  - flight
+  - pilot
+  - taxi
+clip:ar-ap-215p38-218p98:
+  arab_people: true
+  desc: A Dubai transport official in a kandura speaks about the air taxi on the landing pad
+  hamdan: 0.0
+  people: true
+  tags:
+  - air
+  - authority
+  - interview
+  - official
+  - pad
+  - taxi
+  - transport
+clip:ar-j3-26p59-29p39:
+  arab_people: null
+  desc: 'Joby Aviation''s electric air taxi in flight: the aircraft, its propellers, the cockpit and the pilots'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - cockpit
+  - electric
+  - flight
+  - pilot
+  - taxi
+clip:ar-j2-52p95-56p35:
+  arab_people: null
+  desc: 'Joby Aviation''s electric air taxi in flight: the aircraft, its propellers, the cockpit and the pilots'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - cockpit
+  - electric
+  - flight
+  - pilot
+  - taxi
+clip:ar-jr-144p26-147p46:
+  arab_people: null
+  desc: 'Joby''s air taxi at the Dubai Airshow: the aircraft and the stand'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - airshow
+  - stand
+  - taxi
+clip:ar-jr-159p77-162p97:
+  arab_people: false
+  desc: A Joby test pilot in a flight suit talks beside the air taxi at the Dubai Airshow
+  hamdan: 0.0
+  people: true
+  tags:
+  - air
+  - airshow
+  - pilot
+  - taxi
+clip:ar-jr-154p27-158p87:
+  arab_people: false
+  desc: A Joby test pilot in a flight suit talks beside the air taxi at the Dubai Airshow
+  hamdan: 0.0
+  people: true
+  tags:
+  - air
+  - airshow
+  - pilot
+  - taxi
+clip:ar-dd-18p65-20p35:
+  arab_people: null
+  desc: 'The video of the first Dubai air taxi flight as it was posted online: the air taxi over the Dubai skyline, the airport and the metro, and the view from the helicopter beside it'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - airport
+  - city
+  - dubai
+  - flight
+  - helicopter
+  - metro
+  - skyline
+  - taxi
+  - view
+clip:ar-j3-13p58-17p58:
+  arab_people: null
+  desc: 'Joby Aviation''s electric air taxi in flight: the aircraft, its propellers, the cockpit and the pilots'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - cockpit
+  - electric
+  - flight
+  - pilot
+  - taxi
+clip:ar-j3-74p64-78p64:
+  arab_people: null
+  desc: 'Joby Aviation''s electric air taxi in flight: the aircraft, its propellers, the cockpit and the pilots'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - cockpit
+  - electric
+  - flight
+  - pilot
+  - taxi
+clip:ar-as-41-43p4:
+  arab_people: true
+  desc: 'Prince Hamdan tours the Dubai Airshow: the aircraft and the jet engines on show'
+  hamdan: 0.85
+  people: true
+  tags:
+  - aircraft
+  - airport
+  - airshow
+  - aviation
+  - engine
+clip:ar-gs-45p5-47p8:
+  arab_people: true
+  desc: Prince Hamdan stands with Joby and transport officials in front of the model of the first air taxi station
+  hamdan: 0.85
+  people: true
+  tags:
+  - air
+  - aircraft
+  - model
+  - officials
+  - station
+  - taxi
+clip:ar-ao-182p5-184p8:
+  arab_people: true
+  desc: 'Prince Hamdan visits the stands of the Dubai Airshow: the jets, the models and the screens'
+  hamdan: 0.85
+  people: true
+  tags:
+  - aircraft
+  - airshow
+  - aviation
+  - jets
+  - stands
+clip:ar-hd-37p5-39p8:
+  arab_people: true
+  desc: 'Prince Hamdan tours the Dubai air taxi station at the airport: the route map, the charging room and the landing pad'
+  hamdan: 0.85
+  people: true
+  tags:
+  - air
+  - aircraft
+  - airport
+  - charging
+  - map
+  - station
+  - taxi
+clip:ar-hv-106-110:
+  arab_people: true
+  desc: 'Prince Hamdan tours the finished Dubai air taxi station at the airport: the check-in desk with the Uber sign, the charging room and the landing pad'
+  hamdan: 0.85
+  people: true
+  tags:
+  - air
+  - aircraft
+  - airport
+  - charging
+  - station
+  - taxi
+clip:ar-hv-13p5-17p6:
+  arab_people: true
+  desc: 'Prince Hamdan tours the finished Dubai air taxi station at the airport: the check-in desk with the Uber sign, the charging room and the landing pad'
+  hamdan: 0.85
+  people: true
+  tags:
+  - air
+  - aircraft
+  - airport
+  - charging
+  - station
+  - taxi
+clip:ar-ao-51-54p3:
+  arab_people: true
+  desc: 'Prince Hamdan visits the stands of the Dubai Airshow: the jets, the models and the screens'
+  hamdan: 0.85
+  people: true
+  tags:
+  - aircraft
+  - airshow
+  - aviation
+  - jets
+  - stands
+clip:ar-hd-20-21p9:
+  arab_people: true
+  desc: 'Prince Hamdan tours the Dubai air taxi station at the airport: the route map, the charging room and the landing pad'
+  hamdan: 0.85
+  people: true
+  tags:
+  - air
+  - aircraft
+  - airport
+  - charging
+  - map
+  - station
+  - taxi
+clip:ar-hd-12-14p9:
+  arab_people: true
+  desc: 'Prince Hamdan tours the Dubai air taxi station at the airport: the route map, the charging room and the landing pad'
+  hamdan: 0.85
+  people: true
+  tags:
+  - air
+  - aircraft
+  - airport
+  - charging
+  - map
+  - station
+  - taxi
+clip:ar-hd-53-55p9:
+  arab_people: true
+  desc: 'Prince Hamdan tours the Dubai air taxi station at the airport: the route map, the charging room and the landing pad'
+  hamdan: 0.85
+  people: true
+  tags:
+  - air
+  - aircraft
+  - airport
+  - charging
+  - map
+  - station
+  - taxi
+clip:ar-jb-66p6-69:
+  arab_people: null
+  desc: 'Joby Aviation test flights: the electric air taxi tilting its propellers over the desert at sunset'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - desert
+  - electric
+  - flight
+  - taxi
+clip:ar-jb-694p63-697p23:
+  arab_people: null
+  desc: 'Joby Aviation test flights: the electric air taxi tilting its propellers over the desert at sunset'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - desert
+  - electric
+  - flight
+  - taxi
+clip:ar-jb-359p34-363p04:
+  arab_people: null
+  desc: 'Joby Aviation test flights: the electric air taxi tilting its propellers over the desert at sunset'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - desert
+  - electric
+  - flight
+  - taxi
+clip:ar-jb-72p39-76p09:
+  arab_people: null
+  desc: 'Joby Aviation test flights: the electric air taxi tilting its propellers over the desert at sunset'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - desert
+  - electric
+  - flight
+  - taxi
+clip:ar-gs-64p5-68p7:
+  arab_people: true
+  desc: Prince Hamdan stands with Joby and transport officials in front of the model of the first air taxi station
+  hamdan: 0.85
+  people: true
+  tags:
+  - air
+  - aircraft
+  - model
+  - officials
+  - station
+  - taxi
+clip:ar-gs-74p5-78:
+  arab_people: true
+  desc: Prince Hamdan stands with Joby and transport officials in front of the model of the first air taxi station
+  hamdan: 0.85
+  people: true
+  tags:
+  - air
+  - aircraft
+  - model
+  - officials
+  - station
+  - taxi
+clip:ar-ap-99p85-101p85:
+  arab_people: null
+  desc: 'The first air taxi flights between the Dubai airport station and Dubai Marina: the aircraft over the city, the approach and the landing on the pad'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - airport
+  - city
+  - dubai
+  - flight
+  - landing
+  - pad
+  - station
+  - taxi
+clip:ar-ap-245p59-248p79:
+  arab_people: null
+  desc: 'The first air taxi flights between the Dubai airport station and Dubai Marina: the aircraft over the city, the approach and the landing on the pad'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - airport
+  - city
+  - dubai
+  - flight
+  - landing
+  - pad
+  - station
+  - taxi
+clip:ar-ap-178p63-182p83:
+  arab_people: true
+  desc: A Dubai transport official in a kandura speaks about the air taxi on the landing pad
+  hamdan: 0.0
+  people: true
+  tags:
+  - air
+  - authority
+  - interview
+  - official
+  - pad
+  - taxi
+  - transport
+clip:ar-ao-23p5-25p9:
+  arab_people: true
+  desc: 'Prince Hamdan visits the stands of the Dubai Airshow: the jets, the models and the screens'
+  hamdan: 0.85
+  people: true
+  tags:
+  - aircraft
+  - airshow
+  - aviation
+  - jets
+  - stands
+clip:ar-ao-81p5-83p2:
+  arab_people: true
+  desc: 'Prince Hamdan visits the stands of the Dubai Airshow: the jets, the models and the screens'
+  hamdan: 0.85
+  people: true
+  tags:
+  - aircraft
+  - airshow
+  - aviation
+  - jets
+  - stands
+clip:ar-ap-1p15-4p65:
+  arab_people: null
+  desc: 'The first air taxi flights between the Dubai airport station and Dubai Marina: the aircraft over the city, the approach and the landing on the pad'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - airport
+  - city
+  - dubai
+  - flight
+  - landing
+  - pad
+  - station
+  - taxi
+clip:ar-ap-236p65-240p15:
+  arab_people: null
+  desc: 'The first air taxi flights between the Dubai airport station and Dubai Marina: the aircraft over the city, the approach and the landing on the pad'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - airport
+  - city
+  - dubai
+  - flight
+  - landing
+  - pad
+  - station
+  - taxi
+clip:ar-gs-40p5-44p5:
+  arab_people: true
+  desc: Prince Hamdan stands with Joby and transport officials in front of the model of the first air taxi station
+  hamdan: 0.85
+  people: true
+  tags:
+  - air
+  - aircraft
+  - model
+  - officials
+  - station
+  - taxi
+clip:ar-jy-29p85-31p45:
+  arab_people: null
+  desc: 'Joby''s first Dubai test flights: the air taxi hovering, landing and flying over the desert, the pilots and the ground crew'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - desert
+  - electric
+  - flight
+  - pilot
+  - taxi
+clip:ar-j2-24p38-28p28:
+  arab_people: null
+  desc: 'Joby Aviation''s electric air taxi in flight: the aircraft, its propellers, the cockpit and the pilots'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - cockpit
+  - electric
+  - flight
+  - pilot
+  - taxi
+clip:ar-ao-151-154p3:
+  arab_people: true
+  desc: 'Prince Hamdan visits the stands of the Dubai Airshow: the jets, the models and the screens'
+  hamdan: 0.85
+  people: true
+  tags:
+  - aircraft
+  - airshow
+  - aviation
+  - jets
+  - stands
+clip:ar-hv-29p5-34:
+  arab_people: true
+  desc: 'Prince Hamdan tours the finished Dubai air taxi station at the airport: the check-in desk with the Uber sign, the charging room and the landing pad'
+  hamdan: 0.85
+  people: true
+  tags:
+  - air
+  - aircraft
+  - airport
+  - charging
+  - station
+  - taxi
+clip:ar-j3-88p7-93p1:
+  arab_people: null
+  desc: 'Joby Aviation''s electric air taxi in flight: the aircraft, its propellers, the cockpit and the pilots'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - cockpit
+  - electric
+  - flight
+  - pilot
+  - taxi
+clip:ar-gs-69-72p5:
+  arab_people: true
+  desc: Prince Hamdan stands with Joby and transport officials in front of the model of the first air taxi station
+  hamdan: 0.85
+  people: true
+  tags:
+  - air
+  - aircraft
+  - model
+  - officials
+  - station
+  - taxi
+clip:ar-ap-192p64-196p14:
+  arab_people: true
+  desc: A Dubai transport official in a kandura speaks about the air taxi on the landing pad
+  hamdan: 0.0
+  people: true
+  tags:
+  - air
+  - authority
+  - interview
+  - official
+  - pad
+  - taxi
+  - transport
+clip:ar-jy-81p48-83p38:
+  arab_people: null
+  desc: 'Joby''s first Dubai test flights: the air taxi hovering, landing and flying over the desert, the pilots and the ground crew'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - desert
+  - electric
+  - flight
+  - pilot
+  - taxi
+clip:ar-jd-122p92-124p52-s70:
+  arab_people: null
+  desc: 'The video of the first Dubai air taxi flight as it was posted online: the view from a helicopter beside the air taxi over Dubai Marina and the city'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - city
+  - dubai
+  - flight
+  - helicopter
+  - marina
+  - taxi
+  - view
+clip:ar-ao-94-96p3:
+  arab_people: true
+  desc: 'Prince Hamdan visits the stands of the Dubai Airshow: the jets, the models and the screens'
+  hamdan: 0.85
+  people: true
+  tags:
+  - aircraft
+  - airshow
+  - aviation
+  - jets
+  - stands
+clip:ar-jd-150-154p2-s70:
+  arab_people: null
+  desc: 'The video of the first Dubai air taxi flight as it was posted online: the view from a helicopter beside the air taxi over Dubai Marina and the city'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - city
+  - dubai
+  - flight
+  - helicopter
+  - marina
+  - taxi
+  - view
+clip:ar-gx-40-42p8:
+  arab_people: true
+  desc: Prince Hamdan walks through the GITEX technology show with his team
+  hamdan: 0.85
+  people: true
+  tags:
+  - show
+  - stands
+  - technology
+  - visitors
+clip:ar-as-44-46p8:
+  arab_people: true
+  desc: 'Prince Hamdan tours the Dubai Airshow: the aircraft and the jet engines on show'
+  hamdan: 0.85
+  people: true
+  tags:
+  - aircraft
+  - airport
+  - airshow
+  - aviation
+  - engine
+clip:ar-gx-56-58p8:
+  arab_people: true
+  desc: Prince Hamdan walks through the GITEX technology show with his team
+  hamdan: 0.85
+  people: true
+  tags:
+  - show
+  - stands
+  - technology
+  - visitors
+clip:ar-as-65-67p8:
+  arab_people: true
+  desc: 'Prince Hamdan tours the Dubai Airshow: the aircraft and the jet engines on show'
+  hamdan: 0.85
+  people: true
+  tags:
+  - aircraft
+  - airport
+  - airshow
+  - aviation
+  - engine
+clip:ar-as-9-11p8:
+  arab_people: true
+  desc: 'Prince Hamdan tours the Dubai Airshow: the aircraft and the jet engines on show'
+  hamdan: 0.85
+  people: true
+  tags:
+  - aircraft
+  - airport
+  - airshow
+  - aviation
+  - engine
+clip:ar-jd-184p35-185p85-s70:
+  arab_people: null
+  desc: 'The video of the first Dubai air taxi flight as it was posted online: the view from a helicopter beside the air taxi over Dubai Marina and the city'
+  hamdan: 0.0
+  people: false
+  tags:
+  - air
+  - aircraft
+  - city
+  - dubai
+  - flight
+  - helicopter
+  - marina
+  - taxi
+  - view

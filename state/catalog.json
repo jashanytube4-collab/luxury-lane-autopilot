@@ -3852,9 +3852,11 @@
   "video_len": 246
  },
  "hamdan bin mohammed attends graduation ceremony at hbmsu": {
+  "exp": "E8-question",
   "fails": 1,
-  "last_short": "2026-11-21",
+  "last_short": "2026-12-20",
   "long": "2026-10-14",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 8,
   "recut": true,
@@ -3879,8 +3881,21 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    45.46,
+    49.86
+   ],
+   [
+    127.34,
+    131.74
+   ],
+   [
+    157.22,
+    158.70999999999998
+   ]
+  ],
   "video_len": 211
  },
  "hamdan bin mohammed attends graduation ceremony at rashid bin saeed al maktoum naval college": {

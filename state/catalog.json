@@ -4807,7 +4807,7 @@
   "video_len": 164
  },
  "hamdan bin mohammed attends the knowledge summit 2018": {
-  "last_short": "2026-11-26",
+  "last_short": "2026-12-21",
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 44,
@@ -4889,8 +4889,25 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    168.71,
+    172.588
+   ],
+   [
+    247.796,
+    251.688
+   ],
+   [
+    311.777,
+    315.528
+   ],
+   [
+    419.67,
+    424.2
+   ]
+  ],
   "video_len": 507
  },
  "hamdan bin mohammed attends the launche of uae innovation month in dubai": {

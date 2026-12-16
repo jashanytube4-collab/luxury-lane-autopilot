@@ -4291,8 +4291,10 @@
   "fails": 1,
   "last_short": "2026-12-20",
   "long": "2026-10-14",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 21,
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -4374,6 +4376,7 @@
     220.32
    ]
   ],
+  "video_exhausted": true,
   "video_len": 249
  },
  "hamdan bin mohammed attends iftar banquet with autistic children and their families": {
@@ -9400,6 +9403,7 @@
   "long": "2026-10-16",
   "montage_exhausted": true,
   "montage_used": 8,
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -9445,6 +9449,7 @@
     47.11000000000001
    ]
   ],
+  "video_exhausted": true,
   "video_len": 64
  },
  "hamdan bin mohammed offers condolences on death of hamad al qasimi": {
@@ -13826,8 +13831,9 @@
   "video_len": 260
  },
  "hamdan bin mohammed visits dubai international boat show": {
-  "last_short": "2026-12-20",
+  "last_short": "2026-12-21",
   "long": "2026-10-14",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 25,
   "recut": true,
@@ -13880,7 +13886,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 2,
+  "shorts_made": 3,
   "shot_ranges": [
    [
     9.997,
@@ -13909,6 +13915,14 @@
    [
     154.78,
     158.14999999999998
+   ],
+   [
+    68.22,
+    70.87
+   ],
+   [
+    213.82,
+    215.58999999999997
    ]
   ],
   "video_len": 263

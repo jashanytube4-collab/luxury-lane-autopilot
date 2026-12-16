@@ -49,7 +49,8 @@ KINDS = ("globe", "share", "fleet", "radar", "unfold", "tilt", "room", "cutaway"
          "ticker", "gauge", "scroll", "funnel",     # batch 5 lives in maps_ff3
          "stage",                                   # Boardroom Wars period sets live in maps_stage
          "explainer", "doc",                        # Boardroom Wars motion graphics + documents live in maps_explain
-         "portrait", "street")                      # Boardroom Wars PD portrait cards + Manhattan street grid live in maps_portrait
+         "portrait", "street",                      # Boardroom Wars PD portrait cards + Manhattan street grid live in maps_portrait
+         "toon")                                    # Boardroom Wars cinematic cartoon scenes (characters + lit sets) live in maps_toon
 NAVY_A, NAVY_B = (6, 11, 19), (14, 27, 41)
 LAND = (44, 46, 48)
 GOLD = (214, 170, 40)
@@ -92,6 +93,9 @@ def make(scene):
     if k in ("portrait", "street"):
         from . import maps_portrait
         return maps_portrait.make(scene, k)
+    if k == "toon":
+        from . import maps_toon
+        return maps_toon.make(scene, k)
     return {"globe": Globe, "share": Share, "fleet": Fleet, "radar": Radar, "unfold": Unfold, "tilt": Tilt, "room": Room,
             "cutaway": Cutaway, "lineup": Lineup, "section": Section}[k](scene, scene.sc[k])
 

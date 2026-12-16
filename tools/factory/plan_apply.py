@@ -85,6 +85,7 @@ def beat_seconds(plan, timing):
 
 
 ENGINE_KINDS = ("movers", "pulse", "icons", "grid", "chart", "diagram")
+FF_CAM_KINDS = ("stage", "explainer", "doc", "portrait", "street", "crash", "zero_floor", "handoff", "trio", "apron", "queue", "station")
 
 
 def pack_paths(channel, slug, root=ROOT):
@@ -203,8 +204,8 @@ def convert(plan, timing=None, files=None, root=ROOT, fit=None, length=None, wit
                     fallbacks.append(s["id"])
             else:
                 sc = scene_for(s, without)
-                if sc.get("stage") or sc.get("explainer") or sc.get("doc") or sc.get("portrait") or sc.get("street"):
-                    sc["cam"] = cam_word(s.get("cam"))                  # full-frame kinds move their own camera (maps_stage/_explain)
+                if any(sc.get(k) for k in FF_CAM_KINDS):
+                    sc["cam"] = cam_word(s.get("cam"))                  # full-frame kinds move their own camera (maps_stage/_explain/_bb)
                 sc["camera_from"] = dict(s["cam_from"]) if s.get("cam_from") else camera_from(sc["view"], s.get("cam", ""), bool(sc.get("panel") or sc.get("grid") or sc.get("chart")), fit)
             sc["w"] = round(w, 3)
             scenes.append(sc)

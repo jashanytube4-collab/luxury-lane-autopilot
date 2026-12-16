@@ -5,6 +5,8 @@ kind moves from frame one and emits SFX events through the Scene.
   road:  {at, morph_at, vehicles, median, start: road|sea}  top-down two-way highway at night, trucks both ways, gold median; at
          morph_at the asphalt ripples into the navy sea (left -> right wipe), the median becomes a red hatched buffer band, trucks
          become tankers that keep moving. start: sea = already water (recap).
+         offices: true lines both verges with office blocks (lit window rows); empty_at: from then on their windows go dark
+         floor by floor, building after building (Barrel Brief lockdown, 2026-12-17).
   donut: {n, hi, at, build, peel_at, icon: barrel, gap}  ring of n small barrels turning slowly; at peel_at `hi` of them light gold,
          peel out of the ring and run single file through a narrow two-wall gap on the right (the strait); the rest go grey.
   split: {mode, left, right, max, unit, at, dur}  two panels, gold divider.  mode tanks: tall glass tanks, left filled by a stream
@@ -98,6 +100,8 @@ class Road(Kind):
         self.m0 = -9.0 if self.sea_start else float(p.get("morph_at", 1.7))
         self.m1 = self.m0 + 0.9
         self.median = bool(p.get("median", True))
+        self.offices = bool(p.get("offices", False))
+        self.empty_at = float(p.get("empty_at", 99.0))
         self.cam_v = 150.0
         n = max(int(p.get("vehicles", 8)), 2)
         rng = np.random.default_rng(7)
@@ -221,6 +225,8 @@ class Road(Kind):
             if x < fx:
                 r = 2 + 2 * cb
                 d.ellipse((x - r, y - r, x + r, y + r), fill=(255, 214, 140, int(110 + 120 * cb)))
+        if self.offices and fx < 1e8:
+            self._offices(d, t, off)
         x = -(off % 380) + 60                                       # street lamps (only where it is still road)
         while x < W + 80:
             if x > fx:
@@ -236,6 +242,27 @@ class Road(Kind):
             if a > 0:
                 pill(im, (W // 2, self.TOP - 70), "IRAN", 30, anchor="m", alpha=a)
                 pill(im, (W // 2, self.BOT + 70), "OMAN", 30, anchor="m", alpha=a)
+
+    def _offices(self, d, t, off):
+        """office blocks on both verges; after empty_at their window rows go dark floor by floor."""
+        sp = 330
+        b0 = int(off // sp) - 1
+        for b in range(b0, b0 + W // sp + 3):
+            x = b * sp - off + 30
+            for side, (y0, y1) in enumerate(((16, self.TOP - 54), (self.BOT + 54, H - 16))):
+                bw = 210 + 60 * ((b * 7 + side * 3) % 3) / 2
+                d.rectangle((x, y0, x + bw, y1), fill=(62, 66, 74, 255))
+                d.rectangle((x, y0, x + bw, y0 + 14), fill=(84, 88, 98, 255))
+                rows = 4
+                for r in range(rows):
+                    fl = r if side == 0 else rows - 1 - r                   # the floor nearest the road goes first
+                    dark_t = self.empty_at + 0.18 * fl + 0.22 * ((b + side * 2) % 4)
+                    k = prog(t, dark_t, dark_t + 0.12)
+                    yy = y0 + 26 + r * (y1 - y0 - 34) / rows
+                    for c in range(int(bw // 30)):
+                        lit = (b * 13 + r * 5 + c * 3 + side) % 9 != 0
+                        col = mix((255, 214, 140), (38, 42, 50), k) if lit else (38, 42, 50)
+                        d.rectangle((x + 12 + c * 30, yy, x + 30 + c * 30, yy + 18), fill=col + (255,))
 
     def frame(self, t):
         off = self.cam_v * t

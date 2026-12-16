@@ -207,9 +207,21 @@ class Gauge(Kind):
 
     def frame(self, t):
         im = backdrop().copy()
+        if not self.ship:                                             # dial alone: stage light so the grade keeps YAVG >= 22
+            im.alpha_composite(stage_pool(W / 2, 470, 1100, 620, 190))
         v = self.val(t)
         wl = 760                                                      # sea + ship (left)
-        sea = _layer()
+        sea = _layer() if self.ship else None
+        if sea is not None:                                           # dial alone (a demand meter): centred, bigger, no sea
+            self._sea(im, sea, wl, t)
+        bob = 5 * math.sin(t * 2.2)
+        if self.ship:
+            self._ship(im, wl, bob, t)
+        gx, gy, R = (1390, 640, 330) if self.ship else (960, 760, 440)
+        self._dial(im, v, gx, gy, R, t)
+        return self._end(im, v, t)
+
+    def _sea(self, im, sea, wl, t):
         sd = ImageDraw.Draw(sea)
         sd.rectangle((0, wl, W, H), fill=(10, 26, 40, 255))
         for i in range(7):
@@ -218,8 +230,9 @@ class Gauge(Kind):
             xs = np.arange(-40, 1000, 30)
             sd.line([(x, y + 4 * math.sin(x / 70 + ph)) for x in xs.tolist()], fill=(30, 70, 96, 180), width=2)
         im.alpha_composite(sea)
-        bob = 5 * math.sin(t * 2.2)
-        if self.ship:
+
+    def _ship(self, im, wl, bob, t):
+        if True:
             hl = _layer()
             hd = ImageDraw.Draw(hl)
             x0, x1 = 130, 860
@@ -261,14 +274,15 @@ class Gauge(Kind):
             glw = _layer()
             ImageDraw.Draw(glw).arc((cx - rx, cy - ry, cx + rx, cy + ry), 180, 360, fill=CYAN + (160,), width=14)
             _glow(im, glw, 12)
-        gx, gy, R = 1390, 640, 330                                     # risk dial (right)
+
+    def _dial(self, im, v, gx, gy, R, t):
         dl = _layer()
         d = ImageDraw.Draw(dl)
         d.pieslice((gx - R - 26, gy - R - 26, gx + R + 26, gy + R + 26), 180, 360, fill=(14, 22, 32, 255))
         segs = 40
         for i in range(segs):
             f0, f1 = i / segs, (i + 1) / segs
-            c = mix(GREEN, AMBER, f0 * 2) if f0 < 0.5 else mix(AMBER, RED, (f0 - 0.5) * 2)
+            c = (mix(GREEN, AMBER, f0 * 2) if f0 < 0.5 else mix(AMBER, RED, (f0 - 0.5) * 2)) if self.ship else mix((150, 96, 30), GOLD, f0)
             lit = 1.0 if f0 <= v else 0.35
             d.arc((gx - R, gy - R, gx + R, gy + R), 180 + 180 * f0, 180 + 180 * f1 + 0.6, fill=mix((20, 26, 34), c, lit) + (255,),
                   width=58)
@@ -285,10 +299,12 @@ class Gauge(Kind):
         d.ellipse((gx - 30, gy - 30, gx + 30, gy + 30), fill=(40, 46, 56, 255), outline=GOLD + (255,), width=5)
         d.rectangle((gx - R - 30, gy, gx + R + 30, gy + 8), fill=GOLD + (200,))
         im.alpha_composite(dl)
-        nc = mix(AMBER, RED, max(0, (v - 0.5) * 2)) if v > 0.5 else mix(GREEN, AMBER, v * 2)
+        nc = (mix(AMBER, RED, max(0, (v - 0.5) * 2)) if v > 0.5 else mix(GREEN, AMBER, v * 2)) if self.ship else GOLD
         glw = _layer()
         ImageDraw.Draw(glw).line((gx, gy, tip[0], tip[1]), fill=nc + (230,), width=18)
         _glow(im, glw, 12)
+
+    def _end(self, im, v, t):
         if self.coins:                                                # coins stack as the needle rises
             n = int(round(self.nc * min(max((v - self.a) / max(self.b - self.a, 1e-3), 0), 1.08)))
             cl = _layer()

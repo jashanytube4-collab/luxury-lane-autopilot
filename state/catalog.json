@@ -2967,6 +2967,7 @@
     91.59
    ]
   ],
+  "video_exhausted": true,
   "video_len": 183
  },
  "hamdan bin mohammed attends annual meeting of global future leaders 2026 in dubai": {
@@ -12863,7 +12864,7 @@
   "video_len": 159
  },
  "hamdan bin mohammed visits art dubai": {
-  "last_short": "2026-12-20",
+  "last_short": "2026-12-21",
   "long": "2026-10-13",
   "long_short": true,
   "montage_exhausted": true,
@@ -12918,7 +12919,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 2,
+  "shorts_made": 3,
   "shot_ranges": [
    [
     6.38,
@@ -12939,6 +12940,30 @@
    [
     151.1,
     153.79
+   ],
+   [
+    42.937,
+    44.622
+   ],
+   [
+    55.776,
+    60.809
+   ],
+   [
+    97.018,
+    98.871
+   ],
+   [
+    246.254,
+    248.294
+   ],
+   [
+    251.88,
+    253.64
+   ],
+   [
+    300.411,
+    302.546
    ]
   ],
   "video_len": 347

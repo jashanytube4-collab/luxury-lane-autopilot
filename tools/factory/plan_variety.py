@@ -39,10 +39,14 @@ CONTENT = {"fill": "highlight", "stages": "highlight", "pins": "pins", "arrows":
            "section": "section", "ticker": "ticker", "headline": "headline", "split": "split", "warships": "warships",
            "flash": "flash", "road": "schematic", "share": "icon_share", "draw_borders": "borders", "fleet": "fleet", "unfold": "chart_unfold",
            "donut": "donut", "pipe": "pipe_section", "gauge": "gauge", "scroll": "timeline_scroll", "funnel": "funnel",
-           "zone": "zone", "daynight": "daynight"}
+           "zone": "zone", "daynight": "daynight",
+           # Barrel Brief full-frame kinds (maps_bb, 2026-12-17)
+           "crash": "price_crash", "zero_floor": "zero_floor", "handoff": "handoff", "trio": "trio", "apron": "apron",
+           "queue": "checkpoint", "station": "station"}
 FULLFRAME = ("globe", "share", "radar", "room", "cutaway", "lineup", "section", "tilt", "ticker", "headline", "split", "road", "fleet", "unfold",
              "donut", "pipe", "gauge", "scroll", "funnel",
-             "stage", "explainer", "doc", "portrait")  # Boardroom Wars full-frame sets / motion graphics / papers / portrait cards
+             "stage", "explainer", "doc", "portrait",
+             "crash", "zero_floor", "handoff", "trio", "apron", "queue", "station")  # Boardroom Wars full-frame sets / motion graphics / papers / portrait cards
 WORD_ONLY = ("card", "text")
 WINDOW, MIN_TYPES, MINUTE, MIN_PER_MINUTE = 10.0, 3, 60.0, 6
 
@@ -210,7 +214,7 @@ def faults(rows):
         return [("EMPTY", "-", "no shots")]
     end = rows[-1]["start"] + rows[-1]["dur"]
     first = rows[0]
-    if not ({"globe", "fly", "counter"} & first["types"]):
+    if not ({"globe", "fly", "counter", "price_crash"} & first["types"]):
         out.append(("HOOK", first["id"], "first shot needs a fly-in from far away (cam_from) or a big number"))
     for r in rows:
         if r["word_only"]:

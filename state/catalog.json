@@ -8915,7 +8915,7 @@
   "video_len": 63
  },
  "hamdan bin mohammed meets with participants of retail summit in dubai": {
-  "last_short": "2026-11-27",
+  "last_short": "2026-12-20",
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 33,
@@ -8977,8 +8977,29 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    17.540000000000003,
+    19.27
+   ],
+   [
+    53.82,
+    55.910000000000004
+   ],
+   [
+    62.62,
+    64.27
+   ],
+   [
+    76.7,
+    78.91
+   ],
+   [
+    150.38,
+    152.95
+   ]
+  ],
   "video_len": 187
  },
  "hamdan bin mohammed meets with president and ceo of marriott international": {
@@ -16754,7 +16775,9 @@
  },
  "ig:faz3:17916885400301536": {
   "long": "2026-10-30",
+  "no_hamdan": true,
   "recycled": "2026-12-13",
+  "video_exhausted": true,
   "video_len": 39
  },
  "ig:faz3:17917872754369605": {

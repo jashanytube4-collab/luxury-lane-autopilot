@@ -7139,7 +7139,7 @@
   "video_len": 227
  },
  "hamdan bin mohammed inspects rta s autonomous mobility and ai projects": {
-  "last_short": "2026-11-28",
+  "last_short": "2026-12-21",
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 39,
@@ -7218,8 +7218,21 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    11.085,
+    15.195
+   ],
+   [
+    99.602,
+    104.903
+   ],
+   [
+    253.567,
+    258.757
+   ]
+  ],
   "video_len": 371
  },
  "hamdan bin mohammed inspects wadi al amardi housing project approves aed2 billion housing package": {

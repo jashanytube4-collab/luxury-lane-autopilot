@@ -359,6 +359,7 @@
     496.07
    ]
   ],
+  "video_exhausted": true,
   "video_len": 1017
  },
  "dubai crown prince attends wedding reception": {
@@ -7980,7 +7981,7 @@
   "video_len": 101
  },
  "hamdan bin mohammed launches world s largest arabic audio library": {
-  "last_short": "2026-12-21",
+  "last_short": "2026-12-22",
   "long": "2026-10-24",
   "montage_exhausted": true,
   "montage_used": 13,
@@ -8014,7 +8015,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 1,
+  "shorts_made": 2,
   "shot_ranges": [
    [
     20.060000000000002,
@@ -8031,6 +8032,14 @@
    [
     105.78,
     108.63
+   ],
+   [
+    99.06,
+    100.55
+   ],
+   [
+    111.9,
+    114.99
    ]
   ],
   "video_len": 118

@@ -1013,8 +1013,9 @@ class Calendar(B2):
 
     def _wait(self, t):
         im = self._wall()
-        x0, y0, w, h = 140, 150, 900, 820
-        cal_page(im, x0 + 560, y0 - 50, w, h, self.nxt, gold_ring=1, a=255)
+        x0, y0, w, h = [float(v) for v in (self.p.get("box") or (140, 150, 900, 820))]   # box keeps a presenter corner free
+        x0, y0, w, h = int(x0), int(y0), int(w), int(h)
+        cal_page(im, x0 + round(560 * w / 900), y0 - round(50 * h / 820), w, h, self.nxt, gold_ring=1, a=255)
         k = ease((t - self.t0 - .1) / max(self.d - .5, .5))
         cal_page(im, x0, y0, w, h, self.mon, struck=self.upto * k)
         bx0, bx1, top, base = 1640, 1840, 420, 940                         # small tank filling red

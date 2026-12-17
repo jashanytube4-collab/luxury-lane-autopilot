@@ -151,7 +151,7 @@ class Ticker(Kind):
         im.alpha_composite(wall)
         n = len(self.cities)                                           # city tiles under the screens
         if n:
-            tw, gap = 300, 26
+            tw, gap = int(self.p.get("tile_w", 300)), int(self.p.get("tile_gap", 26))   # narrower keeps a presenter corner free
             tx0 = int(960 - (n * tw + (n - 1) * gap) / 2 + ox * 0.9)
             tl = _layer()
             td = ImageDraw.Draw(tl)

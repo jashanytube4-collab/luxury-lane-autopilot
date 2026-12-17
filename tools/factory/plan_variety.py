@@ -42,11 +42,15 @@ CONTENT = {"fill": "highlight", "stages": "highlight", "pins": "pins", "arrows":
            "zone": "zone", "daynight": "daynight",
            # Barrel Brief full-frame kinds (maps_bb, 2026-12-17)
            "crash": "price_crash", "zero_floor": "zero_floor", "handoff": "handoff", "trio": "trio", "apron": "apron",
-           "queue": "checkpoint", "station": "station"}
+           "queue": "checkpoint", "station": "station",
+           # Barrel Brief batch 2 (maps_bb, oil-below-zero-v2 full, 2026-12-17)
+           "contract": "contract", "tankfarm": "tank_farm", "calendar": "calendar", "well": "well_section", "power": "power_grid",
+           "broker": "broker_screen"}
 FULLFRAME = ("globe", "share", "radar", "room", "cutaway", "lineup", "section", "tilt", "ticker", "headline", "split", "road", "fleet", "unfold",
              "donut", "pipe", "gauge", "scroll", "funnel",
              "stage", "explainer", "doc", "portrait",
-             "crash", "zero_floor", "handoff", "trio", "apron", "queue", "station")  # Boardroom Wars full-frame sets / motion graphics / papers / portrait cards
+             "crash", "zero_floor", "handoff", "trio", "apron", "queue", "station",
+             "contract", "tankfarm", "calendar", "well", "power", "broker")  # Boardroom Wars full-frame sets / motion graphics / papers / portrait cards
 WORD_ONLY = ("card", "text")
 WINDOW, MIN_TYPES, MINUTE, MIN_PER_MINUTE = 10.0, 3, 60.0, 6
 

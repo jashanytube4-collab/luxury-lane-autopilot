@@ -1193,6 +1193,15 @@ class Scene:
             d.rectangle(B(7, -17, 11, -9), fill=fill, outline=dark, width=SS)
             d.rectangle(B(-3, 5, 3, 16), fill=dark)
             d.rectangle(B(-11, 0, -5, 6), fill=(255, 214, 120, A))
+        elif kind == "car":                                         # Rate Desk: flat side-view car (body, cabin, lit window, two wheels)
+            d.rounded_rectangle(B(-19, -2, 19, 9), radius=3 * size * SS, fill=fill, outline=dark, width=SS)
+            d.polygon([P(-10, -2), P(-6, -11), P(8, -11), P(13, -2)], fill=fill, outline=dark)
+            d.polygon([P(-7, -3), P(-4.5, -9), P(1, -9), P(1, -3)], fill=(255, 214, 120, A))
+            d.polygon([P(3, -3), P(3, -9), P(7, -9), P(10.5, -3)], fill=(255, 214, 120, A))
+            for wx in (-11, 11):
+                d.ellipse(B(wx - 5, 4, wx + 5, 14), fill=dark)
+                d.ellipse(B(wx - 2, 7, wx + 2, 11), fill=light)
+            d.rectangle(B(16, 0, 19, 3), fill=(255, 240, 180, A))
         else:                                                       # refinery: two towers, pipe, tank, flare
             d.rectangle(B(-15, -16, -9, 16), fill=fill, outline=dark, width=SS)
             d.rectangle(B(-3, -8, 3, 16), fill=fill, outline=dark, width=SS)

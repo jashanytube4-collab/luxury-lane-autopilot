@@ -17,6 +17,7 @@ VIEW = {"lat": 38.5, "lon": -97.0, "span": 34}
 
 def _rd_scenes():
     plan = yaml.safe_load(PLAN.read_text(encoding="utf-8"))
+    plan["beats"] = plan["beats"][:6]                                   # the rendered pilot (beats 0-5)
     beats, _, _ = convert(plan)
     seen = {}
     for b in beats:
@@ -70,3 +71,46 @@ def test_house_icon_draws():
     tile, R = S._icon_tile("house", (38, 160, 150), 1.0, 0.5, 1.0)
     a = np.asarray(tile)[..., 3]
     assert a.mean() > 20 and R >= 40
+
+
+def _rd2_scenes():
+    from tools.factory import maps_rd2 as RD2
+    plan = yaml.safe_load(PLAN.read_text(encoding="utf-8"))
+    beats, _, _ = convert(plan)
+    seen = {}
+    for b in beats:
+        for sc in b["scene"]:
+            k = next((k for k in RD2.RD2_KINDS if sc.get(k)), None)
+            if k:
+                seen.setdefault((k, RD2._mode(k, sc[k])), sc)
+    return seen
+
+
+def test_every_rd2_kind_mode_in_the_full_plan_renders_lit_and_moving():
+    from tools.factory import maps_rd2 as RD2
+    seen = _rd2_scenes()
+    assert {k for k, _ in seen} == set(RD2.RD2_KINDS)
+    for key, sc in seen.items():
+        S = maps.Scene(sc, PROF, 3.0, None, 1)
+        a = np.asarray(S.frame(0.0).convert("L"), np.float32)
+        b = np.asarray(S.frame(1.6).convert("L"), np.float32)
+        assert a.mean() > 22, (key, a.mean())
+        assert np.abs(a - b).mean() > 0.5, key
+        ev = {k for _, k in S.events}
+        assert ev & {"m_draw", "m_pan"} and ev & {"m_ping", "m_thud"}, (key, ev)
+
+
+@pytest.mark.parametrize("kind,spec", [("bank_night", {"mode": "fly"}), ("calendar_rd", {"mode": "weeks", "month": "NOV"}),
+                                       ("coin_jar", {"mode": "fill", "color": "purple"}), ("term_ribbon", {"mode": "knot"}),
+                                       ("short_loan", {"item": "watch"})])
+def test_unknown_rd2_modes_raise(kind, spec):
+    sc = {"view": VIEW, kind: dict(spec, at=0.0)}
+    with pytest.raises(ValueError):
+        maps.Scene(sc, PROF, 3.0, None, 1)
+
+
+def test_map_car_icon_draws():
+    sc = {"view": VIEW, "icons": [{"kind": "car", "lat": 38.5, "lon": -97.0, "at": 0.0, "count": 1, "size": 1.8, "color": "#eef4f2"}]}
+    S = maps.Scene(sc, PROF, 2.0, None, 1)
+    a = np.asarray(S.frame(1.0).convert("L"), np.float32)
+    assert (a[420:520, 900:1020] > 200).sum() > 400                       # white car body + lit windows near the view centre

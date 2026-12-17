@@ -109,7 +109,8 @@ def data():
             continue
         names = {str(pr.get(k, "")).lower() for k in ("ADMIN", "NAME", "NAME_LONG", "SOVEREIGNT", "ISO_A3", "ADM0_A3", "BRK_NAME", "FORMAL_EN")}
         big = max(polys, key=lambda p: np.ptp(p[:, 0]) * np.ptp(p[:, 1]))
-        cs.append(dict(names=names, polys=polys, bb=[(p[:, 0].min(), p[:, 1].min(), p[:, 0].max(), p[:, 1].max()) for p in polys],
+        own = names - {str(pr.get("SOVEREIGNT", "")).lower()} | {str(pr.get(k, "")).lower() for k in ("ADMIN", "NAME", "NAME_LONG")}
+        cs.append(dict(names=names, own=own, polys=polys, bb=[(p[:, 0].min(), p[:, 1].min(), p[:, 0].max(), p[:, 1].max()) for p in polys],
                        big=big, cen=big.mean(0), label=str(pr.get("NAME", "")).upper()))
     _G["c"] = cs
     rv = []
@@ -166,6 +167,9 @@ def palette_remap(im, pal):
 def find(name):
     n = str(name).lower()
     d = data()["c"]
+    for c in d:                       # own name first: SOVEREIGNT 'United States of America' also tags N. Mariana Is., Guam ...
+        if n in c["own"]:
+            return c
     for c in d:
         if n in c["names"]:
             return c

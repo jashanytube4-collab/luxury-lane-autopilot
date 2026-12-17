@@ -86,7 +86,9 @@ def beat_seconds(plan, timing):
 
 ENGINE_KINDS = ("movers", "pulse", "icons", "grid", "chart", "diagram")
 FF_CAM_KINDS = ("stage", "explainer", "doc", "portrait", "street", "crash", "zero_floor", "handoff", "trio", "apron", "queue", "station",
-                "contract", "tankfarm", "calendar", "well", "power", "broker")
+                "contract", "tankfarm", "calendar", "well", "power", "broker",
+                "rate_rail", "rate_split", "rate_board", "fed_dial", "home_letter", "home_tv", "mystery", "mystery_path",
+                "fed_ext", "fed_table", "fed_vote", "rate_quarter", "rate_steps")
 
 
 def pack_paths(channel, slug, root=ROOT):

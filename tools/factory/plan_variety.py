@@ -45,12 +45,19 @@ CONTENT = {"fill": "highlight", "stages": "highlight", "pins": "pins", "arrows":
            "queue": "checkpoint", "station": "station",
            # Barrel Brief batch 2 (maps_bb, oil-below-zero-v2 full, 2026-12-17)
            "contract": "contract", "tankfarm": "tank_farm", "calendar": "calendar", "well": "well_section", "power": "power_grid",
-           "broker": "broker_screen"}
+           "broker": "broker_screen",
+           # Rate Desk full-frame kinds (maps_rd, fed-hike-mortgage-down pilot, 2026-12-17)
+           "rate_rail": "rate_rail", "rate_split": "rate_split", "rate_board": "rate_board", "fed_dial": "fed_dial",
+           "home_letter": "home_scene", "home_tv": "tv_scene", "mystery": "mystery_card", "mystery_path": "path_stations",
+           "fed_ext": "building", "fed_table": "meeting_table", "fed_vote": "roll_call", "rate_quarter": "magnify_slice",
+           "rate_steps": "staircase"}
 FULLFRAME = ("globe", "share", "radar", "room", "cutaway", "lineup", "section", "tilt", "ticker", "headline", "split", "road", "fleet", "unfold",
              "donut", "pipe", "gauge", "scroll", "funnel",
              "stage", "explainer", "doc", "portrait",
              "crash", "zero_floor", "handoff", "trio", "apron", "queue", "station",
-             "contract", "tankfarm", "calendar", "well", "power", "broker")  # Boardroom Wars full-frame sets / motion graphics / papers / portrait cards
+             "contract", "tankfarm", "calendar", "well", "power", "broker",
+             "rate_rail", "rate_split", "rate_board", "fed_dial", "home_letter", "home_tv", "mystery", "mystery_path", "fed_ext",
+             "fed_table", "fed_vote", "rate_quarter", "rate_steps")  # Boardroom Wars full-frame sets / motion graphics / papers / portrait cards
 WORD_ONLY = ("card", "text")
 WINDOW, MIN_TYPES, MINUTE, MIN_PER_MINUTE = 10.0, 3, 60.0, 6
 

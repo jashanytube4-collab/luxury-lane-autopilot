@@ -232,12 +232,12 @@ class RateRail(Kind, _RailMixin):
         self.word = str(scene.sc.get("cam", "push"))
 
     def frame(self, t):
-        im = lit_rd(cx=W * .42, cy=H * .45)
-        drift_grid(im, t)
-        lo, hi = self.scale
         up = self.mode == "up"
+        im = lit_rd(cx=W * .42, cy=H * .45, a=150 if up else 215, col=(30, 96, 104) if up else (40, 118, 124))
+        drift_grid(im, t, a=26 if up else 34)
+        lo, hi = self.scale
         x = 800 if up else 760
-        y0, y1 = 150, 940 if up else 960
+        y0, y1 = (230, 960) if up else (150, 960)
         k_in = ease(prog(t, self.at - .2, self.at + .35))
         pen = Pen()
         motes(pen, t)
@@ -295,7 +295,7 @@ class RateRail(Kind, _RailMixin):
                 glow(im, "line", [(x - 60, yB), (x + 250, yB)], self.col, 120 * edge * (.6 + .4 * math.sin(t * 6)), 10, 12)
                 glow(im, "line", [(x - 60, yA), (x + 250, yA)], self.col, 120 * edge * (.6 + .4 * math.sin(t * 6 + 1)), 10, 12)
         if self.name:
-            chip(im, (x, 70), self.name, 26, mix(self.col, NAVY_P, .3), a=int(255 * k_in))
+            chip(im, (x, y0 - 80 if up else 70), self.name, 26, mix(self.col, NAVY_P, .3), a=int(255 * k_in))
         shake = (1 - prog(t, self.jump, self.jump + .3)) if up and t >= self.jump else 0.0
         word = "tilt" if up and self.word in ("push", "tilt") else self.word
         if word == "tilt":                                              # tilt up the rail: start low, rise
@@ -444,8 +444,9 @@ class RateBoard(Kind):
         pen.line([(x + 2, y + h / 2), (x + w - 2, y + h / 2)], (4, 8, 12), 3)
 
     def frame(self, t):
-        im = lit_rd(cx=W * .4, cy=H * .45, a=170, col=(24, 104, 100))
-        drift_grid(im, t, a=16)
+        im = lit_rd(cx=W * .4, cy=H * .45, a=230, col=(40, 130, 124))
+        im.alpha_composite(stage_pool(W * .78, H * .35, 700, 500, 120, (60, 110, 140)))
+        drift_grid(im, t, a=22)
         bx0, by0, bx1 = 240, 190, 1360
         rh = 150
         by1 = by0 + 60 + rh * len(self.rows) + 30
@@ -1034,13 +1035,13 @@ class MysteryPath(Kind):
         return a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k
 
     def frame(self, t):
-        im = lit_rd(cx=W * .5, cy=H * .5, a=120)
+        im = lit_rd(cx=W * .5, cy=H * .5, a=220, col=(40, 120, 128))
         pen = Pen()                                                     # perspective floor grid
         for i in range(-12, 13):
-            pen.line([(960 + i * 40, 300), (960 + i * 240, H)], TEAL, 1.4, 34)
+            pen.line([(960 + i * 40, 300), (960 + i * 240, H)], TEAL, 1.6, 60)
         for j in range(9):
             y = 300 + (j / 8) ** 1.6 * (H - 300)
-            pen.line([(0, y), (W, y)], TEAL, 1.4, 30)
+            pen.line([(0, y), (W, y)], TEAL, 1.6, 55)
         im.alpha_composite(pen.image())
         f = ease(prog(t, self.at, self.at + self.dd)) if self.dd > 0 else 1
         pen = Pen()

@@ -1,0 +1,72 @@
+"""maps_rd (Rate Desk kinds for the fed-hike-mortgage-down pilot): every kind the pilot plan uses builds through maps.Scene,
+is lit and moves from frame one and emits a draw/pan + ping/thud; the Rate Desk trio routes to TrioRD; unknown modes /
+stations / trio items raise instead of silently swapping; the map house icon draws."""
+from pathlib import Path
+
+import numpy as np
+import pytest
+import yaml
+
+from tools.factory import maps, maps_bb as BB, maps_ff as FF, maps_rd as RD
+from tools.factory.plan_apply import convert
+
+PROF = {"accent": "#12a594", "grade": ""}
+PLAN = Path(__file__).resolve().parents[1] / "factory" / "plans" / "ratedesk" / "fed-hike-mortgage-down.yaml"
+VIEW = {"lat": 38.5, "lon": -97.0, "span": 34}
+
+
+def _rd_scenes():
+    plan = yaml.safe_load(PLAN.read_text(encoding="utf-8"))
+    beats, _, _ = convert(plan)
+    seen = {}
+    for b in beats:
+        for sc in b["scene"]:
+            k = next((k for k in RD.RD_KINDS if sc.get(k)), None)
+            if k is None and sc.get("trio", {}).get("palette") == "ratedesk":
+                k = "trio_rd"
+            if k:
+                key = (k, (sc.get(k) or {}).get("mode") if k != "trio_rd" else None)
+                seen.setdefault(key, sc)
+    return seen
+
+
+def test_every_rd_kind_in_the_pilot_renders_lit_and_moving():
+    seen = _rd_scenes()
+    assert {k for k, _ in seen} >= set(RD.RD_KINDS) | {"trio_rd"}
+    for key, sc in seen.items():
+        S = maps.Scene(sc, PROF, 3.0, None, 1)
+        if key[0] == "trio_rd":
+            assert isinstance(S.ff, RD.TrioRD)
+        a = np.asarray(S.frame(0.0).convert("L"), np.float32)
+        b = np.asarray(S.frame(1.8).convert("L"), np.float32)
+        assert a.mean() > 25, (key, a.mean())
+        assert np.abs(a - b).mean() > 0.5, key
+        ev = {k for _, k in S.events}
+        assert ev & {"m_draw", "m_pan"} and ev & {"m_ping", "m_thud"}, (key, ev)
+
+
+@pytest.mark.parametrize("kind,spec", [("rate_rail", {"mode": "sideways"}), ("home_letter", {"mode": "angry"}),
+                                       ("mystery_path", {"stations": ["bank", "moon"]})])
+def test_unknown_rd_modes_raise(kind, spec):
+    sc = {"view": VIEW, kind: dict(spec, at=0.0)}
+    with pytest.raises(ValueError):
+        maps.Scene(sc, PROF, 3.0, None, 1)
+
+
+def test_rd_trio_rejects_unknown_items_and_marks():
+    assert not BB.supported({"trio": {"items": ["credit_card", "yacht"], "palette": "ratedesk"}})
+    assert not BB.supported({"trio": {"items": ["credit_card"], "marks": ["sideways"], "palette": "ratedesk"}})
+    assert BB.supported({"trio": {"items": ["credit_card", "car_key", "house"], "marks": ["up", "up", None], "palette": "ratedesk"}})
+    assert BB.supported({"trio": {"items": ["credit_card"]}})                              # RD items alone route to TrioRD
+
+
+def test_rd_kinds_registered_in_maps_ff():
+    assert set(RD.RD_KINDS) <= set(FF.KINDS)
+
+
+def test_house_icon_draws():
+    sc = {"view": VIEW, "icons": [{"kind": "house", "lat": 40.71, "lon": -74.0, "at": 0.0, "count": 1, "color": "teal"}]}
+    S = maps.Scene(sc, PROF, 2.0, None, 1)
+    tile, R = S._icon_tile("house", (38, 160, 150), 1.0, 0.5, 1.0)
+    a = np.asarray(tile)[..., 3]
+    assert a.mean() > 20 and R >= 40

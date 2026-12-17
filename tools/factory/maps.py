@@ -1187,6 +1187,12 @@ class Scene:
             d.polygon([Q(12, -5), Q(19, -3), Q(19, 5), Q(12, 5)], fill=light, outline=dark)
             d.ellipse(B(-17.5 * ca + 2.5 * sa - 3, -5 - 17.5 * sa - 3, -17.5 * ca + 2.5 * sa + 3, -5 - 17.5 * sa + 3), fill=light, outline=dark)
             d.line([Q(-15, 0), P(-13, 14)], fill=light, width=SS)
+        elif kind == "house":                                       # Rate Desk: flat house (roof, door, one lit window)
+            d.rectangle(B(-14, -4, 14, 16), fill=fill, outline=dark, width=SS)
+            d.polygon([P(-18, -3), P(0, -19), P(18, -3)], fill=fill, outline=dark)
+            d.rectangle(B(7, -17, 11, -9), fill=fill, outline=dark, width=SS)
+            d.rectangle(B(-3, 5, 3, 16), fill=dark)
+            d.rectangle(B(-11, 0, -5, 6), fill=(255, 214, 120, A))
         else:                                                       # refinery: two towers, pipe, tank, flare
             d.rectangle(B(-15, -16, -9, 16), fill=fill, outline=dark, width=SS)
             d.rectangle(B(-3, -8, 3, 16), fill=fill, outline=dark, width=SS)

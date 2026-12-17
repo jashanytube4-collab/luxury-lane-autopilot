@@ -53,7 +53,9 @@ KINDS = ("globe", "share", "fleet", "radar", "unfold", "tilt", "room", "cutaway"
          "toon",                                    # Boardroom Wars cinematic cartoon scenes (characters + lit sets) live in maps_toon
          "crash", "zero_floor", "handoff", "trio",  # Barrel Brief full-frame kinds live in maps_bb
          "apron", "queue", "station",
-         "contract", "tankfarm", "calendar", "well", "power", "broker")   # Barrel Brief batch 2 lives in maps_bb2
+         "contract", "tankfarm", "calendar", "well", "power", "broker",   # Barrel Brief batch 2 lives in maps_bb2
+         "rate_rail", "rate_split", "rate_board", "fed_dial", "home_letter", "home_tv", "mystery", "mystery_path",
+         "fed_ext", "fed_table", "fed_vote", "rate_quarter", "rate_steps")   # Rate Desk kinds live in maps_rd
 NAVY_A, NAVY_B = (6, 11, 19), (14, 27, 41)
 LAND = (44, 46, 48)
 GOLD = (214, 170, 40)
@@ -99,6 +101,10 @@ def make(scene):
     if k == "toon":
         from . import maps_toon
         return maps_toon.make(scene, k)
+    if k in ("rate_rail", "rate_split", "rate_board", "fed_dial", "home_letter", "home_tv", "mystery", "mystery_path",
+             "fed_ext", "fed_table", "fed_vote", "rate_quarter", "rate_steps"):
+        from . import maps_rd
+        return maps_rd.make(scene, k)
     if k in ("crash", "zero_floor", "handoff", "trio", "apron", "queue", "station",
              "contract", "tankfarm", "calendar", "well", "power", "broker"):
         from . import maps_bb

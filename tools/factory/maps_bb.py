@@ -66,6 +66,10 @@ def supported(sc):
         return str(p.get("mode", "empty")) in ("empty", "busy")
     if k == "trio":
         its = p.get("items") or TRIO_ITEMS[:3]
+        if _rd_trio(p):
+            from .maps_rd import RD_TRIO_ITEMS
+            ok = TRIO_ITEMS + RD_TRIO_ITEMS
+            return 1 <= len(its) <= 3 and all(str(i) in ok for i in its) and all(m in (None, "up", "down") for m in (p.get("marks") or []))
         return 1 <= len(its) <= 3 and all(str(i) in TRIO_ITEMS for i in its)
     return True
 
@@ -76,8 +80,17 @@ def make(scene, k):
     from . import maps_bb2 as B2
     if k in B2.B2_KINDS or (k == "crash" and B2.supported(k, scene.sc[k])):
         return B2.make(scene, k)
+    if k == "trio" and _rd_trio(scene.sc[k]):
+        from .maps_rd import TrioRD
+        return TrioRD(scene, scene.sc[k])
     return {"crash": Crash, "zero_floor": ZeroFloor, "handoff": Handoff, "trio": Trio, "apron": Apron, "queue": Queue,
             "station": Station}[k](scene, scene.sc[k])
+
+
+def _rd_trio(p):
+    """Rate Desk trio (maps_rd.TrioRD): teal palette, credit_card / car_key / house items or per-item marks."""
+    from .maps_rd import RD_TRIO_ITEMS
+    return str(p.get("palette", "")) == "ratedesk" or bool(p.get("marks")) or any(str(i) in RD_TRIO_ITEMS for i in (p.get("items") or []))
 
 
 # ----------------------------------------------------------------------------- shared pieces

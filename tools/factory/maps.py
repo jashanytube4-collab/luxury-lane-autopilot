@@ -320,6 +320,12 @@ def _inv_ease(v):
 
 
 # ----------------------------------------------------------------------------- scene
+
+def _tile_r(size):
+    """half size of an icon/mover sprite canvas: the shapes reach ~26 units * size from the centre, so a fixed 40 px canvas
+    clipped every icon above size ~1.5 (Barrel Brief r1-r4 'x3' pumps/barrels stayed tiny + cut). 40 up to size ~1.4 = those renders unchanged."""
+    return max(40, int(math.ceil(26 * float(size))) + 2)
+
 class Scene:
     def __init__(self, sc, prof, d, cam0, idx):
         self.sc, self.prof, self.d, self.idx = sc, prof, d, idx
@@ -927,7 +933,7 @@ class Scene:
 
     def _mover_tile(self, icon, cc, ang, a, size):
         """anti-aliased icon sprite drawn at 2x and rotated to heading `ang` (screen radians); returns (RGBA tile, half size)."""
-        R, SS = 40, 2
+        R, SS = _tile_r(size), 2
         tile = Image.new("RGBA", (2 * R * SS, 2 * R * SS), (0, 0, 0, 0))
         d = ImageDraw.Draw(tile)
         ca, sa = math.cos(ang), math.sin(ang)
@@ -1150,7 +1156,7 @@ class Scene:
         """static icon sprite (pump / barrel / refinery; tanker / lng / ship / dot reuse the mover hulls), drawn at 2x; returns (RGBA tile, half size)."""
         if kind in ("tanker", "lng", "ship", "dot"):
             return self._mover_tile(kind, cc, 0.0, a, 1.4 * size)              # ~66 px hull: readable next to a pin pill
-        R, SS = 40, 2
+        R, SS = _tile_r(size), 2
         tile = Image.new("RGBA", (2 * R * SS, 2 * R * SS), (0, 0, 0, 0))
         d = ImageDraw.Draw(tile)
         A = int(255 * a)

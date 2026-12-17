@@ -1064,7 +1064,7 @@ class Calendar(B2):
         cell = cal_page(im, x0, y0, w, h, 4, box_day=self.day, box_f=box_f, lit_day=int(self.eve) if self.eve else None, lit_f=lit_f)
         c1 = cell(self.day)
         c0 = cell(int(self.eve)) if self.eve else c1
-        zk = 1.0 + .75 * prog(t, self.t0 + .3, self.ts0)
+        zk = 1.0 + .75 * prog(t, self.t0 + .3, self.ts0) + .1 * prog(t, self.ts1, max(self.d, self.ts1 + .5))   # slow creep after the slide: no frozen hold
         sl = prog(t, self.ts0, self.ts1)
         fx_ = c1[0] + (c0[0] - c1[0]) * sl
         fy_ = c1[1]

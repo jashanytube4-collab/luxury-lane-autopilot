@@ -12640,7 +12640,7 @@
   "video_len": 189
  },
  "hamdan bin mohammed unveils 5 star plaque at sheikh zayed housing programme in dubai": {
-  "last_short": "2026-11-26",
+  "last_short": "2026-12-21",
   "montage_exhausted": true,
   "montage_used": 29,
   "recut": true,
@@ -12697,8 +12697,17 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    87.626,
+    96.292
+   ],
+   [
+    97.581,
+    109.052
+   ]
+  ],
   "video_len": 234
  },
  "hamdan bin mohammed unveils 5 star plaques at three customer happiness centres in dubai": {

@@ -458,6 +458,7 @@
  },
  "dubai crown prince hands over hamdan bin mohammed program for smart government flag to dubai police": {
   "exp": "E8-question",
+  "fails": 1,
   "last_short": "2026-12-21",
   "long": "2026-10-31",
   "montage_exhausted": true,
@@ -7728,6 +7729,7 @@
   "long": "2026-10-18",
   "montage_exhausted": true,
   "montage_used": 37,
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -7857,6 +7859,7 @@
     262.52
    ]
   ],
+  "video_exhausted": true,
   "video_len": 268
  },
  "hamdan bin mohammed launches the government games initiative": {
@@ -9205,8 +9208,10 @@
  "hamdan bin mohammed meets with participants of retail summit in dubai": {
   "last_short": "2026-12-21",
   "long": "2026-10-31",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 33,
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -9312,6 +9317,7 @@
     163.424
    ]
   ],
+  "video_exhausted": true,
   "video_len": 187
  },
  "hamdan bin mohammed meets with president and ceo of marriott international": {
@@ -13225,8 +13231,9 @@
   "video_len": 43
  },
  "hamdan bin mohammed visits dental exhibition in dubai": {
-  "last_short": "2026-12-21",
+  "last_short": "2026-12-22",
   "long": "2026-10-31",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 22,
   "recut": true,
@@ -13279,7 +13286,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 2,
+  "shorts_made": 3,
   "shot_ranges": [
    [
     44.379999999999995,
@@ -13312,6 +13319,18 @@
    [
     141.124,
     144.436
+   ],
+   [
+    2.18,
+    5.3100000000000005
+   ],
+   [
+    118.86,
+    122.78999999999999
+   ],
+   [
+    152.98,
+    157.38
    ]
   ],
   "video_len": 196

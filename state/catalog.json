@@ -12710,7 +12710,9 @@
   "video_len": 189
  },
  "hamdan bin mohammed unveils 5 star plaque at sheikh zayed housing programme in dubai": {
+  "fails": 1,
   "last_short": "2026-12-21",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 29,
   "recut": true,
@@ -13493,7 +13495,7 @@
   "video_len": 206
  },
  "hamdan bin mohammed visits dewa s moro": {
-  "last_short": "2026-12-21",
+  "last_short": "2026-12-22",
   "long": "2026-11-01",
   "montage_exhausted": true,
   "montage_used": 58,
@@ -13599,7 +13601,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 1,
+  "shorts_made": 2,
   "shot_ranges": [
    [
     254.399,
@@ -13608,6 +13610,22 @@
    [
     264.581,
     276.035
+   ],
+   [
+    16.02,
+    18.47
+   ],
+   [
+    22.820000000000004,
+    25.11
+   ],
+   [
+    104.58,
+    107.63
+   ],
+   [
+    139.78,
+    143.10999999999999
    ]
   ],
   "video_len": 401

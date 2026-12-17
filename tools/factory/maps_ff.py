@@ -52,7 +52,8 @@ KINDS = ("globe", "share", "fleet", "radar", "unfold", "tilt", "room", "cutaway"
          "portrait", "street",                      # Boardroom Wars PD portrait cards + Manhattan street grid live in maps_portrait
          "toon",                                    # Boardroom Wars cinematic cartoon scenes (characters + lit sets) live in maps_toon
          "crash", "zero_floor", "handoff", "trio",  # Barrel Brief full-frame kinds live in maps_bb
-         "apron", "queue", "station")
+         "apron", "queue", "station",
+         "contract", "tankfarm", "calendar", "well", "power", "broker")   # Barrel Brief batch 2 lives in maps_bb2
 NAVY_A, NAVY_B = (6, 11, 19), (14, 27, 41)
 LAND = (44, 46, 48)
 GOLD = (214, 170, 40)
@@ -98,7 +99,8 @@ def make(scene):
     if k == "toon":
         from . import maps_toon
         return maps_toon.make(scene, k)
-    if k in ("crash", "zero_floor", "handoff", "trio", "apron", "queue", "station"):
+    if k in ("crash", "zero_floor", "handoff", "trio", "apron", "queue", "station",
+             "contract", "tankfarm", "calendar", "well", "power", "broker"):
         from . import maps_bb
         return maps_bb.make(scene, k)
     return {"globe": Globe, "share": Share, "fleet": Fleet, "radar": Radar, "unfold": Unfold, "tilt": Tilt, "room": Room,

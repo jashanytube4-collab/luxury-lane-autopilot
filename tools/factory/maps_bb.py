@@ -45,29 +45,37 @@ COPPER = (190, 112, 54)
 GREEN = (70, 200, 120)
 SKIN = ((168, 112, 76), (214, 166, 128), (122, 84, 58))
 BB_KINDS = ("crash", "zero_floor", "handoff", "trio", "apron", "queue", "station")
-TRIO_ITEMS = ("globe_empty", "tank_full", "contract")
+TRIO_ITEMS = ("globe_empty", "tank_full", "contract", "battery_full", "switch_on", "tanker")
+HANDOFF_MODES = ("paid_to_take", "pingpong", "stranded", "shrug")
 _C = {}
 
 
 def supported(sc):
-    k = next((k for k in BB_KINDS if sc.get(k)), None)
+    from . import maps_bb2 as B2
+    k = next((k for k in BB_KINDS + B2.B2_KINDS if sc.get(k)), None)
     if not k:
         return False
     p = sc[k]
+    if k in B2.B2_KINDS:
+        return B2.supported(k, p)
     if k == "crash":
-        return str(p.get("mode", "slide")) in ("slide", "break")
+        return str(p.get("mode", "slide")) in ("slide", "break") or B2.supported(k, p)
     if k == "handoff":
-        return str(p.get("mode", "paid_to_take")) in ("paid_to_take", "pingpong")
+        return str(p.get("mode", "paid_to_take")) in HANDOFF_MODES
     if k == "queue":
         return str(p.get("mode", "empty")) in ("empty", "busy")
     if k == "trio":
-        return all(str(i) in TRIO_ITEMS for i in (p.get("items") or TRIO_ITEMS))
+        its = p.get("items") or TRIO_ITEMS[:3]
+        return 1 <= len(its) <= 3 and all(str(i) in TRIO_ITEMS for i in its)
     return True
 
 
 def make(scene, k):
     if not supported(scene.sc):
         raise ValueError(f"maps_bb: unsupported {k} spec {scene.sc.get(k)!r}")
+    from . import maps_bb2 as B2
+    if k in B2.B2_KINDS or (k == "crash" and B2.supported(k, scene.sc[k])):
+        return B2.make(scene, k)
     return {"crash": Crash, "zero_floor": ZeroFloor, "handoff": Handoff, "trio": Trio, "apron": Apron, "queue": Queue,
             "station": Station}[k](scene, scene.sc[k])
 
@@ -258,7 +266,9 @@ def arrow(pen, pts, col, width, f=1.0, a=255):
     dv = (q[i + 1] - q[i]) / max(seg[i], 1e-6)
     nv = np.array([-dv[1], dv[0]])
     s = width * 2.6
-    pen.poly([tuple(tip + dv * s * .6), tuple(tip - dv * s + nv * s * .8), tuple(tip - dv * s - nv * s * .8)], col, int(a * min(f * 4, 1)))
+    if L < s:                                                           # no half-transparent head (it reads as a dark smudge)
+        return
+    pen.poly([tuple(tip + dv * s * .6), tuple(tip - dv * s + nv * s * .8), tuple(tip - dv * s - nv * s * .8)], col, a)
 
 
 def lit_bg(col=(46, 92, 118), a=160, cx=W / 2, cy=H * .45):
@@ -495,6 +505,7 @@ class ZeroFloor(Kind):
         self.t0 = float(p.get("at", 0.0))
         self.tcoin = float(p.get("coin_at", self.t0 + .25))
         self.tdrop = float(p.get("drop_at", self.t0 + 1.35))
+        self.hold = p.get("hold")                                       # lowered to `hold` x barrel height above the glass, never drops
         self.fall = .2
         self.timp = self.tdrop + self.fall
         self.bw, self.bh = 250, 340
@@ -526,9 +537,17 @@ class ZeroFloor(Kind):
             y = FY + 60 + i * 70
             pen.line([(120 + i * 30, y), (W - 120 - i * 30, y)], (170, 60, 50), 2, 60 - i * 8)
         im.alpha_composite(pen.image())
-        bx = W / 2
+        bx0 = W / 2
+        bx = bx0
         # barrel position
-        if t < self.tdrop:
+        swing = 0.0
+        if self.hold is not None:
+            gap = float(self.hold) * self.bh + 6
+            k = ease((t - self.t0) / 1.2)
+            bot = FY - 420 + (420 - gap) * k + 4 * math.sin(t * 2.4) * k
+            swing = 16 * math.sin(t * 2.1) * (.4 + .6 * k)
+            sink = 0.0
+        elif t < self.tdrop:
             bot = FY - 170 + 10 * math.sin(t * 2.4)
             sink = 0.0
         else:
@@ -540,10 +559,11 @@ class ZeroFloor(Kind):
                 bot = FY + 360 * (1 - math.exp(-2.6 * q2)) + 40 * q2
             sink = prog(t, self.timp, self.timp + .45)
         top = bot - self.bh
+        bx = bx0 + swing
         # cable
         pen = Pen()
         if t < self.tdrop:
-            pen.line([(bx, -10), (bx, top + 8)], (150, 156, 166), 5)
+            pen.line([(bx0 + swing * .1, -10), (bx, top + 8)], (150, 156, 166), 5)
             pen.rect(bx - 26, top - 6, bx + 26, top + 12, fill=(90, 96, 106))
         else:
             q = t - self.tdrop
@@ -589,7 +609,7 @@ class ZeroFloor(Kind):
         soft(im, gl, 12)
         # coin: rolls in, tips over flat; jumps at the impact
         pen = Pen()
-        cx_end = bx - 420
+        cx_end = bx0 - 420
         if t >= self.tcoin:
             q = t - self.tcoin
             roll = ease(min(q / .62, 1))
@@ -697,12 +717,20 @@ class Handoff(Kind):
             self.ev(self.r1, "m_thud")
             self.ev(self.r1 + .08, "m_ping")
             self.ev(self.t0 + 1.95, "m_draw")
-        else:
+        elif self.mode == "pingpong":
             self.per = .95
             t = self.t0 + .2 + self.per
             while t < self.d:
                 self.ev(t, "m_ping")
                 t += self.per
+        elif self.mode == "stranded":
+            self.locks = [self.t0 + .3, self.t0 + .65]
+            for a in self.locks:
+                self.ev(a, "m_ping")
+            self.ev(self.t0 + 1.05, "m_thud")
+        else:                                                           # shrug
+            self.ts = self.t0 + .85
+            self.ev(self.ts, "m_ping")
 
     def _yard(self, t):
         key = "hand_yard"
@@ -764,10 +792,38 @@ class Handoff(Kind):
             coin_stack(pen, cx_, cy_, self.n)
             fa = prog(t, self.t0 + 1.9, self.t0 + 2.6)
             if fa > 0:                                                  # red money arrow -> the buyer
-                pts = [(sx + 40 + (bx - 40 - sx - 40) * k, 300 - 150 * math.sin(math.pi * k)) for k in np.linspace(0, 1, 30)]
+                ay, ah = (450, 110) if self.p.get("focus") else (300, 150)  # lower arc when the camera is close in
+                pts = [(sx + 40 + (bx - 40 - sx - 40) * k, ay - ah * math.sin(math.pi * k)) for k in np.linspace(0, 1, 30)]
                 a = int(255 * (0.75 + .25 * math.sin(t * 7)))
                 arrow(pen, pts, RED, 16, fa, a)
-                coin_stack(pen, (sx + bx) / 2, 210 - 150 * .0, 3, w=60, a=int(255 * fa))
+                if fa > .3:                                             # pops in solid (a low-alpha stack reads grey)
+                    coin_stack(pen, (sx + bx) / 2, ay - 90, 3, w=60 * max(out_back(min((fa - .3) / .25, 1.0)), .1))
+        elif self.mode == "stranded":
+            from .maps_bb2 import padlock
+            x = 1000
+            look = math.sin((t - self.t0) * 2.6)
+            person(pen, x, fy, h, t, (52, 120, 150), (40, 44, 56), SKIN[1], "cap", (190, 50, 44), "grim", hl=(x - 52, fy - 250),
+                   hr=(x + 52, fy - 250), gaze=look, k=1.7, stripes=False)
+            pen.rect(x - 70, fy - 340, x + 70, fy - 180, fill=(28, 42, 64))     # the contract in his hands
+            pen.rect(x - 62, fy - 332, x + 62, fy - 188, outline=GOLD, width=3)
+            pen.rect(x - 62, fy - 332, x + 62, fy - 306, fill=GOLD)
+            for r_ in range(3):
+                pen.rect(x - 48, fy - 286 + r_ * 30, x + 40 - r_ * 14, fy - 278 + r_ * 30, fill=(70, 86, 108))
+            pen.ell(x - 52, fy - 250, 16, fill=SKIN[1])
+            pen.ell(x + 52, fy - 250, 16, fill=SKIN[1])
+            for (lx, ly, sc_), a in zip(((355, 640, 1.7), (120, 730, 1.3)), self.locks):
+                if t >= a - .05:
+                    q = (t - a + .05) / .3
+                    padlock(pen, lx, ly, sc_ * max(out_back(min(q, 1.0)), .01), RED, max(0.0, 1 - q * 1.5))
+        elif self.mode == "shrug":
+            sh = prog(t, self.ts, self.ts + .3) * (1 - prog(t, self.ts + 1.5, self.ts + 1.8))
+            for x, body, pants, skin, hat, hc, g, kk, st in ((sx, ORANGE, (46, 52, 64), SKIN[0], "hard", (240, 196, 40), 1.0, .3, True),
+                                                             (bx, (52, 120, 150), (40, 44, 56), SKIN[1], "cap", (190, 50, 44), -1.0, 1.7, False)):
+                hl = (x - .3 * h, fy - .55 * h - .06 * h * sh) if sh > .05 else None
+                hr = (x + .3 * h, fy - .55 * h - .06 * h * sh) if sh > .05 else None
+                person(pen, x, fy - 8 * sh, h, t, body, pants, skin, hat, hc, "puzzled" if sh > .3 else "neutral", hl=hl, hr=hr,
+                       gaze=g * (1 - sh), k=kk, stripes=st)
+            drum_end(pen, (sx + bx) / 2, self.BASE - 64, 64, 10 * math.sin(t * 2))
         else:
             ph = max(0.0, t - self.t0 - .2) / self.per
             i, f = int(ph), ph - int(ph)
@@ -787,6 +843,18 @@ class Handoff(Kind):
             drum_end(pen, (sx + bx) / 2, self.BASE - 64, 64, 10 * math.sin(t * 2))
             coin_stack(pen, cx_, cy_ + 10, self.n, w=62)
         im.alpha_composite(pen.image())
+        if self.mode == "stranded":
+            pu = .6 + .4 * math.sin(t * 7)
+            f = font(ANTON, int(200 * (1 + .08 * math.sin(t * 7))))
+            gl = _layer()
+            ImageDraw.Draw(gl).text((1000, fy - h - 120), "!", font=f, fill=RED + (int(255 * pu),), anchor="mm")
+            soft(im, gl, 16)
+            im.alpha_composite(gl)
+        if self.mode == "shrug" and t >= self.ts:
+            a = int(200 * prog(t, self.ts, self.ts + .4))
+            gl = _layer()
+            ImageDraw.Draw(gl).text(((sx + bx) / 2, 300), "?", font=font(ANTON, 220), fill=(170, 176, 186, a), anchor="mm")
+            im.alpha_composite(gl)
         if self.q:
             sc = 1 + .1 * math.sin(t * 5.5)
             f = font(ANTON, int(230 * sc))
@@ -794,8 +862,17 @@ class Handoff(Kind):
             ImageDraw.Draw(gl).text(((sx + bx) / 2, 250), "?", font=f, fill=GOLD + (255,), anchor="mm")
             soft(im, gl, 16)
             im.alpha_composite(gl)
-        k, dx = cam_of(self.word, t, self.d)
-        im = cam_xform(im, k, dx)
+        foc = self.p.get("focus")
+        if foc in ("buyer", "seller"):                                  # close on one person: zoom in, frame kept full
+            e = ease((t - self.t0) / max(self.d - self.t0, .5))
+            k = 1.04 + .32 * e
+            hw, hh = W / (2 * k), H / (2 * k)
+            cx = min(max(W / 2 + ((self.bxp if foc == "buyer" else self.sx) - W / 2) * e, hw), W - hw)
+            cy = min(max(H / 2 + (600 - H / 2) * e, hh), H - hh)
+            im = cam_xform(im, k, (W / 2 - cx) * k, (H / 2 - cy) * k)
+        else:
+            k, dx = cam_of(self.word, t, self.d)
+            im = cam_xform(im, k, dx)
         footer(im, self.src)
         return im
 
@@ -808,22 +885,32 @@ class Trio(Kind):
     def __init__(self, scene, spec):
         super().__init__(scene, spec)
         p = self.p
-        self.items = [str(i) for i in (p.get("items") or TRIO_ITEMS)][:3]
+        self.items = [str(i) for i in (p.get("items") or TRIO_ITEMS[:3])][:3]
         at = p.get("at") or [.3 + .9 * i for i in range(len(self.items))]
         self.at = [float(a) for a in at][:len(self.items)]
+        while len(self.at) < len(self.items):
+            self.at.append(self.at[-1] + .9 if self.at else .3)
+        self.xs = {1: (960,), 2: (660, 1260), 3: self.XS}[len(self.items)]
+        self.checks = [float(a) for a in (p.get("checks_at") or [])][:len(self.items)]
         self.draw = .75
+        seen = set()
         for a in self.at:
-            self.ev(a, "m_draw")
-            self.ev(a + self.draw, "m_ping")
+            if round(a, 2) not in seen:
+                self.ev(a, "m_draw")
+                self.ev(a + self.draw, "m_ping")
+            seen.add(round(a, 2))
+        for a in self.checks:
+            self.ev(a, "m_ping")
         self.word = str(scene.sc.get("cam", "push"))
 
     def _plinths(self):
-        if "trio_base" not in _C:
+        key = ("trio_base", self.xs)
+        if key not in _C:
             im = backdrop().copy()
             im.alpha_composite(stage_pool(W / 2, 760, 1250, 420, 150, (46, 92, 118)))
             pen = Pen()
             pen.rect(0, 900, W, H, fill=(8, 14, 22), a=180)
-            for x in self.XS:
+            for x in self.xs:
                 pen.poly([(x - 150, self.TOPY), (x + 150, self.TOPY), (x + 170, 920), (x - 170, 920)], (60, 120, 150), 80)
                 pen.ell(x, 920, 170, 26, fill=(60, 120, 150), a=80)
                 pen.ell(x, self.TOPY, 150, 28, fill=(120, 200, 230), a=110)
@@ -831,13 +918,13 @@ class Trio(Kind):
                 pen.line([(x - 150, self.TOPY), (x - 170, 920)], (170, 235, 255), 2, 150)
                 pen.line([(x + 150, self.TOPY), (x + 170, 920)], (170, 235, 255), 2, 150)
             im.alpha_composite(pen.image())
-            _C["trio_base"] = im
-        return _C["trio_base"].copy()
+            _C[key] = im
+        return _C[key].copy()
 
     def frame(self, t):
         im = self._plinths()
         cy = 450
-        for i, (x, it) in enumerate(zip(self.XS, self.items)):
+        for i, (x, it) in enumerate(zip(self.xs, self.items)):
             a = self.at[i]
             on = prog(t, a - .15, a + .2)
             if on > 0:                                                  # spotlight cone from above
@@ -853,7 +940,14 @@ class Trio(Kind):
                 pen.ell(x, cy + bob, 110, outline=(120, 170, 200), width=2, a=int(40 + 25 * math.sin(t * 3 + i)))
             else:
                 getattr(self, "_" + it)(pen, x, cy + bob, min(f, 1.0), t - a)
+            if i < len(self.checks) and t >= self.checks[i]:               # green tick lands on the plinth
+                from .maps_bb2 import tick
+                tick(pen, x + 120, self.TOPY - 40, 52, (t - self.checks[i]) / .35)
             im.alpha_composite(pen.image())
+            if i < len(self.checks) and 0 <= t - self.checks[i] < .4:
+                gl = _layer()
+                ImageDraw.Draw(gl).ellipse((x - 100, self.TOPY - 160, x + 240, self.TOPY + 80), fill=GREEN + (int(150 * (1 - (t - self.checks[i]) / .4)),))
+                soft(im, gl, 26)
         k, dx = cam_of(self.word, t, self.d)
         im = cam_xform(im, k, dx)
         footer(im, self.src)
@@ -914,6 +1008,64 @@ class Trio(Kind):
                 sx, sy = P(w / 2 - 50, h / 2 - 50)
                 pen.ell(sx, sy, 32 * s, fill=RED)
                 pen.ell(sx, sy, 22 * s, outline=mix(RED, WHITE, .4), width=3)
+
+
+    def _battery_full(self, pen, x, y, f, q):
+        w, h = 150, 250
+        x0, x1, top, bot = x - w / 2, x + w / 2, y - h / 2 + 20, y + h / 2
+        polys = [[(x0, top), (x1, top), (x1, bot), (x0, bot), (x0, top)], [(x - 30, top), (x - 30, top - 26), (x + 30, top - 26), (x + 30, top)]]
+        if f >= 1:
+            fl = (q * 3) % 1 < .55
+            col = RED if fl and q > self.draw + .4 else GREEN
+            for k in range(5):
+                yy = bot - 12 - k * (h - 36) / 5
+                pen.rect(x0 + 12, yy - (h - 36) / 5 + 8, x1 - 12, yy, fill=col, a=230)
+            if q > self.draw + .4:                                      # incoming charge bounces off
+                k = ((q - self.draw - .4) * 1.4) % 1
+                bx = x1 + 140 - 120 * min(k * 2, 1) + 60 * max(k * 2 - 1, 0)
+                pen.poly([(bx, y - 40), (bx - 26, y + 4), (bx - 4, y + 4), (bx - 18, y + 44), (bx + 22, y - 8), (bx, y - 8)], GOLD,
+                         int(255 * (1 - max(k * 2 - 1, 0))))
+        partial(pen, polys, f, WHITE if f < 1 else (200, 210, 220), 5)
+
+    def _switch_on(self, pen, x, y, f, q):
+        w, h = 170, 250
+        polys = [[(x - w / 2, y - h / 2), (x + w / 2, y - h / 2), (x + w / 2, y + h / 2), (x - w / 2, y + h / 2), (x - w / 2, y - h / 2)]]
+        partial(pen, polys, f, WHITE if f < 1 else (200, 210, 220), 5)
+        if f < 1:
+            return
+        pen.rect(x - w / 2 + 4, y - h / 2 + 4, x + w / 2 - 4, y + h / 2 - 4, fill=(226, 230, 236), a=230)
+        pen.rect(x - 34, y - 80, x + 34, y + 80, fill=(60, 66, 76))
+        r = q - self.draw
+        push = prog(r, .5, .85) * (1 - prog(r, 1.0, 1.25))               # hand pushes it down, it springs back up
+        on = push < .5
+        ty = y - 40 + 80 * push
+        pen.rect(x - 28, ty - 36, x + 28, ty + 36, fill=GREEN if on else (120, 126, 136))
+        pen.rect(x - 28, ty - 36, x + 28, ty - 24, fill=mix(GREEN if on else (150, 156, 166), WHITE, .3))
+        if .3 < r < 1.5:
+            hx, hy = x + 30, ty - 40 - 60 * (1 - prog(r, .3, .5)) - 80 * prog(r, 1.15, 1.5)
+            pen.line([(hx + 120, hy - 140), (hx + 20, hy - 20)], (40, 62, 92), 46)
+            pen.ell(hx + 10, hy - 10, 34, 28, fill=SKIN[1])
+            pen.line([(hx + 4, hy - 4), (hx - 26, hy + 22)], SKIN[1], 18)
+        if on and r > 1.0:
+            for k in range(3):
+                rr = ((r - 1.0) * 1.5 + k / 3) % 1
+                pen.arc(x, y - 40, 70 + 80 * rr, 200, 340, GREEN, 5, int(220 * (1 - rr)))
+
+    def _tanker(self, pen, x, y, f, q):
+        L = 290
+        hull = [(x - L / 2, y + 10), (x + L / 2 + 20, y + 10), (x + L / 2 - 10, y + 70), (x - L / 2 + 10, y + 70), (x - L / 2, y + 10)]
+        deck = [[(x - L / 2 + 30, y + 10), (x - L / 2 + 30, y - 50), (x - L / 2 + 80, y - 50), (x - L / 2 + 80, y + 10)],
+                [(x - L / 2 + 40, y - 50), (x - L / 2 + 40, y - 80)], [(x - 40, y + 2), (x + L / 2 - 10, y + 2)]]
+        polys = [hull] + deck
+        if f >= 1:
+            pen.poly(hull[:-1], (58, 62, 70), 230)
+            pen.rect(x - L / 2 + 30, y - 50, x - L / 2 + 80, y + 10, fill=(230, 232, 236), a=230)
+            pen.line([(x - L / 2 + 6, y + 40), (x + L / 2 + 4, y + 40)], RED, 6)
+            for k in range(5):
+                pen.ell(x - 40 + k * 46, y + 2, 14, 6, fill=GOLD)
+        partial(pen, polys, f, GOLD if f < 1 else (200, 210, 220), 4)
+        wv = [(xx, y + 78 + 6 * math.sin(xx / 22 + q * 4)) for xx in np.linspace(x - L / 2 - 30, x + L / 2 + 40, 30)]
+        pen.line(wv, CYAN, 4, int(200 * min(f * 2, 1)))
 
 
 # ----------------------------------------------------------------------------- apron (grounded planes, top-down)

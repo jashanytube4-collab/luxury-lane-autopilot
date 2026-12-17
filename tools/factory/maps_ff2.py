@@ -718,9 +718,13 @@ class Pipe(Kind):
         self.Lw = 4300.0
         self.pumps = [self.Lw * (j + 1) / (self.np_ + 1) for j in range(self.np_)]
         self.vp, self.gap = 1700.0, 760.0                           # big oil pulses: speed + spacing (world px)
+        fa = p.get("full_at")                                        # Barrel Brief: the line is full - pulses stop, pumps stall
+        self.full_at = None if fa is None else float(fa)
         self.ev(0.05, "m_pan")
+        if self.full_at is not None:
+            self.ev(self.full_at, "m_thud")
         last, n = -9.0, 0
-        for ts in np.arange(0.0, self.d, 0.02):                      # m_thud when a big pulse passes an on-screen pump
+        for ts in np.arange(0.0, self.d if self.full_at is None else min(self.d, self.full_at), 0.02):                      # m_thud when a big pulse passes an on-screen pump
             cam = self.cam(ts)
             for px in self.pumps:
                 sx = px - cam
@@ -732,6 +736,13 @@ class Pipe(Kind):
     def cam(self, t):
         k = min(max(t / self.d, 0), 1)
         return -300 + (self.Lw - W + 620) * (0.5 * k + 0.5 * ease(k))
+
+    def mt(self, t):
+        """motion clock: after full_at the flow decelerates to a stop (~0.3 s)."""
+        if self.full_at is None or t <= self.full_at:
+            return t
+        q = t - self.full_at
+        return self.full_at + .3 * (1 - math.exp(-q / .3))
 
     def near(self, px, t):
         ph = (px - self.vp * t) % self.gap
@@ -775,14 +786,18 @@ class Pipe(Kind):
             gl = _layer()
             gd = ImageDraw.Draw(gl)
             for j in range(-2, int(self.Lw / 110) + 3):              # small particles + big pulses flowing right
-                x = (j * 110 + self.vp * 0.6 * t) % (self.Lw + 110) - cam
+                x = (j * 110 + self.vp * 0.6 * self.mt(t)) % (self.Lw + 110) - cam
                 if pa < x < pb:
                     gd.ellipse((x - 10, self.PY - 6, x + 10, self.PY + 6), fill=(230, 180, 60, 200))
             for j in range(-1, int(self.Lw / self.gap) + 3):
-                x = (j * self.gap + self.vp * t) % (self.Lw + self.gap) - cam
+                x = (j * self.gap + self.vp * self.mt(t)) % (self.Lw + self.gap) - cam
                 if pa - 60 < x < pb + 60:
                     gd.rounded_rectangle((x - 70, self.PY - 26, x + 70, self.PY + 26), 24, fill=GOLD + (255,))
                     gd.rounded_rectangle((x - 40, self.PY - 14, x + 40, self.PY + 2), 10, fill=(255, 232, 150, 255))
+            if self.full_at is not None and t > self.full_at:          # packed solid: the whole bore glows gold
+                fk = prog(t, self.full_at, self.full_at + .35)
+                gd.rectangle((pa, self.PY - self.PR + 12, pb, self.PY + self.PR - 12), fill=GOLD + (int(255 * fk),))
+                gd.rectangle((pa, self.PY - 16, pb, self.PY - 2), fill=(255, 232, 150, int(220 * fk)))
             m = Image.new("L", (W, H), 0)
             ImageDraw.Draw(m).rectangle((pa, self.PY - self.PR + 12, pb, self.PY + self.PR - 12), fill=255)
             gl.putalpha(Image.fromarray(np.minimum(np.asarray(gl.getchannel("A")), np.asarray(m))))
@@ -793,7 +808,7 @@ class Pipe(Kind):
             sx = px - cam
             if sx < -200 or sx > W + 200:
                 continue
-            hit = self.near(px, t)
+            hit = self.near(px, self.mt(t)) and (self.full_at is None or t < self.full_at)
             s = 1.08 if hit else 1.0
             d.line((sx, self.GROUND - 10, sx, self.PY - self.PR), fill=(96, 102, 112), width=16)
             bw, bh = 120 * s, 80 * s
@@ -803,7 +818,7 @@ class Pipe(Kind):
             wr = 34 * s                                               # pump wheel on the pipe, turning
             d.ellipse((sx - wr, self.PY - wr, sx + wr, self.PY + wr), fill=(40, 44, 50), outline=GOLD if not hit else (255, 236, 160), width=5)
             for k in range(4):
-                a = t * 7 + k * math.pi / 2
+                a = self.mt(t) * 7 + k * math.pi / 2
                 d.line((sx, self.PY, sx + wr * 0.8 * math.cos(a), self.PY + wr * 0.8 * math.sin(a)), fill=GOLD, width=4)
             if hit:
                 fl = _layer()

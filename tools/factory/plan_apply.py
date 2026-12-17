@@ -88,7 +88,9 @@ ENGINE_KINDS = ("movers", "pulse", "icons", "grid", "chart", "diagram")
 FF_CAM_KINDS = ("stage", "explainer", "doc", "portrait", "street", "crash", "zero_floor", "handoff", "trio", "apron", "queue", "station",
                 "contract", "tankfarm", "calendar", "well", "power", "broker",
                 "rate_rail", "rate_split", "rate_board", "fed_dial", "home_letter", "home_tv", "mystery", "mystery_path",
-                "fed_ext", "fed_table", "fed_vote", "rate_quarter", "rate_steps")
+                "fed_ext", "fed_table", "fed_vote", "rate_quarter", "rate_steps",
+                "bank_night", "calendar_rd", "short_loan", "coin_jar", "term_ribbon", "loan_office", "bond_bundle", "scale",
+                "bond_card", "yield_desk", "surprise", "yield_line", "rate_stack", "payment_meter", "dot_plot", "outro")
 
 
 def pack_paths(channel, slug, root=ROOT):

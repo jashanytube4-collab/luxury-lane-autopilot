@@ -50,14 +50,33 @@ CONTENT = {"fill": "highlight", "stages": "highlight", "pins": "pins", "arrows":
            "rate_rail": "rate_rail", "rate_split": "rate_split", "rate_board": "rate_board", "fed_dial": "fed_dial",
            "home_letter": "home_scene", "home_tv": "tv_scene", "mystery": "mystery_card", "mystery_path": "path_stations",
            "fed_ext": "building", "fed_table": "meeting_table", "fed_vote": "roll_call", "rate_quarter": "magnify_slice",
-           "rate_steps": "staircase"}
+           "rate_steps": "staircase",
+           # Rate Desk batch 2 (maps_rd, fed-hike-mortgage-down full, 2026-12-18)
+           "bank_night": "bank_scene",
+           "calendar_rd": "calendar_clock",
+           "short_loan": "loan_closeup",
+           "coin_jar": "coin_jar",
+           "term_ribbon": "term_ribbon",
+           "loan_office": "office_scene",
+           "bond_bundle": "bond_flow",
+           "scale": "balance_scale",
+           "bond_card": "bond_closeup",
+           "yield_desk": "yield_desk",
+           "surprise": "surprise_cards",
+           "yield_line": "line_chart_ff",
+           "rate_stack": "rate_slabs",
+           "payment_meter": "payment_meter",
+           "dot_plot": "dot_plot",
+           "outro": "outro"}
 FULLFRAME = ("globe", "share", "radar", "room", "cutaway", "lineup", "section", "tilt", "ticker", "headline", "split", "road", "fleet", "unfold",
              "donut", "pipe", "gauge", "scroll", "funnel",
              "stage", "explainer", "doc", "portrait",
              "crash", "zero_floor", "handoff", "trio", "apron", "queue", "station",
              "contract", "tankfarm", "calendar", "well", "power", "broker",
              "rate_rail", "rate_split", "rate_board", "fed_dial", "home_letter", "home_tv", "mystery", "mystery_path", "fed_ext",
-             "fed_table", "fed_vote", "rate_quarter", "rate_steps")  # Boardroom Wars full-frame sets / motion graphics / papers / portrait cards
+             "fed_table", "fed_vote", "rate_quarter", "rate_steps",
+             "bank_night", "calendar_rd", "short_loan", "coin_jar", "term_ribbon", "loan_office", "bond_bundle", "scale",
+             "bond_card", "yield_desk", "surprise", "yield_line", "rate_stack", "payment_meter", "dot_plot", "outro")  # Boardroom Wars full-frame sets / motion graphics / papers / portrait cards
 WORD_ONLY = ("card", "text")
 WINDOW, MIN_TYPES, MINUTE, MIN_PER_MINUTE = 10.0, 3, 60.0, 6
 

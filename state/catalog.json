@@ -10469,6 +10469,7 @@
   "long_short": true,
   "montage_exhausted": true,
   "montage_used": 35,
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -10594,6 +10595,7 @@
     111.97
    ]
   ],
+  "video_exhausted": true,
   "video_len": 215
  },
  "hamdan bin mohammed opens dubai al ain road improvement project": {
@@ -11890,10 +11892,11 @@
  "hamdan bin mohammed reviews the latest technologies and energy solutions at wetex 2019": {
   "exp": "E8-question",
   "fails": 1,
-  "last_short": "2026-12-21",
+  "last_short": "2026-12-22",
   "long_short": true,
   "montage_exhausted": true,
   "montage_used": 31,
+  "photo_short": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -11960,7 +11963,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 5,
+  "shorts_made": 6,
   "shot_ranges": [
    [
     20.774,
@@ -12023,6 +12026,7 @@
     183.86999999999998
    ]
   ],
+  "video_exhausted": true,
   "video_len": 342
  },
  "hamdan bin mohammed reviews uae made calidus b 250 aircraft": {

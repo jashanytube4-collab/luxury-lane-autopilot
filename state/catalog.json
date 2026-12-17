@@ -13740,7 +13740,8 @@
   "video_len": 62
  },
  "hamdan bin mohammed visits dp world s facilities inspects operations of jebel ali port": {
-  "last_short": "2026-11-26",
+  "exp": "E8-question",
+  "last_short": "2026-12-22",
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 27,
@@ -13794,8 +13795,21 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    23.340000000000003,
+    25.349999999999998
+   ],
+   [
+    127.58,
+    129.30999999999997
+   ],
+   [
+    227.26,
+    229.07
+   ]
+  ],
   "video_len": 311
  },
  "hamdan bin mohammed visits dubai airshow 2017": {

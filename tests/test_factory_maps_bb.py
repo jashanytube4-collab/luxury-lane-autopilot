@@ -63,3 +63,25 @@ def test_unknown_modes_and_items_raise():
         assert not BB.supported(sc)
         with pytest.raises(ValueError):
             maps.Scene(sc, PROF, 3.0, None, 1)
+
+
+def test_queue_busy_mode_crowd_and_counter():
+    """r2 (2026-12-17): queue mode busy = every lane lit + crowd in the maze + thousands counter; unknown modes raise."""
+    import pytest
+    from tools.factory import maps_bb
+    assert maps_bb.supported({"queue": {"mode": "busy"}})
+    assert not maps_bb.supported({"queue": {"mode": "party"}})
+    from tools.factory import maps
+    import json
+    prof = json.load(open("factory/profiles/barrelbrief.json", encoding="utf-8"))
+    sc = {"queue": {"mode": "busy", "count_to": 2208, "unit": "THOUSAND"}, "view": {"lat": 38.5, "lon": -97.0, "span": 34}}
+    import numpy as np
+    busy = np.asarray(maps.Scene(sc, prof, 3.0, None, 1).frame(2.5).convert("RGB")).astype(float)
+    sc_e = {"queue": {"mode": "empty", "count_to": 88, "unit": "THOUSAND"}, "view": {"lat": 38.5, "lon": -97.0, "span": 34}}
+    empty = np.asarray(maps.Scene(sc_e, prof, 3.0, None, 1).frame(2.5).convert("RGB")).astype(float)
+    maze = (slice(760, 1040), slice(200, 1400))
+    sat = lambda a: (a[maze].max(axis=2) - a[maze].min(axis=2)).mean()   # coloured coats fill the maze
+    assert sat(busy) > sat(empty) * 1.5
+    from tools.factory.plan_variety import content_types
+    assert "crowd" in content_types(sc) and "checkpoint" not in content_types(sc)
+    assert "checkpoint" in content_types(sc_e)

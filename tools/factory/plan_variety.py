@@ -86,6 +86,10 @@ def content_types(scene):
     p = scene.get("panel")
     if p:
         out.add("compare" if p.get("bars") else "panel")
+    q = scene.get("queue")
+    if isinstance(q, dict) and q.get("mode") == "busy":   # a full checkpoint is a crowd scene, not the empty one-lane look
+        out.discard("checkpoint")
+        out.update(("crowd", "counter" if q.get("count_to") is not None else "crowd"))
     for t in scene.get("types") or ():                      # explicit content types (non-map engines)
         out.add(str(t))
     return out

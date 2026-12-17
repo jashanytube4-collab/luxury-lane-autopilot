@@ -19,8 +19,10 @@ m_thud / m_pan) through the Scene.
               under a spotlight at its time, then fills and keeps moving.
   apron:      {planes, rows, at}  top-down airport apron at dusk, airliners parked wing to wing with red engine covers,
               beacons blinking, floodlights switching on one by one, one ground worker walking.
-  queue:      {mode empty, lanes, people, count_to, unit, at}  security checkpoint from above: scanner lanes and belts, only
-              one lane lit, one traveller with a case, an empty rope maze, a people counter.
+  queue:      {mode empty|busy, lanes, people, count_to, unit, at}  security checkpoint from above: scanner lanes and belts.
+              empty: only one lane lit, one traveller with a case, an empty rope maze, a people counter.
+              busy (a normal day): every lane lit green with trays rolling, a traveller in every arch, people loading
+              trays at the belts and a crowd snaking through the full rope maze; the counter shows thousands with a comma.
   station:    {pumps, cars, at}  top-down petrol station at dusk: glowing canopy over the pump islands, one car filling
               (fuel pulses along the hose), a flickering LED price sign, an empty road.
 
@@ -56,6 +58,8 @@ def supported(sc):
         return str(p.get("mode", "slide")) in ("slide", "break")
     if k == "handoff":
         return str(p.get("mode", "paid_to_take")) in ("paid_to_take", "pingpong")
+    if k == "queue":
+        return str(p.get("mode", "empty")) in ("empty", "busy")
     if k == "trio":
         return all(str(i) in TRIO_ITEMS for i in (p.get("items") or TRIO_ITEMS))
     return True
@@ -1048,6 +1052,10 @@ class Queue(Kind):
         super().__init__(scene, spec)
         p = self.p
         self.lanes = max(2, min(int(p.get("lanes", 6)), 8))
+        self.mode = str(p.get("mode", "empty"))
+        if self.mode not in ("empty", "busy"):
+            raise ValueError(f"queue mode {self.mode!r}")
+        self.busy = self.mode == "busy"
         self.people = max(0, int(p.get("people", 1)))
         self.t0 = float(p.get("at", 0.0))
         self.count_to = p.get("count_to")
@@ -1100,6 +1108,9 @@ class Queue(Kind):
         font, ANTON, MONT = _fonts()
         im = self._base().copy()
         ox = self.xs[self.open]
+        if self.busy:
+            im.alpha_composite(self._busy_light())
+            return self._busy(im, t)
         im.alpha_composite(stage_pool(ox, 430, 260, 520, 120, (255, 226, 170)))
         pen = Pen()
         for i, x in enumerate(self.xs):                                     # lane status lights
@@ -1128,6 +1139,10 @@ class Queue(Kind):
             pen.line([(px + 36, py), (px + 40, py + 18 * sw)], (46, 120, 150), 14)
             pen.ell(px, py - 4, 19, fill=(70, 46, 34))
         im.alpha_composite(pen.image())
+        return self._finish(im, t)
+
+    def _finish(self, im, t):
+        font, ANTON, MONT = _fonts()
         if self.count_to is not None:                                      # people counter (a live meter, not a caption)
             v = float(self.count_to) * ease((t - self.cnt0) / max(self.cnt1 - self.cnt0, .1)) if t > self.cnt0 else 0.0
             pan = _layer()
@@ -1136,7 +1151,8 @@ class Queue(Kind):
             d.rectangle((x0, y0, x1, y1), fill=(8, 12, 18, 235), outline=mix(GOLD, (0, 0, 0), .3) + (255,), width=4)
             d.ellipse((x0 + 34, y0 + 46, x0 + 74, y0 + 86), fill=GOLD + (255,))
             d.pieslice((x0 + 22, y0 + 92, x0 + 86, y0 + 156), 180, 360, fill=GOLD + (255,))
-            d.text((x1 - 28, y0 + 112), f"{int(v)}", font=font(ANTON, 130), fill=GOLD + (255,), anchor="rm")
+            d.text((x1 - 28, y0 + 112), f"{int(v):,}", font=font(ANTON, 130 if v < 1000 else 104), fill=GOLD + (255,),
+                   anchor="rm")
             if self.unit:
                 d.text((x1 - 28, y1 - 22), self.unit, font=font(MONT, 26), fill=(190, 198, 210, 255), anchor="rb")
             im.alpha_composite(pan)
@@ -1145,6 +1161,68 @@ class Queue(Kind):
         footer(im, self.src)
         return im
 
+    def _busy_light(self):
+        key = ("queue_busy_light", self.lanes)
+        if key not in _C:
+            lay = _layer()
+            for x in self.xs:
+                lay.alpha_composite(stage_pool(x, 430, 150, 470, 70, (255, 226, 170)))
+            lay.alpha_composite(stage_pool(W * .42, 890, 900, 200, 60, (255, 236, 200)))
+            _C[key] = lay
+        return _C[key]
+
+    def _busy(self, im, t):
+        """A normal-day checkpoint: every lane open, trays rolling, travellers in every arch, a crowd in the rope maze."""
+        pen = Pen()
+        rng = np.random.default_rng(7)
+        for i, x in enumerate(self.xs):
+            pen.rect(x - 24, 112, x + 24, 136, fill=(20, 22, 26))
+            pen.ell(x, 124, 9, fill=GREEN)
+            off = (t * 90 + i * 7) % 24
+            y = 150 + off
+            while y < 700:
+                pen.line([(x - 30, y), (x + 30, y)], (54, 58, 66), 3)
+                y += 24
+            for j in range(3):                                              # three trays per belt
+                ty = 680 - ((t * 110 + j * 187 + i * 61) % 560)
+                pen.rect(x - 26, ty - 34, x + 26, ty + 34, fill=(80, 84, 94))
+                pen.rect(x - 18, ty - 22, x + 18, ty + 20, fill=(ORANGE, (46, 120, 150), (120, 60, 140))[(i + j) % 3])
+            ax = x + 110                                                    # a traveller walking through every arch
+            q = ((t * .55 + i * .37) % 1.0)
+            self._person(pen, ax, 700 - 560 * q, i, t, case=(i % 2 == 0))
+            for k in range(2):                                              # two people loading trays at the belt end
+                self._person(pen, x - 8 + k * 46, 726 + k * 18, i * 3 + k + 11, t, sway=.4)
+        rows = (757, 823, 889, 955, 1021)
+        span0, span1, gap = 190, 1430, 78
+        for r, yy in enumerate(rows):                                       # the crowd snakes through the maze
+            d = 1 if r % 2 == 0 else -1
+            n = int((span1 - span0) / gap)
+            for k in range(n):
+                u = (k * gap + d * t * 46 + r * 23) % (span1 - span0)
+                px = span0 + u
+                jit = rng.uniform(-6, 6)
+                self._person(pen, px, yy + jit, r * 40 + k, t, case=(k % 5 == 0))
+        im.alpha_composite(pen.image())
+        return self._finish(im, t)
+
+    def _person(self, pen, px, py, seed, t, case=False, sway=1.0):
+        """Top-down traveller: soft shadow, coat shoulders with swinging arms + hands, hair with a skin face edge (never an 'eye')."""
+        coats = ((46, 120, 150), ORANGE, (120, 60, 140), (60, 150, 90), (176, 60, 60), (70, 80, 160), (150, 120, 70),
+                 (40, 96, 84))
+        hair = ((40, 30, 24), (70, 46, 34), (26, 24, 24), (120, 90, 60), (92, 64, 40))
+        c = coats[seed % len(coats)]
+        dark = mix(c, (0, 0, 0), .35)
+        sw = math.sin(t * 8 + seed) * sway
+        pen.ell(px + 7, py + 9, 34, 22, fill=(0, 0, 0), a=70)               # shadow
+        if case:
+            pen.rect(px + 28, py + 18 + 6 * sw, px + 52, py + 56 + 6 * sw, fill=(30, 110, 130))
+        for sgn in (-1, 1):                                                 # arms + hands
+            hx, hy = px + sgn * 33, py - sgn * 13 * sw
+            pen.line([(px + sgn * 22, py), (hx, hy)], dark, 12)
+            pen.ell(hx, hy, 6, fill=SKIN[seed % 3])
+        pen.ell(px, py, 30, 17, fill=c, outline=dark, width=3)              # shoulders
+        pen.ell(px, py - 5, 14, fill=SKIN[seed % 3])                       # face edge (walking up the screen)
+        pen.ell(px, py - 1, 14, 13, fill=hair[seed % len(hair)])            # hair from above
 
 # ----------------------------------------------------------------------------- station (empty petrol station at dusk)
 SEG = {"0": "abcdef", "1": "bc", "2": "abged", "3": "abgcd", "4": "fgbc", "5": "afgcd", "6": "afgedc", "7": "abc", "8": "abcdefg",

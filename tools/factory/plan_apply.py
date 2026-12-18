@@ -90,7 +90,8 @@ FF_CAM_KINDS = ("stage", "explainer", "doc", "portrait", "street", "crash", "zer
                 "rate_rail", "rate_split", "rate_board", "fed_dial", "home_letter", "home_tv", "mystery", "mystery_path",
                 "fed_ext", "fed_table", "fed_vote", "rate_quarter", "rate_steps",
                 "bank_night", "calendar_rd", "short_loan", "coin_jar", "term_ribbon", "loan_office", "bond_bundle", "scale",
-                "bond_card", "yield_desk", "surprise", "yield_line", "rate_stack", "payment_meter", "dot_plot", "outro")
+                "bond_card", "yield_desk", "surprise", "yield_line", "rate_stack", "payment_meter", "dot_plot", "outro",
+                "anchor_strike", "strike_board", "anchorage", "sts")
 
 
 def pack_paths(channel, slug, root=ROOT):

@@ -8112,7 +8112,7 @@
   "video_len": 268
  },
  "hamdan bin mohammed launches the government games initiative": {
-  "last_short": "2026-11-26",
+  "last_short": "2026-12-23",
   "montage_exhausted": true,
   "montage_used": 23,
   "recut": true,
@@ -8165,8 +8165,29 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    1.181,
+    6.603
+   ],
+   [
+    35.511,
+    38.488
+   ],
+   [
+    73.902,
+    76.115
+   ],
+   [
+    88.605,
+    90.827
+   ],
+   [
+    114.342,
+    120.599
+   ]
+  ],
   "video_len": 206
  },
  "hamdan bin mohammed launches third phase of dubai 10x initiative": {

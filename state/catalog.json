@@ -19168,8 +19168,9 @@
  },
  "mohammed bin rashid commends the dubai executive council s efforts over the past 15 years": {
   "fails": 1,
-  "last_short": "2026-11-28",
+  "last_short": "2026-12-23",
   "long": "2026-10-28",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 20,
   "recut": true,
@@ -19210,8 +19211,29 @@
    ]
   ],
   "remix_reset": "2026-11-24",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    46.379999999999995,
+    49.75000000000001
+   ],
+   [
+    53.74,
+    55.230000000000004
+   ],
+   [
+    58.18,
+    60.27
+   ],
+   [
+    77.86,
+    80.27
+   ],
+   [
+    83.42,
+    86.39
+   ]
+  ],
   "video_len": 126
  },
  "mohammed bin zayed receives uae flag from hamdan bin mohammed": {

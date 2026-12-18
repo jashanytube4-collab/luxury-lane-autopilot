@@ -3704,7 +3704,7 @@
   "long": "2026-10-20"
  },
  "hamdan bin mohammed attends gems our own english high school s golden jubilee celebrations": {
-  "last_short": "2026-11-22",
+  "last_short": "2026-12-23",
   "long": "2026-10-15",
   "montage_exhausted": true,
   "montage_used": 20,
@@ -3745,6 +3745,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
+  "shorts_made": 1,
   "shot_ranges": [
    [
     207.28,
@@ -3761,6 +3762,22 @@
    [
     85.12,
     87.28
+   ],
+   [
+    133.18,
+    135.02999999999997
+   ],
+   [
+    185.5,
+    187.02999999999997
+   ],
+   [
+    192.06,
+    193.86999999999998
+   ],
+   [
+    213.74,
+    215.54999999999998
    ]
   ],
   "video_len": 278
@@ -18454,8 +18471,10 @@
  "in presence of dubai crown prince meraas signs agreement with dubai municipality to manage dubai safari": {
   "last_short": "2026-11-27",
   "long": "2026-10-31",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 17,
+  "photo_exhausted": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [
@@ -18507,6 +18526,7 @@
     2.6399999999999997
    ]
   ],
+  "video_exhausted": true,
   "video_len": 75
  },
  "in presence of mohammed bin rashid hamdan bin mohammed sets the seven shifts shaping future cities": {

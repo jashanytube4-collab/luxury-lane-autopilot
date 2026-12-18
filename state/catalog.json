@@ -19086,10 +19086,12 @@
   "video_len": 85
  },
  "mohammed bin rashid attends al marmoum heritage festival closing races": {
-  "last_short": "2026-12-22",
+  "last_short": "2026-12-23",
   "long": "2026-10-28",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 4,
+  "photo_short": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -19104,7 +19106,7 @@
    ]
   ],
   "remix_reset": "2026-11-24",
-  "shorts_made": 1,
+  "shorts_made": 2,
   "shot_ranges": [
    [
     189.213,
@@ -19115,6 +19117,7 @@
     239.27
    ]
   ],
+  "video_exhausted": true,
   "video_len": 251
  },
  "mohammed bin rashid commends the dubai executive council s efforts over the past 15 years": {

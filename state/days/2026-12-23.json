@@ -311,8 +311,15 @@
   },
   {
    "at": "2026-12-24T02:24:53+04:00",
-   "status": "open",
-   "type": "short"
+   "event": "montage",
+   "kind": "toon",
+   "seconds": 24.4,
+   "status": "scheduled",
+   "title": "Prince Hamdan's Wooden Dhow Won The Great Race Home Across The Sea",
+   "toon_id": "fazza_gaffal_dhows",
+   "type": "short",
+   "video_id": "XHbdR10_mjs",
+   "voiced": true
   },
   {
    "at": "2026-12-24T03:08:13+04:00",

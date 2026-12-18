@@ -56,7 +56,8 @@ KINDS = ("globe", "share", "fleet", "radar", "unfold", "tilt", "room", "cutaway"
          "contract", "tankfarm", "calendar", "well", "power", "broker",   # Barrel Brief batch 2 lives in maps_bb2
          "rate_rail", "rate_split", "rate_board", "fed_dial", "home_letter", "home_tv", "mystery", "mystery_path",
          "fed_ext", "fed_table", "fed_vote", "rate_quarter", "rate_steps",   # Rate Desk kinds live in maps_rd
-         "bank_night", "calendar_rd", "short_loan", "coin_jar", "term_ribbon")   # Rate Desk batch 2a lives in maps_rd2
+         "bank_night", "calendar_rd", "short_loan", "coin_jar", "term_ribbon",   # Rate Desk batch 2a lives in maps_rd2
+         "rate_stack", "yield_line", "dot_plot", "payment_meter", "outro")      # Rate Desk batch 2b-1 (charts) lives in maps_rd3
 NAVY_A, NAVY_B = (6, 11, 19), (14, 27, 41)
 LAND = (44, 46, 48)
 GOLD = (214, 170, 40)
@@ -109,6 +110,9 @@ def make(scene):
     if k in ("bank_night", "calendar_rd", "short_loan", "coin_jar", "term_ribbon"):
         from . import maps_rd2
         return maps_rd2.make(scene, k)
+    if k in ("rate_stack", "yield_line", "dot_plot", "payment_meter", "outro"):
+        from . import maps_rd3
+        return maps_rd3.make(scene, k)
     if k in ("crash", "zero_floor", "handoff", "trio", "apron", "queue", "station",
              "contract", "tankfarm", "calendar", "well", "power", "broker"):
         from . import maps_bb

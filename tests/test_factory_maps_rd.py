@@ -114,3 +114,49 @@ def test_map_car_icon_draws():
     S = maps.Scene(sc, PROF, 2.0, None, 1)
     a = np.asarray(S.frame(1.0).convert("L"), np.float32)
     assert (a[420:520, 900:1020] > 200).sum() > 400                       # white car body + lit windows near the view centre
+
+
+def _rd3_scenes():
+    from tools.factory import maps_rd3 as RD3
+    plan = yaml.safe_load(PLAN.read_text(encoding="utf-8"))
+    beats, _, _ = convert(plan)
+    seen = {}
+    for b in beats:
+        for sc in b["scene"]:
+            k = next((k for k in RD3.RD3_KINDS if sc.get(k)), None)
+            if k:
+                seen.setdefault((k, RD3._mode(k, sc[k])), sc)
+    return seen
+
+
+def test_every_rd3_chart_kind_mode_in_the_full_plan_renders_lit_and_moving():
+    from tools.factory import maps_rd3 as RD3
+    seen = _rd3_scenes()
+    assert {k for k, _ in seen} == set(RD3.RD3_KINDS)
+    assert {m for k, m in seen if k == "rate_stack"} == set(RD3.MODES["rate_stack"])
+    for key, sc in seen.items():
+        S = maps.Scene(sc, PROF, 3.0, None, 1)
+        a = np.asarray(S.frame(0.0).convert("L"), np.float32)
+        b = np.asarray(S.frame(1.6).convert("L"), np.float32)
+        assert a.mean() > 22, (key, a.mean())
+        assert np.abs(a - b).mean() > 0.5, key
+        ev = {k for _, k in S.events}
+        assert ev & {"m_draw", "m_pan"} and ev & {"m_ping", "m_thud"}, (key, ev)
+
+
+@pytest.mark.parametrize("kind,spec", [("rate_stack", {"mode": "melt"}), ("yield_line", {"mode": "one", "series": [["DEC 8", 5.0]]}),
+                                       ("dot_plot", {"mode": "scatter"}), ("payment_meter", {"mode": "coins"}),
+                                       ("outro", {"mode": "fade"})])
+def test_unknown_rd3_modes_raise(kind, spec):
+    sc = {"view": VIEW, kind: dict(spec, at=0.0)}
+    with pytest.raises(ValueError):
+        maps.Scene(sc, PROF, 3.0, None, 1)
+
+
+def test_rd3_odometer_lands_on_the_rounded_bill():
+    from tools.factory import maps_rd3 as RD3
+
+    class S:
+        sc, d, events = {"payment_meter": {"mode": "dollars", "amount": 2701.63}, "cam": "push"}, 3.5, []
+    K = RD3.make(S, "payment_meter")
+    assert K.target == 2702

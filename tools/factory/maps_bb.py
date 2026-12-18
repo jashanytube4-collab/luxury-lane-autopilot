@@ -45,7 +45,7 @@ COPPER = (190, 112, 54)
 GREEN = (70, 200, 120)
 SKIN = ((168, 112, 76), (214, 166, 128), (122, 84, 58))
 BB_KINDS = ("crash", "zero_floor", "handoff", "trio", "apron", "queue", "station")
-TRIO_ITEMS = ("globe_empty", "tank_full", "contract", "battery_full", "switch_on", "tanker")
+TRIO_ITEMS = ("globe_empty", "tank_full", "contract", "battery_full", "switch_on", "tanker", "strait", "pipe", "sts")
 HANDOFF_MODES = ("paid_to_take", "pingpong", "stranded", "shrug")
 _C = {}
 
@@ -908,7 +908,7 @@ class Trio(Kind):
             self.at.append(self.at[-1] + .9 if self.at else .3)
         self.xs = {1: (960,), 2: (660, 1260), 3: self.XS}[len(self.items)]
         self.checks = [float(a) for a in (p.get("checks_at") or [])][:len(self.items)]
-        self.draw = .75
+        self.draw = max(.3, float(p.get("draw", .75)))
         seen = set()
         for a in self.at:
             if round(a, 2) not in seen:
@@ -1025,6 +1025,18 @@ class Trio(Kind):
                 pen.ell(sx, sy, 32 * s, fill=RED)
                 pen.ell(sx, sy, 22 * s, outline=mix(RED, WHITE, .4), width=3)
 
+
+    def _strait(self, pen, x, y, f, q):
+        from .maps_bb3 import trio_strait
+        trio_strait(pen, x, y, f, q, self.draw)
+
+    def _pipe(self, pen, x, y, f, q):
+        from .maps_bb3 import trio_pipe
+        trio_pipe(pen, x, y, f, q, self.draw)
+
+    def _sts(self, pen, x, y, f, q):
+        from .maps_bb3 import trio_sts
+        trio_sts(pen, x, y, f, q, self.draw)
 
     def _battery_full(self, pen, x, y, f, q):
         w, h = 150, 250

@@ -4874,7 +4874,7 @@
   "video_len": 164
  },
  "hamdan bin mohammed attends the knowledge summit 2018": {
-  "last_short": "2026-12-22",
+  "last_short": "2026-12-23",
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 44,
@@ -4956,7 +4956,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 2,
+  "shorts_made": 3,
   "shot_ranges": [
    [
     168.71,
@@ -4985,6 +4985,26 @@
    [
     130.98,
     132.82999999999998
+   ],
+   [
+    4.09,
+    7.443
+   ],
+   [
+    410.108,
+    412.109
+   ],
+   [
+    432.986,
+    434.952
+   ],
+   [
+    449.28,
+    457.737
+   ],
+   [
+    485.499,
+    487.367
    ]
   ],
   "video_len": 507
@@ -8169,6 +8189,7 @@
     114.99
    ]
   ],
+  "video_exhausted": true,
   "video_len": 118
  },
  "hamdan bin mohammed launches world sports cities index establishing a new global standard for sports development": {

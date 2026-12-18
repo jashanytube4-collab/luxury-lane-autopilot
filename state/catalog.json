@@ -9765,6 +9765,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 87
  },
  "hamdan bin mohammed newly appointed ministers take oath before uae president mohammed bin rashid": {
@@ -17636,11 +17637,25 @@
   "video_exhausted": true
  },
  "ig:faz3:17928264826092624": {
-  "last_short": "2026-10-21",
+  "exp": "E8-question",
+  "last_short": "2026-12-22",
   "recut": true,
   "recycled": "2026-12-13",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    0.22,
+    4.62
+   ],
+   [
+    13.252088666666667,
+    17.652088666666668
+   ],
+   [
+    19.768133000000006,
+    24.168133000000005
+   ]
+  ],
   "video_len": 59
  },
  "ig:faz3:17932264171068704": {

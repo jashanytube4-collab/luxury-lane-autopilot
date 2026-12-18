@@ -10140,6 +10140,7 @@
   "long": "2026-10-28"
  },
  "hamdan bin mohammed officially opens gitex 2018": {
+  "fails": 1,
   "last_short": "2026-11-28",
   "long": "2026-11-02",
   "montage_exhausted": true,
@@ -14471,7 +14472,7 @@
   "video_len": 58
  },
  "hamdan bin mohammed visits exhibition that tells story of uae s participation in world expos": {
-  "last_short": "2026-11-28",
+  "last_short": "2026-12-22",
   "long": "2026-11-02",
   "montage_exhausted": true,
   "montage_used": 23,
@@ -14525,8 +14526,21 @@
    ]
   ],
   "remix_reset": "2026-11-24",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    35.3,
+    37.07000000000001
+   ],
+   [
+    106.82,
+    110.11
+   ],
+   [
+    120.82,
+    122.51
+   ]
+  ],
   "video_len": 225
  },
  "hamdan bin mohammed visits field hospital in dwtc": {

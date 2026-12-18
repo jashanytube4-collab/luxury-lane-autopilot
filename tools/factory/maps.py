@@ -41,6 +41,7 @@ import math
 import re
 import subprocess
 import tempfile
+import time
 from pathlib import Path
 from PIL import Image, ImageChops, ImageDraw, ImageFilter
 import numpy as np
@@ -1487,24 +1488,38 @@ class Scene:
 
 
 # ----------------------------------------------------------------------------- render + planning
-def render_scene(sc, prof, idx, chap, d, out: Path, nframes, trans=None):
-    S = Scene(sc, prof, d, _CAM[0], idx)
-    cmd = [core.FF, "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", FPS, "-i", "-",
-           "-vf", f"{prof['grade']}{core._fade(trans)},format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
-           "-pix_fmt", "yuv420p", "-threads", "3", out]
-    p = subprocess.Popen([str(c) for c in cmd], stdin=subprocess.PIPE, stderr=subprocess.PIPE)
-    try:
-        for i in range(nframes):
-            im = S.frame(i / FPS).convert("RGB")
-            p.stdin.write(im.tobytes())
-        p.stdin.close()
-        err = p.stderr.read().decode()[-600:]
-        p.wait()
-        if p.returncode:
-            raise RuntimeError(err)
-    finally:
-        if p.poll() is None:
-            p.kill()
+def render_scene(sc, prof, idx, chap, d, out: Path, nframes, trans=None, _tries=2):
+    """Render one shot. A dead ffmpeg pipe (low RAM on this laptop: OSError 22 / BrokenPipe) is retried once
+    from a fresh Scene; the second failure raises with ffmpeg's own stderr so the log says why."""
+    for attempt in range(_tries):
+        S = Scene(sc, prof, d, _CAM[0], idx)
+        cmd = [core.FF, "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", FPS, "-i", "-",
+               "-vf", f"{prof['grade']}{core._fade(trans)},format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
+               "-pix_fmt", "yuv420p", "-threads", "3", out]
+        p = subprocess.Popen([str(c) for c in cmd], stdin=subprocess.PIPE, stderr=subprocess.PIPE)
+        try:
+            try:
+                for i in range(nframes):
+                    im = S.frame(i / FPS).convert("RGB")
+                    p.stdin.write(im.tobytes())
+                p.stdin.close()
+            except OSError as e:
+                if p.poll() is None:
+                    p.kill()
+                err = p.stderr.read().decode(errors="replace")[-600:]
+                if attempt + 1 < _tries:
+                    print(f"render_scene {out}: ffmpeg pipe died ({e}); retry. ffmpeg said: {err.strip()}", flush=True)
+                    time.sleep(5)
+                    continue
+                raise RuntimeError(f"ffmpeg pipe died on {out}: {e}; ffmpeg said: {err}") from e
+            err = p.stderr.read().decode(errors="replace")[-600:]
+            p.wait()
+            if p.returncode:
+                raise RuntimeError(err)
+        finally:
+            if p.poll() is None:
+                p.kill()
+        break
     cx, cy, z, sx, sy = S.camera(S.d)
     _CAM[0] = (cx, cy, W / z)
     return S.events

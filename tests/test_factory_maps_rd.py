@@ -207,3 +207,51 @@ def test_rd4_kinds_registered_and_scale_counter_is_the_true_difference():
         sc, d, events = {"scale": {"mode": "bills", "a": 2452.47, "b": 2701.63, "tip_at": .6}, "cam": "push"}, 3.5, []
     K = RD4.make(S, "scale")
     assert round(K.b - K.a) == 249
+
+
+# ----------------------------------------------------------------------------- batch 2c: new modes on the pilot kinds
+def _rd_full_pilot_kind_scenes():
+    plan = yaml.safe_load(PLAN.read_text(encoding="utf-8"))
+    plan["beats"] = plan["beats"][6:]                                   # the full-only beats
+    beats, _, _ = convert(plan)
+    seen = {}
+    for b in beats:
+        for sc in b["scene"]:
+            k = next((k for k in RD.RD_KINDS if sc.get(k)), None)
+            if k:
+                p = sc[k]
+                key = (k, p.get("mode"), p.get("time"), "seal" in p, "ghost_from" in p, "color" in p, bool(p.get("lit")),
+                       any(r[1] is None for r in p.get("rows") or []))
+                seen.setdefault(key, sc)
+    return seen
+
+
+def test_every_new_pilot_kind_mode_in_the_full_plan_renders_lit_and_moving():
+    seen = _rd_full_pilot_kind_scenes()
+    modes = {(k, m) for k, m, *_ in seen}
+    assert {("rate_rail", "pair"), ("rate_rail", "level"), ("rate_rail", "nudge"), ("home_letter", "refi"), ("home_letter", "ago"),
+            ("home_letter", "worried"), ("fed_dial", "no_reach"), ("fed_dial", "up2")} <= modes
+    for key, sc in seen.items():
+        S = maps.Scene(sc, PROF, 3.0, None, 1)
+        a = np.asarray(S.frame(0.0).convert("L"), np.float32)
+        b = np.asarray(S.frame(1.8).convert("L"), np.float32)
+        assert a.mean() > 22, (key, a.mean())
+        assert np.abs(a - b).mean() > 0.5, key
+        assert {k for _, k in S.events}, key
+
+
+@pytest.mark.parametrize("kind,spec", [("fed_dial", {"mode": "spin"}), ("fed_ext", {"time": "noon"}),
+                                       ("home_letter", {"mode": "furious"}), ("rate_rail", {"mode": "pairs"})])
+def test_unknown_rd_batch2c_modes_raise(kind, spec):
+    sc = {"view": VIEW, kind: dict(spec, at=0.0)}
+    with pytest.raises(ValueError):
+        maps.Scene(sc, PROF, 3.0, None, 1)
+
+
+def test_rate_board_unknown_week_keeps_spinning():
+    sc = {"view": VIEW, "rate_board": {"rows": [["DEC 10", 7.23], ["DEC 17", 7.15], ["DEC 24", None]], "hi": 2, "at": 0.0,
+                                       "flip_at": 0.2}}
+    S = maps.Scene(sc, PROF, 6.0, None, 1)
+    a = np.asarray(S.frame(4.0).convert("L"), np.float32)
+    b = np.asarray(S.frame(4.3).convert("L"), np.float32)
+    assert np.abs(a - b).mean() > 0.3                                    # digits still flipping long after the flip

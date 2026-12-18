@@ -167,7 +167,7 @@ def soft(im, lay, r=12):
 def person(pen, x, fy, h, t, body=ORANGE, pants=(46, 52, 64), skin=SKIN[0], hat="hard", hat_col=(240, 196, 40),
            expr="neutral", hl=None, hr=None, gaze=0.0, k=0.0, stripes=True):
     """one flat modern figure facing the camera. hl / hr = hand targets (x, y) or None (arms hang and sway).
-    expr: neutral / grin / grim / puzzled / shock. Returns the hand points."""
+    expr: neutral / grin / grim / puzzled / shock / worried. Returns the hand points."""
     bob = math.sin(t * 2.3 + k) * h * .004
     r = .085 * h
     hy = fy - h + r + bob
@@ -212,7 +212,7 @@ def person(pen, x, fy, h, t, body=ORANGE, pants=(46, 52, 64), skin=SKIN[0], hat=
         else:
             pen.ell(ex, ey, r * .17, r * .2, fill=(246, 246, 242))
             pen.ell(ex + gx, ey + r * .03, r * .085, fill=(30, 24, 20))
-        tilt = {"grim": .1, "shock": -.14, "puzzled": .12 * s, "grin": -.05}.get(expr, 0.0)
+        tilt = {"grim": .1, "shock": -.14, "puzzled": .12 * s, "grin": -.05, "worried": -.2}.get(expr, 0.0)
         by = hy - r * .34
         pen.line([(ex - r * .2, by - s * tilt * r * -1), (ex + r * .2, by + s * tilt * r * -1)], (48, 34, 26), r * .09)
     my_ = hy + r * .48
@@ -222,6 +222,9 @@ def person(pen, x, fy, h, t, body=ORANGE, pants=(46, 52, 64), skin=SKIN[0], hat=
         pen.arc(x, my_ + r * .2, r * .3, 205, 335, (60, 30, 26), r * .1)
     elif expr == "shock":
         pen.ell(x, my_, r * .13, r * .18, fill=(60, 30, 26))
+    elif expr == "worried":                                             # small wavy frown, brows raised in the middle
+        pen.line([(x - r * .2, my_ + r * .06), (x - r * .08, my_ - r * .02), (x + r * .06, my_ + r * .01), (x + r * .2, my_ + r * .07)],
+                 (60, 30, 26), r * .08)
     elif expr == "puzzled":
         pen.line([(x - r * .22, my_ + r * .04), (x - r * .05, my_ - r * .05), (x + r * .1, my_ + r * .04), (x + r * .24, my_ - r * .03)],
                  (60, 30, 26), r * .08)

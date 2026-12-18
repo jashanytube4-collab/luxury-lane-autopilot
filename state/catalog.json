@@ -3480,6 +3480,7 @@
     8.780000000000015
    ]
   ],
+  "video_exhausted": true,
   "video_len": 270
  },
  "hamdan bin mohammed attends dubai majlis as government and business leaders align on next phase of growth": {
@@ -7651,6 +7652,7 @@
     86.72
    ]
   ],
+  "video_exhausted": true,
   "video_len": 238
  },
  "hamdan bin mohammed launches 3d printing strategic alliance": {
@@ -14958,6 +14960,7 @@
     149.96
    ]
   ],
+  "video_exhausted": true,
   "video_len": 185
  },
  "hamdan bin mohammed visits dubai statistics center": {
@@ -15608,6 +15611,7 @@
   "video_len": 203
  },
  "hamdan bin mohammed visits public prosecution": {
+  "fails": 1,
   "last_short": "2026-11-28",
   "long": "2026-10-31",
   "montage_exhausted": true,
@@ -15683,7 +15687,7 @@
  },
  "hamdan bin mohammed visits security and service departments and meets with personnel on duty during eid": {},
  "hamdan bin mohammed visits smart dubai office launches dubai paperless strategy": {
-  "last_short": "2026-11-27",
+  "last_short": "2026-12-23",
   "long": "2026-10-30",
   "montage_exhausted": true,
   "montage_used": 13,
@@ -15717,8 +15721,21 @@
    ]
   ],
   "remix_reset": "2026-11-24",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    29.131,
+    33.016
+   ],
+   [
+    74.491,
+    82.354
+   ],
+   [
+    97.001,
+    102.359
+   ]
+  ],
   "video_len": 137
  },
  "hamdan bin mohammed visits stands of government entities at gitex2019": {

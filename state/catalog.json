@@ -8154,8 +8154,9 @@
  },
  "hamdan bin mohammed leads dubai run as 226 000 people take part in world s largest community fun run": {},
  "hamdan bin mohammed leads f3 team to gov games finals": {
-  "last_short": "2026-11-25",
+  "last_short": "2026-12-22",
   "long": "2026-10-31",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 12,
   "recut": true,
@@ -8188,8 +8189,33 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    4.34,
+    6.39
+   ],
+   [
+    6.779999999999999,
+    9.03
+   ],
+   [
+    12.739999999999998,
+    17.14
+   ],
+   [
+    21.3,
+    25.069999999999997
+   ],
+   [
+    37.42,
+    39.07000000000001
+   ],
+   [
+    39.46,
+    40.910000000000004
+   ]
+  ],
   "video_len": 246
  },
  "hamdan bin mohammed maktoum bin mohammed attend al ghurair family wedding": {

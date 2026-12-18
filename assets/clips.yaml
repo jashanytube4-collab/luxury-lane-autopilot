@@ -42369,3 +42369,1059 @@ clips:
     note: air route story, 1.5 s, hand-planned window (work/s24/script.py), logos/captions cropped, by Rocky 2026-12-16, gentle slow motion 0.7x (official film seconds all used elsewhere)
     credit: AL Jadeed KSA (news report with the video Sheikh Hamdan posted)
     speed: 0.7
+  sx-eq-12-15:
+    match: 'kilometres|horseback|hundred|single'
+    yt: JsMKfIsuvlc
+    parts:
+    - [12.0, 15.0]
+    crop: [0.05, 0.1, 0.75, 0.8]
+    note: sports exam story, 3.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-eq-16-19:
+    match: 'kilometres|horseback|hundred|single'
+    yt: JsMKfIsuvlc
+    parts:
+    - [16.0, 19.0]
+    crop: [0.05, 0.1, 0.75, 0.8]
+    note: sports exam story, 3.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-eq-80p5-84:
+    match: 'equestrian|emirates|biggest|planet'
+    yt: JsMKfIsuvlc
+    parts:
+    - [80.5, 84.0]
+    crop: [0.05, 0.1, 0.75, 0.8]
+    note: sports exam story, 3.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-fc-116-119p5:
+    match: 'followers|advantage|millions|training'
+    yt: GJIQrwJQHj4
+    parts:
+    - [116.0, 119.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 3.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-fc-12-15:
+    match: 'participation|community'
+    yt: GJIQrwJQHj4
+    parts:
+    - [12.0, 15.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 3.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-fc-120p5-123p5:
+    match: 'world|reach|ideas|field'
+    yt: GJIQrwJQHj4
+    parts:
+    - [120.5, 123.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 3.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-fc-128-131:
+    match: 'government|officials|answered|launched'
+    yt: GJIQrwJQHj4
+    parts:
+    - [128.0, 131.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 3.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-fc-138p5-142:
+    match: 'contract|choose|single|cannot'
+    yt: GJIQrwJQHj4
+    parts:
+    - [138.5, 142.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 3.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-fc-142p5-146:
+    match: 'thousand|hundred|edition|eighty'
+    yt: GJIQrwJQHj4
+    parts:
+    - [142.5, 146.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 3.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-fc-156p5-160p5:
+    match: 'challenge|fitness|created|active'
+    yt: GJIQrwJQHj4
+    parts:
+    - [156.5, 160.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 4.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-fc-165p5-169:
+    match: 'million|almost|across|times'
+    yt: GJIQrwJQHj4
+    parts:
+    - [165.5, 169.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 3.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-fc-179-182p5:
+    match: 'months|cannot|eleven|money'
+    yt: GJIQrwJQHj4
+    parts:
+    - [179.0, 182.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 3.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-fc-188-191:
+    match: 'thousand|morning|runners|hundred'
+    yt: GJIQrwJQHj4
+    parts:
+    - [188.0, 191.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 3.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-fc-193p5-196:
+    match: 'hotels|create|money|sport'
+    yt: GJIQrwJQHj4
+    parts:
+    - [193.5, 196.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 2.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-fc-197-203:
+    match: 'million|around|moving|decade'
+    yt: GJIQrwJQHj4
+    parts:
+    - [197.0, 203.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 6.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-fc-227-230p5:
+    match: 'million|roughly|sports|active'
+    yt: GJIQrwJQHj4
+    parts:
+    - [227.0, 230.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 3.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-fc-28-32:
+    match: 'something|ordinary|actually|simple'
+    yt: GJIQrwJQHj4
+    parts:
+    - [28.0, 32.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 4.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-fc-4-7p5:
+    match: 'million|roughly|sports|active'
+    yt: GJIQrwJQHj4
+    parts:
+    - [4.0, 7.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 3.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-fc-40-44:
+    match: 'happiness|wellbeing|around|growth'
+    yt: GJIQrwJQHj4
+    parts:
+    - [40.0, 44.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 4.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-fc-48p5-51p5:
+    match: 'officials|thousand|athletes|hundred'
+    yt: GJIQrwJQHj4
+    parts:
+    - [48.5, 51.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 3.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-fc-67p5-70:
+    match: 'stadiums|moving|events|passes'
+    yt: GJIQrwJQHj4
+    parts:
+    - [67.5, 70.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 2.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-fc-77-82p5:
+    match: 'existed|started|before|crown'
+    yt: GJIQrwJQHj4
+    parts:
+    - [77.0, 82.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 5.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-fc-99-102:
+    match: 'million|target|point|than'
+    yt: GJIQrwJQHj4
+    parts:
+    - [99.0, 102.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 3.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-fs-102p5-109:
+    match: 'question|already|asking|number'
+    yt: ZfmaQOsH3Vo
+    parts:
+    - [102.5, 109.0]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 6.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-fs-11-14p5:
+    match: 'partners|council|belongs|sports'
+    yt: ZfmaQOsH3Vo
+    parts:
+    - [11.0, 14.5]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 3.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-fs-115p5-118:
+    match: 'something|launched|training|hundred'
+    yt: ZfmaQOsH3Vo
+    parts:
+    - [115.5, 118.0]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 2.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-fs-127p5-131p5:
+    match: 'belonged|father|before|title'
+    yt: ZfmaQOsH3Vo
+    parts:
+    - [127.5, 131.5]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 4.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-fs-133-135p5:
+    match: 'thousands|champion|through|sports'
+    yt: ZfmaQOsH3Vo
+    parts:
+    - [133.0, 135.5]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 2.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-fs-138-142:
+    match: 'promised|number|amount|money'
+    yt: ZfmaQOsH3Vo
+    parts:
+    - [138.0, 142.0]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 4.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-fs-146p5-149p5:
+    match: 'exercise|minutes|thirty|simple'
+    yt: ZfmaQOsH3Vo
+    parts:
+    - [146.5, 149.5]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 3.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-fs-155-158p5:
+    match: 'partners|council|belongs|sports'
+    yt: ZfmaQOsH3Vo
+    parts:
+    - [155.0, 158.5]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 3.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-fs-160-163:
+    match: 'endurance|champion|finished|course'
+    yt: ZfmaQOsH3Vo
+    parts:
+    - [160.0, 163.0]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 3.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-fs-19p5-22:
+    match: 'champions|grow|does|city'
+    yt: ZfmaQOsH3Vo
+    parts:
+    - [19.5, 22.0]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 2.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-fs-1p5-4p5:
+    match: 'challenge|children|fitness|school'
+    yt: ZfmaQOsH3Vo
+    parts:
+    - [1.5, 4.5]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 3.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-fs-43p5-48:
+    match: 'teachers|students|stopped|chatted'
+    yt: ZfmaQOsH3Vo
+    parts:
+    - [43.5, 48.0]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 4.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-fs-5-9:
+    match: 'talent|number|clubs|test'
+    yt: ZfmaQOsH3Vo
+    parts:
+    - [5.0, 9.0]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 4.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-fs-50p5-54:
+    match: 'followers|advantage|millions|training'
+    yt: ZfmaQOsH3Vo
+    parts:
+    - [50.5, 54.0]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 3.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-fs-64-67p5:
+    match: 'coaches|talent|harder|corner'
+    yt: ZfmaQOsH3Vo
+    parts:
+    - [64.0, 67.5]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 3.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-fs-68-71p5:
+    match: 'coaches|talent|harder|corner'
+    yt: ZfmaQOsH3Vo
+    parts:
+    - [68.0, 71.5]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 3.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-fs-75-79:
+    match: 'because|talent|costs|knows'
+    yt: ZfmaQOsH3Vo
+    parts:
+    - [75.0, 79.0]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 4.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-fs-83-89:
+    match: 'countdown|question|lands|comes'
+    yt: ZfmaQOsH3Vo
+    parts:
+    - [83.0, 89.0]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 6.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-fs-90-92p5:
+    match: 'thousands|champion|through|sports'
+    yt: ZfmaQOsH3Vo
+    parts:
+    - [90.0, 92.5]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 2.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-fs-94-97p5:
+    match: 'thousand|hundred|edition|eighty'
+    yt: ZfmaQOsH3Vo
+    parts:
+    - [94.0, 97.5]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 3.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-gf-0p5-3p5:
+    match: 'endurance|champion|finished|course'
+    yt: l3_3JCeCmlA
+    parts:
+    - [0.5, 3.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 3.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gf-102p5-106p5:
+    match: 'eighteen|billion|reached|double'
+    yt: l3_3JCeCmlA
+    parts:
+    - [102.5, 106.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 4.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gf-112p5-117:
+    match: 'governance|policy|number|three'
+    yt: l3_3JCeCmlA
+    parts:
+    - [112.5, 117.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 4.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gf-118-120p5:
+    match: 'government|public|racing|across'
+    yt: l3_3JCeCmlA
+    parts:
+    - [118.0, 120.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 2.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gf-127p5-131:
+    match: 'reach|final|team'
+    yt: l3_3JCeCmlA
+    parts:
+    - [127.5, 131.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 3.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gf-143-147p5:
+    match: 'government|sending|message|public'
+    yt: l3_3JCeCmlA
+    parts:
+    - [143.0, 147.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 4.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gf-14p5-17p5:
+    match: 'government|obstacle|workers|course'
+    yt: l3_3JCeCmlA
+    parts:
+    - [14.5, 17.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 3.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gf-150-154:
+    match: 'promised|number|amount|money'
+    yt: l3_3JCeCmlA
+    parts:
+    - [150.0, 154.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 4.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gf-154p5-157p5:
+    match: 'athletes|biggest|crowds|world'
+    yt: l3_3JCeCmlA
+    parts:
+    - [154.5, 157.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 3.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gf-168p5-172p5:
+    match: 'teammates|obstacle|studied|pulled'
+    yt: l3_3JCeCmlA
+    parts:
+    - [168.5, 172.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 4.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gf-175-179:
+    match: 'initiatives|business|separate|seventy'
+    yt: l3_3JCeCmlA
+    parts:
+    - [175.0, 179.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 4.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gf-197p5-202:
+    match: 'government|sending|message|public'
+    yt: l3_3JCeCmlA
+    parts:
+    - [197.5, 202.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 4.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gf-20p5-23:
+    match: 'something|launched|training|hundred'
+    yt: l3_3JCeCmlA
+    parts:
+    - [20.5, 23.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 2.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gf-232p5-236:
+    match: 'reach|final|team'
+    yt: l3_3JCeCmlA
+    parts:
+    - [232.5, 236.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 3.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gf-23p5-26:
+    match: 'something|launched|training|hundred'
+    yt: l3_3JCeCmlA
+    parts:
+    - [23.5, 26.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 2.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gf-36p5-39:
+    match: 'something|launched|training|hundred'
+    yt: l3_3JCeCmlA
+    parts:
+    - [36.5, 39.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 2.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gf-43-47:
+    match: 'teammates|obstacle|studied|pulled'
+    yt: l3_3JCeCmlA
+    parts:
+    - [43.0, 47.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 4.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gf-50-52p5:
+    match: 'something|launched|training|hundred'
+    yt: l3_3JCeCmlA
+    parts:
+    - [50.0, 52.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 2.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gf-53-56:
+    match: 'everywhere|mohammed|sheikh|full'
+    yt: l3_3JCeCmlA
+    parts:
+    - [53.0, 56.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 3.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gf-56p5-59:
+    match: 'government|public|racing|across'
+    yt: l3_3JCeCmlA
+    parts:
+    - [56.5, 59.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 2.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gf-6-8p5:
+    match: 'something|launched|training|hundred'
+    yt: l3_3JCeCmlA
+    parts:
+    - [6.0, 8.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 2.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gf-88-91:
+    match: 'government|obstacle|workers|course'
+    yt: l3_3JCeCmlA
+    parts:
+    - [88.0, 91.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 3.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gf-9-12p5:
+    match: 'medals|hand'
+    yt: l3_3JCeCmlA
+    parts:
+    - [9.0, 12.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 3.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gg-104p5-107p5:
+    match: 'remember|building|opposite|because'
+    yt: BfaA260g2Mg
+    parts:
+    - [104.5, 107.5]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 3.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-gg-108-111:
+    match: 'remember|building|opposite|because'
+    yt: BfaA260g2Mg
+    parts:
+    - [108.0, 111.0]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 3.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-gg-119-123:
+    match: 'revealed|honoured|results|summit'
+    yt: BfaA260g2Mg
+    parts:
+    - [119.0, 123.0]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 4.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-gg-12-16:
+    match: 'happiness|wellbeing|around|growth'
+    yt: BfaA260g2Mg
+    parts:
+    - [12.0, 16.0]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 4.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-gg-130-133p5:
+    match: 'infrastructure|should|events|score'
+    yt: BfaA260g2Mg
+    parts:
+    - [130.0, 133.5]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 3.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-gg-134p5-138:
+    match: 'question|revealed|million|whether'
+    yt: BfaA260g2Mg
+    parts:
+    - [134.5, 138.0]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 3.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-gg-141p5-144:
+    match: 'challenge|measures|thirty|whole'
+    yt: BfaA260g2Mg
+    parts:
+    - [141.5, 144.0]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 2.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-gg-145p5-150:
+    match: 'twist|here|pass'
+    yt: BfaA260g2Mg
+    parts:
+    - [145.5, 150.0]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 4.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-gg-161-165:
+    match: 'measures|separate|marked|twenty'
+    yt: BfaA260g2Mg
+    parts:
+    - [161.0, 165.0]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 4.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-gg-167p5-170:
+    match: 'something|launched|training|hundred'
+    yt: BfaA260g2Mg
+    parts:
+    - [167.5, 170.0]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 2.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-gg-26-30p5:
+    match: 'watches|sport'
+    yt: BfaA260g2Mg
+    parts:
+    - [26.0, 30.5]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 4.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-gg-31-35p5:
+    match: 'countdown|easiest|hardest|through'
+    yt: BfaA260g2Mg
+    parts:
+    - [31.0, 35.5]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 4.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-gg-42-45p5:
+    match: 'followers|advantage|millions|training'
+    yt: BfaA260g2Mg
+    parts:
+    - [42.0, 45.5]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 3.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-gg-46-49p5:
+    match: 'something|highway|biggest|sheikh'
+    yt: BfaA260g2Mg
+    parts:
+    - [46.0, 49.5]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 3.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-gg-50-56:
+    match: 'favourites|events|walks'
+    yt: BfaA260g2Mg
+    parts:
+    - [50.0, 56.0]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 6.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-gg-69-72p5:
+    match: 'cyclists|morning|belongs|riding'
+    yt: BfaA260g2Mg
+    parts:
+    - [69.0, 72.5]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 3.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-gg-73-79:
+    match: 'countdown|question|lands|comes'
+    yt: BfaA260g2Mg
+    parts:
+    - [73.0, 79.0]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 6.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-gg-8p5-11:
+    match: 'somewhere|stadiums|tracks|pools'
+    yt: BfaA260g2Mg
+    parts:
+    - [8.5, 11.0]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 2.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-gg-91-94:
+    match: 'million|target|point|than'
+    yt: BfaA260g2Mg
+    parts:
+    - [91.0, 94.0]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 3.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-gg-99p5-102:
+    match: 'innovation|digital|number|media'
+    yt: BfaA260g2Mg
+    parts:
+    - [99.5, 102.0]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 2.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-gl-0-2p5:
+    match: 'something|launched|training|hundred'
+    yt: LmgIJ3JE-9g
+    parts:
+    - [0.0, 2.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 2.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gl-106-109p5:
+    match: 'researchers|hundred|started|rounds'
+    yt: LmgIJ3JE-9g
+    parts:
+    - [106.0, 109.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 3.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gl-128-130:
+    match: 'economy|sports|number|test'
+    yt: LmgIJ3JE-9g
+    parts:
+    - [128.0, 130.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 2.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gl-132p5-136p5:
+    match: 'eighteen|billion|reached|double'
+    yt: LmgIJ3JE-9g
+    parts:
+    - [132.5, 136.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 4.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gl-137-140:
+    match: 'dirhams|economy|billion|sport'
+    yt: LmgIJ3JE-9g
+    parts:
+    - [137.0, 140.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 3.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gl-14-16p5:
+    match: 'something|launched|training|hundred'
+    yt: LmgIJ3JE-9g
+    parts:
+    - [14.0, 16.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 2.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gl-141p5-145p5:
+    match: 'sports|number|plan|puts'
+    yt: LmgIJ3JE-9g
+    parts:
+    - [141.5, 145.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 4.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gl-158-162:
+    match: 'initiatives|business|separate|seventy'
+    yt: LmgIJ3JE-9g
+    parts:
+    - [158.0, 162.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 4.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gl-176-179p5:
+    match: 'loughborough|university|results|weights'
+    yt: LmgIJ3JE-9g
+    parts:
+    - [176.0, 179.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 3.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gl-188-191:
+    match: 'subscribe|comments|results|called'
+    yt: LmgIJ3JE-9g
+    parts:
+    - [188.0, 191.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 3.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gl-192-194p5:
+    match: 'something|launched|training|hundred'
+    yt: LmgIJ3JE-9g
+    parts:
+    - [192.0, 194.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 2.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gl-196-199:
+    match: 'subscribe|comments|results|called'
+    yt: LmgIJ3JE-9g
+    parts:
+    - [196.0, 199.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 3.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gl-26-29:
+    match: 'organisers|research|surveys|company'
+    yt: LmgIJ3JE-9g
+    parts:
+    - [26.0, 29.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 3.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gl-36-38p5:
+    match: 'something|launched|training|hundred'
+    yt: LmgIJ3JE-9g
+    parts:
+    - [36.0, 38.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 2.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gl-50-52p5:
+    match: 'sports|cities|listen|world'
+    yt: LmgIJ3JE-9g
+    parts:
+    - [50.0, 52.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 2.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gl-58-60p5:
+    match: 'playground|obstacle|highway|showing'
+    yt: LmgIJ3JE-9g
+    parts:
+    - [58.0, 60.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 2.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gl-5p5-8p5:
+    match: 'government|officials|answered|launched'
+    yt: LmgIJ3JE-9g
+    parts:
+    - [5.5, 8.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 3.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gl-64p5-67p5:
+    match: 'works|here|exam'
+    yt: LmgIJ3JE-9g
+    parts:
+    - [64.5, 67.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 3.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gl-69p5-73p5:
+    match: 'initiatives|business|separate|seventy'
+    yt: LmgIJ3JE-9g
+    parts:
+    - [69.5, 73.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 4.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gl-83p5-86:
+    match: 'something|launched|training|hundred'
+    yt: LmgIJ3JE-9g
+    parts:
+    - [83.5, 86.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 2.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gl-9-12p5:
+    match: 'researchers|hundred|started|rounds'
+    yt: LmgIJ3JE-9g
+    parts:
+    - [9.0, 12.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: sports exam story, 3.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Dubai Media Office (official footage)
+  sx-gn-44-48:
+    match: 'champions|pakistan|cricket|lifted'
+    yt: 5-gy0cOwxtI
+    parts:
+    - [44.0, 48.0]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 4.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Gulf News (video of the Dubai Ride)
+  sx-gn-49p5-53p5:
+    match: 'infrastructure|number|test'
+    yt: 5-gy0cOwxtI
+    parts:
+    - [49.5, 53.5]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 4.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Gulf News (video of the Dubai Ride)
+  sx-gn-54-57p5:
+    match: 'something|highway|biggest|sheikh'
+    yt: 5-gy0cOwxtI
+    parts:
+    - [54.0, 57.5]
+    crop: [0.0, 0.1, 0.9, 1.0]
+    note: sports exam story, 3.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Gulf News (video of the Dubai Ride)
+  sx-ti-0-2p5:
+    match: 'something|launched|training|hundred'
+    yt: ToIftbNMnIo
+    parts:
+    - [0.0, 2.5]
+    crop: [0.0, 0.12, 0.88, 1.0]
+    note: sports exam story, 2.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-ti-123-125p5:
+    match: 'playground|obstacle|highway|showing'
+    yt: ToIftbNMnIo
+    parts:
+    - [123.0, 125.5]
+    crop: [0.0, 0.12, 0.88, 1.0]
+    note: sports exam story, 2.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-ti-127p5-130:
+    match: 'playground|obstacle|highway|showing'
+    yt: ToIftbNMnIo
+    parts:
+    - [127.5, 130.0]
+    crop: [0.0, 0.12, 0.88, 1.0]
+    note: sports exam story, 2.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-ti-144-148:
+    match: 'himself|handed|anyone|before'
+    yt: ToIftbNMnIo
+    parts:
+    - [144.0, 148.0]
+    crop: [0.0, 0.12, 0.88, 1.0]
+    note: sports exam story, 4.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-ti-151p5-154p5:
+    match: 'challenge|children|fitness|school'
+    yt: ToIftbNMnIo
+    parts:
+    - [151.5, 154.5]
+    crop: [0.0, 0.12, 0.88, 1.0]
+    note: sports exam story, 3.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-ti-194-197p5:
+    match: 'cyclists|morning|belongs|riding'
+    yt: ToIftbNMnIo
+    parts:
+    - [194.0, 197.5]
+    crop: [0.0, 0.12, 0.88, 1.0]
+    note: sports exam story, 3.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-ti-203-206p5:
+    match: 'question|revealed|million|whether'
+    yt: ToIftbNMnIo
+    parts:
+    - [203.0, 206.5]
+    crop: [0.0, 0.12, 0.88, 1.0]
+    note: sports exam story, 3.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-ti-36-38p5:
+    match: 'something|launched|training|hundred'
+    yt: ToIftbNMnIo
+    parts:
+    - [36.0, 38.5]
+    crop: [0.0, 0.12, 0.88, 1.0]
+    note: sports exam story, 2.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-ti-5-9:
+    match: 'himself|handed|anyone|before'
+    yt: ToIftbNMnIo
+    parts:
+    - [5.0, 9.0]
+    crop: [0.0, 0.12, 0.88, 1.0]
+    note: sports exam story, 4.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-ti-57p5-61:
+    match: 'months|cannot|eleven|money'
+    yt: ToIftbNMnIo
+    parts:
+    - [57.5, 61.0]
+    crop: [0.0, 0.12, 0.88, 1.0]
+    note: sports exam story, 3.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-ti-64-69p5:
+    match: 'government|practise|preaches|sport'
+    yt: ToIftbNMnIo
+    parts:
+    - [64.0, 69.5]
+    crop: [0.0, 0.12, 0.88, 1.0]
+    note: sports exam story, 5.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-ti-70-72p5:
+    match: 'playground|obstacle|highway|showing'
+    yt: ToIftbNMnIo
+    parts:
+    - [70.0, 72.5]
+    crop: [0.0, 0.12, 0.88, 1.0]
+    note: sports exam story, 2.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-ti-95p5-99:
+    match: 'something|highway|biggest|sheikh'
+    yt: ToIftbNMnIo
+    parts:
+    - [95.5, 99.0]
+    crop: [0.0, 0.12, 0.88, 1.0]
+    note: sports exam story, 3.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-wa-10p5-12p5:
+    match: 'number|events|seven|test'
+    yt: wz2k0ngCS8s
+    parts:
+    - [10.5, 12.5]
+    crop: [0.15, 0.15, 1.0, 1.0]
+    note: sports exam story, 2.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-wa-19p5-23:
+    match: 'summit|sports|patron|itself'
+    yt: wz2k0ngCS8s
+    parts:
+    - [19.5, 23.0]
+    crop: [0.15, 0.15, 1.0, 1.0]
+    note: sports exam story, 3.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-wa-23p5-30:
+    match: 'president|sidelines|football|world'
+    yt: wz2k0ngCS8s
+    parts:
+    - [23.5, 30.0]
+    crop: [0.15, 0.15, 1.0, 1.0]
+    note: sports exam story, 6.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-wa-6-9p5:
+    match: 'summit|sports|patron|itself'
+    yt: wz2k0ngCS8s
+    parts:
+    - [6.0, 9.5]
+    crop: [0.15, 0.15, 1.0, 1.0]
+    note: sports exam story, 3.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: Emirates News Agency WAM (official footage)
+  sx-ya-14p5-19:
+    match: 'countdown|easiest|hardest|through'
+    yt: SO-DkloFmJk
+    parts:
+    - [14.5, 19.0]
+    crop: [0.2, 0.2, 1.0, 1.0]
+    note: sports exam story, 4.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: YAS TV (official footage)
+  sx-ya-4p5-9:
+    match: 'countdown|easiest|hardest|through'
+    yt: SO-DkloFmJk
+    parts:
+    - [4.5, 9.0]
+    crop: [0.2, 0.2, 1.0, 1.0]
+    note: sports exam story, 4.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: YAS TV (official footage)
+  sx-ya-50-53:
+    match: 'everywhere|mohammed|sheikh|full'
+    yt: SO-DkloFmJk
+    parts:
+    - [50.0, 53.0]
+    crop: [0.2, 0.2, 1.0, 1.0]
+    note: sports exam story, 3.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: YAS TV (official footage)
+  sx-ya-57p5-60p5:
+    match: 'everywhere|mohammed|sheikh|full'
+    yt: SO-DkloFmJk
+    parts:
+    - [57.5, 60.5]
+    crop: [0.2, 0.2, 1.0, 1.0]
+    note: sports exam story, 3.0 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: YAS TV (official footage)
+  sx-ya-61-64p5:
+    match: 'calls|index|first|kind'
+    yt: SO-DkloFmJk
+    parts:
+    - [61.0, 64.5]
+    crop: [0.2, 0.2, 1.0, 1.0]
+    note: sports exam story, 3.5 s, hand-planned window (work/s23/text.py), logos/captions cropped, by Rocky 2026-12-18
+    credit: YAS TV (official footage)

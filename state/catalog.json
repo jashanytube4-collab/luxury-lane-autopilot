@@ -3826,8 +3826,9 @@
  },
  "hamdan bin mohammed attends global islamic economy summit": {
   "exp": "E8-question",
-  "last_short": "2026-12-22",
+  "last_short": "2026-12-23",
   "long": "2026-10-30",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 38,
   "recut": true,
@@ -3904,7 +3905,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 1,
+  "shorts_made": 2,
   "shot_ranges": [
    [
     11.1,
@@ -3925,6 +3926,18 @@
    [
     64.5,
     66.11
+   ],
+   [
+    130.66,
+    133.42999999999998
+   ],
+   [
+    183.22,
+    187.62
+   ],
+   [
+    201.94,
+    206.14999999999998
    ]
   ],
   "video_len": 246

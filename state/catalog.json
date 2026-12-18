@@ -5059,8 +5059,9 @@
   "video_len": 507
  },
  "hamdan bin mohammed attends the launche of uae innovation month in dubai": {
-  "last_short": "2026-11-23",
+  "last_short": "2026-12-23",
   "long": "2026-10-30",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 30,
   "recut": true,
@@ -5121,8 +5122,21 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    13.499999999999998,
+    15.35
+   ],
+   [
+    42.42,
+    44.39000000000001
+   ],
+   [
+    128.7,
+    131.46999999999997
+   ]
+  ],
   "video_len": 369
  },
  "hamdan bin mohammed attends the mohammed bin rashid al maktoum international sports award on opening day of world sports summit": {

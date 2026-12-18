@@ -3225,6 +3225,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-11-20",
+  "video_exhausted": true,
   "video_len": 115
  },
  "hamdan bin mohammed attends day 10 of al marmoom heritage festival": {
@@ -14218,7 +14219,8 @@
   "video_len": 191
  },
  "hamdan bin mohammed visits dubai chamber of commerce and industry": {
-  "last_short": "2026-11-25",
+  "exp": "E8-question",
+  "last_short": "2026-12-22",
   "montage_exhausted": true,
   "montage_used": 18,
   "recut": true,
@@ -14263,8 +14265,25 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    40.339999999999996,
+    44.739999999999995
+   ],
+   [
+    52.9,
+    56.27
+   ],
+   [
+    64.98,
+    68.19
+   ],
+   [
+    69.34,
+    72.71
+   ]
+  ],
   "video_len": 131
  },
  "hamdan bin mohammed visits dubai civil defense directs it to achieve the highest global benchmarks in community protection": {
@@ -14325,6 +14344,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 154
  },
  "hamdan bin mohammed visits dubai hospital": {

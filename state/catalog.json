@@ -14647,7 +14647,7 @@
  "hamdan bin mohammed visits dubai hospital": {
   "exp": "E8-question",
   "fails": 1,
-  "last_short": "2026-12-22",
+  "last_short": "2026-12-23",
   "long": "2026-10-14",
   "long_short": true,
   "montage_exhausted": true,
@@ -14714,7 +14714,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 3,
+  "shorts_made": 4,
   "shot_ranges": [
    [
     31.3,
@@ -14751,6 +14751,18 @@
    [
     187.26,
     190.26999999999998
+   ],
+   [
+    38.94,
+    40.71000000000001
+   ],
+   [
+    120.66,
+    123.59
+   ],
+   [
+    142.06,
+    143.74999999999997
    ]
   ],
   "video_len": 260

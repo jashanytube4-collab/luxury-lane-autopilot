@@ -10173,7 +10173,7 @@
  },
  "hamdan bin mohammed officially opens gitex 2018": {
   "fails": 1,
-  "last_short": "2026-11-28",
+  "last_short": "2026-12-22",
   "long": "2026-11-02",
   "montage_exhausted": true,
   "montage_used": 52,
@@ -10264,8 +10264,25 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    37.749,
+    41.427
+   ],
+   [
+    113.386,
+    117.954
+   ],
+   [
+    130.731,
+    132.765
+   ],
+   [
+    196.747,
+    200.254
+   ]
+  ],
   "video_len": 319
  },
  "hamdan bin mohammed opens 40th edition of gitex": {

@@ -67,7 +67,9 @@ CONTENT = {"fill": "highlight", "stages": "highlight", "pins": "pins", "arrows":
            "rate_stack": "rate_slabs",
            "payment_meter": "payment_meter",
            "dot_plot": "dot_plot",
-           "outro": "outro"}
+           "outro": "outro",
+           # Barrel Brief batch 3 (maps_bb3, fujairah-back-door, 2026-12-18)
+           "anchor_strike": "strike", "strike_board": "strike_board", "anchorage": "anchorage", "sts": "ship_transfer"}
 FULLFRAME = ("globe", "share", "radar", "room", "cutaway", "lineup", "section", "tilt", "ticker", "headline", "split", "road", "fleet", "unfold",
              "donut", "pipe", "gauge", "scroll", "funnel",
              "stage", "explainer", "doc", "portrait",
@@ -76,7 +78,8 @@ FULLFRAME = ("globe", "share", "radar", "room", "cutaway", "lineup", "section", 
              "rate_rail", "rate_split", "rate_board", "fed_dial", "home_letter", "home_tv", "mystery", "mystery_path", "fed_ext",
              "fed_table", "fed_vote", "rate_quarter", "rate_steps",
              "bank_night", "calendar_rd", "short_loan", "coin_jar", "term_ribbon", "loan_office", "bond_bundle", "scale",
-             "bond_card", "yield_desk", "surprise", "yield_line", "rate_stack", "payment_meter", "dot_plot", "outro")  # Boardroom Wars full-frame sets / motion graphics / papers / portrait cards
+             "bond_card", "yield_desk", "surprise", "yield_line", "rate_stack", "payment_meter", "dot_plot", "outro",
+             "anchor_strike", "strike_board", "anchorage", "sts")  # Boardroom Wars full-frame sets / motion graphics / papers / portrait cards
 WORD_ONLY = ("card", "text")
 WINDOW, MIN_TYPES, MINUTE, MIN_PER_MINUTE = 10.0, 3, 60.0, 6
 
@@ -248,7 +251,7 @@ def faults(rows):
         return [("EMPTY", "-", "no shots")]
     end = rows[-1]["start"] + rows[-1]["dur"]
     first = rows[0]
-    if not ({"globe", "fly", "counter", "price_crash"} & first["types"]):
+    if not ({"globe", "fly", "counter", "price_crash", "strike"} & first["types"]):
         out.append(("HOOK", first["id"], "first shot needs a fly-in from far away (cam_from) or a big number"))
     for r in rows:
         if r["word_only"]:

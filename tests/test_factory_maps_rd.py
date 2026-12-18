@@ -160,3 +160,50 @@ def test_rd3_odometer_lands_on_the_rounded_bill():
         sc, d, events = {"payment_meter": {"mode": "dollars", "amount": 2701.63}, "cam": "push"}, 3.5, []
     K = RD3.make(S, "payment_meter")
     assert K.target == 2702
+
+
+def _rd4_scenes():
+    from tools.factory import maps_rd4 as RD4
+    plan = yaml.safe_load(PLAN.read_text(encoding="utf-8"))
+    beats, _, _ = convert(plan)
+    seen = {}
+    for b in beats:
+        for sc in b["scene"]:
+            k = next((k for k in RD4.RD4_KINDS if isinstance(sc.get(k), dict)), None)
+            if k:
+                seen.setdefault((k, RD4._mode(k, sc[k])), sc)
+    return seen
+
+
+def test_every_rd4_kind_mode_in_the_full_plan_renders_lit_and_moving():
+    from tools.factory import maps_rd4 as RD4
+    seen = _rd4_scenes()
+    assert {k for k, _ in seen} == set(RD4.RD4_KINDS)
+    assert {m for k, m in seen if k == "yield_desk"} == set(RD4.MODES["yield_desk"])
+    for key, sc in seen.items():
+        S = maps.Scene(sc, PROF, 3.0, None, 1)
+        a = np.asarray(S.frame(0.0).convert("L"), np.float32)
+        b = np.asarray(S.frame(1.6).convert("L"), np.float32)
+        assert a.mean() > 22, (key, a.mean())
+        assert np.abs(a - b).mean() > 0.5, key
+        ev = {k for _, k in S.events}
+        assert ev & {"m_draw", "m_pan"} and ev & {"m_ping", "m_thud"}, (key, ev)
+
+
+@pytest.mark.parametrize("kind,spec", [("loan_office", {"mode": "sign"}), ("bond_bundle", {"mode": "burn"}),
+                                       ("scale", {"mode": "tilt"}), ("bond_card", {"mode": "stock"}),
+                                       ("yield_desk", {"mode": "crash"}), ("surprise", {"mode": "cards", "items": ["dragon"]})])
+def test_unknown_rd4_modes_raise(kind, spec):
+    sc = {"view": VIEW, kind: dict(spec, at=0.0)}
+    with pytest.raises(ValueError):
+        maps.Scene(sc, PROF, 3.0, None, 1)
+
+
+def test_rd4_kinds_registered_and_scale_counter_is_the_true_difference():
+    from tools.factory import maps_rd4 as RD4
+    assert set(RD4.RD4_KINDS) <= set(FF.KINDS)
+
+    class S:
+        sc, d, events = {"scale": {"mode": "bills", "a": 2452.47, "b": 2701.63, "tip_at": .6}, "cam": "push"}, 3.5, []
+    K = RD4.make(S, "scale")
+    assert round(K.b - K.a) == 249

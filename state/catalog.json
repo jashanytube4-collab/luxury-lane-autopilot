@@ -9437,6 +9437,7 @@
   "video_exhausted": true
  },
  "hamdan bin mohammed meets with students who won international ai and robotics competitions": {
+  "no_hamdan": true,
   "no_photo_until": "2026-12-18"
  },
  "hamdan bin mohammed meets with the armenian defence minister on the sidelines of the dubai airshow": {
@@ -12760,7 +12761,7 @@
  },
  "hamdan bin mohammed unveils 5 star plaque at sheikh zayed housing programme in dubai": {
   "fails": 1,
-  "last_short": "2026-12-21",
+  "last_short": "2026-12-22",
   "long_short": true,
   "montage_exhausted": true,
   "montage_used": 29,
@@ -12818,7 +12819,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 1,
+  "shorts_made": 2,
   "shot_ranges": [
    [
     87.626,
@@ -12827,6 +12828,30 @@
    [
     97.581,
     109.052
+   ],
+   [
+    19.3,
+    23.7
+   ],
+   [
+    115.58,
+    119.98
+   ],
+   [
+    127.94,
+    130.91
+   ],
+   [
+    151.3,
+    155.30999999999997
+   ],
+   [
+    195.62,
+    200.02
+   ],
+   [
+    216.94,
+    218.91
    ]
   ],
   "video_len": 234

@@ -5446,8 +5446,9 @@
   "video_len": 78
  },
  "hamdan bin mohammed chairs executive council meeting approves series of economic stimulus policies": {
-  "last_short": "2026-11-23",
+  "last_short": "2026-12-22",
   "long": "2026-10-30",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 14,
   "recut": true,
@@ -5480,8 +5481,33 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    25.500000000000004,
+    29.509999999999998
+   ],
+   [
+    43.1,
+    45.07000000000001
+   ],
+   [
+    66.78,
+    70.47
+   ],
+   [
+    77.46,
+    81.42999999999999
+   ],
+   [
+    87.94,
+    89.91
+   ],
+   [
+    111.5,
+    112.99
+   ]
+  ],
   "video_len": 122
  },
  "hamdan bin mohammed chairs executive council meeting approves updated school fees framework": {
@@ -9803,6 +9829,7 @@
   "long": "2026-10-20",
   "montage_exhausted": true,
   "montage_used": 8,
+  "no_hamdan": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [
@@ -9830,6 +9857,7 @@
     31.24
    ]
   ],
+  "video_exhausted": true,
   "video_len": 58
  },
  "hamdan bin mohammed offers condolences on death of martyrs al naqbi and al mazrouei": {
@@ -11266,6 +11294,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 103
  },
  "hamdan bin mohammed receives chairman of wccd": {
@@ -17444,7 +17473,9 @@
  },
  "ig:faz3:17892650632206180": {
   "long": "2026-10-31",
+  "no_hamdan": true,
   "recycled": "2026-12-13",
+  "video_exhausted": true,
   "video_len": 39
  },
  "ig:faz3:17895936046260328": {
@@ -17634,7 +17665,9 @@
   "video_len": 60
  },
  "ig:faz3:17952949987110509": {
+  "no_hamdan": true,
   "recycled": "2026-12-13",
+  "video_exhausted": true,
   "video_len": 8
  },
  "ig:faz3:17956698037255001": {

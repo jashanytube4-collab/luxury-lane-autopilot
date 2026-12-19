@@ -4925,6 +4925,7 @@
   "video_len": 164
  },
  "hamdan bin mohammed attends the knowledge summit 2018": {
+  "fails": 1,
   "last_short": "2026-12-23",
   "long": "2026-10-31",
   "montage_exhausted": true,
@@ -6294,6 +6295,7 @@
   "long": "2026-10-18",
   "montage_exhausted": true,
   "montage_used": 38,
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
@@ -6439,6 +6441,7 @@
     252.989
    ]
   ],
+  "video_exhausted": true,
   "video_len": 385
  },
  "hamdan bin mohammed honors winners of dubai appreciation award for community service": {
@@ -7349,7 +7352,7 @@
   "video_len": 227
  },
  "hamdan bin mohammed inspects rta s autonomous mobility and ai projects": {
-  "fails": 1,
+  "fails": 2,
   "last_short": "2026-12-23",
   "long": "2026-10-31",
   "montage_exhausted": true,
@@ -7500,6 +7503,7 @@
     274.267
    ]
   ],
+  "video_exhausted": true,
   "video_len": 371
  },
  "hamdan bin mohammed inspects wadi al amardi housing project approves aed2 billion housing package": {
@@ -8739,7 +8743,7 @@
  },
  "hamdan bin mohammed meets students of dubai schools": {
   "fails": 1,
-  "last_short": "2026-12-23",
+  "last_short": "2026-12-24",
   "long": "2026-10-17",
   "montage_exhausted": true,
   "montage_used": 58,
@@ -8841,7 +8845,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 3,
+  "shorts_made": 4,
   "shot_ranges": [
    [
     132.38,
@@ -8898,6 +8902,26 @@
    [
     330.38000000000005,
     333.78999999999996
+   ],
+   [
+    6.819999999999999,
+    10.11
+   ],
+   [
+    11.979999999999999,
+    14.95
+   ],
+   [
+    259.86,
+    264.26
+   ],
+   [
+    318.42,
+    322.82
+   ],
+   [
+    23.820000000000004,
+    27.63
    ]
   ],
   "video_len": 371

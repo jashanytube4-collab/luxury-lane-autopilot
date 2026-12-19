@@ -10566,7 +10566,7 @@
  },
  "hamdan bin mohammed officially opens gitex 2018": {
   "fails": 1,
-  "last_short": "2026-12-23",
+  "last_short": "2026-12-24",
   "long": "2026-11-02",
   "long_short": true,
   "montage_exhausted": true,
@@ -10658,7 +10658,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 2,
+  "shorts_made": 3,
   "shot_ranges": [
    [
     37.749,
@@ -10695,6 +10695,30 @@
    [
     143.26,
     145.19
+   ],
+   [
+    87.971,
+    89.958
+   ],
+   [
+    102.815,
+    104.913
+   ],
+   [
+    125.505,
+    127.787
+   ],
+   [
+    147.123,
+    149.118
+   ],
+   [
+    251.447,
+    254.149
+   ],
+   [
+    301.88,
+    303.64
    ]
   ],
   "video_len": 319
@@ -19106,6 +19130,7 @@
     175.10999999999999
    ]
   ],
+  "video_exhausted": true,
   "video_len": 208
  },
  "king salman bin abdulaziz of saudi arabia receives dubai crown prince": {

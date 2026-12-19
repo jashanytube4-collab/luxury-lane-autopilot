@@ -1,0 +1,430 @@
+# Story 25 'the guest list' (access_club) - built by work/s25/build.py from work/s25/text.py. Edit there, not here.
+# TOPIC: Fazza announced the Dubai Access Club (invite-only, 5-year multiple-entry tourist visa, Dh4,032.50). VISITOR'S ROUTE spine:
+#   door 1 invitation, door 2 bill, paperwork, door 3 visa, landing, ledger confirmed vs promised; open loop 'why hand strangers a
+#   five-year door?' answered last: repeat visitors; the number in his words is three (top three destinations).
+# TITLE A: Fazza's New Dubai Club Gives Strangers a 5-Year Visa. But You Can't Buy In
+#   B (A/B): Dubai's Invite-Only Visa Club: What the Dh4,032 Fee Really Buys
+# EXPERIMENT E-s25: 'visitor's route + confirmed-vs-promised ledger' vs s23 countdown / s22 device; title A vs B in Studio A/B; read 48 h / 7 d.
+id: access_club
+title: Fazza's New Dubai Club Gives Strangers a 5-Year Visa. But You Can't Buy In
+thumbnail:
+  text: INVITE ONLY
+  tag: 5-YEAR VISA
+  scene: clip:s25-dc-27-30@1.0
+mood: epic
+commons: false
+footage: .
+ready: true
+stock_min: 0.15
+stock_min_reason: 'owner rule 53(d): mostly real footage, Storyblocks only at relevant places (airport, travellers, hotel, phone, payment, mall, skyline), never two stock clips back to back. Hamdan and
+  every Fazza scene are real official films: Executive Council, Dubai Airshow, air taxi station at the airport, Al Maktoum airport terminal designs, Metro Blue Line, Etihad Rail, GITEX, company-office visits,
+  Mohammed Bin Rashid Space Centre.'
+description: 'Sheikh Hamdan (Fazza), Crown Prince of Dubai, announced the Dubai Access Club: an invitation-only tourism membership with a five-year multiple-entry visa, a fee of Dh4,032.50, a tourist card,
+  a gift card and a SIM. We walk through every door - the invitation, the bill, the paperwork, the visa - keep a fair ledger of what is confirmed and what is only promised, and reveal the number in Fazza''s
+  own words that explains why Dubai wants guests to come back. Facts from Khaleej Times, The National, Gulf News, Gulf Today, Emirates 24|7 and Dubai''s tourism department. Built from official videos of
+  Dubai government visits to Dubai International Airport, the Dubai College of Tourism, an immigration office and Dubai government offices, the Dubai Media Office, WAM and Etihad Rail, via Rasgulla Reddy
+  on YouTube.'
+tags:
+- Sheikh Hamdan
+- Fazza
+- Crown Prince of Dubai
+- Prince Hamdan
+- Dubai Access Club
+- Dubai visa
+- five year visa Dubai
+- Dubai tourism
+- Dubai multiple entry visa
+- Visit Dubai
+- Dubai news
+- Dubai
+sections:
+- beats:
+  - say: Dubai has just invented a club you cannot buy your way into. Five years of visa. About four thousand dirhams. But money alone gets you nowhere, because you must be invited. And the man who announced
+      it is Fazza. So why would a city hand strangers a five-year door? Stay with us, because the answer is one number from his own words, and we will reach it at the very end.
+    show:
+    - clip:s25-dc-34p5-38
+    - clip:s25-de-54p5-58
+    - clip:s25-dc-43-46p5
+    - clip:s25-dy-24-27p5
+    - clip:s25-df-42p5-46
+    - clip:s25-dy-10-13p5
+    - clip:s25-gd-66-69p5
+    - clip:s25-p5-459-462p5
+    - clip:s25-gd-121-124p5
+    - clip:s25-xm-55p5-59
+    - clip:s25-dc-20-22p5
+    - clip:s25-dc-66-68p5
+    - clip:s25-dy-42-44p5
+    sfx: impact
+- beats:
+  - say: Sheikh Hamdan bin Mohammed is the heir to Dubai. Fans around the world know him as Fazza.
+    show:
+    - clip:s25-gd-108p5-111p5
+    - clip:s25-xm-372-375
+    - clip:s25-gd-80-83
+    sfx: whoosh
+  - say: He also heads Dubai's Executive Council, the table where the city's big projects get approved.
+    show:
+    - clip:s25-xm-295p5-302p5
+    fx: flash
+  - say: Not long ago, he announced a set of new ideas to make Dubai easier to visit. One of them is called the Dubai Access Club.
+    show:
+    - clip:s25-iq-141-145
+    - clip:s25-kn-42p5-46p5
+    - clip:s25-iq-135p5-139
+  - say: In his statement, he called tourism a key pillar of Dubai's economy.
+    show:
+    - clip:s25-kn-55-61
+    sfx: impact
+  - say: He said the city will use technology, new ideas and partnerships between government and business, to bring in more investment and open new opportunities.
+    show:
+    - clip:s25-gp-367p5-371p5
+    - clip:s25-xm-384p5-388p5
+    - clip:s25-ec-54-57p5
+  - say: He tied it to the Dubai Economic Agenda, known as D thirty-three.
+    show:
+    - clip:s25-gd-95p5-102p5
+  - say: He said the new initiatives are meant to enrich every stage of the visitor journey.
+    show:
+    - clip:s25-df-19p5-25p5
+    sfx: whoosh
+    fx: flash
+  - say: He added that the aim is to make Dubai the preferred choice for travellers worldwide.
+    show:
+    - clip:s25-iq-51p5-57p5
+    sfx: impact
+  - say: That is the big picture. Now, the small print.
+    show:
+    - clip:s25-dd-24-29
+    sfx: whoosh
+    fx: flash
+- beats:
+  - say: Door number one. The invitation.
+    show:
+    - clip:s25-p5-507p5-511
+    sfx: impact
+    fx: flash
+  - say: You cannot simply apply. The Dubai Access Club is invitation only.
+    show:
+    - clip:s25-xm-282p5-288p5
+  - say: The invitations travel through partners. Loyalty programmes of airlines and hotels, and big international companies tied to the launch.
+    show:
+    - sb-346692139
+    - clip:s25-p5-514p5-517p5
+    - sb-355387692
+    - clip:s25-p5-484-487
+  - say: If you visit Dubai often, you can register your interest on the Visit Dubai website.
+    show:
+    - clip:s25-p5-28p5-32
+    - clip:s25-p5-366-369p5
+    sfx: whoosh
+  - say: But read the rule carefully. Registering does not guarantee membership. You may never get the call.
+    show:
+    - clip:s25-xm-421-425
+    - clip:s25-p5-108p5-112p5
+    - clip:s25-p5-121p5-125
+    sfx: impact
+  - say: Reports name different launch partners. Some name Emirates, Accor and Visa. Others name Emirates, Jumeirah and Hilton. So check the official Visit Dubai page before you count on anything.
+    show:
+    - sb-349101826
+    - clip:s25-p5-253-257
+    - sb-352340363
+    - clip:s25-p5-432p5-436p5
+  - say: In our view, that is the clever part. Dubai picks its own guests.
+    show:
+    - clip:s25-xm-155-161
+    sfx: impact
+    fx: flash
+  - say: Think of a majlis. The doors are open, but someone decides who sits at the table.
+    show:
+    - clip:s25-p5-489p5-496p5
+  - say: Keep our question in mind. Why would a city give strangers this much? The answer is coming.
+    show:
+    - clip:s25-xm-264p5-268p5
+    - clip:s25-p5-39-43
+    sfx: whoosh
+- beats:
+  - say: Door number two. The bill.
+    show:
+    - clip:s25-xm-251p5-255
+    sfx: whoosh
+    fx: flash
+  - say: The application fee is four thousand and thirty-two dirhams and fifty fils.
+    show:
+    - sb-352222431
+    - clip:s25-gd-14-17p5
+    sfx: impact
+  - say: That single payment covers the membership, the application for the five-year visa, and the benefits.
+    show:
+    - sb-346674741
+    - clip:s25-gd-173-177
+  - say: Already living in the UAE and applying from inside? Add six hundred and fifty dirhams.
+    show:
+    - sb-354861262
+    - clip:s25-p5-212p5-216
+  - say: Now do the maths, as we see it. Divide it by five years. That is just over eight hundred dirhams a year. About two dirhams twenty a day.
+    show:
+    - sb-10923371
+    - clip:s25-p5-22p5-25p5
+    - sb-354266131
+    - clip:s25-p5-219-222
+    sfx: impact
+  - say: The National reports one more detail. If your application is rejected, the money comes back, minus a hundred and eighty-three dirhams.
+    show:
+    - sb-354250761
+    - clip:s25-gd-156p5-160p5
+    - clip:s25-gd-18p5-22
+    fx: flash
+  - say: So the price of the door is clear. But a door is only worth what is behind it.
+    show:
+    - clip:s25-xm-363p5-371
+    sfx: whoosh
+- beats:
+  - say: First, the paperwork. Gulf News lists what a formal application needs.
+    show:
+    - sb-6889792
+    - clip:s25-gd-181-184p5
+    sfx: whoosh
+  - say: A photo. A copy of your passport. Proof of health insurance. A return ticket.
+    show:
+    - sb-353663126
+    - clip:s25-gd-150p5-154p5
+  - say: And a bank statement covering the last six months.
+    show:
+    - clip:s25-xm-240p5-245
+  - say: So this is not a casual tourist stamp. Dubai wants to know who is coming back.
+    show:
+    - sb-354023445
+    - clip:s25-gd-52p5-55p5
+    sfx: impact
+    fx: flash
+- beats:
+  - say: Door number three. The visa.
+    show:
+    - clip:s25-xm-404p5-408
+    sfx: impact
+    fx: flash
+  - say: It is a five-year, multiple-entry tourist visa.
+    show:
+    - clip:s25-gd-73p5-78p5
+  - say: Members can stay up to ninety days at a time, within a one-year period.
+    show:
+    - clip:s25-xm-164p5-170p5
+  - say: The visa is still subject to approval by the immigration authority. Gulf News says that normally takes up to forty-eight hours.
+    show:
+    - clip:s25-gd-44-48
+    - clip:s25-xm-343p5-347p5
+    - clip:s25-a3-38p5-42
+  - say: For a frequent visitor, in our view, that is one application instead of many.
+    show:
+    - clip:s25-a3-101p5-108p5
+    sfx: impact
+  - say: And Dubai keeps building the welcome. Here is Fazza with his father, walking through the main Dubai airport, among the travellers. And here he is at an immigration office, where officers check
+      passports.
+    show:
+    - clip:s25-gd-89-93
+    - clip:s25-xm-397-401
+    - clip:s25-iq-257-261
+    - clip:s25-iq-98-101p5
+    sfx: impact
+  - say: Remember, it is a tourist visa. It is not residency.
+    show:
+    - clip:s25-xm-376-382
+    fx: flash
+- beats:
+  - say: Imagine a guest who flies into Dubai a few times a year.
+    show:
+    - clip:s25-a3-95p5-100p5
+    sfx: whoosh
+  - say: Without the club, every trip starts with a fresh visa plan. With it, one approval can cover five years of visits.
+    show:
+    - sb-3131872
+    - clip:s25-a3-289p5-293p5
+  - say: But look at the fee again. If you come once, you paid about four thousand dirhams for one trip. If you come five times, it is about eight hundred each.
+    show:
+    - sb-351961372
+    - clip:s25-a3-157-161
+    - clip:s25-a3-192-195p5
+    sfx: impact
+  - say: So the club only makes sense for people who plan to keep coming back. Those are exactly the guests Dubai wants.
+    show:
+    - clip:s25-xm-212-216
+    - clip:s25-a3-406p5-410p5
+  - say: Remember the question we asked at the start. We are getting close to the answer.
+    show:
+    - clip:s25-a3-304-310p5
+    sfx: whoosh
+    fx: flash
+- beats:
+  - say: Now picture the landing.
+    show:
+    - clip:s25-xm-304-307
+    sfx: whoosh
+    fx: flash
+  - say: Members get a free prepaid SIM card, so the phone works the moment the plane doors open.
+    show:
+    - sb-352524431
+    - clip:s25-xm-257-260p5
+  - say: They also get the Alsaada tourist card, from the immigration authority, with discounts and promotions.
+    show:
+    - clip:s25-xm-314-321p5
+  - say: And a gift card from Majid Al Futtaim, the company behind many of the city malls, already loaded with credit.
+    show:
+    - sb-352716034
+    - clip:s25-xm-124p5-127
+    - sb-349280617
+    - clip:s25-xm-391p5-394
+  - say: Two sources say up to two thousand dirhams in credit. Whether that is the same money as the gift card, the reports do not say.
+    show:
+    - sb-6914310
+    - clip:s25-gd-83p5-87p5
+    sfx: impact
+  - say: Then comes the part Fazza keeps building. A way to move around the city.
+    show:
+    - clip:s25-gp-484-489p5
+    fx: flash
+  - say: He has inspected the new Metro Blue Line and its trains.
+    show:
+    - clip:s25-mt-86p5-91p5
+  - say: He was there when the Etihad Rail station in Dubai opened.
+    show:
+    - clip:s25-rl-36p5-41
+    sfx: whoosh
+  - say: And he has toured the first air taxi station, right beside Dubai International Airport.
+    show:
+    - clip:s25-a3-352-356
+    - clip:s25-gd-189p5-193p5
+    sfx: impact
+- beats:
+  - say: So what is behind the door? Let us keep a fair ledger. Two columns. Confirmed, and only promised.
+    show:
+    - clip:s25-p5-137p5-141p5
+    - clip:s25-gd-24-28
+    - clip:s25-gp-308p5-312
+    sfx: whoosh
+    fx: flash
+  - say: 'Confirmed: the five-year visa, the tourist card, the Majid Al Futtaim gift card, and the SIM card.'
+    show:
+    - clip:s25-dd-38p5-42p5
+    - clip:s25-dc-48-52
+    - clip:s25-gp-161-164p5
+    sfx: impact
+  - say: 'Promised, but not announced yet: hotel room upgrades, airport lounge access, and early booking for big events.'
+    show:
+    - sb-348811733
+    - clip:s25-gd-128-132
+  - say: Those are only expected. Dubai says more benefits will be announced.
+    show:
+    - clip:s25-df-48-53p5
+    sfx: impact
+  - say: The airline Emirates says its Skywards members will get enhanced privileges. No details yet.
+    show:
+    - clip:s25-gd-136-140
+    - clip:s25-p5-463p5-467p5
+  - say: Nothing in the reports we read says the fee pays for a flight, or for a single night in a hotel. Those you still book yourself.
+    show:
+    - sb-9321
+    - clip:s25-xm-310p5-313
+    - clip:s25-gd-133-135p5
+    - clip:s25-xm-226p5-229
+    fx: flash
+  - say: Three doors, then. An invitation, a bill, and a visa. And behind them, a card, a SIM, and a promise.
+    show:
+    - clip:s25-gp-329p5-333p5
+    - clip:s25-de-36-40
+    - clip:s25-gp-235-238p5
+    sfx: whoosh
+  - say: So today, you are paying for the door, the card and the SIM. The upgrades are still a promise.
+    show:
+    - sb-353991922
+    - clip:s25-xm-195p5-199p5
+    sfx: impact
+- beats:
+  - say: Now, back to our question. Why would a city hand strangers a five-year door?
+    show:
+    - sb-354571730
+    - clip:s25-gd-116-119p5
+    sfx: whoosh
+    fx: flash
+  - say: Listen to Dubai tourism chief Issam Kazim. Repeat visitation, he says, has long been a cornerstone of the growth story.
+    show:
+    - sb-354499175
+    - clip:s25-dy-36p5-40p5
+  - say: The numbers show why. In ten months, Dubai welcomed nine point six eight million international overnight visitors.
+    show:
+    - clip:s25-de-70-74
+    - clip:s25-a3-338p5-342p5
+    - clip:s25-gp-549-552p5
+    sfx: impact
+  - say: That counts guests who stayed overnight, from every corner of the world.
+    show:
+    - clip:s25-a3-130p5-133p5
+    - clip:s25-xm-116-119
+  - say: In the latest month alone, one point one five million. The best month in a long while.
+    show:
+    - clip:s25-gp-594-597p5
+    - clip:s25-gp-165-168p5
+    - clip:s25-gp-351p5-355
+  - say: Think about what that means. Every one of those guests had to be won over once. A returning guest only has to be won back. In our view, that is the whole idea.
+    show:
+    - clip:s25-iq-219-222p5
+    - clip:s25-dd-29p5-33
+    - clip:s25-ec-47p5-51
+    - clip:s25-a3-414p5-417p5
+    sfx: impact
+    fx: flash
+  - say: Dubai's tourism department lists its next priorities. Better service. More events. New markets. And repeat visitors.
+    show:
+    - sb-348921141
+    - clip:s25-de-64-67
+    - sb-346815382
+    - clip:s25-xm-348p5-351p5
+  - say: It has tried a smaller version already. A Dubai Invite lets residents invite family and friends from abroad. More than seventy-three thousand visitors, according to the city briefing.
+    show:
+    - sb-11113070
+    - clip:s25-iq-243p5-247
+    - sb-354131005
+    - clip:s25-gd-70-73
+    sfx: impact
+  - say: The Access Club is the same idea, one level up. This time, the invitation comes from Dubai itself.
+    show:
+    - clip:s25-gp-137p5-141p5
+    - clip:s25-iq-223-227
+    - clip:s25-iq-239p5-243
+    fx: flash
+  - say: So here is the number we promised. Fazza said Dubai is committed to being among the top tourism destinations in the world. How many? Three.
+    show:
+    - clip:s25-ec-58-62
+    - clip:s25-iq-34-38
+    - clip:s25-iq-265-268p5
+    sfx: impact
+    fx: flash
+  - say: And you do not climb to the top three by counting visitors once. You climb by making them come back.
+    show:
+    - sb-355182568
+    - clip:s25-iq-202p5-206p5
+    sfx: impact
+- beats:
+  - say: As we see it, the club is not a gift. It is a trade. Dubai gives a long door, a card, a SIM and a promise. It gets the one thing every city wants. A guest who returns.
+    show:
+    - sb-358951297
+    - clip:s25-gp-215p5-219p5
+    - sb-352194843
+    - clip:s25-gp-495-499
+    sfx: whoosh
+  - say: What is still missing is the promised list. Until the upgrades and the lounges are confirmed, judge it only by what is confirmed.
+    show:
+    - sb-354465746
+    - clip:s25-iq-297p5-301p5
+    fx: flash
+  - say: That is our reading, not a promise from Dubai. We will report back when the list of benefits grows.
+    show:
+    - clip:s25-gp-420p5-424p5
+    - clip:s25-iq-247p5-251p5
+    sfx: impact
+  - say: Would you pay about four thousand dirhams for that door? Say yes or no below. And if you want the next update on this club, hit subscribe.
+    show:
+    - clip:s25-gp-344p5-348p5
+    - clip:s25-gp-273-277
+    - clip:s25-gp-195p5-199
+    sfx: impact

@@ -14688,7 +14688,7 @@
  "hamdan bin mohammed visits dubai hospital": {
   "exp": "E8-question",
   "fails": 1,
-  "last_short": "2026-12-23",
+  "last_short": "2026-12-24",
   "long": "2026-10-14",
   "long_short": true,
   "montage_exhausted": true,
@@ -14755,7 +14755,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 4,
+  "shorts_made": 5,
   "shot_ranges": [
    [
     31.3,
@@ -14804,6 +14804,18 @@
    [
     142.06,
     143.74999999999997
+   ],
+   [
+    204.58,
+    206.51
+   ],
+   [
+    209.38,
+    211.67
+   ],
+   [
+    214.22,
+    216.26999999999998
    ]
   ],
   "video_len": 260
@@ -18502,6 +18514,11 @@
  "ig:faz3:18132105517320032": {
   "no_hamdan": true,
   "video_exhausted": true
+ },
+ "ig:faz3:18138307480743213": {
+  "no_hamdan": true,
+  "video_exhausted": true,
+  "video_len": 7
  },
  "ig:faz3:18155759944168180": {
   "long": "2026-10-30",

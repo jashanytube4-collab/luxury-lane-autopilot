@@ -14338,6 +14338,7 @@
   "exp": "E8-question",
   "last_short": "2026-12-23",
   "long": "2026-10-31",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 27,
   "recut": true,
@@ -15115,7 +15116,7 @@
   "video_len": 58
  },
  "hamdan bin mohammed visits exhibition that tells story of uae s participation in world expos": {
-  "last_short": "2026-12-23",
+  "last_short": "2026-12-24",
   "long": "2026-11-02",
   "montage_exhausted": true,
   "montage_used": 23,
@@ -15169,7 +15170,7 @@
    ]
   ],
   "remix_reset": "2026-11-24",
-  "shorts_made": 2,
+  "shorts_made": 3,
   "shot_ranges": [
    [
     35.3,
@@ -15198,6 +15199,22 @@
    [
     220.25,
     223.927
+   ],
+   [
+    17.660000000000004,
+    21.349999999999998
+   ],
+   [
+    145.02,
+    149.14999999999998
+   ],
+   [
+    154.54,
+    157.79
+   ],
+   [
+    201.38,
+    204.70999999999998
    ]
   ],
   "video_len": 225

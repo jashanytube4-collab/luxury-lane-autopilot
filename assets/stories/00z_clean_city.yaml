@@ -1,0 +1,426 @@
+# Story 26 'the cleanest city' (builder 2026-12-19) - Built by work/s26/build.py - edit there, not here.
+# TOPIC: Fazza's post: Dubai the world's cleanest city for the seventh year in a row (Global Power City Index, Mori Memorial
+#   Foundation, 48 cities). The same report: Dubai 10th overall, only 30th for residents. STRUCTURE (rule 66): a HEARING OF FOUR
+#   WITNESSES (the Municipality machine, the Warsan plant, a bottle + the sea dive, the people), cross-examination of the title
+#   (a satisfaction vote), the catch (30th), the verdict 'both' + the word 'best'.
+# PROOF (rule 59) - work/s26/TOPIC.md. TITLE A: 'Fazza Says Dubai Is the Cleanest City on Earth, Again. The Same Report Has a Catch'
+#   B (A/B): 'Cleanest City in the World for the 7th Time. So Why Is Dubai Only 30th for Its Own Residents?'
+# THUMBNAIL: Hamdan close, 'WHY 30TH?' + red tag 'CLEANEST x7', gold #1 vs grey 30. EXPERIMENT E-s26 (rocky/experiments.md).
+id: clean_city
+title: Fazza Says Dubai Is the Cleanest City on Earth, Again. The Same Report Has a Catch
+thumbnail:
+  text: WHY 30TH?
+  tag: CLEANEST x7
+  scene: clip:sx-jf-40-43@1.0
+mood: epic
+commons: false
+footage: .
+ready: true
+stock_min: 0.15
+stock_min_reason: 'owner rule 53(d): mostly real footage, Storyblocks only at relevant places, never two stock clips back to back. Hamdan and every named place are REAL official films (Dubai Media Office,
+  Dubai Municipality, Aletihad): the Municipality visit and hall meeting, the Warsan waste-to-energy opening, the digital twin event, the Jumeirah Beach review, the sea clean-up dive. Stock = street sweepers,
+  bins, recycling belt, refill fountain, window cleaner, London skyline only.'
+description: 'Sheikh Hamdan (Fazza), Crown Prince of Dubai, says Dubai is the cleanest city in the world for the seventh year in a row, in the Global Power City Index of Japan''s Mori Memorial Foundation.
+  We put that sentence on trial with four witnesses: the Dubai Municipality cleaning machine in numbers, the Warsan waste-to-energy plant, a water bottle from the Dubai Can campaign and Fazza''s own dive
+  into the sea, and the people of Dubai. Then the catch in the same report: Dubai is only 30th for its residents. Facts from Gulf News, Khaleej Times, The National, Gulf Today, Emirates 24|7 and the Dubai
+  Media Office. Built from official videos of the Dubai Media Office and Dubai Municipality, and Aletihad.'
+tags:
+- Sheikh Hamdan
+- Fazza
+- Crown Prince of Dubai
+- Prince Hamdan
+- cleanest city in the world
+- Global Power City Index
+- Dubai Municipality
+- Warsan waste to energy
+- Dubai Can
+- Dubai clean
+- Mori Memorial Foundation
+- best cities in the world
+- Dubai
+sections:
+- beats:
+  - say: Seven years in a row, Dubai has been named the cleanest city on Earth, and Fazza has just said it himself. But the very same report, from the same Japanese foundation, ranks Dubai only thirtieth
+      for the people who actually live there. So which one is the real Dubai? Stay with me to the very end, because the answer is not what you expect.
+    show:
+    - clip:sx-jf-17p5-20p5
+    - clip:sx-ho-10p5-13p5
+    - clip:sx-mp-30-33
+    - clip:sx-jf-40-43
+    - clip:sx-dt-26-29
+    - clip:sx-jf-58-61
+    - clip:sx-mp-42-45
+    - clip:sx-dt-65p5-68p5
+    - clip:sx-jf-111p5-114p5
+    - clip:sx-ho-69p5-72p5
+    sfx: impact
+  - say: Forty-eight of the biggest cities in the world were measured.
+    show:
+    - clip:sx-jf-129p5-132p5
+    - clip:sx-ho-1p5-4p5
+    sfx: whoosh
+  - say: The man behind the post is Hamdan bin Mohammed, Dubai's Crown Prince, known to millions as Fazza. And he announced the result himself, in a post on X.
+    show:
+    - clip:sx-dt-119p5-123
+    - clip:sx-mp-24p5-28
+    - clip:sx-jf-10-13p5
+    - clip:sx-mp-50p5-54
+    sfx: whoosh
+- beats:
+  - say: For the seventh year in a row, he wrote, Dubai has been ranked the cleanest city in the world.
+    show:
+    - clip:sx-dt-57p5-61
+    - clip:sx-jf-124p5-128
+    fx: flash
+  - say: Then came the sentence most people skipped. A city's cleanliness, he said, reflects not only the quality of its government services, but also the values of its community, and the pride people take
+      in the place they call home.
+    show:
+    - clip:sx-jf-143p5-147p5
+    - sb-354994437
+    - clip:sx-dt-96-100
+    - clip:sx-dt-346-350
+    sfx: impact
+  - say: He thanked the people of Dubai for leading the world in respecting their shared spaces.
+    show:
+    - sb-354567891
+    - clip:sx-dt-216p5-219p5
+  - say: And he ended with a wish. That Dubai stays the cleanest, the most beautiful, and the very best city on Earth.
+    show:
+    - sb-11080496
+    - clip:sx-jf-155p5-159p5
+    sfx: impact
+  - say: The ranking is called the Global Power City Index. It is published by the Mori Memorial Foundation in Japan, and it asks one question. How strongly does a city attract people, money and companies
+      from around the world?
+    show:
+    - sb-354706699
+    - clip:sx-jf-296p5-301p5
+    - sb-352218077
+    sfx: whoosh
+    fx: flash
+  - say: It uses about seventy measures of a city, in six areas. Economy. Research. Culture. Everyday living. The environment. And how easy it is to get around.
+    show:
+    - clip:sx-jf-236-240p5
+    - sb-347725326
+    - clip:sx-jf-338-342p5
+  - say: London came first, for the fifteenth year in a row. Tokyo came second.
+    show:
+    - sb-354118336
+    - clip:sx-jf-102p5-104p5
+    - sb-358283109
+    sfx: impact
+  - say: Dubai came tenth, one place lower than before, and still the only city in the Middle East in the top ten.
+    show:
+    - clip:sx-jf-167-170p5
+    - sb-347725320
+    fx: flash
+  - say: So how can the cleanest city on Earth be only tenth? Because clean is just one line in that report. And on that one line, Dubai stands alone.
+    show:
+    - clip:sx-jf-14-16p5
+    - sb-354569328
+    - clip:sx-jf-99p5-102
+    - sb-358951297
+  - say: Today we are putting that title on trial, in front of the whole city. Four witnesses. Then a verdict.
+    show:
+    - clip:sx-jf-185-188p5
+    - sb-349101766
+    - clip:sx-jf-227-230p5
+    sfx: whoosh
+    fx: flash
+  - say: Witness number one. The machine.
+    show:
+    - sb-349270101
+    - clip:sx-jf-4p5-6
+    sfx: impact
+    fx: flash
+  - say: Dubai Municipality says its cleaning never stops. Day and night, every day, the garbage trucks and street sweepers keep moving.
+    show:
+    - sb-9937800
+    - clip:sx-jf-271p5-274p5
+    - sb-1923427
+  - say: It counts seven hundred and eighty-five vehicles, and more than twenty-three thousand bins and collection units, in homes and in public places.
+    show:
+    - clip:sx-jf-27p5-31
+    - sb-352024621
+    - clip:sx-jf-259p5-263
+  - say: Behind them are nearly three thousand sanitation engineers, plus two hundred and eighty supervisors and inspectors.
+    show:
+    - sb-10963802
+    - clip:sx-jf-207p5-211p5
+    sfx: impact
+  - say: They cover twenty-four hundred kilometres of main roads and highways. More than fourteen hundred kilometres of investment zones. And thirty-three kilometres of water canals.
+    show:
+    - sb-351922312
+    - clip:sx-wz-2p5-6
+    - sb-11019133
+    - clip:sx-jf-304p5-308
+    sfx: whoosh
+  - say: And Fazza goes to see it for himself. When he visited the Municipality, he sat down with its teams while they laid out their plans, one project after another.
+    show:
+    - clip:sx-ec-163p5-167p5
+    - clip:sx-jf-245-250
+    - sb-354965635
+    fx: flash
+  - say: He listened closely, and he asked questions.
+    show:
+    - clip:sx-mp-34p5-37p5
+    - clip:sx-mp-20-23
+    sfx: whoosh
+  - say: He also walked the new Jumeirah beach with the Municipality team, when it was almost finished. A beach fifty per cent bigger than before, along fourteen hundred metres of sand.
+    show:
+    - clip:sx-bc-16-20
+    - sb-11019329
+    - clip:sx-bc-44-48
+  - say: One programme even invites residents to spend an hour with a sanitation engineer, so they can see from the inside how the pavements stay clean.
+    show:
+    - sb-6936191
+    - clip:sx-bc-0-4p5
+  - say: Witness number one proves the machine is real. But is a machine enough to make a whole city spotless?
+    show:
+    - clip:sx-jf-49p5-53p5
+    - sb-11084664
+    sfx: impact
+    fx: flash
+  - say: Witness number two. The plant.
+    show:
+    - clip:sx-pl-12-14
+    - clip:sx-ki-4p1-6p1
+    sfx: impact
+    fx: flash
+  - say: On the edge of the city, in a district called Warsan, stands something Fazza opened himself.
+    show:
+    - clip:sx-wz-43-47
+    - clip:sx-wz-10-14
+    sfx: whoosh
+  - say: A waste-to-energy centre. It cost, according to official figures, four billion dirhams. He called it the largest and most efficient in the world.
+    show:
+    - clip:sx-ki-16p1-20p1
+    - clip:sx-wz-48-52p5
+    - clip:sx-pl-2p5-6
+  - say: Lorries bring in the city's rubbish. A giant crane lifts it. Furnaces burn it, and the heat becomes electricity.
+    show:
+    - clip:sx-pl-28-30p5
+    - clip:sx-ki-120p1-122p6
+    - clip:sx-ki-88p1-90p6
+    - clip:sx-pl-38-40p5
+    sfx: impact
+  - say: It can process about two million tonnes of waste a year, and make enough power for about one hundred and thirty-five thousand homes.
+    show:
+    - clip:sx-ki-30p1-33p1
+    - sb-348854623
+    - clip:sx-pl-50-53
+    sfx: impact
+  - say: Think about that. Plastic and paper that would have filled a landfill ends up as light in somebody's living room.
+    show:
+    - sb-359437345
+    - clip:sx-ki-154p1-157p1
+    - sb-348759726
+    fx: flash
+  - say: The Municipality's own waste strategy aims to send none of Dubai's waste to landfill at all.
+    show:
+    - clip:sx-jf-279p5-284
+    - clip:sx-ki-130p1-133p6
+    sfx: whoosh
+  - say: An aim is not a result, and we will say so. But the plant is real, and the Municipality runs it.
+    show:
+    - clip:sx-ki-164-169
+    - clip:sx-ki-182p1-186p1
+  - say: Witness number two proves Dubai deals with what it throws away. It does not yet prove what people do with a wrapper on the beach.
+    show:
+    - clip:sx-ki-83p1-87p6
+    - sb-347732374
+    sfx: whoosh
+  - say: Witness number three. A bottle.
+    show:
+    - clip:sx-dc-8-9p5
+    - sb-5172520
+    sfx: impact
+    fx: flash
+  - say: Fazza launched a campaign called Dubai Can. One simple idea. Stop buying single-use plastic water bottles. Refill your own.
+    show:
+    - clip:sx-jf-327p5-330p5
+    - sb-352776343
+    - clip:sx-dc-28-30p5
+    - sb-355101208
+  - say: It began with more than thirty free drinking water stations across the city. Today there are fifty-three.
+    show:
+    - clip:sx-dc-18-20p5
+    - sb-355481055
+    - clip:sx-dc-24-26p5
+  - say: Together, according to the campaign, they have kept more than thirty million small plastic bottles out of the bin, and handed out over fifteen million litres of free water.
+    show:
+    - clip:sx-dc-14p5-17p5
+    - sb-347235586
+    - clip:sx-dc-4p5-7p5
+    - sb-9081827
+    sfx: impact
+  - say: But the story he tells best is the day he went into the water himself.
+    show:
+    - clip:sx-dv-56-59p5
+    - clip:sx-dv-62-65p5
+    sfx: whoosh
+  - say: He joined twenty-five expert divers and went into the water to pull rubbish off the seabed. The idea won out of more than six thousand suggestions.
+    show:
+    - clip:sx-dv-70-73p5
+    - sb-347086234
+    - clip:sx-dv-130-133p5
+    fx: flash
+  - say: The divers found tyres, plastic and household things lying on the bottom.
+    show:
+    - clip:sx-dv-141-146
+    - clip:sx-dv-153-156p5
+    sfx: impact
+  - say: A prince in a wetsuit, holding a net bag full of rubbish. That is not a government service. That is an example.
+    show:
+    - clip:sx-dv-158-161p5
+    - clip:sx-dv-176-179p5
+    - clip:sx-dv-170-173p5
+    sfx: impact
+  - say: Witness number three says leadership leads by doing.
+    show:
+    - clip:sx-dv-108-114
+    sfx: whoosh
+  - say: But a prince cannot dive every day.
+    show:
+    - clip:sx-jf-201-206p5
+  - say: Witness number four. You, walking through the mall.
+    show:
+    - sb-352785022
+    sfx: impact
+    fx: flash
+  - say: Fazza's own sentence puts the people first.
+    show:
+    - clip:sx-jf-63-67p5
+  - say: He thanks a community that leads the world in respecting shared spaces.
+    show:
+    - sb-353304362
+  - say: Think about what that means. A city can buy trucks. A city can build a plant. A city cannot buy a million people who each decide not to drop the wrapper.
+    show:
+    - clip:sx-wz-14p5-18p5
+    - clip:sx-ec-302p5-306p5
+    - sb-2016761
+  - say: No cleaning crew in the world can clean a street faster than a crowd can dirty it. A clean street stays clean mostly because nobody dirties it.
+    show:
+    - clip:sx-ki-124p6-129p1
+    - sb-354348327
+    sfx: impact
+  - say: 'Now we cross-examine the title: cleanest city.'
+    show:
+    - clip:sx-jf-33p5-38p5
+    sfx: whoosh
+    fx: flash
+  - say: Remember the number thirty. It is waiting in this city.
+    show:
+    - sb-354789991
+  - say: Here is the detail almost nobody reads. The line where Dubai is first is called satisfaction with urban cleanliness.
+    show:
+    - clip:sx-jf-288p5-291p5
+    - sb-354992295
+    - clip:sx-jf-285-288
+    sfx: impact
+  - say: Not a count of litter on the pavement. A measure of how satisfied people say they are with how clean their city is.
+    show:
+    - sb-354766834
+    - clip:sx-jf-264-267
+    - sb-358794459
+  - say: And Dubai's own Media Office says it scored one hundred per cent on that line.
+    show:
+    - clip:sx-jf-268-271
+    - clip:sx-jf-314p5-317p5
+    sfx: whoosh
+  - say: That is not a weakness. A feeling is exactly what a city sells to the people who visit it and the families who call it home.
+    show:
+    - sb-11113070
+    - clip:sx-jf-319p5-323p5
+  - say: But it does mean the title is a vote, cast by the people of the city. And a vote is only as good as the people who were asked.
+    show:
+    - clip:sx-jf-195p5-200
+    - sb-349001918
+    sfx: impact
+    fx: flash
+  - say: Our reading is that Fazza's sentence about the community matters.
+    show:
+    - clip:sx-ec-400-406
+  - say: The title is its opinion of its city.
+    show:
+    - sb-354131005
+  - say: Now, the catch.
+    show:
+    - clip:sx-jf-309-314
+    sfx: whoosh
+    fx: flash
+  - say: The same report looks at every city in the world through different eyes.
+    show:
+    - sb-346857149
+    - clip:sx-jf-189-191p5
+  - say: Through the eyes of tourists on its beaches and in its hotels, Dubai is fifth in the world.
+    show:
+    - sb-353853744
+    - clip:sx-ec-136p5-140
+  - say: Through highly skilled workers at their desks, eighth. Through company executives, ninth.
+    show:
+    - sb-354040521
+    - clip:sx-ec-330-333p5
+  - say: And through the eyes of the people who actually live there, Dubai is thirtieth. Thirtieth, out of forty-eight cities.
+    show:
+    - clip:sx-dc-31-35p5
+    - sb-358020920
+    sfx: impact
+    fx: flash
+  - say: The report does not give one line of explanation for Dubai. But it does say that prices, from food in the shop to housing rents, have worsened in many cities, and that eight of the top ten cities
+      for everyday living are in Europe.
+    show:
+    - clip:sx-wz-31-35
+    - sb-358810464
+    - clip:sx-ec-97-101
+    - sb-354570963
+  - say: Our reading is that this is where a spotless city can still lose points. Not on the street. On the cost of an ordinary month.
+    show:
+    - clip:sx-ec-206-209
+    - sb-351922157
+    - clip:sx-ec-65p5-68p5
+    sfx: impact
+  - say: We do not know how this city scores on those lines, and we will not pretend to.
+    show:
+    - clip:sx-ec-261-264
+    - sb-354776114
+    fx: flash
+  - say: So which one is the real Dubai?
+    show:
+    - clip:sx-bc-30-32
+    - clip:sx-jf-324-326
+    sfx: impact
+  - say: Here is the answer. Both of them. Both numbers are true.
+    show:
+    - clip:sx-ec-358-361
+    - clip:sx-ec-460p5-463p5
+    sfx: impact
+  - say: The first score is what a city can win with trucks, a plant, a bottle campaign and a community that cares. Dubai wins it, seven years running.
+    show:
+    - sb-352762705
+    - clip:sx-wz-35p5-42
+  - say: The second score is what a city wins when the price of an ordinary month is easy to pay.
+    show:
+    - sb-352806687
+    - clip:sx-ec-108-111p5
+  - say: And that brings us back to Fazza's last word. Best.
+    show:
+    - clip:sx-dt-61p5-64p5
+    - clip:sx-ec-179p5-182p5
+    sfx: whoosh
+  - say: Cleanest is a title he already holds. Best city in the world for the people who live there is the one he is still chasing.
+    show:
+    - sb-11020135
+    - clip:sx-jf-138p5-142p5
+    fx: flash
+  - say: Seven times cleanest. Thirtieth for residents. That gap is the real story of the next chapter for this city.
+    show:
+    - clip:sx-jf-84p5-89p5
+    - sb-10995966
+    sfx: impact
+  - say: So write it below. What matters more to you, a spotless street or an affordable month? Subscribe too, and watch how this city does when the next ranking comes out.
+    show:
+    - clip:sx-ki-22p1-25p1
+    - sb-353304383
+    - clip:sx-bc-40p5-43p5
+    - clip:sx-jf-172p5-175p5
+    sfx: whoosh

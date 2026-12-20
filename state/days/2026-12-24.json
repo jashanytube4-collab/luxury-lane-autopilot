@@ -91,8 +91,14 @@
   },
   {
    "at": "2026-12-24T12:13:32+04:00",
-   "status": "open",
-   "type": "short"
+   "event": "hamdan bin mohammed attends the launche of uae innovation month in dubai",
+   "kind": "moment",
+   "seconds": 7.4,
+   "status": "scheduled",
+   "title": "Prince Hamdan attends the launche of UAE Innovation Month in Dubai 👑",
+   "type": "short",
+   "video_id": "mQIuao2XTYY",
+   "voiced": true
   },
   {
    "at": "2026-12-24T13:00:27+04:00",
@@ -101,7 +107,7 @@
   },
   {
    "at": "2026-12-24T13:51:08+04:00",
-   "status": "skipped",
+   "status": "open",
    "type": "short"
   },
   {
@@ -166,7 +172,7 @@
   },
   {
    "at": "2026-12-24T21:58:43+04:00",
-   "status": "open",
+   "status": "skipped",
    "type": "short"
   },
   {

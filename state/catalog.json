@@ -2091,7 +2091,7 @@
  "hamdan bin mohammed attends dubai majlis as government and business leaders align on next phase of growth": {
   "fails": 1,
   "last_short": "2026-12-04",
-  "no_video_until": "2026-12-16",
+  "no_video_until": "2026-12-23",
   "photo_exhausted": true,
   "photo_short": true,
   "recut": true,
@@ -9014,7 +9014,7 @@
  },
  "hamdan bin mohammed reviews new metro train design rail inspection initiatives and blue line progress": {
   "long_short": true,
-  "no_video_until": "2026-12-16",
+  "no_video_until": "2026-12-23",
   "photo_exhausted": true,
   "recycled": "2026-12-20"
  },
@@ -14118,6 +14118,7 @@
   "recycled": "2026-12-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 60
  },
  "ig:dubaimediaoffice:18128622343505408": {
@@ -17028,7 +17029,7 @@
   "video_len": 109
  },
  "official film MFmLhUDzoO4 uae honours indian captain smit machchhar for averting hijac": {
-  "last_short": "2026-12-13",
+  "last_short": "2026-12-24",
   "long": "2026-12-17",
   "montage_used": 23,
   "recut": true,
@@ -17103,8 +17104,17 @@
     106.01931356603822
    ]
   ],
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    43.407,
+    54.563
+   ],
+   [
+    58.016,
+    70.045
+   ]
+  ],
   "video_len": 220
  },
  "official film Md6zO5aRHD4 \" \" () 2026": {
@@ -17126,6 +17136,7 @@
  "official film O2eX48Bqvb4 official footage of sheikh hamdan": {
   "photo_exhausted": true,
   "recycled": "2026-12-20",
+  "video_exhausted": true,
   "video_len": 21
  },
  "official film Olsmzj2q5qo official footage of sheikh hamdan": {

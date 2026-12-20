@@ -469,6 +469,17 @@ def scan() -> dict:
                                 "suspect the settings changed just before the fall: " + " | ".join(chg),
                                 "DIAGNOSE NOW (per-type views, studio screenshot), undo the newest suspect change, log DECIDED/LEARN; "
                                 "a round may NOT say 'nothing to fix' while this issue is open", False, key="views-drop"))
+        if rl and (rl["short_views_change_pct"] <= -30 or rl["long_views_change_pct"] <= -30):
+            try:
+                chg = subprocess.run(["git", "log", "--since=14 days ago", "--format=%h %ad %s", "--date=short", "--", "config.yaml"],
+                                     cwd=ROOT, capture_output=True, text=True, timeout=30).stdout.strip().splitlines()[:8]
+            except Exception:
+                chg = []
+            issues.append(issue("performance-drop", "high",
+                                f"VIEWS FELL: Shorts(20) {rl['short_views_change_pct']:+d}%, long(7) {rl['long_views_change_pct']:+d}% vs 7 days ago",
+                                "suspect the settings changed just before the fall: " + " | ".join(chg),
+                                "DIAGNOSE NOW (per-type views, studio screenshot), undo the newest suspect change, log DECIDED/LEARN; "
+                                "a round may NOT say 'nothing to fix' while this issue is open", False, key="views-drop"))
     safe("money", money)
 
     # (4) experiments

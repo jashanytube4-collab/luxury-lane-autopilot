@@ -10196,7 +10196,7 @@
   "video_len": 91
  },
  "hamdan bin mohammed unveils 5 star plaque at dewa head office": {
-  "last_short": "2026-11-26",
+  "last_short": "2026-12-24",
   "long": "2026-11-01",
   "montage_exhausted": true,
   "montage_used": 19,
@@ -10234,8 +10234,17 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    65.53999999999999,
+    67.71
+   ],
+   [
+    176.02,
+    179.91
+   ]
+  ],
   "video_len": 214
  },
  "hamdan bin mohammed unveils 5 star plaque at dubai chamber of commerce and industry": {

@@ -13152,7 +13152,7 @@
   "video_len": 57
  },
  "hamdan bin mohammed visits thukhor social club for senior citizens": {
-  "last_short": "2026-11-27",
+  "last_short": "2026-12-25",
   "long": "2026-11-02",
   "montage_exhausted": true,
   "montage_used": 4,
@@ -13170,8 +13170,17 @@
    ]
   ],
   "remix_reset": "2026-11-24",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    47.92,
+    49.63
+   ],
+   [
+    56.053333333333335,
+    58.49666666666667
+   ]
+  ],
   "video_len": 75
  },
  "hamdan bin mohammed visits umex and simtex 2022 exhibition in abu dhabi": {},

@@ -72,12 +72,17 @@
   "long": "2026-10-17"
  },
  "crown prince offers condolences to al mansouri family": {
-  "last_short": "2026-11-21",
+  "last_short": "2026-12-25",
   "long": "2026-10-16",
   "montage_exhausted": true,
-  "montage_used": 6,
+  "montage_used": 7,
   "recycled": "2026-12-13",
-  "remix_ranges": [],
+  "remix_ranges": [
+   [
+    16.077481138554994,
+    18.38867752591899
+   ]
+  ],
   "remix_reset": "2026-12-20",
   "shot_ranges": [
    [
@@ -671,13 +676,18 @@
   "video_len": 345
  },
  "dubai crown prince visits emirates nbd head office": {
-  "last_short": "2026-12-18",
+  "last_short": "2026-12-25",
   "long": "2026-12-17",
   "montage_exhausted": true,
-  "montage_used": 20,
+  "montage_used": 21,
   "recut": true,
   "recycled": "2026-12-13",
-  "remix_ranges": [],
+  "remix_ranges": [
+   [
+    55.532246029581316,
+    57.04983781472282
+   ]
+  ],
   "remix_reset": "2026-12-20",
   "shorts_made": 2,
   "shot_ranges": [
@@ -715,6 +725,7 @@
   "montage_exhausted": true,
   "recut": true,
   "recycled": "2026-12-20",
+  "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-20",
   "shorts_made": 0,
@@ -765,12 +776,17 @@
   "long": "2026-10-22"
  },
  "executive council reviews a number of projects": {
-  "last_short": "2026-11-21",
+  "last_short": "2026-12-25",
   "long": "2026-10-30",
   "montage_exhausted": true,
-  "montage_used": 12,
+  "montage_used": 13,
   "recycled": "2026-12-13",
-  "remix_ranges": [],
+  "remix_ranges": [
+   [
+    37.43860512047218,
+    39.31807054379394
+   ]
+  ],
   "remix_reset": "2026-12-20",
   "shot_ranges": [
    [
@@ -1209,6 +1225,7 @@
   "remix_reset": "2026-12-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 85
  },
  "hamdan bin mohammed and maktoum bin mohammed witness mohammed bin rashid bin mohammed bin rashid s graduation from the royal military academy sandhurst": {
@@ -2371,13 +2388,18 @@
   "video_len": 278
  },
  "hamdan bin mohammed attends global cardiology congress": {
-  "last_short": "2026-11-22",
+  "last_short": "2026-12-25",
   "long": "2026-10-22",
   "montage_exhausted": true,
-  "montage_used": 34,
+  "montage_used": 35,
   "recut": true,
   "recycled": "2026-12-20",
-  "remix_ranges": [],
+  "remix_ranges": [
+   [
+    227.92000000000002,
+    229.76
+   ]
+  ],
   "remix_reset": "2026-12-20",
   "shorts_made": 0,
   "shot_ranges": [],
@@ -2836,14 +2858,19 @@
   "long": "2026-10-18"
  },
  "hamdan bin mohammed attends part of national multi sector exercise conducted by ncema uae cyber security council": {
-  "last_short": "2026-11-21",
+  "last_short": "2026-12-25",
   "long": "2026-10-05",
   "montage_exhausted": true,
-  "montage_used": 2,
+  "montage_used": 3,
   "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-20",
-  "remix_ranges": [],
+  "remix_ranges": [
+   [
+    38.17755709307523,
+    39.640409106215365
+   ]
+  ],
   "remix_reset": "2026-12-20",
   "shorts_made": 0,
   "shot_ranges": [],
@@ -2979,6 +3006,7 @@
   "remix_reset": "2026-12-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 91
  },
  "hamdan bin mohammed attends the graduation of 18th cohort of the national military service": {
@@ -2993,6 +3021,7 @@
   "remix_reset": "2026-12-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 99
  },
  "hamdan bin mohammed attends the graduation of the first batch of the dubai future experts program": {
@@ -3185,9 +3214,11 @@
  },
  "hamdan bin mohammed attends the opening of world police summit 2022": {
   "montage_exhausted": true,
+  "no_hamdan": true,
   "recycled": "2026-12-20",
   "remix_ranges": [],
   "remix_reset": "2026-12-20",
+  "video_exhausted": true,
   "video_len": 119
  },
  "hamdan bin mohammed attends uae swat challenge 2023": {
@@ -3197,6 +3228,7 @@
   "recycled": "2026-12-20",
   "remix_ranges": [],
   "remix_reset": "2026-12-20",
+  "video_exhausted": true,
   "video_len": 54
  },
  "hamdan bin mohammed attends wedding": {
@@ -4132,6 +4164,7 @@
   "recycled": "2026-12-20",
   "remix_ranges": [],
   "remix_reset": "2026-12-20",
+  "video_exhausted": true,
   "video_len": 19
  },
  "hamdan bin mohammed honours winners of 5th islamic economy award": {
@@ -4239,13 +4272,18 @@
  "hamdan bin mohammed inaugurates biggest edition of idex in abu dhabi": {
   "exp": "E8-question",
   "fails": 1,
-  "last_short": "2026-12-14",
+  "last_short": "2026-12-25",
   "long": "2026-10-23",
   "montage_exhausted": true,
-  "montage_used": 6,
+  "montage_used": 7,
   "recut": true,
   "recycled": "2026-12-13",
-  "remix_ranges": [],
+  "remix_ranges": [
+   [
+    23.46957154735766,
+    24.386034374544124
+   ]
+  ],
   "remix_reset": "2026-12-20",
   "shorts_made": 1,
   "shot_ranges": [
@@ -4265,10 +4303,15 @@
   "last_short": "2026-12-25",
   "long": "2026-10-23",
   "montage_exhausted": true,
-  "montage_used": 5,
+  "montage_used": 6,
   "recut": true,
   "recycled": "2026-12-20",
-  "remix_ranges": [],
+  "remix_ranges": [
+   [
+    15.027111242592461,
+    16.84783388105275
+   ]
+  ],
   "remix_reset": "2026-12-20",
   "shorts_made": 1,
   "shot_ranges": [
@@ -4289,13 +4332,18 @@
  },
  "hamdan bin mohammed inaugurates dubai ai campus cluster at the difc innovation hub": {
   "fails": 1,
-  "last_short": "2026-11-21",
+  "last_short": "2026-12-25",
   "long": "2026-10-30",
   "montage_exhausted": true,
-  "montage_used": 8,
+  "montage_used": 9,
   "recut": true,
   "recycled": "2026-12-20",
-  "remix_ranges": [],
+  "remix_ranges": [
+   [
+    28.943513047339994,
+    30.84522197272588
+   ]
+  ],
   "remix_reset": "2026-12-20",
   "shorts_made": 0,
   "shot_ranges": [],
@@ -4373,12 +4421,14 @@
   "long": "2026-11-02",
   "montage_exhausted": true,
   "montage_used": 5,
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-20",
   "remix_ranges": [],
   "remix_reset": "2026-12-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 69
  },
  "hamdan bin mohammed inaugurates the new building of dubai fertility centre": {
@@ -4760,6 +4810,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 61
  },
  "hamdan bin mohammed launches dubai mallathon to transform shopping malls into fitness hubs": {
@@ -5719,6 +5770,7 @@
     8.246666666666668
    ]
   ],
+  "video_exhausted": true,
   "video_len": 46
  },
  "hamdan bin mohammed meets promising leaders from various dubai government entities": {
@@ -6054,6 +6106,7 @@
   "video_len": 111
  },
  "hamdan bin mohammed meets with ceo of whoop tours pavilions of morocco switzerland and baden w rttemberg at expo 2020 dubai": {
+  "fails": 1,
   "last_short": "2026-11-23",
   "long": "2026-10-20",
   "montage_exhausted": true,
@@ -6794,6 +6847,7 @@
  "hamdan bin mohammed meets with the chief minister of kerala at the uae pavilion at expo 2020 dubai": {
   "last_short": "2026-10-11",
   "montage_exhausted": true,
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-20",
   "remix_exhausted": true,
@@ -6801,6 +6855,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 77
  },
  "hamdan bin mohammed meets with the ferjan dubai team": {
@@ -6811,11 +6866,13 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-11-20",
+  "video_exhausted": true,
   "video_len": 27
  },
  "hamdan bin mohammed meets with the mayor of miami at expo 2020 dubai": {
   "last_short": "2026-11-24",
   "long": "2026-10-20",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 8,
   "recut": true,
@@ -6838,6 +6895,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 63
  },
  "hamdan bin mohammed meets with top performing school and university graduates": {
@@ -8128,8 +8186,10 @@
  "hamdan bin mohammed opens dubai al ain road improvement project": {
   "last_short": "2026-11-23",
   "long": "2026-10-31",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 3,
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-20",
   "remix_exhausted": true,
@@ -8142,6 +8202,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 119
  },
  "hamdan bin mohammed opens fifth edition of gov games in dubai festival city": {
@@ -8278,6 +8339,7 @@
   "last_short": "2026-10-10",
   "long": "2026-10-31",
   "montage_exhausted": true,
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-20",
   "remix_exhausted": true,
@@ -8285,6 +8347,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 119
  },
  "hamdan bin mohammed opens salem medical fitness smart centre": {
@@ -9992,6 +10055,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 138
  },
  "hamdan bin mohammed tours gulfood 2023": {
@@ -10023,6 +10087,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 64
  },
  "hamdan bin mohammed tours route 2020 project": {
@@ -13191,7 +13256,9 @@
  "hamdan bin mohammed visits umex and simtex 2022 exhibition in abu dhabi": {},
  "hamdan bin mohammed visits visa s new regional headquarters in dubai internet city": {
   "last_short": "2026-10-10",
+  "long_short": true,
   "montage_exhausted": true,
+  "no_hamdan": true,
   "recut": true,
   "recycled": "2026-12-20",
   "remix_exhausted": true,
@@ -13199,6 +13266,7 @@
   "remix_reset": "2026-11-24",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 96
  },
  "hamdan bin mohammed visits wipro s apmea headquarters in dubai": {
@@ -13237,6 +13305,7 @@
     97.36
    ]
   ],
+  "video_exhausted": true,
   "video_len": 97
  },
  "hamdan bin mohammed visits world s largest diamond tender facility at dmcc": {},
@@ -16532,10 +16601,12 @@
  },
  "official film -aHPwk_ug0E dubai run | sheikh hamdan dubai crown prince leads 146,000 j": {
   "montage_exhausted": true,
+  "no_hamdan": true,
   "recycled": "2026-12-20",
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 681
  },
  "official film 0NWonDkskvo \" \"": {
@@ -17150,8 +17221,10 @@
  },
  "official film I39um_hlFM8 sheikh hamdan finds dubai-based pakistani delivery rider aft": {
   "last_short": "2026-12-07",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 6,
+  "no_hamdan": true,
   "recycled": "2026-12-20",
   "remix_exhausted": true,
   "remix_ranges": [
@@ -17175,6 +17248,7 @@
     5.366666666666667
    ]
   ],
+  "video_exhausted": true,
   "video_len": 89
  },
  "official film IUSQdlVusbM dubai crown prince sheikh hamdan rescued his friend during j": {
@@ -18085,6 +18159,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 118
  },
  "official film kdBiGZWU1Ww new footage captures booming fish life in dubai reef ecosyst": {
@@ -18355,6 +18430,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 205
  },
  "official film uL5rZv77ptc flydubai incident: what went wrong on flydubai flight fz 107": {

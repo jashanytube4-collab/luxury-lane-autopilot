@@ -736,3 +736,33 @@ shorts:
       The power comes from a strip in the ground, switched on only beneath the tram.
       Its builder, Alstom, called it the first line in the world with no overhead wires along its whole length.
       Would you ride it? Tell us below.
+  - id: dtest_india_eight_deals
+    title: Eight Deals Dubai Signed In India In One Day
+    hook: 8 DEALS IN ONE CITY
+    description: The agreements signed in Mumbai at an event witnessed by Prince Hamdan and India's trade minister.
+    tags: [fazza, prince hamdan, india, mumbai, trade, dubai]
+    script: >-
+      Eight agreements, signed in one city, in one day. Prince Hamdan was in Mumbai, and India's trade minister Piyush Goyal stood beside him.
+      A business school from India will open a campus in Dubai. A Dubai port company will work with an Indian logistics company.
+      A Dubai shipyard will help repair ships in two Indian ports. Even a hospital and a medical university joined the list.
+      Which deal do you think matters most? Comment below.
+  - id: dtest_india_friendship_hospital
+    title: The Hospital Dubai Is Building For Indians
+    hook: A HOSPITAL FOR INDIANS
+    description: The not-for-profit UAE-India Friendship Hospital agreed during Prince Hamdan's visit to Mumbai.
+    tags: [fazza, prince hamdan, india, hospital, dubai health]
+    script: >-
+      Of the eight deals signed in Mumbai, one is about ordinary people. Dubai Health agreed to work on the UAE-India Friendship Hospital.
+      It is meant to be not-for-profit. Both governments endorse it.
+      India's trade minister called the visit a heartwarming initiative, and thanked Dubai on behalf of all Indians.
+      Would you trust a hospital built like this? Tell us below.
+  - id: dtest_india_dubai_campus
+    title: An Indian Business School Is Coming To Dubai
+    hook: AN INDIAN CAMPUS IN DUBAI
+    description: IIM Ahmedabad and Dubai's economy department agreed a campus in Dubai International Academic City.
+    tags: [fazza, prince hamdan, india, iim ahmedabad, education, dubai]
+    script: >-
+      One of India's best known business schools is coming to Dubai. The Dubai Department of Economy and Tourism signed with IIM Ahmedabad.
+      The plan is a campus in Dubai International Academic City, starting with an MBA.
+      A permanent campus is meant to follow. It was one of eight deals signed while Prince Hamdan visited Mumbai.
+      Would you study there? Comment below.

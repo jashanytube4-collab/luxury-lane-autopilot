@@ -10,6 +10,7 @@
   "remix_reset": "2026-12-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 37
  },
  "crown prince attends al falasi s wedding": {
@@ -2176,6 +2177,7 @@
     13.013333333333334
    ]
   ],
+  "video_exhausted": true,
   "video_len": 165
  },
  "hamdan bin mohammed attends dubai police graduation ceremony": {
@@ -2975,6 +2977,7 @@
   "video_len": 91
  },
  "hamdan bin mohammed attends the graduation of 18th cohort of the national military service": {
+  "fails": 1,
   "last_short": "2026-11-21",
   "long": "2026-10-28",
   "montage_exhausted": true,
@@ -3870,6 +3873,7 @@
   "remix_reset": "2026-12-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 75
  },
  "hamdan bin mohammed highlights dubai s focus on enhancing economic resilience to stay on high growth path": {
@@ -4290,6 +4294,7 @@
   "remix_reset": "2026-12-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 60
  },
  "hamdan bin mohammed inaugurates dubai fitness challenge": {
@@ -5208,8 +5213,9 @@
   "video_len": 206
  },
  "hamdan bin mohammed launches third phase of dubai 10x initiative": {
-  "last_short": "2026-11-23",
+  "last_short": "2026-12-25",
   "long": "2026-12-23",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 4,
   "recut": true,
@@ -5226,8 +5232,17 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    8.394833333333333,
+    9.906733333333333
+   ],
+   [
+    37.3571,
+    39.870000000000005
+   ]
+  ],
   "video_len": 56
  },
  "hamdan bin mohammed launches uae ai robotics award for good": {
@@ -8134,6 +8149,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-11-20",
+  "video_exhausted": true,
   "video_len": 36
  },
  "hamdan bin mohammed opens first international campus of indian institute of management ahmedabad at dubai international academic city": {
@@ -9329,6 +9345,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 84
  },
  "hamdan bin mohammed reviews progress of key initiatives under dubai s education 33 strategy": {
@@ -9884,6 +9901,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 70
  },
  "hamdan bin mohammed tours dubai airshow 2025": {
@@ -13291,6 +13309,7 @@
   "remix_reset": "2026-11-24",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 34
  },
  "hamdan bin mohammed wgs 2022 reflects mohammed bin rashid s vision": {
@@ -15428,6 +15447,7 @@
  "ig:faz3:17977596494617750": {
   "long": "2026-10-31",
   "recycled": "2026-12-20",
+  "video_exhausted": true,
   "video_len": 48
  },
  "ig:faz3:17980436306441695": {
@@ -15478,6 +15498,7 @@
  "ig:faz3:18010801556136239": {
   "long": "2026-10-31",
   "recycled": "2026-12-20",
+  "video_exhausted": true,
   "video_len": 60
  },
  "ig:faz3:18016593319715593": {
@@ -15590,7 +15611,9 @@
  },
  "ig:faz3:18078859945409245": {
   "long": "2026-11-02",
+  "no_hamdan": true,
   "recycled": "2026-12-20",
+  "video_exhausted": true,
   "video_len": 90
  },
  "ig:faz3:18095594779160670": {
@@ -17402,10 +17425,12 @@
  },
  "official film PhXsUfMYToM dubai sends off rehabilitated sea turtles into the united ar": {
   "montage_exhausted": true,
+  "no_hamdan": true,
   "recycled": "2026-12-20",
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 243
  },
  "official film RzBCeUMVYks sheikh hamdan bin mohammed bin rashid al maktoum, crown prin": {
@@ -17784,7 +17809,9 @@
   "video_len": 60
  },
  "official film dfX6B6H5P1o dubai crown prince takes twins on beautiful bike ride throug": {
+  "no_hamdan": true,
   "recycled": "2026-12-20",
+  "video_exhausted": true,
   "video_len": 193
  },
  "official film dkIioqe_vHs \" \"": {
@@ -17893,6 +17920,7 @@
     93.96
    ]
   ],
+  "video_exhausted": true,
   "video_len": 239
  },
  "official film fbaMdGfHvBw \" 10\"": {
@@ -18333,6 +18361,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 76
  },
  "official film wSZx-cBwTn0 why the military is creating artificial reefs to protect u.s": {

@@ -404,14 +404,19 @@
   "video_len": 149
  },
  "dubai crown prince offers condolences al muhairi family": {
-  "last_short": "2026-12-20",
+  "last_short": "2026-12-25",
   "long": "2026-10-22",
   "long_short": true,
   "montage_exhausted": true,
-  "montage_used": 12,
+  "montage_used": 13,
   "recut": true,
   "recycled": "2026-12-13",
-  "remix_ranges": [],
+  "remix_ranges": [
+   [
+    26.935208582379143,
+    28.682994736779523
+   ]
+  ],
   "remix_reset": "2026-12-20",
   "shorts_made": 1,
   "shot_ranges": [
@@ -473,12 +478,17 @@
   "long": "2026-10-31"
  },
  "dubai crown prince receives australia s governor general": {
-  "last_short": "2026-11-21",
+  "last_short": "2026-12-25",
   "long": "2026-10-31",
   "montage_exhausted": true,
-  "montage_used": 11,
+  "montage_used": 12,
   "recycled": "2026-12-13",
-  "remix_ranges": [],
+  "remix_ranges": [
+   [
+    22.697783452798223,
+    23.31770026686839
+   ]
+  ],
   "remix_reset": "2026-12-20",
   "shot_ranges": [
    [
@@ -714,13 +724,18 @@
   "long": "2026-10-23"
  },
  "dubai executive council approves annual agenda for 2018": {
-  "last_short": "2026-11-22",
+  "last_short": "2026-12-25",
   "long": "2026-10-30",
   "montage_exhausted": true,
-  "montage_used": 12,
+  "montage_used": 13,
   "photo_exhausted": true,
   "recycled": "2026-12-20",
-  "remix_ranges": [],
+  "remix_ranges": [
+   [
+    17.685987013480688,
+    20.13554743670772
+   ]
+  ],
   "remix_reset": "2026-12-20",
   "shot_ranges": [
    [
@@ -928,12 +943,17 @@
   "long": "2026-10-22"
  },
  "hamdan attends al kharbash wedding": {
-  "last_short": "2026-11-21",
+  "last_short": "2026-12-25",
   "long": "2026-10-15",
   "montage_exhausted": true,
-  "montage_used": 8,
+  "montage_used": 9,
   "recycled": "2026-12-13",
-  "remix_ranges": [],
+  "remix_ranges": [
+   [
+    8.77761398669059,
+    11.045689157170761
+   ]
+  ],
   "remix_reset": "2026-12-20",
   "shot_ranges": [
    [
@@ -1097,6 +1117,7 @@
   "remix_reset": "2026-12-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 30
  },
  "hamdan bin mohammed and kuwait s defence minister attend uae kuwait media forum": {
@@ -1595,6 +1616,7 @@
     28.1082
    ]
   ],
+  "video_exhausted": true,
   "video_len": 43
  },
  "hamdan bin mohammed approves package of strategic initiatives aimed at strengthening the family s role as the foundation of society": {
@@ -1623,6 +1645,7 @@
   "remix_reset": "2026-12-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 77
  },
  "hamdan bin mohammed arrives in tashkent commencing official visit to uzbekistan": {
@@ -2514,6 +2537,7 @@
   "recycled": "2026-12-20",
   "remix_ranges": [],
   "remix_reset": "2026-12-20",
+  "video_exhausted": true,
   "video_len": 62
  },
  "hamdan bin mohammed attends graduation ceremony for ministry of defence personnel completing the future leaders and young leaders empowerment programmes": {
@@ -2745,6 +2769,7 @@
   "remix_reset": "2026-12-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 65
  },
  "hamdan bin mohammed attends launch of first community space under hewi dubai initiative": {
@@ -2932,6 +2957,7 @@
   "remix_reset": "2026-12-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 70
  },
  "hamdan bin mohammed attends the graduation ceremony of the 23rd cohort of rashid bin saeed al maktoum naval college": {
@@ -3146,6 +3172,7 @@
   "no_video_until": "2026-11-18",
   "photo_exhausted": true,
   "recycled": "2026-12-20",
+  "video_exhausted": true,
   "video_len": 52
  },
  "hamdan bin mohammed attends the opening of world police summit 2022": {
@@ -3165,12 +3192,17 @@
   "video_len": 54
  },
  "hamdan bin mohammed attends wedding": {
-  "last_short": "2026-11-22",
+  "last_short": "2026-12-25",
   "long": "2026-10-15",
   "montage_exhausted": true,
-  "montage_used": 12,
+  "montage_used": 13,
   "recycled": "2026-12-13",
-  "remix_ranges": [],
+  "remix_ranges": [
+   [
+    61.52407128084729,
+    63.818213348620326
+   ]
+  ],
   "remix_reset": "2026-12-20",
   "shot_ranges": [
    [
@@ -3545,6 +3577,7 @@
   "recycled": "2026-12-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 58
  },
  "hamdan bin mohammed concludes official visit to kuwait": {
@@ -3735,13 +3768,18 @@
   "video_exhausted": true
  },
  "hamdan bin mohammed economic diversity and supportive legislative environment cornerstones for investor confidence in dubai": {
-  "last_short": "2026-11-22",
+  "last_short": "2026-12-25",
   "long": "2026-10-31",
   "montage_exhausted": true,
-  "montage_used": 10,
+  "montage_used": 11,
   "recut": true,
   "recycled": "2026-12-20",
-  "remix_ranges": [],
+  "remix_ranges": [
+   [
+    48.45787308886437,
+    50.197898475291936
+   ]
+  ],
   "remix_reset": "2026-12-20",
   "shorts_made": 0,
   "shot_ranges": [],
@@ -4265,6 +4303,7 @@
  "hamdan bin mohammed inaugurates dubai international boat show 2008": {
   "montage_exhausted": true,
   "recycled": "2026-12-13",
+  "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-20",
   "video_len": 140
@@ -4638,13 +4677,18 @@
   "video_len": 52
  },
  "hamdan bin mohammed launches day for dubai encourages residents to volunteer": {
-  "last_short": "2026-11-23",
+  "last_short": "2026-12-25",
   "long": "2026-10-31",
   "montage_exhausted": true,
-  "montage_used": 21,
+  "montage_used": 22,
   "photo_exhausted": true,
   "recycled": "2026-12-20",
-  "remix_ranges": [],
+  "remix_ranges": [
+   [
+    63.91806998505809,
+    65.53121559679875
+   ]
+  ],
   "remix_reset": "2026-12-20",
   "shot_ranges": [
    [
@@ -4798,6 +4842,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 60
  },
  "hamdan bin mohammed launches new phase of dubai s happiness agenda": {
@@ -6027,6 +6072,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 15
  },
  "hamdan bin mohammed meets with chairman of maersk": {
@@ -6259,6 +6305,7 @@
   "long": "2026-10-31",
   "no_video_until": "2026-11-18",
   "recycled": "2026-12-20",
+  "video_exhausted": true,
   "video_len": 37
  },
  "hamdan bin mohammed meets with india s defence minister": {
@@ -6279,6 +6326,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 31
  },
  "hamdan bin mohammed meets with india s external affairs minister": {
@@ -6299,6 +6347,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 38
  },
  "hamdan bin mohammed meets with india s minister of commerce and industry": {
@@ -6316,6 +6365,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
+  "video_exhausted": true,
   "video_len": 18
  },
  "hamdan bin mohammed meets with indian prime minister to discuss future of bilateral partnership": {
@@ -6500,11 +6550,16 @@
   "video_len": 60
  },
  "hamdan bin mohammed meets with minister of defence of uzbekistan": {
+  "exp": "E8-question",
   "last_short": "2026-11-25",
   "long": "2026-10-16",
   "montage_exhausted": true,
   "montage_used": 8,
   "recycled": "2026-12-20",
+  "rejected": {
+   "reason": "fans would not love it",
+   "score": 3
+  },
   "remix_exhausted": true,
   "remix_ranges": [
    [
@@ -6531,6 +6586,7 @@
     36.34666666666667
    ]
   ],
+  "video_exhausted": true,
   "video_len": 60
  },
  "hamdan bin mohammed meets with more than 200 local dignitaries and families from deira": {
@@ -9976,12 +10032,14 @@
  "hamdan bin mohammed tours the 31st edition of dubai international boat show": {
   "last_short": "2026-10-08",
   "long": "2026-10-31",
+  "long_short": true,
   "no_video_until": "2026-11-18",
   "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 41
  },
  "hamdan bin mohammed uae is keen to develop camel racing sport": {},
@@ -10774,6 +10832,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 43
  },
  "hamdan bin mohammed visits dental exhibition in dubai": {
@@ -12736,6 +12795,7 @@
    ]
   ],
   "remix_reset": "2026-11-24",
+  "video_exhausted": true,
   "video_len": 33
  },
  "hamdan bin mohammed visits security and service departments and meets with personnel on duty during eid": {},
@@ -13004,7 +13064,8 @@
   "video_len": 186
  },
  "hamdan bin mohammed visits the ministry of foreign affairs in abu dhabi": {
-  "fails": 1,
+  "exp": "E8-question",
+  "fails": 2,
   "last_short": "2026-11-28",
   "long": "2026-10-23",
   "long_short": true,
@@ -15866,6 +15927,7 @@
     50.34666666666667
    ]
   ],
+  "video_exhausted": true,
   "video_len": 64
  },
  "khaled bin mohamed bin zayed hamdan bin mohammed bin rashid attend start of formula 1 etihad airways abu dhabi grand prix": {
@@ -16690,10 +16752,12 @@
  },
  "official film 7wAoc-L7UzU || dubai run 2024 || watch: sheikh hamdan leads record-break": {
   "montage_exhausted": true,
+  "no_hamdan": true,
   "recycled": "2026-12-20",
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 998
  },
  "official film 93sk6EY2LgI sheikh hamdan sky diving|sky dive dubai": {
@@ -16951,6 +17015,7 @@
     88.11333333333333
    ]
   ],
+  "video_exhausted": true,
   "video_len": 107
  },
  "official film FaKfMgDgHYo 70 \" \"": {
@@ -17464,6 +17529,7 @@
     12.360000000000001
    ]
   ],
+  "video_exhausted": true,
   "video_len": 164
  },
  "official film _5RY_UvYN3Q sheikh hamdan at deep dive dubai| deepest pool in the world": {
@@ -18135,9 +18201,9 @@
   "video_len": 641
  },
  "official film qi3G9vWoOmM \" \"": {
-  "last_short": "2026-12-13",
+  "last_short": "2026-12-25",
   "montage_exhausted": true,
-  "montage_used": 23,
+  "montage_used": 24,
   "recut": true,
   "recycled": "2026-12-20",
   "remix_ranges": [
@@ -18168,6 +18234,10 @@
    [
     30.560000000000002,
     32.400000000000006
+   ],
+   [
+    57.80600619096835,
+    60.15335456284934
    ]
   ],
   "remix_reset": "2026-12-02",
@@ -18370,6 +18440,7 @@
     24.24
    ]
   ],
+  "video_exhausted": true,
   "video_len": 164
  },
  "official film wxQMlZ3mEzk dubai run 2021 with sheikh hamdan crown prince of dubai on s": {

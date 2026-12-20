@@ -4215,7 +4215,7 @@
   "video_len": 65
  },
  "hamdan bin mohammed inaugurates dp world s nhava sheva business park in india": {
-  "last_short": "2026-11-21",
+  "last_short": "2026-12-25",
   "long": "2026-10-23",
   "montage_exhausted": true,
   "montage_used": 5,
@@ -4223,8 +4223,21 @@
   "recycled": "2026-12-20",
   "remix_ranges": [],
   "remix_reset": "2026-12-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    14.999999999999998,
+    18.83
+   ],
+   [
+    45.28,
+    47.03000000000001
+   ],
+   [
+    47.42,
+    48.870000000000005
+   ]
+  ],
   "video_len": 105
  },
  "hamdan bin mohammed inaugurates dubai ai campus cluster at the difc innovation hub": {

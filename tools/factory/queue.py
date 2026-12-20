@@ -204,6 +204,31 @@ def audio_holes(f):
     return [(a, round(b - a - 1024 / 48000, 3)) for a, b in zip(ts, ts[1:]) if b - a - 1024 / 48000 > 0.05]
 
 
+CLONE_ENFORCE = {"abyssarchive"}   # channels that have a measured rocky/channels/<ref>/spec.json (tools/channel_clone.py); others: report only
+
+
+def clone_gate(job, f, o):
+    """tools.clone_check vs the reference spec. FAIL findings block only on CLONE_ENFORCE channels; tool errors never block."""
+    try:
+        from tools import clone_check as cl
+        spec_p = cl.resolve_spec(None, f"factory/out/{job['channel']}/x")
+    except SystemExit:
+        return                                         # no reference spec for this channel
+    except Exception:
+        return
+    try:
+        import json as _j
+        rep, _ = cl.check(f, _j.loads(spec_p.read_text(encoding="utf-8")))
+    except Exception as e:
+        log(job, f"clone check skipped: {e}")
+        return
+    fails = [x for x in rep["findings"] if x["sev"] == "FAIL"]
+    (o / "CLONE_CHECK.txt").write_text("\n".join(f"{x['sev']} {x['code']} {x['t0']}-{x['t1']}s {x['msg']}" for x in rep["findings"]) or "clean", encoding="utf-8")
+    log(job, f"clone check: {len(fails)} fail, {len(rep['findings']) - len(fails)} warn (CLONE_CHECK.txt)")
+    if fails and job["channel"] in CLONE_ENFORCE:
+        raise RuntimeError("clone-check: " + "; ".join(f"{x['code']} {x['t0']}-{x['t1']}s" for x in fails[:5]))
+
+
 def frame_check(job):
     """1920x1080, audio present, sampled frames (every 3 s) not black and not frozen. Writes CHECKED.txt; raises with the reason."""
     o = out_dir(job)
@@ -247,6 +272,7 @@ def frame_check(job):
     bad = perfect_check(f)
     if bad:
         raise RuntimeError("perfect-gate: " + "; ".join(bad[:5]))
+    clone_gate(job, f, o)                              # rule 82: numeric comparison with the reference channel spec
     (o / "CHECKED.txt").write_text(f"{now()} ok {d:.1f}s {n} frames sampled, black {black}, frozen {same}, perfect-gate ok\n")
     log(job, f"frame check ok ({d:.0f}s, black {black}/{n}, frozen {same})")
 

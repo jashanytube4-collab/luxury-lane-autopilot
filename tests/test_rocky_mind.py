@@ -87,3 +87,13 @@ def test_profile_held():
     procs = [("chrome.exe", r'chrome --user-data-dir="D:\x\work\store_profile" --foo')]
     assert m.profile_held(procs, "store_profile")
     assert not m.profile_held(procs, "studio_profile")
+
+
+def test_revenue_line_ignores_partial_rows_and_reports_peak():
+    rows = [["2026-12-01", "20000", "1400", "7", "100000", "20"],
+            ["2026-12-02", "5000", "700", "7", "10000", "20"],
+            ["2026-12-03", "561", "0", "7", "2787", "2"]]          # partial Studio read: must be ignored for Shorts + nothing else
+    r = m.revenue_line(rows)
+    assert r["date"] == "2026-12-02" and r["rev_per_day"] == 100
+    assert r["short_views_20"] == 10000 and r["short_views_vs_peak_pct"] == -90
+    assert r["long_views_vs_peak_pct"] <= -70

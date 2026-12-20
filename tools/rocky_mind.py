@@ -128,19 +128,40 @@ def slot_stats(day: dict, now: datetime | None = None) -> dict:
 
 
 def revenue_line(rows: list[list[str]]) -> dict:
-    """rows from rocky/metrics.csv (date, long_views_last7, long_rev_last7_inr, n_long, short_views_last20, n_short)."""
-    data = [r for r in rows if r and re.match(r"\d{4}-", r[0])]
+    """rows from rocky/metrics.csv (date, long_views_last7, long_rev_last7_inr, n_long, short_views_last20, n_short).
+    Partial rows (a Studio read that saw <5 longs or <15 Shorts, e.g. 2026-12-20 561 views / Rs0 / 2 Shorts) are ignored:
+    they made the alarm show -96 % that day and hid the real trend (2026-12-20 owner: 'flag low earnings yourself')."""
+    data = [r for r in rows if r and re.match(r"\d{4}-", r[0]) and len(r) >= 6]
     if not data:
         return {}
-    last = data[-1]
-    rev_day = float(last[2]) / 7.0
-    prev = data[-8] if len(data) >= 8 else data[0]
-    views, pviews = float(last[1]), float(prev[1])
-    sv, psv = float(last[4]), float(prev[4])
-    return {"date": last[0], "rev_per_day": round(rev_day), "target": TARGET_REV_DAY, "target2": TARGET_REV_DAY_2,
-            "pct_of_target": round(100 * rev_day / TARGET_REV_DAY), "long_views_7": int(views),
-            "long_views_change_pct": round(100 * (views - pviews) / pviews) if pviews else 0,
-            "short_views_20": int(sv), "short_views_change_pct": round(100 * (sv - psv) / psv) if psv else 0}
+    def num(r, i):
+        try:
+            return float(r[i])
+        except ValueError:
+            return 0.0
+    good_l = [r for r in data if num(r, 3) >= 5 and num(r, 1) > 0 and num(r, 2) > 0]
+    good_s = [r for r in data if num(r, 5) >= 15 and num(r, 4) > 0]
+    if not good_l:
+        return {}
+    last = good_l[-1]
+    rev_day = num(last, 2) / 7.0
+    prev = good_l[-8] if len(good_l) >= 8 else good_l[0]
+    peak_l = max(good_l, key=lambda r: num(r, 1))
+    views, pviews = num(last, 1), num(prev, 1)
+    out = {"date": last[0], "rev_per_day": round(rev_day), "target": TARGET_REV_DAY, "target2": TARGET_REV_DAY_2,
+           "pct_of_target": round(100 * rev_day / TARGET_REV_DAY), "long_views_7": int(views),
+           "long_views_change_pct": round(100 * (views - pviews) / pviews) if pviews else 0,
+           "long_views_vs_peak_pct": round(100 * (views - num(peak_l, 1)) / num(peak_l, 1)) if num(peak_l, 1) else 0,
+           "long_peak_date": peak_l[0], "short_views_20": 0, "short_views_change_pct": 0, "short_views_vs_peak_pct": 0}
+    if good_s:
+        sl = good_s[-1]
+        sp = good_s[-8] if len(good_s) >= 8 else good_s[0]
+        peak_s = max(good_s, key=lambda r: num(r, 4))
+        sv, psv = num(sl, 4), num(sp, 4)
+        out.update({"short_views_20": int(sv), "short_views_change_pct": round(100 * (sv - psv) / psv) if psv else 0,
+                    "short_views_vs_peak_pct": round(100 * (sv - num(peak_s, 4)) / num(peak_s, 4)),
+                    "short_peak_date": peak_s[0]})
+    return out
 
 
 def cookie_expiry_days(expiries_utc: list[int], now: float | None = None) -> float | None:
@@ -421,12 +442,33 @@ def scan() -> dict:
         p = ROOT / "rocky" / "metrics.csv"
         rl = revenue_line(list(csv.reader(p.open(encoding="utf-8")))) if p.exists() else {}
         facts["revenue"] = rl
+        try:                                    # channel-level truth (Studio 28 d, tools.channel_numbers) beats the 'last 7 longs' proxy
+            lux = (_read_json(ROOT / "rocky" / "channel_stats.json", {}).get("channels", {}) or {}).get("luxurylane", {})
+            if lux.get("revenue28") and lux.get("views28"):
+                rl["channel_rev_per_day"] = round(lux["revenue28"] / 28)
+                rl["channel_views_per_day"] = round(lux["views28"] / 28)
+                rl["channel_pct_of_target"] = round(100 * rl["channel_rev_per_day"] / TARGET_REV_DAY)
+        except Exception:  # noqa: BLE001
+            pass
         if rl and rl["pct_of_target"] < 100:
             issues.append(issue("performance", "medium" if rl["pct_of_target"] >= 50 else "high",
-                                f"Rs{rl['rev_per_day']}/day vs target Rs{rl['target']} ({rl['pct_of_target']}%); long views(7) {rl['long_views_7']} "
-                                f"({rl['long_views_change_pct']:+d}%), Shorts views(20) {rl['short_views_20']} ({rl['short_views_change_pct']:+d}%)",
+                                (f"CHANNEL (Studio 28 d): Rs{rl['channel_rev_per_day']}/day = {rl['channel_pct_of_target']}% of target, {rl['channel_views_per_day']} views/day. " if rl.get("channel_rev_per_day") else "")
+                                + f"Longs proxy Rs{rl['rev_per_day']}/day vs target Rs{rl['target']} ({rl['pct_of_target']}%); long views(7) {rl['long_views_7']} "
+                                f"({rl['long_views_change_pct']:+d}% vs 7 reads ago, {rl['long_views_vs_peak_pct']:+d}% vs peak {rl.get('long_peak_date','')}), "
+                                f"Shorts views(20) {rl['short_views_20']} ({rl['short_views_change_pct']:+d}%, {rl['short_views_vs_peak_pct']:+d}% vs peak {rl.get('short_peak_date','')})",
                                 "revenue follows world-project/first-ever topics (E7); human/poet topics earn Rs57-132",
                                 "bias next stories to world-hook topics; test titles", False, key="revenue-gap"))
+        if rl and (rl["short_views_change_pct"] <= -30 or rl["long_views_change_pct"] <= -30):
+            try:
+                chg = subprocess.run(["git", "log", "--since=14 days ago", "--format=%h %ad %s", "--date=short", "--", "config.yaml"],
+                                     cwd=ROOT, capture_output=True, text=True, timeout=30).stdout.strip().splitlines()[:8]
+            except Exception:
+                chg = []
+            issues.append(issue("performance-drop", "high",
+                                f"VIEWS FELL: Shorts(20) {rl['short_views_change_pct']:+d}%, long(7) {rl['long_views_change_pct']:+d}% vs 7 days ago",
+                                "suspect the settings changed just before the fall: " + " | ".join(chg),
+                                "DIAGNOSE NOW (per-type views, studio screenshot), undo the newest suspect change, log DECIDED/LEARN; "
+                                "a round may NOT say 'nothing to fix' while this issue is open", False, key="views-drop"))
     safe("money", money)
 
     # (4) experiments

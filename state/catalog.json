@@ -7548,10 +7548,12 @@
   "video_len": 120
  },
  "hamdan bin mohammed offers condolences to mohamed bin zayed and tahnoun bin mohammed on death of sheikha hessa bint mohammed": {
-  "last_short": "2026-11-23",
+  "last_short": "2026-12-24",
   "long": "2026-10-16",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 6,
+  "photo_short": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [
@@ -7565,6 +7567,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
+  "shorts_made": 1,
   "shot_ranges": [
    [
     54.65333333333333,
@@ -7575,6 +7578,7 @@
     111.8
    ]
   ],
+  "video_exhausted": true,
   "video_len": 237
  },
  "hamdan bin mohammed offers condolences to rulers of sharjah umm al quwain": {
@@ -12260,6 +12264,7 @@
   "shot_ranges": []
  },
  "hamdan bin mohammed visits gulfood 2018": {
+  "fails": 1,
   "last_short": "2026-11-28",
   "long": "2026-10-31",
   "montage_exhausted": true,

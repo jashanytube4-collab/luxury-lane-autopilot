@@ -2810,12 +2810,14 @@
   "long": "2026-10-05",
   "montage_exhausted": true,
   "montage_used": 2,
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-20",
   "remix_ranges": [],
   "remix_reset": "2026-12-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 64
  },
  "hamdan bin mohammed attends peace shield 2026 joint military exercise between uae and azerbaijan": {
@@ -9807,6 +9809,7 @@
   "last_short": "2026-10-15",
   "long": "2026-10-05",
   "montage_exhausted": true,
+  "photo_exhausted": true,
   "photo_short": true,
   "recut": true,
   "recycled": "2026-12-20",
@@ -9815,6 +9818,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 53
  },
  "hamdan bin mohammed tours gitex 2013": {
@@ -13010,13 +13014,27 @@
   "video_len": 86
  },
  "hamdan bin mohammed visits the national guard headquarters in abu dhabi": {
-  "last_short": "2026-10-16",
+  "last_short": "2026-12-25",
   "long": "2026-10-14",
+  "long_short": true,
   "photo_short": true,
   "recut": true,
   "recycled": "2026-12-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    14.62,
+    16.896666666666665
+   ],
+   [
+    17.28666666666667,
+    19.13
+   ],
+   [
+    19.520000000000003,
+    21.196666666666665
+   ]
+  ],
   "video_len": 57
  },
  "hamdan bin mohammed visits thukhor social club for senior citizens": {

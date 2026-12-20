@@ -45481,3 +45481,1171 @@ clips:
     crop: [0.06, 0.06, 1.0, 1.0]
     note: cleanest city story, 4.5 s, hand-planned window (work/s26/text.py), logos/captions cropped, by Rocky 2026-12-19
     credit: Dubai Media Office (official footage)
+  sx-as-100-103:
+    match: 'counts|answer|train|tell'
+    yt: 42Kwg3k_k6I
+    parts:
+    - [100.0, 103.0]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-as-116-121:
+    match: 'dependent|another|pattern|little'
+    yt: 42Kwg3k_k6I
+    parts:
+    - [116.0, 121.0]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: Blue Line metro story, 5.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-as-122p5-126:
+    match: 'subscribe|children|carriage|because'
+    yt: 42Kwg3k_k6I
+    parts:
+    - [122.5, 126.0]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: Blue Line metro story, 3.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-as-188-191:
+    match: 'platform|journey|camera|whole'
+    yt: 42Kwg3k_k6I
+    parts:
+    - [188.0, 191.0]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-as-87-89p5:
+    match: 'kilometres|passenger|something|fourteen'
+    yt: 42Kwg3k_k6I
+    parts:
+    - [87.0, 89.5]
+    crop: [0.08, 0.0, 0.92, 0.84]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-ck-103p5-106:
+    match: 'kilometres|passenger|something|fourteen'
+    yt: RvkSOZIXHWo
+    parts:
+    - [103.5, 106.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-ck-125-127p5:
+    match: 'kilometres|passenger|something|fourteen'
+    yt: RvkSOZIXHWo
+    parts:
+    - [125.0, 127.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-ck-137-140:
+    match: 'passenger|question|remember|through'
+    yt: RvkSOZIXHWo
+    parts:
+    - [137.0, 140.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-ck-180-182p5:
+    match: 'stepped|inside|crown'
+    yt: RvkSOZIXHWo
+    parts:
+    - [180.0, 182.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-ck-183-186:
+    match: 'passenger|station|journey|make'
+    yt: RvkSOZIXHWo
+    parts:
+    - [183.0, 186.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-ck-67p5-70:
+    match: 'stepped|inside|crown'
+    yt: RvkSOZIXHWo
+    parts:
+    - [67.5, 70.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-ck-77p5-80:
+    match: 'kilometres|passenger|something|fourteen'
+    yt: RvkSOZIXHWo
+    parts:
+    - [77.5, 80.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-cq-147-149p5:
+    match: 'stepped|walked|cranes|inside'
+    yt: ChQT_kthjCk
+    parts:
+    - [147.0, 149.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-cq-37-40:
+    match: 'festival|worksite|really|began'
+    yt: ChQT_kthjCk
+    parts:
+    - [37.0, 40.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-cq-60p5-63:
+    match: 'transport|authority|through|walked'
+    yt: ChQT_kthjCk
+    parts:
+    - [60.5, 63.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-cq-74-76p5:
+    match: 'transport|authority|through|walked'
+    yt: ChQT_kthjCk
+    parts:
+    - [74.0, 76.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-cq-81-84:
+    match: 'infrastructure|anticipates|gathering|investing'
+    yt: ChQT_kthjCk
+    parts:
+    - [81.0, 84.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-cq-92-94p5:
+    match: 'kilometres|passenger|something|fourteen'
+    yt: ChQT_kthjCk
+    parts:
+    - [92.0, 94.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-gx-117p5-120:
+    match: 'kilometres|passenger|something|fourteen'
+    yt: brc9FHBg7iM
+    parts:
+    - [117.5, 120.0]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  sx-gx-40p5-43p5:
+    match: 'passengers|carriage|crowded|measure'
+    yt: brc9FHBg7iM
+    parts:
+    - [40.5, 43.5]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  sx-gx-426-429p5:
+    match: 'passengers|official|worksite|finished'
+    yt: brc9FHBg7iM
+    parts:
+    - [426.0, 429.5]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: Blue Line metro story, 3.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  sx-gx-431-434p5:
+    match: 'passengers|official|worksite|finished'
+    yt: brc9FHBg7iM
+    parts:
+    - [431.0, 434.5]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: Blue Line metro story, 3.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  sx-gx-490p5-493p5:
+    match: 'festival|worksite|really|began'
+    yt: brc9FHBg7iM
+    parts:
+    - [490.5, 493.5]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  sx-gx-569-573:
+    match: 'concrete|dirhams|billion|twenty'
+    yt: brc9FHBg7iM
+    parts:
+    - [569.0, 573.0]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: Blue Line metro story, 4.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  sx-gx-79p5-83p5:
+    match: 'underground|kilometres|official|dirhams'
+    yt: brc9FHBg7iM
+    parts:
+    - [79.5, 83.5]
+    crop: [0.03, 0.03, 0.97, 0.97]
+    note: Blue Line metro story, 4.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: official footage (re-uploaded by Rasgulla Reddy)
+  sx-iq-118-121:
+    match: 'intelligence|artificial|inspecting|themselves'
+    yt: IQBfkYXfo7c
+    parts:
+    - [118.0, 121.0]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-iq-207-210:
+    match: 'passengers|experience|benchmark|emirates'
+    yt: IQBfkYXfo7c
+    parts:
+    - [207.0, 210.0]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-iq-230-233:
+    match: 'underground|decision|briefing|journey'
+    yt: IQBfkYXfo7c
+    parts:
+    - [230.0, 233.0]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-iq-262-265:
+    match: 'underground|decision|briefing|journey'
+    yt: IQBfkYXfo7c
+    parts:
+    - [262.0, 265.0]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-iq-283p5-286:
+    match: 'stepped|walked|cranes|inside'
+    yt: IQBfkYXfo7c
+    parts:
+    - [283.5, 286.0]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-iq-29-33:
+    match: 'underground|kilometres|official|dirhams'
+    yt: IQBfkYXfo7c
+    parts:
+    - [29.0, 33.0]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: Blue Line metro story, 4.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-iq-302-305:
+    match: 'chargers|wireless|lighting|adjusts'
+    yt: IQBfkYXfo7c
+    parts:
+    - [302.0, 305.0]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-iq-354-357p5:
+    match: 'subscribe|children|carriage|because'
+    yt: IQBfkYXfo7c
+    parts:
+    - [354.0, 357.5]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: Blue Line metro story, 3.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-iq-77-80p5:
+    match: 'development|signalling|laboratory|systems'
+    yt: IQBfkYXfo7c
+    parts:
+    - [77.0, 80.5]
+    crop: [0.07, 0.0, 0.93, 0.86]
+    note: Blue Line metro story, 3.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-lg-116p5-119p5:
+    match: 'kilometres|passenger|something|fourteen'
+    yt: LmgIJ3JE-9g
+    parts:
+    - [116.5, 119.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-lg-147-150:
+    match: 'platform|journey|camera|whole'
+    yt: LmgIJ3JE-9g
+    parts:
+    - [147.0, 150.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-lg-151-154:
+    match: 'kilometres|authority|important|extension'
+    yt: LmgIJ3JE-9g
+    parts:
+    - [151.0, 154.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-lg-165p5-170:
+    match: 'computer|happens|counts|camera'
+    yt: LmgIJ3JE-9g
+    parts:
+    - [165.5, 170.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 4.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-lg-172p5-175p5:
+    match: 'passenger|question|remember|through'
+    yt: LmgIJ3JE-9g
+    parts:
+    - [172.5, 175.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-lg-199p5-202p5:
+    match: 'intelligence|artificial|inspecting|themselves'
+    yt: LmgIJ3JE-9g
+    parts:
+    - [199.5, 202.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-lg-53-57:
+    match: 'concrete|dirhams|billion|twenty'
+    yt: LmgIJ3JE-9g
+    parts:
+    - [53.0, 57.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 4.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-ml-115-119:
+    match: 'reporters|authority|platform|screen'
+    yt: T1hcgw-82zg
+    parts:
+    - [115.0, 119.0]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: Blue Line metro story, 4.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-ml-128p5-132p5:
+    match: 'reporters|authority|platform|screen'
+    yt: T1hcgw-82zg
+    parts:
+    - [128.5, 132.5]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: Blue Line metro story, 4.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-ml-30-34p5:
+    match: 'obstacle|cameras|inside|track'
+    yt: T1hcgw-82zg
+    parts:
+    - [30.0, 34.5]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: Blue Line metro story, 4.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-ml-35-39p5:
+    match: 'computer|happens|counts|camera'
+    yt: T1hcgw-82zg
+    parts:
+    - [35.0, 39.5]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: Blue Line metro story, 4.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-ml-8p5-11p5:
+    match: 'passengers|carriage|crowded|measure'
+    yt: T1hcgw-82zg
+    parts:
+    - [8.5, 11.5]
+    crop: [0.05, 0.07, 0.95, 0.97]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-ov-101-104:
+    match: 'festival|worksite|really|began'
+    yt: cHn73lOxszc
+    parts:
+    - [101.0, 104.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-ov-108-111:
+    match: 'countries|contract|builders|chinese'
+    yt: cHn73lOxszc
+    parts:
+    - [108.0, 111.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-ov-126p5-129p5:
+    match: 'decides|machine|counts|longer'
+    yt: cHn73lOxszc
+    parts:
+    - [126.5, 129.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-ov-132p5-135p5:
+    match: 'kilometres|wugeisha|thousand|machine'
+    yt: cHn73lOxszc
+    parts:
+    - [132.5, 135.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-ov-139p5-143p5:
+    match: 'kilometres|crosses|across|bridge'
+    yt: cHn73lOxszc
+    parts:
+    - [139.5, 143.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 4.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-ov-144-146p5:
+    match: 'tunnelling|mohammed|launched|finished'
+    yt: cHn73lOxszc
+    parts:
+    - [144.0, 146.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-ov-150p5-154p5:
+    match: 'kilometres|crosses|across|bridge'
+    yt: cHn73lOxszc
+    parts:
+    - [150.5, 154.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 4.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-ov-156-159:
+    match: 'supervisors|engineers|fourteen|thousand'
+    yt: cHn73lOxszc
+    parts:
+    - [156.0, 159.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-ov-160-162p5:
+    match: 'concrete|another|factory|machine'
+    yt: cHn73lOxszc
+    parts:
+    - [160.0, 162.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-ov-164-167:
+    match: 'tunnelling|mohammed|launched|finished'
+    yt: cHn73lOxszc
+    parts:
+    - [164.0, 167.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-ov-170-173:
+    match: 'countries|contract|builders|chinese'
+    yt: cHn73lOxszc
+    parts:
+    - [170.0, 173.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-ov-174-178:
+    match: 'kilometres|crosses|across|bridge'
+    yt: cHn73lOxszc
+    parts:
+    - [174.0, 178.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 4.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-ov-179-182:
+    match: 'stepped|walked|cranes|inside'
+    yt: cHn73lOxszc
+    parts:
+    - [179.0, 182.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-ov-189p5-192p5:
+    match: 'infrastructure|anticipates|gathering|investing'
+    yt: cHn73lOxszc
+    parts:
+    - [189.5, 192.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-ov-194-197:
+    match: 'infrastructure|anticipates|gathering|investing'
+    yt: cHn73lOxszc
+    parts:
+    - [194.0, 197.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-ov-226-229:
+    match: 'infrastructure|anticipates|gathering|investing'
+    yt: cHn73lOxszc
+    parts:
+    - [226.0, 229.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-ov-35-38:
+    match: 'countries|contract|builders|chinese'
+    yt: cHn73lOxszc
+    parts:
+    - [35.0, 38.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-ov-55-58:
+    match: 'headline|simple|thirty|nearly'
+    yt: cHn73lOxszc
+    parts:
+    - [55.0, 58.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-ov-69-73:
+    match: 'infrastructure|anticipates|gathering|investing'
+    yt: cHn73lOxszc
+    parts:
+    - [69.0, 73.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 4.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-pj-110-112p5:
+    match: 'children|carriage|silver|women'
+    yt: pjEWwfrGCRQ
+    parts:
+    - [110.0, 112.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-pj-120-122p5:
+    match: 'handholds|children|women|cabin'
+    yt: pjEWwfrGCRQ
+    parts:
+    - [120.0, 122.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-pj-124p5-128p5:
+    match: 'three|class|gold|seat'
+    yt: pjEWwfrGCRQ
+    parts:
+    - [124.5, 128.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 4.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-pj-141-143p5:
+    match: 'handholds|children|women|cabin'
+    yt: pjEWwfrGCRQ
+    parts:
+    - [141.0, 143.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-pj-144-147:
+    match: 'announces|itself|cabin|seat'
+    yt: pjEWwfrGCRQ
+    parts:
+    - [144.0, 147.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-pj-155-158:
+    match: 'passenger|question|remember|through'
+    yt: pjEWwfrGCRQ
+    parts:
+    - [155.0, 158.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-pj-159p5-162:
+    match: 'panoramic|windows|bigger|silver'
+    yt: pjEWwfrGCRQ
+    parts:
+    - [159.5, 162.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-pj-16-18p5:
+    match: 'handholds|children|women|cabin'
+    yt: pjEWwfrGCRQ
+    parts:
+    - [16.0, 18.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-pj-169-172:
+    match: 'passengers|capacity|seventy|hundred'
+    yt: pjEWwfrGCRQ
+    parts:
+    - [169.0, 172.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-pj-185-188:
+    match: 'passengers|experience|benchmark|emirates'
+    yt: pjEWwfrGCRQ
+    parts:
+    - [185.0, 188.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-pj-191-193p5:
+    match: 'children|carriage|silver|women'
+    yt: pjEWwfrGCRQ
+    parts:
+    - [191.0, 193.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-pj-29-32:
+    match: 'passengers|reporters|transport|authority'
+    yt: pjEWwfrGCRQ
+    parts:
+    - [29.0, 32.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-pj-56p5-59p5:
+    match: 'announces|itself|cabin|seat'
+    yt: pjEWwfrGCRQ
+    parts:
+    - [56.5, 59.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-pj-60-63:
+    match: 'passengers|capacity|seventy|hundred'
+    yt: pjEWwfrGCRQ
+    parts:
+    - [60.0, 63.0]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-pj-74p5-77p5:
+    match: 'question|emirates|airline|started'
+    yt: pjEWwfrGCRQ
+    parts:
+    - [74.5, 77.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-pj-88p5-91p5:
+    match: 'passengers|reporters|transport|authority'
+    yt: pjEWwfrGCRQ
+    parts:
+    - [88.5, 91.5]
+    crop: [0.11, 0.0, 0.89, 0.78]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-qs-16p5-19:
+    match: 'transport|authority|through|walked'
+    yt: QsSJ5n_fi7Y
+    parts:
+    - [16.5, 19.0]
+    crop: [0.03, 0.1, 0.97, 0.805]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-qs-19p5-22p5:
+    match: 'headline|simple|thirty|nearly'
+    yt: QsSJ5n_fi7Y
+    parts:
+    - [19.5, 22.5]
+    crop: [0.03, 0.1, 0.97, 0.805]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-rc-0-3p5:
+    match: 'platform|stop'
+    yt: VFn9dy1Kwq8
+    parts:
+    - [0.0, 3.5]
+    crop: [0.1, 0.0, 0.89, 1.0]
+    note: Blue Line metro story, 3.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Roads and Transport Authority (official film)
+  sx-rc-105-109p5:
+    match: 'dependent|another|pattern|little'
+    yt: VFn9dy1Kwq8
+    parts:
+    - [105.0, 109.5]
+    crop: [0.1, 0.0, 0.89, 1.0]
+    note: Blue Line metro story, 4.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Roads and Transport Authority (official film)
+  sx-rc-110-114:
+    match: 'stations|station|harbour|tallest'
+    yt: VFn9dy1Kwq8
+    parts:
+    - [110.0, 114.0]
+    crop: [0.1, 0.0, 0.89, 1.0]
+    note: Blue Line metro story, 4.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Roads and Transport Authority (official film)
+  sx-rc-117-119p5:
+    match: 'passenger|platform|standing|arrives'
+    yt: VFn9dy1Kwq8
+    parts:
+    - [117.0, 119.5]
+    crop: [0.1, 0.0, 0.89, 1.0]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Roads and Transport Authority (official film)
+  sx-rc-12-16:
+    match: 'stations|station|harbour|tallest'
+    yt: VFn9dy1Kwq8
+    parts:
+    - [12.0, 16.0]
+    crop: [0.1, 0.0, 0.89, 1.0]
+    note: Blue Line metro story, 4.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Roads and Transport Authority (official film)
+  sx-rc-125-128p5:
+    match: 'interchanges|fourteen|branches|because'
+    yt: VFn9dy1Kwq8
+    parts:
+    - [125.0, 128.5]
+    crop: [0.1, 0.0, 0.89, 1.0]
+    note: Blue Line metro story, 3.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Roads and Transport Authority (official film)
+  sx-rc-130-133p5:
+    match: 'international|interchange|underground|passengers'
+    yt: VFn9dy1Kwq8
+    parts:
+    - [130.0, 133.5]
+    crop: [0.1, 0.0, 0.89, 1.0]
+    note: Blue Line metro story, 3.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Roads and Transport Authority (official film)
+  sx-rc-134-136p5:
+    match: 'thousands|escalator|platform|picture'
+    yt: VFn9dy1Kwq8
+    parts:
+    - [134.0, 136.5]
+    crop: [0.1, 0.0, 0.89, 1.0]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Roads and Transport Authority (official film)
+  sx-rc-147-150p5:
+    match: 'development|signalling|laboratory|systems'
+    yt: VFn9dy1Kwq8
+    parts:
+    - [147.0, 150.5]
+    crop: [0.1, 0.0, 0.89, 1.0]
+    note: Blue Line metro story, 3.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Roads and Transport Authority (official film)
+  sx-rc-19-22p5:
+    match: 'development|signalling|laboratory|systems'
+    yt: VFn9dy1Kwq8
+    parts:
+    - [19.0, 22.5]
+    crop: [0.1, 0.0, 0.89, 1.0]
+    note: Blue Line metro story, 3.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Roads and Transport Authority (official film)
+  sx-rc-24p5-27p5:
+    match: 'international|harbour|silicon|mirdif'
+    yt: VFn9dy1Kwq8
+    parts:
+    - [24.5, 27.5]
+    crop: [0.1, 0.0, 0.89, 1.0]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Roads and Transport Authority (official film)
+  sx-rc-37-40:
+    match: 'international|harbour|silicon|mirdif'
+    yt: VFn9dy1Kwq8
+    parts:
+    - [37.0, 40.0]
+    crop: [0.1, 0.0, 0.89, 1.0]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Roads and Transport Authority (official film)
+  sx-rc-4-7p5:
+    match: 'international|interchange|underground|passengers'
+    yt: VFn9dy1Kwq8
+    parts:
+    - [4.0, 7.5]
+    crop: [0.1, 0.0, 0.89, 1.0]
+    note: Blue Line metro story, 3.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Roads and Transport Authority (official film)
+  sx-rc-46-49p5:
+    match: 'international|interchange|underground|passengers'
+    yt: VFn9dy1Kwq8
+    parts:
+    - [46.0, 49.5]
+    crop: [0.1, 0.0, 0.89, 1.0]
+    note: Blue Line metro story, 3.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Roads and Transport Authority (official film)
+  sx-rc-52-55p5:
+    match: 'underground|kilometres|fourteen|stations'
+    yt: VFn9dy1Kwq8
+    parts:
+    - [52.0, 55.5]
+    crop: [0.1, 0.0, 0.89, 1.0]
+    note: Blue Line metro story, 3.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Roads and Transport Authority (official film)
+  sx-rc-63p5-67:
+    match: 'interchanges|fourteen|branches|because'
+    yt: VFn9dy1Kwq8
+    parts:
+    - [63.5, 67.0]
+    crop: [0.1, 0.0, 0.89, 1.0]
+    note: Blue Line metro story, 3.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Roads and Transport Authority (official film)
+  sx-rc-67p5-71:
+    match: 'interchanges|fourteen|branches|because'
+    yt: VFn9dy1Kwq8
+    parts:
+    - [67.5, 71.0]
+    crop: [0.1, 0.0, 0.89, 1.0]
+    note: Blue Line metro story, 3.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Roads and Transport Authority (official film)
+  sx-rc-72-75p5:
+    match: 'underground|kilometres|fourteen|stations'
+    yt: VFn9dy1Kwq8
+    parts:
+    - [72.0, 75.5]
+    crop: [0.1, 0.0, 0.89, 1.0]
+    note: Blue Line metro story, 3.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Roads and Transport Authority (official film)
+  sx-rc-80-82p5:
+    match: 'thousands|escalator|platform|picture'
+    yt: VFn9dy1Kwq8
+    parts:
+    - [80.0, 82.5]
+    crop: [0.1, 0.0, 0.89, 1.0]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Roads and Transport Authority (official film)
+  sx-rc-83p5-86:
+    match: 'thousands|escalator|platform|picture'
+    yt: VFn9dy1Kwq8
+    parts:
+    - [83.5, 86.0]
+    crop: [0.1, 0.0, 0.89, 1.0]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Roads and Transport Authority (official film)
+  sx-rc-99p5-103:
+    match: 'underground|kilometres|fourteen|stations'
+    yt: VFn9dy1Kwq8
+    parts:
+    - [99.5, 103.0]
+    crop: [0.1, 0.0, 0.89, 1.0]
+    note: Blue Line metro story, 3.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Roads and Transport Authority (official film)
+  sx-ro-11-13p5:
+    match: 'kilometres|passenger|something|fourteen'
+    yt: OxgnPqqDOAY
+    parts:
+    - [11.0, 13.5]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-ro-24p5-27p5:
+    match: 'passenger|station|journey|make'
+    yt: OxgnPqqDOAY
+    parts:
+    - [24.5, 27.5]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-ro-36-39:
+    match: 'passenger|station|journey|make'
+    yt: OxgnPqqDOAY
+    parts:
+    - [36.0, 39.0]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-ro-48p5-52:
+    match: 'subscribe|children|carriage|because'
+    yt: OxgnPqqDOAY
+    parts:
+    - [48.5, 52.0]
+    crop: [0.08, 0.0, 0.87, 0.79]
+    note: Blue Line metro story, 3.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-rt-100p5-103p5:
+    match: 'kilometres|authority|important|extension'
+    yt: nT_-quaimMA
+    parts:
+    - [100.5, 103.5]
+    crop: [0.07, 0.07, 1.0, 1.0]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-rt-108-111:
+    match: 'authority|disliked|between|legroom'
+    yt: nT_-quaimMA
+    parts:
+    - [108.0, 111.0]
+    crop: [0.07, 0.07, 1.0, 1.0]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-rt-127-131:
+    match: 'passengers|because|changed|layout'
+    yt: nT_-quaimMA
+    parts:
+    - [127.0, 131.0]
+    crop: [0.07, 0.07, 1.0, 1.0]
+    note: Blue Line metro story, 4.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-rt-133-138:
+    match: 'building|official|project|feeling'
+    yt: nT_-quaimMA
+    parts:
+    - [133.0, 138.0]
+    crop: [0.07, 0.07, 1.0, 1.0]
+    note: Blue Line metro story, 5.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-rt-13p5-16p5:
+    match: 'carriages|improved|spacious|reported'
+    yt: nT_-quaimMA
+    parts:
+    - [13.5, 16.5]
+    crop: [0.07, 0.07, 1.0, 1.0]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-rt-143p5-146p5:
+    match: 'authority|disliked|between|legroom'
+    yt: nT_-quaimMA
+    parts:
+    - [143.5, 146.5]
+    crop: [0.07, 0.07, 1.0, 1.0]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-rt-163p5-166:
+    match: 'panoramic|windows|bigger|silver'
+    yt: nT_-quaimMA
+    parts:
+    - [163.5, 166.0]
+    crop: [0.07, 0.07, 1.0, 1.0]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-rt-29p5-32p5:
+    match: 'kilometres|authority|important|extension'
+    yt: nT_-quaimMA
+    parts:
+    - [29.5, 32.5]
+    crop: [0.07, 0.07, 1.0, 1.0]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-rt-33-36:
+    match: 'carriages|improved|spacious|reported'
+    yt: nT_-quaimMA
+    parts:
+    - [33.0, 36.0]
+    crop: [0.07, 0.07, 1.0, 1.0]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-rt-38-42:
+    match: 'ceiling|airline|lights|dotted'
+    yt: nT_-quaimMA
+    parts:
+    - [38.0, 42.0]
+    crop: [0.07, 0.07, 1.0, 1.0]
+    note: Blue Line metro story, 4.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-rt-47p5-51p5:
+    match: 'starts|next|line|stop'
+    yt: nT_-quaimMA
+    parts:
+    - [47.5, 51.5]
+    crop: [0.07, 0.07, 1.0, 1.0]
+    note: Blue Line metro story, 4.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-rt-53-57:
+    match: 'passengers|because|changed|layout'
+    yt: nT_-quaimMA
+    parts:
+    - [53.0, 57.0]
+    crop: [0.07, 0.07, 1.0, 1.0]
+    note: Blue Line metro story, 4.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-rt-60p5-63p5:
+    match: 'carriages|improved|spacious|reported'
+    yt: nT_-quaimMA
+    parts:
+    - [60.5, 63.5]
+    crop: [0.07, 0.07, 1.0, 1.0]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-rt-66p5-71p5:
+    match: 'building|official|project|feeling'
+    yt: nT_-quaimMA
+    parts:
+    - [66.5, 71.5]
+    crop: [0.07, 0.07, 1.0, 1.0]
+    note: Blue Line metro story, 5.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-rt-78-81:
+    match: 'underground|decision|briefing|journey'
+    yt: nT_-quaimMA
+    parts:
+    - [78.0, 81.0]
+    crop: [0.07, 0.07, 1.0, 1.0]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-rt-83-87:
+    match: 'asked|seat|stop|four'
+    yt: nT_-quaimMA
+    parts:
+    - [83.0, 87.0]
+    crop: [0.07, 0.07, 1.0, 1.0]
+    note: Blue Line metro story, 4.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-rt-88p5-92:
+    match: 'government|complaints|project|expects'
+    yt: nT_-quaimMA
+    parts:
+    - [88.5, 92.0]
+    crop: [0.07, 0.07, 1.0, 1.0]
+    note: Blue Line metro story, 3.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-tn-25p5-29:
+    match: 'waterfront|passenger|towers|across'
+    yt: ynfYae_lNZY
+    parts:
+    - [25.5, 29.0]
+    crop: [0.0, 0.05, 1.0, 0.8]
+    note: Blue Line metro story, 3.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-tn-30p5-34:
+    match: 'waterfront|passenger|towers|across'
+    yt: ynfYae_lNZY
+    parts:
+    - [30.5, 34.0]
+    crop: [0.0, 0.05, 1.0, 0.8]
+    note: Blue Line metro story, 3.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-tn-40-43:
+    match: 'kilometres|wugeisha|thousand|machine'
+    yt: ynfYae_lNZY
+    parts:
+    - [40.0, 43.0]
+    crop: [0.0, 0.05, 1.0, 0.8]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-tn-52-55p5:
+    match: 'under|city|stop|five'
+    yt: ynfYae_lNZY
+    parts:
+    - [52.0, 55.5]
+    crop: [0.0, 0.05, 1.0, 0.8]
+    note: Blue Line metro story, 3.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-tn-56-58p5:
+    match: 'tunnelling|mohammed|launched|finished'
+    yt: ynfYae_lNZY
+    parts:
+    - [56.0, 58.5]
+    crop: [0.0, 0.05, 1.0, 0.8]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-tn-5p5-8:
+    match: 'tunnelling|mohammed|launched|finished'
+    yt: ynfYae_lNZY
+    parts:
+    - [5.5, 8.0]
+    crop: [0.0, 0.05, 1.0, 0.8]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-tn-64-66p5:
+    match: 'concrete|another|factory|machine'
+    yt: ynfYae_lNZY
+    parts:
+    - [64.0, 66.5]
+    crop: [0.0, 0.05, 1.0, 0.8]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-tn-68-70p5:
+    match: 'climbs|meets|light|water'
+    yt: ynfYae_lNZY
+    parts:
+    - [68.0, 70.5]
+    crop: [0.0, 0.05, 1.0, 0.8]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-wd-16-19p5:
+    match: 'reporters|transport|authority|details'
+    yt: WDtg5HgG6VU
+    parts:
+    - [16.0, 19.5]
+    crop: [0.1, 0.0, 0.9, 0.8]
+    note: Blue Line metro story, 3.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office / Roads and Transport Authority (official video of the new trains)
+  sx-wd-20-22p5:
+    match: 'carriages|inside|cabin|three'
+    yt: WDtg5HgG6VU
+    parts:
+    - [20.0, 22.5]
+    crop: [0.1, 0.0, 0.9, 0.8]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office / Roads and Transport Authority (official video of the new trains)
+  sx-wd-23p5-26p5:
+    match: 'stop|door'
+    yt: WDtg5HgG6VU
+    parts:
+    - [23.5, 26.5]
+    crop: [0.1, 0.0, 0.9, 0.8]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office / Roads and Transport Authority (official video of the new trains)
+  sx-wd-36-39p5:
+    match: 'reporters|transport|authority|details'
+    yt: WDtg5HgG6VU
+    parts:
+    - [36.0, 39.5]
+    crop: [0.1, 0.0, 0.9, 0.8]
+    note: Blue Line metro story, 3.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office / Roads and Transport Authority (official video of the new trains)
+  sx-wd-40p5-43:
+    match: 'children|carriage|silver|women'
+    yt: WDtg5HgG6VU
+    parts:
+    - [40.5, 43.0]
+    crop: [0.1, 0.0, 0.9, 0.8]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office / Roads and Transport Authority (official video of the new trains)
+  sx-wd-47-49p5:
+    match: 'carriages|inside|cabin|three'
+    yt: WDtg5HgG6VU
+    parts:
+    - [47.0, 49.5]
+    crop: [0.1, 0.0, 0.9, 0.8]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office / Roads and Transport Authority (official video of the new trains)
+  sx-wd-51p5-54:
+    match: 'carriages|inside|cabin|three'
+    yt: WDtg5HgG6VU
+    parts:
+    - [51.5, 54.0]
+    crop: [0.1, 0.0, 0.9, 0.8]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office / Roads and Transport Authority (official video of the new trains)
+  sx-wd-8-13p5:
+    match: 'passenger|board|ready'
+    yt: WDtg5HgG6VU
+    parts:
+    - [8.0, 13.5]
+    crop: [0.1, 0.0, 0.9, 0.8]
+    note: Blue Line metro story, 5.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office / Roads and Transport Authority (official video of the new trains)
+  sx-wk-104p5-108p5:
+    match: 'priced|guess|those|seats'
+    yt: wKTTfSD8mls
+    parts:
+    - [104.5, 108.5]
+    crop: [0.0, 0.14, 1.0, 0.854]
+    note: Blue Line metro story, 4.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai immigration authority visit (official footage via Rasgulla Reddy on YouTube)
+  sx-wk-112p5-115:
+    match: 'kilometres|passenger|something|fourteen'
+    yt: wKTTfSD8mls
+    parts:
+    - [112.5, 115.0]
+    crop: [0.0, 0.14, 1.0, 0.854]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai immigration authority visit (official footage via Rasgulla Reddy on YouTube)
+  sx-wk-142p5-146:
+    match: 'subscribe|children|carriage|because'
+    yt: wKTTfSD8mls
+    parts:
+    - [142.5, 146.0]
+    crop: [0.0, 0.14, 1.0, 0.854]
+    note: Blue Line metro story, 3.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai immigration authority visit (official footage via Rasgulla Reddy on YouTube)
+  sx-wk-62p5-65p5:
+    match: 'passengers|carriage|crowded|measure'
+    yt: wKTTfSD8mls
+    parts:
+    - [62.5, 65.5]
+    crop: [0.0, 0.14, 1.0, 0.854]
+    note: Blue Line metro story, 3.0 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai immigration authority visit (official footage via Rasgulla Reddy on YouTube)
+  sx-xm-52-54p5:
+    match: 'kilometres|passenger|something|fourteen'
+    yt: XMBDAfhkDBg
+    parts:
+    - [52.0, 54.5]
+    crop: [0.0, 0.14, 1.0, 0.854]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai airport visit (official footage via Rasgulla Reddy on YouTube)

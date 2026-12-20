@@ -1,0 +1,443 @@
+# Story 27 'the ride' (blue_line) (builder round 4, 2026-12-20) - Built by work/s27/build.py - edit there, not here.
+# TOPIC: Fazza's visit to the Dubai Metro Blue Line (new train design, 30 % built) + the RTA cabin briefing. STRUCTURE (rule 66): ONE JOURNEY IN REAL
+#   ORDER: platform, door and three cabins, Gold seat (airline benchmark), the seat passengers asked for, under the city, the Creek bridge, the
+#   train that watches (cameras count you), next stops. PROOF (rule 59) - work/s27/TOPIC.md.
+# TITLE A: 'Fazza Walked Inside Dubai's Next Metro Train. Its Gold Class Was Modelled on an Airline'
+#   B (A/B): 'Dubai's Dh20.5 Billion Metro Line Has a Gold Class Cabin. Fazza Saw It First'
+# THUMBNAIL: Hamdan close-up, 'GOLD CLASS?' + red tag 'Dh20.5 BILLION'. EXPERIMENT E-s27 (rocky/experiments.md).
+id: blue_line
+title: Fazza Walked Inside Dubai's Next Metro Train. Its Gold Class Was Modelled on an Airline
+thumbnail:
+  text: GOLD CLASS?
+  tag: Dh20.5 BILLION
+  scene: clip:sx-ro-11-13p5@1.0
+mood: epic
+commons: false
+footage: .
+ready: true
+stock_min: 0.15
+stock_min_reason: 'owner rule 9 + round-4 plan: Hamdan appears only in his own real official films (Dubai Media Office, Akhbar Al Emarat, WAM, RTA events); the Blue Line project itself is shown in the official
+  RTA/DMO films (tunnelling launch, route film, cabin film, worksite); everything that is not Hamdan or an official project film - trains, platforms, commuters, tunnels, airline cabin, Creek, skyline -
+  is Storyblocks stock, so stock is the largest share of the non-Hamdan picture.'
+description: 'Sheikh Hamdan (Fazza), Crown Prince of Dubai, walked inside the new Dubai Metro Blue Line train and reviewed the Dh20.5 billion project, nearly a third built. We ride it in order, stop by
+  stop: the 74-metre-tall station, the door and the three cabins (Gold, Silver, pink for women and children), the Gold Class seat modelled on Emirates, the seats passengers asked for, the 15.5 km tunnel
+  dug by Al Wugeisha, the first metro bridge over Dubai Creek, and the cameras that count passengers. Facts from Gulf News, The National, Gulf Today, WAM and the Dubai Media Office. Built from official
+  videos of the Dubai Media Office, Akhbar Al Emarat and the Roads and Transport Authority.'
+tags:
+- Sheikh Hamdan
+- Fazza
+- Crown Prince of Dubai
+- Prince Hamdan
+- Dubai Metro Blue Line
+- Dubai Metro
+- Gold Class
+- new metro trains
+- RTA
+- Dubai Creek Harbour station
+- Dubai transport
+- tallest metro station
+- Dubai
+sections:
+- beats:
+  - say: 'Twenty and a half billion dirhams. Thirty kilometres. Fourteen stations. And inside Dubai''s next metro train, Gold Class has a ceiling copied from an airline. Which airline? Stay with me, because
+      this train does something no passenger has ever had to think about: it counts you.'
+    show:
+    - clip:sx-cq-92-94p5
+    - clip:sx-lg-116p5-119p5
+    - clip:sx-ck-125-127p5
+    - clip:sx-wk-112p5-115
+    - clip:sx-as-87-89p5
+    - clip:sx-gx-117p5-120
+    - clip:sx-ro-11-13p5
+    - clip:sx-xm-52-54p5
+    - clip:sx-ck-103p5-106
+    - clip:sx-ck-77p5-80
+    sfx: impact
+  - say: The man who stepped inside is Fazza, the Crown Prince of Dubai.
+    show:
+    - clip:sx-ck-67p5-70
+    - clip:sx-ck-180-182p5
+    sfx: whoosh
+  - say: This is the journey a passenger will make on the new Blue Line. Station by station. Seat by seat.
+    show:
+    - clip:sx-ro-24p5-27p5
+    - clip:sx-ro-36-39
+    - clip:sx-ck-183-186
+- beats:
+  - say: It began on a worksite at Dubai Festival City. Fazza had come to see how far the Blue Line had really got.
+    show:
+    - clip:sx-gx-490p5-493p5
+    - clip:sx-cq-37-40
+    - clip:sx-ov-101-104
+    sfx: whoosh
+    fx: flash
+  - say: Mattar Al Tayer, the head of the Roads and Transport Authority, walked him through the plans.
+    show:
+    - clip:sx-cq-60p5-63
+    - clip:sx-qs-16p5-19
+    - clip:sx-cq-74-76p5
+  - say: The headline number was simple. The line is nearly thirty per cent built.
+    show:
+    - clip:sx-qs-19p5-22p5
+    - clip:sx-ov-55-58
+    sfx: impact
+  - say: Fourteen thousand workers, engineers and supervisors have put in thirty-three million hours of work.
+    show:
+    - sb-354790131
+    - clip:sx-ov-156-159
+    - sb-349328360
+  - say: Behind the line is a team of builders from two countries. The Turkish firms Mapa and Limak, and the Chinese train maker CRRC, won the contract. It is worth twenty and a half billion dirhams, about
+      five and a half billion dollars.
+    show:
+    - clip:sx-ov-35-38
+    - sb-352648238
+    - clip:sx-ov-108-111
+    - sb-11105465
+    - clip:sx-ov-170-173
+    - sb-8758599
+  - say: Then Fazza stepped away from the maps and the cranes, and walked inside the new train.
+    show:
+    - clip:sx-iq-283p5-286
+    - clip:sx-cq-147-149p5
+    - clip:sx-ov-179-182
+    sfx: whoosh
+    fx: flash
+  - say: He also posted about it. Work, he wrote, is gathering pace. And Dubai, he said, will keep investing in world-class infrastructure, and a mobility network that anticipates future needs.
+    show:
+    - clip:sx-cq-81-84
+    - clip:sx-ov-69-73
+    - clip:sx-ov-194-197
+    - clip:sx-ov-189p5-192p5
+    - clip:sx-ov-226-229
+  - say: Two weeks later, the Roads and Transport Authority let reporters inside the cabins. That is where the details in this film come from.
+    show:
+    - clip:sx-wd-16-19p5
+    - sb-358865000
+    - clip:sx-wd-36-39p5
+    sfx: impact
+  - say: So let us board, the way a passenger will. Ready?
+    show:
+    - clip:sx-wd-8-13p5
+    sfx: whoosh
+    fx: flash
+- beats:
+  - say: Stop one. The platform.
+    show:
+    - clip:sx-rc-0-3p5
+    sfx: impact
+    fx: flash
+  - say: The Blue Line is thirty kilometres long, with fourteen stations. A little more than half of it runs underground, fifteen and a half kilometres. The rest rides on bridges above the streets.
+    show:
+    - clip:sx-rc-52-55p5
+    - sb-354776285
+    - clip:sx-rc-72-75p5
+    - clip:sx-rc-99p5-103
+  - say: It will serve Mirdif, Silicon Oasis, Creek Harbour and International City.
+    show:
+    - clip:sx-rc-24p5-27p5
+    - clip:sx-rc-37-40
+  - say: Two of its stations are records waiting to happen. At Dubai Creek Harbour, one will stand seventy-four metres tall. The tallest metro station in the world.
+    show:
+    - clip:sx-rc-12-16
+    - sb-354791442
+    - clip:sx-rc-110-114
+    sfx: whoosh
+  - say: Another will be a city under the ground. International City One covers forty-four thousand square metres, the largest underground interchange in the network, built for about three hundred and fifty
+      thousand passengers a day.
+    show:
+    - clip:sx-rc-46-49p5
+    - sb-7753188
+    - clip:sx-rc-130-133p5
+    - sb-358313064
+    - clip:sx-rc-4-7p5
+    sfx: impact
+    fx: flash
+  - say: Three of the fourteen are interchanges, where the Blue Line meets the Red Line, the Green Line, and itself, because it splits into two branches.
+    show:
+    - clip:sx-rc-125-128p5
+    - clip:sx-rc-63p5-67
+    - clip:sx-rc-67p5-71
+  - say: Picture it. You come up the escalator, tap in, and walk to the end of a long platform. Around you, thousands of people are doing the same thing.
+    show:
+    - clip:sx-rc-134-136p5
+    - sb-358230895
+    - clip:sx-rc-80-82p5
+    - clip:sx-rc-83p5-86
+    sfx: impact
+  - say: And you, the passenger, are already standing at the edge of the platform. The train arrives.
+    show:
+    - sb-352023013
+    - clip:sx-rc-117-119p5
+    - sb-351991872
+    sfx: whoosh
+    fx: flash
+- beats:
+  - say: Stop two. The door.
+    show:
+    - clip:sx-wd-23p5-26p5
+    sfx: impact
+    fx: flash
+  - say: Each Blue Line train will have five carriages. And inside them, three kinds of cabin.
+    show:
+    - clip:sx-wd-47-49p5
+    - clip:sx-wd-20-22p5
+    - clip:sx-wd-51p5-54
+  - say: Gold Class. Silver Class. And a carriage for women and children.
+    show:
+    - clip:sx-wd-40p5-43
+    - clip:sx-pj-110-112p5
+    - clip:sx-pj-191-193p5
+    sfx: whoosh
+  - say: One train can carry up to twelve hundred and forty-six passengers on a single journey. Its normal design capacity is six hundred and seventy-five.
+    show:
+    - clip:sx-pj-169-172
+    - sb-352447072
+    - clip:sx-pj-60-63
+    - sb-348614966
+  - say: The women and children cabin will be muted pink. The doors, the seats, even the handholds.
+    show:
+    - clip:sx-pj-141-143p5
+    - clip:sx-pj-16-18p5
+    - clip:sx-pj-120-122p5
+    sfx: impact
+  - say: Why pink? Because, the Roads and Transport Authority told reporters, passengers in its surveys kept saying the same thing. They had not realised they were in the women's cabin.
+    show:
+    - sb-7440794
+    - clip:sx-pj-88p5-91p5
+    - sb-7254956
+    - clip:sx-pj-29-32
+  - say: So now the cabin announces itself, from the seat to the door.
+    show:
+    - clip:sx-pj-144-147
+    - clip:sx-pj-56p5-59p5
+    sfx: impact
+    fx: flash
+  - say: Fazza walked through all of this before any passenger did. Remember the airline question? We are getting close.
+    show:
+    - clip:sx-lg-172p5-175p5
+    - clip:sx-ck-137-140
+    - clip:sx-pj-155-158
+    sfx: whoosh
+- beats:
+  - say: Stop three. The Gold Class seat.
+    show:
+    - clip:sx-pj-124p5-128p5
+    sfx: impact
+    fx: flash
+  - say: Now the answer to the question we started with. The airline is Emirates.
+    show:
+    - sb-10773636
+    - clip:sx-pj-74p5-77p5
+    sfx: impact
+  - say: 'The rail design team said it used Emirates as the benchmark for Gold Class. Their words: these passengers are paying a premium, so we want them to have that experience.'
+    show:
+    - sb-352760897
+    - clip:sx-pj-185-188
+    - sb-352760900
+    - clip:sx-iq-207-210
+  - say: So the ceiling is dotted with tiny lights, like a night sky. A nod to the first class cabins of the airline.
+    show:
+    - clip:sx-rt-38-42
+    - sb-354017691
+    sfx: whoosh
+  - say: There are wireless chargers for your phone. And lighting that adjusts itself to the world outside the window.
+    show:
+    - clip:sx-iq-302-305
+    - sb-347700656
+  - say: Gold and Silver Class both get bigger windows, so you can watch the city go by. Gold gets panoramic ones.
+    show:
+    - clip:sx-rt-163p5-166
+    - sb-359160544
+    - clip:sx-pj-159p5-162
+    fx: flash
+  - say: Here is what that means. Dubai is not just building a metro. It is trying to copy a feeling. The calm of a first class seat, on a train that is part of an official twenty and a half billion dirham
+      project.
+    show:
+    - clip:sx-rt-66p5-71p5
+    - sb-354571885
+    - clip:sx-rt-133-138
+    sfx: impact
+- beats:
+  - say: Stop four. The seat you asked for.
+    show:
+    - clip:sx-rt-83-87
+    sfx: impact
+    fx: flash
+  - say: And here is the part nobody expects from a government project. The design is built from complaints.
+    show:
+    - clip:sx-rt-88p5-92
+    - sb-348545901
+  - say: The authority asked Metro users what they disliked. They talked about legroom. About the space between seats. About how the old trains felt.
+    show:
+    - clip:sx-rt-108-111
+    - sb-358115864
+    - clip:sx-rt-143p5-146p5
+    - sb-353603144
+  - say: Gulf Today walked through the new carriages on a media tour. It reported more spacious cabins, improved seating, larger windows, and bigger digital screens that show where you are and where you
+      are going.
+    show:
+    - clip:sx-rt-33-36
+    - sb-353272971
+    - clip:sx-rt-13p5-16p5
+    - sb-352269603
+    - clip:sx-rt-60p5-63p5
+    sfx: impact
+  - say: So the new trains have more room inside, and a layout that was changed because of what passengers said.
+    show:
+    - clip:sx-rt-127-131
+    - clip:sx-rt-53-57
+    sfx: whoosh
+    fx: flash
+  - say: The briefing moved on to the cabin, one decision at a time. And then the journey goes underground.
+    show:
+    - clip:sx-rt-78-81
+    - clip:sx-iq-230-233
+    - clip:sx-iq-262-265
+    sfx: whoosh
+- beats:
+  - say: Stop five. Under the city.
+    show:
+    - clip:sx-tn-52-55p5
+    sfx: impact
+    fx: flash
+  - say: Fifteen and a half kilometres of this line is a tunnel. And it was dug by a machine called Al Wugeisha, which weighs more than two thousand tonnes.
+    show:
+    - clip:sx-ov-132p5-135p5
+    - sb-359428320
+    - clip:sx-tn-40-43
+    - sb-359204856
+  - say: Sheikh Mohammed bin Rashid, the ruler of Dubai, launched the tunnelling himself. And the first phase was finished in just two months.
+    show:
+    - clip:sx-tn-5p5-8
+    - clip:sx-ov-144-146p5
+    - clip:sx-tn-56-58p5
+    - clip:sx-ov-164-167
+    sfx: whoosh
+  - say: Around the machine, a whole factory makes the concrete rings that line the tunnel, one ring after another.
+    show:
+    - clip:sx-tn-64-66p5
+    - sb-354169354
+    - clip:sx-ov-160-162p5
+  - say: Then the line climbs back into the light. And it meets the water.
+    show:
+    - sb-353431636
+    - clip:sx-tn-68-70p5
+    sfx: whoosh
+  - say: A bridge one point three kilometres long will carry the Blue Line across Dubai Creek. It will be the first time a Dubai Metro train crosses the Creek.
+    show:
+    - clip:sx-ov-139p5-143p5
+    - clip:sx-ov-174-178
+    - clip:sx-ov-150p5-154p5
+    sfx: impact
+    fx: flash
+  - say: From a Gold Class window, a passenger will look down on the abras and the old waterfront, and across to the towers. Would you ride it just for the view?
+    show:
+    - clip:sx-tn-30p5-34
+    - sb-354571099
+    - clip:sx-tn-25p5-29
+- beats:
+  - say: Stop six. The camera.
+    show:
+    - sb-347357015
+    sfx: impact
+    fx: flash
+  - say: Look up inside this train and you will find cameras. Some of them face the track, and are built to spot an obstacle ahead.
+    show:
+    - clip:sx-ml-30-34p5
+    - sb-808350
+  - say: Others face you. They count the passengers, and measure how crowded each carriage is, in real time.
+    show:
+    - clip:sx-ml-8p5-11p5
+    - clip:sx-wk-62p5-65p5
+    - clip:sx-gx-40p5-43p5
+    sfx: whoosh
+  - say: And here is what the authority told reporters that data could do. It could be sent to a screen on the platform. If the train is too full, the screen would tell you to wait for the next one.
+    show:
+    - clip:sx-ml-115-119
+    - sb-2086507
+    - clip:sx-ml-128p5-132p5
+    sfx: impact
+  - say: So that is the answer. The train that counts you is also the train that can tell you to wait.
+    show:
+    - clip:sx-as-100-103
+    - sb-354671726
+    sfx: impact
+  - say: Fazza also looked at how the rails themselves will be checked. Artificial intelligence and robots, inspecting the track.
+    show:
+    - clip:sx-lg-199p5-202p5
+    - clip:sx-iq-118-121
+    - sb-358148010
+    fx: flash
+  - say: And he heard about a laboratory, built with the signalling company CASCO. The first train systems development laboratory in the Middle East.
+    show:
+    - clip:sx-rc-147-150p5
+    - clip:sx-iq-77-80p5
+    - clip:sx-rc-19-22p5
+    sfx: whoosh
+  - say: None of this is magic. A camera sees a crowd, a computer counts it, and a screen tells you what to do. The trick is that all of it happens before you even reach the door.
+    show:
+    - sb-349008794
+    - clip:sx-ml-35-39p5
+    - clip:sx-lg-165p5-170
+  - say: A train is no longer only steel and seats. It is a machine that sees, counts and decides.
+    show:
+    - sb-351913079
+    - clip:sx-ov-126p5-129p5
+    - sb-2672937
+    sfx: impact
+- beats:
+  - say: Next stop. What this line starts.
+    show:
+    - clip:sx-rt-47p5-51p5
+    sfx: impact
+    fx: flash
+  - say: Less than two weeks before this visit, Fazza approved something smaller, and just as important. A two billion dirham extension of the metro, the authority's own figure. Three kilometres long, with
+      two new stations, to reach the west terminal of the new airport.
+    show:
+    - clip:sx-lg-151-154
+    - sb-7066877
+    - clip:sx-rt-29p5-32p5
+    - sb-354327942
+    - clip:sx-rt-100p5-103p5
+    - sb-353775123
+  - say: And a third line is already planned. The Gold Line. An official figure of thirty-four billion dirhams, forty-two kilometres, all underground.
+    show:
+    - clip:sx-gx-79p5-83p5
+    - sb-347090828
+    - clip:sx-iq-29-33
+    sfx: whoosh
+  - say: See the pattern? A line, then a train, then another line. Each one makes the city a little less dependent on the car.
+    show:
+    - clip:sx-rc-105-109p5
+    - clip:sx-as-116-121
+    fx: flash
+- beats:
+  - say: So here is the whole journey. From the platform, to the camera.
+    show:
+    - clip:sx-lg-147-150
+    - sb-349105255
+    - clip:sx-as-188-191
+    sfx: impact
+  - say: Twenty and a half billion dirhams is not only for concrete. It is for how a ride feels.
+    show:
+    - clip:sx-gx-569-573
+    - clip:sx-lg-53-57
+  - say: One honest note. The line is not finished. What you have seen in this film is a model, official images and a worksite, not a running train. The first passengers are still some way off.
+    show:
+    - sb-351989090
+    - clip:sx-gx-426-429p5
+    - sb-347754202
+    - clip:sx-gx-431-434p5
+  - say: What we do not know yet is how those Gold seats will be priced. And we will not guess.
+    show:
+    - sb-355431287
+    - clip:sx-wk-104p5-108p5
+    sfx: impact
+    fx: flash
+  - say: So tell me. Gold, Silver, or the pink carriage for women and children? Write it below. And subscribe, because the next stop on this journey is only a few weeks away.
+    show:
+    - clip:sx-as-122p5-126
+    - clip:sx-wk-142p5-146
+    - clip:sx-iq-354-357p5
+    - clip:sx-ro-48p5-52
+    sfx: whoosh

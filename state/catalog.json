@@ -1079,7 +1079,9 @@
  "hamdan bin mohammed affirms that public wellbeing remains top priority for every investment in dubai s future": {
   "long": "2026-10-30",
   "long_short": true,
+  "photo_exhausted": true,
   "recycled": "2026-12-20",
+  "video_exhausted": true,
   "video_len": 44
  },
  "hamdan bin mohammed and india s minister of commerce and industry witness signing of 8 mous": {
@@ -1553,13 +1555,23 @@
  },
  "hamdan bin mohammed approves new targets for dubai ai campus to attract more than 1 000 companies and create over 5 000 jobs": {
   "fails": 1,
-  "last_short": "2026-11-26",
+  "last_short": "2026-12-25",
   "long": "2026-10-30",
+  "long_short": true,
   "photo_short": true,
   "recut": true,
   "recycled": "2026-12-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    6.086666666666666,
+    8.33
+   ],
+   [
+    12.053333333333333,
+    13.963333333333333
+   ]
+  ],
   "video_len": 38
  },
  "hamdan bin mohammed approves new urban planning model for residential areas in dubai": {
@@ -13935,7 +13947,9 @@
  },
  "ig:dubaimediaoffice:17908831533331802": {
   "long": "2026-10-31",
+  "no_hamdan": true,
   "recycled": "2026-12-20",
+  "video_exhausted": true,
   "video_len": 44
  },
  "ig:dubaimediaoffice:17931614553279471": {
@@ -13955,7 +13969,9 @@
  },
  "ig:dubaimediaoffice:17967481827078120": {
   "long": "2026-10-31",
+  "photo_exhausted": true,
   "recycled": "2026-12-20",
+  "video_exhausted": true,
   "video_len": 38
  },
  "ig:dubaimediaoffice:17984230449065624": {

@@ -14032,6 +14032,7 @@
  "ig:dubaimediaoffice:18044201435817499": {
   "long": "2026-10-31",
   "recycled": "2026-12-20",
+  "video_exhausted": true,
   "video_len": 68
  },
  "ig:dubaimediaoffice:18058407671794623": {
@@ -14093,6 +14094,7 @@
  "ig:dubaimediaoffice:18114266015142739": {
   "long": "2026-10-31",
   "recycled": "2026-12-20",
+  "video_exhausted": true,
   "video_len": 90
  },
  "ig:dubaimediaoffice:18114870820766535": {
@@ -14223,8 +14225,28 @@
   "video_len": 328
  },
  "ig:dubaimediaoffice:18134849212629565": {
+  "last_short": "2026-12-25",
   "long": "2026-10-26",
   "recycled": "2026-12-20",
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    9.386666666666667,
+    12.613333333333333
+   ],
+   [
+    20.753333333333334,
+    22.613333333333333
+   ],
+   [
+    36.15333333333333,
+    42.34666666666667
+   ],
+   [
+    47.62,
+    50.21333333333334
+   ]
+  ],
   "video_len": 60
  },
  "ig:dubaimediaoffice:18201065956345278": {
@@ -14251,6 +14273,7 @@
  "ig:dubaimediaoffice:18357178693223628": {
   "long": "2026-10-30",
   "recycled": "2026-12-20",
+  "video_exhausted": true,
   "video_len": 77
  },
  "ig:dubaimediaoffice:18434264368149905": {
@@ -16535,6 +16558,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 209
  },
  "official film 7jcVd90JBfk official footage of sheikh hamdan": {
@@ -16798,6 +16822,7 @@
     44.78
    ]
   ],
+  "video_exhausted": true,
   "video_len": 139
  },
  "official film ErDSTdQP8_0 official footage of sheikh hamdan": {
@@ -17830,6 +17855,7 @@
  },
  "official film kBWsaf6o0j8 dubai crown prince visits injured indian pilot smit machchha": {
   "recycled": "2026-12-20",
+  "video_exhausted": true,
   "video_len": 23
  },
  "official film kOn0pLpweOA | 193": {
@@ -17893,6 +17919,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 353
  },
  "official film lfv5BeKJ8J4 official footage of sheikh hamdan": {

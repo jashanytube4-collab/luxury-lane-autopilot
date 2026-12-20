@@ -48,9 +48,9 @@ short:
   min_narration_seconds: 8          # a narrated Short talks at least this long (owner rule); a shorter script is lengthened, never dropped
   fps: 30
   toon_enabled: true                 # 2026-12-13 E9: animated cartoon Shorts (lane/toon.py), no footage needed
-  toon_share: 0.08                   # 2026-12-15 E9 read: toons ~200 views vs ~1K footage Shorts -> 5/day (owner rule 63 minimum). share of Short slots tried as animated first (falls back to footage Shorts)
-  toon_max_per_day: 3                # 2026-12-15 E9 loser: owner range 5-7, kept at the minimum until toons earn more
-  toon_min_per_day: 0                # guaranteed animated Shorts per day (rule: 20-23 normal + 5-7 animated)
+  toon_share: 0.18                   # 2026-12-20 RESTORED owner rule 63 (5-7 animated/day): was cut to 0.08/3/0 on 12-17, Dec 22 then had 0 toons. 2026-12-15 E9 read: toons ~200 views vs ~1K footage Shorts -> 5/day (owner rule 63 minimum). share of Short slots tried as animated first (falls back to footage Shorts)
+  toon_max_per_day: 7                # 2026-12-15 E9 loser: owner range 5-7, kept at the minimum until toons earn more
+  toon_min_per_day: 5                # guaranteed animated Shorts per day (rule: 20-23 normal + 5-7 animated)
   cooldown_days: 1                  # 2026-12-13 owner: old clips OK, fast cuts, new angle each time (was 3)
   moment_min_piece: 1.6              # moment Shorts: quick cuts of him from 2.5 s (older Shorts used the long moments)
   moment_max_pieces: 8               # at most 5 cuts per Short (always at least 12 s, only him)

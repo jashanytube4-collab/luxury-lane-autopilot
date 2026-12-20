@@ -12742,7 +12742,7 @@
  },
  "hamdan bin mohammed visits public prosecution": {
   "fails": 1,
-  "last_short": "2026-11-28",
+  "last_short": "2026-12-24",
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 21,
@@ -12792,8 +12792,29 @@
    ]
   ],
   "remix_reset": "2026-11-24",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    65.251,
+    66.977
+   ],
+   [
+    74.667,
+    77.329
+   ],
+   [
+    93.689,
+    96.629
+   ],
+   [
+    195.131,
+    203.198
+   ],
+   [
+    275.655,
+    278.333
+   ]
+  ],
   "video_len": 335
  },
  "hamdan bin mohammed visits reserve forces command in abu dhabi": {

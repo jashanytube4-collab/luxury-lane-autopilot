@@ -1197,8 +1197,10 @@
  },
  "hamdan bin mohammed and maktoum bin mohammed review the roadmap for implementing d33 and its first ten transformational projects": {},
  "hamdan bin mohammed and maktoum bin mohammed visit emirates group headquarters": {
+  "fails": 1,
   "last_short": "2026-11-22",
   "long": "2026-10-27",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 10,
   "recut": true,
@@ -2937,14 +2939,17 @@
  "hamdan bin mohammed attends the graduation ceremony of a new cohort of dubai police academy cadets": {
   "last_short": "2026-11-21",
   "long": "2026-10-30",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 2,
+  "no_hamdan": true,
   "recut": true,
   "recycled": "2026-12-20",
   "remix_ranges": [],
   "remix_reset": "2026-12-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 113
  },
  "hamdan bin mohammed attends the graduation ceremony of rashid bin saeed al maktoum naval college": {
@@ -13276,7 +13281,7 @@
   "video_len": 263
  },
  "hamdan bin mohammed watches the historic launch of zayed ambition 2": {
-  "last_short": "2026-11-27",
+  "last_short": "2026-12-25",
   "montage_exhausted": true,
   "montage_used": 11,
   "recut": true,
@@ -13301,8 +13306,25 @@
    ]
   ],
   "remix_reset": "2026-11-24",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    29.58666666666667,
+    32.63
+   ],
+   [
+    39.086666666666666,
+    42.19666666666667
+   ],
+   [
+    70.58666666666666,
+    72.19666666666666
+   ],
+   [
+    75.15333333333334,
+    78.26333333333334
+   ]
+  ],
   "video_len": 93
  },
  "hamdan bin mohammed welcomes guests participating in the dubai world cup": {
@@ -18387,6 +18409,7 @@
   "last_short": "2026-12-06",
   "montage_exhausted": true,
   "montage_used": 6,
+  "no_hamdan": true,
   "recycled": "2026-12-20",
   "remix_exhausted": true,
   "remix_ranges": [
@@ -18410,6 +18433,7 @@
     4.446666666666666
    ]
   ],
+  "video_exhausted": true,
   "video_len": 84
  },
  "official film wWHRkFaH7UI hamdan bin mohammed visits uae ministry of defence, reviews": {

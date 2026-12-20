@@ -4139,16 +4139,38 @@
   "long": "2026-10-21"
  },
  "hamdan bin mohammed honours arab contributors to entrepreneurial development": {
-  "last_short": "2026-11-22",
+  "last_short": "2026-12-24",
   "long": "2026-10-31",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 27,
   "recut": true,
   "recycled": "2026-12-13",
   "remix_ranges": [],
   "remix_reset": "2026-12-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    9.78,
+    12.75
+   ],
+   [
+    16.14,
+    18.509999999999998
+   ],
+   [
+    21.660000000000004,
+    23.509999999999998
+   ],
+   [
+    224.02,
+    225.74999999999997
+   ],
+   [
+    329.1,
+    331.87
+   ]
+  ],
   "video_len": 343
  },
  "hamdan bin mohammed honours challenge 71 program winners": {

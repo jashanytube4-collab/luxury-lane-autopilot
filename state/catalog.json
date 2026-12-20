@@ -7380,7 +7380,7 @@
   "long": "2026-10-20"
  },
  "hamdan bin mohammed offers condolences to family of martyr al mesmari": {
-  "last_short": "2026-11-25",
+  "last_short": "2026-12-24",
   "long": "2026-10-27",
   "montage_exhausted": true,
   "montage_used": 15,
@@ -7414,8 +7414,21 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    35.94,
+    45.399
+   ],
+   [
+    53.458,
+    55.232
+   ],
+   [
+    80.179,
+    83.092
+   ]
+  ],
   "video_len": 118
  },
  "hamdan bin mohammed offers condolences to family of martyr khalid al shehi": {

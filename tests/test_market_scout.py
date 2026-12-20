@@ -15,3 +15,9 @@ def test_outliers():
     o = m.outliers(rows)
     assert o and o[0]["id"] == "x" and o[0]["ratio"] == 20.0
     assert m.outliers(rows[:3]) == []
+
+
+def test_reused_penalty_and_bonus():
+    base = {"demand": 4, "supply": 2, "copy_difficulty": 2, "est_revenue_month_usd": 1000}
+    assert m.priority(dict(base, reused_content=True)) < m.priority(base) - 5
+    assert m.priority(dict(base, no_competitor_timing=True, sustainable=True)) > m.priority(base)

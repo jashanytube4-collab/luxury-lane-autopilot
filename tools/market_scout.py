@@ -49,8 +49,15 @@ def difficulty(c: dict) -> int:
 
 
 def priority(c: dict) -> float:
+    """Extra owner-lesson flags (bool/0-1 in the case): no_competitor_timing (upload when trend/episode drops, nothing
+    related to suggest), long_form_rpm (compilation/long = higher RPM), sustainable (operator can keep it up, no burnout),
+    original (own script+visuals). reused_content=True is a hard penalty (rule 66: reuse/re-upload = copyright + demonetisation)."""
     rev = float(c.get("est_revenue_month_usd") or 0)
-    return round(gap_score(c) * 1.0 + min(rev, 5000) / 1000 - difficulty(c) * 0.7, 2)
+    bonus = sum(0.8 for k in ("no_competitor_timing", "long_form_rpm", "sustainable", "volume_fit") if c.get(k))
+    p = gap_score(c) + min(rev, 5000) / 1000 - difficulty(c) * 0.7 + bonus
+    if c.get("reused_content"):
+        p -= 6
+    return round(p, 2)
 
 
 def outliers(rows: list[dict], min_ratio: float = 3.0, top: int = 5) -> list[dict]:

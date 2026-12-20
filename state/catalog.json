@@ -291,13 +291,15 @@
   "video_len": 232
  },
  "dubai crown prince holds minute s silence to honour martyrs on commemoration day": {
-  "last_short": "2026-11-23",
+  "last_short": "2026-12-24",
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 21,
+  "photo_short": true,
   "recycled": "2026-12-13",
   "remix_ranges": [],
   "remix_reset": "2026-12-20",
+  "shorts_made": 1,
   "shot_ranges": [
    [
     62.879999999999995,
@@ -328,6 +330,7 @@
     59.760000000000005
    ]
   ],
+  "video_exhausted": true,
   "video_len": 171
  },
  "dubai crown prince honours winners of hamdan bin mohammed award for innovation in projects management": {
@@ -445,8 +448,10 @@
  "dubai crown prince offers condolences to alkaabi family": {
   "last_short": "2026-11-21",
   "long": "2026-10-17",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 9,
+  "photo_exhausted": true,
   "recycled": "2026-12-13",
   "remix_ranges": [],
   "remix_reset": "2026-12-20",
@@ -464,6 +469,7 @@
     55.480000000000004
    ]
   ],
+  "video_exhausted": true,
   "video_len": 61
  },
  "dubai crown prince queen rania visit discovery exhibition": {
@@ -788,6 +794,7 @@
   "long": "2026-10-30",
   "montage_exhausted": true,
   "montage_used": 12,
+  "photo_exhausted": true,
   "recycled": "2026-12-13",
   "remix_ranges": [],
   "remix_reset": "2026-12-20",
@@ -809,6 +816,7 @@
     57.68
    ]
   ],
+  "video_exhausted": true,
   "video_len": 73
  },
  "dubai islamic economy development centre launches islamic economy week": {
@@ -4769,6 +4777,7 @@
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 21,
+  "photo_exhausted": true,
   "recycled": "2026-12-13",
   "remix_ranges": [],
   "remix_reset": "2026-12-20",
@@ -4802,6 +4811,7 @@
     82.72
    ]
   ],
+  "video_exhausted": true,
   "video_len": 159
  },
  "hamdan bin mohammed launches dubai founders hq to consolidate and strengthen dubai s startup and sme ecosystem": {
@@ -9030,6 +9040,7 @@
   "last_short": "2026-11-24",
   "montage_exhausted": true,
   "montage_used": 11,
+  "photo_exhausted": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [
@@ -9065,6 +9076,7 @@
     69.56
    ]
   ],
+  "video_exhausted": true,
   "video_len": 70
  },
  "hamdan bin mohammed receives winners of hackathon competition": {
@@ -11111,6 +11123,7 @@
   "video_len": 196
  },
  "hamdan bin mohammed visits department of economic development": {
+  "fails": 1,
   "last_short": "2026-12-06",
   "montage_exhausted": true,
   "montage_used": 33,
@@ -13399,11 +13412,14 @@
   "video_len": 100
  },
  "hamdan bin mohammed volunteers in dubai marine clean up dive": {
+  "long_short": true,
   "montage_exhausted": true,
+  "photo_exhausted": true,
   "recycled": "2026-12-13",
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-11-24",
+  "video_exhausted": true,
   "video_len": 263
  },
  "hamdan bin mohammed watches the historic launch of zayed ambition 2": {
@@ -15204,7 +15220,10 @@
   "video_len": 7
  },
  "ig:faz3:17884669897180794": {
+  "long_short": true,
+  "no_hamdan": true,
   "recycled": "2026-12-13",
+  "video_exhausted": true,
   "video_len": 60
  },
  "ig:faz3:17885169049148662": {

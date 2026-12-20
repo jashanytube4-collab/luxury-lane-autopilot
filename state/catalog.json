@@ -12272,8 +12272,9 @@
   "shot_ranges": []
  },
  "hamdan bin mohammed visits gulfood 2018": {
+  "exp": "E8-question",
   "fails": 1,
-  "last_short": "2026-11-28",
+  "last_short": "2026-12-24",
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 10,
@@ -12303,8 +12304,25 @@
    ]
   ],
   "remix_reset": "2026-11-24",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    7.62,
+    10.15
+   ],
+   [
+    12.979999999999999,
+    15.11
+   ],
+   [
+    15.499999999999998,
+    17.95
+   ],
+   [
+    22.340000000000003,
+    24.83
+   ]
+  ],
   "video_len": 213
  },
  "hamdan bin mohammed visits hazrat imam mosque in uzbekistan": {

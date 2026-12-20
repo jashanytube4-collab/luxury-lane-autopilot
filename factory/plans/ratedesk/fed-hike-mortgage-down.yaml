@@ -1,0 +1,4792 @@
+# DIRECTOR PLAN v3 (shots, all 31 beats; pilot beats 0-5) - ratedesk / fed-hike-mortgage-down (2026-12-17, built by work/factory_fable/ratedesk/make_rd1.py; beat-level v1 kept in fed-hike-mortgage-down.beats_v1.yaml)
+channel: ratedesk
+slug: fed-hike-mortgage-down
+engine: maps
+title: The Fed Raised Rates. Mortgage Rates Went Down. Here's Why
+standard: 'Educative channel: 100% ANIMATED in the owner-approved house look (Frontline Atlas hormuz v4 / Barrel Brief oil-below-zero-v2: navy
+  gradient + noise, Montserrat/Anton) with Rate Desk TEAL (18,165,148) highlight + Fed gold; zero stock, zero word cards, no text that repeats
+  the narration (labels only for unspoken info: dates, sources, units); a new animated idea every 2.5-5 s; flat people for the human moments.
+  Rule 67: lip-synced presenter window BOTTOM-RIGHT the whole video - keep the bottom-right 30% x 34% free of key content.'
+script: factory/scripts/ratedesk/fed-hike-mortgage-down.json word for word (31 beats, facts list inside, re-checked 2026-12-17).
+voice: TTS cached in factory/out/ratedesk/fed-hike-mortgage-down/tts (en-US-ChristopherNeural -2%, speech_fix = no changes); timing work/factory_fable/ratedesk/timing.json
+  (315.6 s); whisper base.en check = only number formatting differs.
+format: 'Rule 67: lip-synced Rate Desk presenter (older grey-haired man with glasses = work/presenter_v2/ds/ratedesk_face.png) in the BOTTOM-RIGHT
+  corner window for the whole video, MuseTalk local pipeline (job_rd_full.json pattern, window_only). Main frame = 100% animated explainer in
+  the Barrel Brief / Hormuz v4 house look (navy gradient + noise, Montserrat/Anton) with Rate Desk TEAL (18,165,148) as the highlight and gold
+  for the Fed. Zero stock, zero word cards, no text that echoes the narration (labels only for unspoken info: dates, sources, units). Keep the
+  bottom-right 30% x 34% free of key content (presenter window).'
+experiment: 'RATEDESK-PRESENTER-01: first Rate Desk long in the rule-67 presenter-corner format; baseline = channel median views/AVD of the old
+  charts-engine longs; read 48 h / 7 d (rocky/experiments.md, logged at publish).'
+pilot:
+  beats: 0-5 (plan_apply --beats 6, 59.8 s, 19 shots)
+  needs:
+  - rate_rail
+  - rate_split
+  - rate_board
+  - fed_dial
+  - home_letter
+  - mystery
+  - mystery_path
+  - fed_ext
+  - fed_table
+  - fed_vote
+  - rate_quarter
+  - rate_steps
+  - home_tv
+  - trio_rd
+  - map icon house
+  must_pass: plan_variety --timing timing.json --beats 6 = 0 faults as planned and --without the unbuilt kinds; every P0 kind built (fallbacks
+    are crash safety only); director LOOKs 1 fps before the owner sees it; presenter window overlaid (work/factory_fable/barrelbrief/presenter
+    pattern) before the owner preview
+engine_needs:
+  _style: 'new module tools/factory/maps_rd.py (maps_bb / maps_bb2 pattern, registered in maps_ff.KINDS, plan_variety, plan_apply FF_CAM_KINDS):
+    navy gradient + noise, Rate Desk TEAL (18,165,148) highlight, Fed GOLD, RED for cost/up, Montserrat/Anton, flat modern figures (maps_bb.person,
+    suits/casual instead of hard hats); every element eases in, the frame never still, SFX events per reveal, lit from frame 1 (no empty dark
+    seconds), keep the bottom-right 30% x 34% free (presenter window); no word that repeats the narration (units, dates, sources only); unknown
+    modes raise.'
+  rate_rail (P0): '{mode up|range, name, from [lo,hi], to [lo,hi], at, jump_at|band_at, scale [0,8], color}: tall vertical rail with % ticks (big
+    numerals every 1%), the rate is a glowing block spanning lo-hi. up = the block jumps from `from` to `to` at jump_at with an arrow punching
+    up through the top, flash + 1 small shake. range = the whole 0-8 scale, the band glides up into place, both edges glow with their numbers.
+    Name chip small at the top.'
+  rate_split (P0): '{left {name, from, to, color gold, dir up, at}, right {name, from, to, color teal, dir down, at, icon house}, chips [{text,
+    side}]}: split screen with a glowing divider; two rails side by side. left: gold block already moving up at `at` with an up arrow. right:
+    a flat house sits on top of a teal block; at right.at the block drops one notch, a teal down arrow, readout digits flip from->to. date chips
+    at the top of each side.'
+  rate_board (P0): '{rows [[date, value]], hi, at, flip_at, ghost_up_at, src}: split-flap departure board (dark panel, teal light). rows flap
+    in one by one from at; ghost_up_at = a faint red up arrow flickers beside the board and a red X crosses it; at flip_at row `hi` flaps through
+    digits and lands, glows teal with a down tick vs the row above. src chip bottom-left.'
+  fed_dial (P0): '{at, turn_at, from, to}: the Fed''s marble facade (columns, flag, eagle) as a soft silhouette behind; in front a giant gold
+    control dial with % ticks round it; a flat gold hand turns it one click at turn_at, the tick lights.'
+  home_letter (P0): '{mode puzzled|relief, people 2, rate_from, rate_to, at, q_at|drop_at}: flat young couple (one woman, one man, casual clothes,
+    different skin tones from maps_bb.SKIN) at a kitchen table at night, warm pendant lamp, a window with city lights. A mortgage letter on the
+    table (big rate digits only, no body text). puzzled: the digits tick rate_from -> rate_to, they turn to each other, a teal ''?'' pulses above
+    them. relief: the digits drop with a teal down tick, both lean back and smile.'
+  home_tv (P0): '{people 3, at, screen rates_up, glow red}: family of three on a sofa seen from behind/three-quarter in a dim living room; the
+    TV shows a news desk graphic: big red up-arrow, price tags (card, car, cart) floating up; red glow flickers on the room and faces; a lower-third
+    bar scrolls icons only (no words).'
+  mystery (P0): '{at, reveal_at null|s, walkers, pulse_every}: a glowing sealed card on a stand in a dark street; behind frosted glass a blurred
+    number pulses teal every pulse_every s; flat people walk past left/right looking at phones, never at the card. reveal_at (later, beat 29):
+    the frost wipes off and the number sharpens.'
+  mystery_path (P0): '{stations [bank, bond, scale, ruler], at, dot_dur, end card}: dotted path across a dark floor through dim line-art stations
+    to the sealed card; a teal dot travels it in dot_dur, each station lights + pings as it passes.'
+  fed_ext (P0): '{at, walkers, time dawn}: dawn, the white marble Fed building (Eccles style: flat columns, steps, flag on a pole moving), small
+    dark-suited figures climb the steps; trees sway; window lights.'
+  fed_table (P0): '{seats 12, at, seat_every, lamp}: top-down long oval table under warm light; 12 flat figures take their seats one by one, a
+    folder lands in front of each; slow camera rotate.'
+  fed_vote (P0): '{n 12, yes 12, at, tick_every, tally}: front view, the 12 behind the table; a gold tick lights over each head in turn (roll
+    call), a segment tally (maps_bb.seg7) counts the yes side up, the other side stays at 0; gavel tap.'
+  rate_quarter (P0): '{from, to, at, lift_at}: a magnifier slides over the rail; one whole point drawn as a gold bar cut into four slices, one
+    slice lifts out and clicks on top of the Fed block; the 4.00 / 4.25 ticks glow.'
+  rate_steps (P0): '{steps [[label, lo, hi]], at, climb_at, count}: isometric staircase of navy blocks (labels on the risers = dates), a gold
+    cube climbs from step to step (thud each), count = small chip with the number of climbs.'
+  map icon house (P0): 'maps._icon_tile kind house: flat house (roof, door, one lit window) in the icon colour, same size rules as barrel (1b
+    pops 8 of them city by city).'
+  trio_rd (P0): 'maps_bb.Trio extension: items credit_card / car_key / house, `marks` per item (up = red flash + red up tick, down = teal down
+    tick, None = waits), `palette: ratedesk` = teal glass instead of Barrel Brief orange.'
+audio:
+  music: profile music (The Complex / At Launch) at -16 LUFS mix, energy lift at beat 3 (what actually happened)
+  sfx: one event per cut + engine reveal events (flap, ticks, gavel, coin, paper)
+targets:
+  avg_max: 3.3
+  min_types: 12
+  max_share: 0.15
+  max_map_run: 2
+  clip_share:
+  - 0.0
+  - 0.0
+  no_echo: true
+beat_plan:
+  0:
+    say: Fed raised / mortgage went down
+    visual: 'HOOK. Globe fly-in to Washington DC (gold pin, 12-10 date chip) -> split screen: left gold arrow punches UP through a rate rail (FED
+      4.00-4.25), right teal arrow drops DOWN on a house roof (30Y 7.23 -> 7.15)'
+    kinds:
+    - globe
+    - split
+    sfx: whoosh
+    impact: null
+  1:
+    say: not up, down, 7.15 lowest in a month
+    visual: 'rate_board: weekly Freddie Mac rows Dec 3 7.21 / Dec 10 7.23 / Dec 17 7.15 flip in like a departure board, 7.15 row glows teal +
+      down tick; src chip FREDDIE MAC PMMS'
+    kinds:
+    - rate_board
+    sfx: flap ticks
+  2:
+    say: open loop - one number
+    visual: dark desk, a sealed envelope/screen with a blurred number "?.??%" pulsing, camera push; teal question ring
+    kinds:
+    - mystery_number
+    sfx: low riser
+  3:
+    say: 12 officials
+    one table: null
+    12-0: null
+    visual: 'fed_room: top-down oval table, 12 flat figures, each raises a gold card one by one -> 12-0 counter; Eccles-building silhouette behind
+      (no real faces)'
+    kinds:
+    - fed_room
+    - counter
+    sfx: card taps
+    gavel: null
+  4:
+    say: quarter point, 4 to 4.25, second hike, first in September
+    visual: 'rate_steps: staircase 3.50-3.75 -> SEP 3.75-4.00 -> DEC 4.00-4.25 gold block climbs step by step; calendar chip SEP 16 / DEC 9'
+    kinds:
+    - rate_steps
+    - calendar
+    sfx: step thuds
+  5:
+    say: news says everything more expensive
+    visual: 'trio plinths: credit card, car key, house; card + car glow red ''up'', house stays teal with a down tick (unspoken, matches line)'
+    kinds:
+    - trio
+    sfx: pop x3
+  6:
+    say: banks lend overnight
+    visual: 'handoff variant: two bank buildings at night, coin stack slides across, moon arcs over, sun rises, coins slide back = ONE NIGHT;
+      clock spins 24 h'
+    kinds:
+    - handoff
+    - daynight
+    sfx: coin slide
+    tick: null
+  7:
+    say: card rates
+    car loans: null
+    savings move: null
+    visual: three gauges side by side needles move within a calendar of days (Dec 10..14 strip); savings needle teal up
+    kinds:
+    - gauge
+    - timeline
+    sfx: needle clicks
+  8:
+    say: mortgage = 30-year money
+    visual: 'timeline_scroll: 1 night block vs a 30-year ribbon unrolling across the frame, years ticking to 2056; camera pulls back to show the
+      scale'
+    kinds:
+    - scroll
+    sfx: long whoosh
+  9:
+    say: bank bundles loan
+    sold as bond: null
+    visual: 'bond_bundle: one house card + many small house cards fly into a crate -> crate stamps into a bond certificate -> slides to investor
+      figures'
+    kinds:
+    - bond_bundle
+    sfx: stamp
+    whoosh: null
+  10:
+    say: investors choose your mortgage or 10-year Treasury
+    visual: 'split: left mortgage bond (house icon, teal), right US Treasury note (eagle seal, gold) on a balance scale; investor figure in the
+      middle looks left/right'
+    kinds:
+    - split
+    - scale
+    sfx: tilt creak
+  11:
+    say: mortgage must beat 10-year; nobody at Fed sets it
+    visual: 'ladder chart: 10Y bar ~4.9 rises, mortgage bar must stand above it (teal) with an up-arrow gap; Fed building icon greyed with an
+      X over the 10Y control knob'
+    kinds:
+    - chart
+    - xs
+    sfx: rise
+    buzz: null
+  12:
+    say: investors set it every second
+    visual: 'crash desk variant ticker: 10Y yield live line wiggling on 3 night screens, digits flicker 4.97 4.93 4.95; inflation + rates icons
+      float above'
+    kinds:
+    - crash
+    - ticker
+    sfx: keyboard
+    ticks: null
+  13:
+    say: hike no surprise
+    baked in: null
+    visual: 'odds dial: market odds needle swings to ~95 % HIKE days before; a bond price bar already moved, calendar flips DEC 1 -> DEC 9 with
+      the change already done'
+    kinds:
+    - gauge
+    - calendar
+    sfx: dial whirr
+  14:
+    say: nothing left to react; 10Y eased
+    mortgages followed: null
+    visual: 'two-line chart Dec 8-17: 10Y 5.00 -> 4.84 (gold) and 30Y mortgage 7.23 -> 7.15 (teal) step down together; vote marker on Dec 9 flat
+      line (src TREASURY / FREDDIE MAC)'
+    kinds:
+    - chart
+    sfx: soft drop
+  15:
+    say: 'gap: 10Y just under 5, mortgage 7.15'
+    visual: 'ruler kind: two horizontal bars on a rate rail, a measuring ruler snaps between them and draws the gap'
+    kinds:
+    - ruler
+    sfx: ruler snap
+  16:
+    say: gap = lender cushion
+    visual: 'cushion: the gap fills into a soft teal pillow block sitting between the 10Y slab and the mortgage slab, camera rotates 3D-ish'
+    kinds:
+    - stack_3d
+    sfx: squish
+  17:
+    say: risk - refinance early
+    visual: flat family figure at a kitchen table; rate dial drops, they sign a new loan -> the old loan's coin stream to the investor cuts off
+      (red X), investor shrugs
+    kinds:
+    - handoff
+    - xs
+    sfx: paper
+    cut: null
+  18:
+    say: work - income checks
+    servicing: null
+    bad loans: null
+    visual: 'funnel: paystubs and files drop into a funnel -> 30 calendar pages flip -> 1 in many houses turns red (defaults icon grid)'
+    kinds:
+    - funnel
+    - grid
+    sfx: paper flicks
+  19:
+    say: rule = 10Y + gap
+    visual: 'diagram equation built from objects (no words): gold 10Y slab + teal cushion = house tag; then a 10Y line moves first, mortgage line
+      copies it days later (lag arrow)'
+    kinds:
+    - diagram
+    - chart
+    sfx: snap
+    chime: null
+  20:
+    say: real dollars
+    $400K over 30 years: null
+    visual: house cutaway, a $400,000 coin tower builds beside it, 30-year ribbon wraps round
+    kinds:
+    - cutaway
+    - counter
+    sfx: coin build
+  21:
+    say: 7.15 -> ~$2,700/month
+    visual: 'payment_meter: monthly bill slides out of the house mailbox, counter spins to $2,702 (unrounded unspoken detail), P+I chip'
+    kinds:
+    - payment_meter
+    sfx: counter tick
+    ding: null
+  22:
+    say: a year ago 6.2 -> ~$2,450
+    visual: 'split year-ago: same house in a lighter palette, calendar DEC 2025, bill counter $2,452'
+    kinds:
+    - split
+    - calendar
+    sfx: rewind
+  23:
+    say: $250 more a month, ~$90K over 30y
+    visual: 'bars: two bills stack monthly; difference coins drop into a jar that fills over a 30-year scroll to ~$89,700'
+    kinds:
+    - chart
+    - counter
+    sfx: coins pour
+  24:
+    say: quarter point ~ $68/month
+    visual: 'zoom ruler: rate rail magnified, a 0.25 notch slides, a $68 coin stack appears per month for 12 months (icon grid)'
+    kinds:
+    - ruler
+    - icons
+    sfx: click x12
+  25:
+    say: officials pencil 4.6 by end of next year -> more hikes
+    visual: 'dot_plot: 19 dots drop onto a grid 2026/2027, median dot glows gold at 4.6, arrow from today 4.125 midpoint up'
+    kinds:
+    - dot_plot
+    sfx: dot drops
+  26:
+    say: hikes forecast already in 10Y
+    visual: the future hike blocks slide INTO the 10Y slab (already absorbed), slab barely moves
+    kinds:
+    - stack_3d
+    - pulse
+    sfx: absorb whoosh
+  27:
+    say: surprises move it - inflation
+    jobs: null
+    borrowing: null
+    visual: 'three surprise cards burst in: CPI thermometer red, jobs bar chart weak, Treasury auction gavel with a pile of notes; each jolts
+      the 10Y line'
+    kinds:
+    - icons
+    - chart
+    sfx: jolt x3
+  28:
+    say: 10Y climbing toward 5
+    mortgages likely follow: null
+    visual: 10Y ticker Dec 15 4.84 -> Dec 17 4.97 climbing to a dashed 5.00 line; ghost mortgage line rises after it (dashed = forecast, label
+      LIKELY)
+    kinds:
+    - ticker
+    - chart
+    sfx: riser
+  29:
+    say: check the 10Y
+    add the gap: null
+    payoff: null
+    visual: 'callback to beat 2: the envelope opens - the blurred number becomes the 10Y yield; slab + cushion assemble into today''s mortgage
+      rate'
+    kinds:
+    - mystery_number
+    - diagram
+    sfx: reveal hit
+  30:
+    say: disclaimer + subscribe
+    visual: 'Rate Desk outro: teal desk, rate board, subscribe ring pulse; presenter window stays'
+    kinds:
+    - rate_board
+    - pulse
+    sfx: outro sting
+engine_needs_full:
+  _style: 'maps_rd batch 2 (same module / look as the pilot kinds): navy gradient + noise, teal (18,165,148), Fed gold, red for cost; flat people
+    = maps_bb.person (same couple as home_letter: woman + man, casual); every element eases in, frame never still, SFX events per reveal, lit
+    from frame 1, bottom-right 30% x 34% free (presenter), no word that repeats the narration (units / dates / sources only), unknown modes raise.
+    Register each key in plan_variety CONTENT+FULLFRAME, plan_apply FF_CAM_KINDS, maps_ff.KINDS.'
+  bank_night (P0): '{mode lend|cushion}. lend {send_at, coins}: two lit bank buildings (columns, lit windows) at night either side of a glowing
+    bridge; a gold coin stack slides left -> right, moon rises. cushion {squish_at}: daylight, a small bank building settles onto a soft teal
+    pillow block resting on a gold slab (squash/stretch), holds.'
+  calendar_rd (P0): '{mode night|weeks|back}. night {spin_at, return_at}: wall clock + window, hands race 12 h, moon sets / sun rises, day page
+    flips once, coin stack slides back with one tiny extra coin. weeks {month, circle, pins_at}: DEC wall calendar (Mon-first, true 2026 layout),
+    the 9th circled gold, pins pop on it, earlier weeks tick off. back {months, dur}: pages fly backwards 12 months (month tabs only).'
+  short_loan (P0): '{item card, flip_at, dir up}: a credit card slides across a dark counter under a lamp, its APR digits flip up + red up tick.
+    Digits only, no words.'
+  map icon car (P0): 'maps._icon_tile kind car: flat side-view car (body, two wheels, lit window) in the icon colour, house size rules.'
+  coin_jar (P0): '{mode savings|fill|stacks}. savings {drip_at, color teal}: glass jar at a bank window, teal coins drip in, a small % tag ticks
+    up. fill {color red, years 30}: red coins drop month after month, year marks slide behind, jar fills. stacks {n 12, value 68, every}: twelve
+    small coin stacks pop in a row, one $68 chip under the first only.'
+  term_ribbon (P0): '{mode compare|cut|service|loan}. compare {unroll_at}: left a tiny moon block blinks out; right a house at the start of a
+    long teal ribbon unrolling. cut {cut_at, at_year}: ribbon unrolls, scissors snip it, rest falls. service {bills}: envelopes loop along the
+    ribbon, year marks slide. loan {amount, build_at}: house + gold coin tower counter to amount, ribbon wraps round both.'
+  loan_office (P0): '{mode keys|income}. keys {amount, keys_at}: bright bank office, loan officer + the young couple; a gold coin tower slides
+    across the desk, $ counter rolls to amount, house keys handed over. income {stubs}: top-down desk, pay stubs slide in, a magnifier glides
+    over, green ticks land.'
+  bond_bundle (P0): '{mode pass|stamp|cutoff}. pass {out_at}: a loan folder with a house icon slides onto a conveyor and out a back door. stamp
+    {stamp_at, investors}: crate of house cards slams shut, gold stamp -> bond certificate slides to investor figures. cutoff {cut_at}: coin stream
+    house -> investor snaps with a red X, investor shrugs, trickle.'
+  scale (P0): '{mode both|bills}. both {look_every}: investor with briefcase at a balance scale - teal mortgage bond (house seal) on one pan,
+    gold Treasury note (eagle seal) on the other; pans bob, he looks from one to the other. bills {a, b, tip_at}: the same scale with two monthly
+    bills, the heavier side drops, the extra slice glows red, counter +(b-a).'
+  bond_card (P0): '{mode mortgage|treasury|risk}. mortgage {coupon_every}: close on a teal bond with a house seal, coupon coins drop off its edge.
+    treasury {years 10}: gold note with an eagle seal, ten-segment ribbon fills segment by segment. risk {shield_at}: the teal bond, an amber
+    shield builds over it plate by plate.'
+  yield_desk (P0): '{mode live|odds|flat|watch|jolt}: the maps_bb Crash night trading desk but for a YIELD: % readout (2 dec), no $ sign, gold
+    line. live {values}: line wiggles nonstop, digits flicker through values, trader types. odds {to}: big odds dial (flat-arrow side .. up-arrow
+    side, no words) swings to `to`. flat {mark_at}: line runs flat through an announcement marker, trader leans back + shrugs. watch {spot_at}:
+    spotlight sweeps onto the main screen. jolt {jolt_at}: line jerks up, screens flash, trader sits up.'
+  surprise (P0): '{mode guess|cards}. guess {items [thermometer, rate]}: investor at a window weighs a glowing thermometer and a % rail in his
+    hands, ''?'' blinks over each. cards {items [thermometer_hot, jobs_weak], every}: each card bursts in (red-hot thermometer; jobs bars with
+    a short last bar), a yield line behind jerks each time.'
+  yield_line (P0): '{mode one|lag|climb}: clean full-frame line chart, dated x ticks, % y ticks, src chip. one {series, mark}: gold line draws
+    day by day after a vote marker, steps down. lag {lag_days, survey}: gold 10Y line moves first, teal mortgage line copies its shape days later,
+    lag arrow + weekly ''THU'' stamp. climb {series, target}: gold line turns up toward a dashed target line.'
+  rate_stack (P0): '{mode beat|follow|quarters|sum|absorb|follow_up}: isometric slabs on a rate rail - gold 10Y slab, teal mortgage slab (little
+    house on top), the gap between them. beat: teal slab rises and settles above gold, gap glows. follow {ten [a,b], mortgage [a,b], lag}: gold
+    sinks, teal follows after lag. quarters {n, every}: quarter slices drop into the gap until full. sum {snap_at, paper_at?}: gold + teal cushion
+    snap into a house rate tag; paper_at = a newspaper slides in late. absorb {blocks, absorb_at}: ghost hike blocks slide into the gold slab,
+    it barely moves. follow_up {dashed}: gold nudges up, a dashed teal ghost rises after it.'
+  payment_meter (P0): '{mode dollars|bill|bill_ago}: dollars: bills riffle, gold $ counter spins. bill {amount, interest, principal, slide_at}:
+    bill slides out of a mailbox, counter spins to amount (0 dec), splits into a big interest bar + thin principal bar. bill_ago: same in a lighter
+    warmer palette.'
+  dot_plot (P0): '{dots, median, today, drop_every, src} | {mode ghost, lift_at}: 19 gold dots drop onto a rate grid (% ticks only), the median
+    dot glows above a teal ''today'' line; ghost: dots lift off as dashed ghosts and drift right.'
+  outro (P0): '{ring_at}: teal % mark on a desk under the lamp, bell icon rings, teal ring pulse. No words (channel name is spoken).'
+  new modes on pilot kinds (P0): rate_rail pair {levels [[v, color]], gap_glow_at} / level {level, land_at, icon} / nudge {from, to, readout {from,
+    to, unit}, scale [6,8]}; mystery {seal '10Y', value + reveal_at (frost wipe)}; fed_dial no_reach {reach_at} (hand misses a distant 10Y dial,
+    red X) / up2 {from, to, x_down}; home_letter refi {rate_from, rate_to, sign_at} / ago (warm daylight) / worried {q_at} (phone with an up line);
+    rate_steps ghost_from (dashed ghost steps, empty labels allowed); fed_ext time dusk; rate_quarter color teal; rate_board rows value None =
+    spinning digits; mystery_path lit True (stations pre-lit).
+full:
+  beats: 6-30 (83 shots, 256 s; rd_full_beats.py)
+  must_pass: plan_variety full 0 faults as planned; every P0 kind of engine_needs_full built + LOOKED 6 frames each before the full render; presenter
+    full window lip-sync after the render
+beats:
+- i: 0
+  text: On December the ninth, the Federal Reserve raised interest rates. One week later, the average thirty-year mortgage rate went down.
+  shots:
+  - id: 0a
+    dur: 2.55
+    kind: map
+    atype: fed_globe
+    scene:
+      globe:
+        lat: 30
+        from_lon: 25
+        to_lon: -77
+        at: 0.0
+        dur: 2.3
+        zoom_end: 2.2
+        pulse:
+          lat: 38.8927
+          lon: -77.0459
+          at: 1.5
+          n: 2
+      src: Natural Earth
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'fly: the night globe spins west from Europe across the Atlantic and dives onto Washington; a gold ring pulses on the Fed'
+    cut: hard
+    sfx: whoosh+ping
+  - id: 0b
+    dur: 2.6
+    kind: map
+    atype: fed_up
+    scene:
+      rate_rail:
+        mode: up
+        name: FED FUNDS
+        from:
+        - 3.75
+        - 4.0
+        to:
+        - 4.0
+        - 4.25
+        at: 0.0
+        jump_at: 0.15
+        color: gold
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'tilt (up the rail): a tall glowing rate rail with % ticks; the gold Fed block jumps one notch and a gold arrow punches up through the
+      top with a flash and a small camera shake'
+    cut: hard
+    sfx: riser+impact
+    needs:
+    - rate_rail
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      src: Federal Reserve
+      pulse:
+      - lat: 38.8927
+        lon: -77.0459
+        color: gold
+        at: 0.1
+        n: 2
+      counter:
+      - lat: 39
+        lon: -97
+        from: 4.0
+        to: 4.25
+        unit: '% FED FUNDS TOP'
+        at: 0.1
+        dur: 1.6
+        color: gold
+  - id: 0c
+    dur: 4.55
+    kind: map
+    atype: fed_vs_mortgage
+    scene:
+      rate_split:
+        left:
+          name: FED FUNDS
+          from: 4.0
+          to: 4.25
+          color: gold
+          dir: up
+          at: 0.0
+        right:
+          name: FREDDIE MAC AVG
+          from: 7.23
+          to: 7.15
+          color: teal
+          dir: down
+          at: 2.7
+          icon: house
+        chips:
+        - text: DEC 10
+          side: left
+        - text: DEC 17
+          side: right
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: the screen splits - left the gold Fed rail holds its jump, right a house sits on a teal mortgage rail; the week ticks over and
+      the house block drops a notch with a teal down arrow (on ''went down'')'
+    cut: hard
+    sfx: whoosh+drop
+    needs:
+    - rate_split
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+      counter:
+      - lat: 39
+        lon: -97
+        from: 7.23
+        to: 7.15
+        unit: '% 30-YEAR AVG'
+        at: 2.7
+        dur: 1.4
+        color: teal
+- i: 1
+  text: Not up. Down, to seven point one five percent, its lowest in more than a month.
+  shots:
+  - id: 1a
+    dur: 3.7
+    kind: map
+    atype: rate_board
+    scene:
+      rate_board:
+        rows:
+        - - DEC 3
+          - 7.21
+        - - DEC 10
+          - 7.23
+        - - DEC 17
+          - 7.15
+        hi: 2
+        at: 0.0
+        flip_at: 1.5
+        ghost_up_at: 0.1
+        src: FREDDIE MAC PMMS
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: a split-flap departure board in teal light; a ghost red up-arrow flickers and is crossed out, then the bottom row flaps through
+      digits and lands on the new low, glowing teal with a down tick'
+    cut: hard
+    sfx: flap+ping
+    needs:
+    - rate_board
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+      counter:
+      - lat: 39
+        lon: -97
+        from: 7.23
+        to: 7.15
+        unit: '% 30-YEAR AVG'
+        at: 0.3
+        dur: 1.8
+        color: teal
+  - id: 1b
+    dur: 3.65
+    kind: map
+    atype: national_low
+    scene:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      icons:
+      - kind: house
+        lat: 40.71
+        lon: -74.0
+        at: 0.15
+        count: 1
+        size: 1.8
+        color: '#eef4f2'
+      - kind: house
+        lat: 41.88
+        lon: -87.63
+        at: 0.37
+        count: 1
+        size: 1.8
+        color: '#eef4f2'
+      - kind: house
+        lat: 29.76
+        lon: -95.37
+        at: 0.59
+        count: 1
+        size: 1.8
+        color: '#eef4f2'
+      - kind: house
+        lat: 33.45
+        lon: -112.07
+        at: 0.81
+        count: 1
+        size: 1.8
+        color: '#eef4f2'
+      - kind: house
+        lat: 34.05
+        lon: -118.24
+        at: 1.03
+        count: 1
+        size: 1.8
+        color: '#eef4f2'
+      - kind: house
+        lat: 47.61
+        lon: -122.33
+        at: 1.25
+        count: 1
+        size: 1.8
+        color: '#eef4f2'
+      - kind: house
+        lat: 25.76
+        lon: -80.19
+        at: 1.47
+        count: 1
+        size: 1.8
+        color: '#eef4f2'
+      - kind: house
+        lat: 39.74
+        lon: -104.99
+        at: 1.69
+        count: 1
+        size: 1.8
+        color: '#eef4f2'
+      pulse:
+      - lat: 40.71
+        lon: -74.0
+        color: teal
+        at: 0.3
+        n: 1
+      - lat: 41.88
+        lon: -87.63
+        color: teal
+        at: 0.52
+        n: 1
+      - lat: 29.76
+        lon: -95.37
+        color: teal
+        at: 0.74
+        n: 1
+      - lat: 33.45
+        lon: -112.07
+        color: teal
+        at: 0.96
+        n: 1
+      - lat: 34.05
+        lon: -118.24
+        color: teal
+        at: 1.18
+        n: 1
+      counter:
+      - lat: 39
+        lon: -97
+        from: 7.23
+        to: 7.15
+        unit: '% NATIONAL AVERAGE'
+        dec: 2
+        at: 0.2
+        dur: 2.0
+        color: teal
+      src: Freddie Mac PMMS, week of Dec 17
+    cam: 'push: down onto the lit United States - house icons pop city after city with teal rings, the national average counter ticks down'
+    cut: hard
+    sfx: ping
+    cam_from:
+      lat: 38.5
+      lon: -97.0
+      span: 60
+- i: 2
+  text: So if the Fed sets interest rates, how does a hike make your mortgage cheaper? The answer is one number most people never look at, and
+    by the end of this video you will know exactly where to find it.
+  shots:
+  - id: 2a
+    dur: 2.55
+    kind: map
+    atype: fed_dial
+    scene:
+      fed_dial:
+        at: 0.0
+        turn_at: 0.5
+        from: 4.0
+        to: 4.25
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: the Fed''s marble facade in silhouette with a giant gold control dial in front; a gold hand turns the dial one click, rate ticks
+      glow around it'
+    cut: hard
+    sfx: click+hum
+    needs:
+    - fed_dial
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      src: Federal Reserve
+      pulse:
+      - lat: 38.8927
+        lon: -77.0459
+        color: gold
+        at: 0.1
+        n: 2
+  - id: 2b
+    dur: 2.6
+    kind: map
+    atype: homeowner_puzzle
+    scene:
+      home_letter:
+        mode: puzzled
+        people: 2
+        rate_from: 7.23
+        rate_to: 7.15
+        at: 0.0
+        q_at: 1.2
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: a young couple at a kitchen table at night opens a mortgage letter; the rate on the page ticks down, they look at each other and
+      a teal question mark pulses over them'
+    cut: hard
+    sfx: paper+ping
+    needs:
+    - home_letter
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+      pulse:
+      - lat: 39
+        lon: -97
+        color: teal
+        at: 0.4
+        n: 2
+  - id: 2c
+    dur: 3.25
+    kind: map
+    atype: hidden_number
+    scene:
+      mystery:
+        at: 0.0
+        reveal_at: null
+        walkers: 5
+        pulse_every: 1.1
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: a glowing sealed card hangs in a dark street, a blurred number behind frosted glass pulses teal; flat people walk past with their
+      phones and never look up'
+    cut: hard
+    sfx: riser
+    needs:
+    - mystery
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+      pulse:
+      - lat: 40.71
+        lon: -74.0
+        color: teal
+        at: 0.2
+        n: 3
+  - id: 2d
+    dur: 3.9
+    kind: map
+    atype: road_to_answer
+    scene:
+      mystery_path:
+        stations:
+        - bank
+        - bond
+        - scale
+        - ruler
+        at: 0.0
+        dot_dur: 3.4
+        end: card
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pan-r: a dotted path runs across a dark map-like floor through four dim stations (a bank, a bundle of house cards, a balance scale,
+      a ruler) to the sealed card at the end; a teal dot travels the path and each station lights as it passes'
+    cut: hard
+    sfx: whoosh+ping
+    needs:
+    - mystery_path
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+      arrows:
+      - pts:
+        - - 34.05
+          - -118.24
+        - - 39.74
+          - -104.99
+        - - 41.88
+          - -87.63
+        - - 40.71
+          - -74.0
+        label: ''
+        color: teal
+        at: 0.2
+        dur: 2.8
+- i: 3
+  text: First, what actually happened. Twelve Fed officials sat around one table in Washington and voted twelve to zero.
+  shots:
+  - id: 3a
+    dur: 2.9
+    kind: map
+    atype: fed_exterior
+    scene:
+      fed_ext:
+        at: 0.0
+        walkers: 6
+        time: dawn
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: dawn in Washington, the white marble Fed building with its columns and flag; small dark-suited figures climb the steps and the
+      camera pushes toward the doors'
+    cut: hard
+    sfx: whoosh
+    needs:
+    - fed_ext
+    fallback:
+      view:
+        lat: 38.9
+        lon: -80.0
+        span: 16
+      names: true
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      src: Federal Reserve
+      pulse:
+      - lat: 38.8927
+        lon: -77.0459
+        color: gold
+        at: 0.1
+        n: 2
+  - id: 3b
+    dur: 3.2
+    kind: map
+    atype: fed_table
+    scene:
+      fed_table:
+        seats: 12
+        at: 0.0
+        seat_every: 0.12
+        lamp: true
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift (slow rotate): top-down on a long oval table under a warm lamp - twelve flat figures take their seats one after another, folders
+      land in front of them'
+    cut: hard
+    sfx: tap x12
+    needs:
+    - fed_table
+    fallback:
+      view:
+        lat: 38.9
+        lon: -80.0
+        span: 16
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      src: Federal Reserve
+      pulse:
+      - lat: 38.8927
+        lon: -77.0459
+        color: gold
+        at: 0.2
+        n: 2
+  - id: 3c
+    dur: 2.7
+    kind: map
+    atype: vote_tally
+    scene:
+      fed_vote:
+        n: 12
+        'yes': 12
+        at: 0.0
+        tick_every: 0.12
+        tally: true
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: front view of the twelve behind the table; a gold tick lights over each head in turn (roll call) while a segment tally beside
+      them counts up, the zero side stays dark; gavel tap at the end'
+    cut: hard
+    sfx: tick x12+gavel
+    needs:
+    - fed_vote
+    fallback:
+      view:
+        lat: 38.9
+        lon: -80.0
+        span: 16
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      src: Federal Reserve
+      counter:
+      - lat: 38.9
+        lon: -80
+        from: 0
+        to: 12
+        unit: VOTES FOR
+        at: 0.1
+        dur: 1.6
+        color: gold
+- i: 4
+  text: They lifted their key rate by a quarter of a point, to a range of four to four and a quarter percent. It was their second hike this year.
+    The first came in September.
+  shots:
+  - id: 4a
+    dur: 2.7
+    kind: map
+    atype: quarter_point
+    scene:
+      rate_quarter:
+        from: 4.0
+        to: 4.25
+        at: 0.0
+        lift_at: 0.6
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: a magnifying lens slides over the rail; one whole point is a gold bar cut into four, a single quarter slice lifts out and clicks
+      on top of the Fed block'
+    cut: hard
+    sfx: click+ping
+    needs:
+    - rate_quarter
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      src: Federal Reserve
+      counter:
+      - lat: 39
+        lon: -97
+        from: 0
+        to: 0.25
+        unit: POINT
+        at: 0.1
+        dur: 1.4
+        color: gold
+  - id: 4b
+    dur: 2.8
+    kind: map
+    atype: target_band
+    scene:
+      rate_rail:
+        mode: range
+        name: FED FUNDS TARGET
+        from:
+        - 3.75
+        - 4.0
+        to:
+        - 4.0
+        - 4.25
+        at: 0.0
+        band_at: 0.4
+        scale:
+        - 0
+        - 8
+        color: gold
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: the full 0-8% rail in teal light; the gold target band glides up into place and its two edges glow at 4 and 4.25'
+    cut: hard
+    sfx: whoosh+ping
+    needs:
+    - rate_rail
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      src: Federal Reserve
+      pulse:
+      - lat: 38.8927
+        lon: -77.0459
+        color: gold
+        at: 0.2
+        n: 2
+  - id: 4c
+    dur: 2.8
+    kind: map
+    atype: hike_staircase
+    scene:
+      rate_steps:
+        steps:
+        - - SUMMER
+          - 3.5
+          - 3.75
+        - - SEP 16
+          - 3.75
+          - 4.0
+        - - DEC 9
+          - 4.0
+          - 4.25
+        at: 0.0
+        climb_at: 0.4
+        count: true
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: a 3D-ish staircase of rate blocks; a gold cube climbs one step, then the second, a small counter chip shows 2 hikes'
+    cut: hard
+    sfx: thud x2
+    needs:
+    - rate_steps
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      src: Federal Reserve
+      counter:
+      - lat: 39
+        lon: -97
+        from: 0
+        to: 2
+        unit: HIKES
+        at: 0.2
+        dur: 1.2
+        color: gold
+  - id: 4d
+    dur: 3.75
+    kind: map
+    atype: hike_timeline
+    scene:
+      view:
+        lat: 38.9
+        lon: -80.0
+        span: 16
+      names: false
+      fill:
+      - c: United States of America
+        color: '#5e4d1c'
+        at: 0.0
+      pulse:
+      - lat: 38.8927
+        lon: -77.0459
+        color: gold
+        at: 0.2
+        n: 2
+      timeline:
+      - label: SEP 16
+        at: 0.6
+      - label: OCT
+        at: 1.0
+      - label: NOV
+        at: 1.4
+      - label: DEC 9
+        at: 1.8
+      src: Federal Reserve
+    cam: 'fly: from the staircase down onto the gold east coast; a timeline draws under Washington and its first mark rings gold (on ''September'')'
+    cut: hard
+    sfx: draw+ping
+    cam_from:
+      lat: 38.5
+      lon: -90.0
+      span: 40
+- i: 5
+  text: On the news, that sounds like everything just got more expensive. Some things did. Your mortgage was not one of them.
+  shots:
+  - id: 5a
+    dur: 3.7
+    kind: map
+    atype: news_on_tv
+    scene:
+      home_tv:
+        people: 3
+        at: 0.0
+        screen: rates_up
+        glow: red
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: a family on a sofa in a dim living room; the TV shows a news desk with a big red up-arrow and price tags floating up; the red
+      glow flickers on their faces'
+    cut: hard
+    sfx: tv hum+ping
+    needs:
+    - home_tv
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: red
+        at: 0.0
+      src: Federal Reserve
+      pulse:
+      - lat: 38.8927
+        lon: -77.0459
+        color: red
+        at: 0.2
+        n: 2
+  - id: 5b
+    dur: 3.0
+    kind: map
+    atype: what_went_up
+    scene:
+      trio:
+        items:
+        - credit_card
+        - car_key
+        - house
+        at:
+        - 0.1
+        - 0.6
+        - 1.1
+        marks:
+        - up
+        - up
+        - null
+        palette: ratedesk
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: three glass plinths - a credit card, a car key, a house; the card and the key flash red with up ticks, the house waits in teal'
+    cut: hard
+    sfx: pop x3
+    needs:
+    - trio_rd
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: red
+        at: 0.0
+      src: Federal Reserve
+      pulse:
+      - lat: 39
+        lon: -97
+        color: red
+        at: 0.3
+        n: 2
+  - id: 5c
+    dur: 2.85
+    kind: map
+    atype: homeowner_relief
+    scene:
+      home_letter:
+        mode: relief
+        people: 2
+        rate_from: 7.23
+        rate_to: 7.15
+        at: 0.0
+        drop_at: 0.4
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: back at the kitchen table, the same couple; the rate on the letter drops with a teal down tick and they relax and smile'
+    cut: hard
+    sfx: paper+chime
+    needs:
+    - home_letter
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+      pulse:
+      - lat: 39
+        lon: -97
+        color: teal
+        at: 0.2
+        n: 2
+- i: 6
+  text: Here is what the Fed rate really is. It is the price banks charge each other to borrow money overnight. Just one night.
+  shots:
+  - id: 6a
+    dur: 2.95
+    kind: map
+    atype: interbank_map
+    scene:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: '#16324a'
+        at: 0.0
+      daynight:
+        at: 0.0
+        dur: 2.9
+        cycles: 1
+      arrows:
+      - pts:
+        - - 40.71
+          - -74.0
+        - - 35.23
+          - -80.84
+        label: ''
+        color: gold
+        at: 0.3
+        dur: 1.0
+      - pts:
+        - - 35.23
+          - -80.84
+        - - 41.88
+          - -87.63
+        label: ''
+        color: gold
+        at: 0.6499999999999999
+        dur: 1.0
+      - pts:
+        - - 41.88
+          - -87.63
+        - - 37.77
+          - -122.42
+        label: ''
+        color: gold
+        at: 1.0
+        dur: 1.0
+      - pts:
+        - - 37.77
+          - -122.42
+        - - 33.75
+          - -84.39
+        label: ''
+        color: gold
+        at: 1.3499999999999999
+        dur: 1.0
+      - pts:
+        - - 33.75
+          - -84.39
+        - - 40.71
+          - -74.0
+        label: ''
+        color: gold
+        at: 1.7
+        dur: 1.0
+      pulse:
+      - lat: 40.71
+        lon: -74.0
+        color: gold
+        at: 0.2
+        n: 1
+      - lat: 35.23
+        lon: -80.84
+        color: gold
+        at: 0.5
+        n: 1
+      - lat: 41.88
+        lon: -87.63
+        color: gold
+        at: 0.8
+        n: 1
+      - lat: 37.77
+        lon: -122.42
+        color: gold
+        at: 1.0999999999999999
+        n: 1
+      - lat: 33.75
+        lon: -84.39
+        color: gold
+        at: 1.4
+        n: 1
+      src: Federal Reserve
+    cam: 'drift: the US at night as the terminator slides over - big-bank cities ring gold one by one and gold arcs jump city to city (banks lending
+      to each other)'
+    cut: hard
+    sfx: whoosh+ping
+    cam_from:
+      lat: 38.5
+      lon: -97.0
+      span: 46
+  - id: 6b
+    dur: 2.75
+    kind: map
+    atype: overnight_loan
+    scene:
+      bank_night:
+        mode: lend
+        at: 0.0
+        send_at: 0.5
+        coins: 6
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pan-r: two lit bank buildings at night on either side of a glowing bridge; a gold coin stack slides from the left bank across to the
+      right one as the moon rises'
+    cut: hard
+    sfx: coin slide+ping
+    needs:
+    - bank_night
+    fallback:
+      view:
+        lat: 40.0
+        lon: -76.5
+        span: 12
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      src: Federal Reserve
+      pulse: &id001
+      - &id002
+        lat: 40.71
+        lon: -74.0
+        color: gold
+        at: 0.2
+        n: 2
+  - id: 6c
+    dur: 3.65
+    kind: map
+    atype: one_night
+    scene:
+      calendar_rd:
+        mode: night
+        at: 0.0
+        spin_at: 0.2
+        return_at: 2.2
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: a wall clock beside a window - the hands race round, moon sets and the sun comes up in the window, the day page flips once and
+      the coin stack slides back in with one tiny extra coin on top'
+    cut: hard
+    sfx: tick+chime
+    needs:
+    - calendar_rd
+    fallback:
+      view:
+        lat: 40.0
+        lon: -76.5
+        span: 12
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      src: Federal Reserve
+      daynight:
+        at: 0.0
+        dur: 2.5
+        cycles: 1
+- i: 7
+  text: Short-term loans feel that change within days. Credit card rates move. New car loans move. Savings accounts start paying a little more.
+  shots:
+  - id: 7a
+    dur: 3.25
+    kind: map
+    atype: ripple_days
+    scene:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      pulse:
+      - lat: 38.8927
+        lon: -77.0459
+        color: gold
+        at: 0.1
+        n: 3
+        gap: 0.5
+        dur: 2.4
+      - lat: 33.45
+        lon: -112.07
+        color: teal
+        at: 0.9
+        n: 1
+      - lat: 32.78
+        lon: -96.8
+        color: teal
+        at: 1.1
+        n: 1
+      - lat: 39.74
+        lon: -104.99
+        color: teal
+        at: 1.3
+        n: 1
+      - lat: 28.54
+        lon: -81.38
+        color: teal
+        at: 1.5
+        n: 1
+      - lat: 35.23
+        lon: -80.84
+        color: teal
+        at: 1.7000000000000002
+        n: 1
+      - lat: 36.17
+        lon: -86.78
+        color: teal
+        at: 1.9
+        n: 1
+      timeline:
+      - label: DEC 10
+        at: 0.4
+      - label: DEC 11
+        at: 0.9
+      - label: DEC 12
+        at: 1.4
+      - label: DEC 15
+        at: 1.9
+      src: Federal Reserve
+    cam: 'pull: a gold shock ring spreads from Washington across the teal US, city rings answer one after another while a day strip ticks along
+      the top'
+    cut: hard
+    sfx: ping+whoosh
+    cam_from:
+      lat: 38.9
+      lon: -80.0
+      span: 20
+  - id: 7b
+    dur: 2.75
+    kind: map
+    atype: card_rate
+    scene:
+      short_loan:
+        item: card
+        at: 0.0
+        flip_at: 0.6
+        dir: up
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pan-r: close on a credit card sliding across a dark counter - its APR digits flip up with a red up tick'
+    cut: hard
+    sfx: flip+ping
+    needs:
+    - short_loan
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: red
+        at: 0.0
+      src: Federal Reserve
+      pulse:
+      - lat: 39
+        lon: -97
+        color: red
+        at: 0.3
+        n: 2
+  - id: 7c
+    dur: 2.75
+    kind: map
+    atype: car_loans
+    scene:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: '#16324a'
+        at: 0.0
+      icons:
+      - kind: car
+        lat: 33.45
+        lon: -112.07
+        at: 0.1
+        count: 1
+        size: 1.8
+        color: '#eef4f2'
+      - kind: car
+        lat: 32.78
+        lon: -96.8
+        at: 0.25
+        count: 1
+        size: 1.8
+        color: '#eef4f2'
+      - kind: car
+        lat: 39.74
+        lon: -104.99
+        at: 0.4
+        count: 1
+        size: 1.8
+        color: '#eef4f2'
+      - kind: car
+        lat: 28.54
+        lon: -81.38
+        at: 0.5499999999999999
+        count: 1
+        size: 1.8
+        color: '#eef4f2'
+      - kind: car
+        lat: 35.23
+        lon: -80.84
+        at: 0.7
+        count: 1
+        size: 1.8
+        color: '#eef4f2'
+      - kind: car
+        lat: 36.17
+        lon: -86.78
+        at: 0.85
+        count: 1
+        size: 1.8
+        color: '#eef4f2'
+      - kind: car
+        lat: 39.96
+        lon: -82.99
+        at: 0.9999999999999999
+        count: 1
+        size: 1.8
+        color: '#eef4f2'
+      - kind: car
+        lat: 45.52
+        lon: -122.68
+        at: 1.1500000000000001
+        count: 1
+        size: 1.8
+        color: '#eef4f2'
+      pulse:
+      - lat: 33.45
+        lon: -112.07
+        color: red
+        at: 0.3
+        n: 1
+      - lat: 32.78
+        lon: -96.8
+        color: red
+        at: 0.44999999999999996
+        n: 1
+      - lat: 39.74
+        lon: -104.99
+        color: red
+        at: 0.6
+        n: 1
+      - lat: 28.54
+        lon: -81.38
+        color: red
+        at: 0.75
+        n: 1
+      - lat: 35.23
+        lon: -80.84
+        color: red
+        at: 0.8999999999999999
+        n: 1
+      - lat: 36.17
+        lon: -86.78
+        color: red
+        at: 1.05
+        n: 1
+      - lat: 39.96
+        lon: -82.99
+        color: red
+        at: 1.2
+        n: 1
+      - lat: 45.52
+        lon: -122.68
+        color: red
+        at: 1.35
+        n: 1
+      src: Federal Reserve
+    cam: 'fly: down over the US at dusk - new cars pop up in city after city, each with a small red up ring'
+    cut: hard
+    sfx: pop x8+ping
+    cam_from:
+      lat: 38.5
+      lon: -97.0
+      span: 60
+    needs:
+    - map icon car
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: red
+        at: 0.0
+      src: Federal Reserve
+      icons:
+      - kind: house
+        lat: 33.45
+        lon: -112.07
+        at: 0.1
+        count: 1
+        size: 1.8
+        color: '#eef4f2'
+      - kind: house
+        lat: 32.78
+        lon: -96.8
+        at: 0.25
+        count: 1
+        size: 1.8
+        color: '#eef4f2'
+      - kind: house
+        lat: 39.74
+        lon: -104.99
+        at: 0.4
+        count: 1
+        size: 1.8
+        color: '#eef4f2'
+      - kind: house
+        lat: 28.54
+        lon: -81.38
+        at: 0.5499999999999999
+        count: 1
+        size: 1.8
+        color: '#eef4f2'
+      - kind: house
+        lat: 35.23
+        lon: -80.84
+        at: 0.7
+        count: 1
+        size: 1.8
+        color: '#eef4f2'
+      - kind: house
+        lat: 36.17
+        lon: -86.78
+        at: 0.85
+        count: 1
+        size: 1.8
+        color: '#eef4f2'
+      - kind: house
+        lat: 39.96
+        lon: -82.99
+        at: 0.9999999999999999
+        count: 1
+        size: 1.8
+        color: '#eef4f2'
+      - kind: house
+        lat: 45.52
+        lon: -122.68
+        at: 1.1500000000000001
+        count: 1
+        size: 1.8
+        color: '#eef4f2'
+  - id: 7d
+    dur: 3.22
+    kind: map
+    atype: savings_up
+    scene:
+      coin_jar:
+        mode: savings
+        at: 0.0
+        drip_at: 0.4
+        color: teal
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: a glass savings jar at a bank window - teal coins start dripping in a little faster, a small % tag on the jar ticks up with a
+      teal up tick'
+    cut: hard
+    sfx: coin drops
+    needs:
+    - coin_jar
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+      pulse:
+      - lat: 39
+        lon: -97
+        color: teal
+        at: 0.3
+        n: 2
+- i: 8
+  text: But a mortgage is not overnight money. It is thirty-year money. And thirty-year money is priced somewhere else.
+  shots:
+  - id: 8a
+    dur: 2.83
+    kind: map
+    atype: night_vs_30y
+    scene:
+      term_ribbon:
+        mode: compare
+        at: 0.0
+        unroll_at: 0.6
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: on the left a tiny moon block (one night) blinks and is gone; on the right a house sits at the start of a long teal ribbon that
+      begins to unroll'
+    cut: hard
+    sfx: whoosh+tick
+    needs:
+    - term_ribbon
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+      pulse:
+      - lat: 39
+        lon: -97
+        color: teal
+        at: 0.3
+        n: 2
+  - id: 8b
+    dur: 2.75
+    kind: map
+    atype: thirty_years
+    scene:
+      scroll:
+        decades:
+        - YR 1
+        - YR 5
+        - YR 10
+        - YR 15
+        - YR 20
+        - YR 25
+        - YR 30
+        at: 0.0
+        dur: 2.0
+        ships_per: 0
+        stop_at: 6
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pan-l: a long ribbon of year panels races past and eases to a stop on the last one'
+    cut: hard
+    sfx: long whoosh
+  - id: 8c
+    dur: 3.2
+    kind: map
+    atype: priced_elsewhere
+    scene:
+      view:
+        lat: 40.0
+        lon: -76.5
+        span: 12
+      names: false
+      fill:
+      - c: United States of America
+        color: '#16324a'
+        at: 0.0
+      pulse:
+      - lat: 38.8927
+        lon: -77.0459
+        color: gold
+        at: 0.1
+        n: 2
+      - lat: 40.71
+        lon: -74.0
+        color: teal
+        at: 1.6
+        n: 3
+      arrows:
+      - pts:
+        - - 38.8927
+          - -77.0459
+        - - 39.9
+          - -75.2
+        - - 40.71
+          - -74.0
+        label: ''
+        color: teal
+        at: 0.6
+        dur: 1.2
+      pins:
+      - name: WALL STREET
+        lat: 40.71
+        lon: -74.0
+        dir: r
+        at: 1.6
+      src: Natural Earth
+    cam: 'fly: up from Washington the camera follows a teal arc north-east to New York, which rings teal'
+    cut: hard
+    sfx: whoosh+ping
+    cam_from:
+      lat: 38.9
+      lon: -80.0
+      span: 16
+- i: 9
+  text: When a bank lends you four hundred thousand dollars for a house, it usually does not keep that loan. It is bundled with thousands of others
+    and sold to investors as a bond.
+  shots:
+  - id: 9a
+    dur: 3.05
+    kind: map
+    atype: loan_keys
+    scene:
+      loan_office:
+        mode: keys
+        at: 0.0
+        amount: 400000
+        keys_at: 1.6
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: a bright bank office - a loan officer slides a tall gold coin tower across the desk to the young couple while a $ counter rolls
+      up to 400,000; then a set of house keys'
+    cut: hard
+    sfx: coin build+ding
+    needs:
+    - loan_office
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+      counter:
+      - lat: 39
+        lon: -97
+        from: 0
+        to: 400000
+        unit: $
+        at: 0.2
+        dur: 1.8
+        color: gold
+  - id: 9b
+    dur: 2.75
+    kind: map
+    atype: loan_leaves
+    scene:
+      bond_bundle:
+        mode: pass
+        at: 0.0
+        out_at: 0.6
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pan-l: the loan folder with a little house on it slides off the desk onto a conveyor and out through a back door behind the bank'
+    cut: hard
+    sfx: paper+whoosh
+    needs:
+    - bond_bundle
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+      pulse:
+      - lat: 39
+        lon: -97
+        color: teal
+        at: 0.3
+        n: 2
+  - id: 9c
+    dur: 2.7
+    kind: map
+    atype: thousands_bundled
+    scene:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      icons:
+      - kind: house
+        lat: 33.45
+        lon: -112.07
+        at: 0.1
+        count: 2
+        size: 1.5
+        color: '#eef4f2'
+      - kind: house
+        lat: 32.78
+        lon: -96.8
+        at: 0.18
+        count: 2
+        size: 1.5
+        color: '#eef4f2'
+      - kind: house
+        lat: 39.74
+        lon: -104.99
+        at: 0.26
+        count: 2
+        size: 1.5
+        color: '#eef4f2'
+      - kind: house
+        lat: 28.54
+        lon: -81.38
+        at: 0.33999999999999997
+        count: 2
+        size: 1.5
+        color: '#eef4f2'
+      - kind: house
+        lat: 35.23
+        lon: -80.84
+        at: 0.42000000000000004
+        count: 2
+        size: 1.5
+        color: '#eef4f2'
+      - kind: house
+        lat: 36.17
+        lon: -86.78
+        at: 0.5
+        count: 2
+        size: 1.5
+        color: '#eef4f2'
+      - kind: house
+        lat: 39.96
+        lon: -82.99
+        at: 0.58
+        count: 2
+        size: 1.5
+        color: '#eef4f2'
+      - kind: house
+        lat: 45.52
+        lon: -122.68
+        at: 0.66
+        count: 2
+        size: 1.5
+        color: '#eef4f2'
+      - kind: house
+        lat: 29.42
+        lon: -98.49
+        at: 0.74
+        count: 2
+        size: 1.5
+        color: '#eef4f2'
+      - kind: house
+        lat: 38.58
+        lon: -121.49
+        at: 0.82
+        count: 2
+        size: 1.5
+        color: '#eef4f2'
+      arrows:
+      - pts:
+        - - 33.45
+          - -112.07
+        - - 40.71
+          - -74.0
+        label: ''
+        color: teal
+        at: 0.7
+        dur: 0.9
+      - pts:
+        - - 32.78
+          - -96.8
+        - - 40.71
+          - -74.0
+        label: ''
+        color: teal
+        at: 0.76
+        dur: 0.9
+      - pts:
+        - - 39.74
+          - -104.99
+        - - 40.71
+          - -74.0
+        label: ''
+        color: teal
+        at: 0.82
+        dur: 0.9
+      - pts:
+        - - 28.54
+          - -81.38
+        - - 40.71
+          - -74.0
+        label: ''
+        color: teal
+        at: 0.8799999999999999
+        dur: 0.9
+      - pts:
+        - - 35.23
+          - -80.84
+        - - 40.71
+          - -74.0
+        label: ''
+        color: teal
+        at: 0.94
+        dur: 0.9
+      - pts:
+        - - 36.17
+          - -86.78
+        - - 40.71
+          - -74.0
+        label: ''
+        color: teal
+        at: 1.0
+        dur: 0.9
+      - pts:
+        - - 39.96
+          - -82.99
+        - - 40.71
+          - -74.0
+        label: ''
+        color: teal
+        at: 1.06
+        dur: 0.9
+      src: Natural Earth
+    cam: 'drift: houses pop up all over the US and teal streams pull them toward New York'
+    cut: hard
+    sfx: pop x10+whoosh
+    cam_from:
+      lat: 38.5
+      lon: -97.0
+      span: 40
+  - id: 9d
+    dur: 2.77
+    kind: map
+    atype: bond_stamp
+    scene:
+      bond_bundle:
+        mode: stamp
+        at: 0.0
+        stamp_at: 1.1
+        investors: 3
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: a crate full of house cards slams shut, a gold stamp turns it into a bond certificate and it slides to three investor figures'
+    cut: hard
+    sfx: stamp+whoosh
+    needs:
+    - bond_bundle
+    fallback:
+      view:
+        lat: 40.71
+        lon: -74.0
+        span: 7
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      src: Federal Reserve
+      pulse: *id001
+- i: 10
+  text: 'Those investors have a choice. They can buy your mortgage, or they can buy something safer: a ten-year loan to the United States government,
+    the ten-year Treasury.'
+  shots:
+  - id: 10a
+    dur: 2.73
+    kind: map
+    atype: investor_choice
+    scene:
+      scale:
+        mode: both
+        at: 0.0
+        look_every: 0.9
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: an investor with a briefcase stands at a balance scale - a teal mortgage bond (house seal) on one pan, a gold Treasury note (eagle
+      seal) on the other; he looks from one to the other'
+    cut: hard
+    sfx: creak
+    needs:
+    - scale
+    fallback:
+      view:
+        lat: 40.71
+        lon: -74.0
+        span: 7
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      src: Federal Reserve
+      pulse: *id001
+  - id: 10b
+    dur: 2.75
+    kind: map
+    atype: mortgage_bond
+    scene:
+      bond_card:
+        mode: mortgage
+        at: 0.0
+        coupon_every: 0.5
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: close on the teal mortgage bond - its house seal glows and small coupon coins drop off its edge each month'
+    cut: hard
+    sfx: coin tick
+    needs:
+    - bond_card
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+      pulse:
+      - lat: 39
+        lon: -97
+        color: teal
+        at: 0.3
+        n: 2
+  - id: 10c
+    dur: 2.75
+    kind: map
+    atype: us_government
+    scene:
+      view:
+        lat: 38.9
+        lon: -80.0
+        span: 16
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      pulse:
+      - lat: 38.8927
+        lon: -77.0459
+        color: gold
+        at: 0.3
+        n: 2
+      - lat: 38.8927
+        lon: -77.0459
+        color: gold
+        at: 1.2
+        n: 2
+      pins:
+      - name: U.S. TREASURY
+        lat: 38.8927
+        lon: -77.0159
+        dir: r
+        at: 0.5
+      src: U.S. Treasury
+    cam: 'fly: down onto Washington lit gold, the Treasury pin drops with two gold rings'
+    cut: hard
+    sfx: whoosh+ping
+    cam_from:
+      lat: 38.5
+      lon: -90.0
+      span: 40
+  - id: 10d
+    dur: 2.73
+    kind: map
+    atype: treasury_note
+    scene:
+      bond_card:
+        mode: treasury
+        at: 0.0
+        years: 10
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: the gold Treasury note with its eagle seal; a ten-segment ribbon along its edge fills segment by segment'
+    cut: hard
+    sfx: tick x10
+    needs:
+    - bond_card
+    fallback:
+      view:
+        lat: 38.9
+        lon: -80.0
+        span: 16
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      src: Federal Reserve
+      pulse:
+      - lat: 38.8927
+        lon: -77.0459
+        color: gold
+        at: 0.2
+        n: 2
+- i: 11
+  text: So your mortgage rate has to beat the ten-year Treasury yield. That yield is the number most people never look at. And nobody at the Fed
+    sets it.
+  shots:
+  - id: 11a
+    dur: 4.12
+    kind: map
+    atype: must_beat
+    scene:
+      rate_stack:
+        mode: beat
+        ten: 4.97
+        mortgage: 7.15
+        at: 0.0
+        rise_at: 0.6
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: a gold slab (the 10-year) sits on a rate rail; the teal mortgage slab rises from below and settles just above it, the gap between
+      them glows'
+    cut: hard
+    sfx: rise+thud
+    needs:
+    - rate_stack
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      src: Federal Reserve
+      counter:
+      - lat: 39
+        lon: -97
+        from: 4.5
+        to: 4.97
+        unit: '%'
+        dec: 2
+        at: 0.2
+        dur: 1.6
+        color: gold
+  - id: 11b
+    dur: 3.6
+    kind: map
+    atype: hidden_number_2
+    scene:
+      mystery:
+        at: 0.0
+        reveal_at: null
+        walkers: 6
+        pulse_every: 0.9
+        seal: 10Y
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: back to the sealed card in the dark street - a gold 10Y seal now glows on its frame while the blurred number pulses; people still
+      walk past with their phones'
+    cut: hard
+    sfx: riser
+    needs:
+    - mystery
+    fallback:
+      view:
+        lat: 40.71
+        lon: -74.0
+        span: 7
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+      pulse: *id001
+  - id: 11c
+    dur: 2.95
+    kind: map
+    atype: fed_cant_reach
+    scene:
+      fed_dial:
+        mode: no_reach
+        at: 0.0
+        reach_at: 0.4
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: the Fed''s gold hand reaches past its own dial for a second, distant 10Y dial - and grabs nothing; a red X flashes over the empty
+      grip'
+    cut: hard
+    sfx: whoosh+buzz
+    needs:
+    - fed_dial
+    fallback:
+      view:
+        lat: 38.9
+        lon: -80.0
+        span: 16
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      src: Federal Reserve
+      xs:
+      - lat: 38.8927
+        lon: -77.0459
+      pulse:
+      - lat: 38.8927
+        lon: -77.0459
+        color: red
+        at: 0.2
+        n: 2
+- i: 12
+  text: Investors set it, every second of every trading day, by guessing where inflation and interest rates are going over the next ten years.
+  shots:
+  - id: 12a
+    dur: 2.85
+    kind: map
+    atype: yield_live
+    scene:
+      yield_desk:
+        mode: live
+        at: 0.0
+        values:
+        - 4.97
+        - 4.93
+        - 4.95
+        - 4.96
+        screens: 3
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: a night trading desk - three screens, the main one draws a gold 10-year yield line that never stops wiggling, its % digits flicker;
+      a trader types fast'
+    cut: hard
+    sfx: keys+ticks
+    needs:
+    - yield_desk
+    fallback:
+      view:
+        lat: 40.71
+        lon: -74.0
+        span: 7
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      src: Federal Reserve
+      pulse: *id001
+  - id: 12b
+    dur: 2.75
+    kind: map
+    atype: investor_guess
+    scene:
+      surprise:
+        mode: guess
+        at: 0.0
+        items:
+        - thermometer
+        - rate
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: an investor at a window weighs two glowing objects in his hands - a thermometer and a % rail - question marks blink over each'
+    cut: hard
+    sfx: hum+ping
+    needs:
+    - surprise
+    fallback:
+      view:
+        lat: 40.71
+        lon: -74.0
+        span: 7
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+      pulse: *id001
+  - id: 12c
+    dur: 2.79
+    kind: map
+    atype: ten_years_ahead
+    scene:
+      scroll:
+        decades:
+        - YR 1
+        - YR 2
+        - YR 4
+        - YR 6
+        - YR 8
+        - YR 10
+        at: 0.0
+        dur: 2.0
+        ships_per: 0
+        stop_at: 5
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pan-l: ten years of panels glide past into the distance and stop on year ten'
+    cut: hard
+    sfx: long whoosh
+- i: 13
+  text: And here is the twist. The December hike was no surprise. Traders had expected it for weeks, so it was already baked into bond prices
+    before the vote.
+  shots:
+  - id: 13a
+    dur: 2.71
+    kind: map
+    atype: twist_callback
+    scene:
+      rate_split:
+        left:
+          name: FED FUNDS
+          from: 4.0
+          to: 4.25
+          color: gold
+          dir: up
+          at: 0.0
+        right:
+          name: FREDDIE MAC AVG
+          from: 7.23
+          to: 7.15
+          color: teal
+          dir: down
+          at: 0.8
+          icon: house
+        chips:
+        - text: DEC 10
+          side: left
+        - text: DEC 17
+          side: right
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push (fast): the hook''s split screen snaps back - gold up, teal down - with a sharp sting'
+    cut: hard
+    sfx: impact
+    needs:
+    - rate_split
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+  - id: 13b
+    dur: 2.4
+    kind: map
+    atype: market_odds
+    scene:
+      yield_desk:
+        mode: odds
+        at: 0.0
+        swing_at: 0.4
+        to: 0.95
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: the trading desk again - a big odds dial on the main screen swings almost all the way to the gold up-arrow side and stays there;
+      traders barely look up'
+    cut: hard
+    sfx: dial whirr
+    needs:
+    - yield_desk
+    fallback:
+      view:
+        lat: 40.71
+        lon: -74.0
+        span: 7
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      src: Federal Reserve
+      pulse: *id001
+  - id: 13c
+    dur: 2.75
+    kind: map
+    atype: weeks_ahead
+    scene:
+      calendar_rd:
+        mode: weeks
+        month: DEC
+        circle: 9
+        at: 0.0
+        pins_at: 0.5
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: a December wall calendar - the 9th is already circled gold, sticky pins from many hands pop onto it while the earlier weeks tick
+      by'
+    cut: hard
+    sfx: pin pops
+    needs:
+    - calendar_rd
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      src: Federal Reserve
+      pulse:
+      - lat: 38.8927
+        lon: -77.0459
+        color: gold
+        at: 0.2
+        n: 2
+  - id: 13d
+    dur: 3.66
+    kind: map
+    atype: baked_in
+    scene:
+      view:
+        lat: 40.71
+        lon: -74.0
+        span: 7
+      names: false
+      fill:
+      - c: United States of America
+        color: '#16324a'
+        at: 0.0
+      chart:
+        title: ''
+        kind: line
+        series:
+        - - 0
+          - 0.2
+        - - 0.2
+          - 0.32
+        - - 0.4
+          - 0.55
+        - - 0.6
+          - 0.7
+        - - 0.75
+          - 0.72
+        - - 0.9
+          - 0.71
+        - - 1.0
+          - 0.72
+        marks:
+        - x: 0.75
+          label: DEC 9
+        at: 0.2
+        dur: 2.6
+        real: false
+      pulse: *id001
+      src: illustrative
+    cam: 'fly: over New York a gold line builds - it does all its climbing in the weeks before, then runs flat straight through the DEC 9 marker'
+    cut: hard
+    sfx: draw+ping
+    cam_from:
+      lat: 39.5
+      lon: -77.0
+      span: 20
+- i: 14
+  text: When the announcement finally came, there was nothing new left to react to. In the days after the vote, the ten-year yield eased, and
+    mortgage rates followed it down.
+  shots:
+  - id: 14a
+    dur: 2.79
+    kind: map
+    atype: gavel_again
+    scene:
+      fed_vote:
+        n: 12
+        'yes': 12
+        at: -1.0
+        tick_every: 0.05
+        tally: true
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: the twelve behind the table, roll call already done - the gavel comes down'
+    cut: hard
+    sfx: gavel
+    needs:
+    - fed_vote
+    fallback:
+      view:
+        lat: 38.9
+        lon: -80.0
+        span: 16
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      src: Federal Reserve
+      pulse:
+      - lat: 38.8927
+        lon: -77.0459
+        color: gold
+        at: 0.2
+        n: 2
+  - id: 14b
+    dur: 2.7
+    kind: map
+    atype: market_shrug
+    scene:
+      yield_desk:
+        mode: flat
+        at: 0.0
+        mark_at: 0.4
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: on the trading screens the gold line runs straight through the announcement marker without a bump; the trader leans back and
+      shrugs'
+    cut: hard
+    sfx: hum
+    needs:
+    - yield_desk
+    fallback:
+      view:
+        lat: 40.71
+        lon: -74.0
+        span: 7
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      src: Federal Reserve
+      pulse: *id001
+  - id: 14c
+    dur: 2.75
+    kind: map
+    atype: ten_year_eases
+    scene:
+      yield_line:
+        mode: one
+        series:
+        - - DEC 8
+          - 5.0
+        - - DEC 9
+          - 4.97
+        - - DEC 11
+          - 4.93
+        - - DEC 14
+          - 4.88
+        - - DEC 15
+          - 4.84
+        mark: DEC 9
+        at: 0.0
+        dur: 2.6
+        src: U.S. TREASURY
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pan-r: a clean gold line chart draws day by day after the vote marker and slides down step by step, the last point glowing'
+    cut: hard
+    sfx: draw+drop
+    needs:
+    - yield_line
+    fallback:
+      view:
+        lat: 40.71
+        lon: -74.0
+        span: 7
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      src: Federal Reserve
+      pulse: *id001
+  - id: 14d
+    dur: 2.96
+    kind: map
+    atype: mortgage_follows
+    scene:
+      rate_stack:
+        mode: follow
+        ten:
+        - 5.0
+        - 4.84
+        mortgage:
+        - 7.23
+        - 7.15
+        at: 0.0
+        lag: 0.7
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: the gold slab sinks a notch - a beat later the teal mortgage slab with its little house follows it down'
+    cut: hard
+    sfx: drop x2
+    needs:
+    - rate_stack
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+      counter:
+      - lat: 39
+        lon: -97
+        from: 7.23
+        to: 7.15
+        unit: '%'
+        dec: 2
+        at: 0.3
+        dur: 1.6
+        color: teal
+- i: 15
+  text: Now look at the gap. This week the ten-year yield sat just under five percent. The average mortgage was seven point one five.
+  shots:
+  - id: 15a
+    dur: 2.79
+    kind: map
+    atype: two_levels
+    scene:
+      rate_rail:
+        mode: pair
+        name: ''
+        levels:
+        - - 4.97
+          - gold
+        - - 7.15
+          - teal
+        at: 0.0
+        scale:
+        - 0
+        - 8
+        gap_glow_at: 0.8
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: the full 0-8% rail with two blocks on it - gold low, teal high with its house - and the empty space between them lights up'
+    cut: hard
+    sfx: whoosh+ping
+    needs:
+    - rate_rail
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+      counter:
+      - lat: 39
+        lon: -97
+        from: 7.23
+        to: 7.15
+        unit: '%'
+        dec: 2
+        at: 0.2
+        dur: 1.4
+        color: teal
+  - id: 15b
+    dur: 3.45
+    kind: map
+    atype: wall_street_yield
+    scene:
+      view:
+        lat: 40.71
+        lon: -74.0
+        span: 7
+      names: false
+      fill:
+      - c: United States of America
+        color: '#16324a'
+        at: 0.0
+      pulse: *id001
+      counter:
+      - lat: 40.2
+        lon: -74.6
+        from: 4.84
+        to: 4.97
+        unit: '% 10-YR'
+        dec: 2
+        at: 0.3
+        dur: 1.8
+        color: gold
+      src: U.S. Treasury, Dec 17
+    cam: 'fly: down onto lower Manhattan at night, a gold counter beside Wall Street settles just under 5'
+    cut: hard
+    sfx: tick+ping
+    cam_from:
+      lat: 40.0
+      lon: -76.5
+      span: 12
+  - id: 15c
+    dur: 3.88
+    kind: map
+    atype: national_mortgage
+    scene:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      icons:
+      - kind: house
+        lat: 33.45
+        lon: -112.07
+        at: 0.1
+        count: 1
+        size: 1.6
+        color: '#eef4f2'
+      - kind: house
+        lat: 32.78
+        lon: -96.8
+        at: 0.22
+        count: 1
+        size: 1.6
+        color: '#eef4f2'
+      - kind: house
+        lat: 39.74
+        lon: -104.99
+        at: 0.33999999999999997
+        count: 1
+        size: 1.6
+        color: '#eef4f2'
+      - kind: house
+        lat: 28.54
+        lon: -81.38
+        at: 0.45999999999999996
+        count: 1
+        size: 1.6
+        color: '#eef4f2'
+      - kind: house
+        lat: 35.23
+        lon: -80.84
+        at: 0.58
+        count: 1
+        size: 1.6
+        color: '#eef4f2'
+      - kind: house
+        lat: 36.17
+        lon: -86.78
+        at: 0.7
+        count: 1
+        size: 1.6
+        color: '#eef4f2'
+      - kind: house
+        lat: 39.96
+        lon: -82.99
+        at: 0.82
+        count: 1
+        size: 1.6
+        color: '#eef4f2'
+      counter:
+      - lat: 39
+        lon: -97
+        from: 7.23
+        to: 7.15
+        unit: '% 30-YR AVG'
+        dec: 2
+        at: 0.3
+        dur: 1.6
+        color: teal
+      src: Freddie Mac PMMS, Dec 17
+    cam: 'pull: out from New York over the whole teal US - houses pop up and the national counter settles'
+    cut: hard
+    sfx: tick+ping
+- i: 16
+  text: That difference, about two and a quarter points this month, is the lender's cushion.
+  shots:
+  - id: 16a
+    dur: 3.12
+    kind: map
+    atype: nine_quarters
+    scene:
+      rate_stack:
+        mode: quarters
+        ten: 4.97
+        mortgage: 7.15
+        n: 9
+        at: 0.0
+        every: 0.22
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: quarter-point slices drop into the gap one after another and stack up until it is full'
+    cut: hard
+    sfx: click x9
+    needs:
+    - rate_stack
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+  - id: 16b
+    dur: 2.77
+    kind: map
+    atype: lender_cushion
+    scene:
+      bank_night:
+        mode: cushion
+        at: 0.0
+        squish_at: 0.4
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: a small bank building settles onto a soft teal pillow block that rests on the gold slab - it squishes and holds'
+    cut: hard
+    sfx: squish
+    needs:
+    - bank_night
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+      pulse:
+      - lat: 39
+        lon: -97
+        color: teal
+        at: 0.3
+        n: 2
+- i: 17
+  text: Part of it pays for risk. Most mortgages can be paid off early, so if rates drop, homeowners refinance and investors lose their high interest
+    just when they want it most.
+  shots:
+  - id: 17a
+    dur: 2.78
+    kind: map
+    atype: risk_shield
+    scene:
+      bond_card:
+        mode: risk
+        at: 0.0
+        shield_at: 0.5
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: close on the teal mortgage bond again - an amber shield builds over it, plate by plate'
+    cut: hard
+    sfx: clank x3
+    needs:
+    - bond_card
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+  - id: 17b
+    dur: 2.4
+    kind: map
+    atype: paid_off_early
+    scene:
+      term_ribbon:
+        mode: cut
+        at: 0.0
+        cut_at: 0.9
+        at_year: 7
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pan-l: the thirty-year teal ribbon unrolls - scissors snip it short a few years in and the long rest falls away'
+    cut: hard
+    sfx: snip
+    needs:
+    - term_ribbon
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+  - id: 17c
+    dur: 2.75
+    kind: map
+    atype: refinance
+    scene:
+      home_letter:
+        mode: refi
+        people: 2
+        rate_from: 7.15
+        rate_to: 6.4
+        at: 0.0
+        drop_at: 0.3
+        sign_at: 1.4
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: the same couple at their kitchen table - the rate on a new letter drops, they sign it and the old letter slides away'
+    cut: hard
+    sfx: paper+pen
+    needs:
+    - home_letter
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+      pulse:
+      - lat: 39
+        lon: -97
+        color: teal
+        at: 0.3
+        n: 2
+  - id: 17d
+    dur: 3.97
+    kind: map
+    atype: investor_loses
+    scene:
+      bond_bundle:
+        mode: cutoff
+        at: 0.0
+        cut_at: 1.0
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: a stream of gold coins flows from a house to an investor - it snaps off with a red X and the investor shrugs, left with a thin
+      trickle'
+    cut: hard
+    sfx: coins+cut
+    needs:
+    - bond_bundle
+    fallback:
+      view:
+        lat: 40.71
+        lon: -74.0
+        span: 7
+      names: false
+      fill:
+      - c: United States of America
+        color: red
+        at: 0.0
+      src: Federal Reserve
+      xs:
+      - lat: 40.71
+        lon: -74.0
+- i: 18
+  text: 'Part of it pays for the work: checking your income, servicing the loan for decades, and covering the few loans that go bad.'
+  shots:
+  - id: 18a
+    dur: 2.78
+    kind: map
+    atype: income_check
+    scene:
+      loan_office:
+        mode: income
+        at: 0.0
+        stubs: 3
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: top-down on the loan officer''s desk - pay stubs slide in, a magnifier glides over them and green ticks land'
+    cut: hard
+    sfx: paper+tick x3
+    needs:
+    - loan_office
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+  - id: 18b
+    dur: 2.75
+    kind: map
+    atype: servicing_decades
+    scene:
+      term_ribbon:
+        mode: service
+        at: 0.0
+        bills: 12
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pan-r: monthly envelopes loop round and round along the long teal ribbon, year marks sliding by'
+    cut: hard
+    sfx: paper flicks
+    needs:
+    - term_ribbon
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+  - id: 18c
+    dur: 2.81
+    kind: map
+    atype: few_go_bad
+    scene:
+      view:
+        lat: 33.45
+        lon: -112.07
+        span: 3
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      icons:
+      - kind: house
+        lat: 33.62
+        lon: -112.55
+        at: 0.1
+        count: 8
+        size: 1.6
+        color: '#eef4f2'
+      - kind: house
+        lat: 33.5
+        lon: -112.55
+        at: 0.25
+        count: 8
+        size: 1.6
+        color: '#eef4f2'
+      - kind: house
+        lat: 33.379999999999995
+        lon: -112.55
+        at: 0.4
+        count: 8
+        size: 1.6
+        color: '#eef4f2'
+      - kind: house
+        lat: 33.26
+        lon: -112.55
+        at: 0.5499999999999999
+        count: 8
+        size: 1.6
+        color: '#eef4f2'
+      xs:
+      - lat: 33.5
+        lon: -112.1
+      - lat: 33.26
+        lon: -111.86
+      src: illustrative
+    cam: 'drift: rows of houses on a suburban grid pop in, then two of them get a red X'
+    cut: hard
+    sfx: pop x4+buzz
+    cam_from:
+      lat: 33.45
+      lon: -112.07
+      span: 8
+- i: 19
+  text: So the simple rule is this. Your mortgage rate is roughly the ten-year yield plus that gap. Watch the ten-year, and you see your mortgage
+    moving days before the weekly mortgage survey reports it.
+  shots:
+  - id: 19a
+    dur: 2.79
+    kind: map
+    atype: path_lit
+    scene:
+      mystery_path:
+        stations:
+        - bank
+        - bond
+        - scale
+        - ruler
+        at: 0.0
+        dot_dur: 2.2
+        end: card
+        lit: true
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pan-r: the dotted path from the start - now every station is already lit, the teal dot races through to the card'
+    cut: hard
+    sfx: whoosh+ping
+    needs:
+    - mystery_path
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+  - id: 19b
+    dur: 4.0
+    kind: map
+    atype: rule_sum
+    scene:
+      rate_stack:
+        mode: sum
+        ten: 4.97
+        gap: 2.18
+        mortgage: 7.15
+        at: 0.0
+        snap_at: 1.6
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: the gold slab drops in, the teal cushion snaps on top of it and the pair becomes a house''s rate tag that clicks into place'
+    cut: hard
+    sfx: snap+chime
+    needs:
+    - rate_stack
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+  - id: 19c
+    dur: 2.75
+    kind: map
+    atype: watch_ten_year
+    scene:
+      yield_desk:
+        mode: watch
+        at: 0.0
+        spot_at: 0.3
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: a spotlight swings across the dark trading desk and lands on the 10-year screen'
+    cut: hard
+    sfx: whoosh
+    needs:
+    - yield_desk
+    fallback:
+      view:
+        lat: 40.71
+        lon: -74.0
+        span: 7
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      src: Federal Reserve
+      pulse: *id001
+  - id: 19d
+    dur: 4.01
+    kind: map
+    atype: lag
+    scene:
+      yield_line:
+        mode: lag
+        at: 0.0
+        dur: 3.0
+        lag_days: 3
+        survey: THU
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: two lines on one chart - the gold 10-year line moves first, the teal mortgage line copies its shape a few days later; a lag arrow
+      spans the gap and a weekly Thursday stamp lands late'
+    cut: hard
+    sfx: draw+stamp
+    needs:
+    - yield_line
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+- i: 20
+  text: Now, what does all this mean in real dollars? Take that four hundred thousand dollar loan over thirty years.
+  shots:
+  - id: 20a
+    dur: 3.54
+    kind: map
+    atype: real_dollars
+    scene:
+      payment_meter:
+        mode: dollars
+        at: 0.0
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: a stack of dollar bills riffles on a dark desk, a gold $ counter spins up behind it'
+    cut: hard
+    sfx: riffle+tick
+    needs:
+    - payment_meter
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      src: Federal Reserve
+  - id: 20b
+    dur: 4.35
+    kind: map
+    atype: loan_ribbon
+    scene:
+      term_ribbon:
+        mode: loan
+        at: 0.0
+        amount: 400000
+        build_at: 0.3
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: a house with a gold coin tower building beside it to 400,000, then the thirty-year teal ribbon wraps round them'
+    cut: hard
+    sfx: coin build
+    needs:
+    - term_ribbon
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+- i: 21
+  text: At seven point one five percent, principal and interest come to about two thousand seven hundred dollars a month.
+  shots:
+  - id: 21a
+    dur: 2.8
+    kind: map
+    atype: rate_lands
+    scene:
+      rate_rail:
+        mode: level
+        name: ''
+        level: 7.15
+        color: teal
+        at: 0.0
+        land_at: 0.3
+        scale:
+        - 0
+        - 8
+        icon: house
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: the teal block with its house drops onto 7.15 on the rail and locks with a ping'
+    cut: hard
+    sfx: drop+ping
+    needs:
+    - rate_rail
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+  - id: 21b
+    dur: 4.59
+    kind: map
+    atype: monthly_bill
+    scene:
+      payment_meter:
+        mode: bill
+        at: 0.0
+        amount: 2701.63
+        interest: 2383.33
+        principal: 318.3
+        slide_at: 0.3
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: a bill slides out of a mailbox, its counter spins to 2,702 and splits into a huge interest bar and a thin principal bar (first
+      payment)'
+    cut: hard
+    sfx: paper+ding
+    needs:
+    - payment_meter
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+- i: 22
+  text: One year ago, the average rate was about six point two percent. The same loan then cost about two thousand four hundred and fifty dollars
+    a month.
+  shots:
+  - id: 22a
+    dur: 2.76
+    kind: map
+    atype: year_back
+    scene:
+      calendar_rd:
+        mode: back
+        months: 12
+        at: 0.0
+        dur: 2.0
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: calendar pages flip backwards, a whole year of them, until the last one lands'
+    cut: hard
+    sfx: rewind
+    needs:
+    - calendar_rd
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+  - id: 22b
+    dur: 2.75
+    kind: map
+    atype: letter_then
+    scene:
+      home_letter:
+        mode: ago
+        people: 2
+        rate_from: 6.21
+        rate_to: 6.21
+        at: 0.0
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pan-r: the couple''s kitchen in warmer daylight - an older letter on the table, its rate digits settle on the lower number'
+    cut: hard
+    sfx: paper
+    needs:
+    - home_letter
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+  - id: 22c
+    dur: 4.68
+    kind: map
+    atype: bill_then
+    scene:
+      payment_meter:
+        mode: bill_ago
+        at: 0.0
+        amount: 2452.47
+        slide_at: 0.2
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: the mailbox again in the lighter year-ago palette, a bill slides out and its counter stops lower'
+    cut: hard
+    sfx: paper+ding
+    needs:
+    - payment_meter
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+- i: 23
+  text: That is about two hundred and fifty dollars more every month, for the same house. Over thirty years, close to ninety thousand dollars.
+  shots:
+  - id: 23a
+    dur: 3.57
+    kind: map
+    atype: the_difference
+    scene:
+      scale:
+        mode: bills
+        a: 2452.47
+        b: 2701.63
+        at: 0.0
+        tip_at: 0.6
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: the balance scale returns with the two monthly bills on its pans - this year''s side drops, the extra slice glows red and a small
+      counter rolls to +249'
+    cut: hard
+    sfx: creak+thud
+    needs:
+    - scale
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: red
+        at: 0.0
+      src: Federal Reserve
+  - id: 23b
+    dur: 3.1
+    kind: map
+    atype: jar_fills
+    scene:
+      coin_jar:
+        mode: fill
+        at: 0.0
+        color: red
+        years: 30
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: red coins drop into a big jar month after month while year marks slide past behind it, the jar fills'
+    cut: hard
+    sfx: coins pour
+    needs:
+    - coin_jar
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: red
+        at: 0.0
+      src: Federal Reserve
+  - id: 23c
+    dur: 3.09
+    kind: map
+    atype: ninety_thousand
+    scene:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: '#5a2520'
+        at: 0.0
+      counter:
+      - lat: 39
+        lon: -97
+        from: 0
+        to: 89697
+        unit: $ / 30 YRS
+        at: 0.2
+        dur: 2.2
+        color: red
+      pulse:
+      - lat: 33.45
+        lon: -112.07
+        color: red
+        at: 0.3
+        n: 1
+      - lat: 32.78
+        lon: -96.8
+        color: red
+        at: 0.44999999999999996
+        n: 1
+      - lat: 39.74
+        lon: -104.99
+        color: red
+        at: 0.6
+        n: 1
+      - lat: 28.54
+        lon: -81.38
+        color: red
+        at: 0.75
+        n: 1
+      - lat: 35.23
+        lon: -80.84
+        color: red
+        at: 0.8999999999999999
+        n: 1
+      - lat: 36.17
+        lon: -86.78
+        color: red
+        at: 1.05
+        n: 1
+      src: P+I, $400K, 30-yr fixed
+    cam: 'fly: out over the whole US, red rings pop in city after city while the big red counter climbs to 89,697'
+    cut: hard
+    sfx: tick+ping
+    cam_from:
+      lat: 33.45
+      lon: -112.07
+      span: 12
+- i: 24
+  text: And every quarter point matters. On this loan, a move of just a quarter of a point in the mortgage rate is roughly sixty-eight dollars
+    a month.
+  shots:
+  - id: 24a
+    dur: 2.76
+    kind: map
+    atype: quarter_on_mortgage
+    scene:
+      rate_quarter:
+        from: 7.15
+        to: 7.4
+        at: 0.0
+        lift_at: 0.5
+        color: teal
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: the magnifier slides onto the teal mortgage rail; one quarter slice lifts out of a whole point'
+    cut: hard
+    sfx: click+ping
+    needs:
+    - rate_quarter
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+  - id: 24b
+    dur: 3.85
+    kind: map
+    atype: quarter_nudge
+    scene:
+      rate_rail:
+        mode: nudge
+        name: ''
+        from: 7.15
+        to: 7.4
+        color: teal
+        at: 0.0
+        nudge_at: 0.8
+        readout:
+          from: 2701.63
+          to: 2769.52
+          unit: $/MO
+        scale:
+        - 6
+        - 8
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: the teal block nudges up one quarter notch and a payment readout beside it ticks up'
+    cut: hard
+    sfx: tick+ping
+    needs:
+    - rate_rail
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+  - id: 24c
+    dur: 3.0
+    kind: map
+    atype: sixty_eight
+    scene:
+      coin_jar:
+        mode: stacks
+        n: 12
+        value: 68
+        at: 0.0
+        every: 0.18
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: twelve small coin stacks pop up in a row, one for each month'
+    cut: hard
+    sfx: pop x12
+    needs:
+    - coin_jar
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      src: Federal Reserve
+- i: 25
+  text: So what comes next? The Fed's own officials now pencil in a median rate of four point six percent by the end of next year. That points
+    to more hikes, not cuts.
+  shots:
+  - id: 25a
+    dur: 2.8
+    kind: map
+    atype: what_next
+    scene:
+      fed_ext:
+        at: 0.0
+        walkers: 3
+        time: dusk
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: the Fed building at dusk, lights coming on, a few figures leaving down the steps'
+    cut: hard
+    sfx: whoosh
+    needs:
+    - fed_ext
+    fallback:
+      view:
+        lat: 38.9
+        lon: -80.0
+        span: 16
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      src: Federal Reserve
+      pulse:
+      - lat: 38.8927
+        lon: -77.0459
+        color: gold
+        at: 0.2
+        n: 2
+  - id: 25b
+    dur: 3.4
+    kind: map
+    atype: dot_plot
+    scene:
+      dot_plot:
+        at: 0.0
+        drop_every: 0.12
+        median: 4.6
+        today: 4.125
+        dots:
+        - 4.1
+        - 4.4
+        - 4.4
+        - 4.6
+        - 4.6
+        - 4.6
+        - 4.6
+        - 4.6
+        - 4.6
+        - 4.6
+        - 4.9
+        - 4.9
+        - 4.9
+        - 4.9
+        - 5.1
+        - 5.1
+        - 4.1
+        - 4.4
+        - 4.6
+        src: FOMC SEP, DEC 9
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: nineteen gold dots drop onto a rate grid one by one; the middle one glows above today''s line'
+    cut: hard
+    sfx: dot drops
+    needs:
+    - dot_plot
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      src: Federal Reserve
+  - id: 25c
+    dur: 2.75
+    kind: map
+    atype: more_steps
+    scene:
+      rate_steps:
+        steps:
+        - - SEP 16
+          - 3.75
+          - 4.0
+        - - DEC 9
+          - 4.0
+          - 4.25
+        - - ''
+          - 4.25
+          - 4.5
+        - - ''
+          - 4.5
+          - 4.75
+        ghost_from: 2
+        at: 0.0
+        climb_at: 0.3
+        count: false
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: the hike staircase again - two new dashed ghost steps appear above the last one'
+    cut: hard
+    sfx: thud+whoosh
+    needs:
+    - rate_steps
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      src: Federal Reserve
+  - id: 25d
+    dur: 3.41
+    kind: map
+    atype: up_not_down
+    scene:
+      fed_dial:
+        mode: up2
+        at: 0.0
+        turn_at: 0.4
+        from: 4.25
+        to: 4.6
+        x_down: true
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pan-r: the gold hand turns the Fed dial two more clicks up; a teal down arrow beside it gets a red X'
+    cut: hard
+    sfx: click x2+buzz
+    needs:
+    - fed_dial
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      src: Federal Reserve
+      pulse:
+      - lat: 38.8927
+        lon: -77.0459
+        color: gold
+        at: 0.2
+        n: 2
+- i: 26
+  text: But remember the lesson of this week. Those hikes are already a forecast, and forecasts are already in the ten-year yield.
+  shots:
+  - id: 26a
+    dur: 2.94
+    kind: map
+    atype: lesson_board
+    scene:
+      rate_board:
+        rows:
+        - - DEC 3
+          - 7.21
+        - - DEC 10
+          - 7.23
+        - - DEC 17
+          - 7.15
+        hi: 2
+        at: -1.0
+        flip_at: 0.4
+        ghost_up_at: null
+        src: FREDDIE MAC PMMS
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: the split-flap board from the start - the 7.15 row flaps once more and glows'
+    cut: hard
+    sfx: flap
+    needs:
+    - rate_board
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+  - id: 26b
+    dur: 2.75
+    kind: map
+    atype: forecast_ghosts
+    scene:
+      dot_plot:
+        mode: ghost
+        at: -1.0
+        lift_at: 0.3
+        median: 4.6
+        today: 4.125
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: the dots rise off the grid as dashed gold ghosts and drift to the right'
+    cut: hard
+    sfx: whoosh
+    needs:
+    - dot_plot
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      src: Federal Reserve
+  - id: 26c
+    dur: 3.2
+    kind: map
+    atype: already_in
+    scene:
+      rate_stack:
+        mode: absorb
+        ten: 4.97
+        blocks: 2
+        at: 0.0
+        absorb_at: 0.5
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: two ghost hike blocks slide into the gold 10-year slab and vanish inside it - the slab barely moves'
+    cut: hard
+    sfx: absorb whoosh
+    needs:
+    - rate_stack
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      src: Federal Reserve
+- i: 27
+  text: 'What moves your mortgage now is anything that surprises the bond market: a hot inflation report, a weak jobs number, or a sudden rush
+    of government borrowing.'
+  shots:
+  - id: 27a
+    dur: 3.95
+    kind: map
+    atype: surprise_jolt
+    scene:
+      yield_desk:
+        mode: jolt
+        at: 0.0
+        jolt_at: 1.6
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: the trading desk - the calm gold line suddenly jerks, the screens flash and the trader sits up'
+    cut: hard
+    sfx: jolt+impact
+    needs:
+    - yield_desk
+    fallback:
+      view:
+        lat: 40.71
+        lon: -74.0
+        span: 7
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      src: Federal Reserve
+      pulse: *id001
+  - id: 27b
+    dur: 3.2
+    kind: map
+    atype: hot_and_weak
+    scene:
+      surprise:
+        mode: cards
+        items:
+        - thermometer_hot
+        - jobs_weak
+        at: 0.0
+        every: 1.5
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: a red-hot thermometer card bursts in and the line behind it jumps; then a jobs bar chart card with a short last bar and the line
+      jerks again'
+    cut: hard
+    sfx: jolt x2
+    needs:
+    - surprise
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: red
+        at: 0.0
+      src: Federal Reserve
+  - id: 27c
+    dur: 3.14
+    kind: map
+    atype: borrowing_rush
+    scene:
+      view:
+        lat: 40.0
+        lon: -76.5
+        span: 12
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      movers:
+      - icon: dot
+        pts:
+        - - 38.8927
+          - -77.0459
+        - - 39.9
+          - -75.2
+        - - 40.71
+          - -74.0
+        n: 14
+        period: 1.6
+        color: gold
+        at: 0.2
+        loop: true
+      pulse:
+      - lat: 38.8927
+        lon: -77.0459
+        color: gold
+        at: 0.1
+        n: 2
+      - *id002
+      src: U.S. Treasury
+    cam: 'fly: a rush of gold notes streams out of Washington up to New York'
+    cut: hard
+    sfx: whoosh+ping
+    cam_from:
+      lat: 38.9
+      lon: -80.0
+      span: 16
+- i: 28
+  text: And the ten-year did not sit still. By the day that survey came out, it was already climbing again, toward five percent. If it stays there,
+    mortgage rates will likely follow it up.
+  shots:
+  - id: 28a
+    dur: 2.86
+    kind: map
+    atype: not_still
+    scene:
+      ticker:
+        name: 10-YR
+        at: 0.0
+        jump_at: 1.3
+        dur: 2.4
+        cities: []
+        illustrative: true
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pan-r: the terminal wall - the main line will not sit still and jumps up'
+    cut: hard
+    sfx: ticks+thud
+  - id: 28b
+    dur: 4.35
+    kind: map
+    atype: climbing_again
+    scene:
+      yield_line:
+        mode: climb
+        series:
+        - - DEC 14
+          - 4.88
+        - - DEC 15
+          - 4.84
+        - - DEC 16
+          - 4.91
+        - - DEC 17
+          - 4.97
+        target: 5.0
+        at: 0.0
+        dur: 3.0
+        src: U.S. TREASURY
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: the gold line turns up again day by day toward a dashed line just above it'
+    cut: hard
+    sfx: riser
+    needs:
+    - yield_line
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      src: Federal Reserve
+  - id: 28c
+    dur: 2.75
+    kind: map
+    atype: couple_worry
+    scene:
+      home_letter:
+        mode: worried
+        people: 2
+        at: 0.0
+        q_at: 0.6
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: the couple at the kitchen table glance at a phone showing an upward line'
+    cut: hard
+    sfx: hum
+    needs:
+    - home_letter
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+  - id: 28d
+    dur: 3.16
+    kind: map
+    atype: likely_follow
+    scene:
+      rate_stack:
+        mode: follow_up
+        ten:
+        - 4.84
+        - 4.97
+        mortgage:
+        - 7.15
+        - 7.3
+        dashed: true
+        at: 0.0
+        lag: 0.8
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: the gold slab nudges up and a dashed teal ghost of the mortgage slab rises after it'
+    cut: hard
+    sfx: rise x2
+    needs:
+    - rate_stack
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+- i: 29
+  text: So the next time you hear that the Fed raised or cut rates, do not stop at the headline. Check the ten-year Treasury yield, add the gap,
+    and you will know your mortgage rate before the news does.
+  shots:
+  - id: 29a
+    dur: 2.94
+    kind: map
+    atype: next_headline
+    scene:
+      home_tv:
+        people: 3
+        at: 0.0
+        screen: rates_up
+        glow: red
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: the family on the sofa, the red news screen flashing again'
+    cut: hard
+    sfx: tv hum
+    needs:
+    - home_tv
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: red
+        at: 0.0
+      src: Federal Reserve
+  - id: 29b
+    dur: 2.75
+    kind: map
+    atype: look_past
+    scene:
+      view:
+        lat: 40.0
+        lon: -76.5
+        span: 12
+      names: false
+      fill:
+      - c: United States of America
+        color: '#16324a'
+        at: 0.0
+      pulse:
+      - lat: 38.8927
+        lon: -77.0459
+        color: red
+        at: 0.1
+        n: 2
+      - lat: 40.71
+        lon: -74.0
+        color: gold
+        at: 1.0
+        n: 3
+      arrows:
+      - pts:
+        - - 38.8927
+          - -77.0459
+        - - 40.71
+          - -74.0
+        label: ''
+        color: gold
+        at: 0.4
+        dur: 1.0
+      src: Natural Earth
+    cam: 'fly: from the red ring on Washington the camera follows a gold arrow straight to New York'
+    cut: hard
+    sfx: whoosh+ping
+    cam_from:
+      lat: 38.9
+      lon: -80.0
+      span: 16
+  - id: 29c
+    dur: 2.95
+    kind: map
+    atype: reveal
+    scene:
+      mystery:
+        at: -2.0
+        reveal_at: 0.3
+        value: 4.97
+        seal: 10Y
+        walkers: 4
+        pulse_every: 1.0
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: the sealed card - the frost wipes away and the number sharpens: the 10-year yield, glowing gold'
+    cut: hard
+    sfx: reveal hit
+    needs:
+    - mystery
+    fallback:
+      view:
+        lat: 40.71
+        lon: -74.0
+        span: 7
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      src: Federal Reserve
+      pulse: *id001
+  - id: 29d
+    dur: 3.74
+    kind: map
+    atype: before_the_news
+    scene:
+      rate_stack:
+        mode: sum
+        ten: 4.97
+        gap: 2.18
+        mortgage: 7.15
+        at: 0.0
+        snap_at: 0.6
+        paper_at: 2.4
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: gold slab plus teal cushion snap into the house''s rate tag - a newspaper slides in late beside it'
+    cut: hard
+    sfx: snap+chime
+    needs:
+    - rate_stack
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+- i: 30
+  text: This video is education only, not financial advice. If you want the numbers behind your next loan, every week, subscribe to Rate Desk.
+  shots:
+  - id: 30a
+    dur: 4.46
+    kind: map
+    atype: calm_close
+    scene:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      pulse:
+      - lat: 33.45
+        lon: -112.07
+        color: teal
+        at: 0.3
+        n: 1
+      - lat: 32.78
+        lon: -96.8
+        color: teal
+        at: 0.7
+        n: 1
+      - lat: 39.74
+        lon: -104.99
+        color: teal
+        at: 1.1
+        n: 1
+      - lat: 28.54
+        lon: -81.38
+        color: teal
+        at: 1.5000000000000002
+        n: 1
+      - lat: 35.23
+        lon: -80.84
+        color: teal
+        at: 1.9000000000000001
+        n: 1
+      - lat: 36.17
+        lon: -86.78
+        color: teal
+        at: 2.3
+        n: 1
+      - lat: 39.96
+        lon: -82.99
+        color: teal
+        at: 2.7
+        n: 1
+      - lat: 45.52
+        lon: -122.68
+        color: teal
+        at: 3.1
+        n: 1
+      icons:
+      - kind: house
+        lat: 33.45
+        lon: -112.07
+        at: 0.2
+        count: 1
+        size: 1.6
+        color: '#eef4f2'
+      - kind: house
+        lat: 32.78
+        lon: -96.8
+        at: 0.5
+        count: 1
+        size: 1.6
+        color: '#eef4f2'
+      - kind: house
+        lat: 39.74
+        lon: -104.99
+        at: 0.8
+        count: 1
+        size: 1.6
+        color: '#eef4f2'
+      - kind: house
+        lat: 28.54
+        lon: -81.38
+        at: 1.0999999999999999
+        count: 1
+        size: 1.6
+        color: '#eef4f2'
+      - kind: house
+        lat: 35.23
+        lon: -80.84
+        at: 1.4
+        count: 1
+        size: 1.6
+        color: '#eef4f2'
+      - kind: house
+        lat: 36.17
+        lon: -86.78
+        at: 1.7
+        count: 1
+        size: 1.6
+        color: '#eef4f2'
+      - kind: house
+        lat: 39.96
+        lon: -82.99
+        at: 1.9999999999999998
+        count: 1
+        size: 1.6
+        color: '#eef4f2'
+      - kind: house
+        lat: 45.52
+        lon: -122.68
+        at: 2.3000000000000003
+        count: 1
+        size: 1.6
+        color: '#eef4f2'
+      src: Freddie Mac PMMS, U.S. Treasury, Federal Reserve
+    cam: 'drift: a slow pull across the calm teal US, houses glowing in city after city'
+    cut: hard
+    sfx: soft ping
+    cam_from:
+      lat: 38.5
+      lon: -97.0
+      span: 30
+  - id: 30b
+    dur: 3.2
+    kind: map
+    atype: next_week
+    scene:
+      rate_board:
+        rows:
+        - - DEC 10
+          - 7.23
+        - - DEC 17
+          - 7.15
+        - - DEC 24
+          - null
+        hi: 2
+        at: 0.0
+        flip_at: 0.6
+        ghost_up_at: null
+        src: FREDDIE MAC PMMS
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: the board flaps a new empty row for next week, its digits spinning'
+    cut: hard
+    sfx: flap
+    needs:
+    - rate_board
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve
+  - id: 30c
+    dur: 2.79
+    kind: map
+    atype: outro
+    scene:
+      outro:
+        at: 0.0
+        ring_at: 0.4
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: a teal % mark settles on the desk under the lamp, a bell icon rings and a teal ring pulses'
+    cut: hard
+    sfx: outro sting
+    needs:
+    - outro
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: teal
+        at: 0.0
+      src: Federal Reserve

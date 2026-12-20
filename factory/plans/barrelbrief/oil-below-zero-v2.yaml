@@ -1,0 +1,6064 @@
+# DIRECTOR PLAN v2 - barrelbrief / oil-below-zero-v2 (2026-12-17, built by work/factory_fable/barrelbrief/make_v2.py)
+channel: barrelbrief
+slug: oil-below-zero-v2
+engine: maps
+title: The Day Oil Was Worth Less Than Nothing
+standard: 'Educative channel (owner 2026-12-14): 100% ANIMATED in one consistent style, the owner-approved Frontline Atlas hormuz v4 look (navy
+  + gold, Montserrat/Anton) with Barrel Brief orange as the highlight; zero stock, zero word cards, zero text that repeats the narration; a new
+  animated idea every 2.5-5 s; people shown as flat figures where the story is human.'
+old_cut_verdict: 'factory/out/barrelbrief/oil-below-zero (Dec 2, charts engine) FAIL: 94/115 scenes word-only cards, captions echo every line,
+  sheets work/factory_fable/barrelbrief/look_obz/sheet_01-08.jpg'
+script: 'factory/scripts/barrelbrief/oil-below-zero.json word for word, except beat 0 now dated (Monday the twentieth of April 2020). Facts re-checked:
+  settle -37.63 (CME), Friday 18.27, June ~20.43, Brent ~25.57, May expiry +10.01; TSA 87,534 vs 2,208,688 (14 Apr); US gasoline ~5.1 vs ~9.3
+  M b/d (EIA weekly); Cushing ~60 of 76 M bbl working (EIA); OPEC+ 9.7 M b/d from May; IBKR ~$88M; Bank of China Yuan You Bao fined by CBIRC;
+  US output ~13 -> ~10 M b/d.'
+voice: TTS cached in factory/out/barrelbrief/oil-below-zero-v2/tts (profile voice, speech_fix); timing work/factory_fable/barrelbrief/timing_v2.json
+pilot:
+  beats: 0-6 (plan_apply --beats 7, 66.7 s, 21 shots, avg 3.17 s)
+  needs:
+  - crash
+  - zero_floor
+  - handoff
+  - trio
+  - road_empty
+  - apron
+  - queue
+  - station
+  must_pass: plan_variety --timing timing_v2.json --beats 7 = 0 faults as planned and --without the unbuilt kinds; every P0 kind built (fallbacks
+    are crash safety only); director LOOKs 1 fps before the owner sees it
+engine_needs:
+  _style: new module tools/factory/maps_bb.py, full-frame kinds in the maps_ff palette (navy gradient + noise, gold, red, cyan, Barrel Brief orange
+    (225,125,40) highlight, Montserrat/Anton), every element eases in, frame never still, SFX events
+  crash (P0): '{name, from, to, mode slide|break, at, dur, screens} night trading desk with 1-3 screens; price line + digit readout; mode break:
+    a glowing zero line, the line punches through, readout goes red, red flash + 1 shake'
+  zero_floor (P0): '{at, coin_at, drop_at, barrel} gold barrel above a glass zero line; cent coin rolls in and settles; at drop_at the barrel
+    smashes through (crack lines, shards), turns red and sinks'
+  handoff (P0): '{mode paid_to_take|pingpong, coins, seller rig, buyer truck, question} two flat figures (hard hat + tank / trucker + truck);
+    barrel rolls to the buyer and a coin stack slides WITH it, red arrow; pingpong = coins bounce, ''?'' pulses'
+  trio (P0): '{items [globe_empty, tank_full, contract], at [..]} three glass plinths; line-art object draws itself on each at its time'
+  road_empty (P1): 'road kind params empty_at + offices: few cars, office towers beside the road going dark floor by floor'
+  apron (P0): '{planes, rows, at} top-down airport apron at dusk, airliners parked wing to wing, engine covers, blinking lights'
+  queue (P0): '{mode empty, lanes, people, count_to, unit, at} checkpoint from above: scanner lanes, belts, 1 traveller, people counter'
+  station (P0): '{pumps, cars, at} top-down petrol station at dusk, canopy glow, one car filling, flickering price sign'
+  check: gauge kind must not print a RISK word when ship/coins are off (6b = demand dial)
+full:
+  beats: 0-44 (441.4 s); beats 7-44 = work/factory_fable/barrelbrief/beats_full.py, cut on the TTS word times
+  needs:
+  - contract
+  - tankfarm
+  - calendar
+  - well
+  - power
+  - broker
+  - crash_gap
+  - crash_pair
+  - crash_bounce
+  - crash_test
+  - crash_reveal
+  - trio_items2
+  - trio_checks
+  - zero_hold
+  - handoff_stranded
+  - handoff_focus
+  - handoff_shrug
+  - pipe_full
+  must_pass: plan_variety --timing timing_v2.json = 0 faults; every new kind/mode built + LOOKed (6 frames per shot) before the full render; fallbacks
+    are crash safety only
+  r1_prelook: '2026-12-17 10:20 pre-look beats 7-11 of the running full render: 7d/9c/10a dark near-empty maps with tiny icons -> gold/orange
+    country fill, icons x1.6-1.9, names, hub pulses; partial re-render after the full render; maps.find fix (US/UK/Denmark/Finland fills drew
+    on a territory) -> US-fill shots re-rendered; 19c/23a0 barrels x1.9/x3'
+  r2_prelook: '2026-12-17 11:10 pre-look beats 12-26 of the running full render: 14c/18b bigger barrels + early pulses, 15a unfold (black desk,
+    blank sheet) -> tilted orange Oklahoma table with Cushing pin, 15b pipelines as six fast arrows + flowing dots, 17a orange fill + big refineries,
+    24a (was a repeat of 17a) -> tilted Gulf table; partial re-render'
+  r3_prelook: '2026-12-17 11:40 pre-look beats 27-31 of the running full render: 27b bigger tankers + UK fill + counter kept in frame, 27c six
+    refining countries fill gold + big refineries + tankers, 29c orange Oklahoma + red barrel row + stamp-X, 31c red China + CBIRC fine counter
+    (50.5 M yuan, Dec 2020, unspoken info); partial re-render'
+  r4_prelook: '2026-12-17 12:10 pre-look beats 32-44 of the finished full render: US fills on 32a/32c/32d/33a/34a/35c/37c (maps.find fixed), 32c
+    red customer lines into the broker, 32d red X per city, pins/supply early, 36a chart starts half open, 42a objects from 0.2 s; partial re-render'
+  r5_verdict: '2026-12-17 13:20 full verdict FAIL (14 near-empty map shots): sprite canvas fix in maps.py (icons > size 1.5 were clipped) + camera_from
+    on 4a/18a/18b/21d/23a0/26d/32a/32d/33a/35b/37a/37c/40b, bigger icons, 32d flat red map with X per city; partial re-render r5'
+  r6_verdict: '2026-12-17 20:50 r5 look: 18b/37c names never (USA label under CUSHING/WAHA pin), 20a calendar creep (maps_bb2 engine) - 3-shot
+    partial r6'
+  r7_verdict: '2026-12-17 21:10 r6 full look: 10a/13a/14c names never (USA label under pins/barrels) - 3-shot partial r7'
+  r8_verdict: '2026-12-18 03:10 presenter overlay look: 8c calendar box + 26a ticker tiles moved clear of the bottom-left presenter window - 2-shot
+    partial r8'
+engine_needs_full:
+  _style: 'batch 2 in tools/factory/maps_bb.py (same look: navy + noise, gold/red/cyan, Barrel Brief orange highlight, Montserrat/Anton, flat
+    modern figures from the pilot kinds); lit + moving from frame one; no word that repeats the narration (month tabs / units only); SFX events;
+    unknown modes raise'
+  contract (P0): '{mode, at}: a futures contract card on a dark desk (navy paper, gold rules, NO legal text - icon fields). sign {fields_at[3]}:
+    slides in, field icons fill at their times (barrel stack, gold price tag, calendar date), pen signs, stamp thud. stack {months, red: index,
+    spread}: the card multiplies into a row of month cards with calendar tabs (JAN..), red = that card turns red, spread = a coin pile on the
+    front card splits and hops across the later cards. expire {pay}: corner calendar flips to the date, the card turns red, a tanker truck backs
+    in and barrels thump down; pay = the card flips into a red bill, a counter runs to pay ($) and coins slide to the trucker. roll {from, to}:
+    a hand lifts the coin stack off the expiring card just before it turns red and drops it on the next card. right: a gold barrel and the paper
+    side by side on a glowing zero line - the barrel stays, the paper alone sinks through and turns red.'
+  tankfarm (P0): '{mode, tanks, at, dur}: storage tank farm seen from above at dusk (round tanks with floating roofs, gold pipes, berms). fill
+    {from, to, pipes: full|flow}: roofs/levels rise tank after tank; full = pipe pulses stop and the pipes glow solid; flow = calm pulses + trucks
+    in and out. ring: a small town grid + water tower in the middle, rings of tanks round it, pipelines entering from every edge. one {level_from,
+    level, count_to, unit}: ONE giant tank cut open from the side, gold oil rising, a dashed red top line, optional counter riding the level.
+    booked {spare, all_locked}: red padlocks snap onto empty tanks one after another; spare = the last one stays open and lit green with a truck
+    heading in.'
+  calendar (P0): '{mode, at}: wall calendar page (April 2020 grid, Mon-first, flat navy/gold). wait {month, next}: days strike off one by one
+    while a small tank beside it fills red; the next page waits with its 1st ringed gold. expiry {day, eve, countdown}: countdown = pages flip
+    fast to the month and the day gets a red ring + a spinning clock; eve = slide one square left to the day before, which lights gold. flip {day}:
+    the page turns from day-1 to day, a closing bell swings. clock {close_at, price_from}: big exchange clock, minute hand sweeps to the close
+    while a price board under it rolls price_from -> 0.00 and cracks red. avoid: a row of month pages, the front one glows red, coin stacks hop
+    to the later pages.'
+  well (P0): '{mode, at}: shut: split - left a kitchen tap closes and the water stops at once; right a cut-away oil well (pumpjack, casing down
+    through rock layers into a porous reservoir with oil droplets): the valve wheel turns, coins fly from the wellhead, the reservoir pores fade
+    grey (short: true = only the right side, wheel + pump freezing). keep: a row of pumpjacks at dusk keep nodding while a demand dial at the
+    side falls into the red and barrels stack up at the pipe end.'
+  power (P0): '{mode glut, at, neg_at}: bright day, wind farm on rolling hills + solar field, turbines spin faster, panels flash, transmission
+    lines glow over-bright, a price meter on a pylon slides down through a zero line into red at neg_at (m_thud).'
+  broker (P0): '{mode, at}: flat phone / trading-app UI in the channel palette, held in a flat hand. owe {zero_at}: the account balance drains
+    to 0, keeps going and turns red with a minus, warning pulse. app {floor_at}: the price field counts 5.00 -> 0.00 and freezes there with a
+    red warning triangle while a faint line behind keeps falling. accounts {n}: a wall of small account tiles whose balance bars fall past zero
+    and turn red one by one. bank {owe_at}: a flat bank front with a queue of customers, balance bars over their heads drain to zero then grow
+    red below the line, a red stamp lands on the bank door at the end. ready: the app price field accepts a minus sign, -5.00 shows cleanly, green
+    tick.'
+  crash modes (P0): 'gap {hi, lo}: gold dot at hi (Friday), red dot at lo, a ruler draws between them with a counter to hi-lo. pair {may, june}:
+    two screens, left punches through zero red, right dips and holds gold. bounce {from, to}: the red line climbs back through zero, readout flips
+    gold at `to`. test: dashed zero line, a test line dips under it, green tick. reveal: slow pull-back from the screens, a faint tank-farm outline
+    and calendar page reflected in the glass.'
+  small modes (P1): trio items battery_full (battery flashing red, full) + switch_on (switch pushed off springs back on) + tanker (ship line art);
+    trio checks_at (green tick per plinth); zero_floor hold (barrel stops `hold` above the glass, swings, glass intact; drop_at 99 = never drops);
+    handoff stranded (trucker alone with the contract, locked tanks, red '!'), focus buyer (camera on the trucker, coins land in his hands, grin),
+    shrug (both glance and shrug, grey '?'); pipe full_at (pulses stop, pipe solid gold, pumps stall).
+audio:
+  music: profile music (The Complex / At Launch); energy shift at beat 3 (empty world) and beat 6
+  sfx: one event per cut + engine reveal events
+targets:
+  avg_max: 3.3
+  min_types: 12
+  max_share: 0.15
+  max_map_run: 2
+  clip_share:
+  - 0.0
+  - 0.0
+  no_echo: true
+beats:
+- i: 0
+  text: On Monday, the twentieth of April twenty twenty, the price of a barrel of American oil fell below zero. Not to one cent. Below zero, all
+    the way to minus thirty-seven dollars.
+  shots:
+  - id: 0a
+    dur: 3.0
+    kind: map
+    atype: price_slide
+    scene:
+      crash:
+        name: WTI MAY
+        from: 18.27
+        to: 6.0
+        mode: slide
+        at: 0.0
+        dur: 2.8
+        screens: 3
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: night trading desk, three glowing screens; the gold WTI line slides down from $18, digits flip lower every beat, red down-ticks
+      stack up'
+    cut: hard
+    sfx: riser+ping
+    needs:
+    - crash
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      fill:
+      - c: United States of America
+        color: orange
+        at: 0.0
+      counter:
+      - lat: 39
+        lon: -97
+        from: 18
+        to: 6
+        unit: $ / BARREL
+        at: 0.1
+        dur: 2.4
+        color: gold
+      chart:
+        title: WTI MAY
+        kind: line
+        series:
+        - - 0
+          - 0.9
+        - - 0.3
+          - 0.85
+        - - 0.6
+          - 0.6
+        - - 1
+          - 0.35
+        at: 0.1
+        dur: 2.4
+        real: false
+  - id: 0b
+    dur: 2.6
+    kind: map
+    atype: oil_states
+    scene:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      fill:
+      - c: United States of America
+        color: orange
+        at: 0.0
+      icons:
+      - kind: pump
+        lat: 31.99
+        lon: -102.08
+        at: 0.3
+        count: 3
+      - kind: pump
+        lat: 48.15
+        lon: -103.62
+        at: 0.7
+        count: 2
+      - kind: barrel
+        lat: 35.985
+        lon: -96.767
+        at: 1.1
+        count: 3
+      pulse:
+      - lat: 35.985
+        lon: -96.767
+        color: gold
+        at: 1.3
+        n: 2
+      src: EIA
+    cam: 'fly: from the Atlantic down onto the lower 48; oil fields light up - pumpjacks nod in West Texas and North Dakota, a row of barrels
+      pops on Oklahoma'
+    cut: hard
+    sfx: whoosh+ping
+    cam_from:
+      lat: 34
+      lon: -70
+      span: 70
+  - id: 0c
+    dur: 2.5
+    kind: map
+    atype: below_zero
+    scene:
+      zero_floor:
+        at: 0.0
+        coin_at: 0.25
+        drop_at: 1.35
+        barrel: gold
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: a big gold barrel hangs over a glowing glass floor line; a one-cent coin rolls in and settles on the line, then the barrel crashes
+      straight through the glass, cracks spread and it turns red as it sinks'
+    cut: hard
+    sfx: thud
+    needs:
+    - zero_floor
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      fill:
+      - c: United States of America
+        color: red
+        at: 0.2
+      xs:
+      - lat: 35.985
+        lon: -96.767
+  - id: 0d
+    dur: 2.84
+    kind: map
+    atype: zero_break
+    scene:
+      crash:
+        name: WTI MAY
+        from: 6.0
+        to: -37.63
+        mode: break
+        at: 0.0
+        dur: 2.2
+        screens: 1
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push (close on one screen): the line hits the zero line and punches through it, the readout flips red and races to -37.63, the whole
+      desk flashes red and shakes once'
+    cut: hard
+    sfx: riser+thud
+    needs:
+    - crash
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      fill:
+      - c: United States of America
+        color: red
+        at: 0.0
+      counter:
+      - lat: 39
+        lon: -97
+        from: 0
+        to: -37
+        unit: $ / BARREL
+        at: 0.2
+        dur: 1.6
+        color: red
+- i: 1
+  text: Sellers were paying buyers to take their oil away. The product the whole world runs on was suddenly worth less than nothing.
+  shots:
+  - id: 1a
+    dur: 3.6
+    kind: map
+    atype: paid_to_take
+    scene:
+      handoff:
+        mode: paid_to_take
+        at: 0.0
+        coins: 5
+        seller: rig
+        buyer: truck
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pan-r: a worker in a hard hat by a storage tank rolls a barrel to a trucker - and slides a stack of coins across with it; a red money
+      arrow points the wrong way, toward the buyer'
+    cut: hard
+    sfx: ping+thud
+    needs:
+    - handoff
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      icons:
+      - kind: barrel
+        lat: 35.985
+        lon: -96.767
+        at: 0.2
+        count: 2
+      arrows:
+      - pts:
+        - - 35.985
+          - -96.767
+        - - 36.5
+          - -92.0
+        label: ''
+        color: red
+        at: 0.6
+        dur: 1.4
+  - id: 1b
+    dur: 3.71
+    kind: map
+    atype: world_flows
+    scene:
+      view:
+        lat: 22
+        lon: 5
+        span: 200
+      flow:
+      - pts:
+        - - 35.985
+          - -96.767
+        - - 29.5
+          - -94.5
+        - - 30
+          - -60
+        - - 45
+          - -20
+        - - 51
+          - 2
+        value: 40
+        max: 100
+        color: gold
+        at: 0.1
+        dur: 1.4
+      - pts:
+        - - 35.985
+          - -96.767
+        - - 29.5
+          - -94.5
+        - - 10
+          - -60
+        - - -20
+          - -10
+        - - -30
+          - 40
+        - - 5
+          - 80
+        - - 30
+          - 122
+        value: 60
+        max: 100
+        color: gold
+        at: 0.3
+        dur: 1.6
+      - pts:
+        - - 35.985
+          - -96.767
+        - - 29.5
+          - -94.5
+        - - 10
+          - -80
+        - - -15
+          - -60
+        value: 25
+        max: 100
+        color: cyan
+        at: 0.5
+        dur: 1.2
+      movers:
+      - icon: tanker
+        pts:
+        - - 29.0
+          - -93.0
+        - - 27
+          - -70
+        - - 35
+          - -40
+        - - 45
+          - -15
+        n: 4
+        period: 5.0
+        color: gold
+        at: 0.0
+        loop: true
+        halt: 2.4
+      src: illustrative routes
+    cam: 'pull: from America out to the whole planet while gold oil ribbons stream to Europe, Asia and South America; tankers sail the Atlantic
+      - at 2.4 s every ship stops dead and tints red'
+    cut: hard
+    sfx: whoosh+thud
+- i: 2
+  text: How does that even happen? Who was paying, who got paid, and could it happen again? To understand it, you need three things. An empty
+    world, a full tank, and a piece of paper.
+  shots:
+  - id: 2a
+    dur: 3.1
+    kind: map
+    atype: who_paid
+    scene:
+      handoff:
+        mode: pingpong
+        at: 0.0
+        coins: 3
+        seller: rig
+        buyer: truck
+        question: true
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: the same two people; a coin stack bounces between their hands, left, right, left - a big gold question mark pulses between them'
+    cut: hard
+    sfx: ping
+    needs:
+    - handoff
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      pulse:
+      - lat: 35.985
+        lon: -96.767
+        color: gold
+        at: 0.2
+        n: 3
+      icons:
+      - kind: barrel
+        lat: 35.985
+        lon: -96.767
+        at: 0.1
+        count: 1
+  - id: 2b
+    dur: 3.6
+    kind: map
+    atype: price_history
+    scene:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 40
+      names: false
+      chart:
+        title: WTI, YEARLY AVERAGE
+        kind: line
+        real: true
+        at: 0.15
+        dur: 2.6
+        series:
+        - - 0
+          - 0.22
+        - - 0.17
+          - 0.17
+        - - 0.27
+          - 0.13
+        - - 0.33
+          - 0.28
+        - - 0.43
+          - 0.28
+        - - 0.5
+          - 0.51
+        - - 0.6
+          - 0.91
+        - - 0.63
+          - 0.56
+        - - 0.7
+          - 0.86
+        - - 0.77
+          - 0.89
+        - - 0.8
+          - 0.85
+        - - 0.83
+          - 0.44
+        - - 0.87
+          - 0.39
+        - - 0.93
+          - 0.59
+        - - 0.97
+          - 0.52
+        - - 1.0
+          - 0.15
+        marks:
+        - x: 0.6
+          label: '2008'
+        - x: 1.0
+          label: APR 2020
+      pulse:
+      - lat: 35.985
+        lon: -96.767
+        color: red
+        at: 2.6
+        n: 2
+      src: EIA (yearly averages; April 2020 = monthly)
+    cam: 'push: the map dims and a price chart builds over it - thirty years of oil prices, the 2008 peak, then the cliff at April 2020; as it
+      lands a red ring pulses on Cushing under the chart'
+    cut: hard
+    sfx: draw+ping
+  - id: 2c
+    dur: 4.93
+    kind: map
+    atype: three_things
+    scene:
+      trio:
+        items:
+        - globe_empty
+        - tank_full
+        - contract
+        at:
+        - 0.85
+        - 2.15
+        - 3.25
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: three glass plinths rise out of the dark; on each, as it is named, a line-art object draws itself: a dim globe with parked planes,
+      a storage tank filling to the brim, a contract that unrolls and gets signed'
+    cut: hard
+    sfx: ping
+    needs:
+    - trio
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      icons:
+      - kind: barrel
+        lat: 31
+        lon: -100
+        at: 0.85
+        count: 1
+      - kind: refinery
+        lat: 35.985
+        lon: -96.767
+        at: 2.15
+        count: 1
+      - kind: barrel
+        lat: 40.7
+        lon: -74.0
+        at: 3.25
+        count: 1
+- i: 3
+  text: Start with the empty world. As the virus spread, country after country locked down. Roads emptied, offices closed, and planes stayed on
+    the ground.
+  shots:
+  - id: 3a
+    dur: 4.4
+    kind: map
+    atype: lockdown_wave
+    scene:
+      view:
+        lat: 25
+        lon: 40
+        span: 210
+      fill:
+      - c: China
+        color: red
+        at: 0.05
+      - c: Italy
+        color: red
+        at: 0.8
+      - c: Spain
+        color: red
+        at: 1.1
+      - c: France
+        color: red
+        at: 1.35
+      - c: United Kingdom
+        color: red
+        at: 1.6
+      - c: India
+        color: red
+        at: 2.0
+      - c: United States of America
+        color: red
+        at: 2.4
+      - c: Brazil
+        color: red
+        at: 2.8
+      - c: South Africa
+        color: red
+        at: 3.1
+      - c: Australia
+        color: red
+        at: 3.4
+      pulse:
+      - lat: 30.6
+        lon: 114.3
+        color: red
+        at: 0.05
+        n: 2
+      names: false
+      src: national lockdown orders
+    cam: 'drift (slow pan west across the world): a red pulse in central China, then country after country turns red - Europe, India, the Americas,
+      the south'
+    cut: hard
+    sfx: ping
+  - id: 3b
+    dur: 2.7
+    kind: map
+    atype: empty_roads
+    scene:
+      road:
+        at: 0.0
+        morph_at: 99
+        vehicles: 2
+        median: true
+        empty_at: 0.2
+        offices: true
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pan-r: a big city highway at night, street lights on but almost no cars; the office towers beside it go dark floor by floor'
+    cut: hard
+    sfx: whoosh
+    needs:
+    - road_empty
+    fallback:
+      road:
+        at: 0.0
+        morph_at: 99
+        vehicles: 2
+        median: true
+  - id: 3c
+    dur: 2.56
+    kind: map
+    atype: grounded_planes
+    scene:
+      apron:
+        planes: 12
+        rows: 2
+        at: 0.0
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: dusk, top-down airport apron - two long rows of airliners parked wing to wing with engine covers on, the runway lights blink and
+      nothing moves'
+    cut: hard
+    sfx: thud
+    needs:
+    - apron
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      pulse:
+      - lat: 33.64
+        lon: -84.43
+        color: grey
+        at: 0.1
+        n: 1
+      - lat: 41.98
+        lon: -87.9
+        color: grey
+        at: 0.4
+        n: 1
+      - lat: 32.9
+        lon: -97.04
+        color: grey
+        at: 0.7
+        n: 1
+      - lat: 33.94
+        lon: -118.4
+        color: grey
+        at: 1.0
+        n: 1
+      - lat: 40.64
+        lon: -73.78
+        color: grey
+        at: 1.3
+        n: 1
+- i: 4
+  text: On one day in mid April, American airport checkpoints screened fewer than ninety thousand people. On the same day a year earlier, it was
+    more than two million.
+  shots:
+  - id: 4a
+    dur: 3.4
+    kind: map
+    atype: airports_dark
+    scene:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      fill:
+      - c: United States of America
+        color: blue
+        at: 0.0
+      pulse:
+      - lat: 33.64
+        lon: -84.43
+        color: cyan
+        at: 0.05
+        n: 2
+      - lat: 41.98
+        lon: -87.9
+        color: cyan
+        at: 0.15
+        n: 2
+      - lat: 32.9
+        lon: -97.04
+        color: cyan
+        at: 0.25
+        n: 2
+      - lat: 33.94
+        lon: -118.4
+        color: cyan
+        at: 0.35
+        n: 2
+      - lat: 40.64
+        lon: -73.78
+        color: cyan
+        at: 0.45
+        n: 2
+      - lat: 39.86
+        lon: -104.67
+        color: cyan
+        at: 0.55
+        n: 2
+      - lat: 37.62
+        lon: -122.38
+        color: cyan
+        at: 0.65
+        n: 2
+      - lat: 47.45
+        lon: -122.31
+        color: cyan
+        at: 0.75
+        n: 2
+      - lat: 25.8
+        lon: -80.29
+        color: cyan
+        at: 0.85
+        n: 2
+      - lat: 29.98
+        lon: -95.34
+        color: cyan
+        at: 0.95
+        n: 2
+      movers:
+      - icon: dot
+        pts:
+        - - 40.64
+          - -73.78
+        - - 33.94
+          - -118.4
+        n: 2
+        period: 3.0
+        color: cyan
+        at: 0.0
+        loop: false
+        halt: 1.5
+      - icon: dot
+        pts:
+        - - 33.64
+          - -84.43
+        - - 47.45
+          - -122.31
+        n: 2
+        period: 3.0
+        color: cyan
+        at: 0.0
+        loop: false
+        halt: 1.5
+      - icon: dot
+        pts:
+        - - 41.98
+          - -87.9
+        - - 25.79
+          - -80.29
+        n: 2
+        period: 3.0
+        color: cyan
+        at: 0.0
+        loop: false
+        halt: 1.5
+      names: false
+      src: TSA
+      xs:
+      - lat: 33.64
+        lon: -84.43
+        at: 1.2
+      - lat: 41.98
+        lon: -87.9
+        at: 1.32
+      - lat: 32.9
+        lon: -97.04
+        at: 1.44
+      - lat: 33.94
+        lon: -118.4
+        at: 1.56
+      - lat: 40.64
+        lon: -73.78
+        at: 1.68
+      - lat: 39.86
+        lon: -104.67
+        at: 1.8
+    cam: 'push: all of America lit blue - every big airport pulses, then red X''s land on them one by one'
+    cut: hard
+    sfx: ping+thud
+    cam_from:
+      lat: 38.5
+      lon: -97.0
+      span: 44.2
+  - id: 4b
+    dur: 3.2
+    kind: map
+    atype: empty_checkpoint
+    scene:
+      queue:
+        mode: empty
+        lanes: 6
+        people: 1
+        at: 0.0
+        count_to: 88
+        unit: THOUSAND
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: an airport security checkpoint from above - six scanner lanes, belts running, one lone traveller wheels a suitcase through; a
+      people counter beside it ticks up slowly and stalls'
+    cut: hard
+    sfx: ping
+    needs:
+    - queue
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      counter:
+      - lat: 39
+        lon: -97
+        from: 0
+        to: 88
+        unit: THOUSAND
+        at: 0.2
+        dur: 2.0
+        color: cyan
+  - id: 4c
+    dur: 2.97
+    kind: map
+    atype: bar_compare
+    scene:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      panel:
+        title: TSA, DAILY
+        bars:
+        - label: APR 2019
+          value: 2208
+        - label: APR 2020
+          value: 88
+      src: TSA throughput, 14 Apr
+    cam: 'push: the map slides left and a stat panel builds - a tall bar for the same April day a year before, a sliver for this one'
+    cut: hard
+    sfx: thud
+- i: 5
+  text: On the roads it was the same story. American drivers were burning about five million barrels of petrol a day, against more than nine million
+    in a normal spring.
+  shots:
+  - id: 5a
+    dur: 2.9
+    kind: map
+    atype: empty_station
+    scene:
+      station:
+        pumps: 8
+        cars: 1
+        at: 0.0
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: top-down petrol station at dusk - eight pumps under a glowing canopy, one single car filling up, the price sign flickers'
+    cut: hard
+    sfx: ping
+    needs:
+    - station
+    fallback:
+      road:
+        at: 0.0
+        morph_at: 99
+        vehicles: 1
+        median: true
+  - id: 5b
+    dur: 3.6
+    kind: map
+    atype: fuel_tanks
+    scene:
+      split:
+        mode: tanks
+        left:
+          kind: pipes
+          value: 5.1
+          color: red
+          label: APR 2020
+        right:
+          kind: pipes
+          value: 9.3
+          color: gold
+          label: APR 2019
+        max: 10
+        unit: M B/D
+        at: 0.1
+        dur: 2.6
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push (slow): split screen - two tall glass tanks fill with petrol at the same time; the left one stops just over half way, the right
+      one climbs almost to the top'
+    cut: hard
+    sfx: thud
+  - id: 5c
+    dur: 3.24
+    kind: map
+    atype: highway_demand
+    scene:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      arrows:
+      - pts:
+        - - 34.05
+          - -118.24
+        - - 33.45
+          - -112.07
+        - - 32.78
+          - -96.8
+        - - 29.76
+          - -95.37
+        - - 30.33
+          - -81.66
+        label: ''
+        color: gold
+        at: 0.1
+        dur: 1.6
+      - pts:
+        - - 37.77
+          - -122.42
+        - - 40.76
+          - -111.89
+        - - 41.26
+          - -95.93
+        - - 41.88
+          - -87.63
+        - - 40.71
+          - -74.0
+        label: ''
+        color: gold
+        at: 0.4
+        dur: 1.6
+      - pts:
+        - - 25.76
+          - -80.19
+        - - 33.75
+          - -84.39
+        - - 38.9
+          - -77.04
+        - - 42.36
+          - -71.06
+        label: ''
+        color: gold
+        at: 0.7
+        dur: 1.6
+      counter:
+      - lat: 37.0
+        lon: -97.0
+        from: 5
+        to: 9
+        unit: M B/D
+        at: 0.6
+        dur: 1.8
+        color: gold
+      src: EIA weekly
+    cam: 'drift: across the US the big interstates draw themselves coast to coast in gold, and a counter in the middle climbs from five to nine
+      - a normal spring'
+    cut: hard
+    sfx: draw+ping
+- i: 6
+  text: Across the planet, oil demand fell by a fifth or more in a matter of weeks. Nothing like that had ever happened so fast.
+  shots:
+  - id: 6a
+    dur: 2.7
+    kind: map
+    atype: demand_ring
+    scene:
+      donut:
+        n: 100
+        hi: 20
+        at: 0.05
+        build: 0.8
+        peel_at: 1.3
+        icon: barrel
+        gap: false
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push (slow dolly): the world''s oil as a turning ring of 100 barrels; twenty of them light up and fall out of the ring into the dark'
+    cut: hard
+    sfx: riser+thud
+  - id: 6b
+    dur: 2.6
+    kind: map
+    atype: demand_dial
+    scene:
+      gauge:
+        from: 0.85
+        to: 0.2
+        at: 0.1
+        dur: 1.3
+        ship: false
+        coins: false
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: a big demand dial; the needle drops from the top into the red in one fast swing and shudders there'
+    cut: hard
+    sfx: whoosh+thud
+  - id: 6c
+    dur: 2.52
+    kind: map
+    atype: demand_history
+    scene:
+      view:
+        lat: 22
+        lon: 5
+        span: 200
+      names: false
+      chart:
+        title: WORLD OIL USE
+        kind: line
+        real: true
+        at: 0.1
+        dur: 2.0
+        series:
+        - - 0
+          - 0.31
+        - - 0.09
+          - 0.46
+        - - 0.18
+          - 0.55
+        - - 0.25
+          - 0.65
+        - - 0.33
+          - 0.59
+        - - 0.45
+          - 0.66
+        - - 0.55
+          - 0.7
+        - - 0.64
+          - 0.77
+        - - 0.73
+          - 0.85
+        - - 0.78
+          - 0.87
+        - - 0.8
+          - 0.86
+        - - 0.91
+          - 0.95
+        - - 0.985
+          - 1.0
+        - - 1.0
+          - 0.76
+        marks:
+        - x: 0.25
+          label: '1979'
+        - x: 0.78
+          label: '2008'
+        - x: 1.0
+          label: APR 2020
+      src: Energy Institute (yearly); IEA (April 2020)
+    cam: 'drift: a world map dims under a fifty-year demand line - it dips a little in 1979 and 2008, then falls off a cliff at the very end'
+    cut: hard
+    sfx: draw+thud
+- i: 7
+  text: And at the worst possible moment, the biggest producers started a price war. Saudi Arabia and Russia failed to agree on cuts, and Saudi
+    Arabia promised to pump even more.
+  shots:
+  - id: 7a
+    dur: 2.87
+    kind: map
+    atype: producers_globe
+    scene:
+      globe:
+        lat: 32
+        from_lon: -97
+        to_lon: 44
+        at: 0.0
+        dur: 2.0
+        zoom_end: 1.3
+        pulse:
+          lat: 24.71
+          lon: 46.68
+          at: 1.6
+          n: 2
+        pins:
+        - name: RIYADH
+          lat: 24.71
+          lon: 46.68
+          at: 1.7
+        - name: MOSCOW
+          lat: 55.75
+          lon: 37.62
+          at: 2.0
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: the globe turns from America to the Gulf and Russia; Riyadh pulses gold, Moscow''s pin pops'
+    cut: hard
+    sfx: whoosh+ping
+  - id: 7b
+    dur: 2.87
+    kind: map
+    atype: price_war_crash
+    scene:
+      crash:
+        name: WTI
+        from: 41.28
+        to: 31.13
+        mode: slide
+        at: 0.0
+        dur: 2.4
+        screens: 3
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pan-r: the trading desk again - 9 March: the gold line drops a quarter in one session, side tapes run red'
+    cut: hard
+    sfx: riser+thud
+  - id: 7c
+    dur: 2.55
+    kind: map
+    atype: talks_fail
+    scene:
+      view:
+        lat: 43
+        lon: 38
+        span: 62
+      fill:
+      - c: Saudi Arabia
+        color: gold
+        at: 0.05
+      - c: Russia
+        color: red
+        at: 0.25
+      pins:
+      - name: VIENNA
+        lat: 48.21
+        lon: 16.37
+        at: 0.4
+      arrows:
+      - pts:
+        - - 24.71
+          - 46.68
+        - - 38
+          - 36
+        - - 48.21
+          - 16.37
+        label: ''
+        color: gold
+        at: 0.4
+        dur: 1.0
+      - pts:
+        - - 55.75
+          - 37.62
+        - - 52
+          - 26
+        - - 48.21
+          - 16.37
+        label: ''
+        color: red
+        at: 0.5
+        dur: 1.0
+      xs:
+      - lat: 48.21
+        lon: 16.37
+      names: false
+      src: OPEC+ meeting, Vienna, 6 March 2020
+    cam: 'pull: Saudi Arabia lights gold, Russia red; two arrows race to Vienna, meet - and a red X stamps the meeting'
+    cut: hard
+    sfx: draw+thud
+  - id: 7d
+    dur: 2.87
+    kind: map
+    atype: pump_more
+    scene:
+      tilt:
+        pitch: 48
+        yaw_from: -12
+        yaw_to: 10
+        relief: true
+      view:
+        lat: 25.8
+        lon: 50.5
+        span: 18
+      icons:
+      - kind: pump
+        lat: 25.4
+        lon: 49.6
+        at: 0.1
+        count: 4
+        size: 1.8
+      - kind: pump
+        lat: 25.1
+        lon: 48.0
+        at: 0.4
+        count: 3
+        size: 1.6
+      - kind: pump
+        lat: 27.2
+        lon: 48.9
+        at: 0.7
+        count: 2
+        size: 1.5
+      movers:
+      - icon: tanker
+        pts:
+        - - 26.8
+          - 50.4
+        - - 26.6
+          - 52.5
+        - - 26.55
+          - 56.2
+        - - 25.2
+          - 57.8
+        - - 23.0
+          - 60.5
+        n: 5
+        period: 4.5
+        color: gold
+        at: 0.0
+        loop: true
+        size: 2.4
+      pulse:
+      - lat: 26.64
+        lon: 50.16
+        color: gold
+        at: 0.9
+        n: 2
+      names: false
+      src: Saudi Aramco
+      fill:
+      - c: Saudi Arabia
+        color: gold
+        at: 0.0
+    cam: 'drift: the Saudi oil fields as a tilted 3D table, the kingdom lit gold - big pumpjacks pop in and nod faster, a line of loaded tankers
+      streams out of Ras Tanura toward Hormuz'
+    cut: hard
+    sfx: ping
+- i: 8
+  text: By April they made peace and agreed a record cut of nearly ten million barrels a day. But it would not start until May. Too late for what
+    was coming.
+  shots:
+  - id: 8a
+    dur: 2.55
+    kind: map
+    atype: opec_deal
+    scene:
+      view:
+        lat: 42
+        lon: 40
+        span: 70
+      fill:
+      - c: Saudi Arabia
+        color: gold
+        at: 0.05
+      - c: Russia
+        color: gold
+        at: 0.2
+      arrows:
+      - pts:
+        - - 24.71
+          - 46.68
+        - - 40
+          - 40
+        - - 55.75
+          - 37.62
+        label: ''
+        color: gold
+        at: 0.3
+        dur: 1.0
+      pulse:
+      - lat: 40
+        lon: 40
+        color: gold
+        at: 1.2
+        n: 3
+      names: false
+      src: OPEC+, 12 April 2020
+    cam: 'push: Russia turns from red to gold, one gold arc joins Riyadh and Moscow and a ring pulses where they meet'
+    cut: hard
+    sfx: draw+ping
+  - id: 8b
+    dur: 2.61
+    kind: map
+    atype: record_cut
+    scene:
+      share:
+        icon: barrel
+        n: 10
+        hi: 1
+        at: 0.0
+        build: 1.0
+        hi_at: 1.3
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: ten big barrels slide in one by one; one of them glows gold and the other nine dim - one barrel in ten'
+    cut: hard
+    sfx: thud
+  - id: 8c
+    dur: 3.59
+    kind: map
+    atype: too_late
+    scene:
+      calendar:
+        mode: wait
+        month: APR
+        next: MAY
+        at: 0.0
+        box:
+        - 440
+        - 170
+        - 700
+        - 640
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: a wall calendar - April''s days tick off one by one while a storage tank beside it fills red; the May page waits behind, its
+      1st circled'
+    cut: hard
+    sfx: ping+thud
+    needs:
+    - calendar
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: OPEC+
+      fill:
+      - c: United States of America
+        color: orange
+        at: 0.0
+      timeline:
+      - label: APR
+        at: 0.2
+      - label: MAY
+        at: 2.4
+- i: 9
+  text: So now the full tank. An oil well is not a tap. Shutting one in costs money, and some never flow the same way again, so many kept pumping.
+  shots:
+  - id: 9a
+    dur: 2.55
+    kind: map
+    atype: chapter_tank
+    scene:
+      trio:
+        items:
+        - globe_empty
+        - tank_full
+        - contract
+        at:
+        - 9.0
+        - 0.15
+        - 9.0
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: the three plinths again - only the middle one lights: the storage tank draws itself and fills to the brim'
+    cut: hard
+    sfx: ping
+  - id: 9b
+    dur: 4.03
+    kind: map
+    atype: well_not_tap
+    scene:
+      well:
+        mode: shut
+        at: 0.0
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: split - a kitchen tap closes and the water stops at once; beside it a cut-away oil well: the valve wheel turns, coins fly out
+      of the wellhead, deep in the rock the oil pores go grey'
+    cut: hard
+    sfx: thud+ping
+    needs:
+    - well
+    fallback:
+      view:
+        lat: 32
+        lon: -102.5
+        span: 8
+      src: EIA
+      icons:
+      - kind: pump
+        lat: 32.0
+        lon: -102.1
+        at: 0.1
+        count: 4
+      xs:
+      - lat: 31.6
+        lon: -102.9
+  - id: 9c
+    dur: 2.55
+    kind: map
+    atype: kept_pumping
+    scene:
+      view:
+        lat: 31.9
+        lon: -102.0
+        span: 9
+      icons:
+      - kind: pump
+        lat: 32.35
+        lon: -102.9
+        at: 0.0
+        count: 4
+        size: 1.9
+      - kind: pump
+        lat: 31.45
+        lon: -102.3
+        at: 0.2
+        count: 4
+        size: 1.9
+      - kind: barrel
+        lat: 31.9
+        lon: -100.9
+        at: 0.45
+        count: 5
+        size: 1.8
+      - kind: barrel
+        lat: 31.35
+        lon: -100.9
+        at: 1.0
+        count: 5
+        size: 1.8
+      pulse:
+      - lat: 31.6
+        lon: -100.9
+        color: gold
+        at: 0.6
+        n: 2
+      names: true
+      src: Permian Basin
+      fill:
+      - c: United States of America
+        color: orange
+        at: 0.0
+    cam: 'drift: the Permian close up, Texas lit orange - two rows of big pumpjacks keep nodding and the barrel line beside them grows a second
+      row'
+    cut: hard
+    sfx: ping
+- i: 10
+  text: Every barrel that nobody burned had to be stored somewhere. Tank farms filled up. Pipelines were left full. Traders even hired giant tankers
+    just to sit at sea, loaded with oil that had nowhere to go.
+  shots:
+  - id: 10a
+    dur: 3.52
+    kind: map
+    atype: store_somewhere
+    scene:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      icons:
+      - kind: pump
+        lat: 31.99
+        lon: -102.08
+        at: 0.0
+        count: 3
+        size: 1.5
+      - kind: barrel
+        lat: 35.985
+        lon: -96.767
+        at: 0.3
+        count: 4
+        size: 1.6
+      - kind: barrel
+        lat: 29.76
+        lon: -95.37
+        at: 0.75
+        count: 4
+        size: 1.6
+      - kind: barrel
+        lat: 30.0
+        lon: -90.85
+        at: 1.2
+        count: 4
+        size: 1.6
+      - kind: barrel
+        lat: 38.75
+        lon: -89.1
+        at: 1.6500000000000001
+        count: 4
+        size: 1.6
+      arrows:
+      - pts:
+        - - 31.99
+          - -102.08
+        - - 35.985
+          - -96.767
+        label: ''
+        color: gold
+        at: 0.2
+        dur: 1.0
+      - pts:
+        - - 31.99
+          - -102.08
+        - - 29.76
+          - -95.37
+        label: ''
+        color: gold
+        at: 0.65
+        dur: 1.0
+      - pts:
+        - - 31.99
+          - -102.08
+        - - 30.0
+          - -90.85
+        label: ''
+        color: gold
+        at: 1.1
+        dur: 1.0
+      - pts:
+        - - 31.99
+          - -102.08
+        - - 38.75
+          - -89.1
+        label: ''
+        color: gold
+        at: 1.55
+        dur: 1.0
+      names: never
+      src: EIA
+      pulse:
+      - lat: 35.985
+        lon: -96.767
+        color: gold
+        at: 1.2
+        n: 1
+      - lat: 29.76
+        lon: -95.37
+        color: gold
+        at: 1.65
+        n: 1
+      - lat: 30.0
+        lon: -90.85
+        color: gold
+        at: 2.1
+        n: 1
+      - lat: 38.75
+        lon: -89.1
+        color: gold
+        at: 2.55
+        n: 1
+    cam: 'push: the whole US - from the Permian pumpjacks gold lines shoot to Cushing, Houston, Louisiana and Illinois, big barrel stacks pop
+      and pulse at each storage hub'
+    cut: hard
+    sfx: draw+ping
+  - id: 10b
+    dur: 3.12
+    kind: map
+    atype: tanks_fill
+    scene:
+      tankfarm:
+        mode: fill
+        tanks: 12
+        from: 0.45
+        to: 0.9
+        at: 0.0
+        dur: 2.6
+        pipes: full
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: a tank farm from above - the floating roofs rise tank after tank, and the gold pipelines feeding it stop pulsing and glow solid:
+      full'
+    cut: hard
+    sfx: draw+thud
+    needs:
+    - tankfarm
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      icons:
+      - kind: barrel
+        lat: 35.985
+        lon: -96.767
+        at: 0.1
+        count: 4
+      pulse:
+      - lat: 35.985
+        lon: -96.767
+        color: gold
+        at: 0.3
+        n: 2
+  - id: 10c
+    dur: 2.61
+    kind: map
+    atype: tankers_hired
+    scene:
+      cutaway:
+        ship: vlcc
+        tanks: 6
+        at: 0.0
+        dur: 2.2
+        jetty: true
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: a supertanker at the jetty, hull cut away - the loading arm swings over and gold oil fills tank by tank'
+    cut: hard
+    sfx: thud
+  - id: 10d
+    dur: 3.22
+    kind: map
+    atype: floating_storage
+    scene:
+      view:
+        lat: 26
+        lon: -20
+        span: 190
+      names: false
+      icons:
+      - kind: tanker
+        lat: 28.2
+        lon: -93.5
+        at: 0.1
+        count: 4
+      - kind: tanker
+        lat: 51.9
+        lon: 3.2
+        at: 0.5
+        count: 4
+      - kind: tanker
+        lat: 1.2
+        lon: 104.2
+        at: 0.9
+        count: 4
+      - kind: tanker
+        lat: 26.0
+        lon: 54.0
+        at: 1.3
+        count: 4
+      pulse:
+      - lat: 28.2
+        lon: -93.5
+        color: gold
+        at: 0.2
+        n: 1
+      - lat: 51.9
+        lon: 3.2
+        color: gold
+        at: 0.6
+        n: 1
+      - lat: 1.2
+        lon: 104.2
+        color: gold
+        at: 1.0
+        n: 1
+      - lat: 26.0
+        lon: 54.0
+        color: gold
+        at: 1.4000000000000001
+        n: 1
+      src: floating storage hot spots, April 2020
+    cam: 'drift: the world map - clusters of loaded tankers sit at anchor off Texas, Rotterdam, Singapore and the Gulf, going nowhere'
+    cut: hard
+    sfx: ping
+- i: 11
+  text: Storage got so scarce that its price exploded. Renting a supertanker cost several times what it had a few months before.
+  shots:
+  - id: 11a
+    dur: 3.23
+    kind: map
+    atype: storage_rate_jump
+    scene:
+      ticker:
+        name: TANKER DAY RATE
+        at: 0.0
+        jump_at: 1.5
+        dur: 2.6
+        cities: []
+        illustrative: true
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pan-l: the trading wall - the main screen''s line runs flat, then leaps straight up; a red ring marks the jump'
+    cut: hard
+    sfx: riser+thud
+  - id: 11b
+    dur: 4.78
+    kind: map
+    atype: tanker_cost
+    scene:
+      gauge:
+        from: 0.2
+        to: 0.92
+        at: 0.2
+        dur: 2.4
+        ship: true
+        coins: true
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: a loaded tanker on a dark sea; the cost dial beside it swings up into the red while gold coins stack higher'
+    cut: hard
+    sfx: whoosh+ping
+- i: 12
+  text: That brings us to the piece of paper. Most oil is not traded as oil. It is traded as a futures contract, a promise to buy or sell a set
+    amount, at a set price, on a set date.
+  shots:
+  - id: 12a
+    dur: 2.55
+    kind: map
+    atype: chapter_paper
+    scene:
+      trio:
+        items:
+        - globe_empty
+        - tank_full
+        - contract
+        at:
+        - 9.0
+        - 9.0
+        - 0.1
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: the three plinths - now only the third lights: the contract unrolls and gets signed'
+    cut: hard
+    sfx: ping
+  - id: 12b
+    dur: 4.49
+    kind: map
+    atype: paper_vs_oil
+    scene:
+      view:
+        lat: 38
+        lon: -40
+        span: 150
+      names: false
+      movers:
+      - icon: tanker
+        pts:
+        - - 29.0
+          - -90.0
+        - - 27
+          - -70
+        - - 35
+          - -40
+        - - 48
+          - -10
+        n: 3
+        period: 9.0
+        color: grey
+        at: 0.0
+        loop: true
+      arrows:
+      - pts:
+        - - 41.88
+          - -87.63
+        - - 50
+          - -40
+        - - 51.51
+          - -0.13
+        label: ''
+        color: gold
+        at: 0.2
+        dur: 0.7
+      - pts:
+        - - 51.51
+          - -0.13
+        - - 45
+          - -35
+        - - 40.71
+          - -74.0
+        label: ''
+        color: gold
+        at: 0.8
+        dur: 0.7
+      - pts:
+        - - 40.71
+          - -74.0
+        - - 46
+          - -30
+        - - 51.51
+          - -0.13
+        label: ''
+        color: cyan
+        at: 1.4
+        dur: 0.7
+      - pts:
+        - - 51.51
+          - -0.13
+        - - 52
+          - -45
+        - - 41.88
+          - -87.63
+        label: ''
+        color: gold
+        at: 2.0
+        dur: 0.7
+      pulse:
+      - lat: 41.88
+        lon: -87.63
+        color: gold
+        at: 0.2
+        n: 1
+      - lat: 51.51
+        lon: -0.13
+        color: gold
+        at: 0.9
+        n: 1
+      - lat: 40.71
+        lon: -74.0
+        color: gold
+        at: 1.5
+        n: 1
+      src: CME Group, ICE
+    cam: 'drift: the Atlantic - a few grey tankers crawl across, while gold trade arcs flash back and forth between Chicago, New York and London
+      many times faster'
+    cut: hard
+    sfx: draw+ping
+  - id: 12c
+    dur: 5.02
+    kind: map
+    atype: futures_contract
+    scene:
+      contract:
+        mode: sign
+        at: 0.0
+        fields_at:
+        - 1.9
+        - 3.0
+        - 4.2
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pan-r: a contract slides onto a dark desk; as the voice names them, three fields fill - a stack of barrels, a gold price tag, a calendar
+      date - then a pen signs and a stamp lands'
+    cut: hard
+    sfx: ping+thud
+    needs:
+    - contract
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      pins:
+      - name: CHICAGO
+        lat: 41.88
+        lon: -87.63
+        at: 0.2
+      arrows:
+      - pts:
+        - - 41.88
+          - -87.63
+        - - 35.985
+          - -96.767
+        label: ''
+        color: gold
+        at: 0.3
+        dur: 1.4
+- i: 13
+  text: The famous American benchmark is West Texas Intermediate, or WTI. One contract is a thousand barrels, and every month has its own contract.
+  shots:
+  - id: 13a
+    dur: 5.11
+    kind: map
+    atype: wti_west_texas
+    scene:
+      view:
+        lat: 31.6
+        lon: -101.5
+        span: 10
+      names: never
+      fill:
+      - c: United States of America
+        color: orange
+        at: 0.0
+      icons:
+      - kind: pump
+        lat: 31.9
+        lon: -102.3
+        at: 1.0
+        count: 4
+      - kind: pump
+        lat: 31.2
+        lon: -101.2
+        at: 1.4
+        count: 3
+      pulse:
+      - lat: 31.99
+        lon: -102.08
+        color: gold
+        at: 1.8
+        n: 2
+      pins:
+      - name: MIDLAND
+        lat: 31.99
+        lon: -102.08
+        at: 2.0
+      src: CME Group
+    cam: 'fly: from the whole of America down into West Texas; the oil fields light up and pumpjacks nod around Midland'
+    cut: hard
+    sfx: whoosh+ping
+    cam_from:
+      lat: 38.5
+      lon: -97.0
+      span: 60
+  - id: 13b
+    dur: 2.55
+    kind: map
+    atype: thousand_barrels
+    scene:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      grid:
+        icon: barrel
+        total: 100
+        hi: 100
+        label: EACH ICON = 10 BBL
+        at: 0.1
+        cols: 10
+        build: 1.6
+    cam: 'push: the map slides left and a block of a hundred barrel icons builds row by row - every icon ten barrels'
+    cut: hard
+    sfx: thud
+  - id: 13c
+    dur: 2.62
+    kind: map
+    atype: monthly_contracts
+    scene:
+      scroll:
+        decades:
+        - JAN
+        - FEB
+        - MAR
+        - APR
+        - MAY
+        - JUN
+        - JUL
+        at: 0.0
+        dur: 2.2
+        ships_per: 0
+        stop_at: 3
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: a ribbon of month panels slides past, one after another, each with its own full bar'
+    cut: hard
+    sfx: whoosh
+- i: 14
+  text: Here is the catch. If you still hold a contract when it expires, you must actually take delivery. A thousand real barrels, handed over
+    in one small town.
+  shots:
+  - id: 14a
+    dur: 3.02
+    kind: map
+    atype: expiry_countdown
+    scene:
+      calendar:
+        mode: expiry
+        day: 21
+        at: 0.0
+        countdown: true
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: the calendar pages flip fast toward one date ringed in red; a clock spins beside it'
+    cut: hard
+    sfx: whoosh+ping
+    needs:
+    - calendar
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      timeline:
+      - label: EXPIRY
+        at: 0.3
+  - id: 14b
+    dur: 3.02
+    kind: map
+    atype: take_delivery
+    scene:
+      contract:
+        mode: expire
+        at: 0.0
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: the contract on the desk turns red at its date - a tanker truck backs in and real barrels thump down onto the desk beside the
+      paper'
+    cut: hard
+    sfx: thud
+    needs:
+    - contract
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      icons:
+      - kind: barrel
+        lat: 35.985
+        lon: -96.767
+        at: 0.1
+        count: 4
+      pulse:
+      - lat: 35.985
+        lon: -96.767
+        color: gold
+        at: 0.3
+        n: 2
+  - id: 14c
+    dur: 3.86
+    kind: map
+    atype: small_town
+    scene:
+      view:
+        lat: 36.0
+        lon: -96.8
+        span: 3.2
+      names: never
+      pulse:
+      - lat: 35.985
+        lon: -96.767
+        color: gold
+        at: 0.2
+        n: 4
+      icons:
+      - kind: barrel
+        lat: 35.8
+        lon: -96.767
+        at: 0.6
+        count: 5
+        size: 2.2
+      - kind: barrel
+        lat: 35.62
+        lon: -96.767
+        at: 1.1
+        count: 5
+        size: 2.2
+      src: Oklahoma
+      arrows:
+      - pts:
+        - - 34.9
+          - -98.7
+        - - 35.5
+          - -97.6
+        - - 35.93
+          - -96.86
+        label: ''
+        color: gold
+        at: 0.05
+        dur: 1.1
+    cam: 'fly: down onto the Oklahoma prairie - a gold delivery arrow lands on one small town, a ring pulses and two rows of big barrels drop
+      beside it'
+    cut: hard
+    sfx: whoosh+ping
+    cam_from:
+      lat: 38.5
+      lon: -97.0
+      span: 34
+- i: 15
+  text: That town is Cushing, Oklahoma. Its sign calls it the pipeline crossroads of the world, and it is ringed by tanks that hold tens of millions
+    of barrels.
+  shots:
+  - id: 15a
+    dur: 2.55
+    kind: map
+    atype: cushing_sheet
+    scene:
+      view:
+        lat: 36.2
+        lon: -97.3
+        span: 12
+      tilt:
+        pitch: 46
+        yaw_from: -10
+        yaw_to: 9
+        relief: true
+      names: true
+      fill:
+      - c: United States of America
+        color: orange
+        at: 0.0
+      pins:
+      - name: CUSHING
+        lat: 35.985
+        lon: -96.767
+        at: 0.15
+      pulse:
+      - lat: 35.985
+        lon: -96.767
+        color: gold
+        at: 0.35
+        n: 3
+      icons:
+      - kind: barrel
+        lat: 35.55
+        lon: -96.767
+        at: 0.7
+        count: 4
+        size: 1.8
+      src: Oklahoma
+    cam: 'drift: Oklahoma as a tilted 3D table lit orange, the camera orbits while the Cushing pin drops, rings pulse and a barrel row lands under
+      it'
+    cut: hard
+    sfx: thud
+  - id: 15b
+    dur: 3.0
+    kind: map
+    atype: pipeline_crossroads
+    scene:
+      view:
+        lat: 38
+        lon: -98
+        span: 36
+      names: true
+      pins:
+      - name: CUSHING
+        lat: 35.985
+        lon: -96.767
+        at: 0.3
+      pulse:
+      - lat: 35.985
+        lon: -96.767
+        color: gold
+        at: 0.9
+        n: 3
+      src: EIA
+      arrows:
+      - pts:
+        - - 31.99
+          - -102.08
+        - - 35.985
+          - -96.767
+        label: ''
+        color: gold
+        at: 0.05
+        dur: 1.0
+      - pts:
+        - - 29.76
+          - -95.37
+        - - 35.985
+          - -96.767
+        label: ''
+        color: cyan
+        at: 0.17
+        dur: 1.0
+      - pts:
+        - - 52.0
+          - -113.0
+        - - 44
+          - -100
+        - - 35.985
+          - -96.767
+        label: ''
+        color: gold
+        at: 0.29
+        dur: 1.0
+      - pts:
+        - - 41.88
+          - -87.63
+        - - 38.75
+          - -89.1
+        - - 35.985
+          - -96.767
+        label: ''
+        color: cyan
+        at: 0.41
+        dur: 1.0
+      - pts:
+        - - 39.74
+          - -104.99
+        - - 35.985
+          - -96.767
+        label: ''
+        color: gold
+        at: 0.53
+        dur: 1.0
+      - pts:
+        - - 30.0
+          - -90.85
+        - - 35.985
+          - -96.767
+        label: ''
+        color: cyan
+        at: 0.65
+        dur: 1.0
+      movers:
+      - icon: dot
+        pts:
+        - - 31.99
+          - -102.08
+        - - 35.985
+          - -96.767
+        n: 3
+        period: 2.0
+        color: gold
+        at: 1.0
+        loop: true
+        size: 1.4
+      - icon: dot
+        pts:
+        - - 29.76
+          - -95.37
+        - - 35.985
+          - -96.767
+        n: 3
+        period: 2.0
+        color: cyan
+        at: 1.0
+        loop: true
+        size: 1.4
+      - icon: dot
+        pts:
+        - - 52.0
+          - -113.0
+        - - 44
+          - -100
+        - - 35.985
+          - -96.767
+        n: 3
+        period: 2.0
+        color: gold
+        at: 1.0
+        loop: true
+        size: 1.4
+      - icon: dot
+        pts:
+        - - 41.88
+          - -87.63
+        - - 38.75
+          - -89.1
+        - - 35.985
+          - -96.767
+        n: 3
+        period: 2.0
+        color: cyan
+        at: 1.0
+        loop: true
+        size: 1.4
+    cam: 'pull: six glowing pipelines shoot in from Canada, the Rockies, Texas, the Gulf and the Midwest within one second and oil dots keep flowing
+      along them into one gold pin'
+    cut: hard
+    sfx: draw+ping
+  - id: 15c
+    dur: 4.34
+    kind: map
+    atype: ringed_by_tanks
+    scene:
+      tankfarm:
+        mode: ring
+        tanks: 40
+        at: 0.0
+        dur: 3.4
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: Cushing from the air - a little town grid and water tower in the middle, and rings of huge round tanks all around it, gold pipes
+      running between them'
+    cut: hard
+    sfx: ping
+    needs:
+    - tankfarm
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      icons:
+      - kind: barrel
+        lat: 35.985
+        lon: -96.767
+        at: 0.1
+        count: 4
+      pulse:
+      - lat: 35.985
+        lon: -96.767
+        color: gold
+        at: 0.3
+        n: 2
+- i: 16
+  text: Most traders never want to see that oil. Funds and speculators simply sell their contract before it expires, and roll their bet into the
+    next month.
+  shots:
+  - id: 16a
+    dur: 2.55
+    kind: map
+    atype: paper_traders
+    scene:
+      ticker:
+        name: WTI
+        at: 0.0
+        jump_at: 99
+        dur: 2.4
+        cities: []
+        illustrative: true
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: the trading wall, screens full of candles - no barrels anywhere in sight'
+    cut: hard
+    sfx: ping
+  - id: 16b
+    dur: 4.06
+    kind: map
+    atype: roll_contract
+    scene:
+      contract:
+        mode: roll
+        at: 0.0
+        from: MAY
+        to: JUN
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: a hand lifts a gold coin stack off the expiring month card just before it turns red and drops it onto the next month''s card'
+    cut: hard
+    sfx: whoosh+ping
+    needs:
+    - contract
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      pins:
+      - name: CHICAGO
+        lat: 41.88
+        lon: -87.63
+        at: 0.2
+      arrows:
+      - pts:
+        - - 41.88
+          - -87.63
+        - - 35.985
+          - -96.767
+        label: ''
+        color: gold
+        at: 0.3
+        dur: 1.4
+  - id: 16c
+    dur: 2.55
+    kind: map
+    atype: next_month
+    scene:
+      scroll:
+        decades:
+        - MAR
+        - APR
+        - MAY
+        - JUN
+        - JUL
+        at: 0.0
+        dur: 2.0
+        ships_per: 0
+        stop_at: 3
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: a ribbon of months scrolls left and settles on the next one'
+    cut: hard
+    sfx: whoosh
+- i: 17
+  text: Normally that is easy, because there is always a refiner or a storage company happy to take the barrels.
+  shots:
+  - id: 17a
+    dur: 3.23
+    kind: map
+    atype: refiners_take
+    scene:
+      view:
+        lat: 29.8
+        lon: -93.5
+        span: 12
+      names: true
+      icons:
+      - kind: refinery
+        lat: 29.76
+        lon: -95.37
+        at: 0.2
+        count: 1
+        size: 2.0
+      - kind: refinery
+        lat: 29.9
+        lon: -93.93
+        at: 0.5
+        count: 1
+        size: 2.0
+      - kind: refinery
+        lat: 30.23
+        lon: -93.22
+        at: 0.8
+        count: 1
+        size: 2.0
+      - kind: refinery
+        lat: 30.45
+        lon: -91.15
+        at: 1.0999999999999999
+        count: 1
+        size: 2.0
+      movers:
+      - icon: dot
+        pts:
+        - - 35.985
+          - -96.767
+        - - 33
+          - -95
+        - - 29.76
+          - -95.37
+        n: 4
+        period: 2.4
+        color: gold
+        at: 0.0
+        loop: true
+        size: 1.6
+      - icon: dot
+        pts:
+        - - 35.985
+          - -96.767
+        - - 33
+          - -95
+        - - 30.45
+          - -91.15
+        n: 4
+        period: 2.4
+        color: gold
+        at: 0.0
+        loop: true
+        size: 1.6
+      src: EIA
+      fill:
+      - c: United States of America
+        color: orange
+        at: 0.0
+      pulse:
+      - lat: 29.76
+        lon: -95.37
+        color: gold
+        at: 0.3
+        n: 1
+      - lat: 29.9
+        lon: -93.93
+        color: gold
+        at: 0.6
+        n: 1
+      - lat: 30.23
+        lon: -93.22
+        color: gold
+        at: 0.9
+        n: 1
+      - lat: 30.45
+        lon: -91.15
+        color: gold
+        at: 1.2
+        n: 1
+    cam: 'push: the Gulf coast lit orange - four big refineries flare up one after another and gold oil dots stream down to them from Cushing'
+    cut: hard
+    sfx: ping
+  - id: 17b
+    dur: 3.45
+    kind: map
+    atype: storage_open
+    scene:
+      tankfarm:
+        mode: fill
+        tanks: 10
+        from: 0.3
+        to: 0.45
+        at: 0.0
+        dur: 3.0
+        pipes: flow
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pan-l: a calm tank farm - roofs low, trucks roll in and out, the pipes pulse gently: room to spare'
+    cut: hard
+    sfx: ping
+    needs:
+    - tankfarm
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      icons:
+      - kind: barrel
+        lat: 35.985
+        lon: -96.767
+        at: 0.1
+        count: 4
+      pulse:
+      - lat: 35.985
+        lon: -96.767
+        color: gold
+        at: 0.3
+        n: 2
+- i: 18
+  text: In April, there was not. Cushing was filling by millions of barrels a week. Government figures showed roughly sixty million barrels in
+    its tanks, against about seventy-six million barrels of working space.
+  shots:
+  - id: 18a
+    dur: 2.55
+    kind: map
+    atype: nobody_takes
+    scene:
+      view:
+        lat: 29.8
+        lon: -93.5
+        span: 12
+      names: false
+      fill:
+      - c: United States of America
+        color: orange
+        at: 0.0
+      icons:
+      - kind: refinery
+        lat: 29.76
+        lon: -95.37
+        at: 0.0
+        count: 1
+        size: 3.0
+      - kind: refinery
+        lat: 29.9
+        lon: -93.93
+        at: 0.0
+        count: 1
+        size: 3.0
+      - kind: refinery
+        lat: 30.23
+        lon: -93.22
+        at: 0.0
+        count: 1
+        size: 3.0
+      - kind: refinery
+        lat: 30.45
+        lon: -91.15
+        at: 0.0
+        count: 1
+        size: 3.0
+      xs:
+      - lat: 29.76
+        lon: -95.37
+        at: 0.5
+      - lat: 29.9
+        lon: -93.93
+        at: 0.8
+      - lat: 30.23
+        lon: -93.22
+        at: 1.1
+      - lat: 30.45
+        lon: -91.15
+        at: 1.4
+      src: EIA
+    cam: 'drift: the Gulf Coast lit orange - big refineries along the shore, a red X stamps each one'
+    cut: hard
+    sfx: thud
+  - id: 18b
+    dur: 2.77
+    kind: map
+    atype: filling_weekly
+    scene:
+      view:
+        lat: 36.0
+        lon: -96.9
+        span: 5
+      names: never
+      icons:
+      - kind: barrel
+        lat: 36.45
+        lon: -95.95
+        at: 0.05
+        count: 5
+        size: 2.5
+      - kind: barrel
+        lat: 36.15
+        lon: -95.95
+        at: 0.3
+        count: 5
+        size: 2.5
+      - kind: barrel
+        lat: 35.85
+        lon: -95.95
+        at: 0.55
+        count: 5
+        size: 2.5
+      - kind: barrel
+        lat: 35.55
+        lon: -95.95
+        at: 0.8
+        count: 5
+        size: 2.5
+      pulse:
+      - lat: 35.985
+        lon: -96.767
+        color: red
+        at: 0.1
+        n: 4
+      src: EIA weekly
+      pins:
+      - name: CUSHING
+        lat: 35.985
+        lon: -96.767
+        at: 0.0
+        dir: l
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+    cam: 'push: Cushing on a gold-lit Oklahoma - the pin pulses red while row after row of barrels piles up beside it'
+    cut: hard
+    sfx: whoosh+thud
+    cam_from:
+      lat: 36.0
+      lon: -96.9
+      span: 7.5
+  - id: 18c
+    dur: 3.45
+    kind: map
+    atype: sixty_million
+    scene:
+      tankfarm:
+        mode: one
+        level_from: 0.5
+        level: 0.79
+        at: 0.0
+        dur: 2.8
+        count_to: 60
+        unit: M BBL
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: one giant tank cut open - gold oil rises past the halfway mark, a counter rides the level up to sixty'
+    cut: hard
+    sfx: riser
+    needs:
+    - tankfarm
+    fallback:
+      view:
+        lat: 36.0
+        lon: -96.8
+        span: 3.2
+      src: EIA
+      counter:
+      - lat: 36.2
+        lon: -96.8
+        from: 0
+        to: 60
+        unit: M BBL
+        at: 0.2
+        dur: 2.4
+        color: gold
+  - id: 18d
+    dur: 4.28
+    kind: map
+    atype: working_space
+    scene:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      grid:
+        icon: barrel
+        total: 76
+        hi: 60
+        label: EACH ICON = 1 M BBL
+        at: 0.1
+        cols: 10
+        build: 2.2
+      fill:
+      - c: United States of America
+        color: orange
+        at: 0.0
+      pulse:
+      - lat: 35.985
+        lon: -96.767
+        color: red
+        at: 2.4
+        n: 2
+      src: EIA, Cushing working capacity
+    cam: 'drift: beside the map a block of 76 barrel icons builds - 60 gold (full), only 16 grey left (space)'
+    cut: hard
+    sfx: thud
+- i: 19
+  text: And most of the space that was left had already been booked. If you held a May contract and had no tank, you had a very serious problem.
+  shots:
+  - id: 19a
+    dur: 3.18
+    kind: map
+    atype: space_booked
+    scene:
+      tankfarm:
+        mode: booked
+        tanks: 16
+        at: 0.0
+        dur: 2.8
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pan-r: the empty tanks left in the farm - a red padlock snaps onto one after another until none is free'
+    cut: hard
+    sfx: ping+thud
+    needs:
+    - tankfarm
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      icons:
+      - kind: barrel
+        lat: 35.985
+        lon: -96.767
+        at: 0.1
+        count: 4
+      pulse:
+      - lat: 35.985
+        lon: -96.767
+        color: gold
+        at: 0.3
+        n: 2
+  - id: 19b
+    dur: 2.61
+    kind: map
+    atype: no_tank
+    scene:
+      handoff:
+        mode: stranded
+        at: 0.0
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: the trucker alone in the dusk yard holding the contract, looking left and right at locked tanks; a red ''!'' pulses over him'
+    cut: hard
+    sfx: thud
+    needs:
+    - handoff_stranded
+    fallback:
+      handoff:
+        mode: pingpong
+        at: 0.0
+        coins: 1
+        seller: rig
+        buyer: truck
+        question: true
+  - id: 19c
+    dur: 2.55
+    kind: map
+    atype: serious_problem
+    scene:
+      view:
+        lat: 36.0
+        lon: -96.8
+        span: 3.2
+      names: false
+      fill:
+      - c: United States of America
+        color: red
+        at: 0.0
+      icons:
+      - kind: barrel
+        lat: 35.685
+        lon: -96.767
+        at: 0.1
+        count: 5
+        size: 1.9
+      xs:
+      - lat: 35.985
+        lon: -96.767
+      pulse:
+      - lat: 35.985
+        lon: -96.767
+        color: red
+        at: 0.2
+        n: 3
+      src: Cushing, April 2020
+    cam: 'drift: the Oklahoma town washed red - barrels with nowhere to go, a red X on the tank farm, alarm rings'
+    cut: hard
+    sfx: thud
+- i: 20
+  text: The May contract expired on a Tuesday, the twenty-first. On Monday, the day before, everyone who still held it rushed for the exit at
+    once.
+  shots:
+  - id: 20a
+    dur: 3.33
+    kind: map
+    atype: tuesday_21
+    scene:
+      calendar:
+        mode: expiry
+        day: 21
+        eve: 20
+        at: 0.0
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: the April page - Tuesday the 21st boxed in red, then the camera slides one square left to Monday the 20th, which lights gold'
+    cut: hard
+    sfx: ping
+    needs:
+    - calendar
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      timeline:
+      - label: MON
+        at: 0.2
+      - label: TUE
+        at: 1.4
+  - id: 20b
+    dur: 2.55
+    kind: map
+    atype: everyone_sells
+    scene:
+      view:
+        lat: 30
+        lon: -20
+        span: 210
+      names: false
+      arrows:
+      - pts:
+        - - 40.71
+          - -74.0
+        - - 41.88
+          - -87.63
+        label: ''
+        color: red
+        at: 0.1
+        dur: 0.9
+      - pts:
+        - - 51.51
+          - -0.13
+        - - 41.88
+          - -87.63
+        label: ''
+        color: red
+        at: 0.25
+        dur: 0.9
+      - pts:
+        - - 1.29
+          - 103.85
+        - - 41.88
+          - -87.63
+        label: ''
+        color: red
+        at: 0.4
+        dur: 0.9
+      - pts:
+        - - 22.32
+          - 114.17
+        - - 41.88
+          - -87.63
+        label: ''
+        color: red
+        at: 0.5499999999999999
+        dur: 0.9
+      - pts:
+        - - 35.68
+          - 139.69
+        - - 41.88
+          - -87.63
+        label: ''
+        color: red
+        at: 0.7
+        dur: 0.9
+      - pts:
+        - - 48.86
+          - 2.35
+        - - 41.88
+          - -87.63
+        label: ''
+        color: red
+        at: 0.85
+        dur: 0.9
+      pulse:
+      - lat: 41.88
+        lon: -87.63
+        color: red
+        at: 0.6
+        n: 3
+      src: CME Group
+    cam: 'push: red arrows shoot in from every trading city on Earth toward Chicago at once'
+    cut: hard
+    sfx: whoosh
+  - id: 20c
+    dur: 3.18
+    kind: map
+    atype: exit_jam
+    scene:
+      funnel:
+        sources: 6
+        at: 0.0
+        jam_at: 1.4
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: six glowing streams pour into one narrow neck - a block drops in, the streams pile up, shake and turn red'
+    cut: hard
+    sfx: riser+thud
+- i: 21
+  text: There were almost no buyers. The price slid through ten dollars, then five, then one. And then, in the last minutes of trading, it went
+    straight through zero.
+  shots:
+  - id: 21b
+    dur: 4.71
+    kind: map
+    atype: slide_10_5_1
+    scene:
+      crash:
+        name: WTI MAY
+        from: 12.0
+        to: 1.0
+        mode: slide
+        at: 0.0
+        dur: 3.0
+        screens: 3
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pan-r: the desk - no bids on the side screens, the line steps down, the readout flips 10... 5... 1, the side tapes pour red'
+    cut: hard
+    sfx: riser
+  - id: 21c
+    dur: 2.55
+    kind: map
+    atype: last_minutes
+    scene:
+      calendar:
+        mode: clock
+        at: 0.0
+        close_at: 2.6
+        price_from: 1.0
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: a big exchange clock - the minute hand sweeps the last minutes to the close while the price board under it rolls 1.00, 0.50, 0.01,
+      0.00 and cracks into red'
+    cut: hard
+    sfx: riser+thud
+    needs:
+    - calendar
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      fill:
+      - c: United States of America
+        color: orange
+        at: 0.0
+      counter:
+      - lat: 39
+        lon: -97
+        from: 1
+        to: 0
+        unit: $ / BARREL
+        at: 0.2
+        dur: 1.8
+        color: red
+  - id: 21d
+    dur: 2.55
+    kind: map
+    atype: through_zero
+    scene:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: red
+        at: 0.0
+      xs:
+      - lat: 35.985
+        lon: -96.767
+        at: 0.6
+      pulse:
+      - lat: 35.985
+        lon: -96.767
+        color: red
+        at: 0.1
+        n: 3
+      src: CME Group
+      icons:
+      - kind: barrel
+        lat: 32.785
+        lon: -96.767
+        at: 0.1
+        count: 6
+        size: 2.4
+        color: white
+    cam: 'push: America turns red - a row of unwanted barrels under Cushing, a red X slams onto the hub'
+    cut: hard
+    sfx: thud
+    cam_from:
+      lat: 38.5
+      lon: -97.0
+      span: 44.2
+- i: 22
+  text: It settled at minus thirty-seven dollars and sixty-three cents a barrel. On Friday it had closed at eighteen dollars. A fall of almost
+    fifty-six dollars in a single day.
+  shots:
+  - id: 22a
+    dur: 4.53
+    kind: map
+    atype: settle_minus
+    scene:
+      crash:
+        name: WTI MAY
+        from: 0.0
+        to: -37.63
+        mode: break
+        at: 0.0
+        dur: 2.6
+        screens: 1
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: close on one screen - the line dives, the readout races red to -37.63 and freezes there'
+    cut: hard
+    sfx: riser+thud
+  - id: 22b
+    dur: 2.92
+    kind: map
+    atype: friday_close
+    scene:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      counter:
+      - lat: 39
+        lon: -97
+        from: 0
+        to: 18
+        unit: $ / BARREL
+        at: 0.1
+        dur: 1.4
+        color: gold
+      pulse:
+      - lat: 35.985
+        lon: -96.767
+        color: gold
+        at: 0.3
+        n: 2
+      src: CME, 17 April 2020
+    cam: 'drift: the US in gold for the Friday before - the counter climbs to 18, a calm gold ring on Cushing'
+    cut: hard
+    sfx: ping
+  - id: 22c
+    dur: 3.39
+    kind: map
+    atype: one_day_fall
+    scene:
+      crash:
+        name: WTI MAY
+        mode: gap
+        hi: 18.27
+        lo: -37.63
+        at: 0.0
+        dur: 2.6
+        screens: 1
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: the screen shows Friday''s gold dot high up and Monday''s red dot far below zero; a ruler draws between them and its counter runs
+      to 55.90'
+    cut: hard
+    sfx: draw+thud
+    needs:
+    - crash_gap
+    fallback:
+      crash:
+        name: WTI MAY
+        from: 18.27
+        to: -37.63
+        mode: break
+        at: 0.0
+        dur: 2.4
+        screens: 3
+- i: 23
+  text: Think about what that meant. If you owned one contract, you did not just lose your money. You had to pay someone more than thirty-seven
+    thousand dollars to take your oil.
+  shots:
+  - id: 23a0
+    dur: 2.55
+    kind: map
+    atype: what_it_meant
+    scene:
+      view:
+        lat: 36.0
+        lon: -96.8
+        span: 3.2
+      names: false
+      fill:
+      - c: United States of America
+        color: red
+        at: 0.0
+      icons:
+      - kind: barrel
+        lat: 35.735
+        lon: -96.767
+        at: 0.05
+        count: 1
+        size: 4.5
+      pulse:
+      - lat: 35.985
+        lon: -96.767
+        color: red
+        at: 0.2
+        n: 2
+      src: CME Group
+    cam: 'push: one huge barrel on red-lit Oklahoma, the hub pulsing red behind it'
+    cut: hard
+    sfx: ping
+    cam_from:
+      lat: 36.0
+      lon: -96.8
+      span: 4.8
+  - id: 23a
+    dur: 2.99
+    kind: map
+    atype: account_wiped
+    scene:
+      broker:
+        mode: owe
+        at: 0.0
+        zero_at: 1.8
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: a phone trading app in a hand - the account balance drains to zero, keeps going and turns red with a minus'
+    cut: hard
+    sfx: riser+thud
+    needs:
+    - broker
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      counter:
+      - lat: 39
+        lon: -97
+        from: 10
+        to: -37
+        unit: THOUSAND $
+        at: 0.2
+        dur: 2.4
+        color: red
+  - id: 23b
+    dur: 3.9
+    kind: map
+    atype: pay_to_deliver
+    scene:
+      contract:
+        mode: expire
+        at: 0.0
+        pay: 37630
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: the contract flips over into a red bill; a counter runs up to 37,630 while the coins slide across the desk to the trucker who
+      takes the barrels'
+    cut: hard
+    sfx: ping+thud
+    needs:
+    - contract
+    fallback:
+      handoff:
+        mode: paid_to_take
+        at: 0.0
+        coins: 7
+        seller: rig
+        buyer: truck
+- i: 24
+  text: And the buyers on the other side? They were paid thirty-seven dollars for every barrel they agreed to take, as long as they had somewhere
+    to put it.
+  shots:
+  - id: 24a
+    dur: 2.55
+    kind: map
+    atype: buyers_side
+    scene:
+      view:
+        lat: 29.8
+        lon: -93.5
+        span: 12
+      names: true
+      icons:
+      - kind: refinery
+        lat: 29.76
+        lon: -95.37
+        at: 0.05
+        count: 1
+        size: 3.0
+      - kind: refinery
+        lat: 29.9
+        lon: -93.93
+        at: 0.25
+        count: 1
+        size: 3.0
+      - kind: refinery
+        lat: 30.23
+        lon: -93.22
+        at: 0.45
+        count: 1
+        size: 3.0
+      - kind: refinery
+        lat: 30.45
+        lon: -91.15
+        at: 0.6500000000000001
+        count: 1
+        size: 3.0
+      pulse:
+      - lat: 29.76
+        lon: -95.37
+        color: gold
+        at: 0.1
+        n: 2
+      - lat: 29.9
+        lon: -93.93
+        color: gold
+        at: 0.30000000000000004
+        n: 2
+      - lat: 30.23
+        lon: -93.22
+        color: gold
+        at: 0.5
+        n: 2
+      - lat: 30.45
+        lon: -91.15
+        color: gold
+        at: 0.7000000000000001
+        n: 2
+      src: CME Group
+      tilt:
+        pitch: 44
+        yaw_from: 8
+        yaw_to: -8
+        relief: true
+      fill:
+      - c: United States of America
+        color: orange
+        at: 0.0
+    cam: 'pull: the Gulf coast as a tilted 3D table lit orange - the buyers'' refineries pop up big and glow gold one after another'
+    cut: hard
+    sfx: ping
+  - id: 24b
+    dur: 3.29
+    kind: map
+    atype: buyer_paid
+    scene:
+      handoff:
+        mode: paid_to_take
+        at: 0.0
+        coins: 6
+        seller: rig
+        buyer: truck
+        focus: buyer
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: close on the trucker - barrel after barrel rolls to him and a coin stack lands in his hands with each one; he grins'
+    cut: hard
+    sfx: ping
+    needs:
+    - handoff_focus
+    fallback:
+      handoff:
+        mode: paid_to_take
+        at: 0.0
+        coins: 6
+        seller: rig
+        buyer: truck
+  - id: 24c
+    dur: 2.55
+    kind: map
+    atype: somewhere_to_put
+    scene:
+      tankfarm:
+        mode: booked
+        tanks: 8
+        at: 0.0
+        dur: 2.0
+        spare: 1
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: a row of locked tanks - and one at the end still open, lit green, the truck heading for it'
+    cut: hard
+    sfx: ping
+    needs:
+    - tankfarm
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      icons:
+      - kind: barrel
+        lat: 35.985
+        lon: -96.767
+        at: 0.1
+        count: 4
+      pulse:
+      - lat: 35.985
+        lon: -96.767
+        color: gold
+        at: 0.3
+        n: 2
+- i: 25
+  text: On a chart it looks unreal. The price had started the year near sixty-one dollars, and it had already been sliding for months before that
+    Monday.
+  shots:
+  - id: 25a
+    dur: 4.74
+    kind: map
+    atype: year_chart
+    scene:
+      view:
+        lat: 22
+        lon: 5
+        span: 200
+      names: false
+      chart:
+        title: WTI FRONT MONTH, DAILY
+        kind: line
+        real: true
+        at: 0.2
+        dur: 3.6
+        series:
+        - - 0
+          - 0.964
+        - - 0.27
+          - 0.872
+        - - 0.45
+          - 0.893
+        - - 0.52
+          - 0.807
+        - - 0.59
+          - 0.774
+        - - 0.61
+          - 0.677
+        - - 0.7
+          - 0.575
+        - - 0.82
+          - 0.576
+        - - 0.89
+          - 0.606
+        - - 0.97
+          - 0.555
+        - - 1.0
+          - 0.023
+        marks:
+        - x: 0.0
+          label: 2 JAN
+        - x: 0.61
+          label: 9 MAR
+        - x: 1.0
+          label: 20 APR
+      fill:
+      - c: United States of America
+        color: orange
+        at: 0.0
+      pulse:
+      - lat: 35.985
+        lon: -96.767
+        color: red
+        at: 3.6
+        n: 2
+      src: CME settlements, Jan-Apr 2020
+    cam: 'pan-l: the map dims and a chart builds - the line starts high in January, steps down through February and March, then drops off the
+      bottom of the box in April'
+    cut: hard
+    sfx: draw+thud
+  - id: 25b
+    dur: 3.91
+    kind: map
+    atype: months_slide
+    scene:
+      crash:
+        name: WTI
+        from: 61.18
+        to: 18.27
+        mode: slide
+        at: 0.0
+        dur: 3.2
+        screens: 3
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: the desk - the readout ticks down from 61 week after week, the side tapes red'
+    cut: hard
+    sfx: riser
+- i: 26
+  text: But here is what most headlines missed. It was one contract, on one day. The June contract never went negative. It closed that same Monday
+    at around twenty dollars.
+  shots:
+  - id: 26a
+    dur: 2.55
+    kind: map
+    atype: headlines
+    scene:
+      ticker:
+        name: WTI
+        at: 0.0
+        jump_at: 0.3
+        dur: 1.8
+        cities:
+        - NEW YORK
+        - LONDON
+        - TOKYO
+        - SYDNEY
+        illustrative: true
+        tile_w: 240
+        tile_gap: 18
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: the trading wall - one red jump and the city tiles flash red one after another'
+    cut: hard
+    sfx: thud+ping
+  - id: 26b
+    dur: 2.55
+    kind: map
+    atype: one_contract
+    scene:
+      contract:
+        mode: stack
+        at: 0.0
+        months: 12
+        red: 1
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: the row of twelve monthly cards - only one turns red, the rest stay gold'
+    cut: hard
+    sfx: ping
+    needs:
+    - contract
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      pins:
+      - name: CHICAGO
+        lat: 41.88
+        lon: -87.63
+        at: 0.2
+      arrows:
+      - pts:
+        - - 41.88
+          - -87.63
+        - - 35.985
+          - -96.767
+        label: ''
+        color: gold
+        at: 0.3
+        dur: 1.4
+  - id: 26c
+    dur: 2.58
+    kind: map
+    atype: june_holds
+    scene:
+      crash:
+        name: MAY / JUNE
+        mode: pair
+        may: -37.63
+        june: 20.43
+        at: 0.0
+        dur: 2.4
+        screens: 1
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: two screens side by side - the left line punches through zero in red, the right one dips and holds gold well above it'
+    cut: hard
+    sfx: draw+thud
+    needs:
+    - crash_pair
+    fallback:
+      crash:
+        name: WTI JUNE
+        from: 25.0
+        to: 20.43
+        mode: slide
+        at: 0.0
+        dur: 2.4
+        screens: 1
+  - id: 26d
+    dur: 2.58
+    kind: map
+    atype: june_twenty
+    scene:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      counter:
+      - lat: 39
+        lon: -97
+        from: 0
+        to: 20
+        unit: $ / BARREL
+        at: 0.1
+        dur: 1.6
+        color: gold
+      icons:
+      - kind: barrel
+        lat: 34.0
+        lon: -97.0
+        at: 0.3
+        count: 5
+        size: 2.6
+      src: CME, 20 April 2020
+    cam: 'push: gold-lit America - the June price counts up while five big barrels line up under it'
+    cut: hard
+    sfx: ping
+    cam_from:
+      lat: 38.5
+      lon: -97.0
+      span: 44.2
+- i: 27
+  text: Brent, the global benchmark traded in London, stayed above twenty-five dollars. Refineries across the world kept paying normal prices,
+    very low ones, but above zero.
+  shots:
+  - id: 27a
+    dur: 2.81
+    kind: map
+    atype: london_globe
+    scene:
+      globe:
+        lat: 45
+        from_lon: -97
+        to_lon: -2
+        at: 0.0
+        dur: 1.8
+        zoom_end: 1.35
+        pulse:
+          lat: 51.51
+          lon: -0.13
+          at: 1.6
+          n: 2
+        pins:
+        - name: LONDON
+          lat: 51.51
+          lon: -0.13
+          at: 1.7
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: the globe turns east across the Atlantic to London; a gold ring pulses there'
+    cut: hard
+    sfx: whoosh+ping
+  - id: 27b
+    dur: 2.55
+    kind: map
+    atype: brent_north_sea
+    scene:
+      view:
+        lat: 58.5
+        lon: 1.0
+        span: 14
+      names: true
+      movers:
+      - icon: tanker
+        pts:
+        - - 60.46
+          - -1.28
+        - - 58
+          - 2
+        - - 54
+          - 3.5
+        - - 51.92
+          - 4.48
+        n: 4
+        period: 5.0
+        color: gold
+        at: 0.0
+        loop: true
+        size: 1.8
+      pulse:
+      - lat: 61.05
+        lon: 1.72
+        color: gold
+        at: 0.1
+        n: 2
+      - lat: 51.92
+        lon: 4.48
+        color: gold
+        at: 0.9
+        n: 2
+      counter:
+      - lat: 57.6
+        lon: 2.2
+        from: 0
+        to: 25
+        unit: $ / BARREL
+        at: 0.15
+        dur: 1.3
+        color: gold
+      src: ICE Brent, 20 April 2020
+      fill:
+      - c: United Kingdom
+        color: orange
+        at: 0.0
+    cam: 'push: the North Sea with Britain lit orange - big tankers sail from the Shetland fields to Rotterdam while a gold counter climbs to
+      25 and holds in the middle of the sea'
+    cut: hard
+    sfx: ping
+  - id: 27c
+    dur: 3.08
+    kind: map
+    atype: refineries_pay
+    scene:
+      view:
+        lat: 22
+        lon: 5
+        span: 200
+      names: false
+      icons:
+      - kind: refinery
+        lat: 51.92
+        lon: 4.48
+        at: 0.1
+        count: 1
+        size: 2.2
+      - kind: refinery
+        lat: 1.29
+        lon: 103.85
+        at: 0.4
+        count: 1
+        size: 2.2
+      - kind: refinery
+        lat: 22.35
+        lon: 69.86
+        at: 0.7
+        count: 1
+        size: 2.2
+      - kind: refinery
+        lat: 35.5
+        lon: 129.4
+        at: 0.9999999999999999
+        count: 1
+        size: 2.2
+      - kind: refinery
+        lat: 29.76
+        lon: -95.37
+        at: 1.3
+        count: 1
+        size: 2.2
+      - kind: refinery
+        lat: -23.9
+        lon: -46.3
+        at: 1.6
+        count: 1
+        size: 2.2
+      pulse:
+      - lat: 51.92
+        lon: 4.48
+        color: gold
+        at: 0.2
+        n: 2
+      - lat: 1.29
+        lon: 103.85
+        color: gold
+        at: 0.5
+        n: 2
+      - lat: 22.35
+        lon: 69.86
+        color: gold
+        at: 0.8
+        n: 2
+      - lat: 35.5
+        lon: 129.4
+        color: gold
+        at: 1.0999999999999999
+        n: 2
+      - lat: 29.76
+        lon: -95.37
+        color: gold
+        at: 1.4
+        n: 2
+      - lat: -23.9
+        lon: -46.3
+        color: gold
+        at: 1.7
+        n: 2
+      src: refining hubs
+      fill:
+      - c: Netherlands
+        color: gold
+        at: 0.05
+      - c: Singapore
+        color: gold
+        at: 0.33
+      - c: India
+        color: gold
+        at: 0.61
+      - c: South Korea
+        color: gold
+        at: 0.89
+      - c: United States of America
+        color: gold
+        at: 1.17
+      - c: Brazil
+        color: gold
+        at: 1.45
+      movers:
+      - icon: tanker
+        pts:
+        - - 25.5
+          - -88
+        - - 27
+          - -60
+        - - 40
+          - -30
+        - - 48
+          - -8
+        - - 51.92
+          - 4.48
+        n: 2
+        period: 4.0
+        color: gold
+        at: 0.3
+        loop: true
+        size: 1.5
+      - icon: tanker
+        pts:
+        - - 26
+          - 56
+        - - 12
+          - 62
+        - - 6
+          - 80
+        - - 1.29
+          - 103.85
+        n: 2
+        period: 4.0
+        color: gold
+        at: 0.6
+        loop: true
+        size: 1.5
+    cam: 'pull: the whole world - six refining countries light up gold one after another, big refineries flare and tankers keep sailing to them'
+    cut: hard
+    sfx: ping
+  - id: 27d
+    dur: 2.74
+    kind: map
+    atype: low_not_zero
+    scene:
+      zero_floor:
+        at: 0.0
+        coin_at: 0.2
+        drop_at: 99
+        barrel: gold
+        hold: 0.12
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pan-r: the glass floor again - the gold barrel is lowered almost onto it and stops just above the line, swinging gently; the glass stays
+      whole'
+    cut: hard
+    sfx: ping
+    needs:
+    - zero_hold
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+- i: 28
+  text: And the next day, on its final day of trading, the same May contract bounced back to about plus ten dollars.
+  shots:
+  - id: 28a
+    dur: 2.55
+    kind: map
+    atype: final_day
+    scene:
+      calendar:
+        mode: flip
+        day: 21
+        at: 0.0
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: the calendar page flips from Monday to Tuesday; a closing bell swings'
+    cut: hard
+    sfx: whoosh+ping
+    needs:
+    - calendar
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      timeline:
+      - label: TUE
+        at: 0.2
+  - id: 28b
+    dur: 3.99
+    kind: map
+    atype: bounce_back
+    scene:
+      crash:
+        name: WTI MAY
+        mode: bounce
+        from: -37.63
+        to: 10.01
+        at: 0.0
+        dur: 2.8
+        screens: 1
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: the red line climbs back up through the zero line and the readout flips gold at +10.01'
+    cut: hard
+    sfx: riser+ping
+    needs:
+    - crash_bounce
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      pins:
+      - name: CHICAGO
+        lat: 41.88
+        lon: -87.63
+        at: 0.2
+      arrows:
+      - pts:
+        - - 41.88
+          - -87.63
+        - - 35.985
+          - -96.767
+        label: ''
+        color: gold
+        at: 0.3
+        dur: 1.4
+- i: 29
+  text: So oil itself was never really worth less than nothing. What went below zero was the right to own a thousand barrels, in one Oklahoma
+    town, on one exact date, with nowhere to put them.
+  shots:
+  - id: 29a
+    dur: 3.13
+    kind: map
+    atype: oil_has_value
+    scene:
+      share:
+        icon: barrel
+        n: 5
+        hi: 5
+        at: 0.0
+        build: 1.2
+        hi_at: 1.5
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: five big barrels slide in on the dark floor and all of them glow gold'
+    cut: hard
+    sfx: ping
+  - id: 29b
+    dur: 2.89
+    kind: map
+    atype: the_right_sank
+    scene:
+      contract:
+        mode: right
+        at: 0.0
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: a real barrel and the paper contract side by side on a zero line - the barrel stays gold and level, the contract alone sinks through
+      the line and turns red'
+    cut: hard
+    sfx: thud
+    needs:
+    - contract
+    fallback:
+      zero_floor:
+        at: 0.0
+        coin_at: 0.2
+        drop_at: 1.2
+        barrel: gold
+  - id: 29c
+    dur: 2.55
+    kind: map
+    atype: oklahoma_date
+    scene:
+      view:
+        lat: 36.0
+        lon: -96.8
+        span: 4.0
+      names: true
+      pins:
+      - name: CUSHING
+        lat: 35.985
+        lon: -96.767
+        at: 0.05
+        dir: l
+      pulse:
+      - lat: 35.985
+        lon: -96.767
+        color: red
+        at: 0.1
+        n: 3
+      src: Oklahoma
+      fill:
+      - c: United States of America
+        color: orange
+        at: 0.0
+      icons:
+      - kind: barrel
+        lat: 35.62
+        lon: -96.767
+        at: 0.3
+        count: 5
+        size: 2.2
+        color: red
+      arrows:
+      - pts:
+        - - 37.0
+          - -98.2
+        - - 36.12
+          - -96.98
+        label: ''
+        color: red
+        at: 0.05
+        dur: 0.8
+      - pts:
+        - - 34.9
+          - -98.1
+        - - 35.88
+          - -96.95
+        label: ''
+        color: red
+        at: 0.2
+        dur: 0.8
+      - pts:
+        - - 37.0
+          - -95.3
+        - - 36.1
+          - -96.58
+        label: ''
+        color: red
+        at: 0.35
+        dur: 0.8
+      xs:
+      - lat: 35.62
+        lon: -96.767
+        at: 1.2
+    cam: 'drift: back on the small Oklahoma town lit orange - three red supply arrows rush in and stall, a row of red barrels lands under the
+      pin and a red stamp-X slams over them: nowhere to put them'
+    cut: hard
+    sfx: ping
+  - id: 29d
+    dur: 2.55
+    kind: map
+    atype: nowhere_to_put
+    scene:
+      tankfarm:
+        mode: booked
+        tanks: 12
+        at: 0.0
+        dur: 1.8
+        all_locked: true
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pan-r: every tank wears a red padlock'
+    cut: hard
+    sfx: thud
+    needs:
+    - tankfarm
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      icons:
+      - kind: barrel
+        lat: 35.985
+        lon: -96.767
+        at: 0.1
+        count: 4
+      pulse:
+      - lat: 35.985
+        lon: -96.767
+        color: gold
+        at: 0.3
+        n: 2
+- i: 30
+  text: So who got hurt? Some of the biggest losses landed on small investors, who did not know they could lose more than they put in.
+  shots:
+  - id: 30a
+    dur: 3.84
+    kind: map
+    atype: who_hurt
+    scene:
+      globe:
+        lat: 30
+        from_lon: -100
+        to_lon: 60
+        at: 0.0
+        dur: 3.0
+        zoom_end: 1.1
+        pulse:
+          lat: 39.0
+          lon: -77.0
+          at: 0.5
+          n: 2
+        arcs:
+        - lat: 39.9
+          lon: 116.4
+          at: 1.6
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: the globe turns - a red ring over America, then a red arc leaps to China'
+    cut: hard
+    sfx: whoosh+thud
+  - id: 30b
+    dur: 3.54
+    kind: map
+    atype: small_accounts
+    scene:
+      broker:
+        mode: accounts
+        at: 0.0
+        n: 24
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: a wall of small investor account tiles - one after another their balances fall past zero and turn red'
+    cut: hard
+    sfx: ping+thud
+    needs:
+    - broker
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      pulse:
+      - lat: 40.71
+        lon: -74.0
+        color: red
+        at: 0.2
+        n: 1
+      - lat: 41.88
+        lon: -87.63
+        color: red
+        at: 0.4
+        n: 1
+      - lat: 29.76
+        lon: -95.37
+        color: red
+        at: 0.6000000000000001
+        n: 1
+      - lat: 34.05
+        lon: -118.24
+        color: red
+        at: 0.8
+        n: 1
+      - lat: 47.6
+        lon: -122.3
+        color: red
+        at: 1.0
+        n: 1
+- i: 31
+  text: In China, customers of a bank's oil product watched their money wiped out, and some were told they owed the bank more on top. Regulators
+    later fined the bank.
+  shots:
+  - id: 31a
+    dur: 2.55
+    kind: map
+    atype: china_fly
+    scene:
+      view:
+        lat: 34
+        lon: 110
+        span: 34
+      names: false
+      fill:
+      - c: China
+        color: red
+        at: 0.6
+      pulse:
+      - lat: 39.9
+        lon: 116.4
+        color: red
+        at: 1.0
+        n: 2
+      src: Bank of China
+    cam: 'fly: from the Pacific into China, which turns red; a ring pulses on Beijing'
+    cut: hard
+    sfx: whoosh
+    cam_from:
+      lat: 30
+      lon: 150
+      span: 80
+  - id: 31b
+    dur: 4.2
+    kind: map
+    atype: bank_product
+    scene:
+      broker:
+        mode: bank
+        at: 0.0
+        owe_at: 2.2
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: a flat bank front with a queue of customers; the balance bars over their heads drain to zero, then grow red below the line'
+    cut: hard
+    sfx: thud
+    needs:
+    - broker
+    fallback:
+      view:
+        lat: 34
+        lon: 110
+        span: 34
+      src: EIA
+      fill:
+      - c: China
+        color: red
+        at: 0.0
+      counter:
+      - lat: 34
+        lon: 105
+        from: 0
+        to: -100
+        unit: '% OF STAKE'
+        at: 0.2
+        dur: 2.0
+        color: red
+  - id: 31c
+    dur: 2.55
+    kind: map
+    atype: regulator_fine
+    scene:
+      view:
+        lat: 39.3
+        lon: 116.4
+        span: 13
+      names: true
+      pins:
+      - name: BEIJING
+        lat: 39.9
+        lon: 116.4
+        at: 0.1
+      xs:
+      - lat: 39.9
+        lon: 116.4
+      pulse:
+      - lat: 39.9
+        lon: 116.4
+        color: red
+        at: 0.3
+        n: 3
+      src: CBIRC, December 2020
+      fill:
+      - c: China
+        color: red
+        at: 0.0
+      counter:
+      - lat: 38.3
+        lon: 116.4
+        from: 0
+        to: 50.5
+        dec: 1
+        unit: MILLION YUAN FINE
+        at: 0.9
+        dur: 1.2
+        color: red
+    cam: 'push: northern China lit red - the Beijing pin drops, a red stamp-X slams onto it, rings ripple and the regulator''s fine ticks up'
+    cut: hard
+    sfx: thud
+- i: 32
+  text: In America, the broker Interactive Brokers said its systems could not show a price below zero. It booked a loss of about eighty-eight
+    million dollars for customer accounts that went into the red.
+  shots:
+  - id: 32a
+    dur: 2.81
+    kind: map
+    atype: broker_ct
+    scene:
+      view:
+        lat: 41.0
+        lon: -73.8
+        span: 5
+      names: false
+      pins:
+      - name: GREENWICH, CT
+        lat: 41.03
+        lon: -73.63
+        at: 0.05
+      pulse:
+      - lat: 41.03
+        lon: -73.63
+        color: cyan
+        at: 0.1
+        n: 3
+      src: Interactive Brokers
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+    cam: 'push: the gold-lit Connecticut coast - the broker''s home town pin is there from the first frame and pulses'
+    cut: hard
+    sfx: whoosh+ping
+    cam_from:
+      lat: 41.0
+      lon: -73.8
+      span: 8.0
+  - id: 32b
+    dur: 3.0
+    kind: map
+    atype: cannot_show_negative
+    scene:
+      broker:
+        mode: app
+        at: 0.0
+        floor_at: 1.6
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: a trading screen - the price field counts 5.00, 1.00, 0.01, 0.00 and freezes; a red warning triangle blinks while behind it the
+      real line keeps falling'
+    cut: hard
+    sfx: thud
+    needs:
+    - broker
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      pins:
+      - name: CHICAGO
+        lat: 41.88
+        lon: -87.63
+        at: 0.2
+      arrows:
+      - pts:
+        - - 41.88
+          - -87.63
+        - - 35.985
+          - -96.767
+        label: ''
+        color: gold
+        at: 0.3
+        dur: 1.4
+  - id: 32c
+    dur: 2.55
+    kind: map
+    atype: loss_88m
+    scene:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      counter:
+      - lat: 39
+        lon: -97
+        from: 0
+        to: 88
+        unit: M $
+        at: 0.1
+        dur: 1.8
+        color: red
+      pulse:
+      - lat: 41.03
+        lon: -73.63
+        color: red
+        at: 0.15
+        n: 3
+      src: Interactive Brokers, Q1 2020
+      arrows:
+      - pts:
+        - - 41.88
+          - -87.63
+        - - 41.03
+          - -73.63
+        label: ''
+        color: red
+        at: 0.05
+        dur: 0.7
+      - pts:
+        - - 29.76
+          - -95.37
+        - - 41.03
+          - -73.63
+        label: ''
+        color: red
+        at: 0.17
+        dur: 0.7
+      - pts:
+        - - 34.05
+          - -118.24
+        - - 41.03
+          - -73.63
+        label: ''
+        color: red
+        at: 0.29
+        dur: 0.7
+      - pts:
+        - - 47.6
+          - -122.3
+        - - 41.03
+          - -73.63
+        label: ''
+        color: red
+        at: 0.41
+        dur: 0.7
+      - pts:
+        - - 25.76
+          - -80.19
+        - - 41.03
+          - -73.63
+        label: ''
+        color: red
+        at: 0.53
+        dur: 0.7
+      - pts:
+        - - 39.74
+          - -104.99
+        - - 41.03
+          - -73.63
+        label: ''
+        color: red
+        at: 0.65
+        dur: 0.7
+    cam: 'pull: the dark US map - red lines rush from customers all over the country into the broker''s pin while the loss counter runs up to
+      88'
+    cut: hard
+    sfx: riser
+  - id: 32d
+    dur: 2.84
+    kind: map
+    atype: accounts_red
+    scene:
+      tilt:
+        pitch: 45
+        yaw_from: 8
+        yaw_to: -8
+        relief: true
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      pulse:
+      - lat: 40.71
+        lon: -74.0
+        color: red
+        at: 0.05
+        n: 2
+      - lat: 41.88
+        lon: -87.63
+        color: red
+        at: 0.17
+        n: 2
+      - lat: 29.76
+        lon: -95.37
+        color: red
+        at: 0.29
+        n: 2
+      - lat: 34.05
+        lon: -118.24
+        color: red
+        at: 0.41
+        n: 2
+      - lat: 47.6
+        lon: -122.3
+        color: red
+        at: 0.53
+        n: 2
+      - lat: 25.76
+        lon: -80.19
+        color: red
+        at: 0.65
+        n: 2
+      - lat: 39.74
+        lon: -104.99
+        color: red
+        at: 0.77
+        n: 2
+      - lat: 33.75
+        lon: -84.39
+        color: red
+        at: 0.89
+        n: 2
+      src: Interactive Brokers
+      fill:
+      - c: United States of America
+        color: red
+        at: 0.0
+      xs:
+      - lat: 40.71
+        lon: -74.0
+        at: 0.15
+      - lat: 41.88
+        lon: -87.63
+        at: 0.33
+      - lat: 29.76
+        lon: -95.37
+        at: 0.51
+      - lat: 34.05
+        lon: -118.24
+        at: 0.69
+      - lat: 47.6
+        lon: -122.3
+        at: 0.87
+      - lat: 25.76
+        lon: -80.19
+        at: 1.05
+      - lat: 39.74
+        lon: -104.99
+        at: 1.23
+      - lat: 33.75
+        lon: -84.39
+        at: 1.41
+      icons:
+      - kind: barrel
+        lat: 38.910000000000004
+        lon: -74.0
+        at: 0.05
+        count: 1
+        size: 2.6
+        color: white
+      - kind: barrel
+        lat: 40.080000000000005
+        lon: -87.63
+        at: 0.15
+        count: 1
+        size: 2.6
+        color: white
+      - kind: barrel
+        lat: 27.96
+        lon: -95.37
+        at: 0.25
+        count: 1
+        size: 2.6
+        color: white
+      - kind: barrel
+        lat: 32.25
+        lon: -118.24
+        at: 0.35
+        count: 1
+        size: 2.6
+        color: white
+      - kind: barrel
+        lat: 45.800000000000004
+        lon: -122.3
+        at: 0.45
+        count: 1
+        size: 2.6
+        color: white
+      - kind: barrel
+        lat: 23.96
+        lon: -80.19
+        at: 0.55
+        count: 1
+        size: 2.6
+        color: white
+      - kind: barrel
+        lat: 37.940000000000005
+        lon: -104.99
+        at: 0.65
+        count: 1
+        size: 2.6
+        color: white
+      - kind: barrel
+        lat: 31.95
+        lon: -84.39
+        at: 0.75
+        count: 1
+        size: 2.6
+        color: white
+    cam: 'drift: America tilted like a table and lit red - a white barrel at every city, then a red X lands on each'
+    cut: hard
+    sfx: ping
+- i: 33
+  text: Just days earlier, the exchange itself had warned that its systems were ready for prices below zero. Few people believed it would really
+    happen.
+  shots:
+  - id: 33a
+    dur: 2.92
+    kind: map
+    atype: exchange_chicago
+    scene:
+      view:
+        lat: 41.9
+        lon: -87.7
+        span: 16
+      names: false
+      pins:
+      - name: CME, CHICAGO
+        lat: 41.88
+        lon: -87.63
+        at: 0.05
+      pulse:
+      - lat: 41.88
+        lon: -87.63
+        color: green
+        at: 0.1
+        n: 3
+      icons:
+      - kind: barrel
+        lat: 40.9
+        lon: -87.6
+        at: 0.15
+        count: 3
+        size: 3.2
+      src: CME Group, April 2020
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+    cam: 'push: Chicago on a gold-lit lake shore - exchange pin, green ''ready'' rings, three big barrels'
+    cut: hard
+    sfx: ping
+    cam_from:
+      lat: 41.9
+      lon: -87.7
+      span: 22.4
+  - id: 33b
+    dur: 2.92
+    kind: map
+    atype: ready_below_zero
+    scene:
+      crash:
+        name: SYSTEM TEST
+        mode: test
+        at: 0.0
+        dur: 2.4
+        screens: 1
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: the desk screen draws a dashed zero line, a test line dips under it and a green tick lights'
+    cut: hard
+    sfx: ping
+    needs:
+    - crash_test
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      pins:
+      - name: CHICAGO
+        lat: 41.88
+        lon: -87.63
+        at: 0.2
+      arrows:
+      - pts:
+        - - 41.88
+          - -87.63
+        - - 35.985
+          - -96.767
+        label: ''
+        color: gold
+        at: 0.3
+        dur: 1.4
+  - id: 33c
+    dur: 3.0
+    kind: map
+    atype: few_believed
+    scene:
+      handoff:
+        mode: shrug
+        at: 0.0
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: the worker and the trucker in the yard glance at each other and shrug, a grey ''?'' fades between them'
+    cut: hard
+    sfx: ping
+    needs:
+    - handoff_shrug
+    fallback:
+      handoff:
+        mode: pingpong
+        at: 0.0
+        coins: 2
+        seller: rig
+        buyer: truck
+        question: true
+- i: 34
+  text: The biggest oil fund for small investors, called USO, held a huge share of the next month's contracts. After the crash, it spread its
+    money into later months, so it could not be caught at expiry again.
+  shots:
+  - id: 34a
+    dur: 3.62
+    kind: map
+    atype: fund_inflow
+    scene:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      arrows:
+      - pts:
+        - - 34.05
+          - -118.24
+        - - 37.9
+          - -122.06
+        label: ''
+        color: gold
+        at: 0.1
+        dur: 0.9
+      - pts:
+        - - 47.6
+          - -122.3
+        - - 37.9
+          - -122.06
+        label: ''
+        color: gold
+        at: 0.30000000000000004
+        dur: 0.9
+      - pts:
+        - - 25.76
+          - -80.19
+        - - 37.9
+          - -122.06
+        label: ''
+        color: gold
+        at: 0.5
+        dur: 0.9
+      - pts:
+        - - 33.75
+          - -84.39
+        - - 37.9
+          - -122.06
+        label: ''
+        color: gold
+        at: 0.7000000000000001
+        dur: 0.9
+      - pts:
+        - - 44.98
+          - -93.27
+        - - 37.9
+          - -122.06
+        label: ''
+        color: gold
+        at: 0.9
+        dur: 0.9
+      - pts:
+        - - 32.78
+          - -96.8
+        - - 37.9
+          - -122.06
+        label: ''
+        color: gold
+        at: 1.1
+        dur: 0.9
+      - pts:
+        - - 40.71
+          - -74.0
+        - - 37.9
+          - -122.06
+        label: ''
+        color: gold
+        at: 1.3000000000000003
+        dur: 0.9
+      pulse:
+      - lat: 37.9
+        lon: -122.06
+        color: gold
+        at: 1.4
+        n: 3
+      src: USO
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+    cam: 'push: gold-lit America - gold money lines from every corner of the country pour into the fund'
+    cut: hard
+    sfx: draw+ping
+  - id: 34b
+    dur: 2.61
+    kind: map
+    atype: huge_share
+    scene:
+      donut:
+        n: 100
+        hi: 25
+        at: 0.0
+        build: 0.7
+        peel_at: 1.1
+        icon: barrel
+        gap: false
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: a ring of next-month contracts as barrels; a quarter of the ring lights gold and peels away'
+    cut: hard
+    sfx: thud
+  - id: 34c
+    dur: 3.52
+    kind: map
+    atype: spread_out
+    scene:
+      contract:
+        mode: stack
+        at: 0.0
+        months: 8
+        spread: true
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: the row of monthly cards - the big coin pile on the front month splits and hops out across the later months'
+    cut: hard
+    sfx: ping
+    needs:
+    - contract
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      pins:
+      - name: CHICAGO
+        lat: 41.88
+        lon: -87.63
+        at: 0.2
+      arrows:
+      - pts:
+        - - 41.88
+          - -87.63
+        - - 35.985
+          - -96.767
+        label: ''
+        color: gold
+        at: 0.3
+        dur: 1.4
+  - id: 34d
+    dur: 2.94
+    kind: map
+    atype: not_caught
+    scene:
+      scroll:
+        decades:
+        - MAY
+        - JUN
+        - JUL
+        - AUG
+        - SEP
+        - OCT
+        at: 0.0
+        dur: 2.4
+        ships_per: 0
+        stop_at: 4
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pan-l: the ribbon of months glides on past the danger month and settles far ahead'
+    cut: hard
+    sfx: whoosh
+- i: 35
+  text: For producers, the message was brutal. American output fell from about thirteen million barrels a day to around ten million in roughly
+    two months, as wells were shut in from Texas to North Dakota.
+  shots:
+  - id: 35a
+    dur: 3.07
+    kind: map
+    atype: producers_shut
+    scene:
+      well:
+        mode: shut
+        at: 0.0
+        short: true
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: the cut-away well again - the valve wheel spins shut and the pump freezes mid-nod'
+    cut: hard
+    sfx: thud
+    needs:
+    - well
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      icons:
+      - kind: pump
+        lat: 31.99
+        lon: -102.08
+        at: 0.1
+        count: 3
+      xs:
+      - lat: 31.99
+        lon: -102.08
+  - id: 35b
+    dur: 5.45
+    kind: map
+    atype: output_13_to_10
+    scene:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: orange
+        at: 0.0
+      icons:
+      - kind: pump
+        lat: 31.99
+        lon: -102.08
+        at: 0.1
+        count: 2
+        size: 2.6
+      - kind: pump
+        lat: 28.88
+        lon: -97.9
+        at: 0.25
+        count: 2
+        size: 2.6
+      - kind: pump
+        lat: 36.4
+        lon: -97.88
+        at: 0.4
+        count: 2
+        size: 2.6
+      - kind: pump
+        lat: 40.3
+        lon: -104.0
+        at: 0.5499999999999999
+        count: 2
+        size: 2.6
+      - kind: pump
+        lat: 48.15
+        lon: -103.62
+        at: 0.7
+        count: 2
+        size: 2.6
+      counter:
+      - lat: 37.0
+        lon: -97.0
+        from: 13
+        to: 10
+        unit: M B/D
+        at: 0.6
+        dur: 4.2
+        color: red
+      src: EIA monthly
+      xs:
+      - lat: 31.99
+        lon: -102.08
+        at: 2.6
+      - lat: 28.88
+        lon: -97.9
+        at: 2.95
+      - lat: 36.4
+        lon: -97.88
+        at: 3.3
+      - lat: 40.3
+        lon: -104.0
+        at: 3.65
+      - lat: 48.15
+        lon: -103.62
+        at: 4.0
+    cam: 'push: America lit orange, big nodding pumpjacks in every oil state while output counts down, then red X''s'
+    cut: hard
+    sfx: riser
+    cam_from:
+      lat: 38.5
+      lon: -97.0
+      span: 44.2
+  - id: 35c
+    dur: 3.47
+    kind: map
+    atype: wells_shut_in
+    scene:
+      tilt:
+        pitch: 50
+        yaw_from: -6
+        yaw_to: 10
+        relief: true
+      view:
+        lat: 38.5
+        lon: -101
+        span: 22
+      names: false
+      icons:
+      - kind: pump
+        lat: 31.99
+        lon: -102.08
+        at: 0.0
+        count: 3
+        size: 3.0
+      - kind: pump
+        lat: 28.88
+        lon: -97.9
+        at: 0.0
+        count: 3
+        size: 3.0
+      - kind: pump
+        lat: 36.4
+        lon: -97.88
+        at: 0.0
+        count: 3
+        size: 3.0
+      - kind: pump
+        lat: 40.3
+        lon: -104.0
+        at: 0.0
+        count: 3
+        size: 3.0
+      - kind: pump
+        lat: 48.15
+        lon: -103.62
+        at: 0.0
+        count: 3
+        size: 3.0
+      xs:
+      - lat: 31.99
+        lon: -102.08
+        at: 0.6
+      - lat: 28.88
+        lon: -97.9
+        at: 0.95
+      - lat: 36.4
+        lon: -97.88
+        at: 1.3
+      - lat: 40.3
+        lon: -104.0
+        at: 1.65
+      - lat: 48.15
+        lon: -103.62
+        at: 2.0
+      src: EIA
+      fill:
+      - c: United States of America
+        color: orange
+        at: 0.0
+    cam: 'drift: the Plains lit orange, tilted in 3D from Texas up to North Dakota - big pumpjack rows, red X''s land on the fields from south
+      to north'
+    cut: hard
+    sfx: thud
+- i: 36
+  text: Now here is the part that sounds strange. Prices below zero are not as rare as you might think. They show up whenever something cannot
+    be stored, and cannot be switched off.
+  shots:
+  - id: 36a
+    dur: 2.55
+    kind: map
+    atype: sounds_strange
+    scene:
+      unfold:
+        lat: 30
+        lon: 0
+        span: 200
+        panels: 4
+        at: -0.7
+        dur: 1.8
+        rose: true
+        lanes: false
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: a world chart already half open on the desk unfolds its last panels'
+    cut: hard
+    sfx: thud
+  - id: 36b
+    dur: 2.91
+    kind: map
+    atype: negative_elsewhere
+    scene:
+      globe:
+        lat: 35
+        from_lon: 10
+        to_lon: -100
+        at: 0.0
+        dur: 2.4
+        zoom_end: 1.05
+        pulse:
+          lat: 52.52
+          lon: 13.4
+          at: 0.2
+          n: 2
+        arcs:
+        - lat: 31.0
+          lon: -99.0
+          at: 1.2
+        - lat: 36.8
+          lon: -119.4
+          at: 1.8
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: the globe turns west - red rings pop in Germany, then arcs leap to Texas and California'
+    cut: hard
+    sfx: whoosh+ping
+  - id: 36c
+    dur: 4.94
+    kind: map
+    atype: cant_store_cant_stop
+    scene:
+      trio:
+        items:
+        - battery_full
+        - switch_on
+        at:
+        - 0.5
+        - 2.6
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: two glass plinths - a battery that is already full and flashes red, then a power switch that the hand tries to flick off and
+      it springs back on'
+    cut: hard
+    sfx: ping
+    needs:
+    - trio_items2
+    fallback:
+      trio:
+        items:
+        - globe_empty
+        - tank_full
+        - contract
+        at:
+        - 9.0
+        - 0.4
+        - 9.0
+- i: 37
+  text: Power markets in Germany and Texas often go negative on windy, sunny days, when there is more electricity than anyone needs. Natural gas
+    at a Texas hub has gone below zero too, when the pipelines ran out of room.
+  shots:
+  - id: 37a
+    dur: 3.32
+    kind: map
+    atype: germany_texas
+    scene:
+      view:
+        lat: 40
+        lon: -45
+        span: 130
+      names: false
+      fill:
+      - c: Germany
+        color: gold
+        at: 0.05
+      - c: United States of America
+        color: orange
+        at: 0.5
+      pulse:
+      - lat: 51.1
+        lon: 10.4
+        color: gold
+        at: 0.1
+        n: 3
+      - lat: 31.0
+        lon: -99.0
+        color: orange
+        at: 0.6
+        n: 3
+      src: EPEX Spot, ERCOT
+      pins:
+      - name: GERMANY
+        lat: 51.1
+        lon: 10.4
+        at: 0.1
+      - name: TEXAS
+        lat: 31.0
+        lon: -99.0
+        at: 0.6
+    cam: 'pull: the Atlantic between them - Germany lights gold, then America orange, both hubs pulse'
+    cut: hard
+    sfx: ping
+    cam_from:
+      lat: 40
+      lon: -45
+      span: 156.0
+  - id: 37b
+    dur: 4.42
+    kind: map
+    atype: wind_sun_glut
+    scene:
+      power:
+        mode: glut
+        at: 0.0
+        neg_at: 2.2
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: a bright windy, sunny landscape - turbines spin faster, solar panels flash, the power lines glow and a price meter on a pylon
+      slides down through zero into red'
+    cut: hard
+    sfx: whoosh+ping
+    needs:
+    - power
+    fallback:
+      view:
+        lat: 51
+        lon: 10
+        span: 14
+      src: EIA
+      fill:
+      - c: Germany
+        color: gold
+        at: 0.0
+      counter:
+      - lat: 51
+        lon: 10
+        from: 40
+        to: -20
+        unit: EUR / MWH
+        at: 0.2
+        dur: 2.4
+        color: red
+  - id: 37c
+    dur: 3.42
+    kind: map
+    atype: waha_hub
+    scene:
+      view:
+        lat: 31.3
+        lon: -102.5
+        span: 7
+      names: never
+      pins:
+      - name: WAHA
+        lat: 31.23
+        lon: -103.18
+        at: 0.1
+      supply:
+      - pts:
+        - - 32.4
+          - -104.0
+        - - 31.23
+          - -103.18
+        label: ''
+        at: 0.1
+        dur: 0.8
+      - pts:
+        - - 32.3
+          - -101.6
+        - - 31.23
+          - -103.18
+        label: ''
+        at: 0.25
+        dur: 0.8
+      xs:
+      - lat: 30.6
+        lon: -101.8
+        at: 1.0
+      pulse:
+      - lat: 31.23
+        lon: -103.18
+        color: red
+        at: 0.3
+        n: 3
+      src: Waha hub, 2019-2020
+      fill:
+      - c: United States of America
+        color: orange
+        at: 0.0
+      icons:
+      - kind: pump
+        lat: 31.9
+        lon: -102.3
+        at: 0.2
+        count: 3
+        size: 3.0
+    cam: 'push: West Texas lit orange from the first frame - big pumpjacks nod, gas lines converge on Waha, the way out is X''d red'
+    cut: hard
+    sfx: whoosh+thud
+    cam_from:
+      lat: 31.3
+      lon: -102.5
+      span: 10.5
+  - id: 37d
+    dur: 2.9
+    kind: map
+    atype: pipelines_full
+    scene:
+      pipe:
+        from: PERMIAN
+        to: GULF COAST
+        km: 700
+        pumps: 3
+        at: 0.0
+        dur: 2.4
+        terrain: desert
+        full_at: 0.6
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pan-l: the cut-away pipeline through the desert - packed solid gold, the pulses stop and the pumps stall'
+    cut: hard
+    sfx: thud
+    needs:
+    - pipe_full
+    fallback:
+      pipe:
+        from: PERMIAN
+        to: GULF COAST
+        km: 700
+        pumps: 3
+        at: 0.0
+        dur: 2.4
+        terrain: desert
+- i: 38
+  text: Oil just proved it can happen to anything heavy and bulky that has to go somewhere. Oil is not only a price on a screen. It is a physical
+    thing you must store, move and own.
+  shots:
+  - id: 38a
+    dur: 4.35
+    kind: map
+    atype: heavy_bulky
+    scene:
+      road:
+        at: 0.0
+        morph_at: 2.2
+        vehicles: 10
+        median: true
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: a night highway packed with tanker trucks - the asphalt ripples into sea and the trucks become tankers'
+    cut: hard
+    sfx: whoosh
+  - id: 38b
+    dur: 2.55
+    kind: map
+    atype: price_on_screen
+    scene:
+      ticker:
+        name: WTI
+        at: 0.0
+        jump_at: 99
+        dur: 2.2
+        cities: []
+        illustrative: true
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: the glowing trading wall - just lines and candles'
+    cut: hard
+    sfx: ping
+  - id: 38c
+    dur: 3.84
+    kind: map
+    atype: store_move_own
+    scene:
+      trio:
+        items:
+        - tank_full
+        - tanker
+        - contract
+        at:
+        - 0.3
+        - 1.2
+        - 2.2
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: three plinths - a full tank, a tanker ship, the signed contract, drawing themselves in turn'
+    cut: hard
+    sfx: ping
+    needs:
+    - trio_items2
+    fallback:
+      trio:
+        items:
+        - globe_empty
+        - tank_full
+        - contract
+        at:
+        - 0.3
+        - 1.2
+        - 2.2
+- i: 39
+  text: The price recovered faster than almost anyone expected. By June, American oil was back near forty dollars. Within two years, it was trading
+    above a hundred.
+  shots:
+  - id: 39a
+    dur: 3.52
+    kind: map
+    atype: world_restarts
+    scene:
+      road:
+        at: 0.0
+        morph_at: 99
+        vehicles: 14
+        median: true
+        offices: true
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pan-r: the city highway at night again - but now packed with cars, and the office towers lit floor by floor'
+    cut: hard
+    sfx: whoosh
+  - id: 39b
+    dur: 3.62
+    kind: map
+    atype: june_forty
+    scene:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      names: false
+      fill:
+      - c: United States of America
+        color: gold
+        at: 0.0
+      counter:
+      - lat: 39
+        lon: -97
+        from: 17
+        to: 40
+        unit: $ / BARREL
+        at: 0.2
+        dur: 2.2
+        color: gold
+      pulse:
+      - lat: 35.985
+        lon: -96.767
+        color: gold
+        at: 0.4
+        n: 2
+      src: EIA, June 2020 average 38
+    cam: 'push: the US turns gold and a counter climbs from 17 to 40'
+    cut: hard
+    sfx: riser+ping
+  - id: 39c
+    dur: 3.26
+    kind: map
+    atype: two_years_100
+    scene:
+      view:
+        lat: 22
+        lon: 5
+        span: 200
+      names: false
+      chart:
+        title: WTI, MONTHLY AVERAGE
+        kind: line
+        real: true
+        at: 0.1
+        dur: 2.6
+        series:
+        - - 0
+          - 0.138
+        - - 0.04
+          - 0.238
+        - - 0.09
+          - 0.319
+        - - 0.13
+          - 0.339
+        - - 0.17
+          - 0.353
+        - - 0.22
+          - 0.33
+        - - 0.26
+          - 0.328
+        - - 0.3
+          - 0.341
+        - - 0.35
+          - 0.392
+        - - 0.39
+          - 0.433
+        - - 0.43
+          - 0.492
+        - - 0.48
+          - 0.519
+        - - 0.52
+          - 0.514
+        - - 0.57
+          - 0.543
+        - - 0.61
+          - 0.595
+        - - 0.65
+          - 0.604
+        - - 0.7
+          - 0.564
+        - - 0.74
+          - 0.597
+        - - 0.78
+          - 0.679
+        - - 0.83
+          - 0.66
+        - - 0.87
+          - 0.598
+        - - 0.91
+          - 0.694
+        - - 0.96
+          - 0.764
+        - - 1.0
+          - 0.904
+        marks:
+        - x: 0.09
+          label: JUN 2020
+        - x: 1.0
+          label: MAR 2022
+      src: EIA monthly averages; daily high 8 Mar 2022
+    cam: 'drift: a two-year chart climbs steadily from the April floor to the top of the box'
+    cut: hard
+    sfx: draw+ping
+- i: 40
+  text: So could it happen again? The rules have changed a little. Exchanges and brokers now plan for negative prices, and the big funds avoid
+    holding the expiring month.
+  shots:
+  - id: 40a
+    dur: 3.42
+    kind: map
+    atype: rules_changed
+    scene:
+      broker:
+        mode: ready
+        at: 0.0
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: the trading app again - the price field now takes a minus sign, -5.00 shows cleanly and a green tick lights'
+    cut: hard
+    sfx: ping
+    needs:
+    - broker
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      pins:
+      - name: CHICAGO
+        lat: 41.88
+        lon: -87.63
+        at: 0.2
+      arrows:
+      - pts:
+        - - 41.88
+          - -87.63
+        - - 35.985
+          - -96.767
+        label: ''
+        color: gold
+        at: 0.3
+        dur: 1.4
+  - id: 40b
+    dur: 3.12
+    kind: map
+    atype: exchanges_ready
+    scene:
+      view:
+        lat: 27
+        lon: 8
+        span: 225
+      names: false
+      pulse:
+      - lat: 41.88
+        lon: -87.63
+        color: green
+        at: 0.1
+        n: 3
+      - lat: 40.71
+        lon: -74.0
+        color: green
+        at: 0.44999999999999996
+        n: 3
+      - lat: 51.51
+        lon: -0.13
+        color: green
+        at: 0.7999999999999999
+        n: 3
+      - lat: 1.29
+        lon: 103.85
+        color: green
+        at: 1.15
+        n: 3
+      pins:
+      - name: CHICAGO
+        lat: 41.88
+        lon: -87.63
+        at: 0.15
+      - name: NEW YORK
+        lat: 40.71
+        lon: -74.0
+        at: 0.5
+      - name: LONDON
+        lat: 51.51
+        lon: -0.13
+        at: 0.85
+      - name: SINGAPORE
+        lat: 1.29
+        lon: 103.85
+        at: 1.1999999999999997
+      src: CME, ICE, SGX
+    cam: 'push: the whole world from the first frame - Chicago, New York, London, Singapore pins drop and pulse green'
+    cut: hard
+    sfx: ping
+    cam_from:
+      lat: 27
+      lon: 8
+      span: 270
+  - id: 40c
+    dur: 3.96
+    kind: map
+    atype: funds_avoid
+    scene:
+      calendar:
+        mode: avoid
+        at: 0.0
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: a row of month pages - the expiring one glows red and the coin stacks hop off it onto the later pages'
+    cut: hard
+    sfx: ping
+    needs:
+    - calendar
+    fallback:
+      scroll:
+        decades:
+        - MAY
+        - JUN
+        - JUL
+        - AUG
+        at: 0.0
+        dur: 2.4
+        ships_per: 0
+        stop_at: 2
+- i: 41
+  text: But the basic trap is still there. Any time demand collapses faster than wells can stop, and storage runs out, the nearest contract can
+    crash far below the real value of the oil.
+  shots:
+  - id: 41a
+    dur: 2.55
+    kind: map
+    atype: trap_still
+    scene:
+      funnel:
+        sources: 4
+        at: 0.0
+        jam_at: 1.1
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: the hourglass of streams - a block drops into the neck and the flow jams'
+    cut: hard
+    sfx: thud
+  - id: 41b
+    dur: 2.96
+    kind: map
+    atype: wells_cant_stop
+    scene:
+      well:
+        mode: keep
+        at: 0.0
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: a row of pumpjacks keeps nodding at dusk while the demand dial beside them falls into the red and barrels pile up'
+    cut: hard
+    sfx: ping
+    needs:
+    - well
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      icons:
+      - kind: pump
+        lat: 31.99
+        lon: -102.08
+        at: 0.1
+        count: 4
+      - kind: barrel
+        lat: 35.985
+        lon: -96.767
+        at: 0.6
+        count: 4
+  - id: 41c
+    dur: 2.55
+    kind: map
+    atype: storage_out
+    scene:
+      tankfarm:
+        mode: booked
+        tanks: 10
+        at: 0.0
+        dur: 1.2
+        all_locked: true
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: the tank farm - padlocks snap on, all of them'
+    cut: hard
+    sfx: thud
+    needs:
+    - tankfarm
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      icons:
+      - kind: barrel
+        lat: 35.985
+        lon: -96.767
+        at: 0.1
+        count: 4
+      pulse:
+      - lat: 35.985
+        lon: -96.767
+        color: gold
+        at: 0.3
+        n: 2
+  - id: 41d
+    dur: 3.26
+    kind: map
+    atype: crash_below_value
+    scene:
+      zero_floor:
+        at: 0.0
+        coin_at: 0.3
+        drop_at: 2.0
+        barrel: gold
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pan-r: the glass floor once more - the cable snaps and the barrel smashes through the zero line, turning red'
+    cut: hard
+    sfx: riser+thud
+- i: 42
+  text: So here is how to judge it yourself. Ask three questions. Is demand falling faster than supply? How full are the tanks at Cushing? And
+    how close is the contract to expiry?
+  shots:
+  - id: 42a
+    dur: 2.98
+    kind: map
+    atype: three_questions
+    scene:
+      trio:
+        items:
+        - globe_empty
+        - tank_full
+        - contract
+        at:
+        - 0.2
+        - 0.8
+        - 1.4
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: the three plinths - globe, full tank and contract draw themselves one after another'
+    cut: hard
+    sfx: ping
+  - id: 42b
+    dur: 2.55
+    kind: map
+    atype: q_demand
+    scene:
+      gauge:
+        from: 0.8
+        to: 0.25
+        at: 0.1
+        dur: 1.2
+        ship: false
+        coins: false
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: the demand dial - the needle swings down'
+    cut: hard
+    sfx: whoosh+thud
+  - id: 42c
+    dur: 2.55
+    kind: map
+    atype: q_tanks
+    scene:
+      tankfarm:
+        mode: one
+        level_from: 0.7
+        level: 0.92
+        at: 0.0
+        dur: 1.5
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: the giant tank, oil rising toward the brim'
+    cut: hard
+    sfx: riser
+    needs:
+    - tankfarm
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      icons:
+      - kind: barrel
+        lat: 35.985
+        lon: -96.767
+        at: 0.1
+        count: 4
+      pulse:
+      - lat: 35.985
+        lon: -96.767
+        color: gold
+        at: 0.3
+        n: 2
+  - id: 42d
+    dur: 2.62
+    kind: map
+    atype: q_expiry
+    scene:
+      calendar:
+        mode: expiry
+        day: 21
+        at: 0.0
+        countdown: true
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pan-r: the calendar flipping toward the red-ringed date'
+    cut: hard
+    sfx: whoosh+ping
+    needs:
+    - calendar
+    fallback:
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+      src: EIA
+      timeline:
+      - label: EXPIRY
+        at: 0.3
+- i: 43
+  text: If all three answers are yes, the price on your screen may be telling you about tanks and calendars, not about oil.
+  shots:
+  - id: 43a
+    dur: 2.55
+    kind: map
+    atype: three_yes
+    scene:
+      trio:
+        items:
+        - globe_empty
+        - tank_full
+        - contract
+        at:
+        - 0.0
+        - 0.0
+        - 0.0
+        checks_at:
+        - 0.3
+        - 0.7
+        - 1.1
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: three plinths, a green tick lands on each'
+    cut: hard
+    sfx: ping
+    needs:
+    - trio_checks
+    fallback:
+      trio:
+        items:
+        - globe_empty
+        - tank_full
+        - contract
+        at:
+        - 0.0
+        - 0.1
+        - 0.2
+  - id: 43b
+    dur: 4.23
+    kind: map
+    atype: screen_truth
+    scene:
+      crash:
+        name: WTI
+        mode: reveal
+        at: 0.0
+        dur: 3.6
+        screens: 3
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'pull: slow pull back from the trading screen - reflected in the glass, the outline of a tank farm and a calendar page'
+    cut: hard
+    sfx: riser
+    needs:
+    - crash_reveal
+    fallback:
+      crash:
+        name: WTI
+        from: 20.0
+        to: 12.0
+        mode: slide
+        at: 0.0
+        dur: 3.2
+        screens: 3
+- i: 44
+  text: This is education, not financial advice. Subscribe to Barrel Brief for the numbers behind the price at the pump.
+  shots:
+  - id: 44a
+    dur: 3.13
+    kind: map
+    atype: pump_price
+    scene:
+      station:
+        pumps: 8
+        cars: 5
+        at: 0.0
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'drift: the petrol station at dusk again - now busy, five cars filling, the price sign glowing'
+    cut: hard
+    sfx: ping
+  - id: 44b
+    dur: 4.44
+    kind: map
+    atype: outro_globe
+    scene:
+      globe:
+        lat: 30
+        from_lon: -40
+        to_lon: -97
+        at: 0.0
+        dur: 3.2
+        zoom_end: 1.15
+        lanes: true
+        pulse:
+          lat: 35.985
+          lon: -96.767
+          at: 2.6
+          n: 3
+      view:
+        lat: 38.5
+        lon: -97.0
+        span: 34
+    cam: 'push: the globe turns with every sea lane glowing and flowing, and comes to rest with a gold ring on Cushing'
+    cut: hard
+    sfx: whoosh+ping

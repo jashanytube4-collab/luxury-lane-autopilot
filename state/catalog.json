@@ -5160,7 +5160,8 @@
   "video_len": 268
  },
  "hamdan bin mohammed launches the government games initiative": {
-  "last_short": "2026-12-23",
+  "last_short": "2026-12-24",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 23,
   "recut": true,
@@ -5213,7 +5214,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 1,
+  "shorts_made": 2,
   "shot_ranges": [
    [
     1.181,
@@ -5234,6 +5235,26 @@
    [
     114.342,
     120.599
+   ],
+   [
+    83.5,
+    85.63
+   ],
+   [
+    173.22,
+    176.10999999999999
+   ],
+   [
+    196.42,
+    200.82
+   ],
+   [
+    151.98,
+    154.79
+   ],
+   [
+    188.02,
+    191.02999999999997
    ]
   ],
   "video_len": 206

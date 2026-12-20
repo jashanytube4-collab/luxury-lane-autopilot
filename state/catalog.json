@@ -11363,7 +11363,7 @@
  },
  "hamdan bin mohammed visits dp world s facilities inspects operations of jebel ali port": {
   "exp": "E8-question",
-  "last_short": "2026-12-23",
+  "last_short": "2026-12-24",
   "long": "2026-10-31",
   "long_short": true,
   "montage_exhausted": true,
@@ -11418,7 +11418,7 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 2,
+  "shorts_made": 3,
   "shot_ranges": [
    [
     23.340000000000003,
@@ -11439,6 +11439,14 @@
    [
     239.3,
     241.70999999999998
+   ],
+   [
+    132.26,
+    133.91
+   ],
+   [
+    196.3,
+    198.70999999999998
    ]
   ],
   "video_len": 311

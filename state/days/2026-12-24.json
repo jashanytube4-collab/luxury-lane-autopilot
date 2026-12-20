@@ -231,8 +231,15 @@
   },
   {
    "at": "2026-12-24T20:29:04+04:00",
-   "status": "open",
-   "type": "short"
+   "event": "montage",
+   "kind": "toon",
+   "seconds": 25.5,
+   "status": "scheduled",
+   "title": "A Little Boy Cried For Dubai. Prince Hamdan Answered",
+   "toon_id": "fazza_kenya_milan",
+   "type": "short",
+   "video_id": "9uDbfveeMjs",
+   "voiced": true
   },
   {
    "at": "2026-12-24T21:00:00+04:00",

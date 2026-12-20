@@ -310,8 +310,17 @@
   },
   {
    "at": "2026-12-25T00:54:02+04:00",
-   "status": "open",
-   "type": "short"
+   "event": "hamdan bin mohammed visits al seef project",
+   "exp": [
+    "EXP-D-long"
+   ],
+   "kind": "narrated",
+   "seconds": 7.5,
+   "status": "scheduled",
+   "title": "Prince Hamdan Visits Al Seef Project 🏛️",
+   "type": "short",
+   "video_id": "hSTqEtMhBAc",
+   "voiced": true
   },
   {
    "at": "2026-12-25T01:39:39+04:00",

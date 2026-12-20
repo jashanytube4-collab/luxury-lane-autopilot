@@ -1876,6 +1876,7 @@
   "remix_reset": "2026-12-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 65
  },
  "hamdan bin mohammed attends closing ceremony of 3rd dubai future accelerators program": {
@@ -3331,6 +3332,7 @@
   "recycled": "2026-12-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 60
  },
  "hamdan bin mohammed chairs dubai executive council s meeting": {
@@ -3850,6 +3852,7 @@
   "recycled": "2026-12-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 56
  },
  "hamdan bin mohammed honors mbr creative sports award winners": {
@@ -6824,7 +6827,7 @@
   "video_len": 63
  },
  "hamdan bin mohammed meets with uae diplomatic mission in india commends ministry of foreign affairs efforts": {
-  "last_short": "2026-11-24",
+  "last_short": "2026-12-25",
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 6,
@@ -6846,8 +6849,21 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    0.22,
+    4.62
+   ],
+   [
+    23.78,
+    25.45
+   ],
+   [
+    28.76,
+    30.529999999999998
+   ]
+  ],
   "video_len": 37
  },
  "hamdan bin mohammed meets with wakamiya kenji japan s minister for the world expo 2025": {
@@ -9209,6 +9225,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 116
  },
  "hamdan bin mohammed reviews preparations and protocols at dubai airport": {
@@ -10436,6 +10453,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 66
  },
  "hamdan bin mohammed visits al salam palace museum in kuwait": {
@@ -11936,8 +11954,10 @@
   "fails": 1,
   "last_short": "2026-11-26",
   "long": "2026-10-09",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 3,
+  "photo_exhausted": true,
   "photo_short": true,
   "post_photos": [
    0,
@@ -11955,6 +11975,7 @@
   "remix_reset": "2026-11-24",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 58
  },
  "hamdan bin mohammed visits exhibition that tells story of uae s participation in world expos": {
@@ -12507,6 +12528,7 @@
   "remix_reset": "2026-11-24",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 47
  },
  "hamdan bin mohammed visits mohammed bin rashid model school reviews preparations for dubai fitness challenge": {
@@ -13220,6 +13242,7 @@
   "remix_reset": "2026-11-24",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 73
  },
  "hamdan bin mohammed witnesses launch of dubai digital twin platform marking a new milestone in dubai s futuristic journey": {
@@ -15517,6 +15540,7 @@
  },
  "ig:faz3:18101191255523061": {
   "recycled": "2026-12-20",
+  "video_exhausted": true,
   "video_len": 25
  },
  "ig:faz3:18106640728979406": {
@@ -15605,6 +15629,7 @@
  "ig:faz3:18426448819098880": {
   "long": "2026-11-03",
   "recycled": "2026-12-20",
+  "video_exhausted": true,
   "video_len": 105
  },
  "ig:faz3:18429849919109636": {
@@ -16437,6 +16462,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 26
  },
  "official film 1I5nCjycbjo \" \"": {
@@ -16752,6 +16778,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 64
  },
  "official film C57H2NuvHzw official footage of sheikh hamdan": {
@@ -18062,6 +18089,7 @@
   "last_short": "2026-12-09",
   "montage_exhausted": true,
   "montage_used": 6,
+  "no_hamdan": true,
   "recycled": "2026-12-20",
   "remix_exhausted": true,
   "remix_ranges": [
@@ -18085,6 +18113,7 @@
     28.946666666666665
    ]
   ],
+  "video_exhausted": true,
   "video_len": 35
  },
  "official film o-8lfWUz9DA flydubai hero captain smit in tears in emotional video call": {
@@ -18841,6 +18870,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-11-24",
+  "video_exhausted": true,
   "video_len": 83
  },
  "the executive council of dubai approves formation of emirati human resources development council and bicycle friendly city strategy 2025": {

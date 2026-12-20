@@ -335,8 +335,15 @@
   },
   {
    "at": "2026-12-25T02:23:40+04:00",
-   "status": "open",
-   "type": "short"
+   "event": "montage",
+   "kind": "toon",
+   "seconds": 21.3,
+   "status": "scheduled",
+   "title": "Prince Hamdan Called His Camels By Name, And They Came",
+   "toon_id": "fazza_camel_call",
+   "type": "short",
+   "video_id": "veIguAORrEk",
+   "voiced": true
   }
  ],
  "timezone": "Asia/Dubai"

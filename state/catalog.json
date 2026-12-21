@@ -730,6 +730,7 @@
   "remix_reset": "2026-12-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 197
  },
  "dubai crown prince visits worldskills abu dhabi 2017": {
@@ -2172,6 +2173,7 @@
   "remix_reset": "2026-12-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 58
  },
  "hamdan bin mohammed attends dubai police academy graduation ceremony": {
@@ -2667,15 +2669,20 @@
   "video_exhausted": true
  },
  "hamdan bin mohammed attends hct graduation": {
-  "last_short": "2026-12-09",
+  "last_short": "2026-12-25",
   "long": "2026-10-31",
-  "montage_used": 69,
+  "montage_used": 70,
   "recut": true,
   "recycled": "2026-12-20",
   "remix_ranges": [],
   "remix_reset": "2026-12-20",
   "shorts_made": 0,
-  "shot_ranges": [],
+  "shot_ranges": [
+   [
+    290.82,
+    295.82
+   ]
+  ],
   "video_len": 321
  },
  "hamdan bin mohammed attends health chain forum": {
@@ -2926,6 +2933,7 @@
   "recycled": "2026-12-20",
   "remix_ranges": [],
   "remix_reset": "2026-12-20",
+  "video_exhausted": true,
   "video_len": 82
  },
  "hamdan bin mohammed attends signing of an agreement for the launch of the mohammed bin rashid explorer spacecraft": {
@@ -4440,6 +4448,7 @@
   "remix_reset": "2026-12-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 316
  },
  "hamdan bin mohammed inaugurates the world s largest solar powered data centre": {
@@ -6127,6 +6136,7 @@
   "remix_reset": "2026-11-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 121
  },
  "hamdan bin mohammed meets with chairman of accor group": {
@@ -15296,6 +15306,7 @@
  },
  "ig:faz3:17898442852856554": {
   "recycled": "2026-12-20",
+  "video_exhausted": true,
   "video_len": 130
  },
  "ig:faz3:17899165135078205": {
@@ -16887,6 +16898,7 @@
  },
  "official film 93sk6EY2LgI sheikh hamdan sky diving|sky dive dubai": {
   "recycled": "2026-12-20",
+  "video_exhausted": true,
   "video_len": 87
  },
  "official film Ak_fJfFOGwU official footage of sheikh hamdan": {
@@ -16972,6 +16984,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 75
  },
  "official film BrMZsOHcLMQ sheikh hamdan fazza dubai crown prince deputy pm visit bse o": {
@@ -16984,8 +16997,8 @@
   "video_len": 64
  },
  "official film C57H2NuvHzw official footage of sheikh hamdan": {
-  "last_short": "2026-12-13",
-  "montage_used": 20,
+  "last_short": "2026-12-25",
+  "montage_used": 21,
   "recut": true,
   "recycled": "2026-12-20",
   "remix_ranges": [
@@ -17020,7 +17033,12 @@
   ],
   "remix_reset": "2026-12-02",
   "shorts_made": 0,
-  "shot_ranges": [],
+  "shot_ranges": [
+   [
+    62.8,
+    66.56
+   ]
+  ],
   "video_len": 143
  },
  "official film D5ZOCEaVXCo ..": {
@@ -17253,6 +17271,7 @@
  },
  "official film IUSQdlVusbM dubai crown prince sheikh hamdan rescued his friend during j": {
   "recycled": "2026-12-20",
+  "video_exhausted": true,
   "video_len": 55
  },
  "official film JJuYXc8SC9M official footage of sheikh hamdan": {
@@ -17374,7 +17393,7 @@
  "official film MFmLhUDzoO4 uae honours indian captain smit machchhar for averting hijac": {
   "last_short": "2026-12-25",
   "long": "2026-12-17",
-  "montage_used": 23,
+  "montage_used": 24,
   "recut": true,
   "recycled": "2026-12-20",
   "remix_ranges": [
@@ -17480,6 +17499,10 @@
    [
     173.02,
     175.67
+   ],
+   [
+    165.10000000000002,
+    170.10000000000002
    ]
   ],
   "video_len": 220
@@ -17664,6 +17687,7 @@
  },
  "official film _5RY_UvYN3Q sheikh hamdan at deep dive dubai| deepest pool in the world": {
   "recycled": "2026-12-20",
+  "video_exhausted": true,
   "video_len": 61
  },
  "official film _5Sjl-T8e7g hamdan bin mohammed volunteers in dubai marine-clean up dive": {
@@ -18587,6 +18611,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 225
  },
  "official film xEnbfqlHN3g uae crown prince sheikh hamdan visits captain smit machchhar": {
@@ -19106,6 +19131,7 @@
   "remix_reset": "2026-11-24",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 180
  },
  "the executive council of dubai approves the integrated waste management strategy 2021 2041 with a budget of aed74 5 billion": {

@@ -196,8 +196,17 @@
   },
   {
    "at": "2026-12-25T17:52:52+04:00",
-   "status": "open",
-   "type": "short"
+   "event": "montage",
+   "exp": [
+    "E10-title"
+   ],
+   "kind": "montage",
+   "seconds": 12.2,
+   "status": "scheduled",
+   "title": "Prince Hamdan Writes Poems To Honor His Mother 🌹",
+   "type": "short",
+   "video_id": "HjHY3aN5_pg",
+   "voiced": true
   },
   {
    "at": "2026-12-25T18:35:06+04:00",

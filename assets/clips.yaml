@@ -46649,3 +46649,1251 @@ clips:
     crop: [0.0, 0.14, 1.0, 0.854]
     note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
     credit: Dubai airport visit (official footage via Rasgulla Reddy on YouTube)
+  sx-ig-11-14:
+    match: 'exhibitors|thousand|kandura|stands'
+    yt: IGE5xHcMvR4
+    parts:
+    - [11.0, 14.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-ig-30-32p5:
+    match: 'stands|routes|these|names'
+    yt: IGE5xHcMvR4
+    parts:
+    - [30.0, 32.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-ig-45p5-49:
+    match: 'rewind|newest|first|tour'
+    yt: IGE5xHcMvR4
+    parts:
+    - [45.5, 49.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 3.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-km-105p5-108:
+    match: 'stands|routes|these|names'
+    yt: KdwXMV_2m1U
+    parts:
+    - [105.5, 108.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-110p5-113p5:
+    match: 'microsoft|headsets|hitachi|samsung'
+    yt: KdwXMV_2m1U
+    parts:
+    - [110.5, 113.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-135p5-138p5:
+    match: 'microsoft|headsets|hitachi|samsung'
+    yt: KdwXMV_2m1U
+    parts:
+    - [135.5, 138.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-163p5-167:
+    match: 'government|promised|verdict|exists'
+    yt: KdwXMV_2m1U
+    parts:
+    - [163.5, 167.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-169-172:
+    match: 'government|finished|entities|counters'
+    yt: KdwXMV_2m1U
+    parts:
+    - [169.0, 172.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-16p5-20:
+    match: 'exhibitors|companies|thousand|growing'
+    yt: KdwXMV_2m1U
+    parts:
+    - [16.5, 20.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-194-197p5:
+    match: 'government|promised|verdict|exists'
+    yt: KdwXMV_2m1U
+    parts:
+    - [194.0, 197.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-230-234p5:
+    match: 'remember|promised|answer|stops'
+    yt: KdwXMV_2m1U
+    parts:
+    - [230.0, 234.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 4.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-236-239:
+    match: 'microsoft|headsets|hitachi|samsung'
+    yt: KdwXMV_2m1U
+    parts:
+    - [236.0, 239.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-260p5-264:
+    match: 'driverless|waiting|three|still'
+    yt: KdwXMV_2m1U
+    parts:
+    - [260.5, 264.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-282-285:
+    match: 'exhibitors|thousand|kandura|stands'
+    yt: KdwXMV_2m1U
+    parts:
+    - [282.0, 285.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-291-294p5:
+    match: 'walking|reading|decide|builds'
+    yt: KdwXMV_2m1U
+    parts:
+    - [291.0, 294.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-300p5-304:
+    match: 'companies|company|through|happens'
+    yt: KdwXMV_2m1U
+    parts:
+    - [300.5, 304.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-310-313:
+    match: 'microsoft|headsets|hitachi|samsung'
+    yt: KdwXMV_2m1U
+    parts:
+    - [310.0, 313.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-322-324p5:
+    match: 'stands|routes|these|names'
+    yt: KdwXMV_2m1U
+    parts:
+    - [322.0, 324.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-347p5-350p5:
+    match: 'microsoft|headsets|hitachi|samsung'
+    yt: KdwXMV_2m1U
+    parts:
+    - [347.5, 350.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-353-356:
+    match: 'promised|giants|stand|floor'
+    yt: KdwXMV_2m1U
+    parts:
+    - [353.0, 356.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-357-359p5:
+    match: 'autonomous|commercial|authority|transport'
+    yt: KdwXMV_2m1U
+    parts:
+    - [357.0, 359.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-363-365p5:
+    match: 'predictions|better|future|stands'
+    yt: KdwXMV_2m1U
+    parts:
+    - [363.0, 365.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-366p5-369p5:
+    match: 'answer|nobody|behind|stand'
+    yt: KdwXMV_2m1U
+    parts:
+    - [366.5, 369.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-371p5-374p5:
+    match: 'answer|nobody|behind|stand'
+    yt: KdwXMV_2m1U
+    parts:
+    - [371.5, 374.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-375-377p5:
+    match: 'followed|cameras|booked|driver'
+    yt: KdwXMV_2m1U
+    parts:
+    - [375.0, 377.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-381-383p5:
+    match: 'followed|cameras|booked|driver'
+    yt: KdwXMV_2m1U
+    parts:
+    - [381.0, 383.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-385-388:
+    match: 'promised|giants|stand|floor'
+    yt: KdwXMV_2m1U
+    parts:
+    - [385.0, 388.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-393-396:
+    match: 'promised|giants|stand|floor'
+    yt: KdwXMV_2m1U
+    parts:
+    - [393.0, 396.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-398-400p5:
+    match: 'followed|cameras|booked|driver'
+    yt: KdwXMV_2m1U
+    parts:
+    - [398.0, 400.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-468p5-472:
+    match: 'transformation|cybersecurity|intelligence|artificial'
+    yt: KdwXMV_2m1U
+    parts:
+    - [468.5, 472.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-473-476p5:
+    match: 'exhibitors|companies|thousand|growing'
+    yt: KdwXMV_2m1U
+    parts:
+    - [473.0, 476.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-485-488p5:
+    match: 'technology|headline|message|future'
+    yt: KdwXMV_2m1U
+    parts:
+    - [485.0, 488.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-490p5-495:
+    match: 'paperless|reported|strategy|reached'
+    yt: KdwXMV_2m1U
+    parts:
+    - [490.5, 495.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 4.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-521-523p5:
+    match: 'stands|routes|these|names'
+    yt: KdwXMV_2m1U
+    parts:
+    - [521.0, 523.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-543-546p5:
+    match: 'rewind|newest|first|tour'
+    yt: KdwXMV_2m1U
+    parts:
+    - [543.0, 546.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-551p5-554:
+    match: 'autonomous|commercial|authority|transport'
+    yt: KdwXMV_2m1U
+    parts:
+    - [551.5, 554.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-55p5-59p5:
+    match: 'questions|promised|nobody|exists'
+    yt: KdwXMV_2m1U
+    parts:
+    - [55.5, 59.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 4.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-572-575:
+    match: 'published|promised|patrols|quarter'
+    yt: KdwXMV_2m1U
+    parts:
+    - [572.0, 575.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-575p5-578p5:
+    match: 'prototype|tourists|started|khalifa'
+    yt: KdwXMV_2m1U
+    parts:
+    - [575.5, 578.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-579-582:
+    match: 'officials|officers|stressed|replace'
+    yt: KdwXMV_2m1U
+    parts:
+    - [579.0, 582.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-584-586:
+    match: 'prototype|quarter|robots|behind'
+    yt: KdwXMV_2m1U
+    parts:
+    - [584.0, 586.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 2.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-593-595:
+    match: 'prototype|quarter|robots|behind'
+    yt: KdwXMV_2m1U
+    parts:
+    - [593.0, 595.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 2.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-596p5-598:
+    match: 'attractions|recognition|tourist|cameras'
+    yt: KdwXMV_2m1U
+    parts:
+    - [596.5, 598.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 1.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-598p5-600:
+    match: 'attractions|recognition|tourist|cameras'
+    yt: KdwXMV_2m1U
+    parts:
+    - [598.5, 600.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 1.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-603-605p5:
+    match: 'earlier|police|aisle|robot'
+    yt: KdwXMV_2m1U
+    parts:
+    - [603.0, 605.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-606-608p5:
+    match: 'earlier|police|aisle|robot'
+    yt: KdwXMV_2m1U
+    parts:
+    - [606.0, 608.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-610-612p5:
+    match: 'earlier|police|aisle|robot'
+    yt: KdwXMV_2m1U
+    parts:
+    - [610.0, 612.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-613-615p5:
+    match: 'earlier|police|aisle|robot'
+    yt: KdwXMV_2m1U
+    parts:
+    - [613.0, 615.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-616p5-619p5:
+    match: 'prototype|tourists|started|khalifa'
+    yt: KdwXMV_2m1U
+    parts:
+    - [616.5, 619.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-628-631:
+    match: 'officials|officers|stressed|replace'
+    yt: KdwXMV_2m1U
+    parts:
+    - [628.0, 631.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-631p5-634p5:
+    match: 'published|promised|patrols|quarter'
+    yt: KdwXMV_2m1U
+    parts:
+    - [631.5, 634.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-635-638:
+    match: 'published|promised|patrols|quarter'
+    yt: KdwXMV_2m1U
+    parts:
+    - [635.0, 638.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-638p5-642p5:
+    match: 'government|scorecard|unknown|station'
+    yt: KdwXMV_2m1U
+    parts:
+    - [638.5, 642.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 4.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-65p5-68p5:
+    match: 'exhibitors|thousand|kandura|stands'
+    yt: KdwXMV_2m1U
+    parts:
+    - [65.5, 68.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-89p5-93:
+    match: 'companies|company|through|happens'
+    yt: KdwXMV_2m1U
+    parts:
+    - [89.5, 93.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-km-97-100p5:
+    match: 'government|announced|paperless|himself'
+    yt: KdwXMV_2m1U
+    parts:
+    - [97.0, 100.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-v7-102-106:
+    match: 'questions|promised|nobody|exists'
+    yt: V24z5bbYFZw
+    parts:
+    - [102.0, 106.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 4.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-106p5-110p5:
+    match: 'questions|promised|nobody|exists'
+    yt: V24z5bbYFZw
+    parts:
+    - [106.5, 110.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 4.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-123-126p5:
+    match: 'promised|through|verdict|station'
+    yt: V24z5bbYFZw
+    parts:
+    - [123.0, 126.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 3.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-127-129p5:
+    match: 'station|screen|police|drive'
+    yt: V24z5bbYFZw
+    parts:
+    - [127.0, 129.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-130-133:
+    match: 'technology|industry|watching|country'
+    yt: V24z5bbYFZw
+    parts:
+    - [130.0, 133.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-134p5-137:
+    match: 'explained|counter|officer|behind'
+    yt: V24z5bbYFZw
+    parts:
+    - [134.5, 137.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-140-143:
+    match: 'partnership|agreements|shipyards|hospital'
+    yt: V24z5bbYFZw
+    parts:
+    - [140.0, 143.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-147-149p5:
+    match: 'station|screen|police|drive'
+    yt: V24z5bbYFZw
+    parts:
+    - [147.0, 149.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-152-155:
+    match: 'exhibitors|thousand|kandura|stands'
+    yt: V24z5bbYFZw
+    parts:
+    - [152.0, 155.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-153-155:
+    match: x
+    yt: V24z5bbYFZw
+    parts:
+    - [153.0, 155.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 2.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-156-158p5:
+    match: 'station|screen|police|drive'
+    yt: V24z5bbYFZw
+    parts:
+    - [156.0, 158.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-159-161p5:
+    match: 'explained|counter|officer|behind'
+    yt: V24z5bbYFZw
+    parts:
+    - [159.0, 161.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-16-18p5:
+    match: 'remember|promised|answer|stops'
+    yt: V24z5bbYFZw
+    parts:
+    - [16.0, 18.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-178-181:
+    match: 'exhibitors|thousand|kandura|stands'
+    yt: V24z5bbYFZw
+    parts:
+    - [178.0, 181.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-183-185p5:
+    match: 'technology|biggest|region|crown'
+    yt: V24z5bbYFZw
+    parts:
+    - [183.0, 185.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-186p5-189:
+    match: 'technology|biggest|region|crown'
+    yt: V24z5bbYFZw
+    parts:
+    - [186.5, 189.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-190-193:
+    match: 'appointment|problem|waiting|morning'
+    yt: V24z5bbYFZw
+    parts:
+    - [190.0, 193.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-193p5-196p5:
+    match: 'appointment|problem|waiting|morning'
+    yt: V24z5bbYFZw
+    parts:
+    - [193.5, 196.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-197-200p5:
+    match: 'promised|through|verdict|station'
+    yt: V24z5bbYFZw
+    parts:
+    - [197.0, 200.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 3.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-19p5-23p5:
+    match: 'screens|honest|stands|became'
+    yt: V24z5bbYFZw
+    parts:
+    - [19.5, 23.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 4.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-212-215:
+    match: 'searched|reliable|reports|result'
+    yt: V24z5bbYFZw
+    parts:
+    - [212.0, 215.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-216-219:
+    match: 'searched|reliable|reports|result'
+    yt: V24z5bbYFZw
+    parts:
+    - [216.0, 219.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-223p5-225p5:
+    match: 'aisles|india|those|else'
+    yt: V24z5bbYFZw
+    parts:
+    - [223.5, 225.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 2.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-228-231p5:
+    match: 'promises|promise|walked|showed'
+    yt: V24z5bbYFZw
+    parts:
+    - [228.0, 231.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 3.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-250-254:
+    match: 'municipality|agreement|services|etisalat'
+    yt: V24z5bbYFZw
+    parts:
+    - [250.0, 254.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 4.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-261p5-265p5:
+    match: 'government|scorecard|unknown|station'
+    yt: V24z5bbYFZw
+    parts:
+    - [261.5, 265.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 4.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-266-269p5:
+    match: 'driverless|waiting|three|still'
+    yt: V24z5bbYFZw
+    parts:
+    - [266.0, 269.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 3.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-271p5-274p5:
+    match: 'driverless|chinese|choose|weride'
+    yt: V24z5bbYFZw
+    parts:
+    - [271.5, 274.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-277-280:
+    match: 'driverless|chinese|choose|weride'
+    yt: V24z5bbYFZw
+    parts:
+    - [277.0, 280.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-291-294:
+    match: 'government|finished|entities|counters'
+    yt: V24z5bbYFZw
+    parts:
+    - [291.0, 294.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-295-298:
+    match: 'subscribe|because|longest|stopped'
+    yt: V24z5bbYFZw
+    parts:
+    - [295.0, 298.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-301p5-304:
+    match: 'suburbs|formats|points|drive'
+    yt: V24z5bbYFZw
+    parts:
+    - [301.5, 304.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-313-316:
+    match: 'paperless|reported|strategy|reached'
+    yt: V24z5bbYFZw
+    parts:
+    - [313.0, 316.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-327-329p5:
+    match: 'autonomous|commercial|authority|transport'
+    yt: V24z5bbYFZw
+    parts:
+    - [327.0, 329.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-332p5-335:
+    match: 'predictions|better|future|stands'
+    yt: V24z5bbYFZw
+    parts:
+    - [332.5, 335.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-34p5-38p5:
+    match: 'municipality|agreement|services|etisalat'
+    yt: V24z5bbYFZw
+    parts:
+    - [34.5, 38.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 4.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-355p5-358p5:
+    match: 'subscribe|because|longest|stopped'
+    yt: V24z5bbYFZw
+    parts:
+    - [355.5, 358.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-360-364:
+    match: 'another|officer|arrive|stand'
+    yt: V24z5bbYFZw
+    parts:
+    - [360.0, 364.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 4.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-372-376:
+    match: 'another|officer|arrive|stand'
+    yt: V24z5bbYFZw
+    parts:
+    - [372.0, 376.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 4.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-391p5-394p5:
+    match: 'subscribe|because|longest|stopped'
+    yt: V24z5bbYFZw
+    parts:
+    - [391.5, 394.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-418-422:
+    match: 'government|scorecard|unknown|station'
+    yt: V24z5bbYFZw
+    parts:
+    - [418.0, 422.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 4.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-426p5-429p5:
+    match: 'kandura|verdict|walked|stand'
+    yt: V24z5bbYFZw
+    parts:
+    - [426.5, 429.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-43-46p5:
+    match: 'government|announced|paperless|himself'
+    yt: V24z5bbYFZw
+    parts:
+    - [43.0, 46.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 3.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-434-437:
+    match: 'kandura|verdict|walked|stand'
+    yt: V24z5bbYFZw
+    parts:
+    - [434.0, 437.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-450-453:
+    match: 'kandura|verdict|walked|stand'
+    yt: V24z5bbYFZw
+    parts:
+    - [450.0, 453.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-454p5-457:
+    match: 'predictions|better|future|stands'
+    yt: V24z5bbYFZw
+    parts:
+    - [454.5, 457.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-47-50:
+    match: 'technology|industry|watching|country'
+    yt: V24z5bbYFZw
+    parts:
+    - [47.0, 50.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-50p5-53:
+    match: 'companies|exhibited|delegates|pavilion'
+    yt: V24z5bbYFZw
+    parts:
+    - [50.5, 53.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-58p5-62:
+    match: 'government|announced|paperless|himself'
+    yt: V24z5bbYFZw
+    parts:
+    - [58.5, 62.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 3.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-77-81:
+    match: 'electronics|delegation|promotion|organised'
+    yt: V24z5bbYFZw
+    parts:
+    - [77.0, 81.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 4.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-88-91:
+    match: 'exhibitors|thousand|kandura|stands'
+    yt: V24z5bbYFZw
+    parts:
+    - [88.0, 91.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-v7-95-99:
+    match: 'electronics|delegation|promotion|organised'
+    yt: V24z5bbYFZw
+    parts:
+    - [95.0, 99.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 4.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-zc-18-21:
+    match: 'exhibitors|thousand|kandura|stands'
+    yt: zC_bq8_Omvw
+    parts:
+    - [18.0, 21.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-zc-28-31p5:
+    match: 'technology|headline|message|future'
+    yt: zC_bq8_Omvw
+    parts:
+    - [28.0, 31.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 3.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-zc-35p5-39:
+    match: 'promises|promise|walked|showed'
+    yt: zC_bq8_Omvw
+    parts:
+    - [35.5, 39.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 3.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-zc-41-43p5:
+    match: 'companies|exhibited|delegates|pavilion'
+    yt: zC_bq8_Omvw
+    parts:
+    - [41.0, 43.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-zc-49-52:
+    match: 'subscribe|because|longest|stopped'
+    yt: zC_bq8_Omvw
+    parts:
+    - [49.0, 52.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-zc-53-56p5:
+    match: 'walking|reading|decide|builds'
+    yt: zC_bq8_Omvw
+    parts:
+    - [53.0, 56.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: GITEX walk story, 3.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-zp-110-113:
+    match: 'opened|thirty|police|three'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [110.0, 113.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zp-123-125p5:
+    match: 'explained|counter|officer|behind'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [123.0, 125.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zp-128-130p5:
+    match: 'suburbs|formats|points|drive'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [128.0, 130.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zp-133-136p5:
+    match: 'promises|promise|walked|showed'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [133.0, 136.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zp-140p5-143:
+    match: 'suburbs|formats|points|drive'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [140.5, 143.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zp-145-147p5:
+    match: 'certificate|cybercrime|languages|complaint'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [145.0, 147.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zp-150-153:
+    match: 'appointment|problem|waiting|morning'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [150.0, 153.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zp-157p5-160:
+    match: 'certificate|cybercrime|languages|complaint'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [157.5, 160.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zp-160p5-163:
+    match: 'certificate|cybercrime|languages|complaint'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [160.5, 163.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zp-165p5-169:
+    match: 'promised|through|verdict|station'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [165.5, 169.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zp-171-174:
+    match: 'government|finished|entities|counters'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [171.0, 174.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zp-177p5-180p5:
+    match: 'partnership|agreements|shipyards|hospital'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [177.5, 180.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zp-17p5-20:
+    match: 'government|paperless|connected|services'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [17.5, 20.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zp-181-184p5:
+    match: 'government|promised|verdict|exists'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [181.0, 184.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zp-189p5-192p5:
+    match: 'remember|promised|answer|stops'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [189.5, 192.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zp-199p5-202p5:
+    match: 'innovations|including|streets|patrols'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [199.5, 202.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zp-204-206p5:
+    match: 'residency|education|official|housing'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [204.0, 206.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zp-210-212p5:
+    match: 'government|paperless|connected|services'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [210.0, 212.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zp-213-215p5:
+    match: 'residency|education|official|housing'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [213.0, 215.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zp-219p5-222:
+    match: 'residency|education|official|housing'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [219.5, 222.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zp-222p5-225:
+    match: 'residency|education|official|housing'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [222.5, 225.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zp-234-237:
+    match: 'innovations|including|streets|patrols'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [234.0, 237.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zp-243p5-246:
+    match: 'residency|education|official|housing'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [243.5, 246.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zp-29p5-32:
+    match: 'government|paperless|connected|services'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [29.5, 32.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zp-35-38:
+    match: 'exhibitors|thousand|kandura|stands'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [35.0, 38.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zp-44-47:
+    match: 'exhibitors|thousand|kandura|stands'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [44.0, 47.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zp-51-53p5:
+    match: 'technology|biggest|region|crown'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [51.0, 53.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zp-54p5-57:
+    match: 'government|paperless|connected|services'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [54.5, 57.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zp-69p5-72p5:
+    match: 'opened|thirty|police|three'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [69.5, 72.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zp-74-76p5:
+    match: 'explained|counter|officer|behind'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [74.0, 76.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zp-77-80:
+    match: 'exhibitors|thousand|kandura|stands'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [77.0, 80.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 3.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zp-80p5-83:
+    match: 'station|screen|police|drive'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [80.5, 83.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zp-84p5-89:
+    match: 'paperless|reported|strategy|reached'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [84.5, 89.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 4.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zp-90p5-95:
+    match: 'paperless|reported|strategy|reached'
+    yt: ZPG5Rh7idEQ
+    parts:
+    - [90.5, 95.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: GITEX walk story, 4.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zv-0-3p5:
+    match: 'transformation|cybersecurity|intelligence|artificial'
+    yt: z_pnvavY6ds
+    parts:
+    - [0.0, 3.5]
+    crop: [0.0, 0.09, 1.0, 1.0]
+    note: GITEX walk story, 3.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zv-107-110p5:
+    match: 'government|countries|entities|visitors'
+    yt: z_pnvavY6ds
+    parts:
+    - [107.0, 110.5]
+    crop: [0.0, 0.09, 1.0, 1.0]
+    note: GITEX walk story, 3.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zv-131p5-134:
+    match: 'stands|routes|these|names'
+    yt: z_pnvavY6ds
+    parts:
+    - [131.5, 134.0]
+    crop: [0.0, 0.09, 1.0, 1.0]
+    note: GITEX walk story, 2.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zv-21p5-25p5:
+    match: 'pictures|earlier|channel|edition'
+    yt: z_pnvavY6ds
+    parts:
+    - [21.5, 25.5]
+    crop: [0.0, 0.09, 1.0, 1.0]
+    note: GITEX walk story, 4.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zv-33p5-37p5:
+    match: 'pictures|earlier|channel|edition'
+    yt: z_pnvavY6ds
+    parts:
+    - [33.5, 37.5]
+    crop: [0.0, 0.09, 1.0, 1.0]
+    note: GITEX walk story, 4.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zv-43-46p5:
+    match: 'transformation|cybersecurity|intelligence|artificial'
+    yt: z_pnvavY6ds
+    parts:
+    - [43.0, 46.5]
+    crop: [0.0, 0.09, 1.0, 1.0]
+    note: GITEX walk story, 3.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zv-53p5-57p5:
+    match: 'pictures|earlier|channel|edition'
+    yt: z_pnvavY6ds
+    parts:
+    - [53.5, 57.5]
+    crop: [0.0, 0.09, 1.0, 1.0]
+    note: GITEX walk story, 4.0 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-zv-81-84p5:
+    match: 'government|countries|entities|visitors'
+    yt: z_pnvavY6ds
+    parts:
+    - [81.0, 84.5]
+    crop: [0.0, 0.09, 1.0, 1.0]
+    note: GITEX walk story, 3.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)

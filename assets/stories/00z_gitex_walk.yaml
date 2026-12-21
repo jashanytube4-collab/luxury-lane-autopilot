@@ -1,0 +1,422 @@
+# Story s30 'GITEX walk' (gitex_walk) (builder, 2026-12-21) - Built by work/s30/build.py - edit there, not here.
+# TOPIC: Fazza walks the GITEX show floor (newest tour + three earlier tours) - five stops checked against what is real in Dubai today. STRUCTURE (rule 66): one
+#   show floor, five stops (robot in a police cap, police station with no police, paperless government, the giants, the Uber stand), a scorecard.
+#   PROOF (rule 59) and facts - work/s30/TOPIC.md.
+# TITLE A: 'Fazza Walked Past a Robot Cop and an Uber Stand at GITEX. Here Is What Dubai Actually Built'
+#   B (A/B): 'The Stands Fazza Walked Past at GITEX: 3 of 4 Became Real'
+# THUMBNAIL: Hamdan close-up, 'GITEX?' or 'WHICH ONE?' + red tag '3 OF 4 REAL'. EXPERIMENT E-s30 (rocky/experiments.md).
+id: gitex_walk
+title: Fazza Walked Past a Robot Cop and an Uber Stand at GITEX. Here Is What Dubai Actually Built
+thumbnail:
+  text: ROBOT COP?
+  tag: 3 OF 4 REAL
+  scene: clip:sx-v7-153-155@1.0
+mood: epic
+commons: false
+footage: .
+ready: true
+stock_min: 0.15
+stock_min_reason: 'owner rule 9 + builder plan: Hamdan appears only in real official films of GITEX tours (Dubai Media Office, Akhbar Al Emarat, Rasgulla Reddy re-uploads of official footage); the stands
+  themselves (Cisco, Samsung, Uber, the Dubai Police robot, the smart police station, the paperless-government app) are shown in those official films, so stock is only the mood/results picture (robotaxis,
+  data centres, paper stacks, India, skyline).'
+description: 'Sheikh Hamdan (Fazza), Crown Prince of Dubai, walks the GITEX show floor. We start with the newest tour, then rewind to stands he walked past on earlier tours and check what became real: the
+  Dubai Police robot, the smart police station with no police (thirty-three today), the app behind Dubai''s paperless government, the tech giants, and the Uber stand and the driverless taxis. Facts from
+  Gulf News, Khaleej Times, WAM, Gulf Today, the Dubai Media Office, Uber and TechCrunch. Built from official videos of the Dubai Media Office and Akhbar Al Emarat.'
+tags:
+- Sheikh Hamdan
+- Fazza
+- Crown Prince of Dubai
+- Prince Hamdan
+- GITEX
+- GITEX Global
+- Dubai Police robot
+- smart police station
+- Dubai paperless government
+- Uber Dubai driverless
+- robotaxi Dubai
+- Dubai technology
+- India GITEX
+- Dubai
+sections:
+- beats:
+  - say: Forty-six halls. Six thousand exhibitors. And one man in a white kandura, who walked past a robot in a police cap, an app that wanted to kill paper, and a stand with the name Uber on it. Which
+      of them became real? Stay with me. One of those stands is now behind cars with nobody at the wheel. I will reveal which one in the last minute.
+    show:
+    - clip:sx-zc-18-21
+    - clip:sx-ig-11-14
+    - clip:sx-v7-88-91
+    - clip:sx-zp-44-47
+    - clip:sx-v7-152-155
+    - clip:sx-km-65p5-68p5
+    - clip:sx-zp-35-38
+    - clip:sx-v7-178-181
+    - clip:sx-km-282-285
+    - clip:sx-zp-77-80
+    sfx: impact
+  - say: That is Fazza, the Crown Prince of Dubai, at GITEX, the biggest technology show in the region.
+    show:
+    - clip:sx-v7-183-185p5
+    - clip:sx-zp-51-53p5
+    - clip:sx-v7-186p5-189
+    sfx: whoosh
+  - say: He has walked this show floor again and again. Each time, a stand showed him a promise. Today we check the promises.
+    show:
+    - clip:sx-zp-133-136p5
+    - clip:sx-zc-35p5-39
+    - clip:sx-v7-228-231p5
+    sfx: impact
+    fx: flash
+  - say: First, the newest tour. Then we rewind, one stop at a time.
+    show:
+    - clip:sx-ig-45p5-49
+    - clip:sx-km-543-546p5
+    sfx: whoosh
+- beats:
+  - say: The newest tour was the forty-sixth edition of GITEX, and the first held at Expo City Dubai. Pictures of that tour are already in other films on this channel, so here you see his earlier tours,
+      where our story starts.
+    show:
+    - clip:sx-zv-21p5-25p5
+    - sb-353304385
+    - clip:sx-zv-33p5-37p5
+    - clip:sx-zv-53p5-57p5
+  - say: Fazza walked the aisles and stopped at company stands. He looked at artificial intelligence, digital transformation, cloud computing, cybersecurity and robotics. Screens, computers and machines,
+      all asking for his attention.
+    show:
+    - clip:sx-km-468p5-472
+    - sb-11117370
+    - clip:sx-zv-0-3p5
+    - sb-348647989
+    - clip:sx-zv-43-46p5
+    sfx: whoosh
+  - say: The show brings more than four hundred government entities, and visitors from more than one hundred and eighty countries. The whole world, on one digital floor.
+    show:
+    - clip:sx-zv-81-84p5
+    - sb-354706699
+    - clip:sx-zv-107-110p5
+    sfx: impact
+    fx: flash
+  - say: The message, as one headline put it, was clear. Dubai wants to shape the future of technology and AI, not just keep pace with the world.
+    show:
+    - clip:sx-km-485-488p5
+    - sb-352218077
+    - clip:sx-zc-28-31p5
+    sfx: impact
+  - say: 'Why does a crown prince walk a trade show? My reading: a stand is a pitch, and the people walking past are the ones who decide what Dubai builds next, in every office and across the whole city.'
+    show:
+    - clip:sx-zc-53-56p5
+    - sb-354002573
+    - clip:sx-km-291-294p5
+    - sb-354040515
+  - say: Look at the names on the stands along these routes. IBM. G42. Cisco. Dell. NEC. They were all there.
+    show:
+    - clip:sx-zv-131p5-134
+    - clip:sx-km-521-523p5
+    - clip:sx-km-105p5-108
+    - clip:sx-km-322-324p5
+    - clip:sx-ig-30-32p5
+    sfx: whoosh
+    fx: flash
+- beats:
+  - say: Now look at who else was in those aisles. India.
+    show:
+    - sb-346728802
+    - clip:sx-v7-223p5-225p5
+    sfx: whoosh
+  - say: About three hundred Indian companies came to this edition, with eleven hundred delegates, from cities like Mumbai. More than seventy-five of them exhibited in the India Pavilion.
+    show:
+    - sb-348716618
+    - clip:sx-zc-41-43p5
+    - sb-352791457
+    - clip:sx-v7-50p5-53
+    - sb-348696260
+  - say: India's delegation is usually organised by one body, the Electronics and Computer Software Export Promotion Council, and it has led the Indian presence for years. Software firms like these sit
+      in cities such as Mumbai and Bengaluru.
+    show:
+    - clip:sx-v7-77-81
+    - sb-348745233
+    - clip:sx-v7-95-99
+    - sb-566916
+    sfx: impact
+  - say: If you are watching from India, maybe from a city like Mumbai, that is your country's technology industry, on the same floor where Fazza walked.
+    show:
+    - clip:sx-v7-130-133
+    - sb-354876745
+    - clip:sx-v7-47-50
+    sfx: whoosh
+    fx: flash
+  - say: He has seen India's side of this partnership too. In Mumbai, eight agreements were signed with Fazza as a witness. Business schools, shipyards, a hospital.
+    show:
+    - clip:sx-zp-177p5-180p5
+    - sb-354670117
+    - clip:sx-v7-140-143
+    - sb-353495571
+  - say: So how do you check a show floor? I use three questions at every stop. What was promised? What exists today? And what can nobody prove?
+    show:
+    - clip:sx-v7-102-106
+    - clip:sx-km-55p5-59p5
+    - clip:sx-v7-106p5-110p5
+    sfx: impact
+- beats:
+  - say: Stop one. The Dubai Police stand, on an earlier tour. In the aisle stood a robot in a police cap.
+    show:
+    - clip:sx-km-610-612p5
+    - clip:sx-km-606-608p5
+    - clip:sx-km-603-605p5
+    - clip:sx-km-613-615p5
+    sfx: impact
+  - say: It was a prototype. Behind it was a bold plan. Dubai Police said robots could make up a quarter of its force.
+    show:
+    - clip:sx-km-584-586
+    - sb-351913356
+    - clip:sx-km-593-595
+    - sb-346987107
+    fx: flash
+  - say: Officials also stressed that the robots would not replace human officers.
+    show:
+    - clip:sx-km-579-582
+    - clip:sx-km-628-631
+    sfx: impact
+  - say: The first robot was meant to patrol malls and tourist attractions. It carried cameras and facial recognition.
+    show:
+    - sb-346815382
+    - clip:sx-km-598p5-600
+    - sb-348969670
+    - clip:sx-km-596p5-598
+    - sb-808350
+  - say: Later, the first robot officer started patrol work near the Burj Khalifa, a place full of tourists. A prototype on a stand had become a uniform on the street.
+    show:
+    - clip:sx-km-616p5-619p5
+    - sb-354821268
+    - clip:sx-km-575p5-578p5
+    - sb-354991147
+  - say: What was promised? A robot police force. What exists today? Robot patrols, yes. But a quarter of the force? I could not find a published update. So I will not guess.
+    show:
+    - clip:sx-km-572-575
+    - sb-351781511
+    - clip:sx-km-631p5-634p5
+    - clip:sx-km-635-638
+    - sb-3611049
+    sfx: whoosh
+    fx: flash
+  - say: But another idea from that stand did arrive. And it needs no officer at all.
+    show:
+    - clip:sx-v7-360-364
+    - clip:sx-v7-372-376
+    sfx: impact
+- beats:
+  - say: Stop two. Look at the screen with the words drive thru. This is a Smart Police Station.
+    show:
+    - clip:sx-v7-127-129p5
+    - clip:sx-v7-147-149p5
+    - clip:sx-v7-156-158p5
+    - clip:sx-zp-80p5-83
+    sfx: whoosh
+  - say: Fazza leaned in while an officer explained how it works. No desk. No queue. No officer behind a counter.
+    show:
+    - clip:sx-v7-134p5-137
+    - clip:sx-zp-74-76p5
+    - clip:sx-v7-159-161p5
+    - clip:sx-zp-123-125p5
+  - say: The first one opened at City Walk. Today, Dubai Police run thirty-three, open all day and all night, with no human staff.
+    show:
+    - sb-347696416
+    - clip:sx-zp-69p5-72p5
+    - sb-354769715
+    - clip:sx-zp-110-113
+    fx: flash
+  - say: They come in three formats. Walk-in, drive-thru, and small points in the suburbs.
+    show:
+    - clip:sx-zp-128-130p5
+    - clip:sx-zp-140p5-143
+    - clip:sx-v7-301p5-304
+    sfx: impact
+  - say: Think about what that means on a quiet night, at three in the morning. No appointment. No waiting room. Just a screen, and a person with a problem.
+    show:
+    - clip:sx-zp-150-153
+    - clip:sx-v7-190-193
+    - sb-6956185
+    - clip:sx-v7-193p5-196p5
+  - say: You can open a criminal complaint. Report a bounced cheque or a cybercrime. Or collect a certificate, in several languages, and some services run on a phone.
+    show:
+    - clip:sx-zp-145-147p5
+    - clip:sx-zp-157p5-160
+    - sb-347229995
+    - clip:sx-zp-160p5-163
+    sfx: impact
+  - say: And the police keep coming back to the show. At the latest GITEX, Dubai Police showed eleven AI innovations, including robot patrols for city streets.
+    show:
+    - clip:sx-zp-199p5-202p5
+    - sb-352369355
+    - clip:sx-zp-234-237
+    - sb-348595531
+    fx: flash
+  - say: 'What was promised? A police station you can drive through. What exists today? Thirty-three of them. Verdict: real.'
+    show:
+    - clip:sx-v7-197-200p5
+    - clip:sx-zp-165p5-169
+    - clip:sx-v7-123-126p5
+    sfx: impact
+  - say: Two stops done. Remember the Uber stand? I promised an answer.
+    show:
+    - clip:sx-zp-189p5-192p5
+    - clip:sx-km-230-234p5
+    - clip:sx-v7-16-18p5
+- beats:
+  - say: Stop three. A white wall with a phone drawn on it. One app for all government services, paperless and connected.
+    show:
+    - clip:sx-zp-29p5-32
+    - clip:sx-zp-17p5-20
+    - clip:sx-zp-54p5-57
+    - clip:sx-zp-210-212p5
+    sfx: whoosh
+  - say: Fazza stood in front of it while an official walked him through the screens. Residency and travel. Education. Housing. All without paper.
+    show:
+    - clip:sx-zp-204-206p5
+    - clip:sx-zp-213-215p5
+    - clip:sx-zp-219p5-222
+    - clip:sx-zp-222p5-225
+    - clip:sx-zp-243p5-246
+    fx: flash
+  - say: Then, in the end, Fazza announced the result himself. Dubai, he said, had become the world's first fully paperless government.
+    show:
+    - clip:sx-v7-58p5-62
+    - clip:sx-km-97-100p5
+    - clip:sx-v7-43-46p5
+    sfx: impact
+  - say: At a later GITEX, Dubai reported that the paperless strategy had reached nearly ninety-nine per cent of its goals.
+    show:
+    - clip:sx-km-490p5-495
+    - clip:sx-zp-90p5-95
+    - clip:sx-zp-84p5-89
+    - clip:sx-v7-313-316
+    fx: flash
+  - say: All forty-five government entities had finished. More than three hundred and thirty-six million sheets of paper saved. More than one point three billion dirhams. And over fourteen million man-hours.
+      Services moved from counters to an app on your phone.
+    show:
+    - sb-348708463
+    - clip:sx-zp-171-174
+    - sb-347275426
+    - clip:sx-v7-291-294
+    - sb-10923371
+    - clip:sx-km-169-172
+    - sb-354861262
+    sfx: impact
+  - say: 'What was promised? No paper. What exists today? A government that says it is done. Verdict: real.'
+    show:
+    - clip:sx-zp-181-184p5
+    - clip:sx-km-194-197p5
+    - clip:sx-km-163p5-167
+    sfx: whoosh
+  - say: Three stops done. The clue about the driverless cars is still waiting.
+    show:
+    - clip:sx-km-260p5-264
+    - clip:sx-v7-266-269p5
+    fx: flash
+- beats:
+  - say: Stop four. The giants. Cisco. Samsung, with its virtual reality headsets. Microsoft, with its mixed reality headset. Dell. Hitachi.
+    show:
+    - clip:sx-km-110p5-113p5
+    - clip:sx-km-135p5-138p5
+    - clip:sx-km-347p5-350p5
+    - clip:sx-km-310-313
+    - clip:sx-km-236-239
+    sfx: impact
+  - say: Here I have to be honest. For most of these stands I cannot tell you what became of the demo. The screens glow for a week, then the room goes quiet. A show floor is a wish list.
+    show:
+    - sb-4277572
+    - clip:sx-v7-19p5-23p5
+    - sb-10824696
+  - say: My rule is simple. For every result in this film, I searched the data on my laptop for at least two reliable reports. If I could not find them, I said so.
+    show:
+    - clip:sx-v7-212-215
+    - sb-358132333
+    - clip:sx-v7-216-219
+    - sb-8166728
+    sfx: whoosh
+  - say: Some stops were not about a product at all. At the Etisalat stand, on another tour, Fazza watched a signing. Dubai Municipality and Etisalat signed an agreement on smart services for the Dubai
+      Safari Park.
+    show:
+    - clip:sx-v7-34p5-38p5
+    - sb-351961214
+    - clip:sx-v7-250-254
+    - sb-11105465
+    fx: flash
+- beats:
+  - say: Stop five. The one I promised. A stand with the name Uber on it, on a floor full of giants.
+    show:
+    - clip:sx-km-385-388
+    - clip:sx-km-353-356
+    - clip:sx-km-393-396
+    sfx: impact
+  - say: Fazza walked up to it. The cameras followed him. Back then, a ride booked on a phone still came with a human driver.
+    show:
+    - clip:sx-km-375-377p5
+    - clip:sx-km-398-400p5
+    - sb-354500173
+    - clip:sx-km-381-383p5
+  - say: Now look at what exists today. The Roads and Transport Authority runs commercial robotaxis in Umm Suqeim and Jumeirah. The first phase put one hundred autonomous taxis on the road.
+    show:
+    - sb-354701690
+    - clip:sx-v7-327-329p5
+    - sb-351922549
+    - clip:sx-km-357-359p5
+    - sb-346749018
+    - clip:sx-km-551p5-554
+    sfx: whoosh
+    fx: flash
+  - say: And on the Uber app, riders in Dubai can choose a driverless car from their phone. Some of those cars come from the Chinese firms WeRide and Baidu.
+    show:
+    - clip:sx-v7-271p5-274p5
+    - sb-347410062
+    - clip:sx-v7-277-280
+    - sb-10993450
+  - say: Two companies share the work. WeRide cars are booked through the Uber app, and Baidu's Apollo Go runs its own app with Dubai Taxi Company. Either way, the booking happens on a screen in your hand.
+    show:
+    - clip:sx-km-89p5-93
+    - sb-352803671
+    - clip:sx-km-300p5-304
+    - sb-353911846
+    sfx: whoosh
+  - say: There is the answer. The stand with the name Uber on it is now behind cars with nobody at the wheel on Dubai's roads.
+    show:
+    - clip:sx-km-371p5-374p5
+    - sb-353764054
+    - clip:sx-km-366p5-369p5
+    sfx: impact
+    fx: flash
+  - say: 'Verdict: real. And it began as one stand that a man in a white kandura walked past.'
+    show:
+    - clip:sx-v7-450-453
+    - clip:sx-v7-434-437
+    - clip:sx-v7-426p5-429p5
+- beats:
+  - say: 'So here is the scorecard. A robot in a police cap: the idea lives, the quarter is unknown. A police station with no police: thirty-three. A government with no paper: done. A taxi with no driver:
+      one hundred on the road.'
+    show:
+    - clip:sx-km-638p5-642p5
+    - sb-5153847
+    - clip:sx-v7-261p5-265p5
+    - sb-313147
+    - clip:sx-v7-418-422
+    sfx: whoosh
+  - say: Three of those four stands became real. That is a better hit rate than most predictions about the future.
+    show:
+    - clip:sx-km-363-365p5
+    - clip:sx-v7-332p5-335
+    - clip:sx-v7-454p5-457
+    sfx: whoosh
+    fx: flash
+  - say: And the show keeps growing. The newest tour had more than six thousand exhibitors. Three hundred of them were Indian companies, from cities like Mumbai. One of them could be the next stand he walks
+      past.
+    show:
+    - clip:sx-km-473-476p5
+    - sb-566345
+    - clip:sx-km-16p5-20
+    - sb-74608
+  - say: So tell me. Which stand do you think Fazza stopped at longest? Write it below. And subscribe, because next time we walk another floor.
+    show:
+    - clip:sx-v7-295-298
+    - clip:sx-v7-391p5-394p5
+    - clip:sx-v7-355p5-358p5
+    - clip:sx-zc-49-52
+    sfx: whoosh

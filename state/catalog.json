@@ -192,7 +192,7 @@
   "video_len": 1017
  },
  "dubai crown prince attends wedding reception": {
-  "last_short": "2026-11-21",
+  "last_short": "2026-12-25",
   "long": "2026-10-22",
   "montage_exhausted": true,
   "montage_used": 6,
@@ -200,8 +200,21 @@
   "recycled": "2026-12-20",
   "remix_ranges": [],
   "remix_reset": "2026-12-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    49.86,
+    51.39000000000001
+   ],
+   [
+    61.62,
+    63.230000000000004
+   ],
+   [
+    76.82,
+    79.59
+   ]
+  ],
   "video_len": 109
  },
  "dubai crown prince commends students selected for the hamdan bin mohammed scholarship programme": {
@@ -7409,6 +7422,7 @@
  "hamdan bin mohammed offers condolences to alsuwaidi family": {
   "last_short": "2026-11-26",
   "long": "2026-10-27",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 21,
   "photo_exhausted": true,
@@ -7475,6 +7489,7 @@
     4.32
    ]
   ],
+  "video_exhausted": true,
   "video_len": 114
  },
  "hamdan bin mohammed offers condolences to families of martyrs": {
@@ -16416,9 +16431,10 @@
   "video_len": 208
  },
  "king salman bin abdulaziz of saudi arabia receives dubai crown prince": {
-  "fails": 1,
+  "fails": 2,
   "last_short": "2026-11-27",
   "long": "2026-10-31",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 8,
   "recut": true,

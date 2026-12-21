@@ -4234,13 +4234,16 @@
  "hamdan bin mohammed inaugurates 8th edition of cybertech global in dubai": {
   "last_short": "2026-10-11",
   "long": "2026-10-14",
+  "long_short": true,
   "montage_exhausted": true,
+  "photo_exhausted": true,
   "recut": true,
   "recycled": "2026-12-20",
   "remix_ranges": [],
   "remix_reset": "2026-12-20",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 54
  },
  "hamdan bin mohammed inaugurates aeedc dubai 2022": {
@@ -4830,10 +4833,12 @@
  "hamdan bin mohammed launches dubai schools project": {
   "long": "2026-10-17",
   "montage_exhausted": true,
+  "photo_exhausted": true,
   "recycled": "2026-12-20",
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-11-20",
+  "video_exhausted": true,
   "video_len": 70
  },
  "hamdan bin mohammed launches erth dubai initiative": {
@@ -8775,6 +8780,7 @@
   "last_short": "2026-11-23",
   "montage_exhausted": true,
   "montage_used": 7,
+  "photo_exhausted": true,
   "recycled": "2026-12-20",
   "remix_exhausted": true,
   "remix_ranges": [
@@ -8798,6 +8804,7 @@
     16.060000000000006
    ]
   ],
+  "video_exhausted": true,
   "video_len": 33
  },
  "hamdan bin mohammed receives his highness the president s hot air balloon team": {
@@ -9164,7 +9171,7 @@
   "shot_ranges": []
  },
  "hamdan bin mohammed reviews final preparations as hope probe enters the most critical phase of its journey": {
-  "last_short": "2026-11-23",
+  "last_short": "2026-12-25",
   "montage_exhausted": true,
   "montage_used": 8,
   "recut": true,
@@ -9185,8 +9192,21 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    53.78,
+    56.59
+   ],
+   [
+    78.7,
+    80.78999999999999
+   ],
+   [
+    82.9,
+    84.42999999999999
+   ]
+  ],
   "video_len": 169
  },
  "hamdan bin mohammed reviews jumeirah beach 1 development project underscores role of public beaches in enhancing quality of life": {
@@ -12379,6 +12399,7 @@
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 3,
+  "no_hamdan": true,
   "recut": true,
   "recycled": "2026-12-20",
   "remix_exhausted": true,
@@ -12391,6 +12412,7 @@
   "remix_reset": "2026-11-24",
   "shorts_made": 0,
   "shot_ranges": [],
+  "video_exhausted": true,
   "video_len": 172
  },
  "hamdan bin mohammed visits innovation labs 2018": {
@@ -15146,7 +15168,9 @@
  },
  "ig:faz3:17877510389252099": {
   "long": "2026-10-31",
+  "no_hamdan": true,
   "recycled": "2026-12-20",
+  "video_exhausted": true,
   "video_len": 115
  },
  "ig:faz3:17877990645022141": {
@@ -15225,7 +15249,9 @@
   "video_exhausted": true
  },
  "ig:faz3:17886472046047165": {
+  "no_hamdan": true,
   "recycled": "2026-12-20",
+  "video_exhausted": true,
   "video_len": 120
  },
  "ig:faz3:17886503186189911": {

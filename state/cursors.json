@@ -1640,7 +1640,11 @@
   "ll6f78ff16a6",
   "ll9600db9841",
   "lle571ab05a5",
-  "ll0e1af83172"
+  "ll0e1af83172",
+  "llad0f061d20",
+  "ll8c3b3c3e44",
+  "ll9e4911fc2f",
+  "ll127d76b753"
  ],
  "quotes": [
   {
@@ -2206,8 +2210,8 @@
  ],
  "shorts_supply": {
   "date": "2026-12-21",
-  "days": 2.2,
-  "events": 61
+  "days": 2.1,
+  "events": 58
  },
  "stories_done": [
   "flydubai-hero",
@@ -2256,7 +2260,8 @@
   "sports_exam",
   "access_club",
   "clean_city",
-  "blue_line"
+  "blue_line",
+  "gitex_walk"
  ],
  "toon_used": {
   "ev-365b1d3896": "2026-12-14",

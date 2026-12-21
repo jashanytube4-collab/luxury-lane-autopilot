@@ -275,8 +275,15 @@
   },
   {
    "at": "2026-12-25T22:47:50+04:00",
-   "status": "open",
-   "type": "short"
+   "event": "montage",
+   "kind": "toon",
+   "seconds": 23.8,
+   "status": "scheduled",
+   "title": "Dubai Is Building The Tallest Metro Station In The World",
+   "toon_id": "fazza_blue_tall_station",
+   "type": "short",
+   "video_id": "Od8Qu0cyz18",
+   "voiced": true
   },
   {
    "at": "2026-12-25T23:42:39+04:00",

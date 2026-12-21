@@ -287,8 +287,15 @@
   },
   {
    "at": "2026-12-25T23:42:39+04:00",
-   "status": "open",
-   "type": "short"
+   "event": "montage",
+   "kind": "toon",
+   "seconds": 22.3,
+   "status": "scheduled",
+   "title": "Dubai Was Named The Cleanest City In The World Again",
+   "toon_id": "fazza_clean_city_world",
+   "type": "short",
+   "video_id": "1DVIL9mdDA0",
+   "voiced": true
   },
   {
    "at": "2026-12-26T00:24:56+04:00",

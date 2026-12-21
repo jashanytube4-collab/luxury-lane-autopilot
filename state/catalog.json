@@ -3762,6 +3762,11 @@
  "hamdan bin mohammed crown princes and hazza bin zayed attends uae s national day celebrations": {
   "long": "2026-10-27"
  },
+ "hamdan bin mohammed crowned champion at fei world endurance championship 2026 awards event in abu dhabi": {
+  "long_short": true,
+  "photo_exhausted": true,
+  "video_exhausted": true
+ },
  "hamdan bin mohammed crowns winner of global teacher prize": {
   "exp": "E8-question",
   "last_short": "2026-12-19",
@@ -17545,7 +17550,8 @@
   "video_len": 109
  },
  "official film MFmLhUDzoO4 uae honours indian captain smit machchhar for averting hijac": {
-  "last_short": "2026-12-25",
+  "exp": "E8-question",
+  "last_short": "2026-12-26",
   "long": "2026-12-17",
   "montage_used": 24,
   "recut": true,
@@ -17620,7 +17626,7 @@
     106.01931356603822
    ]
   ],
-  "shorts_made": 2,
+  "shorts_made": 3,
   "shot_ranges": [
    [
     43.407,
@@ -17657,6 +17663,30 @@
    [
     165.10000000000002,
     170.10000000000002
+   ],
+   [
+    38.379999999999995,
+    40.550000000000004
+   ],
+   [
+    99.58,
+    101.75
+   ],
+   [
+    103.82,
+    106.07
+   ],
+   [
+    125.1,
+    128.70999999999998
+   ],
+   [
+    154.74,
+    156.86999999999998
+   ],
+   [
+    186.3,
+    189.91
    ]
   ],
   "video_len": 220

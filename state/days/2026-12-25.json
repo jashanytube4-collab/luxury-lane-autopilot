@@ -333,8 +333,15 @@
   },
   {
    "at": "2026-12-26T02:42:07+04:00",
-   "status": "open",
-   "type": "short"
+   "event": "montage",
+   "kind": "toon",
+   "seconds": 19.1,
+   "status": "scheduled",
+   "title": "Two Dubai Fans Spotted Prince Hamdan's Car In London",
+   "toon_id": "fazza_london_selfie",
+   "type": "short",
+   "video_id": "oa_SAZYux-Y",
+   "voiced": true
   }
  ],
  "timezone": "Asia/Dubai"

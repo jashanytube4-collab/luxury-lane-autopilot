@@ -3421,7 +3421,7 @@
  },
  "hamdan bin mohammed chairs executive council meeting": {
   "exp": "E8-question",
-  "last_short": "2026-11-22",
+  "last_short": "2026-12-25",
   "long": "2026-10-30",
   "long_short": true,
   "montage_exhausted": true,
@@ -3430,8 +3430,29 @@
   "recycled": "2026-12-20",
   "remix_ranges": [],
   "remix_reset": "2026-12-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    21.763,
+    23.909
+   ],
+   [
+    44.297,
+    47.999
+   ],
+   [
+    83.909,
+    86.767
+   ],
+   [
+    93.498,
+    95.497
+   ],
+   [
+    110.046,
+    111.996
+   ]
+  ],
   "video_len": 141
  },
  "hamdan bin mohammed chairs executive council meeting approves e commerce strategy": {
@@ -16754,6 +16775,7 @@
     173.28
    ]
   ],
+  "video_exhausted": true,
   "video_len": 449
  },
  "official film 18KEmcjJqgc \" 10\"": {

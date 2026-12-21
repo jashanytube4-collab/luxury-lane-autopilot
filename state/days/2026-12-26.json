@@ -72,8 +72,15 @@
   },
   {
    "at": "2026-12-26T11:03:37+04:00",
-   "status": "open",
-   "type": "short"
+   "event": "montage",
+   "kind": "toon",
+   "seconds": 21.3,
+   "status": "scheduled",
+   "title": "Dubai Made A Club You Cannot Buy Your Way Into",
+   "toon_id": "fazza_access_club",
+   "type": "short",
+   "video_id": "BTA2Z8eP4NU",
+   "voiced": true
   },
   {
    "at": "2026-12-26T11:49:54+04:00",

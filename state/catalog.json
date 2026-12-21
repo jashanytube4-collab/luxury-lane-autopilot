@@ -1798,6 +1798,7 @@
   "recycled": "2026-12-20",
   "remix_ranges": [],
   "remix_reset": "2026-12-20",
+  "video_exhausted": true,
   "video_len": 158
  },
  "hamdan bin mohammed attends al amri wedding": {
@@ -6034,6 +6035,7 @@
     44.32
    ]
   ],
+  "video_exhausted": true,
   "video_len": 77
  },
  "hamdan bin mohammed meets with apple ceo": {
@@ -8925,7 +8927,7 @@
   "video_len": 76
  },
  "hamdan bin mohammed receives speaker of kyrgyz parliament": {
-  "last_short": "2026-11-25",
+  "last_short": "2026-12-25",
   "montage_exhausted": true,
   "montage_used": 12,
   "recut": true,
@@ -8958,8 +8960,29 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    0.22,
+    2.91
+   ],
+   [
+    3.3000000000000003,
+    7.7
+   ],
+   [
+    11.659999999999998,
+    16.06
+   ],
+   [
+    60.26,
+    64.66
+   ],
+   [
+    81.42,
+    85.82000000000001
+   ]
+  ],
   "video_len": 95
  },
  "hamdan bin mohammed receives the order of the mother of the nation": {
@@ -9419,6 +9442,7 @@
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-11-20",
+  "video_exhausted": true,
   "video_len": 301
  },
  "hamdan bin mohammed reviews progress of a housing project for citizens in al khawaneej 2": {},
@@ -9691,6 +9715,7 @@
  "hamdan bin mohammed says dubai is taking off again": {
   "last_short": "2026-11-23",
   "long": "2026-10-31",
+  "long_short": true,
   "montage_exhausted": true,
   "montage_used": 3,
   "photo_exhausted": true,
@@ -9709,6 +9734,7 @@
     46.160000000000004
    ]
   ],
+  "video_exhausted": true,
   "video_len": 54
  },
  "hamdan bin mohammed senior officials partake in car free day initiative": {},
@@ -12273,11 +12299,14 @@
   "video_len": 225
  },
  "hamdan bin mohammed visits field hospital in dwtc": {
+  "long_short": true,
   "montage_exhausted": true,
+  "photo_exhausted": true,
   "recycled": "2026-12-20",
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-11-24",
+  "video_exhausted": true,
   "video_len": 164
  },
  "hamdan bin mohammed visits flydubai pilot and praises his courage": {
@@ -15387,7 +15416,9 @@
   "video_len": 60
  },
  "ig:faz3:17912056117574256": {
+  "no_hamdan": true,
   "recycled": "2026-12-20",
+  "video_exhausted": true,
   "video_len": 63
  },
  "ig:faz3:17912918356034977": {
@@ -15769,7 +15800,9 @@
  },
  "ig:faz3:18101032345138537": {
   "long": "2026-10-22",
+  "no_hamdan": true,
   "recycled": "2026-12-20",
+  "video_exhausted": true,
   "video_len": 72
  },
  "ig:faz3:18101191255523061": {

@@ -1,0 +1,409 @@
+# Story s31 'Dubai finish' (dubai_finish) (builder, 2026-12-21) - Built by work/s31/build.py - edit there, not here.
+# TOPIC: why Dubai keeps opening what it promised vs the REPORTED scale-back of Saudi's The Line - five tests (open first piece, build the copy, grow beside what runs, test small,
+#   someone signs then checks) + the project that still waits (Dubai Creek Tower). PROOF (rule 59): WSJ megaproject-collapse video 14M views (33x channel median). Facts: work/s31/TOPIC.md.
+# TITLE A: 'Saudi's Mega-City Reportedly Stalled. Why Dubai Didn't' (pack_score 63 PASS)   B (A/B): 'The Mega-City That Reportedly Stopped (And Dubai's Answer)'
+# THUMBNAIL: Hamdan close-up, 'FINISHED?' + red tag 'REPORTED'. EXPERIMENT E-s31 (rocky/experiments.md): India/outside-name hook vs Dubai-internal longs.
+id: dubai_finish
+title: Saudi's Mega-City Reportedly Stalled. Why Dubai Didn't
+thumbnail:
+  text: FINISHED?
+  tag: REPORTED
+  scene: clip:sx-g1-60p5-62p5@1.0
+mood: epic
+commons: false
+footage: .
+ready: true
+stock_min: 0.15
+stock_min_reason: 'owner rule 9 + builder plan: Hamdan appears only in real official films (Dubai Media Office, Akhbar Al Emarat, Rasgulla Reddy re-uploads of official footage); the Saudi mega-city has
+  no footage of Hamdan, so its reported scale-back is shown with desert construction stock (aerial building sites, excavators, empty desert) and the Dubai projects themselves are shown in the official films.'
+description: 'Sheikh Hamdan (Fazza), Crown Prince of Dubai, and five tests every mega-project must pass. We set Dubai''s projects (Museum of the Future, the digital twin, Dubai International and Al Maktoum
+  airports, the Blue Line metro, air taxi stations and robotaxis) against the REPORTED scale-back of The Line in Saudi Arabia, and we look at the one Dubai project that is still waiting, Dubai Creek Tower.
+  Reported means reported: Saudi officials rejected the scale-back stories. Facts from Bloomberg, Gulf News, The National, WAM, Gulf Today, Zawya, Khaleej Times and the Dubai Media Office. Built from official
+  videos of the Dubai Media Office, Akhbar Al Emarat and Rasgulla Reddy re-uploads of official footage.'
+tags:
+- Sheikh Hamdan
+- Fazza
+- Crown Prince of Dubai
+- Prince Hamdan
+- Dubai
+- The Line
+- Neom
+- Saudi Arabia mega city
+- Museum of the Future
+- Dubai Blue Line
+- Al Maktoum airport
+- Dubai digital twin
+- Dubai air taxi
+- Dubai Creek Tower
+- Dubai megaprojects
+- India Dubai
+sections:
+- beats:
+  - say: A city one hundred and seventy kilometres long. Two mirrored walls, five hundred metres tall. Home for nine million people. Today, reports say, it is a few kilometres of foundations. And in Dubai,
+      this man's city keeps opening what it promised. Why? Stay with me. I will reveal the one rule Dubai kept, and that mega-city broke, before the end.
+    show:
+    - clip:sx-g1-9-11p5
+    - clip:sx-bs-12-14p5
+    - clip:sx-g2-45-47p5
+    - clip:sx-dt-19-21p5
+    - clip:sx-g1-35-37p5
+    - clip:sx-bs-26-28p5
+    - clip:sx-bs-44-46p5
+    - clip:sx-g2-70-72p5
+    - clip:sx-dt-69-71p5
+    - clip:sx-at-119-121p5
+    - clip:sx-g1-42-44p5
+    - clip:sx-g2-75-77p5
+    sfx: impact
+  - say: This is Fazza, Dubai's Crown Prince. He chairs the Executive Council that signs off the emirate's projects.
+    show:
+    - clip:sx-bs-59-62
+    - clip:sx-g2-90-93
+    - clip:sx-dt-36-39
+    sfx: whoosh
+  - say: Today I run five tests on Dubai. And I will show you the one big project that is still waiting.
+    show:
+    - clip:sx-g2-160-164
+    - clip:sx-bs-73-77
+    sfx: impact
+    fx: flash
+- beats:
+  - say: First, the mega-city. It is called The Line, the centrepiece of Saudi Arabia's Neom project.
+    show:
+    - sb-352648238
+    - clip:sx-ap-20-22p5
+    - sb-1372108
+    sfx: whoosh
+  - say: It was announced as one straight city, one hundred and seventy kilometres long. Two mirrored walls, five hundred metres high. Nine million people would live inside.
+    show:
+    - clip:sx-iq-17-19p5
+    - sb-354241685
+    - clip:sx-ap-40-42p5
+    - sb-352540690
+    - clip:sx-iq-0-2p5
+  - say: Then came the reports. Bloomberg reported that the plan was cut back. The Line's population target for the medium term fell below three hundred thousand people. And only about two point four kilometres
+      were expected to be built in that time.
+    show:
+    - sb-354241870
+    - clip:sx-iq-157-159p5
+    - sb-347740956
+    - clip:sx-ap-60-62p5
+    - sb-352767003
+    - clip:sx-iq-160-162p5
+    - sb-10523802
+    sfx: impact
+  - say: 'Later reports said work on The Line was suspended while the project is reviewed, and could wait a long time. Saudi Arabia''s economy minister rejected the scale-back stories. And as far as I can
+      find, nothing has been officially cancelled. So I say it plainly: reported, not confirmed.'
+    show:
+    - clip:sx-ap-80-82p5
+    - sb-354023379
+    - clip:sx-iq-163-165p5
+    - sb-11012386
+    - clip:sx-ap-100-102p5
+    - sb-2086507
+    - clip:sx-iq-179-181p5
+    - sb-348571898
+    - clip:sx-ap-120-122p5
+    sfx: whoosh
+    fx: flash
+  - say: Watching from India? Then you know this feeling. A big announcement is easy. A finished road, a working metro, a bridge you can actually drive on, that is the hard part.
+    show:
+    - sb-566916
+    - clip:sx-ap-139-141p5
+    - sb-348745233
+    - clip:sx-iq-197-199p5
+    - sb-348696260
+    sfx: whoosh
+  - say: So here is what I will do. Five tests, the same five, applied to Dubai. If Dubai fails one, I will say so.
+    show:
+    - clip:sx-ap-151-154p5
+    - sb-347178536
+    - clip:sx-iq-211-214p5
+    sfx: whoosh
+    fx: flash
+- beats:
+  - say: Test one. Is something already open, with real visitors in real queues? Look at the Museum of the Future.
+    show:
+    - sb-351921964
+    - clip:sx-m1-13-15p5
+    - sb-354565636
+    - clip:sx-m2-17-19p5
+    sfx: impact
+  - say: It is a ring of steel covered in Arabic calligraphy, with quotes from Sheikh Mohammed bin Rashid. Inside, it is a walk through possible futures.
+    show:
+    - clip:sx-m3-12-14
+    - sb-11080496
+    - clip:sx-m4-14-16
+    - clip:sx-m1-20-22
+    - clip:sx-m5-16-18
+  - say: It opened, and people came. The Dubai Media Office reported more than three million visitors, from a hundred and seventy-seven countries. Later it estimated the museum was heading for five million.
+    show:
+    - clip:sx-m6-21-23p5
+    - sb-347697883
+    - clip:sx-m7-12-14p5
+    - sb-348811733
+    - clip:sx-m3-16-18p5
+    - sb-351921958
+    sfx: whoosh
+  - say: And Fazza heads the trustees of the Dubai Future Foundation, the body behind it. This is not a render. You can queue for a ticket.
+    show:
+    - clip:sx-bs-83-85
+    - sb-354973975
+    - clip:sx-m4-20-22
+    - sb-10860853
+    - clip:sx-m5-27-29
+    sfx: whoosh
+    fx: flash
+- beats:
+  - say: Test two. Before Dubai builds, does it build a copy? Look at this room.
+    show:
+    - clip:sx-dt-131-133p5
+    - sb-348759726
+    - clip:sx-dt-33-35p5
+    sfx: impact
+  - say: Dubai Municipality is building a digital twin of the emirate. A workshop called Partners in Building the Digital Twin brought engineers and companies to one table, with Fazza watching.
+    show:
+    - clip:sx-g1-152-154p5
+    - sb-10875227
+    - clip:sx-dt-143-145p5
+    - sb-352367188
+    - clip:sx-dt-93-95p5
+  - say: The platform holds three D models of more than one hundred and ninety-five thousand buildings. Government teams can run simulations on it, from new roads to heavy rainfall.
+    show:
+    - sb-354766892
+    - clip:sx-dt-183-185p5
+    - sb-11019653
+    - clip:sx-dt-138-140p5
+    - sb-347725326
+    sfx: whoosh
+  - say: In front of the cameras, agreements were signed with Al Futtaim Group and Huawei for the next phase. So the copy keeps growing, one step after another.
+    show:
+    - clip:sx-at-108-111p5
+    - sb-351961214
+    - clip:sx-at-226-229p5
+    fx: flash
+  - say: A mistake on a screen costs almost nothing. A mistake in the desert costs billions. That is test two. Remember the rule I promised? We are getting closer.
+    show:
+    - sb-353898940
+    - clip:sx-m3-21-24
+    - sb-352806694
+    - clip:sx-m5-22-25
+    sfx: impact
+- beats:
+  - say: Test three. Does the new thing grow next to the old one while the old one keeps working? Start at the airport.
+    show:
+    - sb-121607
+    - clip:sx-ap-179-181
+    - sb-338926
+    - clip:sx-ap-205-207
+    sfx: impact
+  - say: Fazza once walked Dubai International beside Sheikh Mohammed bin Rashid, his father. The terminals were full. Planes were landing. The airport never closed.
+    show:
+    - clip:sx-g2-241-243p5
+    - sb-352280220
+    - clip:sx-ap-270-272p5
+    - clip:sx-ap-230-232p5
+    - sb-355182628
+  - say: And beside it, a second airport is growing. Al Maktoum International. The terminal alone carries a price tag of one hundred twenty-eight billion dirhams, about thirty-five billion dollars.
+    show:
+    - clip:sx-ap-236-238p5
+    - sb-347172044
+    - clip:sx-ap-183-185p5
+    - sb-347739689
+    - clip:sx-ap-357-359p5
+    - sb-352806687
+    sfx: whoosh
+    fx: flash
+  - say: It is planned as the largest airport terminal in the world, with room for over two hundred sixty million travellers every year. In time, the plan is to move Dubai International's flights there.
+    show:
+    - clip:sx-ap-176-178p5
+    - sb-8866069
+    - clip:sx-ap-173-175p5
+    - sb-3131872
+    - clip:sx-ap-110-112p5
+    - sb-353663126
+  - say: The metro shows the same habit on the ground. It has run without drivers since the day it opened, and Guinness once recognised it as the longest driverless metro network.
+    show:
+    - clip:sx-rt-30-33
+    - sb-353056810
+    - clip:sx-rt-53-56
+    - sb-2672937
+    sfx: impact
+  - say: Then the metro grew. Fazza toured the metro extension to the world fair site before it opened. It runs fifteen kilometres, has seven stations, and cost around eleven billion dirhams. It was bolted
+      onto a line that already ran.
+    show:
+    - clip:sx-rt-10-13
+    - sb-348614966
+    - clip:sx-rt-91-94
+    - clip:sx-rt-108-111
+    - sb-351922303
+    - clip:sx-rt-135-138
+    sfx: impact
+    fx: flash
+  - say: The old line never stopped. The new stations opened at its edge. That is test three in one picture.
+    show:
+    - clip:sx-rt-36-38p5
+    - sb-7440781
+    - clip:sx-rt-167-169p5
+    sfx: impact
+  - say: Now the Blue Line. Thirty kilometres. Fourteen stations. Twenty point five billion dirhams. Reports say it is nearly a third built, and Fazza was briefed on the train designs and the station interiors.
+    show:
+    - clip:sx-g2-334-337
+    - sb-7254956
+    - clip:sx-bl-64-67
+    - sb-347090828
+    - clip:sx-bl-100-103
+    - sb-354420914
+    sfx: impact
+  - say: And listen to this. I said the new should grow beside the old. The Blue Line runs beside the lines already carrying people. It does not replace them.
+    show:
+    - clip:sx-bl-68-71p5
+    - sb-354569591
+    - clip:sx-bl-134-137p5
+    fx: flash
+- beats:
+  - say: Test four. Does Dubai test small before it goes big? Look at the air taxi station near the airport.
+    show:
+    - clip:sx-at-82-84p5
+    - sb-354568401
+    - clip:sx-at-128-130p5
+    sfx: impact
+  - say: It is one small station, with real charging bays and a real control desk. Fazza toured it when it was newly completed. Then Dubai finished a second one, at the Marina.
+    show:
+    - clip:sx-at-330-332p5
+    - sb-353442258
+    - clip:sx-at-223-225p5
+    - sb-354991995
+    - clip:sx-iq-269-271p5
+    sfx: whoosh
+  - say: Together they are meant to make the first permanent air taxi route. Starting commercial service still needs approvals, so I will not call it a done deal.
+    show:
+    - clip:sx-at-272-274p5
+    - sb-10993450
+    - clip:sx-at-318-320p5
+    - sb-348483272
+  - say: Why does small matter? Because a small station teaches you where the cables, the permits and the people actually fail. You learn that cheaply, before it counts.
+    show:
+    - clip:sx-at-366-368p5
+    - sb-351990566
+    - clip:sx-at-413-415p5
+    - sb-352228624
+    - clip:sx-at-461-463p5
+    sfx: impact
+    fx: flash
+  - say: Robotaxis started the same way. The Roads and Transport Authority began its commercial service in two districts, Umm Suqeim and Jumeirah. The first phase was one hundred autonomous taxis.
+    show:
+    - clip:sx-iq-349-352
+    - sb-353764054
+    - clip:sx-at-194-197
+    - sb-346749018
+    - clip:sx-at-36-39
+  - say: A hundred cars, not a hundred thousand. Two districts, not the whole city. If it works, it grows. If it fails, it is a small mistake. Wait for it, the rule is coming up.
+    show:
+    - clip:sx-at-205-208p5
+    - sb-11084678
+    - clip:sx-at-313-316p5
+    - sb-352762705
+    sfx: impact
+- beats:
+  - say: Test five. Is someone visibly signing, and then visibly checking? Fazza chairs the Executive Council. At one meeting, he approved a package of projects and strategies, reported at eighteen billion
+      dirhams.
+    show:
+    - clip:sx-rt-42-45
+    - sb-351909937
+    - clip:sx-bs-79-82
+    - clip:sx-rt-198-201
+    - clip:sx-bs-15-18
+    sfx: impact
+    fx: flash
+  - say: It included a new elevated road, fifteen kilometres long, beside Sheikh Zayed Road. Then he goes and looks. The metro stations. The bus stations.
+    show:
+    - sb-11084664
+    - clip:sx-rt-206-209
+    - sb-352825425
+    - clip:sx-bs-8-11
+    sfx: whoosh
+    fx: leak
+  - say: In another visit, he inaugurated the new Al Ghubaiba bus station, a hub linking the metro, buses, marine transport and taxis. The Roads and Transport Authority later said it had completed the upgrade
+      of twenty-two bus stations. A promise, then a finish.
+    show:
+    - clip:sx-bs-38-41p5
+    - sb-358230895
+    - clip:sx-bs-47-50p5
+    - sb-353304385
+    - clip:sx-bs-63-66p5
+    - clip:sx-rt-82-85p5
+    sfx: impact
+    fx: leak
+  - say: And here is why it matters far beyond Dubai. Nearly four million Indians live in the UAE, and more than half of them live in Dubai, according to India's envoy. When a Dubai promise opens on time,
+      Indian engineers, drivers, shop owners and investors feel it first.
+    show:
+    - sb-352518356
+    - clip:sx-rt-87-90p5
+    - sb-352791457
+    - clip:sx-bs-0-3p5
+    - sb-355075646
+    - clip:sx-rt-46-49p5
+    sfx: impact
+  - say: Now, the project that is still waiting. Dubai Creek Tower. When it was announced, it was meant to rise slightly above the Burj Khalifa.
+    show:
+    - sb-11019895
+    - clip:sx-bs-67-72
+    sfx: impact
+    fx: flash
+  - say: Emaar's founder said the main tender would come within three months. Then a report said it slipped by a few months, because of costs and supply chains. Dubai does not finish everything. But look
+      at how it waits. No city for nine million promised. One tower, one tender, one public delay.
+    show:
+    - sb-355339135
+    - clip:sx-rt-193-197
+    - sb-351836685
+    - clip:sx-bs-89-93
+    - sb-349101850
+    - clip:sx-m5-32-36
+    fx: leak
+  - say: Here is the rule I promised. Open the first piece before you announce the next. The museum opened. The metro runs. The old airport keeps working while its replacement grows.
+    show:
+    - clip:sx-m7-18-20p5
+    - sb-347793274
+    - clip:sx-rt-97-99p5
+    - sb-347581141
+    - clip:sx-bs-86-88p5
+    sfx: whoosh
+  - say: The Line, by the reports, went the other way. It announced the whole before the first piece stood.
+    show:
+    - sb-358098950
+    - clip:sx-bs-22-24
+    - sb-347754202
+    sfx: impact
+    fx: flash
+  - say: This is my reading, not a verdict. Saudi Arabia may still surprise us, and Dubai can still stumble. But next time you hear a mega-promise, ask three things. What is open today? What was tested
+      small? And who is still paying?
+    show:
+    - clip:sx-rt-217-220p5
+    - sb-347548818
+    - clip:sx-bs-30-33p5
+    - sb-352482007
+    - clip:sx-m6-11-14p5
+  - say: 'So here is the scorecard. Museum of the Future: open. Digital twin: growing. Airport and metro: built beside what works. Air taxis and robotaxis: small first. Creek Tower: waiting. Four tests
+      passed, one still open.'
+    show:
+    - clip:sx-m6-16-20
+    - sb-351921976
+    - clip:sx-rt-251-255
+    - sb-353057105
+    - clip:sx-g1-363-367
+    sfx: whoosh
+  - say: Watching from India? Take this home for your own country too. In my view, a city that opens one piece after another beats a city that announces ten at once.
+    show:
+    - clip:sx-g1-133-136
+    - sb-354670117
+    - clip:sx-rt-256-259
+    - sb-351922236
+    sfx: whoosh
+    fx: flash
+  - say: Which of the five tests surprised you most? Tell me in the comments, and subscribe for the next giant promise we check.
+    show:
+    - clip:sx-g1-435-438
+    - sb-352548755
+    - clip:sx-rt-100-103
+    sfx: whoosh

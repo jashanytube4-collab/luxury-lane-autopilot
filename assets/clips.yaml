@@ -47897,3 +47897,1011 @@ clips:
     crop: [0.0, 0.09, 1.0, 1.0]
     note: GITEX walk story, 3.5 s, hand-planned window (work/s30/text.py), logos/captions cropped, by Rocky 2026-12-21
     credit: Dubai Media Office (official footage)
+  sx-ap-100-102p5:
+    match: 'officially|cancelled|suspended|confirmed'
+    yt: XMBDAfhkDBg
+    parts:
+    - [100.0, 102.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-ap-110-112p5:
+    match: 'international|travellers|terminal|flights'
+    yt: XMBDAfhkDBg
+    parts:
+    - [110.0, 112.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-ap-120-122p5:
+    match: 'officially|cancelled|suspended|confirmed'
+    yt: XMBDAfhkDBg
+    parts:
+    - [120.0, 122.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-ap-139-141p5:
+    match: 'announcement|finished|actually|watching'
+    yt: XMBDAfhkDBg
+    parts:
+    - [139.0, 141.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-ap-151-154p5:
+    match: 'applied|tests|fails|here'
+    yt: XMBDAfhkDBg
+    parts:
+    - [151.0, 154.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-ap-173-175p5:
+    match: 'international|travellers|terminal|flights'
+    yt: XMBDAfhkDBg
+    parts:
+    - [173.0, 175.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-ap-176-178p5:
+    match: 'international|travellers|terminal|flights'
+    yt: XMBDAfhkDBg
+    parts:
+    - [176.0, 178.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-ap-179-181:
+    match: 'airport|working|start|three'
+    yt: XMBDAfhkDBg
+    parts:
+    - [179.0, 181.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-ap-183-185p5:
+    match: 'international|terminal|growing|dirhams'
+    yt: XMBDAfhkDBg
+    parts:
+    - [183.0, 185.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-ap-20-22p5:
+    match: 'centrepiece|project|called|arabia'
+    yt: XMBDAfhkDBg
+    parts:
+    - [20.0, 22.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-ap-205-207:
+    match: 'airport|working|start|three'
+    yt: XMBDAfhkDBg
+    parts:
+    - [205.0, 207.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-ap-230-232p5:
+    match: 'international|terminals|mohammed|airport'
+    yt: XMBDAfhkDBg
+    parts:
+    - [230.0, 232.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-ap-236-238p5:
+    match: 'international|terminal|growing|dirhams'
+    yt: XMBDAfhkDBg
+    parts:
+    - [236.0, 238.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-ap-270-272p5:
+    match: 'international|terminals|mohammed|airport'
+    yt: XMBDAfhkDBg
+    parts:
+    - [270.0, 272.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-ap-357-359p5:
+    match: 'international|terminal|growing|dirhams'
+    yt: XMBDAfhkDBg
+    parts:
+    - [357.0, 359.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-ap-40-42p5:
+    match: 'kilometres|announced|mirrored|straight'
+    yt: XMBDAfhkDBg
+    parts:
+    - [40.0, 42.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-ap-60-62p5:
+    match: 'population|kilometres|bloomberg|expected'
+    yt: XMBDAfhkDBg
+    parts:
+    - [60.0, 62.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-ap-80-82p5:
+    match: 'officially|cancelled|suspended|confirmed'
+    yt: XMBDAfhkDBg
+    parts:
+    - [80.0, 82.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-at-108-111p5:
+    match: 'agreements|growing|cameras|futtaim'
+    yt: B_551rKIKCw
+    parts:
+    - [108.0, 111.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-at-119-121p5:
+    match: 'foundations|kilometres|mirrored|promised'
+    yt: B_551rKIKCw
+    parts:
+    - [119.0, 121.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-at-128-130p5:
+    match: 'airport|station|before|small'
+    yt: B_551rKIKCw
+    parts:
+    - [128.0, 130.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-at-194-197:
+    match: 'commercial|autonomous|robotaxis|authority'
+    yt: B_551rKIKCw
+    parts:
+    - [194.0, 197.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-at-205-208p5:
+    match: 'districts|thousand|mistake|hundred'
+    yt: B_551rKIKCw
+    parts:
+    - [205.0, 208.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-at-223-225p5:
+    match: 'completed|finished|charging|station'
+    yt: B_551rKIKCw
+    parts:
+    - [223.0, 225.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-at-226-229p5:
+    match: 'agreements|growing|cameras|futtaim'
+    yt: B_551rKIKCw
+    parts:
+    - [226.0, 229.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-at-272-274p5:
+    match: 'commercial|permanent|approvals|together'
+    yt: B_551rKIKCw
+    parts:
+    - [272.0, 274.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-at-313-316p5:
+    match: 'districts|thousand|mistake|hundred'
+    yt: B_551rKIKCw
+    parts:
+    - [313.0, 316.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-at-318-320p5:
+    match: 'commercial|permanent|approvals|together'
+    yt: B_551rKIKCw
+    parts:
+    - [318.0, 320.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-at-330-332p5:
+    match: 'completed|finished|charging|station'
+    yt: B_551rKIKCw
+    parts:
+    - [330.0, 332.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-at-36-39:
+    match: 'commercial|autonomous|robotaxis|authority'
+    yt: B_551rKIKCw
+    parts:
+    - [36.0, 39.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-at-366-368p5:
+    match: 'actually|teaches|permits|station'
+    yt: B_551rKIKCw
+    parts:
+    - [366.0, 368.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-at-413-415p5:
+    match: 'actually|teaches|permits|station'
+    yt: B_551rKIKCw
+    parts:
+    - [413.0, 415.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-at-461-463p5:
+    match: 'actually|teaches|permits|station'
+    yt: B_551rKIKCw
+    parts:
+    - [461.0, 463.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-at-82-84p5:
+    match: 'airport|station|before|small'
+    yt: B_551rKIKCw
+    parts:
+    - [82.0, 84.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-bl-100-103:
+    match: 'kilometres|interiors|fourteen|stations'
+    yt: ChQT_kthjCk
+    parts:
+    - [100.0, 103.0]
+    crop: [0.0, 0.0, 1.0, 0.73]
+    note: Dubai finish story, 3.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-bl-134-137p5:
+    match: 'carrying|replace|already|listen'
+    yt: ChQT_kthjCk
+    parts:
+    - [134.0, 137.5]
+    crop: [0.0, 0.0, 1.0, 0.73]
+    note: Dubai finish story, 3.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-bl-64-67:
+    match: 'kilometres|interiors|fourteen|stations'
+    yt: ChQT_kthjCk
+    parts:
+    - [64.0, 67.0]
+    crop: [0.0, 0.0, 1.0, 0.73]
+    note: Dubai finish story, 3.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-bl-68-71p5:
+    match: 'carrying|replace|already|listen'
+    yt: ChQT_kthjCk
+    parts:
+    - [68.0, 71.5]
+    crop: [0.0, 0.0, 1.0, 0.73]
+    note: Dubai finish story, 3.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Akhbar Al Emarat (Dubai TV news footage)
+  sx-bs-0-3p5:
+    match: 'engineers|according|investors|drivers'
+    yt: _2v8pfETfTs
+    parts:
+    - [0.0, 3.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Roads and Transport Authority (official footage)
+  sx-bs-12-14p5:
+    match: 'foundations|kilometres|mirrored|promised'
+    yt: _2v8pfETfTs
+    parts:
+    - [12.0, 14.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Roads and Transport Authority (official footage)
+  sx-bs-15-18:
+    match: 'strategies|executive|approved|checking'
+    yt: _2v8pfETfTs
+    parts:
+    - [15.0, 18.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Roads and Transport Authority (official footage)
+  sx-bs-22-24:
+    match: 'announced|reports|before|whole'
+    yt: _2v8pfETfTs
+    parts:
+    - [22.0, 24.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Roads and Transport Authority (official footage)
+  sx-bs-26-28p5:
+    match: 'foundations|kilometres|mirrored|promised'
+    yt: _2v8pfETfTs
+    parts:
+    - [26.0, 28.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Roads and Transport Authority (official footage)
+  sx-bs-30-33p5:
+    match: 'surprise|stumble|verdict|reading'
+    yt: _2v8pfETfTs
+    parts:
+    - [30.0, 33.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Roads and Transport Authority (official footage)
+  sx-bs-38-41p5:
+    match: 'inaugurated|completed|transport|authority'
+    yt: _2v8pfETfTs
+    parts:
+    - [38.0, 41.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Roads and Transport Authority (official footage)
+  sx-bs-44-46p5:
+    match: 'foundations|kilometres|mirrored|promised'
+    yt: _2v8pfETfTs
+    parts:
+    - [44.0, 46.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Roads and Transport Authority (official footage)
+  sx-bs-47-50p5:
+    match: 'inaugurated|completed|transport|authority'
+    yt: _2v8pfETfTs
+    parts:
+    - [47.0, 50.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Roads and Transport Authority (official footage)
+  sx-bs-59-62:
+    match: 'executive|projects|emirate|council'
+    yt: _2v8pfETfTs
+    parts:
+    - [59.0, 62.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Roads and Transport Authority (official footage)
+  sx-bs-63-66p5:
+    match: 'inaugurated|completed|transport|authority'
+    yt: _2v8pfETfTs
+    parts:
+    - [63.0, 66.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Roads and Transport Authority (official footage)
+  sx-bs-67-72:
+    match: 'announced|slightly|project|waiting'
+    yt: _2v8pfETfTs
+    parts:
+    - [67.0, 72.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 5.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Roads and Transport Authority (official footage)
+  sx-bs-73-77:
+    match: 'project|waiting|today|tests'
+    yt: _2v8pfETfTs
+    parts:
+    - [73.0, 77.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 4.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Roads and Transport Authority (official footage)
+  sx-bs-79-82:
+    match: 'strategies|executive|approved|checking'
+    yt: _2v8pfETfTs
+    parts:
+    - [79.0, 82.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Roads and Transport Authority (official footage)
+  sx-bs-8-11:
+    match: 'kilometres|included|stations|elevated'
+    yt: _2v8pfETfTs
+    parts:
+    - [8.0, 11.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Roads and Transport Authority (official footage)
+  sx-bs-83-85:
+    match: 'foundation|trustees|future|render'
+    yt: _2v8pfETfTs
+    parts:
+    - [83.0, 85.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Roads and Transport Authority (official footage)
+  sx-bs-86-88p5:
+    match: 'replacement|promised|announce|airport'
+    yt: _2v8pfETfTs
+    parts:
+    - [86.0, 88.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Roads and Transport Authority (official footage)
+  sx-bs-89-93:
+    match: 'everything|promised|founder|million'
+    yt: _2v8pfETfTs
+    parts:
+    - [89.0, 93.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 4.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Roads and Transport Authority (official footage)
+  sx-dt-131-133p5:
+    match: 'before|builds|build|does'
+    yt: SD-m1aauIYo
+    parts:
+    - [131.0, 133.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-dt-138-140p5:
+    match: 'simulations|government|buildings|platform'
+    yt: SD-m1aauIYo
+    parts:
+    - [138.0, 140.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-dt-143-145p5:
+    match: 'municipality|companies|engineers|workshop'
+    yt: SD-m1aauIYo
+    parts:
+    - [143.0, 145.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-dt-183-185p5:
+    match: 'simulations|government|buildings|platform'
+    yt: SD-m1aauIYo
+    parts:
+    - [183.0, 185.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-dt-19-21p5:
+    match: 'foundations|kilometres|mirrored|promised'
+    yt: SD-m1aauIYo
+    parts:
+    - [19.0, 21.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-dt-33-35p5:
+    match: 'before|builds|build|does'
+    yt: SD-m1aauIYo
+    parts:
+    - [33.0, 35.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-dt-36-39:
+    match: 'executive|projects|emirate|council'
+    yt: SD-m1aauIYo
+    parts:
+    - [36.0, 39.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-dt-69-71p5:
+    match: 'foundations|kilometres|mirrored|promised'
+    yt: SD-m1aauIYo
+    parts:
+    - [69.0, 71.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-dt-93-95p5:
+    match: 'municipality|companies|engineers|workshop'
+    yt: SD-m1aauIYo
+    parts:
+    - [93.0, 95.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-g1-133-136:
+    match: 'announces|watching|country|another'
+    yt: GK82EDOBK7c
+    parts:
+    - [133.0, 136.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-g1-152-154p5:
+    match: 'municipality|companies|engineers|workshop'
+    yt: GK82EDOBK7c
+    parts:
+    - [152.0, 154.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-g1-35-37p5:
+    match: 'foundations|kilometres|mirrored|promised'
+    yt: GK82EDOBK7c
+    parts:
+    - [35.0, 37.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-g1-363-367:
+    match: 'robotaxis|scorecard|growing|airport'
+    yt: GK82EDOBK7c
+    parts:
+    - [363.0, 367.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 4.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-g1-42-44p5:
+    match: 'foundations|kilometres|mirrored|promised'
+    yt: GK82EDOBK7c
+    parts:
+    - [42.0, 44.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-g1-435-438:
+    match: 'surprised|subscribe|comments|promise'
+    yt: GK82EDOBK7c
+    parts:
+    - [435.0, 438.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-g1-60p5-62p5:
+    match: x
+    yt: GK82EDOBK7c
+    parts:
+    - [60.5, 62.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-g1-9-11p5:
+    match: 'foundations|kilometres|mirrored|promised'
+    yt: GK82EDOBK7c
+    parts:
+    - [9.0, 11.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-g2-160-164:
+    match: 'project|waiting|today|tests'
+    yt: Jfc_VZ9krX4
+    parts:
+    - [160.0, 164.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: Dubai finish story, 4.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-g2-241-243p5:
+    match: 'international|terminals|mohammed|airport'
+    yt: Jfc_VZ9krX4
+    parts:
+    - [241.0, 243.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-g2-334-337:
+    match: 'kilometres|interiors|fourteen|stations'
+    yt: Jfc_VZ9krX4
+    parts:
+    - [334.0, 337.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: Dubai finish story, 3.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-g2-45-47p5:
+    match: 'foundations|kilometres|mirrored|promised'
+    yt: Jfc_VZ9krX4
+    parts:
+    - [45.0, 47.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-g2-70-72p5:
+    match: 'foundations|kilometres|mirrored|promised'
+    yt: Jfc_VZ9krX4
+    parts:
+    - [70.0, 72.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-g2-75-77p5:
+    match: 'foundations|kilometres|mirrored|promised'
+    yt: Jfc_VZ9krX4
+    parts:
+    - [75.0, 77.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-g2-90-93:
+    match: 'executive|projects|emirate|council'
+    yt: Jfc_VZ9krX4
+    parts:
+    - [90.0, 93.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: Dubai finish story, 3.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-iq-0-2p5:
+    match: 'kilometres|announced|mirrored|straight'
+    yt: IQBfkYXfo7c
+    parts:
+    - [0.0, 2.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-iq-157-159p5:
+    match: 'population|kilometres|bloomberg|expected'
+    yt: IQBfkYXfo7c
+    parts:
+    - [157.0, 159.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-iq-160-162p5:
+    match: 'population|kilometres|bloomberg|expected'
+    yt: IQBfkYXfo7c
+    parts:
+    - [160.0, 162.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-iq-163-165p5:
+    match: 'officially|cancelled|suspended|confirmed'
+    yt: IQBfkYXfo7c
+    parts:
+    - [163.0, 165.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-iq-17-19p5:
+    match: 'kilometres|announced|mirrored|straight'
+    yt: IQBfkYXfo7c
+    parts:
+    - [17.0, 19.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-iq-179-181p5:
+    match: 'officially|cancelled|suspended|confirmed'
+    yt: IQBfkYXfo7c
+    parts:
+    - [179.0, 181.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-iq-197-199p5:
+    match: 'announcement|finished|actually|watching'
+    yt: IQBfkYXfo7c
+    parts:
+    - [197.0, 199.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-iq-211-214p5:
+    match: 'applied|tests|fails|here'
+    yt: IQBfkYXfo7c
+    parts:
+    - [211.0, 214.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: Dubai finish story, 3.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-iq-269-271p5:
+    match: 'completed|finished|charging|station'
+    yt: IQBfkYXfo7c
+    parts:
+    - [269.0, 271.5]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-iq-349-352:
+    match: 'commercial|autonomous|robotaxis|authority'
+    yt: IQBfkYXfo7c
+    parts:
+    - [349.0, 352.0]
+    crop: [0.02, 0.0, 0.98, 0.8]
+    note: Dubai finish story, 3.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: Dubai Media Office (official footage)
+  sx-m1-13-15p5:
+    match: 'something|visitors|already|future'
+    yt: JdqCADog8bs
+    parts:
+    - [13.0, 15.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-m1-20-22:
+    match: 'calligraphy|possible|mohammed|covered'
+    yt: JdqCADog8bs
+    parts:
+    - [20.0, 22.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-m2-17-19p5:
+    match: 'something|visitors|already|future'
+    yt: RFefZexMm1A
+    parts:
+    - [17.0, 19.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-m3-12-14:
+    match: 'calligraphy|possible|mohammed|covered'
+    yt: kaxEOCg_kyc
+    parts:
+    - [12.0, 14.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-m3-16-18p5:
+    match: 'countries|estimated|reported|visitors'
+    yt: kaxEOCg_kyc
+    parts:
+    - [16.0, 18.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-m3-21-24:
+    match: 'promised|billions|remember|mistake'
+    yt: kaxEOCg_kyc
+    parts:
+    - [21.0, 24.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-m4-14-16:
+    match: 'calligraphy|possible|mohammed|covered'
+    yt: IEAR34Dbwg8
+    parts:
+    - [14.0, 16.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-m4-20-22:
+    match: 'foundation|trustees|future|render'
+    yt: IEAR34Dbwg8
+    parts:
+    - [20.0, 22.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-m5-16-18:
+    match: 'calligraphy|possible|mohammed|covered'
+    yt: qWn28vRIJYY
+    parts:
+    - [16.0, 18.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-m5-22-25:
+    match: 'promised|billions|remember|mistake'
+    yt: qWn28vRIJYY
+    parts:
+    - [22.0, 25.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-m5-27-29:
+    match: 'foundation|trustees|future|render'
+    yt: qWn28vRIJYY
+    parts:
+    - [27.0, 29.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-m5-32-36:
+    match: 'everything|promised|founder|million'
+    yt: qWn28vRIJYY
+    parts:
+    - [32.0, 36.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 4.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-m6-11-14p5:
+    match: 'surprise|stumble|verdict|reading'
+    yt: lnslyvtbmpY
+    parts:
+    - [11.0, 14.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-m6-16-20:
+    match: 'robotaxis|scorecard|growing|airport'
+    yt: lnslyvtbmpY
+    parts:
+    - [16.0, 20.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 4.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-m6-21-23p5:
+    match: 'countries|estimated|reported|visitors'
+    yt: lnslyvtbmpY
+    parts:
+    - [21.0, 23.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-m7-12-14p5:
+    match: 'countries|estimated|reported|visitors'
+    yt: -DeJlDePa_0
+    parts:
+    - [12.0, 14.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-m7-18-20p5:
+    match: 'replacement|promised|announce|airport'
+    yt: -DeJlDePa_0
+    parts:
+    - [18.0, 20.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-rt-10-13:
+    match: 'kilometres|extension|stations|fifteen'
+    yt: NSqbB1ewQvA
+    parts:
+    - [10.0, 13.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-rt-100-103:
+    match: 'surprised|subscribe|comments|promise'
+    yt: NSqbB1ewQvA
+    parts:
+    - [100.0, 103.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-rt-135-138:
+    match: 'kilometres|extension|stations|fifteen'
+    yt: NSqbB1ewQvA
+    parts:
+    - [135.0, 138.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-rt-167-169p5:
+    match: 'stations|picture|stopped|opened'
+    yt: NSqbB1ewQvA
+    parts:
+    - [167.0, 169.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-rt-193-197:
+    match: 'everything|promised|founder|million'
+    yt: NSqbB1ewQvA
+    parts:
+    - [193.0, 197.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 4.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-rt-198-201:
+    match: 'strategies|executive|approved|checking'
+    yt: NSqbB1ewQvA
+    parts:
+    - [198.0, 201.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-rt-206-209:
+    match: 'kilometres|included|stations|elevated'
+    yt: NSqbB1ewQvA
+    parts:
+    - [206.0, 209.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-rt-217-220p5:
+    match: 'surprise|stumble|verdict|reading'
+    yt: NSqbB1ewQvA
+    parts:
+    - [217.0, 220.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-rt-251-255:
+    match: 'robotaxis|scorecard|growing|airport'
+    yt: NSqbB1ewQvA
+    parts:
+    - [251.0, 255.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 4.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-rt-256-259:
+    match: 'announces|watching|country|another'
+    yt: NSqbB1ewQvA
+    parts:
+    - [256.0, 259.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-rt-30-33:
+    match: 'recognised|driverless|guinness|drivers'
+    yt: NSqbB1ewQvA
+    parts:
+    - [30.0, 33.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-rt-36-38p5:
+    match: 'stations|picture|stopped|opened'
+    yt: nT_-quaimMA
+    parts:
+    - [36.0, 38.5]
+    crop: [0.07, 0.07, 1.0, 1.0]
+    note: Blue Line metro story, 2.5 s, hand-planned window (work/s27/text.py), logos/captions cropped, by Rocky 2026-12-20
+    credit: Dubai Media Office (official footage)
+  sx-rt-42-45:
+    match: 'strategies|executive|approved|checking'
+    yt: NSqbB1ewQvA
+    parts:
+    - [42.0, 45.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-rt-46-49p5:
+    match: 'engineers|according|investors|drivers'
+    yt: NSqbB1ewQvA
+    parts:
+    - [46.0, 49.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-rt-53-56:
+    match: 'recognised|driverless|guinness|drivers'
+    yt: NSqbB1ewQvA
+    parts:
+    - [53.0, 56.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-rt-82-85p5:
+    match: 'inaugurated|completed|transport|authority'
+    yt: NSqbB1ewQvA
+    parts:
+    - [82.0, 85.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-rt-87-90p5:
+    match: 'engineers|according|investors|drivers'
+    yt: NSqbB1ewQvA
+    parts:
+    - [87.0, 90.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-rt-91-94:
+    match: 'kilometres|extension|stations|fifteen'
+    yt: NSqbB1ewQvA
+    parts:
+    - [91.0, 94.0]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 3.0 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)
+  sx-rt-97-99p5:
+    match: 'replacement|promised|announce|airport'
+    yt: NSqbB1ewQvA
+    parts:
+    - [97.0, 99.5]
+    crop: [0.0, 0.0, 1.0, 1.0]
+    note: Dubai finish story, 2.5 s, hand-planned window (work/s31/text.py), logos/captions cropped, by Rocky 2026-12-21
+    credit: official footage (re-uploaded by Rasgulla Reddy on YouTube)

@@ -16404,7 +16404,7 @@
  "mohamed bin zayed and hamdan bin mohammed attend formula 1 abu dhabi grand prix 2013": {},
  "mohamed bin zayed hamdan bin mohammed attend adsw 2020": {
   "fails": 1,
-  "last_short": "2026-11-27",
+  "last_short": "2026-12-25",
   "long": "2026-10-23",
   "montage_exhausted": true,
   "montage_used": 6,
@@ -16426,8 +16426,21 @@
    ]
   ],
   "remix_reset": "2026-11-24",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    34.5,
+    36.71000000000001
+   ],
+   [
+    77.94,
+    80.91
+   ],
+   [
+    239.18,
+    241.67
+   ]
+  ],
   "video_len": 300
  },
  "mohamed bin zayed hamdan bin mohammed take part in walk unified event": {
@@ -18523,10 +18536,12 @@
  },
  "official film uNZw6R65O90 sheikh hamdan calls his camels by name and they come to him.": {
   "montage_exhausted": true,
+  "no_hamdan": true,
   "recycled": "2026-12-20",
   "remix_exhausted": true,
   "remix_ranges": [],
   "remix_reset": "2026-12-01",
+  "video_exhausted": true,
   "video_len": 84
  },
  "official film umQNJES3cXM official footage of sheikh hamdan": {

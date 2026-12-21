@@ -1212,15 +1212,80 @@ approved:
 - '7753188'
 - '808350'
 - '8758599'
+- '10826890'
+- '11020164'
+- '1714273'
+- '346959099'
+- '347047131'
+- '347284518'
+- '347284614'
+- '347321449'
+- '347416302'
+- '347449458'
+- '347700659'
+- '347738564'
+- '347744211'
+- '348504895'
+- '348647680'
+- '348807568'
+- '348884681'
+- '348926877'
+- '349101659'
+- '349105455'
+- '351803582'
+- '351854034'
+- '351865356'
+- '352114010'
+- '352374400'
+- '352627981'
+- '352628017'
+- '352825425'
+- '352938999'
+- '353060983'
+- '353302713'
+- '353304340'
+- '353306797'
+- '353660547'
+- '353668710'
+- '353710955'
+- '353852829'
+- '354570955'
+- '354571080'
+- '354670134'
+- '354724988'
+- '354765735'
+- '354774545'
+- '354777836'
+- '354778570'
+- '354789810'
+- '354823760'
+- '354836194'
+- '354907713'
+- '355470386'
+- '358097879'
+- '358119124'
+- '358129608'
+- '358807331'
+- '359204789'
+- '359313397'
+- '359315602'
+- '4155101'
+- '4155105'
+- '7440781'
+- '347348831'
+- '349123394'
+- '351922407'
+- '352647796'
+- '353878919'
+- '355287226'
+- '358097867'
 rejected:
   '1084715': 'falcon r06 vetting 2026-11-02: green hills + power pylon, bird tiny'
   '10847519': blonde non-Gulf woman
   '10904700': 's21: robot KIKI with Cyrillic text'
   '10928972': 'reef vetting 2026-11-02: diver in blue suit + torch'
-  '10962818': 's19 looked: cheerful protest with YES/GO/WE CAN DO IT signs, wrong
-    mood + readable text'
-  '10963906': 's19 looked: cheerful protest with YES/GO/WE CAN DO IT signs, wrong
-    mood + readable text'
+  '10962818': 's19 looked: cheerful protest with YES/GO/WE CAN DO IT signs, wrong mood + readable text'
+  '10963906': 's19 looked: cheerful protest with YES/GO/WE CAN DO IT signs, wrong mood + readable text'
   '10988409': blonde non-Gulf woman
   '11019267': 'earn video vetting 2026-10-25: non-Gulf people / off-topic / too dark'
   '1108662': ferry hull with readable brand lettering
@@ -1232,13 +1297,10 @@ rejected:
   '11125517': 's19 looked: green-screen studio background'
   '11125568': green screen
   '11161867': mixed western conference, not Gulf look
-  '1256529': 'falcon r06 vetting 2026-11-02: bird not visible, green scrub not Gulf
-    look'
-  '1616214': blurred non-Gulf people behind / beach hawk with red sleeve / visitor
-    hand on pony
+  '1256529': 'falcon r06 vetting 2026-11-02: bird not visible, green scrub not Gulf look'
+  '1616214': blurred non-Gulf people behind / beach hawk with red sleeve / visitor hand on pony
   '1893798': western man, blurry
-  '3181521': buzzard with Western people / gory raw meat on green hedge / mountains+power
-    line - not Gulf
+  '3181521': buzzard with Western people / gory raw meat on green hedge / mountains+power line - not Gulf
   '346563351': green screen
   '346768262': 'earn video vetting 2026-10-25: non-Gulf people / off-topic / too dark'
   '346814146': 's21: Western people with the robot'
@@ -1268,8 +1330,7 @@ rejected:
   '352345495': 's19 looked: European-looking man on sofa, not a Gulf look'
   '352359766': Alhambra, Spain
   '352437187': non-Gulf tourist photographing the car
-  '352481482': buzzard with Western people / gory raw meat on green hedge / mountains+power
-    line - not Gulf
+  '352481482': buzzard with Western people / gory raw meat on green hedge / mountains+power line - not Gulf
   '352500041': cartoon graphic
   '352512545': 'reef vetting 2026-11-02: boat wake with lens vignette'
   '352518395': 's19 looked: CGI/cartoon drone, not real footage'
@@ -1280,20 +1341,17 @@ rejected:
   '352833994': Harris hawk on a beach, red sleeve - not a falcon, not Gulf
   '352972358': 's19 looked: rider with Grab-branded box (SE Asia brand)'
   '352979942': 'reef r02 vetting: cartoon/animated reef'
-  '353002977': blurred non-Gulf people behind / beach hawk with red sleeve / visitor
-    hand on pony
+  '353002977': blurred non-Gulf people behind / beach hawk with red sleeve / visitor hand on pony
   '353006443': 'reef r02 vetting: cartoon/animated reef'
   '353197197': green screen phone
   '353214152': green screen phone
-  '353508632': buzzard with Western people / gory raw meat on green hedge / mountains+power
-    line - not Gulf
+  '353508632': buzzard with Western people / gory raw meat on green hedge / mountains+power line - not Gulf
   '353777367': East Asian woman, not Gulf look
   '353807585': 'earn video vetting 2026-10-25: non-Gulf people / off-topic / too dark'
   '353930864': 'reef r02 vetting: person silhouette/diver + glitch frame'
   '354010520': mixed western volunteers
   '354315362': green screen
-  '354318187': blurred non-Gulf people behind / beach hawk with red sleeve / visitor
-    hand on pony
+  '354318187': blurred non-Gulf people behind / beach hawk with red sleeve / visitor hand on pony
   '354326450': European handler, green forest/power line - wrong look
   '354326549': European handler, green forest/power line - wrong look
   '354386320': duplicate of 354386316
@@ -1311,3 +1369,7 @@ rejected:
   '4670234': 'earn video vetting 2026-10-25: non-Gulf people / off-topic / too dark'
   '6177863': not Gulf look
   '7721898': green
+  '359135188': 's31: lush green field trench, not desert/Line'
+  '348610449': 's31: recognisable Boston skyline upside down / HUD text overlays'
+  '352017838': 's31: recognisable Boston skyline upside down / HUD text overlays'
+  '354675039': kaleidoscope abstract, not a believable city wall

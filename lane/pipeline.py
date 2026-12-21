@@ -35,6 +35,7 @@ from .state import State
 from .story import QualityGateError, StoryMaker, auto_story, bank as story_bank, next_story, produce_story
 from .trends import mark_used
 from .studio import Studio
+from .title_variety import diversify, is_pattern_repeat
 from .youtube import AuthError, QuotaError, YouTube, key_tag
 
 log = logging.getLogger("lane.pipeline")
@@ -788,6 +789,11 @@ class Runner:
                 continue
             p = item["plan"]
             p["title"] = no_years(p["title"])     # owner rule: no years/dates in Luxury Lane titles (any kind)
+            if not moment and key != TOON:
+                # 2026-12-21 YPP 'generic or repetitive': no stock 'With Pure Joy' tail, no one emoji/opening on everything
+                p["title"] = diversify(p["title"], self._recent_titles())
+                if is_pattern_repeat(p["title"], self._recent_titles()):
+                    p["title"] = self._fresh_title(p) or p["title"]
             if moment and any(_similar(p["title"], t) for t in self._recent_titles()[-120:]):
                 # a recycled moment re-cut skipped this guard and went out twice under one title (Dec 16 'Marine
                 # Transport Master Plan 2030', 13:51 + 16:15): give it a fresh fan line, never drop the render

@@ -84,6 +84,8 @@ Write a {target:.0f}-second Short for Fazza's fans. The script must be {lo}-{hi}
   no hashtags, TRUE to the clip. Good: "Prince Hamdan Stopped Everything For These Students 🤍",
   "Fazza Inside Dubai's New Air Taxi Station 🚁", "Prince Hamdan Meets The Boring Company Boss 🔥".
   Bad (too vague): "Fazza Builds Trust", "Prince Hamdan Brings Warmth".
+  Never end with "With Pure <feeling>" and do not put a label before the title; vary the opening verb and the closing
+  emoji (or use none) so no two titles share the same shape.
 - score: 0-10 how much fans will love this (him clearly visible, emotion, action, warmth = high;
   him sitting in a meeting = low).
 - mood: epic (grand), modern (sleek), arabian (heritage, desert, horses, poetry), elegant (warm, family, people).

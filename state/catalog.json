@@ -8852,7 +8852,7 @@
  },
  "hamdan bin mohammed receives mourners on death of mansour bin ahmed": {
   "exp": "E8-question",
-  "last_short": "2026-11-25",
+  "last_short": "2026-12-25",
   "long": "2026-10-31",
   "montage_exhausted": true,
   "montage_used": 34,
@@ -8918,8 +8918,21 @@
    ]
   ],
   "remix_reset": "2026-11-20",
-  "shorts_made": 0,
-  "shot_ranges": [],
+  "shorts_made": 1,
+  "shot_ranges": [
+   [
+    191.42,
+    194.46999999999997
+   ],
+   [
+    301.46000000000004,
+    303.03
+   ],
+   [
+    468.94000000000005,
+    471.27
+   ]
+  ],
   "video_len": 480
  },
  "hamdan bin mohammed receives ramadan well wishers": {

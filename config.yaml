@@ -16,7 +16,7 @@ source:
 
 schedule:
   timezone: Asia/Dubai
-  shorts_per_day: 28
+  shorts_per_day: 10                   # 2026-12-21 INCIDENT: Luxury YPP suspended (inauthentic/repetitive content). Volume cut 28->10, all voiced (restore only after reinstatement)
   first_post_between: ["06:00", "06:45"]   # first Short of the day lands randomly in this window (local time)
   gap_minutes: [38, 55]                    # random gap between Shorts (30 a day fill the whole 24 hours)
   one_per_hour: false                      # with 30 a day some hours get two; never closer than 38 minutes
@@ -66,7 +66,7 @@ short:
   long_min_seconds: 25
   long_max_seconds: 33
   long_min_narration: 20
-  moment_share: 0.30                 # share of Shorts that are 12-17 s music-only "moments" of him (what the
+  moment_share: 0.0                  # share of Shorts that are 12-17 s music-only "moments" of him (what the
                                      # most-viewed Fazza Shorts are); the rest are narrated stories
 
 story:                               # long-form story episodes (assets/stories), told like the top royal channels

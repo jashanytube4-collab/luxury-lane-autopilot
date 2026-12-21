@@ -16,7 +16,6 @@ import time
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from playwright.sync_api import TimeoutError as PWTimeout, sync_playwright
 
 ROOT = Path(__file__).resolve().parent.parent
 DONE = ROOT / "work" / "channel_posts_done.json"
@@ -50,7 +49,9 @@ def schedule_text(page, when: datetime, caption: str, dry: bool, posts_url: str)
     editor = box.locator("#contenteditable-root:visible").first
     try:
         editor.wait_for(timeout=15000)
-    except PWTimeout:                              # the box starts collapsed: click "What's on your mind?"
+    except Exception as _e:
+        if type(_e).__name__ != "TimeoutError":
+            raise                              # the box starts collapsed: click "What's on your mind?"
         bb = box.bounding_box()
         page.mouse.click(bb["x"] + 120, bb["y"] + 78)
         editor.wait_for(timeout=15000)
@@ -99,6 +100,7 @@ def main() -> None:
     studio_lock.acquire("channel_posts", wait=1500)
     import atexit
     atexit.register(studio_lock.release)
+    from playwright.sync_api import sync_playwright   # lazy: CI runner has no playwright
     with sync_playwright() as p:
         ctx, page = st._open(p)
         page.set_default_timeout(30000)

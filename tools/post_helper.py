@@ -19,7 +19,14 @@ import time
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from playwright.sync_api import TimeoutError as PWTimeout, sync_playwright
+try:
+    from playwright.sync_api import TimeoutError as PWTimeout, sync_playwright
+except ModuleNotFoundError:        # CI runner (autopilot self-test) has no playwright; only the local Studio tools need it
+    class PWTimeout(Exception):
+        pass
+
+    def sync_playwright(*a, **k):
+        raise RuntimeError("playwright is not installed")
 
 ROOT = Path(__file__).resolve().parent.parent
 PACK = Path(r"D:\Jashan\Desktop") / "Fazza Posts (YouTube)"   # the owner's Desktop (on drive D)

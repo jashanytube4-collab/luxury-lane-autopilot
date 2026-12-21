@@ -60,8 +60,15 @@
   },
   {
    "at": "2026-12-26T10:09:06+04:00",
-   "status": "open",
-   "type": "short"
+   "event": "montage",
+   "kind": "toon",
+   "seconds": 23.3,
+   "status": "scheduled",
+   "title": "Why One Carriage On Dubai's Next Metro Will Be Pink",
+   "toon_id": "fazza_blue_pink_cabin",
+   "type": "short",
+   "video_id": "hHFUk64PmEk",
+   "voiced": true
   },
   {
    "at": "2026-12-26T11:03:37+04:00",

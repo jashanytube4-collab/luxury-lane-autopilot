@@ -48,8 +48,15 @@
   },
   {
    "at": "2026-12-26T09:17:28+04:00",
-   "status": "open",
-   "type": "short"
+   "event": "montage",
+   "kind": "toon",
+   "seconds": 21.2,
+   "status": "scheduled",
+   "title": "An Indian Business School Is Coming To Dubai",
+   "toon_id": "dtest_india_dubai_campus",
+   "type": "short",
+   "video_id": "zGxCdJTv7nU",
+   "voiced": true
   },
   {
    "at": "2026-12-26T10:09:06+04:00",

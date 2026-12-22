@@ -26,6 +26,17 @@ def load(ch: str, slug: str) -> tuple[Path, dict]:
     return d, json.loads((d / "meta.json").read_text(encoding="utf-8"))
 
 
+REGISTRY = Path("factory/registry.json")
+
+
+def frozen(ch: str) -> str:
+    """Rule 92: factory channels hosted on the old Google account (registry account 1) get nothing new. Returns why, or ''."""
+    for r in json.loads(REGISTRY.read_text(encoding="utf-8")):
+        if r.get("key") == ch and r.get("account") == 1:
+            return f"{ch} is frozen (rule 92: hosted on Google account 1, make it on a channel of another account)"
+    return ""
+
+
 def problems(m: dict) -> list[str]:
     out = []
     if not m.get("ready"):
@@ -111,7 +122,7 @@ def upload(d: Path, m: dict) -> str:
         page.set_default_timeout(30000)
         try:
             st._go(page, f"https://studio.youtube.com/channel/{m['channel_id']}/videos/upload?d=ud", 12000)
-            body = page.locator("body").inner_text()
+            page.wait_for_timeout(3000)
             page.locator("input[type=file]").first.set_input_files(m["video"])
             page.locator("#title-textarea #textbox").wait_for(timeout=180000)
             page.wait_for_timeout(3000)
@@ -182,6 +193,8 @@ def main() -> None:
     a = [x for x in sys.argv[1:] if not x.startswith("--")]
     if len(a) != 2:
         raise SystemExit(__doc__)
+    if "--fix-tags" not in sys.argv and frozen(a[0]):   # before the meta is even read
+        raise SystemExit(frozen(a[0]))
     d, m = load(*a)
     if "--fix-tags" in sys.argv:
         return fix_tags(d, m)

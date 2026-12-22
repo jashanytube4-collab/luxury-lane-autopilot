@@ -1,3 +1,4 @@
+import json
 from datetime import date
 
 from tools import brain_readiness as br
@@ -32,6 +33,12 @@ def test_calendar_fills_and_marks_holes(tmp_path, monkeypatch):
     assert len(longs) == 4 and sum(1 for i in longs if i["topic"]) == 2
     assert [i["status"] for i in longs].count("NO TOPIC") == 2
     assert any(i["kind"] == "post" and i["channel"] == "deepspace" for i in cal["items"])
+    # a saved hole is refilled once a new proven topic exists (it used to stay NO TOPIC forever)
+    br.CAL.write_text(json.dumps(cal), encoding="utf-8")
+    monkeypatch.setattr(br, "topic_queue", lambda ch: [{"id": f"{ch}-t{i}", "status": "ready", "format": "news", "proof": True} for i in range(4)])
+    again = br.build_calendar(date(2026, 12, 20))
+    topics = [i["topic"] for i in again["items"] if i["kind"] == "long" and i["channel"] == "barrelbrief"]
+    assert all(topics) and len(set(topics)) == 4
 
 
 def test_store_check_ignores_own_video_titles():

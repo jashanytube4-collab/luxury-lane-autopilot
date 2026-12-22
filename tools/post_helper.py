@@ -212,6 +212,7 @@ def main() -> None:
     print(f"{len(todo)} posts to schedule")
     with sync_playwright() as p:
         ctx = p.chromium.launch_persistent_context(str(PROFILE), executable_path=str(CHROME), headless=True,      # works in the background: no window on the owner's screen
+                                                   args=["--disable-gpu"],   # GPU on: pages hang and crash (seen 12-22)
                                                    user_agent=("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                                                                "(KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36"),
                                                    viewport={"width": 1400, "height": 900})

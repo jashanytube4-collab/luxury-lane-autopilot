@@ -36,6 +36,7 @@ def _open(p):
     for attempt in range(12):                       # another job (e.g. the comment replier) may hold the profile: wait for it
         try:
             ctx = p.chromium.launch_persistent_context(str(PROFILE), executable_path=str(CHROME), headless=True,
+                                                       args=["--disable-gpu"],   # GPU on: pages hang and crash (seen 12-22)
                                                        user_agent=UA, viewport={"width": 1500, "height": 1100})
             break
         except Exception:

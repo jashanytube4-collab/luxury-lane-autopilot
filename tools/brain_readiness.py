@@ -212,7 +212,8 @@ def build_calendar(today: date) -> dict:
     """Next 7 days per focus channel: longs get a topic from the proven queue; Shorts/Posts hang on the longs/cadence.
     Existing entries keep their status (a Rocky/Fable edit survives); only gaps are filled."""
     old = jload(CAL, {}).get("items", [])
-    keep = {(i["date"], i["channel"], i["kind"], i.get("slot", 0)): i for i in old if i.get("date", "") >= today.isoformat()}
+    keep = {(i["date"], i["channel"], i["kind"], i.get("slot", 0)): i for i in old
+            if i.get("date", "") >= today.isoformat() and (i["kind"] != "long" or i.get("topic"))}  # a hole is never kept
     items = []
     for ch in FOCUS:
         queue = [q for q in topic_queue(ch) if q["proof"] and topic_state(q["status"]) != "published"]

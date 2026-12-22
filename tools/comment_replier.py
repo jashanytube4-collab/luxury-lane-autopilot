@@ -22,6 +22,7 @@ import random
 import re
 import subprocess
 import sys
+import threading
 import time
 from datetime import date
 from pathlib import Path
@@ -333,6 +334,7 @@ def run(post: bool, max_n: int, scrolls: int) -> None:
     with sync_playwright() as p:
         ctx, page = _open(p)
         w = Writer()
+        t0 = time.time()
         try:
             comments = fetch(page, scrolls)
             fresh = [c for c in comments if c["id"] not in st["replied"] and c["id"] not in st["skipped"]]
@@ -341,7 +343,7 @@ def run(post: bool, max_n: int, scrolls: int) -> None:
             print(f"{len(comments)} comments read, {len(fresh)} new")
             done = 0
             for c in fresh:
-                if done >= todo_cap:
+                if done >= todo_cap or time.time() - t0 > CYCLE_SOFT_S:
                     break
                 why = precheck(c)
                 reply = ""
@@ -397,7 +399,37 @@ def free_gb() -> float:
         return 9.0
 
 
+def _ram_guard() -> None:
+    """Owner 2026-12-21: renders come first. The local AI takes 1.5-3 GB; do not start it unless >= 2.5 GB RAM is free or a pause flag is absent."""
+    import ctypes
+    class MS(ctypes.Structure):
+        _fields_ = [("l", ctypes.c_ulong), ("load", ctypes.c_ulong), ("tp", ctypes.c_ulonglong), ("ap", ctypes.c_ulonglong),
+                    ("tpf", ctypes.c_ulonglong), ("apf", ctypes.c_ulonglong), ("tv", ctypes.c_ulonglong), ("av", ctypes.c_ulonglong), ("ex", ctypes.c_ulonglong)]
+    m = MS(); m.l = ctypes.sizeof(MS); ctypes.windll.kernel32.GlobalMemoryStatusEx(ctypes.byref(m))
+    free_mb = int(m.ap / 2**20)
+    flag = Path(__file__).resolve().parent.parent / "rocky" / "PAUSE_REPLIER.flag"
+    if flag.exists() or free_mb < 2500:
+        print(f"comment replier waits: free RAM {free_mb} MB (<2500) or pause flag - renders first")
+        raise SystemExit(0)
+
+
+CYCLE_SOFT_S = 15 * 60    # stop posting and close the browser by itself
+CYCLE_HARD_S = 19 * 60    # still open: the browser hangs and blocks every other Studio job (seen 12-22): exit
+
+
+def guarded(fn, limit_s: float, on_expire=lambda: os._exit(3)):
+    """Run fn; if it is still running after limit_s call on_expire (default: end the process, which closes its browser)."""
+    t = threading.Timer(limit_s, on_expire)
+    t.daemon = True
+    t.start()
+    try:
+        return fn()
+    finally:
+        t.cancel()
+
+
 def main() -> None:
+    _ram_guard()
     sys.stdout.reconfigure(encoding="utf-8")
     a = sys.argv[1:]
     if "-h" in a or "--help" in a:
@@ -415,7 +447,7 @@ def main() -> None:
                 if PAUSE_FLAG.exists():     # a heavy GPU/RAM job (e.g. the local presenter run) asked for quiet
                     print("paused by", PAUSE_FLAG.name)
                 elif free_gb() >= 3.5:          # owner 2026-12-21: replier (local AI ~1.1 GB) only when RAM is plentiful, renders first
-                    run(post, mx, sc)
+                    guarded(lambda: run(post, mx, sc), CYCLE_HARD_S)
                 else:
                     print("low memory, waiting")
             except BaseException as e:      # never die: a broken run must not stop the next one
@@ -423,7 +455,7 @@ def main() -> None:
                     raise
                 print("run failed:", str(e)[:200])
             time.sleep(gap * 60)
-    run(post, mx, sc)
+    guarded(lambda: run(post, mx, sc), CYCLE_HARD_S)
 
 
 if __name__ == "__main__":

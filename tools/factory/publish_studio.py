@@ -48,6 +48,9 @@ def publish(vid: str) -> bool:
 
 def main() -> None:
     ch, slug = sys.argv[1:3]
+    from tools.factory.upload_studio import frozen
+    if frozen(ch):
+        raise SystemExit(frozen(ch))
     f = Path("factory/upload") / ch / slug / "meta.json"
     m = json.loads(f.read_text(encoding="utf-8"))
     up = m.get("uploaded") or {}

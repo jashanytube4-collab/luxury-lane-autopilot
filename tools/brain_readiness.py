@@ -143,7 +143,14 @@ def shorts_needed(config_text: str) -> int:
     return int(int(m.group(1)) * 0.9) if m else 9
 
 
+def luxury_paused() -> bool:
+    """Owner rule 93: no Luxury builds while the flag file exists, so empty Luxury days are not a failure."""
+    return (ROOT / "rocky" / "luxury_paused").exists()
+
+
 def part_luxury() -> list[dict]:
+    if luxury_paused():
+        return [check("Luxury paused by owner (rule 93)", True, "no new builds; scheduled uploads still go out")]
     run(["git", "fetch", "-q"], 60)
     need = shorts_needed(git_show("config.yaml"))
     out = []
@@ -159,6 +166,8 @@ def part_luxury() -> list[dict]:
 
 
 def part_stock() -> list[dict]:
+    if luxury_paused():
+        return [check("Luxury paused by owner (rule 93)", True, "no story stock needed")]
     import yaml
     cur = {}
     try:

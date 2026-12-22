@@ -27,7 +27,9 @@ DAYS = 6
 RANK = {"toon": 0, "narrated": 1, "montage": 2, "remix": 3, "moment": 4}
 LUXURY_ID = "UCkpQ81nmE2JAjW3qcpn-zkQ"       # full ID in the URL: never acts on whichever channel is 'active'
 LIST_URL = (f"https://studio.youtube.com/channel/{LUXURY_ID}/videos/short?filter=%5B%7B%22name%22%3A%22VISIBILITY%22%2C"
-            "%22value%22%3A%5B%22HAS_SCHEDULE%22%5D%7D%5D")
+            "%22value%22%3A%5B%22HAS_SCHEDULE%22%5D%7D%5D"
+            # soonest first: the Shorts about to publish are handled before the later ones
+            "&sort=%7B%22columnType%22%3A%22date%22%2C%22sortOrder%22%3A%22ASCENDING%22%7D")
 
 
 def _at(slot: dict) -> datetime:
@@ -139,12 +141,15 @@ def _next_page(page) -> bool:
 
 def _open_list(page, wait: int = 9000) -> None:
     """Load the Scheduled list; Studio often times out while the laptop renders, so try a few times."""
-    from tools import studio_lock, studio_tool as st
+    from tools import studio_lock
     for attempt in range(4):
         studio_lock.touch()
         try:
-            st._go(page, LIST_URL, wait)
-            page.locator("ytcp-video-row").first.wait_for(timeout=45000)
+            page.goto(LIST_URL, wait_until="domcontentloaded", timeout=180000)
+            if "accounts.google.com" in page.url:
+                raise SystemExit("Studio is signed out: the owner must sign in once")
+            page.locator("ytcp-video-row").first.wait_for(timeout=120000)
+            page.wait_for_timeout(wait)
             return
         except Exception:  # noqa: BLE001
             if attempt == 3:
@@ -215,6 +220,7 @@ def studio(mode: str, limit: int) -> None:
     want = [s["video_id"] for _, s in sorted(targets(), key=lambda t: _at(t[1]))][:limit]
     with sync_playwright() as p:
         ctx, page = st._open(p)
+        page.set_default_timeout(75000)                      # renders share the CPU: 20 s clicks time out
         try:
             if mode == "probe":
                 _open_list(page, 10000)
@@ -224,20 +230,24 @@ def studio(mode: str, limit: int) -> None:
                 for vid, text in rows[:5]:
                     print(vid, text[:160])
                 return
-            todo = _record(page, want)                       # picks up work an interrupted run already did
-            print(f"{len(want) - len(todo)} of {len(want)} already off the list, {len(todo)} to do", flush=True)
-            for batch in range(1, 16):
+            todo = list(want)               # ones an interrupted run already did drop out at the first _record
+            print(f"{len(todo)} to do, soonest first", flush=True)
+            for batch in range(1, 21):
                 if not todo:
                     break
-                _open_list(page)
-                while True:
-                    here = [v for v, t in _rows(page) if v in todo and "Scheduled" in t]
-                    if here or not _next_page(page):
-                        break
-                if not here:
-                    break
-                _bulk_private(page, here)
-                left = _record(page, todo)
+                try:
+                    _open_list(page)
+                    while True:
+                        here = [v for v, t in _rows(page) if v in todo and "Scheduled" in t]
+                        if here or not _next_page(page):
+                            break
+                    if here:
+                        _bulk_private(page, here)
+                    left = _record(page, todo)
+                except Exception as e:  # noqa: BLE001         a slow page: the next round re-reads the list anyway
+                    print(f"batch {batch}: retrying after {type(e).__name__}", flush=True)
+                    page.wait_for_timeout(20000)
+                    continue
                 print(f"batch {batch}: asked for {len(here)}, verified {len(todo) - len(left)}, {len(left)} left", flush=True)
                 todo = left
             page.screenshot(path=str(OUT / "after.png"))

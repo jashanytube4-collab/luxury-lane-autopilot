@@ -324,10 +324,16 @@ def ads_watch() -> None:
 
 
 def hear_warmup() -> None:
-    """Load Whisper in the background at start, so the first voice note is not slow."""
+    """Load Whisper in the background at start, so the first voice note is not slow.
+    Skipped when memory is short: the model holds about 1 GB that renders need more (it then loads on the first note)."""
     try:
         import tempfile
         import wave
+
+        from tools.render_scheduler import free_mb
+        if free_mb() < 3000:
+            log.info("whisper warm-up skipped: little free memory")
+            return
         f = Path(tempfile.gettempdir()) / "rocky_silence.wav"
         with wave.open(str(f), "wb") as w:
             w.setnchannels(1)

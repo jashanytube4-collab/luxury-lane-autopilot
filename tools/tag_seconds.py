@@ -70,6 +70,9 @@ def main() -> None:
     from tools.prerender_gate import story_tokens, duration, CLIPS
     from tools.storyboard import find
     args = sys.argv[1:]
+    if (not args or args[0] in ("--pool", "--limit")) and (ROOT / "rocky" / "luxury_paused").exists():
+        print("Luxury is paused (rule 93): no pool tagging, the memory goes to the other channels", flush=True)
+        return
     limit = int(args[args.index("--limit") + 1]) if "--limit" in args else 10**9
     if "--limit" in args:
         del args[args.index("--limit"): args.index("--limit") + 2]

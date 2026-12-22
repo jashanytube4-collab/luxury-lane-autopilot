@@ -52,3 +52,12 @@ def test_shorts_needed_follows_the_quota_on_origin():
     cfg = "schedule:\n  shorts_per_day: 10   # cut\nmembers:\n  shorts_per_day: 1\n"
     assert shorts_needed(cfg) == 9
     assert shorts_needed("") == 9
+
+
+def test_paused_luxury_is_not_a_failure(monkeypatch):
+    from tools import brain_readiness as b
+
+    monkeypatch.setattr(b, "luxury_paused", lambda: True)
+    for part in (b.part_luxury, b.part_stock):
+        checks = part()
+        assert len(checks) == 1 and checks[0]["ok"] and "rule 93" in checks[0]["name"]

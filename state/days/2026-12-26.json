@@ -94,8 +94,15 @@
   },
   {
    "at": "2026-12-26T13:31:29+04:00",
-   "status": "skipped",
-   "type": "short"
+   "event": "montage",
+   "kind": "toon",
+   "seconds": 21.7,
+   "status": "scheduled",
+   "title": "The Hospital Dubai Is Building For Indians",
+   "toon_id": "dtest_india_friendship_hospital",
+   "type": "short",
+   "video_id": "TZaVUJypMho",
+   "voiced": true
   },
   {
    "at": "2026-12-26T18:14:21+04:00",

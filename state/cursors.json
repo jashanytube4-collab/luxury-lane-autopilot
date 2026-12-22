@@ -4,7 +4,7 @@
   "term:championship": "2026-11-03"
  },
  "ig_status": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "ok": true
  },
  "lines_used": {
@@ -1658,7 +1658,8 @@
   "llf8d8811450",
   "llec9ccd7f61",
   "lla19db3161b",
-  "ll8de71897e5"
+  "ll8de71897e5",
+  "ll5ec5ad7006"
  ],
  "quotes": [
   {
@@ -1859,7 +1860,6 @@
   }
  ],
  "recent_hooks": [
-  "FAZZA'S GIFT | Fazza Honors Global Leaders With Pure Warmth 🤍",
   "THE PRESENCE OF A LEADER | Prince Hamdan officially opens GITEX 🇦🇪",
   "HE CARRIES THE LEGACY | Prince Hamdan Walks Through 50 Years Of History 🇦🇪",
   "WATCH HOW HE CARRIES HIMSELF | Prince Hamdan attends the launche of UAE Innovation Month in Dubai 👑",
@@ -1918,10 +1918,10 @@
   "AN INDIAN CAMPUS IN DUBAI | An Indian Business School Is Coming To Dubai",
   "THE PINK CARRIAGE | Why One Carriage On Dubai's Next Metro Will Be Pink",
   "INVITATION ONLY | Dubai Made A Club You Cannot Buy Your Way Into",
-  "PURE CLASS | Prince Hamdan receives mourners on death of Mansour bin Ahmed 🤍"
+  "PURE CLASS | Prince Hamdan receives mourners on death of Mansour bin Ahmed 🤍",
+  "A HOSPITAL FOR INDIANS | The Hospital Dubai Is Building For Indians"
  ],
  "recent_titles": [
-  "Prince Hamdan concludes official visit to Uzbekistan ❤️",
   "Fazza Leaves Kuwait With Unmatched Pride 🤍",
   "The Falcon Race Prince Hamdan Lost By A Blink",
   "Prince Hamdan meets with members of the business and trading community 🇦🇪",
@@ -2220,10 +2220,11 @@
   "An Indian Business School Is Coming To Dubai",
   "Why One Carriage On Dubai's Next Metro Will Be Pink",
   "Dubai Made A Club You Cannot Buy Your Way Into",
-  "Prince Hamdan receives mourners on death of Mansour bin Ahmed 🤍"
+  "Prince Hamdan receives mourners on death of Mansour bin Ahmed 🤍",
+  "The Hospital Dubai Is Building For Indians"
  ],
  "shorts_supply": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "days": 5.8,
   "events": 58
  },
@@ -2280,6 +2281,7 @@
  ],
  "toon_used": {
   "dtest_india_dubai_campus": "2026-12-26",
+  "dtest_india_friendship_hospital": "2026-12-26",
   "ev-365b1d3896": "2026-12-14",
   "ev-7180b7d40b": "2026-12-14",
   "ev-7abbcbc7b5": "2026-12-13",

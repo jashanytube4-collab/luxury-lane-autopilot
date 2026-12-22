@@ -133,11 +133,19 @@ def day_counts(d: str) -> dict | None:
     sl = data.get("slots", [])
     return {"slots": len(sl), "scheduled": sum(s.get("status") in ok for s in sl),
             "long": sum(s.get("type") == "long" and s.get("status") in ok for s in sl),
+            "shorts": sum(s.get("type") == "short" and s.get("status") in ok for s in sl),
             "missed": sum(s.get("status") in ("missed", "failed") for s in sl)}
+
+
+def shorts_needed(config_text: str) -> int:
+    """90 % of the daily Shorts quota on origin (a fixed 27 kept days red after the 12-21 cut to 10 a day)."""
+    m = re.search(r"^\s*shorts_per_day:\s*(\d+)", config_text, re.M)     # the first one is the public schedule
+    return int(int(m.group(1)) * 0.9) if m else 9
 
 
 def part_luxury() -> list[dict]:
     run(["git", "fetch", "-q"], 60)
+    need = shorts_needed(git_show("config.yaml"))
     out = []
     for back in range(0, 5):
         d = (date.today() + timedelta(days=back)).isoformat()
@@ -145,8 +153,8 @@ def part_luxury() -> list[dict]:
         if c is None:
             out.append(check(f"Luxury {d}", False, "no day file on origin yet", back <= 2))
             continue
-        good = c["scheduled"] >= 27 and c["long"] >= 1
-        out.append(check(f"Luxury {d}", good, f"{c['scheduled']} scheduled of {c['slots']} slots, long scheduled {c['long']}, missed {c['missed']}", back <= 2))
+        good = c["shorts"] >= need and c["long"] >= 1
+        out.append(check(f"Luxury {d}", good, f"{c['shorts']} Shorts scheduled (need {need}), long scheduled {c['long']}, missed {c['missed']}", back <= 2))
     return out
 
 

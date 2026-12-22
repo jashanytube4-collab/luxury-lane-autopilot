@@ -14,6 +14,20 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 OUT = ROOT / "assets" / "clip_seconds.yaml"
 PARTIAL = ROOT / "work" / "tag_seconds_partial.json"     # seconds done so far of the clip being tagged
+# Renders first (owner 2026-12-21): the vision model holds ~3.3 GB, so tagging starts only on a quiet laptop.
+MIN_FREE_MB = 3500
+HEAVY_MARKS = ("ds_run.py", "ffmpeg.exe", "_full.py", "tools.plan_check", "tools.prerender_gate", "-m pytest")
+
+
+def busy_reason(procs: str, free: int) -> str | None:
+    """Why tagging must not start now (None = the laptop is quiet). `procs` is one 'name command line' per process."""
+    low = procs.lower()
+    mark = next((k for k in HEAVY_MARKS if k in low), None)
+    if mark:
+        return f"a heavy job is running ({mark})"
+    if free < MIN_FREE_MB:
+        return f"only {free} MB RAM free (need {MIN_FREE_MB})"
+    return None
 
 PROMPT = ("This is ONE frame (one second) of a video clip. Describe in detail what is really visible. Answer JSON only: "
           '{"desc": "1-2 plain sentences: who/what, what they do, where, clothes, objects, lighting", '
@@ -75,12 +89,14 @@ def main() -> None:
     if "llama-server.exe" in busy:          # the comment replier has the local AI loaded: two copies do not fit in RAM
         print("another local AI is running, try later", flush=True)
         return
-    if sys.platform == "win32":             # a Deep Space plan/render (work/ds_run.py) or any ffmpeg render needs the RAM
+    if sys.platform == "win32":             # renders, plan checks and gates need the RAM more than tagging does
+        from tools.render_scheduler import free_mb
         procs = subprocess.run(["powershell", "-NoProfile", "-Command",
                                 "Get-CimInstance Win32_Process | ForEach-Object { $_.Name + ' ' + $_.CommandLine }"],
                                capture_output=True, text=True).stdout
-        if "ds_run.py" in procs or "ffmpeg.exe" in procs.lower():
-            print("a render is running, try later", flush=True)
+        why = busy_reason(procs, free_mb())
+        if why:
+            print(f"{why}, try later", flush=True)
             return
     # One frame + short prompt needs ~1K tokens; the default 12K context made the server too big for the
     # 7.5 GB laptop, so the RAM guard killed every run before a single second was tagged.

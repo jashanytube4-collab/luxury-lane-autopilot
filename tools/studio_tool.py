@@ -49,7 +49,21 @@ def _open(p):
 
 
 LUXURY_NAME = "The Luxury Lane"
+LUXURY_URL = "https://studio.youtube.com/channel/UCkpQ81nmE2JAjW3qcpn-zkQ/videos/upload"
 _ensured = False
+
+
+def active_channel(text: str) -> str:
+    """Channel name in the Studio sidebar: 'Your channel' for the owner, plain 'Channel' for a manager (12-22: the
+    manager wording went unnoticed, so Luxury jobs silently ran on Barrel Brief)."""
+    m = re.search(r"(?:Your channel|\bChannel)[ \t]*\n\s*([^\n]+)", text)
+    return m.group(1).strip() if m else ""
+
+
+def _active_now(page, url: str) -> str:
+    page.goto(url, wait_until="domcontentloaded", timeout=60000)
+    page.wait_for_timeout(8000)
+    return active_channel(page.locator("body").inner_text())
 
 
 def ensure_luxury(page) -> None:
@@ -59,18 +73,19 @@ def ensure_luxury(page) -> None:
     global _ensured
     if _ensured:
         return
-    page.goto("https://studio.youtube.com/channel/UC/videos/upload", wait_until="domcontentloaded", timeout=60000)
-    page.wait_for_timeout(8000)
-    txt = page.locator("body").inner_text()
-    m = re.search(r"Your channel\s*\n\s*([^\n]+)", txt)
-    name = m.group(1).strip() if m else ""
+    any_url = "https://studio.youtube.com/channel/UC/videos/upload"
+    name = _active_now(page, any_url)
+    if name and name != LUXURY_NAME:
+        _active_now(page, LUXURY_URL)
+        name = _active_now(page, any_url)
     if name and name != LUXURY_NAME:
         page.goto("https://www.youtube.com/channel_switcher?next=%2Faccount&feature=settings", wait_until="domcontentloaded")
         page.wait_for_timeout(7000)
         page.get_by_text(LUXURY_NAME).first.click()
         page.wait_for_timeout(7000)
-        page.goto("https://studio.youtube.com/channel/UC/videos/upload", wait_until="domcontentloaded", timeout=60000)
-        page.wait_for_timeout(8000)
+        name = _active_now(page, any_url)
+    if name and name != LUXURY_NAME:
+        raise RuntimeError(f"Studio stayed on {name!r}; not touching it for a Luxury Lane job")
     _ensured = True
 
 

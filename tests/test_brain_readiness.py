@@ -45,3 +45,10 @@ def test_store_check_ignores_own_video_titles():
     from tools.channel_audit import _is_video_title
     assert _is_video_title("Prince Hamdan's Plan To Put Dubai Offices On Five Continents")   # toon/video title shown in the store video strip
     assert not _is_video_title("Hamdan Mug")
+
+
+def test_shorts_needed_follows_the_quota_on_origin():
+    from tools.brain_readiness import shorts_needed
+    cfg = "schedule:\n  shorts_per_day: 10   # cut\nmembers:\n  shorts_per_day: 1\n"
+    assert shorts_needed(cfg) == 9
+    assert shorts_needed("") == 9

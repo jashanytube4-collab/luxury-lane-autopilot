@@ -37,6 +37,20 @@ def frozen(ch: str) -> str:
     return ""
 
 
+PICTURE_GATED = ("scamautopsy", "empirechronicle")  # archive footage: grey or soft stretches must not go out
+
+
+def picture_gate(ch: str, video: str) -> str:
+    """Owner 2026-12-22: no black-and-white / soft archive videos. Returns why the video is refused, or ''."""
+    if ch not in PICTURE_GATED:
+        return ""
+    from tools import picture_qa
+    rep = picture_qa.judge(picture_qa.measure(video))
+    if rep["pass"]:
+        return ""
+    return f"picture quality FAIL: grey {rep['grey_share']:.0%}, soft {rep['soft_share']:.0%} (python -m tools.picture_qa \"{video}\")"
+
+
 def problems(m: dict) -> list[str]:
     out = []
     if not m.get("ready"):
@@ -117,6 +131,8 @@ def upload(d: Path, m: dict) -> str:
     import tools.studio_tool as st
     shot = lambda page, n: page.screenshot(path=str(d / f"studio_{n}.png"), full_page=True)
     vid = ""
+    from tools import studio_account
+    main_profile = studio_account.use_for(m.get("channel", ""))
     with sync_playwright() as p:
         ctx, page = st._open(p)
         page.set_default_timeout(30000)
@@ -132,7 +148,8 @@ def upload(d: Path, m: dict) -> str:
             page.keyboard.insert_text(m["description"])
             try:
                 page.locator("input#file-loader").set_input_files(m["thumbnail"]); page.wait_for_timeout(5000)
-                print("thumb set")
+                # not proof: a channel MANAGER cannot set custom thumbnails, Studio then ignores the file silently
+                print("thumb file given (confirm on the edit page)")
             except Exception as e:
                 print("THUMB NOT SET:", str(e)[:120])
             page.locator("tp-yt-paper-radio-button[name='VIDEO_MADE_FOR_KIDS_NOT_MFK']").click()
@@ -154,7 +171,7 @@ def upload(d: Path, m: dict) -> str:
             for _ in range(3):
                 page.locator("#next-button").click(); page.wait_for_timeout(2500)
             page.locator("tp-yt-paper-radio-button[name='PRIVATE']").click(); page.wait_for_timeout(1500)
-            mm = re.search(r"youtu\.be/([\w-]{11})", dlg(page))
+            mm = re.search(r"(?:youtu\.be/|youtube\.com/shorts/)([\w-]{11})", dlg(page))   # Shorts show /shorts/<id>
             vid = mm.group(1) if mm else ""
             print("video id:", vid or "?")
             if vid:
@@ -180,9 +197,10 @@ def upload(d: Path, m: dict) -> str:
                 shot(page, "verify")
         finally:
             try:
-                st._ensured = False
-                st.ensure_luxury(page)
-                print("studio switched back to The Luxury Lane")
+                if main_profile:
+                    st._ensured = False
+                    st.ensure_luxury(page)
+                    print("studio switched back to The Luxury Lane")
             except Exception as e:
                 print("ENSURE_LUXURY FAILED:", str(e)[:150])
             ctx.close()
@@ -199,6 +217,9 @@ def main() -> None:
     if "--fix-tags" in sys.argv:
         return fix_tags(d, m)
     pr = problems(m)
+    if not pr:
+        why = picture_gate(a[0], m["video"])
+        pr = [why] if why else []
     print(f"{a[0]}/{a[1]} -> {m.get('channel_id')} | {m.get('title')}\n  tags {len(m.get('tags', []))}, "
           f"desc {len(m.get('description', ''))} chars, problems: {pr or 'none'}")
     if pr:

@@ -142,6 +142,8 @@ def upload(d: Path, m: dict) -> str:
             page.locator("input[type=file]").first.set_input_files(m["video"])
             page.locator("#title-textarea #textbox").wait_for(timeout=180000)
             page.wait_for_timeout(3000)
+            if "Daily upload limit reached" in dlg(page):
+                raise RuntimeError(f"DAILY UPLOAD LIMIT on {m.get('channel')}: retry 24 h after the first upload of the day")
             t = page.locator("#title-textarea #textbox"); t.click(); page.keyboard.press("Control+A")
             page.keyboard.insert_text(m["title"])
             ds = page.locator("#description-textarea #textbox"); ds.click(); page.keyboard.press("Control+A")
@@ -195,6 +197,12 @@ def upload(d: Path, m: dict) -> str:
                 ok_priv = "Private" in txt
                 print(f"VERIFY title={ok_title} private={ok_priv}")
                 shot(page, "verify")
+        except Exception:
+            try:    # a popup over the dialog is invisible in the log: keep the picture
+                page.screenshot(path=str(d / "studio_error.png"))
+            except Exception:  # noqa: BLE001
+                pass
+            raise
         finally:
             try:
                 if main_profile:

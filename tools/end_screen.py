@@ -4,6 +4,8 @@
     python -m tools.end_screen --all             every long video in the Studio list that has no end screen yet
     python -m tools.end_screen --new             long videos on the first Studio page not yet done (used right after every upload)
     python -m tools.end_screen --check <id>      only say whether a video already has an end screen
+    python -m tools.end_screen --channel <key> <id> [<id> ...]   same, for a factory channel (deepspace, barrelbrief,
+                                                 ratedesk); Studio is switched back to The Luxury Lane afterwards
 
 The end screen = template "2 videos" (one 'Best for viewer', one 'Most recent upload') shown in the LAST 10 SECONDS only (owner 2026-11-22, every channel; older end screens keep their length);
 the story keeps playing behind it. Only the end screen is touched; every result is verified by reopening the editor.
@@ -24,15 +26,19 @@ from tools import studio_tool as st  # noqa: E402
 
 SECONDS = 10                     # length of the end screen (owner 2026-11-22: last 10 seconds, all channels; YouTube minimum is 5)
 SEEN = ROOT / "work" / "end_screen_seen.json"
-TIME_RE = re.compile(r"^(\d+):(\d{2}):(\d{2})$")   # Studio editor shows m:ss:ff
+TIME_RE = re.compile(r"^(?:(\d+):)?(\d{1,2}):(\d{2}):(\d{2})$")   # Studio editor: m:ss:ff, or h:mm:ss:ff past 1 hour
 
 
 def _start_for(end: str, seconds: int = SECONDS) -> str:
-    m, s, f = (int(x) for x in TIME_RE.match(end.strip()).groups())
-    total = m * 60 + s - seconds
-    if total < 0:
-        total = 0
-    return f"{total // 60}:{total % 60:02d}:{f:02d}"
+    h, m, s, f = TIME_RE.match(end.strip()).groups()
+    total = max(int(h or 0) * 3600 + int(m) * 60 + int(s) - seconds, 0)
+    head = f"{total // 3600}:{total % 3600 // 60:02d}" if h else f"{total // 60}"
+    return f"{head}:{total % 60:02d}:{int(f):02d}"
+
+
+def _same_time(a: str, b: str) -> bool:
+    """Studio may pad with a zero ('09:56:24' for '9:56:24'): compare the numbers, not the text."""
+    return [int(x or 0) for x in TIME_RE.match(a).groups()] == [int(x or 0) for x in TIME_RE.match(b).groups()]
 
 
 def _open_editor(page, vid: str) -> None:
@@ -62,6 +68,22 @@ def _set_start(page, new_start: str) -> None:
     box.press("Tab")
 
 
+def _select(page, label: str) -> None:
+    """Select one end screen element on the timeline. On a long film (90 min) both elements are a few pixels wide and lie
+    on top of each other, so a real click is blocked by the other one: then send the events to the element itself."""
+    marker = page.locator(f'ytve-endscreen-marker[aria-label="{label}"]').first
+    try:
+        marker.click(timeout=6000)
+        return
+    except Exception:  # noqa: BLE001
+        area = marker.locator("#touch-area")
+        for event in ("pointerdown", "mousedown", "pointerup", "mouseup", "click"):
+            area.dispatch_event(event)
+        page.wait_for_timeout(800)
+        if "selected" not in (marker.get_attribute("class") or ""):
+            raise RuntimeError(f"could not select {label}")
+
+
 def add(page, vid: str) -> str:
     """Returns 'added', 'already has end screen' or raises."""
     _open_editor(page, vid)
@@ -75,7 +97,7 @@ def add(page, vid: str) -> str:
     page.wait_for_timeout(3500)
     # the template puts both elements in the last 20 s: shorten each to the last SECONDS seconds
     for label in ("Video: Best for viewer", "Video: Most recent upload"):
-        page.locator(f'ytve-endscreen-marker[aria-label="{label}"]').first.click()
+        _select(page, label)
         page.wait_for_timeout(1200)
         times = [t for t in _times(page) if TIME_RE.match(t)]
         if len(times) < 2:
@@ -83,7 +105,7 @@ def add(page, vid: str) -> str:
         _set_start(page, _start_for(times[1]))
         page.wait_for_timeout(1000)
         after = [t for t in _times(page) if TIME_RE.match(t)]
-        if after[:1] != [_start_for(times[1])]:
+        if not after or not _same_time(after[0], _start_for(times[1])):
             raise RuntimeError(f"start time not accepted for {label}: {after}")
     page.screenshot(path=str(st.SHOTS / f"es_{vid}_before_save.png"))
     page.get_by_role("button", name="Save").last.click()
@@ -122,14 +144,30 @@ def _mark_done(vid: str) -> None:
     SEEN.write_text(json.dumps(sorted(_done() | {vid})))
 
 
-def run(ids: list[str]) -> dict[str, str]:
+def channel_id(key: str, uploads: Path = ROOT / "factory" / "upload") -> str:
+    """The UC... id of a factory channel, read from any of its upload metas."""
+    for f in sorted((uploads / key).glob("*/meta.json")):
+        cid = str(json.loads(f.read_text(encoding="utf-8")).get("channel_id") or "")
+        if cid.startswith("UC"):
+            return cid
+    raise SystemExit(f"{key}: no channel_id in {uploads / key}/*/meta.json")
+
+
+def run(ids: list[str], channel: str = "") -> dict[str, str]:
     from playwright.sync_api import sync_playwright
     result: dict[str, str] = {}
+    cid, default_profile = "", True
+    if channel:
+        from tools import studio_account
+        cid, default_profile = channel_id(channel), studio_account.use_for(channel)
     with sync_playwright() as p:
         ctx, page = st._open(p)
         page.set_default_timeout(60000)
         try:
-            st.ensure_luxury(page)
+            if cid:
+                st._go(page, f"https://studio.youtube.com/channel/{cid}/videos/upload", 9000)
+            else:
+                st.ensure_luxury(page)
             for vid in ids:
                 try:
                     res = add(page, vid)
@@ -142,6 +180,12 @@ def run(ids: list[str]) -> dict[str, str]:
                 if result[vid].startswith(("added, verified", "already")):
                     _mark_done(vid)
         finally:
+            try:
+                if cid and default_profile:          # Studio keeps one active channel: hand it back to Luxury
+                    st._ensured = False
+                    st.ensure_luxury(page)
+            except Exception as e:  # noqa: BLE001
+                print("ENSURE_LUXURY FAILED:", str(e)[:120])
             ctx.close()
     return result
 
@@ -150,6 +194,9 @@ def main() -> None:
     a = sys.argv[1:]
     if not a:
         print(__doc__)
+        return
+    if a[0] == "--channel":
+        run(a[2:], a[1])
         return
     if a[0] == "--check":
         from playwright.sync_api import sync_playwright

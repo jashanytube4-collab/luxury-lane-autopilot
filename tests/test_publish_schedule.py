@@ -12,11 +12,9 @@ def test_studio_text():
     assert studio_when("2027-01-05 00:15", NOW) == ("Jan 5, 2027", "12:15 AM")
 
 
-def test_refuses_past_and_odd_minutes():
+def test_refuses_past():
     with pytest.raises(SystemExit):
         studio_when("2026-12-23 01:00", NOW)
-    with pytest.raises(SystemExit):
-        studio_when("2026-12-23 18:40", NOW)
 
 
 def test_scheduled_read_back():

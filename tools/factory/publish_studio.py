@@ -11,6 +11,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 sys.path.insert(0, ".")
+from tools.time_jitter import jitter, quarter  # noqa: E402
 
 
 def studio_when(at: str, now: datetime | None = None) -> tuple[str, str]:
@@ -18,8 +19,6 @@ def studio_when(at: str, now: datetime | None = None) -> tuple[str, str]:
     d = datetime.strptime(at, "%Y-%m-%d %H:%M")
     if d < (now or datetime.now()) + timedelta(minutes=20):
         raise SystemExit(f"{at} is not at least 20 minutes in the future")
-    if d.minute % 15:
-        raise SystemExit("Studio schedules on quarter hours only")
     return f"{d:%b} {d.day}, {d.year}", f"{d.hour % 12 or 12}:{d:%M} {d:%p}"
 
 
@@ -32,8 +31,10 @@ def scheduled_ok(text: str, date_text: str, time_text: str, saved_date: str, sav
 def _pick_time(page, at: str) -> None:
     """Inside the open visibility popup: expand Schedule and type the date and time."""
     date_text, time_text = studio_when(at)
-    page.locator("#second-container-expand-button, #second-container").first.click(); page.wait_for_timeout(2000)
-    page.locator("#datepicker-trigger").first.click(); page.wait_for_timeout(1500)
+    trigger = page.locator("#datepicker-trigger").first
+    if not trigger.is_visible():          # an already scheduled video opens expanded: clicking again would close it
+        page.locator("#second-container-expand-button, #second-container").first.click(); page.wait_for_timeout(2000)
+    trigger.click(); page.wait_for_timeout(1500)
     box = page.locator("ytcp-date-picker input").first
     box.fill(date_text); box.press("Enter"); page.wait_for_timeout(1500)
     clock = page.locator("#time-of-day-container input").first
@@ -109,7 +110,13 @@ def main() -> None:
     up = m.get("uploaded") or {}
     if not up.get("id"):
         raise SystemExit("not uploaded yet")
-    if publish(up["id"], ch, at):
+    ok = False
+    if at:                   # rule 98: never the same or a round time
+        at = jitter(at)
+        ok = publish(up["id"], ch, at)
+        if not ok:           # Studio did not keep the odd minute: use the quarter hour just before it
+            at = quarter(at)
+    if ok or publish(up["id"], ch, at):
         if at:
             up["visibility"] = "scheduled"; up["scheduled_for"] = at
         else:

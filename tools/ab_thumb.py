@@ -130,8 +130,49 @@ def run_title(vid: str, titles: list[str], dry: bool = False) -> str:
             ctx.close()
 
 
+def run_both(vid: str, title: str, thumb: Path, dry: bool = False) -> str:
+    """'Title and thumbnail' test: variant 1 is what the video has now, variant 2 is the new title with the new picture."""
+    if not title.strip() or len(title) > 100:
+        raise SystemExit(f"title must be 1-100 characters: {title!r}")
+    _check([thumb])
+    SHOTS.mkdir(parents=True, exist_ok=True)
+    with sync_playwright() as p:
+        ctx, page = _open(p)
+        try:
+            _go(page, f"https://studio.youtube.com/video/{vid}/edit", 9000)
+            _open_dialog(page)
+            page.get_by_text("Title and thumbnail", exact=True).first.click(timeout=10000)
+            page.wait_for_timeout(3000)
+            dlg = page.locator("tp-yt-paper-dialog, ytcp-dialog").last
+            box = dlg.locator("#textbox[aria-label*='itle 2']").first
+            box.click(timeout=10000)
+            box.fill(title)
+            page.wait_for_timeout(1500)
+            with page.expect_file_chooser(timeout=15000) as fc:
+                dlg.locator("text=Add thumbnail >> visible=true").first.click(timeout=10000)
+            fc.value.set_files(str(thumb))
+            page.wait_for_timeout(6000)
+            page.screenshot(path=str(SHOTS / f"abboth_{vid}_filled.png"))
+            if dry:
+                return f"dry run: dialog filled, nothing saved ({SHOTS / f'abboth_{vid}_filled.png'})"
+            page.get_by_role("button", name="Set test").click(timeout=10000)
+            page.wait_for_timeout(6000)
+            page.get_by_role("button", name="Save").first.click(timeout=10000)   # the test only starts after Save
+            page.wait_for_timeout(8000)
+            _go(page, f"https://studio.youtube.com/video/{vid}/edit", 9000)
+            page.screenshot(path=str(SHOTS / f"abboth_{vid}_after.png"))
+            body = page.locator("body").inner_text()
+            ok = "A/B Testing" in body and title in body
+            return ("test set" if ok else "saved, but the test is not visible") + f" (check {SHOTS / f'abboth_{vid}_after.png'})"
+        finally:
+            ctx.close()
+
+
 if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if a != "--dry"]
+    if len(args) >= 4 and args[1] == "--both":
+        print(run_both(args[0], args[2], Path(args[3]), dry="--dry" in sys.argv))
+        raise SystemExit(0)
     if len(args) >= 3 and args[1] == "--title":
         print(run_title(args[0], args[2:4], dry="--dry" in sys.argv))
         raise SystemExit(0)

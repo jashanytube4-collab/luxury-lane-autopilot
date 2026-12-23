@@ -114,6 +114,9 @@ def main() -> None:
     if at:                   # rule 98: never the same or a round time
         at = jitter(at)
         ok = publish(up["id"], ch, at)
+        if not ok:           # a fresh upload is often still being checked and refuses to save: wait, same odd minute again
+            time.sleep(120)
+            ok = publish(up["id"], ch, at)
         if not ok:           # Studio did not keep the odd minute: use the quarter hour just before it
             at = quarter(at)
     if ok or publish(up["id"], ch, at):

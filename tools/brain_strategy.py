@@ -19,6 +19,23 @@ def _rows():
     return [r for r in rows if len(r) >= 6 and float(r[5] or 0) >= 10 and float(r[2] or 0) > 0]
 
 
+FOCUS = (("deepspace", "Deep Space"), ("barrelbrief", "Barrel Brief"), ("ratedesk", "Rate Desk"))
+
+
+def paused_state(stats: dict) -> tuple[list[str], list[str]]:
+    """Luxury ads are off: show that, and the real distance to monetisation (500 subs + 3,000 hours) on the others."""
+    lines = ["Luxury Lane ads are OFF: it earns Rs0 now. YouTube refused the appeal on 22 Dec; reapply from about 21 March 2027."]
+    for key, name in FOCUS:
+        c = (stats.get("channels") or {}).get(key) or {}
+        show = lambda v: "not read" if v is None else f"{round(v):,}"
+        lines.append(f"{name}: {show(c.get('subs'))} of 500 subscribers, {show(c.get('hours'))} of 3,000 watch hours "
+                     f"(read {c.get('as_of') or 'never'}).")
+    plan = ["1. Get Deep Space, Barrel Brief and Rate Desk to monetisation: keep videos scheduled ahead, never lower quality.",
+            "2. Deep Space watch hours: 2-hour films plus shorter news videos.",
+            "3. Barrel Brief and Rate Desk: one fixed chart format, better topics and openings; test title and thumbnail."]
+    return lines, plan
+
+
 def refresh() -> dict:
     old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
     nums = {}
@@ -57,10 +74,23 @@ def refresh() -> dict:
         "actions": old.get("actions", []),
         "watchlist": old.get("watchlist", ["competitor outlier scan (Dubai/Hamdan/royals, 90 days)", "Studio reader fix (Luxury channel switch)", "per-type Shorts views", "long topic -> views/revenue table"]),
     }
+    if (ROOT / "rocky" / "luxury_paused").exists():   # never show the old 28-day earnings as if they were current
+        try:
+            stats = json.loads((ROOT / "rocky" / "channel_stats.json").read_text(encoding="utf-8"))
+        except Exception:
+            stats = {}
+        st["predictions"], st["strategy"] = paused_state(stats)
+        st["now"].update(rev_day=0, pct_target=0, paused=True)
     OUT.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
     render(st)
     sync_status(st)
     return st
+
+
+def headline(n: dict, target: int) -> str:
+    if n.get("paused"):
+        return "Luxury ads are off: Rs0/day. Working to monetise Deep Space, Barrel Brief and Rate Desk."
+    return f"Rs{n['rev_day']}/day = {n['pct_target']}% of target Rs{target}, {n['views_day']:,} views/day"
 
 
 def sync_status(st: dict) -> None:
@@ -71,7 +101,7 @@ def sync_status(st: dict) -> None:
     except Exception:
         return
     n = st["now"]
-    rows = [{"who": "BRAIN", "name": f"NOW: Rs{n['rev_day']}/day = {n['pct_target']}% of target Rs{st['target_rs_day']}, {n['views_day']:,} views/day", "state": "running", "pct": n["pct_target"], "eta": "target"}]
+    rows = [{"who": "BRAIN", "name": "NOW: " + headline(n, st["target_rs_day"]), "state": "running", "pct": n["pct_target"], "eta": "target"}]
     rows += [{"who": "BRAIN PREDICTS", "name": x, "state": "running", "pct": 0, "eta": ""} for x in st["predictions"]]
     rows += [{"who": "BRAIN STRATEGY", "name": x, "state": "running", "pct": 0, "eta": ""} for x in st["strategy"]]
     rows += [{"who": "BRAIN DID " + a["time"], "name": f"{a['what']} | why: {a['why']} | expect: {a['expected']}", "state": "done", "pct": 100, "eta": a["check"]} for a in st["actions"][-6:][::-1]]
@@ -87,7 +117,7 @@ def render(st: dict) -> None:
     n = st["now"]
     HTML.write_text(f"""<meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta http-equiv=refresh content=120>
 <body style="font-family:sans-serif;background:#111;color:#eee;padding:12px"><h2>BRAIN</h2>
-<p>Rs{n['rev_day']}/day = {n['pct_target']}% of Rs{st['target_rs_day']} | {n['views_day']:,} views/day | updated {e(st['updated'])}</p>
+<p>{e(headline(n, st['target_rs_day']))} | updated {e(st['updated'])}</p>
 <h3>Predictions</h3><ul>{li(st['predictions'])}</ul><h3>Strategy</h3><ul>{li(st['strategy'])}</ul>
 <h3>Actions taken</h3><ul>{acts}</ul><h3>Always working on</h3><ul>{li(st['watchlist'])}</ul></body>""", encoding="utf-8")
 

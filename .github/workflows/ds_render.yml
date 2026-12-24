@@ -1,0 +1,54 @@
+name: ds-render
+
+# Picture render only. Input and output live in a DRAFT release (visible to the repo owner only), never public:
+# the bundle holds licensed footage. Triggered by a push to the ds-render branch; jobs.json lists the draft tags.
+on:
+  push:
+    branches: [ds-render]
+
+permissions:
+  contents: write
+
+jobs:
+  list:
+    runs-on: ubuntu-24.04
+    outputs:
+      tags: ${{ steps.t.outputs.tags }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: t
+        run: echo "tags=$(cat jobs.json)" >> "$GITHUB_OUTPUT"
+
+  render:
+    needs: list
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        tag: ${{ fromJSON(needs.list.outputs.tags) }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ matrix.tag }}
+    steps:
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+
+      - name: System packages
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Python packages
+        run: pip install -q numpy==1.26.4 opencv-python-headless==4.11.0.86
+
+      - name: Fetch bundle
+        run: |
+          gh release download "$TAG" -R "$GITHUB_REPOSITORY" -p bundle.zip
+          unzip -q bundle.zip -d b
+          rm bundle.zip
+
+      - name: Render
+        run: python b/render_cloud.py
+
+      - name: Return the film
+        run: gh release upload "$TAG" b/film.mp4 -R "$GITHUB_REPOSITORY" --clobber

@@ -192,7 +192,7 @@ def run(ids: list[str], channel: str = "") -> dict[str, str]:
 
 def main() -> None:
     a = sys.argv[1:]
-    if not a:
+    if not a or a[0] in ("-h", "--help"):       # never treat a help flag as a video id (it opens Studio)
         print(__doc__)
         return
     if a[0] == "--channel":

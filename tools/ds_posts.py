@@ -2,6 +2,8 @@
 
     python -m tools.ds_posts            # next 3 days, 2 posts/day -> work/ds_posts/manifest.json + <date>_<n>.txt
 
+With factory/posts/<channel>.yaml present, the manifest comes from that hand-written, fact-checked file instead.
+
 Local, no Claude, no network. Captions are questions about topics already in factory/topics/deepspace.yaml
 (slug/title only, no new facts), each ending with a subscribe line. Scheduling into Studio is a separate Studio job
 (the Studio browser is shared, one job at a time); the manifest lists date, time (IST), caption and optional image.
@@ -96,6 +98,29 @@ def build(days: int = 3, per_day: int = 2, start: date | None = None, topics: li
     return posts
 
 
+def curated(path: Path, today: date | None = None) -> list[dict]:
+    """Hand-written, fact-checked posts (factory/posts/<channel>.yaml: date, time, text) from today on.
+    Refuses a repeated text or slot, and a post without its subscribe line."""
+    import yaml
+    today = today or date.today()
+    rows = yaml.safe_load(path.read_text(encoding="utf-8")) or []
+    seen: set[str] = set()
+    slots: set[tuple[str, str]] = set()
+    posts = []
+    for r in rows:
+        text, slot = str(r["text"]).strip(), (str(r["date"]), str(r["time"]))
+        key = " ".join(text.rsplit("\n\n", 1)[0].lower().split())
+        if key in seen or slot in slots:
+            raise ValueError(f"{path.name}: repeated post or slot at {slot}")
+        if "subscribe" not in text.rsplit("\n\n", 1)[-1].lower():
+            raise ValueError(f"{path.name}: no subscribe line at {slot}")
+        seen.add(key)
+        slots.add(slot)
+        if slot[0] >= today.isoformat():
+            posts.append({"date": slot[0], "time": slot[1], "caption": text, "image": r.get("image")})
+    return posts
+
+
 def write(posts: list[dict], out: Path = OUT) -> Path:
     out.mkdir(parents=True, exist_ok=True)
     for i, p in enumerate(posts):
@@ -111,7 +136,11 @@ def main(argv: list[str] | None = None) -> int:
     if ch not in CHANNELS:
         print("channel must be one of", ", ".join(CHANNELS))
         return 2
-    if ch == "deepspace":
+    hand = ROOT / "factory" / "posts" / f"{ch}.yaml"
+    if hand.exists():                  # fact-checked posts win; the question templates below only repeat titles
+        posts = curated(hand)
+        out = OUT if ch == "deepspace" else ROOT / "work" / f"{ch}_posts"
+    elif ch == "deepspace":
         posts = build()
         out = OUT
     else:

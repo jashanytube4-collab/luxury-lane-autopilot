@@ -173,7 +173,12 @@ def upload(d: Path, m: dict) -> str:
             for _ in range(3):
                 page.locator("#next-button").click(); page.wait_for_timeout(2500)
             page.locator("tp-yt-paper-radio-button[name='PRIVATE']").click(); page.wait_for_timeout(1500)
-            mm = re.search(r"(?:youtu\.be/|youtube\.com/shorts/)([\w-]{11})", dlg(page))   # Shorts show /shorts/<id>
+            # the link can read "Creating link..." for a while; closing before it exists loses the upload (ds181-tabby)
+            for _ in range(60):
+                mm = re.search(r"(?:youtu\.be/|youtube\.com/shorts/)([\w-]{11})", dlg(page))   # Shorts show /shorts/<id>
+                if mm:
+                    break
+                page.wait_for_timeout(3000)
             vid = mm.group(1) if mm else ""
             print("video id:", vid or "?")
             if vid:

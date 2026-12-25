@@ -16,6 +16,7 @@ import time
 from datetime import datetime, timedelta
 from pathlib import Path
 
+from tools.time_jitter import FMT, jitter
 
 ROOT = Path(__file__).resolve().parent.parent
 DONE = ROOT / "work" / "channel_posts_done.json"
@@ -38,11 +39,23 @@ def pending(key: str, now: datetime | None = None, days: int = 3) -> list[tuple[
         when = datetime.fromisoformat(f"{p['date']}T{p['time']}")
         pid = f"{key}:{p['date']}_{p['time']}"
         if pid not in done and now + timedelta(minutes=30) < when < now + timedelta(days=days + 1):
-            out.append((when, p))
+            # rule 98: not the same clock time daily; the post picker only offers quarter hours
+            moved = jitter(when.strftime(FMT), now=now, step=15)
+            out.append((datetime.strptime(moved, FMT), p))
     return sorted(out, key=lambda x: x[0])
 
 
-def schedule_text(page, when: datetime, caption: str, dry: bool, posts_url: str) -> None:
+def picture(post: dict) -> Path | None:
+    """The post's picture as an absolute path (None = text post). A named but missing file stops the run."""
+    if not post.get("image"):
+        return None
+    p = ROOT / post["image"]
+    if not p.is_file():
+        raise FileNotFoundError(f"post picture missing: {p}")
+    return p
+
+
+def schedule_text(page, when: datetime, caption: str, dry: bool, posts_url: str, image: Path | None = None) -> None:
     from tools.post_helper import _time_label
     page.goto(posts_url, wait_until="domcontentloaded")
     box = page.locator("ytd-backstage-post-dialog-renderer").first
@@ -55,6 +68,10 @@ def schedule_text(page, when: datetime, caption: str, dry: bool, posts_url: str)
         bb = box.bounding_box()
         page.mouse.click(bb["x"] + 120, bb["y"] + 78)
         editor.wait_for(timeout=15000)
+    if image:
+        box.locator("#image-button button:visible").first.click()
+        page.locator("input[type=file]").last.set_input_files(str(image))
+        box.get_by_role("button", name="Edit preview").first.wait_for(timeout=60000)   # the picture has uploaded
     editor.click()
     for i, line in enumerate(caption.strip().split("\n")):
         if i:
@@ -121,7 +138,7 @@ def main() -> None:
                 print("switcher click failed, see work/channel_posts_switch.png")
             for k, (when, post) in enumerate(todo, 1):
                 try:
-                    schedule_text(page, when, post["caption"], a.dry, url)
+                    schedule_text(page, when, post["caption"], a.dry, url, picture(post))
                 except Exception as e:  # noqa: BLE001
                     print(f"[{k}/{len(todo)}] {when:%a %d %b %H:%M} FAILED, stopping: {str(e)[:200]}")
                     page.screenshot(path=str(ROOT / "work" / "channel_posts_error.png"))
